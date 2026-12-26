@@ -1,0 +1,72 @@
+{
+  "id": "oir-000058",
+  "slug": "0450-mawardi-al-ahkam-al-sultaniyya",
+  "title": {
+    "canonical": "al-Ahkam al-Sultaniyya",
+    "ar": "الأحكام السلطانية",
+    "tr": "el-Ahkâmü's-Sultâniyye",
+    "en": "The Ordinances of Government"
+  },
+  "author": {
+    "canonical": "Abu al-Hasan al-Mawardi",
+    "ar": "أبو الحسن الماوردي",
+    "tr": "İmam Mâverdî"
+  },
+  "aliases": [],
+  "author_death_hijri": 450,
+  "author_death_ce": 1058,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0450AbuHasanMawardi.AhkamSultaniyya.Shamela0022881-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0450AbuHasanMawardi/0450AbuHasanMawardi.AhkamSultaniyya/0450AbuHasanMawardi.AhkamSultaniyya.Shamela0022881-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/works/0450-mawardi-al-ahkam-al-sultaniyya.mARkdown",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0450AbuHasanMawardi/0450AbuHasanMawardi.AhkamSultaniyya/0450AbuHasanMawardi.AhkamSultaniyya.Shamela0022881-ara1.mARkdown",
+      "size_bytes": 850606,
+      "checksum_sha256": "815c0fcb969016479d869b818e478a00c6b1f6d23c1cd88e80fb2ffce2c0eab3",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0450AbuHasanMawardi.AhkamSultaniyya.JK001309-ara2",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0450AbuHasanMawardi/0450AbuHasanMawardi.AhkamSultaniyya/0450AbuHasanMawardi.AhkamSultaniyya.JK001309-ara2",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0450AbuHasanMawardi/0450AbuHasanMawardi.AhkamSultaniyya/0450AbuHasanMawardi.AhkamSultaniyya.JK001309-ara2",
+      "size_bytes": 804471,
+      "checksum_sha256": "28a2bf2465d7f03e559b7a52565f46464117bd4cfd83a121ee623319e5af7ddd",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

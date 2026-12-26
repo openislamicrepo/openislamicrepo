@@ -1,0 +1,121 @@
+{
+  "id": "oir-000034",
+  "slug": "0303-nasai-al-sunan-al-sughra",
+  "title": {
+    "canonical": "al-Sunan al-Sughra (al-Mujtaba)",
+    "ar": "السنن الصغرى (المجتبى)",
+    "tr": "Sünen-i Nesâî (el-Müctebâ)",
+    "en": "The Minor Sunan of al-Nasai"
+  },
+  "author": {
+    "canonical": "Ahmad ibn Shuayb al-Nasai",
+    "ar": "أحمد بن شعيب النسائي",
+    "tr": "İmam Nesâî"
+  },
+  "aliases": [],
+  "author_death_hijri": 303,
+  "author_death_ce": 915,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [
+    {
+      "type": "selection_from",
+      "target": "oir-000033"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0303Nasai.SunanSughra.JK000130-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0303Nasai/0303Nasai.SunanSughra/0303Nasai.SunanSughra.JK000130-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/works/0303-nasai-al-sunan-al-sughra.mARkdown",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0303Nasai/0303Nasai.SunanSughra/0303Nasai.SunanSughra.JK000130-ara1.mARkdown",
+      "size_bytes": 3246511,
+      "checksum_sha256": "5afdd931303a85babd351afd72063cad455327b13263f16c5de2f6df5f30a4d1",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0303Nasai.SunanSughra.ShamAY0033998-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0303Nasai/0303Nasai.SunanSughra/0303Nasai.SunanSughra.ShamAY0033998-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0303Nasai/0303Nasai.SunanSughra/0303Nasai.SunanSughra.ShamAY0033998-ara1",
+      "size_bytes": 3564748,
+      "checksum_sha256": "3a744e510487087e6a53320900a96a6fdd6851e886b5244a9b49d5cc6d151957",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0303Nasai.SunanSughra.Shamela0000829-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0303Nasai/0303Nasai.SunanSughra/0303Nasai.SunanSughra.Shamela0000829-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0303Nasai/0303Nasai.SunanSughra/0303Nasai.SunanSughra.Shamela0000829-ara1",
+      "size_bytes": 3460338,
+      "checksum_sha256": "be25ffbca47a4274c181e8955c1f91e5abaeabcebb826c0ef1997650ea27c50c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0303Nasai.SunanSughra.Shia001740Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0303Nasai/0303Nasai.SunanSughra/0303Nasai.SunanSughra.Shia001740Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0303Nasai/0303Nasai.SunanSughra/0303Nasai.SunanSughra.Shia001740Vols-ara1",
+      "size_bytes": 3176110,
+      "checksum_sha256": "2fced1f1908dd773ff0c68a861525ead357af411dedb08925af0919aa6c122f9",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

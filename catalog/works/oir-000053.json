@@ -1,0 +1,50 @@
+{
+  "id": "oir-000053",
+  "slug": "0428-quduri-mukhtasar-al-quduri",
+  "title": {
+    "canonical": "Mukhtasar al-Quduri",
+    "ar": "مختصر القدوري",
+    "tr": "Muhtasaru'l-Kudûrî",
+    "en": "The Digest of al-Quduri"
+  },
+  "author": {
+    "canonical": "Abu al-Husayn al-Quduri",
+    "ar": "أبو الحسين القدوري",
+    "tr": "İmam Kudûrî"
+  },
+  "aliases": [],
+  "author_death_hijri": 428,
+  "author_death_ce": 1037,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0428AbuHusaynQuduri.Mukhtasar.Sham19Y0124336-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0428AbuHusaynQuduri/0428AbuHusaynQuduri.Mukhtasar/0428AbuHusaynQuduri.Mukhtasar.Sham19Y0124336-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/works/0428-quduri-mukhtasar-al-quduri.mARkdown",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0428AbuHusaynQuduri/0428AbuHusaynQuduri.Mukhtasar/0428AbuHusaynQuduri.Mukhtasar.Sham19Y0124336-ara1",
+      "size_bytes": 408768,
+      "checksum_sha256": "263bf89306d88233e8c38cfd238bbc2047ef61cf1d4b8a9ac74a80a87aaa93e8",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

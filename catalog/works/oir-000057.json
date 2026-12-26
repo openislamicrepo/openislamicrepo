@@ -1,0 +1,72 @@
+{
+  "id": "oir-000057",
+  "slug": "0440-abu-rayhan-al-biruni-al-jamahir-fi-marifat-al-jawahir",
+  "title": {
+    "canonical": "al-Jamahir fi Marifat al-Jawahir",
+    "ar": "الجماهر في معرفة الجواهر",
+    "tr": "el-Cemâhir fî Ma'rifeti'l-Cevâhir",
+    "en": "The Book on Precious Stones"
+  },
+  "author": {
+    "canonical": "Abu Rayhan al-Biruni",
+    "ar": "أبو الريحان البيروني",
+    "tr": "Ebû Reyhân el-Bîrûnî"
+  },
+  "aliases": [],
+  "author_death_hijri": 440,
+  "author_death_ce": 1048,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "science",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0440AbuRayhanBiruni.Jamahir.JK010699-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0440AbuRayhanBiruni/0440AbuRayhanBiruni.Jamahir/0440AbuRayhanBiruni.Jamahir.JK010699-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/works/0440-abu-rayhan-al-biruni-al-jamahir-fi-marifat-al-jawahir.mARkdown",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0440AbuRayhanBiruni/0440AbuRayhanBiruni.Jamahir/0440AbuRayhanBiruni.Jamahir.JK010699-ara1",
+      "size_bytes": 595522,
+      "checksum_sha256": "7cc2d5c1c129fb70fb4bf59468f80f52ff66f00d97dea1624f4b48332eb14ec2",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0440AbuRayhanBiruni.Jamahir.Shamela0000699-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0440AbuRayhanBiruni/0440AbuRayhanBiruni.Jamahir/0440AbuRayhanBiruni.Jamahir.Shamela0000699-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0440AbuRayhanBiruni/0440AbuRayhanBiruni.Jamahir/0440AbuRayhanBiruni.Jamahir.Shamela0000699-ara1",
+      "size_bytes": 596437,
+      "checksum_sha256": "da8d4f9a5722cabbae468ff96c63fa519acab2938c85066d5df850f595a47cdf",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

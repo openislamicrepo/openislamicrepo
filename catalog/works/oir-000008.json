@@ -1,0 +1,72 @@
+{
+  "id": "oir-000008",
+  "slug": "0189-muhammad-al-shaybani-al-jami-al-saghir",
+  "title": {
+    "canonical": "al-Jami al-Saghir",
+    "ar": "الجامع الصغير",
+    "tr": "el-Câmiu's-Sagîr",
+    "en": "The Smaller Compendium"
+  },
+  "author": {
+    "canonical": "Muhammad ibn al-Hasan al-Shaybani",
+    "ar": "محمد بن الحسن الشيباني",
+    "tr": "İmam Muhammed b. Hasan eş-Şeybânî"
+  },
+  "aliases": [],
+  "author_death_hijri": 189,
+  "author_death_ce": 805,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0189MuhammadShaybani.JamicSaghir.Shamela0006160-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0189MuhammadShaybani/0189MuhammadShaybani.JamicSaghir/0189MuhammadShaybani.JamicSaghir.Shamela0006160-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/works/0189-muhammad-al-shaybani-al-jami-al-saghir.mARkdown",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0189MuhammadShaybani/0189MuhammadShaybani.JamicSaghir/0189MuhammadShaybani.JamicSaghir.Shamela0006160-ara1.mARkdown",
+      "size_bytes": 319324,
+      "checksum_sha256": "797e4362c9504591922d142207cae6625a588d27c4864a185609ce24dce76f59",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0189MuhammadShaybani.JamicSaghir.JK000433-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0189MuhammadShaybani/0189MuhammadShaybani.JamicSaghir/0189MuhammadShaybani.JamicSaghir.JK000433-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0189MuhammadShaybani/0189MuhammadShaybani.JamicSaghir/0189MuhammadShaybani.JamicSaghir.JK000433-ara1",
+      "size_bytes": 1056040,
+      "checksum_sha256": "eecb3d7730bf897f99ce291418de24521feb63c80b2d9bc05d83889d76a3b5a9",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

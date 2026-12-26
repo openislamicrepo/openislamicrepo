@@ -1,0 +1,72 @@
+{
+  "id": "oir-000073",
+  "slug": "0593-marghinani-bidayat-al-mubtadi",
+  "title": {
+    "canonical": "Bidayat al-Mubtadi",
+    "ar": "بداية المبتدي",
+    "tr": "Bidâyetü'l-Mübtedî",
+    "en": "The Beginner's Primer"
+  },
+  "author": {
+    "canonical": "Burhan al-Din al-Marghinani",
+    "ar": "برهان الدين المرغيناني",
+    "tr": "Burhâneddin el-Mergînânî"
+  },
+  "aliases": [],
+  "author_death_hijri": 593,
+  "author_death_ce": 1197,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0593BurhanDinFarghaniMarghinani.Bidaya.JK000278-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0593BurhanDinFarghaniMarghinani/0593BurhanDinFarghaniMarghinani.Bidaya/0593BurhanDinFarghaniMarghinani.Bidaya.JK000278-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/works/0593-marghinani-bidayat-al-mubtadi.mARkdown",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0593BurhanDinFarghaniMarghinani/0593BurhanDinFarghaniMarghinani.Bidaya/0593BurhanDinFarghaniMarghinani.Bidaya.JK000278-ara1",
+      "size_bytes": 720499,
+      "checksum_sha256": "947b2225b95fcb051a2231bfec5220ce5a078cb1f1b2b20b1a716a0908a8eddb",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0593BurhanDinFarghaniMarghinani.Bidaya.Shamela0006170-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0593BurhanDinFarghaniMarghinani/0593BurhanDinFarghaniMarghinani.Bidaya/0593BurhanDinFarghaniMarghinani.Bidaya.Shamela0006170-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0593BurhanDinFarghaniMarghinani/0593BurhanDinFarghaniMarghinani.Bidaya/0593BurhanDinFarghaniMarghinani.Bidaya.Shamela0006170-ara1",
+      "size_bytes": 722328,
+      "checksum_sha256": "d8d71c096afc87d4d499d79286b16a1b9921ef0c294af9aa262418730b1912fd",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

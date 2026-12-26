@@ -1,0 +1,50 @@
+{
+  "id": "oir-000077",
+  "slug": "0618-farid-al-din-attar-mantiq-al-tayr",
+  "title": {
+    "canonical": "Mantiq al-Tayr",
+    "fa": "منطق الطیر",
+    "tr": "Mantıku't-Tayr",
+    "en": "The Conference of the Birds"
+  },
+  "author": {
+    "canonical": "Farid al-Din Attar",
+    "fa": "فریدالدین عطار نیشابوری",
+    "tr": "Ferîdüddin Attâr"
+  },
+  "aliases": [],
+  "author_death_hijri": 618,
+  "author_death_ce": 1221,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0618FaridDinCattar.MantiqTayr.PDL00037-per1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0618FaridDinCattar/0618FaridDinCattar.MantiqTayr/0618FaridDinCattar.MantiqTayr.PDL00037-per1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/works/0618-farid-al-din-attar-mantiq-al-tayr.mARkdown",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0618FaridDinCattar/0618FaridDinCattar.MantiqTayr/0618FaridDinCattar.MantiqTayr.PDL00037-per1",
+      "size_bytes": 570782,
+      "checksum_sha256": "4c71c0b7a73232049457dacc071490833b7418688fc0c217a6988be4a7a3c895",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

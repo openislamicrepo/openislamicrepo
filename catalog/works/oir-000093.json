@@ -1,0 +1,50 @@
+{
+  "id": "oir-000093",
+  "slug": "0691-sadi-shirazi-gulistan",
+  "title": {
+    "canonical": "Gulistan",
+    "fa": "گلستان",
+    "tr": "Gülistân",
+    "en": "The Rose Garden"
+  },
+  "author": {
+    "canonical": "Sadi Shirazi",
+    "fa": "سعدی شیرازی",
+    "tr": "Sa'dî-i Şîrâzî"
+  },
+  "aliases": [],
+  "author_death_hijri": 691,
+  "author_death_ce": 1292,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0691SacdiShirazi.Gulistan.PDL00052-per1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0691SacdiShirazi/0691SacdiShirazi.Gulistan/0691SacdiShirazi.Gulistan.PDL00052-per1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/works/0691-sadi-shirazi-gulistan.mARkdown",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0691SacdiShirazi/0691SacdiShirazi.Gulistan/0691SacdiShirazi.Gulistan.PDL00052-per1",
+      "size_bytes": 82778,
+      "checksum_sha256": "c5470ac845f2dbfad4f39f5c26c15190c929b465492d423ba2d0d18270946c11",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}
