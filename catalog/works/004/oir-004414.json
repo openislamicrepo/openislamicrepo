@@ -1,0 +1,49 @@
+{
+  "id": "oir-004414",
+  "slug": "0744-ibn-abd-hadi-risala-latifa-fi-ahadith-daifa",
+  "title": {
+    "canonical": "Risala Latifa Fi Ahadith Daifa",
+    "ar": "رسالة لطيفة في أحاديث متفرقة ضعيفة"
+  },
+  "author": {
+    "canonical": "Ibn Abd al-Hadi",
+    "ar": "ابن عبد الهادي"
+  },
+  "aliases": [],
+  "author_death_hijri": 744,
+  "author_death_ce": 1343,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0744IbnCabdHadi.RisalaLatifaFiAhadithDacifa.ShamAY0034119-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0744IbnCabdHadi/0744IbnCabdHadi.RisalaLatifaFiAhadithDacifa/0744IbnCabdHadi.RisalaLatifaFiAhadithDacifa.ShamAY0034119-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0744/0744IbnCabdHadi.RisalaLatifaFiAhadithDacifa.ShamAY0034119-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0744IbnCabdHadi/0744IbnCabdHadi.RisalaLatifaFiAhadithDacifa/0744IbnCabdHadi.RisalaLatifaFiAhadithDacifa.ShamAY0034119-ara1",
+      "size_bytes": 91488,
+      "checksum_sha256": "364fbde15692f05234d2ab26e2fd20dd25536a41e989e3afbb5e2ff0d90f9a4d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد عيد العباسي | الثانية 1404 ه - 1983 م | دار الهدى للنشر والتوزيع"
+    }
+  ]
+}

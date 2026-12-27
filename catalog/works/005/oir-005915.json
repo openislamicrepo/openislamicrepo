@@ -1,0 +1,49 @@
+{
+  "id": "oir-005915",
+  "slug": "1009-muhammad-amili-madarik-ahkam",
+  "title": {
+    "canonical": "Madarik Ahkam",
+    "ar": "مدارك الأحكام"
+  },
+  "author": {
+    "canonical": "Muhammad Amili",
+    "ar": "السيد محمد العاملي"
+  },
+  "aliases": [],
+  "author_death_hijri": 1009,
+  "author_death_ce": 1601,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1009MuhammadCamili.MadarikAhkam.Shia000196Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1009MuhammadCamili/1009MuhammadCamili.MadarikAhkam/1009MuhammadCamili.MadarikAhkam.Shia000196Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1009/1009MuhammadCamili.MadarikAhkam.Shia000196Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1009MuhammadCamili/1009MuhammadCamili.MadarikAhkam/1009MuhammadCamili.MadarikAhkam.Shia000196Vols-ara1",
+      "size_bytes": 9075847,
+      "checksum_sha256": "816ffb46598afec93bf2e108a41ef5f7c615af50821755f2dac8034f543c01dc",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مؤسسة آل البيت عليهم السلام لإحياء التراث - مشهد المقدسة | محرم 1410"
+    }
+  ]
+}

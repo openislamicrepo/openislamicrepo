@@ -1,0 +1,72 @@
+{
+  "id": "oir-001970",
+  "slug": "0414-abu-hayyan-tawhidi-basair",
+  "title": {
+    "canonical": "Basair",
+    "ar": "البصائر والذخائر"
+  },
+  "author": {
+    "canonical": "al-Tawhidi",
+    "ar": "التوحيدي"
+  },
+  "aliases": [],
+  "author_death_hijri": 414,
+  "author_death_ce": 1023,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0414AbuHayyanTawhidi.Basair.JK009288-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0414AbuHayyanTawhidi/0414AbuHayyanTawhidi.Basair/0414AbuHayyanTawhidi.Basair.JK009288-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0414/0414AbuHayyanTawhidi.Basair.JK009288-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0414AbuHayyanTawhidi/0414AbuHayyanTawhidi.Basair/0414AbuHayyanTawhidi.Basair.JK009288-ara1",
+      "size_bytes": 3091106,
+      "checksum_sha256": "607363dd90d6bc31eca4d94553ac143feac7209b68df19a50e06a3e8692ccea4",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د.وداد القاضي | بيروت/لبنان | 1419هـ-999م | دار صادر"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0414AbuHayyanTawhidi.Basair.Shamela0026423-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0414AbuHayyanTawhidi/0414AbuHayyanTawhidi.Basair/0414AbuHayyanTawhidi.Basair.Shamela0026423-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0414/0414AbuHayyanTawhidi.Basair.Shamela0026423-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0414AbuHayyanTawhidi/0414AbuHayyanTawhidi.Basair/0414AbuHayyanTawhidi.Basair.Shamela0026423-ara1",
+      "size_bytes": 3040069,
+      "checksum_sha256": "68d8e98b79388295b2c972bfe21cb4aef889d50fcc02105f54722afda85aa96a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د/ وداد القاضي | دار صادر - بيروت"
+    }
+  ]
+}

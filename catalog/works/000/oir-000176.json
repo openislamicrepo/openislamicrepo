@@ -1,0 +1,70 @@
+{
+  "id": "oir-000176",
+  "slug": "0095-adi-ibn-riqa-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "ar": "ديوان عدي بن الرقاع"
+  },
+  "author": {
+    "canonical": "Adi Ibn Riqa",
+    "ar": "عدي بن الرقاع"
+  },
+  "aliases": [],
+  "author_death_hijri": 95,
+  "author_death_ce": 714,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0095CadiIbnRiqac.Diwan.JK007553-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0095CadiIbnRiqac/0095CadiIbnRiqac.Diwan/0095CadiIbnRiqac.Diwan.JK007553-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0095/0095CadiIbnRiqac.Diwan.JK007553-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0095CadiIbnRiqac/0095CadiIbnRiqac.Diwan/0095CadiIbnRiqac.Diwan.JK007553-ara1",
+      "size_bytes": 37026,
+      "checksum_sha256": "2ae1044b9abb6d1d7cd06ac3325abac74967b5bae8b1e327d0b81e1a34c65138",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0095CadiIbnRiqac.Diwan.ShamAY0037957-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0095CadiIbnRiqac/0095CadiIbnRiqac.Diwan/0095CadiIbnRiqac.Diwan.ShamAY0037957-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0095/0095CadiIbnRiqac.Diwan.ShamAY0037957-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0095CadiIbnRiqac/0095CadiIbnRiqac.Diwan/0095CadiIbnRiqac.Diwan.ShamAY0037957-ara1",
+      "size_bytes": 35579,
+      "checksum_sha256": "eee9cc48a422bb852121c753d9b45c3abb17ee5c5a9d3b69694a2ec3a32fc177",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "oir-002580",
+  "slug": "0480-ibn-hilal-sabi-hafawat-nadira",
+  "title": {
+    "canonical": "Hafawat Nadira",
+    "ar": "الهفوات النادرة من المغفلين الملحوظين والسقطات البادرة من المغفلين المحظوظين"
+  },
+  "author": {
+    "canonical": "Ibn Hilal Sabi",
+    "ar": "محمد بن هلال بن المحسن بن إبراهيم الصابئ، أبو الحسن"
+  },
+  "aliases": [],
+  "author_death_hijri": 480,
+  "author_death_ce": 1087,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0480IbnHilalSabi.HafawatNadira.ShamAY0001528-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0480IbnHilalSabi/0480IbnHilalSabi.HafawatNadira/0480IbnHilalSabi.HafawatNadira.ShamAY0001528-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0480/0480IbnHilalSabi.HafawatNadira.ShamAY0001528-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0480IbnHilalSabi/0480IbnHilalSabi.HafawatNadira/0480IbnHilalSabi.HafawatNadira.ShamAY0001528-ara1",
+      "size_bytes": 544905,
+      "checksum_sha256": "6259ebd13fab99fd53bd4ed9986c3df3c9c9f3418cae3ed4635ceb7630218a1f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "صالح الأشتر | منشورات مجمع اللغة العربية بدمشق"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0480IbnHilalSabi.HafawatNadira.Shamela0005363-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0480IbnHilalSabi/0480IbnHilalSabi.HafawatNadira/0480IbnHilalSabi.HafawatNadira.Shamela0005363-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0480/0480IbnHilalSabi.HafawatNadira.Shamela0005363-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0480IbnHilalSabi/0480IbnHilalSabi.HafawatNadira/0480IbnHilalSabi.HafawatNadira.Shamela0005363-ara1",
+      "size_bytes": 545835,
+      "checksum_sha256": "68ac379713a0257fdafca7245640bf9ce14158120760b696988f9b08ae36378e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "صالح الأشتر | منشورات مجمع اللغة العربية بدمشق"
+    }
+  ]
+}

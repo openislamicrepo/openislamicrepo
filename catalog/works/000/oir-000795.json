@@ -1,0 +1,49 @@
+{
+  "id": "oir-000795",
+  "slug": "0282-ibn-abi-usama-tamimi-awali",
+  "title": {
+    "canonical": "Awali",
+    "ar": "عوالي الحارث بن أبي أسامة"
+  },
+  "author": {
+    "canonical": "Ibn Abi Usama Tamimi",
+    "ar": "أبو محمد الحارث بن محمد بن داهر التميمي البغدادي الخصيب المعروف بابن أبي أسامة"
+  },
+  "aliases": [],
+  "author_death_hijri": 282,
+  "author_death_ce": 895,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0282IbnAbiUsamaTamimi.Cawali.Shamela0009808-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0282IbnAbiUsamaTamimi/0282IbnAbiUsamaTamimi.Cawali/0282IbnAbiUsamaTamimi.Cawali.Shamela0009808-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0282/0282IbnAbiUsamaTamimi.Cawali.Shamela0009808-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0282IbnAbiUsamaTamimi/0282IbnAbiUsamaTamimi.Cawali/0282IbnAbiUsamaTamimi.Cawali.Shamela0009808-ara1",
+      "size_bytes": 34516,
+      "checksum_sha256": "78f0923a6609b42138752b2cd881cf04a128591aa72b639a0535450633dcf119",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أبو عبد الله عبد العزيز بن عبد الله الهليل"
+    }
+  ]
+}

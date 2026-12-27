@@ -1,0 +1,48 @@
+{
+  "id": "oir-002221",
+  "slug": "0440-ibn-muhammad-sawwaq-hadith",
+  "title": {
+    "canonical": "Hadith",
+    "ar": "من حديث أبي منصور محمد بن محمد بن عثمان السواق"
+  },
+  "author": {
+    "canonical": "Ibn Muhammad Sawwaq",
+    "ar": "محمد بن محمد بن عثمان بن عمران بن سهل بن نصر بن أحمد بن حامد أبو منصور البندار المعروف بابن السواق"
+  },
+  "aliases": [],
+  "author_death_hijri": 440,
+  "author_death_ce": 1048,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0440IbnMuhammadSawwaq.Hadith.Shamela0021690-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0440IbnMuhammadSawwaq/0440IbnMuhammadSawwaq.Hadith/0440IbnMuhammadSawwaq.Hadith.Shamela0021690-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0440/0440IbnMuhammadSawwaq.Hadith.Shamela0021690-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0440IbnMuhammadSawwaq/0440IbnMuhammadSawwaq.Hadith/0440IbnMuhammadSawwaq.Hadith.Shamela0021690-ara1",
+      "size_bytes": 11608,
+      "checksum_sha256": "3e706ba1d97347d28bdc5bcb22a5136a6c226510b0d0f3699fbe962ccbff1e64",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "id": "oir-004262",
+  "slug": "0728-ibn-taymiyya-qawaid-nuraniyya",
+  "title": {
+    "canonical": "Qawaid Nuraniyya",
+    "ar": "القواعد النورانية الفقهية"
+  },
+  "author": {
+    "canonical": "Taqi al-Din ibn Taymiyya",
+    "ar": "تقي الدين ابن تيمية",
+    "tr": "Takıyyüddin İbn Teymiyye"
+  },
+  "aliases": [
+    "القواعد النورانية"
+  ],
+  "author_death_hijri": 728,
+  "author_death_ce": 1328,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0728IbnTaymiyya.QawacidNuraniyya.Shamela0021729-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0728IbnTaymiyya/0728IbnTaymiyya.QawacidNuraniyya/0728IbnTaymiyya.QawacidNuraniyya.Shamela0021729-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0728/0728IbnTaymiyya.QawacidNuraniyya.Shamela0021729-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0728IbnTaymiyya/0728IbnTaymiyya.QawacidNuraniyya/0728IbnTaymiyya.QawacidNuraniyya.Shamela0021729-ara1.completed",
+      "size_bytes": 734654,
+      "checksum_sha256": "5018f4e36ad0f8ed06ed52e71be7894cc0e290f5c9055c7d2288e9cdcdda247b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/4770523255 | دار ابن الجوزي,"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0728IbnTaymiyya.QawacidNuraniyya.JK000976-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0728IbnTaymiyya/0728IbnTaymiyya.QawacidNuraniyya/0728IbnTaymiyya.QawacidNuraniyya.JK000976-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0728/0728IbnTaymiyya.QawacidNuraniyya.JK000976-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0728IbnTaymiyya/0728IbnTaymiyya.QawacidNuraniyya/0728IbnTaymiyya.QawacidNuraniyya.JK000976-ara1",
+      "size_bytes": 700602,
+      "checksum_sha256": "d5f3d70c940a89fd75947f628a88cad1ab797454dac1d85a4a4147733d7dc59e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد حامد الفقي | بيروت | 1399 | دار المعرفة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0728IbnTaymiyya.QawacidNuraniyya.ShamAY0034365-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0728IbnTaymiyya/0728IbnTaymiyya.QawacidNuraniyya/0728IbnTaymiyya.QawacidNuraniyya.ShamAY0034365-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0728/0728IbnTaymiyya.QawacidNuraniyya.ShamAY0034365-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0728IbnTaymiyya/0728IbnTaymiyya.QawacidNuraniyya/0728IbnTaymiyya.QawacidNuraniyya.ShamAY0034365-ara1",
+      "size_bytes": 699334,
+      "checksum_sha256": "23e26df4a979137a3e9b9a30d4ba5e06cfde76d66ea7bfe6eaaf673ac437824e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد حامد الفقي | الأولى، 1370ه/1951م | مكتبة السنة المحمدية، مصر، القاهرة"
+    }
+  ]
+}

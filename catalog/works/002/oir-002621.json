@@ -1,0 +1,73 @@
+{
+  "id": "oir-002621",
+  "slug": "0488-zahir-din-dhayl-tajarib-umam",
+  "title": {
+    "canonical": "Dhayl Tajarib Umam",
+    "ar": "ذيل تجارب الأمم"
+  },
+  "author": {
+    "canonical": "Zahir al-Din al-Rudhrawari",
+    "ar": "ظهير الدين الروذرواري"
+  },
+  "aliases": [],
+  "author_death_hijri": 488,
+  "author_death_ce": 1095,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0488ZahirDin.DhaylTajaribUmam.Shamela0012396BK2-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0488ZahirDin/0488ZahirDin.DhaylTajaribUmam/0488ZahirDin.DhaylTajaribUmam.Shamela0012396BK2-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0488/0488ZahirDin.DhaylTajaribUmam.Shamela0012396BK2-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0488ZahirDin/0488ZahirDin.DhaylTajaribUmam/0488ZahirDin.DhaylTajaribUmam.Shamela0012396BK2-ara1.completed",
+      "size_bytes": 745324,
+      "checksum_sha256": "9c07e0685fd2215cb39b27d966fc3947299c7555a3bfa4f86b52b7d79406b291",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/236005659 | أبو القاسم إمامي | سروش، طهران"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0488ZahirDin.DhaylTajaribUmam.Kraken22021606121602-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0488ZahirDin/0488ZahirDin.DhaylTajaribUmam/0488ZahirDin.DhaylTajaribUmam.Kraken22021606121602-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0488/0488ZahirDin.DhaylTajaribUmam.Kraken22021606121602-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0488ZahirDin/0488ZahirDin.DhaylTajaribUmam/0488ZahirDin.DhaylTajaribUmam.Kraken22021606121602-ara1",
+      "size_bytes": 1126686,
+      "checksum_sha256": "656e73e42dfd19af37f9f283a06d616fd12096a76d8891754a2ebb79d2aa1b2f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/949506041",
+      "uncorrected_ocr": true
+    }
+  ]
+}

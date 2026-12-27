@@ -1,0 +1,98 @@
+{
+  "id": "oir-001228",
+  "slug": "0331-ibn-mukhallad-attar-ma-rawa-akabir",
+  "title": {
+    "canonical": "Ma Rawa Akabir",
+    "ar": "ما رواه الأكابر"
+  },
+  "author": {
+    "canonical": "Ibn Mukhallad Attar",
+    "ar": "أبو عبد الله محمد بن مخلد بن حفص العطار الدوري البغدادي"
+  },
+  "aliases": [
+    "ما رواه الأكابر عن مالك بن أنس",
+    "ما رواه الأكابر عن مالك"
+  ],
+  "author_death_hijri": 331,
+  "author_death_ce": 943,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0331IbnMukhalladCattar.MaRawaAkabir.JK000567-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0331IbnMukhalladCattar/0331IbnMukhalladCattar.MaRawaAkabir/0331IbnMukhalladCattar.MaRawaAkabir.JK000567-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0331/0331IbnMukhalladCattar.MaRawaAkabir.JK000567-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0331IbnMukhalladCattar/0331IbnMukhalladCattar.MaRawaAkabir/0331IbnMukhalladCattar.MaRawaAkabir.JK000567-ara1",
+      "size_bytes": 27643,
+      "checksum_sha256": "e91c3e2aeede316fd73f2fd834b896bfbc8498209c1a20b48a1fb6506daf0c3b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عواد الخلف | بيروت | 1416 | مؤسسة الريان"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0331IbnMukhalladCattar.MaRawaAkabir.Shamela0001249-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0331IbnMukhalladCattar/0331IbnMukhalladCattar.MaRawaAkabir/0331IbnMukhalladCattar.MaRawaAkabir.Shamela0001249-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0331/0331IbnMukhalladCattar.MaRawaAkabir.Shamela0001249-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0331IbnMukhalladCattar/0331IbnMukhalladCattar.MaRawaAkabir/0331IbnMukhalladCattar.MaRawaAkabir.Shamela0001249-ara1",
+      "size_bytes": 34171,
+      "checksum_sha256": "c0c7950ee694b07501551dc8b1a4a2734040aabe093daa266fdbd71ed3573e46",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عواد الخلف | مؤسسة الريان - بيروت"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0331IbnMukhalladCattar.MaRawaAkabir.Shia002010-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0331IbnMukhalladCattar/0331IbnMukhalladCattar.MaRawaAkabir/0331IbnMukhalladCattar.MaRawaAkabir.Shia002010-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0331/0331IbnMukhalladCattar.MaRawaAkabir.Shia002010-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0331IbnMukhalladCattar/0331IbnMukhalladCattar.MaRawaAkabir/0331IbnMukhalladCattar.MaRawaAkabir.Shia002010-ara1",
+      "size_bytes": 27280,
+      "checksum_sha256": "ab214249209627ace6319db931ceeff58a2bdfd255adf0c0e8bf2b8fe421c409",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عواد الخلف | 1416"
+    }
+  ]
+}

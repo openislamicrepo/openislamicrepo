@@ -1,0 +1,72 @@
+{
+  "id": "oir-001195",
+  "slug": "0328-abu-bakr-ibn-anbari-zahir-fi-maani",
+  "title": {
+    "canonical": "Zahir Fi Maani",
+    "ar": "الزاهر في معاني كلمات الناس"
+  },
+  "author": {
+    "canonical": "Abu Bakr Ibn Anbari",
+    "ar": "ابن الأنباري"
+  },
+  "aliases": [],
+  "author_death_hijri": 328,
+  "author_death_ce": 940,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0328AbuBakrIbnAnbari.ZahirFiMacani.Shamela0005644-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0328AbuBakrIbnAnbari/0328AbuBakrIbnAnbari.ZahirFiMacani/0328AbuBakrIbnAnbari.ZahirFiMacani.Shamela0005644-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0328/0328AbuBakrIbnAnbari.ZahirFiMacani.Shamela0005644-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0328AbuBakrIbnAnbari/0328AbuBakrIbnAnbari.ZahirFiMacani/0328AbuBakrIbnAnbari.ZahirFiMacani.Shamela0005644-ara1",
+      "size_bytes": 1414241,
+      "checksum_sha256": "6ca6dcd388a8d6e3c26386f447690ce17964bdfadb93d7996b3cb5f4c7b97400",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. حاتم صالح الضامن | مؤسسة الرسالة - بيروت"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0328AbuBakrIbnAnbari.ZahirFiMacani.JK006922-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0328AbuBakrIbnAnbari/0328AbuBakrIbnAnbari.ZahirFiMacani/0328AbuBakrIbnAnbari.ZahirFiMacani.JK006922-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0328/0328AbuBakrIbnAnbari.ZahirFiMacani.JK006922-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0328AbuBakrIbnAnbari/0328AbuBakrIbnAnbari.ZahirFiMacani/0328AbuBakrIbnAnbari.ZahirFiMacani.JK006922-ara1",
+      "size_bytes": 2027130,
+      "checksum_sha256": "dc3a11f67847d88d55466bd25ed9f469c531a3ceb19b339eeeac66837895f8b0",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. حاتم صالح الضامن | بيروت | 1412 هـ -1992 | مؤسسة الرسالة"
+    }
+  ]
+}

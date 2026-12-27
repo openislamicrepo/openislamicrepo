@@ -1,0 +1,49 @@
+{
+  "id": "oir-006370",
+  "slug": "1182-ibn-ismail-sanani-tanwir",
+  "title": {
+    "canonical": "Tanwir",
+    "ar": "التنوير شرح الجامع الصغير"
+  },
+  "author": {
+    "canonical": "Ibn Ismail Sanani",
+    "ar": "محمد بن إسماعيل بن صلاح بن محمد الحسني، الكحلاني ثم الصنعاني، أبو إبراهيم، عز الدين"
+  },
+  "aliases": [],
+  "author_death_hijri": 1182,
+  "author_death_ce": 1768,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith-commentary",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1182IbnIsmacilSancani.Tanwir.Sham19Y0122096-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1182IbnIsmacilSancani/1182IbnIsmacilSancani.Tanwir/1182IbnIsmacilSancani.Tanwir.Sham19Y0122096-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1182/1182IbnIsmacilSancani.Tanwir.Sham19Y0122096-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1182IbnIsmacilSancani/1182IbnIsmacilSancani.Tanwir/1182IbnIsmacilSancani.Tanwir.Sham19Y0122096-ara1",
+      "size_bytes": 12186778,
+      "checksum_sha256": "fbe5af83e7ef4860d71e0251713d6b7cde4e9a61e1e9360fc63068bd5c3dc10c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. محمد إسحاق محمد إبراهيم | الأولى، 1432 ه - 2011 م | مكتبة دار السلام، الرياض"
+    }
+  ]
+}

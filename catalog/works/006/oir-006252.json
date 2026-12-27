@@ -1,0 +1,74 @@
+{
+  "id": "oir-006252",
+  "slug": "1120-ibn-muhammad-burhan-din-dimashqi-bayan-wa-tarif",
+  "title": {
+    "canonical": "Bayan Wa Tarif",
+    "ar": "البيان والتعريف"
+  },
+  "author": {
+    "canonical": "Ibn Muhammad Burhan Din Dimashqi",
+    "ar": "ابن حمزة الحسيني"
+  },
+  "aliases": [
+    "البيان والتعريف في أسباب ورود الحديث الشريف"
+  ],
+  "author_death_hijri": 1120,
+  "author_death_ce": 1708,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1120IbnMuhammadBurhanDinDimashqi.BayanWaTacrif.JK000216-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1120IbnMuhammadBurhanDinDimashqi/1120IbnMuhammadBurhanDinDimashqi.BayanWaTacrif/1120IbnMuhammadBurhanDinDimashqi.BayanWaTacrif.JK000216-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1120/1120IbnMuhammadBurhanDinDimashqi.BayanWaTacrif.JK000216-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1120IbnMuhammadBurhanDinDimashqi/1120IbnMuhammadBurhanDinDimashqi.BayanWaTacrif/1120IbnMuhammadBurhanDinDimashqi.BayanWaTacrif.JK000216-ara1",
+      "size_bytes": 1437289,
+      "checksum_sha256": "615b9ef92b314000257769a263f41e10d2b1ac19f3d7a18276cc681d9feef7b0",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "سيف الدين الكاتب | بيروت | 1401 | دار الكتاب العربي"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1120IbnMuhammadBurhanDinDimashqi.BayanWaTacrif.Shamela0006000-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1120IbnMuhammadBurhanDinDimashqi/1120IbnMuhammadBurhanDinDimashqi.BayanWaTacrif/1120IbnMuhammadBurhanDinDimashqi.BayanWaTacrif.Shamela0006000-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1120/1120IbnMuhammadBurhanDinDimashqi.BayanWaTacrif.Shamela0006000-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1120IbnMuhammadBurhanDinDimashqi/1120IbnMuhammadBurhanDinDimashqi.BayanWaTacrif/1120IbnMuhammadBurhanDinDimashqi.BayanWaTacrif.Shamela0006000-ara1",
+      "size_bytes": 1431073,
+      "checksum_sha256": "f3eb64698284843da30dcf2447c43aa7855c6c422a2adc413cc57bbc8655f982",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "سيف الدين الكاتب | دار الكتاب العربي - بيروت"
+    }
+  ]
+}

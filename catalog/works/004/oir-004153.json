@@ -1,0 +1,71 @@
+{
+  "id": "oir-004153",
+  "slug": "0725-ibn-idhari-marrakushi-bayan-mughrib",
+  "title": {
+    "canonical": "Bayan Mughrib",
+    "ar": "البيان المغرب في أخبار الأندلس و المغرب"
+  },
+  "author": {
+    "canonical": "Ibn Idhari Marrakushi",
+    "ar": "ابن عذاري المراكشي"
+  },
+  "aliases": [],
+  "author_death_hijri": 725,
+  "author_death_ce": 1325,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0725IbnCidhariMarrakushi.BayanMughrib.Shamela0011782-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0725IbnCidhariMarrakushi/0725IbnCidhariMarrakushi.BayanMughrib/0725IbnCidhariMarrakushi.BayanMughrib.Shamela0011782-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0725/0725IbnCidhariMarrakushi.BayanMughrib.Shamela0011782-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0725IbnCidhariMarrakushi/0725IbnCidhariMarrakushi.BayanMughrib/0725IbnCidhariMarrakushi.BayanMughrib.Shamela0011782-ara1.completed",
+      "size_bytes": 1534636,
+      "checksum_sha256": "89f57aceb426ef6235e920137262305329d311bce62def87632b20c881b799a6",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://worldcat.org/en/title/25842780 | ج. س. كولان، إ. ليفي بروفنسال | دار الثقافة، بيروت - لبنان"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0725IbnCidhariMarrakushi.BayanMughrib.JK010773-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0725IbnCidhariMarrakushi/0725IbnCidhariMarrakushi.BayanMughrib/0725IbnCidhariMarrakushi.BayanMughrib.JK010773-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0725/0725IbnCidhariMarrakushi.BayanMughrib.JK010773-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0725IbnCidhariMarrakushi/0725IbnCidhariMarrakushi.BayanMughrib/0725IbnCidhariMarrakushi.BayanMughrib.JK010773-ara1",
+      "size_bytes": 1529165,
+      "checksum_sha256": "e45a346baabccabd7b372455364a526e52c199d19f33df6c54c5836cac134d9f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

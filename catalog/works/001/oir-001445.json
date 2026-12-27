@@ -1,0 +1,70 @@
+{
+  "id": "oir-001445",
+  "slug": "0361-ibn-ibrahim-tustari-mudhakkar-wa-muannath",
+  "title": {
+    "canonical": "Mudhakkar Wa Muannath",
+    "ar": "المذكر والمؤنث"
+  },
+  "author": {
+    "canonical": "Ibn Ibrahim Tustari",
+    "ar": "ابن التستري الكاتب"
+  },
+  "aliases": [],
+  "author_death_hijri": 361,
+  "author_death_ce": 972,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "grammar",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0361IbnIbrahimTustari.MudhakkarWaMuannath.JK010099-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0361IbnIbrahimTustari/0361IbnIbrahimTustari.MudhakkarWaMuannath/0361IbnIbrahimTustari.MudhakkarWaMuannath.JK010099-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0361/0361IbnIbrahimTustari.MudhakkarWaMuannath.JK010099-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0361IbnIbrahimTustari/0361IbnIbrahimTustari.MudhakkarWaMuannath/0361IbnIbrahimTustari.MudhakkarWaMuannath.JK010099-ara1",
+      "size_bytes": 47180,
+      "checksum_sha256": "8138bb828dc7488be9204a0852ba9ff1fa35ecd6391cdc0e94c6efe96f017500",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0361IbnIbrahimTustari.MudhakkarWaMuannath.Shamela0000099-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0361IbnIbrahimTustari/0361IbnIbrahimTustari.MudhakkarWaMuannath/0361IbnIbrahimTustari.MudhakkarWaMuannath.Shamela0000099-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0361/0361IbnIbrahimTustari.MudhakkarWaMuannath.Shamela0000099-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0361IbnIbrahimTustari/0361IbnIbrahimTustari.MudhakkarWaMuannath/0361IbnIbrahimTustari.MudhakkarWaMuannath.Shamela0000099-ara1",
+      "size_bytes": 47408,
+      "checksum_sha256": "471d3308d165cbc8aeeee8d33c8b7890406f3941a3d4ce89eb530693e405bf8f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

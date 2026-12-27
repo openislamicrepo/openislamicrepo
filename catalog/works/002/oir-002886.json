@@ -1,0 +1,72 @@
+{
+  "id": "oir-002886",
+  "slug": "0538-jar-allah-zamakhshari-kalim-nawabigh",
+  "title": {
+    "canonical": "Kalim Nawabigh",
+    "ar": "الكلم النوابغ"
+  },
+  "author": {
+    "canonical": "Mahmud ibn Umar al-Zamakhshari",
+    "ar": "محمود بن عمر الزمخشري",
+    "tr": "Zemahşerî"
+  },
+  "aliases": [],
+  "author_death_hijri": 538,
+  "author_death_ce": 1144,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0538JarAllahZamakhshari.KalimNawabigh.JK010647-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0538JarAllahZamakhshari/0538JarAllahZamakhshari.KalimNawabigh/0538JarAllahZamakhshari.KalimNawabigh.JK010647-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0538/0538JarAllahZamakhshari.KalimNawabigh.JK010647-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0538JarAllahZamakhshari/0538JarAllahZamakhshari.KalimNawabigh/0538JarAllahZamakhshari.KalimNawabigh.JK010647-ara1",
+      "size_bytes": 26864,
+      "checksum_sha256": "dbaebcc21bced2137e591d08d8b698f43504ef18c2cd4fa19cfa451c97c5ff79",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0538JarAllahZamakhshari.KalimNawabigh.Shamela0021500-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0538JarAllahZamakhshari/0538JarAllahZamakhshari.KalimNawabigh/0538JarAllahZamakhshari.KalimNawabigh.Shamela0021500-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0538/0538JarAllahZamakhshari.KalimNawabigh.Shamela0021500-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0538JarAllahZamakhshari/0538JarAllahZamakhshari.KalimNawabigh/0538JarAllahZamakhshari.KalimNawabigh.Shamela0021500-ara1",
+      "size_bytes": 28000,
+      "checksum_sha256": "da104839b4767e8f6eed474f96a2a43d60a948c5385ae98f922f2ec51a880b4b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مطبعة وادي النيل، القاهرة"
+    }
+  ]
+}

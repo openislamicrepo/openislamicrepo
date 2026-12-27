@@ -1,0 +1,72 @@
+{
+  "id": "oir-001837",
+  "slug": "0400-ishaq-munajjim-akam-marjan",
+  "title": {
+    "canonical": "Akam Marjan",
+    "ar": "آكام المرجان في ذكر المدائن المشهورة في كل مكان"
+  },
+  "author": {
+    "canonical": "Ishaq Munajjim",
+    "ar": "إسحاق بن حسين المنجم"
+  },
+  "aliases": [],
+  "author_death_hijri": 400,
+  "author_death_ce": 1010,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "geography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0400IshaqMunajjim.AkamMarjan.Shamela0011568-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0400IshaqMunajjim/0400IshaqMunajjim.AkamMarjan/0400IshaqMunajjim.AkamMarjan.Shamela0011568-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0400/0400IshaqMunajjim.AkamMarjan.Shamela0011568-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0400IshaqMunajjim/0400IshaqMunajjim.AkamMarjan/0400IshaqMunajjim.AkamMarjan.Shamela0011568-ara1",
+      "size_bytes": 72215,
+      "checksum_sha256": "c1c46cdd6e667210f8ffc250a1fb0b83d0f6478e0a0e1c97971dd470f9642539",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عالم الكتب، بيروت"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0400IshaqMunajjim.AkamMarjan.Masaha004478-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0400IshaqMunajjim/0400IshaqMunajjim.AkamMarjan/0400IshaqMunajjim.AkamMarjan.Masaha004478-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0400/0400IshaqMunajjim.AkamMarjan.Masaha004478-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0400IshaqMunajjim/0400IshaqMunajjim.AkamMarjan/0400IshaqMunajjim.AkamMarjan.Masaha004478-ara1",
+      "size_bytes": 139649,
+      "checksum_sha256": "6de6a58b4965357747d4cdcc7ba7e2d8ef6d2adb422038b2cae68d294375b616",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "فهمي سعد | عالم الكتب"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "oir-000156",
+  "slug": "0040-ali-ibn-abi-talib-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "ar": "ديوان علي بن أبي طالب"
+  },
+  "author": {
+    "canonical": "Ali Ibn Abi Talib",
+    "ar": "علي بن أبي طالب"
+  },
+  "aliases": [],
+  "author_death_hijri": 40,
+  "author_death_ce": 660,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0040CaliIbnAbiTalib.Diwan.JK007540-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0040CaliIbnAbiTalib/0040CaliIbnAbiTalib.Diwan/0040CaliIbnAbiTalib.Diwan.JK007540-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0040/0040CaliIbnAbiTalib.Diwan.JK007540-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0040CaliIbnAbiTalib/0040CaliIbnAbiTalib.Diwan/0040CaliIbnAbiTalib.Diwan.JK007540-ara1",
+      "size_bytes": 86287,
+      "checksum_sha256": "85f5eaae67406bd07021cf6609cd18c45af411e26f73d0fa2f8088cf3dd22b68",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0040CaliIbnAbiTalib.Diwan.ShamAY0037911-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0040CaliIbnAbiTalib/0040CaliIbnAbiTalib.Diwan/0040CaliIbnAbiTalib.Diwan.ShamAY0037911-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0040/0040CaliIbnAbiTalib.Diwan.ShamAY0037911-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0040CaliIbnAbiTalib/0040CaliIbnAbiTalib.Diwan/0040CaliIbnAbiTalib.Diwan.ShamAY0037911-ara1",
+      "size_bytes": 85094,
+      "checksum_sha256": "7b4f99ed87b3544ad08446fd94460daeffec9e3d672a0b5055956ce05053ffbc",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

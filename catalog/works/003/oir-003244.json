@@ -1,0 +1,49 @@
+{
+  "id": "oir-003244",
+  "slug": "0597-ibn-jawzi-bahr-dumu",
+  "title": {
+    "canonical": "Bahr Dumu",
+    "ar": "بحر الدموع"
+  },
+  "author": {
+    "canonical": "Ibn al-Jawzi",
+    "ar": "ابن الجوزي"
+  },
+  "aliases": [],
+  "author_death_hijri": 597,
+  "author_death_ce": 1201,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tasawwuf",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0597IbnJawzi.BahrDumuc.Shamela0002506-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0597IbnJawzi/0597IbnJawzi.BahrDumuc/0597IbnJawzi.BahrDumuc.Shamela0002506-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0597/0597IbnJawzi.BahrDumuc.Shamela0002506-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0597IbnJawzi/0597IbnJawzi.BahrDumuc/0597IbnJawzi.BahrDumuc.Shamela0002506-ara1",
+      "size_bytes": 298776,
+      "checksum_sha256": "6896e9ede6d98c4b726401f82da0ed47b6d6768679342469ab431d929eec0b64",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "جمال محمود مصطفى | دار الفجر للتراث"
+    }
+  ]
+}

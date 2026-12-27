@@ -1,0 +1,48 @@
+{
+  "id": "oir-002601",
+  "slug": "0485-nizam-mulk-wazir-siyar-muluk",
+  "title": {
+    "canonical": "Siyar Muluk",
+    "fa": "سير الملوك"
+  },
+  "author": {
+    "canonical": "al-Wazir Nizam al-Mulk",
+    "ar": "الوزير نظام الملك"
+  },
+  "aliases": [],
+  "author_death_hijri": 485,
+  "author_death_ce": 1092,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0485NizamMulkWazir.SiyarMuluk.EShia0012496-per1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0485NizamMulkWazir/0485NizamMulkWazir.SiyarMuluk/0485NizamMulkWazir.SiyarMuluk.EShia0012496-per1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0485/0485NizamMulkWazir.SiyarMuluk.EShia0012496-per1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0485NizamMulkWazir/0485NizamMulkWazir.SiyarMuluk/0485NizamMulkWazir.SiyarMuluk.EShia0012496-per1",
+      "size_bytes": 697001,
+      "checksum_sha256": "f6d068d9b163b780f599924c2a91531a40508ad8aa39c2d1f05d5dbf2b2bc321",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

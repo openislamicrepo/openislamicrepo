@@ -1,0 +1,48 @@
+{
+  "id": "oir-007035",
+  "slug": "1339-muhammad-taymur-ma-tarahu-uyun",
+  "title": {
+    "canonical": "Ma Tarahu Uyun",
+    "ar": "ما تراه العيون: قطع قصصية مصرية"
+  },
+  "author": {
+    "canonical": "Muhammad Taymur",
+    "ar": "محمد تيمور"
+  },
+  "aliases": [],
+  "author_death_hijri": 1339,
+  "author_death_ce": 1921,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1339MuhammadTaymur.MaTarahuCuyun.Hindawi014959242-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1339MuhammadTaymur/1339MuhammadTaymur.MaTarahuCuyun/1339MuhammadTaymur.MaTarahuCuyun.Hindawi014959242-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1339/1339MuhammadTaymur.MaTarahuCuyun.Hindawi014959242-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1339MuhammadTaymur/1339MuhammadTaymur.MaTarahuCuyun/1339MuhammadTaymur.MaTarahuCuyun.Hindawi014959242-ara1",
+      "size_bytes": 217264,
+      "checksum_sha256": "3d94412e99a57c47de0f05ea27e67cbe7aadd6fe5a4c04dbb3477e0c8ee59c7c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

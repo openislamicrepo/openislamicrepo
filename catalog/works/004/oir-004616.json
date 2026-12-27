@@ -1,0 +1,49 @@
+{
+  "id": "oir-004616",
+  "slug": "0761-ibn-kaykaldi-alai-majmu-rasail",
+  "title": {
+    "canonical": "Majmu Rasail",
+    "ar": "مجموع رسائل الحافظ العلائي"
+  },
+  "author": {
+    "canonical": "Ibn Kaykaldi Alai",
+    "ar": "صلاح الدين أبو سعيد خليل بن كيكلدي بن عبد الله الدمشقي العلائي"
+  },
+  "aliases": [],
+  "author_death_hijri": 761,
+  "author_death_ce": 1360,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0761IbnKaykaldiCalai.MajmucRasail.Sham19Y0016928-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0761IbnKaykaldiCalai/0761IbnKaykaldiCalai.MajmucRasail/0761IbnKaykaldiCalai.MajmucRasail.Sham19Y0016928-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0761/0761IbnKaykaldiCalai.MajmucRasail.Sham19Y0016928-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0761IbnKaykaldiCalai/0761IbnKaykaldiCalai.MajmucRasail/0761IbnKaykaldiCalai.MajmucRasail.Sham19Y0016928-ara1",
+      "size_bytes": 680020,
+      "checksum_sha256": "93348977ec6c322c74354a01a59e86457e2f90e6151f2e909d4eaf7237a4f678",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "وائل محمد بكر زهران | الأولى، 1429 ه - 2008 م | الفاروق الحديثة للطباعة والنشر، القاهرة - جمهورية مصر العربية"
+    }
+  ]
+}

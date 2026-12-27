@@ -1,0 +1,97 @@
+{
+  "id": "oir-000633",
+  "slug": "0262-ibn-asim-isbahani-juz",
+  "title": {
+    "canonical": "Juz",
+    "ar": "جزء الأصبهاني"
+  },
+  "author": {
+    "canonical": "Ibn Asim Isbahani",
+    "ar": "محمد بن عاصم"
+  },
+  "aliases": [
+    "جزء محمد بن عاصم الثقفي الأصبهاني",
+    "جزء ابن عاصم"
+  ],
+  "author_death_hijri": 262,
+  "author_death_ce": 876,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0262IbnCasimIsbahani.Juz.JK000593-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0262IbnCasimIsbahani/0262IbnCasimIsbahani.Juz/0262IbnCasimIsbahani.Juz.JK000593-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0262/0262IbnCasimIsbahani.Juz.JK000593-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0262IbnCasimIsbahani/0262IbnCasimIsbahani.Juz/0262IbnCasimIsbahani.Juz.JK000593-ara1",
+      "size_bytes": 36779,
+      "checksum_sha256": "414bcec076b3918732fea1ca3f4a3f5aa54ef413bdde8ba39de83481dff5585c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0262IbnCasimIsbahani.Juz.Shamela0009314-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0262IbnCasimIsbahani/0262IbnCasimIsbahani.Juz/0262IbnCasimIsbahani.Juz.Shamela0009314-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0262/0262IbnCasimIsbahani.Juz.Shamela0009314-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0262IbnCasimIsbahani/0262IbnCasimIsbahani.Juz/0262IbnCasimIsbahani.Juz.Shamela0009314-ara1",
+      "size_bytes": 38419,
+      "checksum_sha256": "0dcaea0b9260714589fa42d43c318ccc103c4f04d555292d35840369ad38a4c2",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مفيد خالد عيد | دار العاصمة، الرياض - السعودية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0262IbnCasimIsbahani.Juz.Shia001926-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0262IbnCasimIsbahani/0262IbnCasimIsbahani.Juz/0262IbnCasimIsbahani.Juz.Shia001926-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0262/0262IbnCasimIsbahani.Juz.Shia001926-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0262IbnCasimIsbahani/0262IbnCasimIsbahani.Juz/0262IbnCasimIsbahani.Juz.Shia001926-ara1",
+      "size_bytes": 110987,
+      "checksum_sha256": "2afd27463095dab26d8716687323c9dec3ce958ea516c5fc6f374d72efc23d23",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مفيد خالد عيد | 1409"
+    }
+  ]
+}

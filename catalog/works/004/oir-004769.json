@@ -1,0 +1,74 @@
+{
+  "id": "oir-004769",
+  "slug": "0779-ibn-habib-halabi-muqtafa-min-sirat-mustafa",
+  "title": {
+    "canonical": "Muqtafa Min Sirat Mustafa",
+    "ar": "المقتفى من سيرة المصطفى"
+  },
+  "author": {
+    "canonical": "Ibn Habib Halabi",
+    "ar": "الحسن بن عمر بن الحسن بن حبيب، أبو محمد، بدر الدين الحلبي"
+  },
+  "aliases": [
+    "المقتفى من سيرة المصطفى صلى الله عليه وسلم"
+  ],
+  "author_death_hijri": 779,
+  "author_death_ce": 1377,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "sira",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0779IbnHabibHalabi.MuqtafaMinSiratMustafa.JK001164-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0779IbnHabibHalabi/0779IbnHabibHalabi.MuqtafaMinSiratMustafa/0779IbnHabibHalabi.MuqtafaMinSiratMustafa.JK001164-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0779/0779IbnHabibHalabi.MuqtafaMinSiratMustafa.JK001164-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0779IbnHabibHalabi/0779IbnHabibHalabi.MuqtafaMinSiratMustafa/0779IbnHabibHalabi.MuqtafaMinSiratMustafa.JK001164-ara1",
+      "size_bytes": 254565,
+      "checksum_sha256": "af618557f1332203e9504ce08e2f30e3cf87560ff38188621d1add5ab5a94b6b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د مصطفى محمد حسين الذهبي | القاهرة - مصر | 1416هـ - 1996م | دار الحديث"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0779IbnHabibHalabi.MuqtafaMinSiratMustafa.Shamela0006582-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0779IbnHabibHalabi/0779IbnHabibHalabi.MuqtafaMinSiratMustafa/0779IbnHabibHalabi.MuqtafaMinSiratMustafa.Shamela0006582-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0779/0779IbnHabibHalabi.MuqtafaMinSiratMustafa.Shamela0006582-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0779IbnHabibHalabi/0779IbnHabibHalabi.MuqtafaMinSiratMustafa/0779IbnHabibHalabi.MuqtafaMinSiratMustafa.Shamela0006582-ara1",
+      "size_bytes": 255076,
+      "checksum_sha256": "53b94376bd59fb2782f03f72ff104c1e6d5d82dbd38464ae862288652bb90b12",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د مصطفى محمد حسين الذهبي | دار الحديث - القاهرة - مصر"
+    }
+  ]
+}

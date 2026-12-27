@@ -1,0 +1,48 @@
+{
+  "id": "oir-002503",
+  "slug": "0468-abu-fath-jawbari-razi-hadith-qassar",
+  "title": {
+    "canonical": "Hadith Qassar",
+    "ar": "من حديث القصار وابن الغوري والزيادي وابن بامويه لأبي الفتح الرازي"
+  },
+  "author": {
+    "canonical": "Abu Fath Jawbari Razi",
+    "ar": "أبو الفتح عبد الجبار بن عبد الله الجوهري الرازي"
+  },
+  "aliases": [],
+  "author_death_hijri": 468,
+  "author_death_ce": 1076,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0468AbuFathJawbariRazi.HadithQassar.ShamAY0032969-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0468AbuFathJawbariRazi/0468AbuFathJawbariRazi.HadithQassar/0468AbuFathJawbariRazi.HadithQassar.ShamAY0032969-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0468/0468AbuFathJawbariRazi.HadithQassar.ShamAY0032969-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0468AbuFathJawbariRazi/0468AbuFathJawbariRazi.HadithQassar/0468AbuFathJawbariRazi.HadithQassar.ShamAY0032969-ara1",
+      "size_bytes": 83286,
+      "checksum_sha256": "54f6b19e9b4a552f2a86693e14efcc6d0d37099844ad1af8963280617b048a8a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

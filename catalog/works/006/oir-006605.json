@@ -1,0 +1,74 @@
+{
+  "id": "oir-006605",
+  "slug": "1262-ibn-muhammad-kuzbari-intikhab-awali",
+  "title": {
+    "canonical": "Intikhab Awali",
+    "ar": "انتخاب العوالي والشيوخ الأخيار من فهارس"
+  },
+  "author": {
+    "canonical": "Ibn Muhammad Kuzbari",
+    "ar": "عبد الرحمن بن محمد بن عبد الرحمن الكزبري"
+  },
+  "aliases": [
+    "انتخاب العوالي والشيوخ من فهارس شيخنا الامام المسند العطار أحمد بن عبيد الله العطار"
+  ],
+  "author_death_hijri": 1262,
+  "author_death_ce": 1846,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1262IbnMuhammadKuzbari.IntikhabCawali.JK001035-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1262IbnMuhammadKuzbari/1262IbnMuhammadKuzbari.IntikhabCawali/1262IbnMuhammadKuzbari.IntikhabCawali.JK001035-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1262/1262IbnMuhammadKuzbari.IntikhabCawali.JK001035-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1262IbnMuhammadKuzbari/1262IbnMuhammadKuzbari.IntikhabCawali/1262IbnMuhammadKuzbari.IntikhabCawali.JK001035-ara1",
+      "size_bytes": 62260,
+      "checksum_sha256": "e951a77c0bd4ac42082a86c459d1b10888ac5644bd8f588fb3f6c04c86febc9c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد مطيع الحافظ | بيروت لبنان/ دمشق سورية | 1414هـ- 1994هـ | دار الفكر المعاصر/ دار الفكر"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1262IbnMuhammadKuzbari.IntikhabCawali.Shamela0005726-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1262IbnMuhammadKuzbari/1262IbnMuhammadKuzbari.IntikhabCawali/1262IbnMuhammadKuzbari.IntikhabCawali.Shamela0005726-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1262/1262IbnMuhammadKuzbari.IntikhabCawali.Shamela0005726-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1262IbnMuhammadKuzbari/1262IbnMuhammadKuzbari.IntikhabCawali/1262IbnMuhammadKuzbari.IntikhabCawali.Shamela0005726-ara1",
+      "size_bytes": 62273,
+      "checksum_sha256": "0de6a4a3a69b332a10fe2770a0d0b01215e826e64215582f450bdb1b97383444",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد مطيع الحافظ | دار الفكر المعاصر/ دار الفكر - بيروت لبنان/ دمشق سورية"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "oir-006982",
+  "slug": "1332-qutb-atfayyish-sharh-nil-wa-shifa-alil",
+  "title": {
+    "canonical": "Sharh Nil Wa Shifa Alil",
+    "ar": "شرح النيل وشفاء العليل"
+  },
+  "author": {
+    "canonical": "Qutb Atfayyish",
+    "ar": "اطفيش"
+  },
+  "aliases": [
+    "شرح كتاب النيل وشفاء العليل للقطب اطفيش"
+  ],
+  "author_death_hijri": 1332,
+  "author_death_ce": 1914,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "science",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1332QutbAtfayyish.SharhNilWaShifaCalil.ShamIbadiyya0000109-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1332QutbAtfayyish/1332QutbAtfayyish.SharhNilWaShifaCalil/1332QutbAtfayyish.SharhNilWaShifaCalil.ShamIbadiyya0000109-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1332/1332QutbAtfayyish.SharhNilWaShifaCalil.ShamIbadiyya0000109-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1332QutbAtfayyish/1332QutbAtfayyish.SharhNilWaShifaCalil/1332QutbAtfayyish.SharhNilWaShifaCalil.ShamIbadiyya0000109-ara1",
+      "size_bytes": 23364826,
+      "checksum_sha256": "9fc7a811824e31460a08e42aec6ad0c076479791384040a4a16546e152507c63",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مكتبة الإرشاد"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1332QutbAtfayyish.SharhNilWaShifaCalil.ShamIbadiyya0000926-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1332QutbAtfayyish/1332QutbAtfayyish.SharhNilWaShifaCalil/1332QutbAtfayyish.SharhNilWaShifaCalil.ShamIbadiyya0000926-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1332/1332QutbAtfayyish.SharhNilWaShifaCalil.ShamIbadiyya0000926-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1332QutbAtfayyish/1332QutbAtfayyish.SharhNilWaShifaCalil/1332QutbAtfayyish.SharhNilWaShifaCalil.ShamIbadiyya0000926-ara1",
+      "size_bytes": 23336178,
+      "checksum_sha256": "08db46a1f6b694e1e694d1b0d3035cf5d98abf180ada28ac03691bfc5bbf3ac2",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دار الفتح، بيروت. ودار التراث العربي، ليبيا. ومكتبة الإرشاد، جدة."
+    }
+  ]
+}

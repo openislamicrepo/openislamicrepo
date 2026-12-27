@@ -1,0 +1,49 @@
+{
+  "id": "oir-005351",
+  "slug": "0889-ibn-ahmad-sakhawi-tuhfat-ahbab",
+  "title": {
+    "canonical": "Tuhfat Ahbab",
+    "ar": "تحفة الأحباب وبغية الطلاب"
+  },
+  "author": {
+    "canonical": "Ibn Ahmad Sakhawi",
+    "ar": "علي بن أحمد السخاوي"
+  },
+  "aliases": [],
+  "author_death_hijri": 889,
+  "author_death_ce": 1484,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0889IbnAhmadSakhawi.TuhfatAhbab.Masaha004661-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0889IbnAhmadSakhawi/0889IbnAhmadSakhawi.TuhfatAhbab/0889IbnAhmadSakhawi.TuhfatAhbab.Masaha004661-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0889/0889IbnAhmadSakhawi.TuhfatAhbab.Masaha004661-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0889IbnAhmadSakhawi/0889IbnAhmadSakhawi.TuhfatAhbab/0889IbnAhmadSakhawi.TuhfatAhbab.Masaha004661-ara1",
+      "size_bytes": 943066,
+      "checksum_sha256": "b92f46ecce31167b3906cb900d62fc3d7b7d66cb6df4010ba883e36ac76b16be",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مكتبة الكليات الأزهرية"
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "id": "oir-000191",
+  "slug": "0124-ibn-shihab-zuhri-tanzil-quran",
+  "title": {
+    "canonical": "Tanzil Quran",
+    "ar": "تنزيل القرآن"
+  },
+  "author": {
+    "canonical": "Ibn Shihab Zuhri",
+    "ar": "ابن شهاب الزهري"
+  },
+  "aliases": [
+    "الناسخ والمنسوخ - وتنزيل القرآن بمكة والمدينة"
+  ],
+  "author_death_hijri": 124,
+  "author_death_ce": 742,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "ulum-al-quran",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0124IbnShihabZuhri.TanzilQuran.JK000872-ara2",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0124IbnShihabZuhri/0124IbnShihabZuhri.TanzilQuran/0124IbnShihabZuhri.TanzilQuran.JK000872-ara2",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0124/0124IbnShihabZuhri.TanzilQuran.JK000872-ara2",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0124IbnShihabZuhri/0124IbnShihabZuhri.TanzilQuran/0124IbnShihabZuhri.TanzilQuran.JK000872-ara2",
+      "size_bytes": 7809,
+      "checksum_sha256": "08ca8c53e0e606c2c36f872ec0290b6da2ea841d63f601b440bfcd2c48d3af2a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. صلاح الدين المنجد | بيروت | 1980 | دار الكتاب الجديد"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0124IbnShihabZuhri.TanzilQuran.ShamAY0034089-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0124IbnShihabZuhri/0124IbnShihabZuhri.TanzilQuran/0124IbnShihabZuhri.TanzilQuran.ShamAY0034089-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0124/0124IbnShihabZuhri.TanzilQuran.ShamAY0034089-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0124IbnShihabZuhri/0124IbnShihabZuhri.TanzilQuran/0124IbnShihabZuhri.TanzilQuran.ShamAY0034089-ara1",
+      "size_bytes": 8552,
+      "checksum_sha256": "f886f3a8f5fbf0dca16ac03aa9470f0556bdbad23344400e29b1b024c81bae1f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. صلاح الدين المنجد | دار الكتاب الحديث - بيروت"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0124IbnShihabZuhri.TanzilQuran.Shamela0026887-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0124IbnShihabZuhri/0124IbnShihabZuhri.TanzilQuran/0124IbnShihabZuhri.TanzilQuran.Shamela0026887-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0124/0124IbnShihabZuhri.TanzilQuran.Shamela0026887-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0124IbnShihabZuhri/0124IbnShihabZuhri.TanzilQuran/0124IbnShihabZuhri.TanzilQuran.Shamela0026887-ara1",
+      "size_bytes": 42129,
+      "checksum_sha256": "ba051f58aeca0c621fde98070d08b8adac91833402a934ce780e4ae7813f7178",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "حاتم صالح الضامن | مؤسسة الرسالة"
+    }
+  ]
+}

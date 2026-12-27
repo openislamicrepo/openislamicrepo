@@ -1,0 +1,49 @@
+{
+  "id": "oir-004986",
+  "slug": "0816-ibn-muhammad-sharif-jurjani-hashiya-ala-kashshaf",
+  "title": {
+    "canonical": "Hashiya Ala Kashshaf",
+    "ar": "الحاشية على الكشاف"
+  },
+  "author": {
+    "canonical": "Ibn Muhammad al-Sharif al-Jurjani",
+    "ar": "ابن محمد الشريف الجرجاني"
+  },
+  "aliases": [],
+  "author_death_hijri": 816,
+  "author_death_ce": 1413,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tafsir",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0816IbnMuhammadSharifJurjani.HashiyaCalaKashshaf.Shia002351-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0816IbnMuhammadSharifJurjani/0816IbnMuhammadSharifJurjani.HashiyaCalaKashshaf/0816IbnMuhammadSharifJurjani.HashiyaCalaKashshaf.Shia002351-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0816/0816IbnMuhammadSharifJurjani.HashiyaCalaKashshaf.Shia002351-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0816IbnMuhammadSharifJurjani/0816IbnMuhammadSharifJurjani.HashiyaCalaKashshaf/0816IbnMuhammadSharifJurjani.HashiyaCalaKashshaf.Shia002351-ara1",
+      "size_bytes": 1011606,
+      "checksum_sha256": "c1da4296650936e80b62828ec4e784d1b98672937bf13a8fcd0d2e7c19a28014",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "1385 - 1966 م"
+    }
+  ]
+}

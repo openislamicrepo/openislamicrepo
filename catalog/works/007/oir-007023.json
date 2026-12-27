@@ -1,0 +1,48 @@
+{
+  "id": "oir-007023",
+  "slug": "1338-muhammad-farid-bey-tarikh-rumaniyyin",
+  "title": {
+    "canonical": "Tarikh Rumaniyyin",
+    "ar": "تاريخ الرومانيين"
+  },
+  "author": {
+    "canonical": "Muhammad Farid Bey",
+    "ar": "محمد فريد بك"
+  },
+  "aliases": [],
+  "author_death_hijri": 1338,
+  "author_death_ce": 1920,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1338MuhammadFaridBey.TarikhRumaniyyin.Hindawi069573150-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1338MuhammadFaridBey/1338MuhammadFaridBey.TarikhRumaniyyin/1338MuhammadFaridBey.TarikhRumaniyyin.Hindawi069573150-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1338/1338MuhammadFaridBey.TarikhRumaniyyin.Hindawi069573150-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1338MuhammadFaridBey/1338MuhammadFaridBey.TarikhRumaniyyin/1338MuhammadFaridBey.TarikhRumaniyyin.Hindawi069573150-ara1",
+      "size_bytes": 311456,
+      "checksum_sha256": "153b62d9320315907ce0d4950a3590af1b4a2c521f28bfcbd626d28fd910ee97",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

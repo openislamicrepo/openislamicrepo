@@ -1,0 +1,48 @@
+{
+  "id": "oir-005134",
+  "slug": "0844-ibn-rassam-hamawi-arbauna-min-ahadith-nabawiyya",
+  "title": {
+    "canonical": "Arbauna Min Ahadith Nabawiyya",
+    "ar": "الأربعين من الأحاديث النبوية عن أربعين من مشائخ الإسلام مروية"
+  },
+  "author": {
+    "canonical": "Ibn Rassam Hamawi",
+    "ar": "أحمد بن أبي بكر بن علي بن إسماعيل الحموي، ابن الرسام"
+  },
+  "aliases": [],
+  "author_death_hijri": 844,
+  "author_death_ce": 1440,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0844IbnRassamHamawi.ArbacunaMinAhadithNabawiyya.Shamela0013129-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0844IbnRassamHamawi/0844IbnRassamHamawi.ArbacunaMinAhadithNabawiyya/0844IbnRassamHamawi.ArbacunaMinAhadithNabawiyya.Shamela0013129-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0844/0844IbnRassamHamawi.ArbacunaMinAhadithNabawiyya.Shamela0013129-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0844IbnRassamHamawi/0844IbnRassamHamawi.ArbacunaMinAhadithNabawiyya/0844IbnRassamHamawi.ArbacunaMinAhadithNabawiyya.Shamela0013129-ara1",
+      "size_bytes": 119670,
+      "checksum_sha256": "b560d420d87c4e0b8e768551fd693983f92c43acedb4c35bae97c965a5477df1",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "oir-002847",
+  "slug": "0533-ibn-khafaja-shair-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "ar": "ديوان ابن خفاجة"
+  },
+  "author": {
+    "canonical": "Ibn Khafaja Shair",
+    "ar": "ابن خفاجة"
+  },
+  "aliases": [],
+  "author_death_hijri": 533,
+  "author_death_ce": 1139,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0533IbnKhafajaShacir.Diwan.JK007565-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0533IbnKhafajaShacir/0533IbnKhafajaShacir.Diwan/0533IbnKhafajaShacir.Diwan.JK007565-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0533/0533IbnKhafajaShacir.Diwan.JK007565-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0533IbnKhafajaShacir/0533IbnKhafajaShacir.Diwan/0533IbnKhafajaShacir.Diwan.JK007565-ara1",
+      "size_bytes": 81103,
+      "checksum_sha256": "3a4caaf4e986f8cd312248d262d4957fd0b62519fd7220c2598dc00cc9bb983f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0533IbnKhafajaShacir.Diwan.ShamAY0037865-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0533IbnKhafajaShacir/0533IbnKhafajaShacir.Diwan/0533IbnKhafajaShacir.Diwan.ShamAY0037865-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0533/0533IbnKhafajaShacir.Diwan.ShamAY0037865-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0533IbnKhafajaShacir/0533IbnKhafajaShacir.Diwan/0533IbnKhafajaShacir.Diwan.ShamAY0037865-ara1",
+      "size_bytes": 77586,
+      "checksum_sha256": "4454fe2f19734331e6acab43ca9dd7cba723271bcfb215e075fb970183cf8707",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

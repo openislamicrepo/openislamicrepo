@@ -1,0 +1,49 @@
+{
+  "id": "oir-003209",
+  "slug": "0595-ibn-rushd-hafid-risalat-nafs",
+  "title": {
+    "canonical": "Risalat Nafs",
+    "ar": "رسالة النفس"
+  },
+  "author": {
+    "canonical": "Ibn Rushd al-Hafid (Averroes)",
+    "ar": "ابن رشد الحفيد",
+    "tr": "İbn Rüşd"
+  },
+  "aliases": [],
+  "author_death_hijri": 595,
+  "author_death_ce": 1198,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "philosophy",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0595IbnRushdHafid.RisalatNafs.Shamela0009737-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0595IbnRushdHafid/0595IbnRushdHafid.RisalatNafs/0595IbnRushdHafid.RisalatNafs.Shamela0009737-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0595/0595IbnRushdHafid.RisalatNafs.Shamela0009737-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0595IbnRushdHafid/0595IbnRushdHafid.RisalatNafs/0595IbnRushdHafid.RisalatNafs.Shamela0009737-ara1",
+      "size_bytes": 177194,
+      "checksum_sha256": "8c49e2f50bb503a8fb5af0248af16645e91b85186399c4ce47c8bef4609afb80",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

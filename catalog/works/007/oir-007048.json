@@ -1,0 +1,48 @@
+{
+  "id": "oir-007048",
+  "slug": "1340-naum-shuqayr-tarikh-sina-wa-arab",
+  "title": {
+    "canonical": "Tarikh Sina Wa Arab",
+    "ar": "تاريخ سينا والعرب"
+  },
+  "author": {
+    "canonical": "Naum Shuqayr",
+    "ar": "نعوم شقير"
+  },
+  "aliases": [],
+  "author_death_hijri": 1340,
+  "author_death_ce": 1922,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1340NaccumShuqayr.TarikhSinaWaCarab.Hindawi091480429-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1340NaccumShuqayr/1340NaccumShuqayr.TarikhSinaWaCarab/1340NaccumShuqayr.TarikhSinaWaCarab.Hindawi091480429-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1340/1340NaccumShuqayr.TarikhSinaWaCarab.Hindawi091480429-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1340NaccumShuqayr/1340NaccumShuqayr.TarikhSinaWaCarab/1340NaccumShuqayr.TarikhSinaWaCarab.Hindawi091480429-ara1",
+      "size_bytes": 2137497,
+      "checksum_sha256": "01df96ed3c4d9dbbe996effa2f69bdb4f1ad5fde07b74f6b12988a5065a116ac",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "oir-005533",
+  "slug": "0911-suyuti-husn-samt",
+  "title": {
+    "canonical": "Husn Samt",
+    "ar": "حسن السمت في الصمت"
+  },
+  "author": {
+    "canonical": "Jalal al-Din al-Suyuti",
+    "ar": "جلال الدين السيوطي",
+    "tr": "Celâleddin es-Süyûtî"
+  },
+  "aliases": [],
+  "author_death_hijri": 911,
+  "author_death_ce": 1505,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tasawwuf",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0911Suyuti.HusnSamt.Shamela0036951-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0911Suyuti/0911Suyuti.HusnSamt/0911Suyuti.HusnSamt.Shamela0036951-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0911/0911Suyuti.HusnSamt.Shamela0036951-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0911Suyuti/0911Suyuti.HusnSamt/0911Suyuti.HusnSamt.Shamela0036951-ara1",
+      "size_bytes": 43111,
+      "checksum_sha256": "c043a9dbce6557b51cebbc01506cb28569da25d998686e8abfcd0faae362227e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أحمد محمد سليمان | 2010 م | دار العلم والإيمان للنشر والتوزيع، مصر"
+    }
+  ]
+}

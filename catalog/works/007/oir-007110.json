@@ -1,0 +1,48 @@
+{
+  "id": "oir-007110",
+  "slug": "1346-ilyas-ayyubi-muhammad-ali",
+  "title": {
+    "canonical": "Muhammad Ali",
+    "ar": "محمد علي"
+  },
+  "author": {
+    "canonical": "Ilyas Ayyubi",
+    "ar": "إلياس الأيوبي"
+  },
+  "aliases": [],
+  "author_death_hijri": 1346,
+  "author_death_ce": 1927,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1346IlyasAyyubi.MuhammadCali.Hindawi028147925-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1346IlyasAyyubi/1346IlyasAyyubi.MuhammadCali/1346IlyasAyyubi.MuhammadCali.Hindawi028147925-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1346/1346IlyasAyyubi.MuhammadCali.Hindawi028147925-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1346IlyasAyyubi/1346IlyasAyyubi.MuhammadCali/1346IlyasAyyubi.MuhammadCali.Hindawi028147925-ara1",
+      "size_bytes": 302964,
+      "checksum_sha256": "d53828b8423bb065359fade13909410078dad7876ef743b6b8e2de11f82d8a34",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

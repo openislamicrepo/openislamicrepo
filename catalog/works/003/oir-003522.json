@@ -1,0 +1,50 @@
+{
+  "id": "oir-003522",
+  "slug": "0626-yaqut-hamawi-mushtarik",
+  "title": {
+    "canonical": "Mushtarik"
+  },
+  "author": {
+    "canonical": "Yaqut al-Hamawi",
+    "ar": "ياقوت الحموي",
+    "tr": "Yâkût el-Hamevî"
+  },
+  "aliases": [],
+  "author_death_hijri": 626,
+  "author_death_ce": 1229,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0626YaqutHamawi.Mushtarik.Kraken220413202513-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0626YaqutHamawi/0626YaqutHamawi.Mushtarik/0626YaqutHamawi.Mushtarik.Kraken220413202513-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0626/0626YaqutHamawi.Mushtarik.Kraken220413202513-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0626YaqutHamawi/0626YaqutHamawi.Mushtarik/0626YaqutHamawi.Mushtarik.Kraken220413202513-ara1",
+      "size_bytes": 1109543,
+      "checksum_sha256": "debec554c25700cca3435346718d2c16fccc62e164d3a81e3e5b298a0ed89743",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/747712283",
+      "uncorrected_ocr": true
+    }
+  ]
+}

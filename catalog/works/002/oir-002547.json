@@ -1,0 +1,72 @@
+{
+  "id": "oir-002547",
+  "slug": "0475-ibn-makula-tahdhib-mustamirr",
+  "title": {
+    "canonical": "Tahdhib Mustamirr",
+    "ar": "تهذيب مستمر الأوهام على ذوي المعرفة وأولي الأفهام"
+  },
+  "author": {
+    "canonical": "Ibn Makula",
+    "ar": "ابن ماكولا"
+  },
+  "aliases": [],
+  "author_death_hijri": 475,
+  "author_death_ce": 1082,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0475IbnMakula.TahdhibMustamirr.Shamela0005798-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0475IbnMakula/0475IbnMakula.TahdhibMustamirr/0475IbnMakula.TahdhibMustamirr.Shamela0005798-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0475/0475IbnMakula.TahdhibMustamirr.Shamela0005798-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0475IbnMakula/0475IbnMakula.TahdhibMustamirr/0475IbnMakula.TahdhibMustamirr.Shamela0005798-ara1.completed",
+      "size_bytes": 490488,
+      "checksum_sha256": "5e4910e72dca8a11fcd8e6a3949dc5a93ad8283619d8a5f5773eb045ff97ea4f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/741094376 | سيد كسروي حسن | دار الكتب العلمية - بيروت"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0475IbnMakula.TahdhibMustamirr.JK000773-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0475IbnMakula/0475IbnMakula.TahdhibMustamirr/0475IbnMakula.TahdhibMustamirr.JK000773-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0475/0475IbnMakula.TahdhibMustamirr.JK000773-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0475IbnMakula/0475IbnMakula.TahdhibMustamirr/0475IbnMakula.TahdhibMustamirr.JK000773-ara1",
+      "size_bytes": 489110,
+      "checksum_sha256": "c87ffe3ae418747e3356a440d83c0562c67a230422f3cb15825eca36c1ced8ea",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "سيد كسروي حسن | بيروت | 1410 | دار الكتب العلمية"
+    }
+  ]
+}

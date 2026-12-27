@@ -1,0 +1,49 @@
+{
+  "id": "oir-005378",
+  "slug": "0898-nur-din-jami-fawaid-diyaiyya",
+  "title": {
+    "canonical": "Fawaid Diyaiyya",
+    "ar": "الفوائد الضيائية شرح كافية ابن الحاجب"
+  },
+  "author": {
+    "canonical": "Nur Din Jami",
+    "ar": "نور الدين عبد الرحمن الجامي"
+  },
+  "aliases": [],
+  "author_death_hijri": 898,
+  "author_death_ce": 1493,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "grammar",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0898NurDinJami.FawaidDiyaiyya.ShamAY0037081-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0898NurDinJami/0898NurDinJami.FawaidDiyaiyya/0898NurDinJami.FawaidDiyaiyya.ShamAY0037081-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0898/0898NurDinJami.FawaidDiyaiyya.ShamAY0037081-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0898NurDinJami/0898NurDinJami.FawaidDiyaiyya/0898NurDinJami.FawaidDiyaiyya.ShamAY0037081-ara1",
+      "size_bytes": 957771,
+      "checksum_sha256": "57a8be4be6d6509f521768ab357e48ddf23889c00abfd5b741983c6a51dac1d0",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الدكتور أسامة طه الرفاعي"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "oir-005344",
+  "slug": "0885-ala-din-mardawi-tahbir-sharh-tahrir",
+  "title": {
+    "canonical": "Tahbir Sharh Tahrir",
+    "ar": "التحبير شرح التحرير في أصول الفقه"
+  },
+  "author": {
+    "canonical": "Ala Din Mardawi",
+    "ar": "علاء الدين أبو الحسن علي بن سليمان المرداوي الدمشقي الصالحي الحنبلي"
+  },
+  "aliases": [],
+  "author_death_hijri": 885,
+  "author_death_ce": 1480,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0885CalaDinMardawi.TahbirSharhTahrir.JK009143-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0885CalaDinMardawi/0885CalaDinMardawi.TahbirSharhTahrir/0885CalaDinMardawi.TahbirSharhTahrir.JK009143-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0885/0885CalaDinMardawi.TahbirSharhTahrir.JK009143-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0885CalaDinMardawi/0885CalaDinMardawi.TahbirSharhTahrir/0885CalaDinMardawi.TahbirSharhTahrir.JK009143-ara1",
+      "size_bytes": 4399785,
+      "checksum_sha256": "c98b25bca5a0ca39697a7969c701d608b36d3abb68f8f5c9fe0335b4ea2bfc3e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. عبد الرحمن الجبرين، د. عوض القرني، د. أحمد السراح | السعودية / الرياض | 1421هـ - 2000م | مكتبة الرشد"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0885CalaDinMardawi.TahbirSharhTahrir.Shamela0006336-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0885CalaDinMardawi/0885CalaDinMardawi.TahbirSharhTahrir/0885CalaDinMardawi.TahbirSharhTahrir.Shamela0006336-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0885/0885CalaDinMardawi.TahbirSharhTahrir.Shamela0006336-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0885CalaDinMardawi/0885CalaDinMardawi.TahbirSharhTahrir/0885CalaDinMardawi.TahbirSharhTahrir.Shamela0006336-ara1",
+      "size_bytes": 4262988,
+      "checksum_sha256": "44afd2ebc1441b50da235c2ca75bd1d1b2496401763d83ffcc2c4eb9f52ab32e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. عبد الرحمن الجبرين، د. عوض القرني، د. أحمد السراح | مكتبة الرشد - السعودية / الرياض"
+    }
+  ]
+}

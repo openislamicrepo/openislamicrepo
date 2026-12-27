@@ -1,0 +1,49 @@
+{
+  "id": "oir-001716",
+  "slug": "0388-abu-sulayman-khattabi-alam-hadith",
+  "title": {
+    "canonical": "Alam Hadith",
+    "ar": "أعلام الحديث (شرح صحيح البخاري)"
+  },
+  "author": {
+    "canonical": "Abu Sulayman Khattabi",
+    "ar": "أبو سليمان حمد بن محمد بن إبراهيم بن الخطاب البستي المعروف بالخطابي"
+  },
+  "aliases": [],
+  "author_death_hijri": 388,
+  "author_death_ce": 998,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith-commentary",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0388AbuSulaymanKhattabi.AclamHadith.Sham19Y0016946-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0388AbuSulaymanKhattabi/0388AbuSulaymanKhattabi.AclamHadith/0388AbuSulaymanKhattabi.AclamHadith.Sham19Y0016946-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0388/0388AbuSulaymanKhattabi.AclamHadith.Sham19Y0016946-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0388AbuSulaymanKhattabi/0388AbuSulaymanKhattabi.AclamHadith/0388AbuSulaymanKhattabi.AclamHadith.Sham19Y0016946-ara1",
+      "size_bytes": 2192607,
+      "checksum_sha256": "4d5dd9f07a162e8a254df845e56cc531b79e538835b3aa32a2e9e5e7b9495e66",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. محمد بن سعد بن عبد الرحمن آل سعود | الأولى، 1409 ه - 1988 م | جامعة أم القرى (مركز البحوث العلمية وإحياء التراث الإسلامي)"
+    }
+  ]
+}

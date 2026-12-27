@@ -1,0 +1,48 @@
+{
+  "id": "oir-001731",
+  "slug": "0389-makhladi-fawaid",
+  "title": {
+    "canonical": "Fawaid",
+    "ar": "الفوائد المنتخبة من أصول مسموعات الحسن بن أحمد المخلدي"
+  },
+  "author": {
+    "canonical": "Makhladi",
+    "ar": "الحسن بن أحمد بن محمد المخلدي"
+  },
+  "aliases": [],
+  "author_death_hijri": 389,
+  "author_death_ce": 999,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0389Makhladi.Fawaid.ShamAY0032921-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0389Makhladi/0389Makhladi.Fawaid/0389Makhladi.Fawaid.ShamAY0032921-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0389/0389Makhladi.Fawaid.ShamAY0032921-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0389Makhladi/0389Makhladi.Fawaid/0389Makhladi.Fawaid.ShamAY0032921-ara1",
+      "size_bytes": 583298,
+      "checksum_sha256": "811fe8c6442e5f851e9a2957315d84eff0e2e0db43c9c6b19bdd13e95928f3be",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

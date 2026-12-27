@@ -1,0 +1,73 @@
+{
+  "id": "oir-001704",
+  "slug": "0386-ibn-umar-harbi-fawaid-muntaqa",
+  "title": {
+    "canonical": "Fawaid Muntaqa",
+    "ar": "الفوائد المنتقاة عن الشيوخ العوالي للحربي"
+  },
+  "author": {
+    "canonical": "Ibn Umar al-Harbi",
+    "ar": "ابن عمر الحربي"
+  },
+  "aliases": [
+    "الفوائد المنتقاه عن الشيوخ العوالي للحربي"
+  ],
+  "author_death_hijri": 386,
+  "author_death_ce": 996,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0386IbnCumarHarbi.FawaidMuntaqa.Shamela0001360-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0386IbnCumarHarbi/0386IbnCumarHarbi.FawaidMuntaqa/0386IbnCumarHarbi.FawaidMuntaqa.Shamela0001360-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0386/0386IbnCumarHarbi.FawaidMuntaqa.Shamela0001360-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0386IbnCumarHarbi/0386IbnCumarHarbi.FawaidMuntaqa/0386IbnCumarHarbi.FawaidMuntaqa.Shamela0001360-ara1",
+      "size_bytes": 80563,
+      "checksum_sha256": "411a00e23b4cfcfd83b9fa65c98c26a1602e01399fc4a823d5b47ebee08fa157",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "تيسير بن سعد أبو حيمد | الوطن - الرياض-المملكة العربية السعودية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0386IbnCumarHarbi.FawaidMuntaqa.JK011404-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0386IbnCumarHarbi/0386IbnCumarHarbi.FawaidMuntaqa/0386IbnCumarHarbi.FawaidMuntaqa.JK011404-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0386/0386IbnCumarHarbi.FawaidMuntaqa.JK011404-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0386IbnCumarHarbi/0386IbnCumarHarbi.FawaidMuntaqa/0386IbnCumarHarbi.FawaidMuntaqa.JK011404-ara1",
+      "size_bytes": 85616,
+      "checksum_sha256": "aff69b74be034ff1d083cd982c78c3cdbac132968d3a9973471d617f96ff867a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

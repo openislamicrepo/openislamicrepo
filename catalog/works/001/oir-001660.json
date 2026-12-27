@@ -1,0 +1,74 @@
+{
+  "id": "oir-001660",
+  "slug": "0385-daraqutni-ahadith-allati-khulifa-fiha-malik-ibn-anas",
+  "title": {
+    "canonical": "Ahadith Allati Khulifa Fiha Malik Ibn Anas",
+    "ar": "الأحاديث التي خولت فيها مالك بن أنس رضي الله عنه"
+  },
+  "author": {
+    "canonical": "al-Daraqutni",
+    "ar": "الدارقطني"
+  },
+  "aliases": [
+    "الأحاديث التي خولف فيها مالك بن أنس رضي الله عنه"
+  ],
+  "author_death_hijri": 385,
+  "author_death_ce": 995,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0385Daraqutni.AhadithAllatiKhulifaFihaMalikIbnAnas.JK000928-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0385Daraqutni/0385Daraqutni.AhadithAllatiKhulifaFihaMalikIbnAnas/0385Daraqutni.AhadithAllatiKhulifaFihaMalikIbnAnas.JK000928-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0385/0385Daraqutni.AhadithAllatiKhulifaFihaMalikIbnAnas.JK000928-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0385Daraqutni/0385Daraqutni.AhadithAllatiKhulifaFihaMalikIbnAnas/0385Daraqutni.AhadithAllatiKhulifaFihaMalikIbnAnas.JK000928-ara1.completed",
+      "size_bytes": 62223,
+      "checksum_sha256": "91c6999b43d8981ee5c8785ff55252ad0af7bbebfe600105c21ea77a60bfe3b2",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/4771252274 | أبو عبد الباري رضا بن خالد الجزائري | الرياض | 1418هـ- 1997م | مكتبة الرشد"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0385Daraqutni.AhadithAllatiKhulifaFihaMalikIbnAnas.Shamela0005651-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0385Daraqutni/0385Daraqutni.AhadithAllatiKhulifaFihaMalikIbnAnas/0385Daraqutni.AhadithAllatiKhulifaFihaMalikIbnAnas.Shamela0005651-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0385/0385Daraqutni.AhadithAllatiKhulifaFihaMalikIbnAnas.Shamela0005651-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0385Daraqutni/0385Daraqutni.AhadithAllatiKhulifaFihaMalikIbnAnas/0385Daraqutni.AhadithAllatiKhulifaFihaMalikIbnAnas.Shamela0005651-ara1",
+      "size_bytes": 65544,
+      "checksum_sha256": "b48a62d4aee2511cac72f25cee0c35a05c483ab349e0c773a5ac9d268633e028",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أبو عبد الباري رضا بن خالد الجزائري | مكتبة الرشد - الرياض"
+    }
+  ]
+}

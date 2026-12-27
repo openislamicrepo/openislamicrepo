@@ -1,0 +1,49 @@
+{
+  "id": "oir-000269",
+  "slug": "0197-ibn-wahb-qurashi-tafsir-quran",
+  "title": {
+    "canonical": "Tafsir Quran",
+    "ar": "تفسير القرآن من الجامع لابن وهب"
+  },
+  "author": {
+    "canonical": "Ibn Wahb Qurashi",
+    "ar": "أبو محمد عبد الله بن وهب بن مسلم المصري القرشي"
+  },
+  "aliases": [],
+  "author_death_hijri": 197,
+  "author_death_ce": 813,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tafsir",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0197IbnWahbQurashi.TafsirQuran.Shamela0037361-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0197IbnWahbQurashi/0197IbnWahbQurashi.TafsirQuran/0197IbnWahbQurashi.TafsirQuran.Shamela0037361-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0197/0197IbnWahbQurashi.TafsirQuran.Shamela0037361-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0197IbnWahbQurashi/0197IbnWahbQurashi.TafsirQuran/0197IbnWahbQurashi.TafsirQuran.Shamela0037361-ara1",
+      "size_bytes": 443062,
+      "checksum_sha256": "54ad04d2e6036ae6fe2cd7060fa9a327d3bd40c50e3fc060436ce6de6d7be678",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "ميكلوش موراني | دار الغرب الإسلامي"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "oir-005691",
+  "slug": "0936-ibn-ahmad-shamma-halabi-thabt",
+  "title": {
+    "canonical": "Thabt",
+    "ar": "المجلد الأول من ثبت عمر بن أحمد بن علي الشماع"
+  },
+  "author": {
+    "canonical": "Ibn Ahmad Shamma Halabi",
+    "ar": "عمر بن أحمد بن علي الشماع الحلبي"
+  },
+  "aliases": [],
+  "author_death_hijri": 936,
+  "author_death_ce": 1530,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0936IbnAhmadShammacHalabi.Thabt.ShamAY0032855-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0936IbnAhmadShammacHalabi/0936IbnAhmadShammacHalabi.Thabt/0936IbnAhmadShammacHalabi.Thabt.ShamAY0032855-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0936/0936IbnAhmadShammacHalabi.Thabt.ShamAY0032855-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0936IbnAhmadShammacHalabi/0936IbnAhmadShammacHalabi.Thabt/0936IbnAhmadShammacHalabi.Thabt.ShamAY0032855-ara1",
+      "size_bytes": 416125,
+      "checksum_sha256": "867dd40185a06c1f6888c5fe64b242d2556d7fc844325b1438c49d2b561e9604",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

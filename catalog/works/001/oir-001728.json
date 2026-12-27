@@ -1,0 +1,72 @@
+{
+  "id": "oir-001728",
+  "slug": "0388-ibn-hasan-hatimi-risala-wadiha",
+  "title": {
+    "canonical": "Risala Wadiha",
+    "ar": "الرسالة الموضحة"
+  },
+  "author": {
+    "canonical": "Ibn Hasan Hatimi",
+    "ar": "محمد بن الحسن بن المظفر الحاتمي، أبو علي"
+  },
+  "aliases": [
+    "الرسالة الموضحة في ذكر سرقات المتنبي و ساقط شعره"
+  ],
+  "author_death_hijri": 388,
+  "author_death_ce": 998,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0388IbnHasanHatimi.RisalaWadiha.JK010777-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0388IbnHasanHatimi/0388IbnHasanHatimi.RisalaWadiha/0388IbnHasanHatimi.RisalaWadiha.JK010777-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0388/0388IbnHasanHatimi.RisalaWadiha.JK010777-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0388IbnHasanHatimi/0388IbnHasanHatimi.RisalaWadiha/0388IbnHasanHatimi.RisalaWadiha.JK010777-ara1",
+      "size_bytes": 270667,
+      "checksum_sha256": "50fa26f45dc732d2cc3f0a9b5f2e59f8e736c17182e06c4bd3a0b606abd56ebb",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0388IbnHasanHatimi.RisalaWadiha.Shamela0000777-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0388IbnHasanHatimi/0388IbnHasanHatimi.RisalaWadiha/0388IbnHasanHatimi.RisalaWadiha.Shamela0000777-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0388/0388IbnHasanHatimi.RisalaWadiha.Shamela0000777-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0388IbnHasanHatimi/0388IbnHasanHatimi.RisalaWadiha/0388IbnHasanHatimi.RisalaWadiha.Shamela0000777-ara1",
+      "size_bytes": 271404,
+      "checksum_sha256": "31818bd514c3a6fb05bcc4797a993def89dcb2084c46508538a0fb8525ad7e6a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

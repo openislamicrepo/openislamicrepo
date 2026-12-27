@@ -1,0 +1,48 @@
+{
+  "id": "oir-006863",
+  "slug": "1324-ibn-nasif-nasrani-yaziji-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "ar": "ديوان إبراهيم اليازجي"
+  },
+  "author": {
+    "canonical": "Ibn Nasif Nasrani Yaziji",
+    "ar": "إبراهيم اليازجي"
+  },
+  "aliases": [],
+  "author_death_hijri": 1324,
+  "author_death_ce": 1906,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1324IbnNasifNasraniYaziji.Diwan.ShamAY0037937-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1324IbnNasifNasraniYaziji/1324IbnNasifNasraniYaziji.Diwan/1324IbnNasifNasraniYaziji.Diwan.ShamAY0037937-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1324/1324IbnNasifNasraniYaziji.Diwan.ShamAY0037937-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1324IbnNasifNasraniYaziji/1324IbnNasifNasraniYaziji.Diwan/1324IbnNasifNasraniYaziji.Diwan.ShamAY0037937-ara1",
+      "size_bytes": 230906,
+      "checksum_sha256": "6773196d7215bcc1bd409c5c6aee9fda16c98cccc019de403a88bc793f153d27",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

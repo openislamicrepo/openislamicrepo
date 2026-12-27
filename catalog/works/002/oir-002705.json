@@ -1,0 +1,73 @@
+{
+  "id": "oir-002705",
+  "slug": "0505-ghazali-jawahir-quran",
+  "title": {
+    "canonical": "Jawahir Quran",
+    "ar": "جواهر القرآن"
+  },
+  "author": {
+    "canonical": "Abu Hamid al-Ghazali",
+    "ar": "أبو حامد الغزالي",
+    "tr": "İmam Gazzâlî"
+  },
+  "aliases": [],
+  "author_death_hijri": 505,
+  "author_death_ce": 1111,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "ulum-al-quran",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0505Ghazali.JawahirQuran.JK001110-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0505Ghazali/0505Ghazali.JawahirQuran/0505Ghazali.JawahirQuran.JK001110-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0505/0505Ghazali.JawahirQuran.JK001110-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0505Ghazali/0505Ghazali.JawahirQuran/0505Ghazali.JawahirQuran.JK001110-ara1",
+      "size_bytes": 315344,
+      "checksum_sha256": "8d1116d602990373c9d9b23465cf68c7bfd6d8ea5abbeddf68f798b9f87bc23f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد رشيد رضا القباني | لبنان | 1405هـ- 1985م | دار إحياء العلوم"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0505Ghazali.JawahirQuran.Shamela0009883-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0505Ghazali/0505Ghazali.JawahirQuran/0505Ghazali.JawahirQuran.Shamela0009883-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0505/0505Ghazali.JawahirQuran.Shamela0009883-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0505Ghazali/0505Ghazali.JawahirQuran/0505Ghazali.JawahirQuran.Shamela0009883-ara1",
+      "size_bytes": 327710,
+      "checksum_sha256": "fef5199e6a7e5a3e3b44bfb6287689005659a2c41717eecd74ffaf33d0340582",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الدكتور الشيخ محمد رشيد رضا القباني | دار إحياء العلوم، بيروت"
+    }
+  ]
+}

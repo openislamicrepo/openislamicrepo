@@ -1,0 +1,48 @@
+{
+  "id": "oir-003362",
+  "slug": "0605-ibn-asad-muradi-muhadhdhab",
+  "title": {
+    "canonical": "Muhadhdhab",
+    "ar": "المهذب في فتاوى الإمام المنصور بالله عبدالله بن حمزة عليه السلام"
+  },
+  "author": {
+    "canonical": "Ibn Asad Muradi",
+    "ar": "جمع وتهذيب الفقيه العلامة محمد بن أسعد المرادي"
+  },
+  "aliases": [],
+  "author_death_hijri": 605,
+  "author_death_ce": 1209,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0605IbnAscadMuradi.Muhadhdhab.Zaydiyya0000071-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0605IbnAscadMuradi/0605IbnAscadMuradi.Muhadhdhab/0605IbnAscadMuradi.Muhadhdhab.Zaydiyya0000071-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0605/0605IbnAscadMuradi.Muhadhdhab.Zaydiyya0000071-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0605IbnAscadMuradi/0605IbnAscadMuradi.Muhadhdhab/0605IbnAscadMuradi.Muhadhdhab.Zaydiyya0000071-ara1",
+      "size_bytes": 868611,
+      "checksum_sha256": "0c5d93b4f07d6c5a0f34da090787ec99fb43c16865b661adedf7ca4f913ac868",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

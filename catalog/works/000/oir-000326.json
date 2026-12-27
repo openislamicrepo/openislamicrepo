@@ -1,0 +1,70 @@
+{
+  "id": "oir-000326",
+  "slug": "0213-ibn-jabala-shair-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "ar": "ديوان علي بن جبلة"
+  },
+  "author": {
+    "canonical": "Ibn Jabala Shair",
+    "ar": "علي بن جبلة"
+  },
+  "aliases": [],
+  "author_death_hijri": 213,
+  "author_death_ce": 828,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0213IbnJabalaShacir.Diwan.JK007622-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0213IbnJabalaShacir/0213IbnJabalaShacir.Diwan/0213IbnJabalaShacir.Diwan.JK007622-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0213/0213IbnJabalaShacir.Diwan.JK007622-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0213IbnJabalaShacir/0213IbnJabalaShacir.Diwan/0213IbnJabalaShacir.Diwan.JK007622-ara1",
+      "size_bytes": 8612,
+      "checksum_sha256": "64ca7ef010f05037cc39aaca9802e7fe97181c284d00c9c8e4bcd065b3deca6f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0213IbnJabalaShacir.Diwan.ShamAY0037898-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0213IbnJabalaShacir/0213IbnJabalaShacir.Diwan/0213IbnJabalaShacir.Diwan.ShamAY0037898-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0213/0213IbnJabalaShacir.Diwan.ShamAY0037898-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0213IbnJabalaShacir/0213IbnJabalaShacir.Diwan/0213IbnJabalaShacir.Diwan.ShamAY0037898-ara1",
+      "size_bytes": 8886,
+      "checksum_sha256": "8f4ec5fcb154427a57095997d914fa88615c17704d70014ebeb14cff715acf8d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

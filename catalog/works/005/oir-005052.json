@@ -1,0 +1,73 @@
+{
+  "id": "oir-005052",
+  "slug": "0833-ibn-jazari-durra-mudiyya",
+  "title": {
+    "canonical": "Durra Mudiyya",
+    "ar": "الدرة المضية في القراءات الثلاث"
+  },
+  "author": {
+    "canonical": "Ibn Jazari",
+    "ar": "شمس الدين أبو الخير ابن الجزري، محمد بن محمد بن يوسف"
+  },
+  "aliases": [
+    "الدرة المضية في القراءات الثلاث المتتمة للعشر"
+  ],
+  "author_death_hijri": 833,
+  "author_death_ce": 1430,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "ulum-al-quran",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0833IbnJazari.DurraMudiyya.JK000887-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0833IbnJazari/0833IbnJazari.DurraMudiyya/0833IbnJazari.DurraMudiyya.JK000887-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0833/0833IbnJazari.DurraMudiyya.JK000887-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0833IbnJazari/0833IbnJazari.DurraMudiyya/0833IbnJazari.DurraMudiyya.JK000887-ara1",
+      "size_bytes": 30777,
+      "checksum_sha256": "2f655edb8fd1a7e8c83acc52bc9a8cbb86b193b009307ad6f32625e2b41f19d9",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0833IbnJazari.DurraMudiyya.Shamela0007749-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0833IbnJazari/0833IbnJazari.DurraMudiyya/0833IbnJazari.DurraMudiyya.Shamela0007749-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0833/0833IbnJazari.DurraMudiyya.Shamela0007749-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0833IbnJazari/0833IbnJazari.DurraMudiyya/0833IbnJazari.DurraMudiyya.Shamela0007749-ara1",
+      "size_bytes": 33902,
+      "checksum_sha256": "d94b76bcfd2c491d8d29d14b83c40945b2a0e504fcc3bbf0705d376bcdd89a54",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد تميم الزعبي | دار الهدى"
+    }
+  ]
+}

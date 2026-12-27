@@ -1,0 +1,70 @@
+{
+  "id": "oir-000161",
+  "slug": "0054-hassan-ibn-thabit-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "ar": "ديوان حسان بن ثابت"
+  },
+  "author": {
+    "canonical": "Hassan Ibn Thabit",
+    "ar": "حسان بن ثابت"
+  },
+  "aliases": [],
+  "author_death_hijri": 54,
+  "author_death_ce": 674,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0054HassanIbnThabit.Diwan.JK007534-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0054HassanIbnThabit/0054HassanIbnThabit.Diwan/0054HassanIbnThabit.Diwan.JK007534-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0054/0054HassanIbnThabit.Diwan.JK007534-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0054HassanIbnThabit/0054HassanIbnThabit.Diwan/0054HassanIbnThabit.Diwan.JK007534-ara1",
+      "size_bytes": 213187,
+      "checksum_sha256": "5911a22a59ada5f8ce89a02dd6d8416d74dbbcdd191ce6952905d2d331f28039",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0054HassanIbnThabit.Diwan.ShamAY0037912-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0054HassanIbnThabit/0054HassanIbnThabit.Diwan/0054HassanIbnThabit.Diwan.ShamAY0037912-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0054/0054HassanIbnThabit.Diwan.ShamAY0037912-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0054HassanIbnThabit/0054HassanIbnThabit.Diwan/0054HassanIbnThabit.Diwan.ShamAY0037912-ara1",
+      "size_bytes": 221522,
+      "checksum_sha256": "475c33eebbff576d765282c9037b5da05333efb6031943b325d69521c1d4a8e6",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

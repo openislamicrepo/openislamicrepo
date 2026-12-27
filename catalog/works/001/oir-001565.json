@@ -1,0 +1,49 @@
+{
+  "id": "oir-001565",
+  "slug": "0377-ibn-ahmad-farisi-idah-adudi",
+  "title": {
+    "canonical": "Idah Adudi",
+    "ar": "الإيضاح العضدي"
+  },
+  "author": {
+    "canonical": "Ibn Ahmad al-Farisi",
+    "ar": "ابن أحمد الفارسي"
+  },
+  "aliases": [],
+  "author_death_hijri": 377,
+  "author_death_ce": 987,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "grammar",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0377IbnAhmadFarisi.IdahCadudi.Sham19Y0020961-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0377IbnAhmadFarisi/0377IbnAhmadFarisi.IdahCadudi/0377IbnAhmadFarisi.IdahCadudi.Sham19Y0020961-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0377/0377IbnAhmadFarisi.IdahCadudi.Sham19Y0020961-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0377IbnAhmadFarisi/0377IbnAhmadFarisi.IdahCadudi/0377IbnAhmadFarisi.IdahCadudi.Sham19Y0020961-ara1",
+      "size_bytes": 244984,
+      "checksum_sha256": "2a4b00449588c5ee03cc147d8ac6db5d2f1beaf433a76b6e6659d3feb0f86d0c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. حسن شاذلي فرهود (كلية الآداب - جامعة الرياض) | الأولى، 1389 ه - 1969 م."
+    }
+  ]
+}

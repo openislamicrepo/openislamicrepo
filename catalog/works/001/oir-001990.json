@@ -1,0 +1,48 @@
+{
+  "id": "oir-001990",
+  "slug": "0415-qadi-abd-jabbar-mutashabih-quran",
+  "title": {
+    "canonical": "Mutashabih Quran"
+  },
+  "author": {
+    "canonical": "al-QadiAbd al-Jabbar",
+    "ar": "القاضيعبد الجبار"
+  },
+  "aliases": [],
+  "author_death_hijri": 415,
+  "author_death_ce": 1024,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0415QadiCabdJabbar.MutashabihQuran.Rafed0001140-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0415QadiCabdJabbar/0415QadiCabdJabbar.MutashabihQuran/0415QadiCabdJabbar.MutashabihQuran.Rafed0001140-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0415/0415QadiCabdJabbar.MutashabihQuran.Rafed0001140-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0415QadiCabdJabbar/0415QadiCabdJabbar.MutashabihQuran/0415QadiCabdJabbar.MutashabihQuran.Rafed0001140-ara1",
+      "size_bytes": 1375067,
+      "checksum_sha256": "7849f0758c9eb354e04f2dac71853d5fbf9e85ee533dc720a975f9898f783c5d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الدكتور عدنان محمّد زرزور | 0 | مكتبة دار التراث"
+    }
+  ]
+}

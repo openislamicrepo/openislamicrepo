@@ -1,0 +1,49 @@
+{
+  "id": "oir-004383",
+  "slug": "0740-mirak-bukhari-sharh-hikmat-ayn",
+  "title": {
+    "canonical": "Sharh Hikmat Ayn"
+  },
+  "author": {
+    "canonical": "Mirak al-Bukhari",
+    "ar": "ميرك البخاري"
+  },
+  "aliases": [],
+  "author_death_hijri": 740,
+  "author_death_ce": 1340,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "philosophy",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0740MirakBukhari.SharhHikmatCayn.Kraken220217010131-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0740MirakBukhari/0740MirakBukhari.SharhHikmatCayn/0740MirakBukhari.SharhHikmatCayn.Kraken220217010131-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0740/0740MirakBukhari.SharhHikmatCayn.Kraken220217010131-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0740MirakBukhari/0740MirakBukhari.SharhHikmatCayn/0740MirakBukhari.SharhHikmatCayn.Kraken220217010131-ara1",
+      "size_bytes": 2203443,
+      "checksum_sha256": "8621810614e3ccd1703b0dfba3754439dffde4ff45d6ea0498eff8f6c27fad3f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/871534136",
+      "uncorrected_ocr": true
+    }
+  ]
+}

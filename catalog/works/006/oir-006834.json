@@ -1,0 +1,72 @@
+{
+  "id": "oir-006834",
+  "slug": "1318-ahmad-dimashqi-mujam-asma-ashya",
+  "title": {
+    "canonical": "Mujam Asma Ashya",
+    "ar": "اللطائف في اللغة = معجم أسماء الأشياء"
+  },
+  "author": {
+    "canonical": "Ahmad Dimashqi",
+    "ar": "أحمد بن مصطفى الدمشقي"
+  },
+  "aliases": [],
+  "author_death_hijri": 1318,
+  "author_death_ce": 1900,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "lexicography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1318AhmadDimashqi.MucjamAsmaAshya.Shamela0007057-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1318AhmadDimashqi/1318AhmadDimashqi.MucjamAsmaAshya/1318AhmadDimashqi.MucjamAsmaAshya.Shamela0007057-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1318/1318AhmadDimashqi.MucjamAsmaAshya.Shamela0007057-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1318AhmadDimashqi/1318AhmadDimashqi.MucjamAsmaAshya/1318AhmadDimashqi.MucjamAsmaAshya.Shamela0007057-ara1",
+      "size_bytes": 317250,
+      "checksum_sha256": "c4e3bebebe2818b08fe0cc79a31f294a9307b3fcd37b96a4d8642a8f8f3ca059",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دار الفضيلة - القاهرة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1318AhmadDimashqi.MucjamAsmaAshya.JK001175-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1318AhmadDimashqi/1318AhmadDimashqi.MucjamAsmaAshya/1318AhmadDimashqi.MucjamAsmaAshya.JK001175-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1318/1318AhmadDimashqi.MucjamAsmaAshya.JK001175-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1318AhmadDimashqi/1318AhmadDimashqi.MucjamAsmaAshya/1318AhmadDimashqi.MucjamAsmaAshya.JK001175-ara1",
+      "size_bytes": 343322,
+      "checksum_sha256": "f19b4c4344abb5b5e97915bb788beae4b5b730d7ca1ab3b8d0ff334b07a2f4bb",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "القاهرة | دار الفضيلة"
+    }
+  ]
+}

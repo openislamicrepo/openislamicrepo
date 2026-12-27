@@ -1,0 +1,48 @@
+{
+  "id": "oir-000146",
+  "slug": "0001-zuhayr-ibn-abi-sulma-muallaqa",
+  "title": {
+    "canonical": "Muallaqa",
+    "ar": "معلقة زهير بن أبي سلمى"
+  },
+  "author": {
+    "canonical": "Zuhayr Ibn Abi Sulma",
+    "ar": "زهير بن أبي سلمى"
+  },
+  "aliases": [],
+  "author_death_hijri": 1,
+  "author_death_ce": 623,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0001ZuhayrIbnAbiSulma.Mucallaqa.ShamAY0038525-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0001ZuhayrIbnAbiSulma/0001ZuhayrIbnAbiSulma.Mucallaqa/0001ZuhayrIbnAbiSulma.Mucallaqa.ShamAY0038525-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0001/0001ZuhayrIbnAbiSulma.Mucallaqa.ShamAY0038525-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0001ZuhayrIbnAbiSulma/0001ZuhayrIbnAbiSulma.Mucallaqa/0001ZuhayrIbnAbiSulma.Mucallaqa.ShamAY0038525-ara1",
+      "size_bytes": 6983,
+      "checksum_sha256": "397565373becc238b8254c90d8c7a573fc8349165823decfc55395db465a1a4f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

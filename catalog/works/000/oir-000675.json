@@ -1,0 +1,74 @@
+{
+  "id": "oir-000675",
+  "slug": "0275-abu-dawud-sijistani-zuhd",
+  "title": {
+    "canonical": "Zuhd",
+    "ar": "الزهد لأبي داود السجستاني"
+  },
+  "author": {
+    "canonical": "Abu Dawud al-Sijistani",
+    "ar": "أبو داود السجستاني",
+    "tr": "Ebû Dâvûd es-Sicistânî"
+  },
+  "aliases": [
+    "الزهد لأبي داود"
+  ],
+  "author_death_hijri": 275,
+  "author_death_ce": 889,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tasawwuf",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0275AbuDawudSijistani.Zuhd.Shamela0008215-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0275AbuDawudSijistani/0275AbuDawudSijistani.Zuhd/0275AbuDawudSijistani.Zuhd.Shamela0008215-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0275/0275AbuDawudSijistani.Zuhd.Shamela0008215-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0275AbuDawudSijistani/0275AbuDawudSijistani.Zuhd/0275AbuDawudSijistani.Zuhd.Shamela0008215-ara1",
+      "size_bytes": 312975,
+      "checksum_sha256": "7c75c134e60768c713793d92d3cbb355a8939500aae2d4900adf158e6df876b6",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أبو تميم ياسر بن ابراهيم بن محمد، أبو بلال غنيم بن عباس بن غنيم وقدم له وراجعه: فضيلة الشيخ محمد عمرو بن عبد اللطيف | دار المشكاة للنشر والتوزيع، حلوان"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0275AbuDawudSijistani.Zuhd.JK011358-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0275AbuDawudSijistani/0275AbuDawudSijistani.Zuhd/0275AbuDawudSijistani.Zuhd.JK011358-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0275/0275AbuDawudSijistani.Zuhd.JK011358-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0275AbuDawudSijistani/0275AbuDawudSijistani.Zuhd/0275AbuDawudSijistani.Zuhd.JK011358-ara1",
+      "size_bytes": 328302,
+      "checksum_sha256": "1c22c312d864e62b256afc32f93c72e8f0c4046f8edd958abf1c875e4787eca5",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

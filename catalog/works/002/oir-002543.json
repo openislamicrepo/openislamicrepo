@@ -1,0 +1,74 @@
+{
+  "id": "oir-002543",
+  "slug": "0474-ibn-khalaf-baji-nasiha",
+  "title": {
+    "canonical": "Nasiha",
+    "ar": "النصيحة الولدية"
+  },
+  "author": {
+    "canonical": "Ibn Khalaf al-Baji",
+    "ar": "ابن خلف الباجي"
+  },
+  "aliases": [
+    "النصيحة الولدية/ وصية أبي الوليد الباجي لولديه"
+  ],
+  "author_death_hijri": 474,
+  "author_death_ce": 1081,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tasawwuf",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0474IbnKhalafBaji.Nasiha.JK001285-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0474IbnKhalafBaji/0474IbnKhalafBaji.Nasiha/0474IbnKhalafBaji.Nasiha.JK001285-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0474/0474IbnKhalafBaji.Nasiha.JK001285-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0474IbnKhalafBaji/0474IbnKhalafBaji.Nasiha/0474IbnKhalafBaji.Nasiha.JK001285-ara1",
+      "size_bytes": 52507,
+      "checksum_sha256": "79eb44694fd5c45318584d607962e38c3bf34e657f644806ab2e4afff0be7c06",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "إبراهيم باجس عبد المجيد | الرياض | 1417هـ | دار الوطن"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0474IbnKhalafBaji.Nasiha.Shamela0006865-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0474IbnKhalafBaji/0474IbnKhalafBaji.Nasiha/0474IbnKhalafBaji.Nasiha.Shamela0006865-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0474/0474IbnKhalafBaji.Nasiha.Shamela0006865-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0474IbnKhalafBaji/0474IbnKhalafBaji.Nasiha/0474IbnKhalafBaji.Nasiha.Shamela0006865-ara1",
+      "size_bytes": 52625,
+      "checksum_sha256": "00f79bd00cdcca57deb45d0e6eacafa9d93ca1fdd6da271e8aacf080d99f7d90",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "إبراهيم باجس عبد المجيد | دار الوطن - الرياض"
+    }
+  ]
+}

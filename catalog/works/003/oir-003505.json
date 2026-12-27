@@ -1,0 +1,74 @@
+{
+  "id": "oir-003505",
+  "slug": "0624-ibn-ibrahim-baha-din-maqdisi-udda-sharh-umda",
+  "title": {
+    "canonical": "Udda Sharh Umda",
+    "ar": "العدة شرح العمدة"
+  },
+  "author": {
+    "canonical": "Ibn Ibrahim Baha Din Maqdisi",
+    "ar": "عبد الرحمن بن إبراهيم بن أحمد، أبو محمد بهاء الدين المقدسي"
+  },
+  "aliases": [
+    "العدة شرح العمدة [وهو شرح لكتاب عمدة الفقه، لموفق الدين بن قدامة المقدسي]"
+  ],
+  "author_death_hijri": 624,
+  "author_death_ce": 1227,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0624IbnIbrahimBahaDinMaqdisi.CuddaSharhCumda.Shamela0010908-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0624IbnIbrahimBahaDinMaqdisi/0624IbnIbrahimBahaDinMaqdisi.CuddaSharhCumda/0624IbnIbrahimBahaDinMaqdisi.CuddaSharhCumda.Shamela0010908-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0624/0624IbnIbrahimBahaDinMaqdisi.CuddaSharhCumda.Shamela0010908-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0624IbnIbrahimBahaDinMaqdisi/0624IbnIbrahimBahaDinMaqdisi.CuddaSharhCumda/0624IbnIbrahimBahaDinMaqdisi.CuddaSharhCumda.Shamela0010908-ara1",
+      "size_bytes": 2000341,
+      "checksum_sha256": "8a977f847cbc90196eb39141d3f74d5144b0bfe43d497b48ce161507830bb89c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "1424هـ 2003 م | دار الحديث، القاهرة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0624IbnIbrahimBahaDinMaqdisi.CuddaSharhCumda.ShamAY0034263-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0624IbnIbrahimBahaDinMaqdisi/0624IbnIbrahimBahaDinMaqdisi.CuddaSharhCumda/0624IbnIbrahimBahaDinMaqdisi.CuddaSharhCumda.ShamAY0034263-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0624/0624IbnIbrahimBahaDinMaqdisi.CuddaSharhCumda.ShamAY0034263-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0624IbnIbrahimBahaDinMaqdisi/0624IbnIbrahimBahaDinMaqdisi.CuddaSharhCumda/0624IbnIbrahimBahaDinMaqdisi.CuddaSharhCumda.ShamAY0034263-ara1",
+      "size_bytes": 2029613,
+      "checksum_sha256": "82fbfba1e6339bff0d30a5e75245ec1d1d6b7ef786d6eb70c80af6d118048ed0",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "صلاح بن محمد عويضة | الطبعة الثانية، 1426ه/2005م | دار الكتب العلمية"
+    }
+  ]
+}

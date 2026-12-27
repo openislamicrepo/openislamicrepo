@@ -1,0 +1,72 @@
+{
+  "id": "oir-001032",
+  "slug": "0310-tabari-ikhtilaf-fuqaha",
+  "title": {
+    "canonical": "Ikhtilaf Fuqaha",
+    "ar": "اختلاف الفقهاء"
+  },
+  "author": {
+    "canonical": "Muhammad ibn Jarir al-Tabari",
+    "ar": "محمد بن جرير الطبري",
+    "tr": "Muhammed b. Cerîr et-Taberî"
+  },
+  "aliases": [],
+  "author_death_hijri": 310,
+  "author_death_ce": 923,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0310Tabari.IkhtilafFuqaha.JK000300-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0310Tabari/0310Tabari.IkhtilafFuqaha/0310Tabari.IkhtilafFuqaha.JK000300-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0310/0310Tabari.IkhtilafFuqaha.JK000300-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0310Tabari/0310Tabari.IkhtilafFuqaha/0310Tabari.IkhtilafFuqaha.JK000300-ara1",
+      "size_bytes": 539301,
+      "checksum_sha256": "e186d3232be6930c6a8b5b17885c9860ac6668eb3c80cb12d3be36edc3fe079a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0310Tabari.IkhtilafFuqaha.Shamela0007492-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0310Tabari/0310Tabari.IkhtilafFuqaha/0310Tabari.IkhtilafFuqaha.Shamela0007492-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0310/0310Tabari.IkhtilafFuqaha.Shamela0007492-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0310Tabari/0310Tabari.IkhtilafFuqaha/0310Tabari.IkhtilafFuqaha.Shamela0007492-ara1",
+      "size_bytes": 544028,
+      "checksum_sha256": "466d10b34362903aa000b7a2aa3985f7bd1852fea2a20f358f08566ff33934a3",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دار الكتب العلمية"
+    }
+  ]
+}

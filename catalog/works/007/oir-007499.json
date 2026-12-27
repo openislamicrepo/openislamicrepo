@@ -1,0 +1,48 @@
+{
+  "id": "oir-007499",
+  "slug": "1372-ibrahim-naji-risalat-hayat",
+  "title": {
+    "canonical": "Risalat Hayat",
+    "ar": "رسالة الحياة"
+  },
+  "author": {
+    "canonical": "Ibrahim Naji",
+    "ar": "إبراهيم ناجي"
+  },
+  "aliases": [],
+  "author_death_hijri": 1372,
+  "author_death_ce": 1953,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1372IbrahimNaji.RisalatHayat.Hindawi062724961-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1372IbrahimNaji/1372IbrahimNaji.RisalatHayat/1372IbrahimNaji.RisalatHayat.Hindawi062724961-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1372/1372IbrahimNaji.RisalatHayat.Hindawi062724961-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1372IbrahimNaji/1372IbrahimNaji.RisalatHayat/1372IbrahimNaji.RisalatHayat.Hindawi062724961-ara1",
+      "size_bytes": 297722,
+      "checksum_sha256": "38ff1732e514a4b5a0adfaca2abd2b044c91b8da0e533a118f4a3be99c8d601b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

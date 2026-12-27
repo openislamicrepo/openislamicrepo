@@ -1,0 +1,73 @@
+{
+  "id": "oir-005824",
+  "slug": "0974-ibn-hajar-haytami-fatawa-kubra",
+  "title": {
+    "canonical": "Fatawa Kubra",
+    "ar": "الفتاوى الفقهية الكبرى"
+  },
+  "author": {
+    "canonical": "Ibn Hajar al-Haytami",
+    "ar": "ابن حجر الهيتمي",
+    "tr": "İbn Hacer el-Heytemî"
+  },
+  "aliases": [],
+  "author_death_hijri": 974,
+  "author_death_ce": 1567,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0974IbnHajarHaytami.FatawaKubra.JK007074-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0974IbnHajarHaytami/0974IbnHajarHaytami.FatawaKubra/0974IbnHajarHaytami.FatawaKubra.JK007074-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0974/0974IbnHajarHaytami.FatawaKubra.JK007074-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0974IbnHajarHaytami/0974IbnHajarHaytami.FatawaKubra/0974IbnHajarHaytami.FatawaKubra.JK007074-ara1",
+      "size_bytes": 7836986,
+      "checksum_sha256": "f0672e973a4fe0c52cbc78febffe667ebefbf5ec7e9464d7df65693b33117362",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دار الفكر"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0974IbnHajarHaytami.FatawaKubra.Shamela0021628-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0974IbnHajarHaytami/0974IbnHajarHaytami.FatawaKubra/0974IbnHajarHaytami.FatawaKubra.Shamela0021628-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0974/0974IbnHajarHaytami.FatawaKubra.Shamela0021628-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0974IbnHajarHaytami/0974IbnHajarHaytami.FatawaKubra/0974IbnHajarHaytami.FatawaKubra.Shamela0021628-ara1",
+      "size_bytes": 7888615,
+      "checksum_sha256": "6a2b8d46d7cb0408c18adadc96be8fbc1dfa3a8bd8db504ea0fa67c593d3e1ad",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "المكتبة الإسلامية"
+    }
+  ]
+}

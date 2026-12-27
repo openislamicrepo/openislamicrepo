@@ -1,0 +1,48 @@
+{
+  "id": "oir-005404",
+  "slug": "0900-muflih-saymari-talkhis-khilaf",
+  "title": {
+    "canonical": "Talkhis Khilaf",
+    "ar": "تلخيص الخلاف و خلاصة الاختلاف"
+  },
+  "author": {
+    "canonical": "Muflih Saymari",
+    "ar": "المفلح بن حسن الصيمري"
+  },
+  "aliases": [],
+  "author_death_hijri": 900,
+  "author_death_ce": 1495,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0900MuflihSaymari.TalkhisKhilaf.Masaha001086Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0900MuflihSaymari/0900MuflihSaymari.TalkhisKhilaf/0900MuflihSaymari.TalkhisKhilaf.Masaha001086Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0900/0900MuflihSaymari.TalkhisKhilaf.Masaha001086Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0900MuflihSaymari/0900MuflihSaymari.TalkhisKhilaf/0900MuflihSaymari.TalkhisKhilaf.Masaha001086Vols-ara1",
+      "size_bytes": 2577257,
+      "checksum_sha256": "a31303c345cd4cb49aefc8d3762b99ce9ced54afefbd1783007069d0a6738415",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

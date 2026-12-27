@@ -1,0 +1,49 @@
+{
+  "id": "oir-003162",
+  "slug": "0582-ibn-barri-masail-manthura-fi-tafsir",
+  "title": {
+    "canonical": "Masail Manthura Fi Tafsir",
+    "ar": "مسائل منثورة في التفسير والعربية والمعاني"
+  },
+  "author": {
+    "canonical": "Ibn al-Barri",
+    "ar": "ابن البري"
+  },
+  "aliases": [],
+  "author_death_hijri": 582,
+  "author_death_ce": 1186,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tafsir",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0582IbnBarri.MasailManthuraFiTafsir.Shamela0095580-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0582IbnBarri/0582IbnBarri.MasailManthuraFiTafsir/0582IbnBarri.MasailManthuraFiTafsir.Shamela0095580-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0582/0582IbnBarri.MasailManthuraFiTafsir.Shamela0095580-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0582IbnBarri/0582IbnBarri.MasailManthuraFiTafsir/0582IbnBarri.MasailManthuraFiTafsir.Shamela0095580-ara1",
+      "size_bytes": 32630,
+      "checksum_sha256": "ba035591b1944f467b8c6e4f814bf7cd968ca5aea194fb0f274f753d95de3041",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "حاتم صالح الضامن | 1410 هـ - 1990 م | فرزة من مجلة المجمع العلمي العراقي - الجزء الأول، المجلد الحادي والأربعون"
+    }
+  ]
+}

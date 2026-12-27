@@ -1,0 +1,70 @@
+{
+  "id": "oir-006707",
+  "slug": "1300-anonymous-alf-layla-wa-layla",
+  "title": {
+    "canonical": "Alf Layla Wa Layla",
+    "ar": "ألف ليل وليل"
+  },
+  "author": {
+    "canonical": "Muallif majhul",
+    "ar": "مؤلف مجهول"
+  },
+  "aliases": [],
+  "author_death_hijri": 1300,
+  "author_death_ce": 1883,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1300Anonymous.AlfLaylaWaLayla.Hindawi0061961973Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1300Anonymous/1300Anonymous.AlfLaylaWaLayla/1300Anonymous.AlfLaylaWaLayla.Hindawi0061961973Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1300/1300Anonymous.AlfLaylaWaLayla.Hindawi0061961973Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1300Anonymous/1300Anonymous.AlfLaylaWaLayla/1300Anonymous.AlfLaylaWaLayla.Hindawi0061961973Vols-ara1",
+      "size_bytes": 6729514,
+      "checksum_sha256": "cfbda97ce645275648f05969f9d847e0967234a7ae377ac2f6886f197790cb29",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1300Anonymous.AlfLaylaWaLayla.Alwaraq0000026-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1300Anonymous/1300Anonymous.AlfLaylaWaLayla/1300Anonymous.AlfLaylaWaLayla.Alwaraq0000026-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1300/1300Anonymous.AlfLaylaWaLayla.Alwaraq0000026-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1300Anonymous/1300Anonymous.AlfLaylaWaLayla/1300Anonymous.AlfLaylaWaLayla.Alwaraq0000026-ara1",
+      "size_bytes": 5504468,
+      "checksum_sha256": "cfcad043ea639e4dca21777f96dafcd2a93e71731102bc07bc3dfa90f6f3cc49",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

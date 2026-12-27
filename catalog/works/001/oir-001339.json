@@ -1,0 +1,48 @@
+{
+  "id": "oir-001339",
+  "slug": "0350-ahmad-ibn-kamil-ibn-khalaf-fawaid",
+  "title": {
+    "canonical": "Fawaid",
+    "ar": "فوائد حسان ومقتل عثمان لأحمد بن كامل بن خلف"
+  },
+  "author": {
+    "canonical": "Ahmad ibn Kamil ibn Khalaf",
+    "ar": "أحمد بن كامل بن خلف"
+  },
+  "aliases": [],
+  "author_death_hijri": 350,
+  "author_death_ce": 961,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0350AhmadIbnKamilIbnKhalaf.Fawaid.ShamAY0032785-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0350AhmadIbnKamilIbnKhalaf/0350AhmadIbnKamilIbnKhalaf.Fawaid/0350AhmadIbnKamilIbnKhalaf.Fawaid.ShamAY0032785-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0350/0350AhmadIbnKamilIbnKhalaf.Fawaid.ShamAY0032785-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0350AhmadIbnKamilIbnKhalaf/0350AhmadIbnKamilIbnKhalaf.Fawaid/0350AhmadIbnKamilIbnKhalaf.Fawaid.ShamAY0032785-ara1",
+      "size_bytes": 38995,
+      "checksum_sha256": "5da9a3a6a52df64a37cca7b84bcd74898da3927c1411d9ba159556d3c2694c9b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

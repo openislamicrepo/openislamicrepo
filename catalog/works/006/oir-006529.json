@@ -1,0 +1,49 @@
+{
+  "id": "oir-006529",
+  "slug": "1231-sayyid-ali-tabatabai-riyad-masail",
+  "title": {
+    "canonical": "Riyad Masail",
+    "ar": "رياض المسائل"
+  },
+  "author": {
+    "canonical": "Sayyid Ali Tabatabai",
+    "ar": "السيد علي الطباطبائي"
+  },
+  "aliases": [],
+  "author_death_hijri": 1231,
+  "author_death_ce": 1816,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1231SayyidCaliTabatabai.RiyadMasail.Shia000277Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1231SayyidCaliTabatabai/1231SayyidCaliTabatabai.RiyadMasail/1231SayyidCaliTabatabai.RiyadMasail.Shia000277Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1231/1231SayyidCaliTabatabai.RiyadMasail.Shia000277Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1231SayyidCaliTabatabai/1231SayyidCaliTabatabai.RiyadMasail/1231SayyidCaliTabatabai.RiyadMasail.Shia000277Vols-ara1",
+      "size_bytes": 13306451,
+      "checksum_sha256": "18672311b884eb105ee8ac50edf4ace3580b23c7cf4e39e9c730fa0a916f569a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مؤسسة النشر الإسلامي | رمضان المبارك 1412"
+    }
+  ]
+}

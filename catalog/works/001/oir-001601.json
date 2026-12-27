@@ -1,0 +1,73 @@
+{
+  "id": "oir-001601",
+  "slug": "0380-khalidiyyan-ashbah-wa-nazair",
+  "title": {
+    "canonical": "Ashbah Wa Nazair",
+    "ar": "الأشباه والنظائر من أشعار المتقدمين"
+  },
+  "author": {
+    "canonical": "Khalidiyyan",
+    "ar": "الخالديان"
+  },
+  "aliases": [
+    "حماسة الخالديين = بالأشباه والنظائر من أشعار المتقدمين والجاهليين والمخضرمين"
+  ],
+  "author_death_hijri": 380,
+  "author_death_ce": 990,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0380Khalidiyyan.AshbahWaNazair.JK010747-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0380Khalidiyyan/0380Khalidiyyan.AshbahWaNazair/0380Khalidiyyan.AshbahWaNazair.JK010747-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0380/0380Khalidiyyan.AshbahWaNazair.JK010747-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0380Khalidiyyan/0380Khalidiyyan.AshbahWaNazair/0380Khalidiyyan.AshbahWaNazair.JK010747-ara1",
+      "size_bytes": 785225,
+      "checksum_sha256": "cecc79b9d2a6d56529edac5bd8b4ef41fbf6d3c94ed53f0d48a7be4d99849697",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0380Khalidiyyan.AshbahWaNazair.Shamela0010806-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0380Khalidiyyan/0380Khalidiyyan.AshbahWaNazair/0380Khalidiyyan.AshbahWaNazair.Shamela0010806-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0380/0380Khalidiyyan.AshbahWaNazair.Shamela0010806-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0380Khalidiyyan/0380Khalidiyyan.AshbahWaNazair/0380Khalidiyyan.AshbahWaNazair.Shamela0010806-ara1",
+      "size_bytes": 786032,
+      "checksum_sha256": "6dcee7cd01cec3655c1bc03d45ac5856374450b5df9de808522e96f5606a9587",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الدكتور محمد علي دقة | 1995 | وزارة الثقافة، الجمهورية العربية السورية"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "oir-006188",
+  "slug": "1100-mustafa-tafrishi-naqd-rijal",
+  "title": {
+    "canonical": "Naqd Rijal",
+    "ar": "نقد الرجال"
+  },
+  "author": {
+    "canonical": "Mustafa Tafrishi",
+    "ar": "التفرشي"
+  },
+  "aliases": [],
+  "author_death_hijri": 1100,
+  "author_death_ce": 1689,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "rijal",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1100MustafaTafrishi.NaqdRijal.Shia002948Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1100MustafaTafrishi/1100MustafaTafrishi.NaqdRijal/1100MustafaTafrishi.NaqdRijal.Shia002948Vols-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1100/1100MustafaTafrishi.NaqdRijal.Shia002948Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1100MustafaTafrishi/1100MustafaTafrishi.NaqdRijal/1100MustafaTafrishi.NaqdRijal.Shia002948Vols-ara1.completed",
+      "size_bytes": 2173203,
+      "checksum_sha256": "2787a23def986746af2d562437fd6b0fefe241d915d90bf8e650e98c3ef6c372",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/891689710 | مؤسسة آل البيت عليهم السلام لإحياء التراث | شوال 1418"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1100MustafaTafrishi.NaqdRijal.Zaydiyya0000243-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1100MustafaTafrishi/1100MustafaTafrishi.NaqdRijal/1100MustafaTafrishi.NaqdRijal.Zaydiyya0000243-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1100/1100MustafaTafrishi.NaqdRijal.Zaydiyya0000243-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1100MustafaTafrishi/1100MustafaTafrishi.NaqdRijal/1100MustafaTafrishi.NaqdRijal.Zaydiyya0000243-ara1",
+      "size_bytes": 3896729,
+      "checksum_sha256": "c17e845eec33241e206d78f3acd429aa8faf886e38598119c6d4c2391acd3058",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

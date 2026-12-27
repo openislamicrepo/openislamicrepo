@@ -1,0 +1,71 @@
+{
+  "id": "oir-006069",
+  "slug": "1057-ibn-allan-dalil-falihin",
+  "title": {
+    "canonical": "Dalil Falihin",
+    "ar": "دليل الفالحين لطرق رياض الصالحين"
+  },
+  "author": {
+    "canonical": "Ibn Allan",
+    "ar": "محمد علي بن محمد بن علان بن إبراهيم البكري الصديقي الشافعي"
+  },
+  "aliases": [],
+  "author_death_hijri": 1057,
+  "author_death_ce": 1647,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith-commentary",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1057IbnCallan.DalilFalihin.Shamela0000140-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1057IbnCallan/1057IbnCallan.DalilFalihin/1057IbnCallan.DalilFalihin.Shamela0000140-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1057/1057IbnCallan.DalilFalihin.Shamela0000140-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1057IbnCallan/1057IbnCallan.DalilFalihin/1057IbnCallan.DalilFalihin.Shamela0000140-ara1",
+      "size_bytes": 6679701,
+      "checksum_sha256": "3273dab3dfcf980e004f27611b30bd36681daaec82d645a1931903a537a3d999",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دار المعرفة للطباعة والنشر والتوزيع، بيروت - لبنان"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1057IbnCallan.DalilFalihin.JK010830-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1057IbnCallan/1057IbnCallan.DalilFalihin/1057IbnCallan.DalilFalihin.JK010830-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1057/1057IbnCallan.DalilFalihin.JK010830-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1057IbnCallan/1057IbnCallan.DalilFalihin/1057IbnCallan.DalilFalihin.JK010830-ara1",
+      "size_bytes": 1844605,
+      "checksum_sha256": "73c92355863a18216f5ffa6da74fd860851dfbd37e1ecf70bc84ff78ead047a9",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

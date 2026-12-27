@@ -1,0 +1,49 @@
+{
+  "id": "oir-001972",
+  "slug": "0414-abu-hayyan-tawhidi-muqabasat",
+  "title": {
+    "canonical": "Muqabasat",
+    "ar": "المقابسات"
+  },
+  "author": {
+    "canonical": "al-Tawhidi",
+    "ar": "التوحيدي"
+  },
+  "aliases": [],
+  "author_death_hijri": 414,
+  "author_death_ce": 1023,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0414AbuHayyanTawhidi.Muqabasat.Shamela0010916-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0414AbuHayyanTawhidi/0414AbuHayyanTawhidi.Muqabasat/0414AbuHayyanTawhidi.Muqabasat.Shamela0010916-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0414/0414AbuHayyanTawhidi.Muqabasat.Shamela0010916-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0414AbuHayyanTawhidi/0414AbuHayyanTawhidi.Muqabasat/0414AbuHayyanTawhidi.Muqabasat.Shamela0010916-ara1",
+      "size_bytes": 601757,
+      "checksum_sha256": "b98a15f2e3e8ec2a22a6265210e4f568f7dde3129566b11ce5c70527ae8332b2",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "حسن السندوبي | دار سعاد الصباح"
+    }
+  ]
+}

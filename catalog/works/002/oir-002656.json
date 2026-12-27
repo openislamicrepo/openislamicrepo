@@ -1,0 +1,73 @@
+{
+  "id": "oir-002656",
+  "slug": "0497-ibn-faraj-ibn-talla-qurtubi-aqdiyat-rasul",
+  "title": {
+    "canonical": "Aqdiyat Rasul",
+    "ar": "أقضية رسول الله"
+  },
+  "author": {
+    "canonical": "Ibn Faraj Ibn Talla Qurtubi",
+    "ar": "ابن طلاع القرطبي"
+  },
+  "aliases": [
+    "أقضية رسول الله صلى الله عليه وآله وسلم"
+  ],
+  "author_death_hijri": 497,
+  "author_death_ce": 1104,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0497IbnFarajIbnTallacQurtubi.AqdiyatRasul.Masaha001838-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0497IbnFarajIbnTallacQurtubi/0497IbnFarajIbnTallacQurtubi.AqdiyatRasul/0497IbnFarajIbnTallacQurtubi.AqdiyatRasul.Masaha001838-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0497/0497IbnFarajIbnTallacQurtubi.AqdiyatRasul.Masaha001838-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0497IbnFarajIbnTallacQurtubi/0497IbnFarajIbnTallacQurtubi.AqdiyatRasul/0497IbnFarajIbnTallacQurtubi.AqdiyatRasul.Masaha001838-ara1",
+      "size_bytes": 409499,
+      "checksum_sha256": "856eee4ea8fdba93de6dc395cbf185fd767e3cbdd8b408320afd4ed0c9606ac7",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0497IbnFarajIbnTallacQurtubi.AqdiyatRasul.Shamela0009769-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0497IbnFarajIbnTallacQurtubi/0497IbnFarajIbnTallacQurtubi.AqdiyatRasul/0497IbnFarajIbnTallacQurtubi.AqdiyatRasul.Shamela0009769-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0497/0497IbnFarajIbnTallacQurtubi.AqdiyatRasul.Shamela0009769-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0497IbnFarajIbnTallacQurtubi/0497IbnFarajIbnTallacQurtubi.AqdiyatRasul/0497IbnFarajIbnTallacQurtubi.AqdiyatRasul.Shamela0009769-ara1",
+      "size_bytes": 423654,
+      "checksum_sha256": "5edf8321972c4f1ddfc633c3494fbeb02c1b1a0acf45170cd0c582092571eab5",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "1426 هـ | دار الكتاب العربي - بيروت"
+    }
+  ]
+}

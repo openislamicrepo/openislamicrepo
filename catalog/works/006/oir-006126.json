@@ -1,0 +1,49 @@
+{
+  "id": "oir-006126",
+  "slug": "1082-rafi-din-naini-hashiya-ala-usul-kafi",
+  "title": {
+    "canonical": "Hashiya Ala Usul Kafi",
+    "ar": "الحاشية على أصول الكافي"
+  },
+  "author": {
+    "canonical": "Rafi Din Naini",
+    "ar": "رفيع الدين محمد بن حيدر النائيني"
+  },
+  "aliases": [],
+  "author_death_hijri": 1082,
+  "author_death_ce": 1671,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1082RaficDinNaini.HashiyaCalaUsulKafi.Shia001186-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1082RaficDinNaini/1082RaficDinNaini.HashiyaCalaUsulKafi/1082RaficDinNaini.HashiyaCalaUsulKafi.Shia001186-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1082/1082RaficDinNaini.HashiyaCalaUsulKafi.Shia001186-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1082RaficDinNaini/1082RaficDinNaini.HashiyaCalaUsulKafi/1082RaficDinNaini.HashiyaCalaUsulKafi.Shia001186-ara1",
+      "size_bytes": 1748201,
+      "checksum_sha256": "331f219aa00a7e0aba0ec97d984cf5a120864ad4d737e751969094b28abdf385",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد حسين الدرايتي | 1424 - 1382ش"
+    }
+  ]
+}

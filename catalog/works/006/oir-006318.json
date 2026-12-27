@@ -1,0 +1,49 @@
+{
+  "id": "oir-006318",
+  "slug": "1162-abd-rahman-balfaqih-arbaun-hadith",
+  "title": {
+    "canonical": "Arbaun Hadith",
+    "ar": "أربعون حديثا في فضل القرآن للحسيني"
+  },
+  "author": {
+    "canonical": "Abd Rahman Balfaqih",
+    "ar": "عبد الرحمن بن عبد الله بلفقيه الحسيني التريمي الحضرمي (1162 ه)"
+  },
+  "aliases": [],
+  "author_death_hijri": 1162,
+  "author_death_ce": 1749,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "ulum-al-quran",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1162CabdRahmanBalfaqih.ArbacunHadith.ShamAY0033541-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1162CabdRahmanBalfaqih/1162CabdRahmanBalfaqih.ArbacunHadith/1162CabdRahmanBalfaqih.ArbacunHadith.ShamAY0033541-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1162/1162CabdRahmanBalfaqih.ArbacunHadith.ShamAY0033541-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1162CabdRahmanBalfaqih/1162CabdRahmanBalfaqih.ArbacunHadith/1162CabdRahmanBalfaqih.ArbacunHadith.ShamAY0033541-ara1",
+      "size_bytes": 68568,
+      "checksum_sha256": "d3240d929cae0ac16d436fbe7011872018a49c1e6fdb46ec7552a42bb953d593",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد بن أبي بكر بن عبد الله باذيب | الأولى 1426 ه - 2005 م | دار البشائر الإسلامية [ضمن سلسلة لقاء العشر الأواخر (81)]"
+    }
+  ]
+}

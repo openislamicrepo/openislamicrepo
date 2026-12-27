@@ -1,0 +1,72 @@
+{
+  "id": "oir-006000",
+  "slug": "1033-mari-karmi-aqawil-thiqat",
+  "title": {
+    "canonical": "Aqawil Thiqat",
+    "ar": "أقاويل الثقات في تأويل الأسماء والصفات والآيات المحكمات والمشتبهات"
+  },
+  "author": {
+    "canonical": "Mari Karmi",
+    "ar": "مرعي بن يوسف بن أبى بكر بن أحمد الكرمى المقدسي الحنبلى"
+  },
+  "aliases": [],
+  "author_death_hijri": 1033,
+  "author_death_ce": 1624,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1033MarciKarmi.AqawilThiqat.JK000331-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1033MarciKarmi/1033MarciKarmi.AqawilThiqat/1033MarciKarmi.AqawilThiqat.JK000331-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1033/1033MarciKarmi.AqawilThiqat.JK000331-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1033MarciKarmi/1033MarciKarmi.AqawilThiqat/1033MarciKarmi.AqawilThiqat.JK000331-ara1",
+      "size_bytes": 314048,
+      "checksum_sha256": "0d9dfa278a1710218ed691565cefdd85cfdf88e897d94121e5468d48a41e0778",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "شعيب الأرناؤوط | بيروت | 1406 | مؤسسة الرسالة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1033MarciKarmi.AqawilThiqat.Shamela0006454-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1033MarciKarmi/1033MarciKarmi.AqawilThiqat/1033MarciKarmi.AqawilThiqat.Shamela0006454-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1033/1033MarciKarmi.AqawilThiqat.Shamela0006454-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1033MarciKarmi/1033MarciKarmi.AqawilThiqat/1033MarciKarmi.AqawilThiqat.Shamela0006454-ara1",
+      "size_bytes": 312047,
+      "checksum_sha256": "4a373fda117731e7c16b2200e78736e093d8ff661f11201df250df79fcefeb09",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "شعيب الأرناؤوط | مؤسسة الرسالة - بيروت"
+    }
+  ]
+}

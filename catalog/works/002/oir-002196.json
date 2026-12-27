@@ -1,0 +1,49 @@
+{
+  "id": "oir-002196",
+  "slug": "0439-ibn-muhammad-khallal-akhbar-thuqala",
+  "title": {
+    "canonical": "Akhbar Thuqala",
+    "ar": "أخبار الثقلاء للخلال"
+  },
+  "author": {
+    "canonical": "Ibn Muhammad Khallal",
+    "ar": "أبو محمد الحسن بن محمد بن الحسن بن علي البغدادي الخلال"
+  },
+  "aliases": [],
+  "author_death_hijri": 439,
+  "author_death_ce": 1047,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0439IbnMuhammadKhallal.AkhbarThuqala.Shamela0026758-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0439IbnMuhammadKhallal/0439IbnMuhammadKhallal.AkhbarThuqala/0439IbnMuhammadKhallal.AkhbarThuqala.Shamela0026758-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0439/0439IbnMuhammadKhallal.AkhbarThuqala.Shamela0026758-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0439IbnMuhammadKhallal/0439IbnMuhammadKhallal.AkhbarThuqala/0439IbnMuhammadKhallal.AkhbarThuqala.Shamela0026758-ara1",
+      "size_bytes": 12787,
+      "checksum_sha256": "4cf34b90608feb0bb0795764b04742c2b856d996e1b04b1b84d4e9dc523fc14d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "نظام محمد صاح يعقوبي | دار البشائر الإسلامية [ضمن سلسلة لقاء العشر الأواخر بالمسجد الحرام (87)]"
+    }
+  ]
+}

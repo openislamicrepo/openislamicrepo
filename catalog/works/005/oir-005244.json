@@ -1,0 +1,49 @@
+{
+  "id": "oir-005244",
+  "slug": "0854-ibn-arabshah-talif-tahir",
+  "title": {
+    "canonical": "Talif Tahir",
+    "ar": "التأليف الطاهر في شيم الملك الظاهر القائم بنصرة الحقق أبي سعيد جقمق"
+  },
+  "author": {
+    "canonical": "Ibn Arabshah",
+    "ar": "ابن عربشاه"
+  },
+  "aliases": [],
+  "author_death_hijri": 854,
+  "author_death_ce": 1450,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0854IbnCarabshah.TalifTahir.MMS00020-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0854IbnCarabshah/0854IbnCarabshah.TalifTahir/0854IbnCarabshah.TalifTahir.MMS00020-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0854/0854IbnCarabshah.TalifTahir.MMS00020-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0854IbnCarabshah/0854IbnCarabshah.TalifTahir/0854IbnCarabshah.TalifTahir.MMS00020-ara1",
+      "size_bytes": 703721,
+      "checksum_sha256": "6108166fc5053a1ba2cad46ca8fe700a6a52ce360a66e05ce2892c701ad07094",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "/ | /"
+    }
+  ]
+}

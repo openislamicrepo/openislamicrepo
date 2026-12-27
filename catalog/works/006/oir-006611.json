@@ -1,0 +1,47 @@
+{
+  "id": "oir-006611",
+  "slug": "1264-ali-nabhani-tanufi-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "ar": "ديوان التنوفي لعلي النبهاني"
+  },
+  "author": {
+    "canonical": "Ali Nabhani Tanufi"
+  },
+  "aliases": [],
+  "author_death_hijri": 1264,
+  "author_death_ce": 1848,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1264CaliNabhaniTanufi.Diwan.ShamIbadiyya0000654-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1264CaliNabhaniTanufi/1264CaliNabhaniTanufi.Diwan/1264CaliNabhaniTanufi.Diwan.ShamIbadiyya0000654-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1264/1264CaliNabhaniTanufi.Diwan.ShamIbadiyya0000654-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1264CaliNabhaniTanufi/1264CaliNabhaniTanufi.Diwan/1264CaliNabhaniTanufi.Diwan.ShamIbadiyya0000654-ara1",
+      "size_bytes": 76090,
+      "checksum_sha256": "d58c20b2a62da91b37318a56711cb9709f569ac9bf7bed1a2da53da3f76b043d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "id": "oir-005541",
+  "slug": "0911-suyuti-itmam-diraya",
+  "title": {
+    "canonical": "Itmam Diraya",
+    "ar": "اتمام الدراية لقراء النقاية"
+  },
+  "author": {
+    "canonical": "Jalal al-Din al-Suyuti",
+    "ar": "جلال الدين السيوطي",
+    "tr": "Celâleddin es-Süyûtî"
+  },
+  "aliases": [],
+  "author_death_hijri": 911,
+  "author_death_ce": 1505,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "bibliography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0911Suyuti.ItmamDiraya.JK001046-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0911Suyuti/0911Suyuti.ItmamDiraya/0911Suyuti.ItmamDiraya.JK001046-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0911/0911Suyuti.ItmamDiraya.JK001046-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0911Suyuti/0911Suyuti.ItmamDiraya/0911Suyuti.ItmamDiraya.JK001046-ara1",
+      "size_bytes": 524357,
+      "checksum_sha256": "225959ef68bd79a0c01e8a15b42d6b7bf48c36e8a63a35aa424da645435a9e49",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الشيخ إبراهيم العجوز | بيروت | 1405هـ 1985م | دار الكتب العلمية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0911Suyuti.ItmamDiraya.Shamela0010733-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0911Suyuti/0911Suyuti.ItmamDiraya/0911Suyuti.ItmamDiraya.Shamela0010733-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0911/0911Suyuti.ItmamDiraya.Shamela0010733-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0911Suyuti/0911Suyuti.ItmamDiraya/0911Suyuti.ItmamDiraya.Shamela0010733-ara1",
+      "size_bytes": 521895,
+      "checksum_sha256": "02205c08eb89c9afebbcbbbbd6283dd6633168e80fb32017f7553edd9ca3c69a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الشيخ إبراهيم العجوز | دار الكتب العلمية - بيروت"
+    }
+  ]
+}

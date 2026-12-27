@@ -1,0 +1,72 @@
+{
+  "id": "oir-003215",
+  "slug": "0595-ibn-rushd-hafid-talkhis-hass-li-aristu",
+  "title": {
+    "canonical": "Talkhis Hass Li Aristu",
+    "ar": "تلخيص كتاب الحاس والمحسوس لأرسطو"
+  },
+  "author": {
+    "canonical": "Ibn Rushd al-Hafid (Averroes)",
+    "ar": "ابن رشد الحفيد",
+    "tr": "İbn Rüşd"
+  },
+  "aliases": [],
+  "author_death_hijri": 595,
+  "author_death_ce": 1198,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "philosophy",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0595IbnRushdHafid.TalkhisHassLiAristu.GRAR000033-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0595IbnRushdHafid/0595IbnRushdHafid.TalkhisHassLiAristu/0595IbnRushdHafid.TalkhisHassLiAristu.GRAR000033-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0595/0595IbnRushdHafid.TalkhisHassLiAristu.GRAR000033-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0595IbnRushdHafid/0595IbnRushdHafid.TalkhisHassLiAristu/0595IbnRushdHafid.TalkhisHassLiAristu.GRAR000033-ara1",
+      "size_bytes": 139011,
+      "checksum_sha256": "55cc4476ba69826848062207a1b2b0730490e6ecef2fc779d2a33d03e5e6d454",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/122868795 | https://www .graeco-arabic-studies.org/single-text/text/badawi-48.html"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0595IbnRushdHafid.TalkhisHassLiAristu.ALCorpus00022-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0595IbnRushdHafid/0595IbnRushdHafid.TalkhisHassLiAristu/0595IbnRushdHafid.TalkhisHassLiAristu.ALCorpus00022-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0595/0595IbnRushdHafid.TalkhisHassLiAristu.ALCorpus00022-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0595IbnRushdHafid/0595IbnRushdHafid.TalkhisHassLiAristu/0595IbnRushdHafid.TalkhisHassLiAristu.ALCorpus00022-ara1",
+      "size_bytes": 146160,
+      "checksum_sha256": "368dc4ef8cdeceb9940e37e53126a5b9fab7be2e84d0258ca7fec3ec0fe8337e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

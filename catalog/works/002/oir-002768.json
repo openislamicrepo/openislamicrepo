@@ -1,0 +1,49 @@
+{
+  "id": "oir-002768",
+  "slug": "0510-ibn-masud-baghawi-tahdhib-fiqh-shafii",
+  "title": {
+    "canonical": "Tahdhib Fiqh Shafii",
+    "ar": "التهذيب في فقه الإمام الشافعي"
+  },
+  "author": {
+    "canonical": "Ibn Masud Baghawi",
+    "ar": "محيي السنة، أبو محمد الحسين بن مسعود بن محمد بن الفراء البغوي الشافعي"
+  },
+  "aliases": [],
+  "author_death_hijri": 510,
+  "author_death_ce": 1116,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0510IbnMascudBaghawi.TahdhibFiqhShafici.Sham19Y0017885-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0510IbnMascudBaghawi/0510IbnMascudBaghawi.TahdhibFiqhShafici/0510IbnMascudBaghawi.TahdhibFiqhShafici.Sham19Y0017885-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0510/0510IbnMascudBaghawi.TahdhibFiqhShafici.Sham19Y0017885-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0510IbnMascudBaghawi/0510IbnMascudBaghawi.TahdhibFiqhShafici/0510IbnMascudBaghawi.TahdhibFiqhShafici.Sham19Y0017885-ara1",
+      "size_bytes": 7747129,
+      "checksum_sha256": "b65bcd11cc45537244c934795a33efcda6a01a69f22701200767d3b2e2c2b5c1",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عادل أحمد عبد الموجود، علي محمد معوض | الأولى، 1418 ه - 1997 م | دار الكتب العلمية"
+    }
+  ]
+}

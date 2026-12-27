@@ -1,0 +1,49 @@
+{
+  "id": "oir-002529",
+  "slug": "0471-abu-qasim-zanjani-fawaid",
+  "title": {
+    "canonical": "Fawaid",
+    "ar": "المنتقى من فوائد أبي القاسم الزنجاني"
+  },
+  "author": {
+    "canonical": "Abu Qasim Zanjani",
+    "ar": "الزنجاني، أبو القاسم"
+  },
+  "aliases": [],
+  "author_death_hijri": 471,
+  "author_death_ce": 1079,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0471AbuQasimZanjani.Fawaid.ShamAY0033712-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0471AbuQasimZanjani/0471AbuQasimZanjani.Fawaid/0471AbuQasimZanjani.Fawaid.ShamAY0033712-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0471/0471AbuQasimZanjani.Fawaid.ShamAY0033712-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0471AbuQasimZanjani/0471AbuQasimZanjani.Fawaid/0471AbuQasimZanjani.Fawaid.ShamAY0033712-ara1",
+      "size_bytes": 59111,
+      "checksum_sha256": "755f9b6cedd3b92d114301ed0bfa8aed02875b7bd5738f9d78e84001557a99ad",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "بدر العمراني الطنجي | الأولى 1433 ه - 2012 م | دار الحديث الكتانية"
+    }
+  ]
+}

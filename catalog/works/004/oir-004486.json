@@ -1,0 +1,50 @@
+{
+  "id": "oir-004486",
+  "slug": "0748-dhahabi-tarjamat-imam-muslim",
+  "title": {
+    "canonical": "Tarjamat Imam Muslim",
+    "ar": "ترجمة الإمام مسلم ورواة صحيحه"
+  },
+  "author": {
+    "canonical": "Shams al-Din al-Dhahabi",
+    "ar": "شمس الدين الذهبي",
+    "tr": "Şemseddin ez-Zehebî"
+  },
+  "aliases": [],
+  "author_death_hijri": 748,
+  "author_death_ce": 1348,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0748Dhahabi.TarjamatImamMuslim.Shamela0029830-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0748Dhahabi/0748Dhahabi.TarjamatImamMuslim/0748Dhahabi.TarjamatImamMuslim.Shamela0029830-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0748/0748Dhahabi.TarjamatImamMuslim.Shamela0029830-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0748Dhahabi/0748Dhahabi.TarjamatImamMuslim/0748Dhahabi.TarjamatImamMuslim.Shamela0029830-ara1",
+      "size_bytes": 17080,
+      "checksum_sha256": "5f6b017fea5bdca8703f27651a9b428d5f636123c81fc1b407fcedd307b68400",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أبو يحيى عبد الله الكندري-أبو حمد هادي المري | ابن حزم - بيروت"
+    }
+  ]
+}

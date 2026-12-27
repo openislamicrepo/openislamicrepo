@@ -1,0 +1,72 @@
+{
+  "id": "oir-003193",
+  "slug": "0590-ibn-nasr-jalal-din-shayzari-manhaj-masluk",
+  "title": {
+    "canonical": "Manhaj Masluk",
+    "ar": "المنهج المسلوك في سياسة الملوك"
+  },
+  "author": {
+    "canonical": "Ibn Nasr Jalal Din Shayzari",
+    "ar": "عبد الرحمن بن نصر بن عبد الله، أبو النجيب، جلال الدين العدوي الشيزري الشافعي"
+  },
+  "aliases": [],
+  "author_death_hijri": 590,
+  "author_death_ce": 1194,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0590IbnNasrJalalDinShayzari.ManhajMasluk.JK001189-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0590IbnNasrJalalDinShayzari/0590IbnNasrJalalDinShayzari.ManhajMasluk/0590IbnNasrJalalDinShayzari.ManhajMasluk.JK001189-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0590/0590IbnNasrJalalDinShayzari.ManhajMasluk.JK001189-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0590IbnNasrJalalDinShayzari/0590IbnNasrJalalDinShayzari.ManhajMasluk/0590IbnNasrJalalDinShayzari.ManhajMasluk.JK001189-ara1.mARkdown",
+      "size_bytes": 373491,
+      "checksum_sha256": "0408583de6dc8a40bc2bc43ba68f581ddb48521c47358e8376443fd0384e5601",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/31951000 | علي عبد الله الموسى | الزرقاء | 1407هـ- 1987م | مكتبة المنار"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0590IbnNasrJalalDinShayzari.ManhajMasluk.Shamela0007235-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0590IbnNasrJalalDinShayzari/0590IbnNasrJalalDinShayzari.ManhajMasluk/0590IbnNasrJalalDinShayzari.ManhajMasluk.Shamela0007235-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0590/0590IbnNasrJalalDinShayzari.ManhajMasluk.Shamela0007235-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0590IbnNasrJalalDinShayzari/0590IbnNasrJalalDinShayzari.ManhajMasluk/0590IbnNasrJalalDinShayzari.ManhajMasluk.Shamela0007235-ara1",
+      "size_bytes": 375380,
+      "checksum_sha256": "b0dd99a27f626dba40be60e69f60673f24fb588375ea80e7dfb713e7c2dade45",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "علي عبد الله الموسى | مكتبة المنار - الزرقاء"
+    }
+  ]
+}

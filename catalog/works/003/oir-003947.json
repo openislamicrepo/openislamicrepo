@@ -1,0 +1,49 @@
+{
+  "id": "oir-003947",
+  "slug": "0686-muhammad-ibn-muhammad-nasafi-sharh-asas-kiyasa",
+  "title": {
+    "canonical": "Sharh Asas Kiyasa",
+    "ar": "شرح أساس الكياسة"
+  },
+  "author": {
+    "canonical": "Muhammad ibn Muhammad al-Nasafi",
+    "ar": "محمد بن محمد النسفي"
+  },
+  "aliases": [],
+  "author_death_hijri": 686,
+  "author_death_ce": 1287,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0686MuhammadIbnMuhammadNasafi.SharhAsasKiyasa.AOCP20251104078-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0686MuhammadIbnMuhammadNasafi/0686MuhammadIbnMuhammadNasafi.SharhAsasKiyasa/0686MuhammadIbnMuhammadNasafi.SharhAsasKiyasa.AOCP20251104078-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0686/0686MuhammadIbnMuhammadNasafi.SharhAsasKiyasa.AOCP20251104078-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0686MuhammadIbnMuhammadNasafi/0686MuhammadIbnMuhammadNasafi.SharhAsasKiyasa/0686MuhammadIbnMuhammadNasafi.SharhAsasKiyasa.AOCP20251104078-ara1",
+      "size_bytes": 918141,
+      "checksum_sha256": "64f058fb0ad6b73b295e6fe4fb67db17df973ecf3a00dd78d2ab0ab042dcd109",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "uncorrected_ocr": true
+    }
+  ]
+}

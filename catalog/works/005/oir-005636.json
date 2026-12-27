@@ -1,0 +1,49 @@
+{
+  "id": "oir-005636",
+  "slug": "0918-ibn-qasim-shams-din-ghazzi-fath-qarib",
+  "title": {
+    "canonical": "Fath Qarib",
+    "ar": "فتح القريب المجيب في شرح ألفاظ التقريب = القول المختار في شرح غاية الاختصار (ويعرف بشرح ابن قاسم على متن أبي شجاع)"
+  },
+  "author": {
+    "canonical": "Ibn Qasim Shams Din Ghazzi",
+    "ar": "محمد بن قاسم بن محمد بن محمد، أبو عبد الله، شمس الدين الغزي"
+  },
+  "aliases": [],
+  "author_death_hijri": 918,
+  "author_death_ce": 1512,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0918IbnQasimShamsDinGhazzi.FathQarib.Shamela0035120-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0918IbnQasimShamsDinGhazzi/0918IbnQasimShamsDinGhazzi.FathQarib/0918IbnQasimShamsDinGhazzi.FathQarib.Shamela0035120-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0918/0918IbnQasimShamsDinGhazzi.FathQarib.Shamela0035120-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0918IbnQasimShamsDinGhazzi/0918IbnQasimShamsDinGhazzi.FathQarib/0918IbnQasimShamsDinGhazzi.FathQarib.Shamela0035120-ara1",
+      "size_bytes": 415652,
+      "checksum_sha256": "b807168d09b941cd7f489e28be9ecddc661483de32e673779305dbbaedf6cb86",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الجفان والجابي للطباعة والنشر، دار ابن حزم للطباعة والنشر والتوزيع، بيروت - لبنان"
+    }
+  ]
+}

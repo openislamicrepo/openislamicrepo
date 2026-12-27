@@ -1,0 +1,72 @@
+{
+  "id": "oir-005904",
+  "slug": "1004-shams-din-ramli-ghayat-bayan",
+  "title": {
+    "canonical": "Ghayat Bayan",
+    "ar": "غاية البيان شرح زبد ابن رسلان"
+  },
+  "author": {
+    "canonical": "Shams Din Ramli",
+    "ar": "شمس الدين محمد بن أبي العباس أحمد بن حمزة شهاب الدين الرملي"
+  },
+  "aliases": [],
+  "author_death_hijri": 1004,
+  "author_death_ce": 1596,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1004ShamsDinRamli.GhayatBayan.JK000172-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1004ShamsDinRamli/1004ShamsDinRamli.GhayatBayan/1004ShamsDinRamli.GhayatBayan.JK000172-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1004/1004ShamsDinRamli.GhayatBayan.JK000172-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1004ShamsDinRamli/1004ShamsDinRamli.GhayatBayan/1004ShamsDinRamli.GhayatBayan.JK000172-ara1",
+      "size_bytes": 1843878,
+      "checksum_sha256": "65ea883a6516d9e8e3e6a5668233dce5ffd036031f8a614f4377da45f8aa0a26",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "بيروت | دار المعرفة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1004ShamsDinRamli.GhayatBayan.Shamela0006136-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1004ShamsDinRamli/1004ShamsDinRamli.GhayatBayan/1004ShamsDinRamli.GhayatBayan.Shamela0006136-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1004/1004ShamsDinRamli.GhayatBayan.Shamela0006136-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1004ShamsDinRamli/1004ShamsDinRamli.GhayatBayan/1004ShamsDinRamli.GhayatBayan.Shamela0006136-ara1",
+      "size_bytes": 1840969,
+      "checksum_sha256": "e8c041b0b4de62f9376cbd0559e0cd0a0d65ad83676ced17a9bb8501900324a8",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دار المعرفة - بيروت"
+    }
+  ]
+}

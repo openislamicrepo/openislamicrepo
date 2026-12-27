@@ -1,0 +1,74 @@
+{
+  "id": "oir-006420",
+  "slug": "1205-murtada-zabidi-idah-madarik",
+  "title": {
+    "canonical": "Idah Madarik",
+    "ar": "إيضاح المدارك في الإفصاح عن العواتك"
+  },
+  "author": {
+    "canonical": "Murtada Zabidi",
+    "ar": "الزبيدي، مرتضى"
+  },
+  "aliases": [
+    "ايضاح المدارك في الإفصاح عن العواتك للزبيدي"
+  ],
+  "author_death_hijri": 1205,
+  "author_death_ce": 1791,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "sira",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1205MurtadaZabidi.IdahMadarik.Sham19Y0013995-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1205MurtadaZabidi/1205MurtadaZabidi.IdahMadarik/1205MurtadaZabidi.IdahMadarik.Sham19Y0013995-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1205/1205MurtadaZabidi.IdahMadarik.Sham19Y0013995-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1205MurtadaZabidi/1205MurtadaZabidi.IdahMadarik/1205MurtadaZabidi.IdahMadarik.Sham19Y0013995-ara1",
+      "size_bytes": 26312,
+      "checksum_sha256": "e7e88ea08d886e339ac0e5ebf4ba8ce7a00ca17e3000ae62a0d390f1172906df",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الأولى، 1421 ه - 2000 م | دار البشائر الإسلامية للطباعة والنشر والتوزيع، بيروت - لبنان"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1205MurtadaZabidi.IdahMadarik.ShamAY0036056-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1205MurtadaZabidi/1205MurtadaZabidi.IdahMadarik/1205MurtadaZabidi.IdahMadarik.ShamAY0036056-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1205/1205MurtadaZabidi.IdahMadarik.ShamAY0036056-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1205MurtadaZabidi/1205MurtadaZabidi.IdahMadarik/1205MurtadaZabidi.IdahMadarik.ShamAY0036056-ara1",
+      "size_bytes": 58382,
+      "checksum_sha256": "e256ed171de7cfbc1d34e11aaa89e8993e352413e1fa200604170e13daeb0e4d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الدكتور جميل عبدالله عويضة"
+    }
+  ]
+}

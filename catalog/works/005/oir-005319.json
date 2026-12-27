@@ -1,0 +1,73 @@
+{
+  "id": "oir-005319",
+  "slug": "0879-muhyi-din-kafiyaji-mukhtasar-fi-ilm-athar",
+  "title": {
+    "canonical": "Mukhtasar Fi Ilm Athar",
+    "ar": "رسالتان في المصطلح 2"
+  },
+  "author": {
+    "canonical": "Muhyi Din Kafiyaji",
+    "ar": "الكافيجي"
+  },
+  "aliases": [
+    "المختصر في علم الأثر"
+  ],
+  "author_death_hijri": 879,
+  "author_death_ce": 1474,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0879MuhyiDinKafiyaji.MukhtasarFiCilmAthar.JK006971-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0879MuhyiDinKafiyaji/0879MuhyiDinKafiyaji.MukhtasarFiCilmAthar/0879MuhyiDinKafiyaji.MukhtasarFiCilmAthar.JK006971-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0879/0879MuhyiDinKafiyaji.MukhtasarFiCilmAthar.JK006971-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0879MuhyiDinKafiyaji/0879MuhyiDinKafiyaji.MukhtasarFiCilmAthar/0879MuhyiDinKafiyaji.MukhtasarFiCilmAthar.JK006971-ara1",
+      "size_bytes": 107479,
+      "checksum_sha256": "cc238ea2d1105444b6c89f519be8dedd49ffd6ed008b5ba476ece89bb71b1a4e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0879MuhyiDinKafiyaji.MukhtasarFiCilmAthar.Shamela0005975-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0879MuhyiDinKafiyaji/0879MuhyiDinKafiyaji.MukhtasarFiCilmAthar/0879MuhyiDinKafiyaji.MukhtasarFiCilmAthar.Shamela0005975-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0879/0879MuhyiDinKafiyaji.MukhtasarFiCilmAthar.Shamela0005975-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0879MuhyiDinKafiyaji/0879MuhyiDinKafiyaji.MukhtasarFiCilmAthar/0879MuhyiDinKafiyaji.MukhtasarFiCilmAthar.Shamela0005975-ara1",
+      "size_bytes": 107231,
+      "checksum_sha256": "915bed16a9c5466a6114e2329e6bea686c1715fb82bcea5cda1443b28459046c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "علي زوين | مكتبة الرشد - الرياض"
+    }
+  ]
+}

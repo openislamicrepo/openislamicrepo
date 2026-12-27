@@ -1,0 +1,50 @@
+{
+  "id": "oir-002693",
+  "slug": "0502-raghib-isbahani-adab-ikhtilat-nas",
+  "title": {
+    "canonical": "Adab Ikhtilat Nas"
+  },
+  "author": {
+    "canonical": "al-Raghib al-Isfahani",
+    "ar": "الراغب الأصفهاني",
+    "tr": "Râgıb el-İsfahânî"
+  },
+  "aliases": [],
+  "author_death_hijri": 502,
+  "author_death_ce": 1108,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0502RaghibIsbahani.AdabIkhtilatNas.EScr20120414-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0502RaghibIsbahani/0502RaghibIsbahani.AdabIkhtilatNas/0502RaghibIsbahani.AdabIkhtilatNas.EScr20120414-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0502/0502RaghibIsbahani.AdabIkhtilatNas.EScr20120414-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0502RaghibIsbahani/0502RaghibIsbahani.AdabIkhtilatNas/0502RaghibIsbahani.AdabIkhtilatNas.EScr20120414-ara1",
+      "size_bytes": 202553,
+      "checksum_sha256": "81fdb2e3920051247248d494b33abfeaa9dd101ba5f39b8adc71d2f67e27fe70",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/982091998",
+      "uncorrected_ocr": true
+    }
+  ]
+}

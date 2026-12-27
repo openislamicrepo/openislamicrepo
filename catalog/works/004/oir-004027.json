@@ -1,0 +1,49 @@
+{
+  "id": "oir-004027",
+  "slug": "0700-anonymous-tarikh-shahi-qarakhitayan",
+  "title": {
+    "canonical": "Tarikh Shahi Qarakhitayan"
+  },
+  "author": {
+    "canonical": "Muallif majhul",
+    "ar": "مؤلف مجهول"
+  },
+  "aliases": [],
+  "author_death_hijri": 700,
+  "author_death_ce": 1301,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0700Anonymous.TarikhShahiQarakhitayan.AOCP20250214593-per1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0700Anonymous/0700Anonymous.TarikhShahiQarakhitayan/0700Anonymous.TarikhShahiQarakhitayan.AOCP20250214593-per1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0700/0700Anonymous.TarikhShahiQarakhitayan.AOCP20250214593-per1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0700Anonymous/0700Anonymous.TarikhShahiQarakhitayan/0700Anonymous.TarikhShahiQarakhitayan.AOCP20250214593-per1",
+      "size_bytes": 816658,
+      "checksum_sha256": "ac18d0a475bc68d073dae64579e194f1ad9cac6542e43aa48c33c63342fab28f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://search.worldcat.org/title/37220697",
+      "uncorrected_ocr": true
+    }
+  ]
+}

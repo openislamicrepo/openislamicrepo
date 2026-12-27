@@ -1,0 +1,48 @@
+{
+  "id": "oir-003094",
+  "slug": "0576-abu-tahir-silafi-hadith",
+  "title": {
+    "canonical": "Hadith",
+    "ar": "قطعة في الحديث ومنه حديث الإسراء وغيره"
+  },
+  "author": {
+    "canonical": "Abu Tahir al-Silafi",
+    "ar": "أبو طاهر السلفي"
+  },
+  "aliases": [],
+  "author_death_hijri": 576,
+  "author_death_ce": 1180,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0576AbuTahirSilafi.Hadith.ShamAY0038063-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0576AbuTahirSilafi/0576AbuTahirSilafi.Hadith/0576AbuTahirSilafi.Hadith.ShamAY0038063-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0576/0576AbuTahirSilafi.Hadith.ShamAY0038063-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0576AbuTahirSilafi/0576AbuTahirSilafi.Hadith/0576AbuTahirSilafi.Hadith.ShamAY0038063-ara1",
+      "size_bytes": 76100,
+      "checksum_sha256": "c1f52222979373b2e6fb1f9201b029a43ebaca62a4d12905feb1fc0fbfc1c063",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

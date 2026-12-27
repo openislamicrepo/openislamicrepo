@@ -1,0 +1,50 @@
+{
+  "id": "oir-001432",
+  "slug": "0360-tabarani-muntakhab",
+  "title": {
+    "canonical": "Muntakhab",
+    "ar": "منتخب الطبراني لابنه"
+  },
+  "author": {
+    "canonical": "Sulayman ibn Ahmad al-Tabarani",
+    "ar": "سليمان بن أحمد الطبراني",
+    "tr": "İmam Taberânî"
+  },
+  "aliases": [],
+  "author_death_hijri": 360,
+  "author_death_ce": 971,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "science",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0360Tabarani.Muntakhab.ShamAY0035230-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0360Tabarani/0360Tabarani.Muntakhab/0360Tabarani.Muntakhab.ShamAY0035230-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0360/0360Tabarani.Muntakhab.ShamAY0035230-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0360Tabarani/0360Tabarani.Muntakhab/0360Tabarani.Muntakhab.ShamAY0035230-ara1",
+      "size_bytes": 41751,
+      "checksum_sha256": "95fd1c01b90e8819bb568815833f3a4ed5918f3b82ed1df6702d5e0369016d70",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أبو حفص الأزهري صلاح بن أحمد بن فراج - ماجستير شريعة - الجامعة الأمريكية المفتوحة"
+    }
+  ]
+}

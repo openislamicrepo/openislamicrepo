@@ -1,0 +1,47 @@
+{
+  "id": "oir-006559",
+  "slug": "1245-fudi-diya-tawil",
+  "title": {
+    "canonical": "Diya Tawil"
+  },
+  "author": {
+    "canonical": "Fudi"
+  },
+  "aliases": [],
+  "author_death_hijri": 1245,
+  "author_death_ce": 1829,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1245Fudi.DiyaTawil.Kraken220829164229-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1245Fudi/1245Fudi.DiyaTawil/1245Fudi.DiyaTawil.Kraken220829164229-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1245/1245Fudi.DiyaTawil.Kraken220829164229-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1245Fudi/1245Fudi.DiyaTawil/1245Fudi.DiyaTawil.Kraken220829164229-ara1",
+      "size_bytes": 4767742,
+      "checksum_sha256": "64f33db8c1d8f80e0e5357f5876b642469c2e74af211eff0197db6cca3a67f71",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "uncorrected_ocr": true
+    }
+  ]
+}

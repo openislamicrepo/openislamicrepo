@@ -1,0 +1,49 @@
+{
+  "id": "oir-006945",
+  "slug": "1332-hassun-buraqi-tarikh-kufa",
+  "title": {
+    "canonical": "Tarikh Kufa",
+    "ar": "تاريخ الكوفة"
+  },
+  "author": {
+    "canonical": "Hassun Buraqi",
+    "ar": "السيد البراقي"
+  },
+  "aliases": [],
+  "author_death_hijri": 1332,
+  "author_death_ce": 1914,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1332HassunBuraqi.TarikhKufa.Shia003633-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1332HassunBuraqi/1332HassunBuraqi.TarikhKufa/1332HassunBuraqi.TarikhKufa.Shia003633-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1332/1332HassunBuraqi.TarikhKufa.Shia003633-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1332HassunBuraqi/1332HassunBuraqi.TarikhKufa/1332HassunBuraqi.TarikhKufa.Shia003633-ara1.completed",
+      "size_bytes": 1125207,
+      "checksum_sha256": "c68222bc456fb8b2b8db60a3b37c86994a598962a9dc5e9c689673c04646f540",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "تحقيق ماجد أحمد العطية / استدراكات السيد محمد صادق آل بحر العلوم المتوفي 1399 ه‍ | 1424 ه‍ / 1382 ش / شريعت"
+    }
+  ]
+}

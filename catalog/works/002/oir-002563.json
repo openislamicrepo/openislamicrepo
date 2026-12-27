@@ -1,0 +1,74 @@
+{
+  "id": "oir-002563",
+  "slug": "0477-bibi-harawiyya-juz",
+  "title": {
+    "canonical": "Juz",
+    "ar": "جزء بيبي"
+  },
+  "author": {
+    "canonical": "Bibi Harawiyya",
+    "ar": "بيبي"
+  },
+  "aliases": [
+    "جزء بيبي بنت عبد الصمد الهروية الهرثمية"
+  ],
+  "author_death_hijri": 477,
+  "author_death_ce": 1084,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0477BibiHarawiyya.Juz.JK000643-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0477BibiHarawiyya/0477BibiHarawiyya.Juz/0477BibiHarawiyya.Juz.JK000643-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0477/0477BibiHarawiyya.Juz.JK000643-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0477BibiHarawiyya/0477BibiHarawiyya.Juz/0477BibiHarawiyya.Juz.JK000643-ara1",
+      "size_bytes": 65069,
+      "checksum_sha256": "a95bf2c4e55035612c9c38120f4cc1d4908f6c822f06d20c50f6fc752da460f1",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبدالرحمن بن عبد الجبار الفريوائي | الكويت | 1986 | دار الخلفاء للكتاب الإسلامي"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0477BibiHarawiyya.Juz.Shamela0005668-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0477BibiHarawiyya/0477BibiHarawiyya.Juz/0477BibiHarawiyya.Juz.Shamela0005668-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0477/0477BibiHarawiyya.Juz.Shamela0005668-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0477BibiHarawiyya/0477BibiHarawiyya.Juz/0477BibiHarawiyya.Juz.Shamela0005668-ara1",
+      "size_bytes": 66188,
+      "checksum_sha256": "7abdf837f8ffa60531b21e1f579992892e162b04be08ec8b4a573cc33284f735",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الرحمن بن عبد الجبار الفريوائي | دار الخلفاء للكتاب الإسلامي - الكويت"
+    }
+  ]
+}

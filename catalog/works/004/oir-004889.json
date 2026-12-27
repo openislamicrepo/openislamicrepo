@@ -1,0 +1,49 @@
+{
+  "id": "oir-004889",
+  "slug": "0800-ibn-sulayman-izz-din-hilli-mukhtasar",
+  "title": {
+    "canonical": "Mukhtasar",
+    "ar": "المحتضر"
+  },
+  "author": {
+    "canonical": "Ibn Sulayman Izz Din Hilli",
+    "ar": "حسن بن سليمان الحلي"
+  },
+  "aliases": [],
+  "author_death_hijri": 800,
+  "author_death_ce": 1398,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0800IbnSulaymanCizzDinHilli.Mukhtasar.Shia001387-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0800IbnSulaymanCizzDinHilli/0800IbnSulaymanCizzDinHilli.Mukhtasar/0800IbnSulaymanCizzDinHilli.Mukhtasar.Shia001387-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0800/0800IbnSulaymanCizzDinHilli.Mukhtasar.Shia001387-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0800IbnSulaymanCizzDinHilli/0800IbnSulaymanCizzDinHilli.Mukhtasar/0800IbnSulaymanCizzDinHilli.Mukhtasar.Shia001387-ara1",
+      "size_bytes": 517231,
+      "checksum_sha256": "56fb34d21808165c481b00b461ce94c389e68a686745c36694fbfc0ba34e74d3",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "سيد علي أشرف | 1424 – 1382 ش"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "oir-000466",
+  "slug": "0246-hisham-sulami-hadith-hisham",
+  "title": {
+    "canonical": "Hadith Hisham",
+    "ar": "حديث هشام بن عمار"
+  },
+  "author": {
+    "canonical": "Hisham Sulami",
+    "ar": "هشام بن عمار بن نصير بن ميسرة بن أبان السلمي، ويقال: الظفري، أبو الوليد الدمشقي المقرئ"
+  },
+  "aliases": [],
+  "author_death_hijri": 246,
+  "author_death_ce": 860,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0246HishamSulami.HadithHisham.JK007106-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0246HishamSulami/0246HishamSulami.HadithHisham/0246HishamSulami.HadithHisham.JK007106-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0246/0246HishamSulami.HadithHisham.JK007106-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0246HishamSulami/0246HishamSulami.HadithHisham/0246HishamSulami.HadithHisham.JK007106-ara1",
+      "size_bytes": 87794,
+      "checksum_sha256": "7da8a26e75bd2127dd82825338d3f72c3f3e5d3ab8c013b6e48f768c2ca831b1",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. عبد الله بن وكيل الشيخ | السعودية | 1419هـ - 1999م | دار اشبيليا"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0246HishamSulami.HadithHisham.Shamela0013112-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0246HishamSulami/0246HishamSulami.HadithHisham/0246HishamSulami.HadithHisham.Shamela0013112-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0246/0246HishamSulami.HadithHisham.Shamela0013112-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0246HishamSulami/0246HishamSulami.HadithHisham/0246HishamSulami.HadithHisham.Shamela0013112-ara1",
+      "size_bytes": 87840,
+      "checksum_sha256": "d6a41f3dc8875623faa157d73592c9d974bd96cde6be51f5f11d14ca3c532542",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. عبد الله بن وكيل الشيخ | دار إشبيليا - السعودية"
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "id": "oir-000355",
+  "slug": "0224-qasim-ibn-sallam-amwal",
+  "title": {
+    "canonical": "Amwal",
+    "ar": "كتاب الأموال"
+  },
+  "author": {
+    "canonical": "al-Qasim ibn Sallam",
+    "ar": "القاسم بن سلام"
+  },
+  "aliases": [
+    "الأموال للقاسم بن سلام - ت: سيد رجب"
+  ],
+  "author_death_hijri": 224,
+  "author_death_ce": 839,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0224QasimIbnSallam.Amwal.JK006800-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0224QasimIbnSallam/0224QasimIbnSallam.Amwal/0224QasimIbnSallam.Amwal.JK006800-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0224/0224QasimIbnSallam.Amwal.JK006800-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0224QasimIbnSallam/0224QasimIbnSallam.Amwal/0224QasimIbnSallam.Amwal.JK006800-ara1.completed",
+      "size_bytes": 1111055,
+      "checksum_sha256": "e851eafb703ca95da7080272d63afd634d72a6ae2d2d4599302038fd1d9d518f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/4770230379 | خليل محمد هراس. | بيروت. | 1408هـ - 1988م. | دار الفكر."
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0224QasimIbnSallam.Amwal.ShamAY0034007-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0224QasimIbnSallam/0224QasimIbnSallam.Amwal/0224QasimIbnSallam.Amwal.ShamAY0034007-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0224/0224QasimIbnSallam.Amwal.ShamAY0034007-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0224QasimIbnSallam/0224QasimIbnSallam.Amwal/0224QasimIbnSallam.Amwal.ShamAY0034007-ara1",
+      "size_bytes": 1220714,
+      "checksum_sha256": "26254fca1c947eeffbd598fa2196ef2eceb62e38d2358dbb5e65fc7f3bcc9f9d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أبو أنس سيد بن رجب | الأولى، 1428 ه - 2007 م | دار الهدي النبوي (المنصورة) - دار الفضيلة (الرياض)"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0224QasimIbnSallam.Amwal.Shamela0012999-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0224QasimIbnSallam/0224QasimIbnSallam.Amwal/0224QasimIbnSallam.Amwal.Shamela0012999-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0224/0224QasimIbnSallam.Amwal.Shamela0012999-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0224QasimIbnSallam/0224QasimIbnSallam.Amwal/0224QasimIbnSallam.Amwal.Shamela0012999-ara1",
+      "size_bytes": 1215287,
+      "checksum_sha256": "92391e0ee694420ecb26c0f84cf3452cd20641362eec433cf3f1bc4e22d31a20",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "خليل محمد هراس. | دار الفكر. - بيروت."
+    }
+  ]
+}

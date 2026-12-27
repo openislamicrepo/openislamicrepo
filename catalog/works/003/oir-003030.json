@@ -1,0 +1,49 @@
+{
+  "id": "oir-003030",
+  "slug": "0571-ibn-ali-diya-din-rawandi-nawadir",
+  "title": {
+    "canonical": "Nawadir",
+    "ar": "النوادر"
+  },
+  "author": {
+    "canonical": "Ibn Ali Diya Din Rawandi",
+    "ar": "فضل الله الراوندي"
+  },
+  "aliases": [],
+  "author_death_hijri": 571,
+  "author_death_ce": 1176,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0571IbnCaliDiyaDinRawandi.Nawadir.Shia001343-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0571IbnCaliDiyaDinRawandi/0571IbnCaliDiyaDinRawandi.Nawadir/0571IbnCaliDiyaDinRawandi.Nawadir.Shia001343-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0571/0571IbnCaliDiyaDinRawandi.Nawadir.Shia001343-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0571IbnCaliDiyaDinRawandi/0571IbnCaliDiyaDinRawandi.Nawadir/0571IbnCaliDiyaDinRawandi.Nawadir.Shia001343-ara1",
+      "size_bytes": 224754,
+      "checksum_sha256": "8f7e1eb8ed0add8ff82cce758a3501de3cbf3775fa6c5ffd617337170f191dd0",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "سعيد رضا علي عسكري"
+    }
+  ]
+}

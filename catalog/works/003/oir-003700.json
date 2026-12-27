@@ -1,0 +1,72 @@
+{
+  "id": "oir-003700",
+  "slug": "0651-bunasi-kanz-kuttab",
+  "title": {
+    "canonical": "Kanz Kuttab",
+    "ar": "كنز الكتاب ومنتخب الآداب (السفر الأول من النسخة الكبرى)"
+  },
+  "author": {
+    "canonical": "Bunasi",
+    "ar": "أبو إسحاق إبراهيم بن أبي الحسن الفهري المعروف بالبونسي (651ه)"
+  },
+  "aliases": [],
+  "author_death_hijri": 651,
+  "author_death_ce": 1253,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0651Bunasi.KanzKuttab.Sham19Y0013666-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0651Bunasi/0651Bunasi.KanzKuttab/0651Bunasi.KanzKuttab.Sham19Y0013666-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0651/0651Bunasi.KanzKuttab.Sham19Y0013666-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0651Bunasi/0651Bunasi.KanzKuttab/0651Bunasi.KanzKuttab.Sham19Y0013666-ara1",
+      "size_bytes": 1147819,
+      "checksum_sha256": "ced860966818209be608e646f8e165ece1197373507502bda4900965e2166dff",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "حياة قارة | 2004 | المجمع الثقافي، أبو ظبي"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0651Bunasi.KanzKuttab.ShamAY0031931-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0651Bunasi/0651Bunasi.KanzKuttab/0651Bunasi.KanzKuttab.ShamAY0031931-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0651/0651Bunasi.KanzKuttab.ShamAY0031931-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0651Bunasi/0651Bunasi.KanzKuttab/0651Bunasi.KanzKuttab.ShamAY0031931-ara1",
+      "size_bytes": 1147974,
+      "checksum_sha256": "0ba063c0229c6f5c7c4c27825f58fbe280e44e91175f05597aa31833a5937d66",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "حياة قارة | 2004 | المجمع الثقافي، أبو ظبي"
+    }
+  ]
+}

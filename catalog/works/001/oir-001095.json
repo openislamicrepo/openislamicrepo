@@ -1,0 +1,94 @@
+{
+  "id": "oir-001095",
+  "slug": "0317-ibn-jabir-battani-zij",
+  "title": {
+    "canonical": "Zij",
+    "ar": "الزيج"
+  },
+  "author": {
+    "canonical": "Ibn Jabir al-Battani",
+    "ar": "ابن جابر البتاني"
+  },
+  "aliases": [
+    "زيج الصابئ"
+  ],
+  "author_death_hijri": 317,
+  "author_death_ce": 929,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "science",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0317IbnJabirBattani.Zij.JK010452-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0317IbnJabirBattani/0317IbnJabirBattani.Zij/0317IbnJabirBattani.Zij.JK010452-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0317/0317IbnJabirBattani.Zij.JK010452-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0317IbnJabirBattani/0317IbnJabirBattani.Zij/0317IbnJabirBattani.Zij.JK010452-ara1",
+      "size_bytes": 705443,
+      "checksum_sha256": "d2c54fc3dbbd38d0563a0b8a2e3d0cf05a4c418a5ecea2ae41c33b00048e8187",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0317IbnJabirBattani.Zij.ALCorpus00015-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0317IbnJabirBattani/0317IbnJabirBattani.Zij/0317IbnJabirBattani.Zij.ALCorpus00015-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0317/0317IbnJabirBattani.Zij.ALCorpus00015-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0317IbnJabirBattani/0317IbnJabirBattani.Zij/0317IbnJabirBattani.Zij.ALCorpus00015-ara1",
+      "size_bytes": 714554,
+      "checksum_sha256": "dc9167b5402d9ab4340672232380ca841b68792156fc007de334bd35e24bf29e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0317IbnJabirBattani.Zij.Shamela0000452-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0317IbnJabirBattani/0317IbnJabirBattani.Zij/0317IbnJabirBattani.Zij.Shamela0000452-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0317/0317IbnJabirBattani.Zij.Shamela0000452-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0317IbnJabirBattani/0317IbnJabirBattani.Zij/0317IbnJabirBattani.Zij.Shamela0000452-ara1",
+      "size_bytes": 706401,
+      "checksum_sha256": "e4aeda90ed43489f5a569b1f9294687d12701b555ff0c403cb03dfbc23a95da3",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

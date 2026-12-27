@@ -1,0 +1,72 @@
+{
+  "id": "oir-001604",
+  "slug": "0380-muhallabi-masalik-wa-mamalik",
+  "title": {
+    "canonical": "Masalik Wa Mamalik",
+    "ar": "كتاب المسالك والممالك"
+  },
+  "author": {
+    "canonical": "al-Muhallabi",
+    "ar": "المهلبي"
+  },
+  "aliases": [],
+  "author_death_hijri": 380,
+  "author_death_ce": 990,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "geography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0380Muhallabi.MasalikWaMamalik.Shamela0011785-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0380Muhallabi/0380Muhallabi.MasalikWaMamalik/0380Muhallabi.MasalikWaMamalik.Shamela0011785-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0380/0380Muhallabi.MasalikWaMamalik.Shamela0011785-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0380Muhallabi/0380Muhallabi.MasalikWaMamalik/0380Muhallabi.MasalikWaMamalik.Shamela0011785-ara1.mARkdown",
+      "size_bytes": 132865,
+      "checksum_sha256": "5fb85d67c7b54fb2b05d3194c76f852142beccbb76dae70d9888504e8bb0fc8e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/4771428927"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0380Muhallabi.MasalikWaMamalik.Masaha004350-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0380Muhallabi/0380Muhallabi.MasalikWaMamalik/0380Muhallabi.MasalikWaMamalik.Masaha004350-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0380/0380Muhallabi.MasalikWaMamalik.Masaha004350-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0380Muhallabi/0380Muhallabi.MasalikWaMamalik/0380Muhallabi.MasalikWaMamalik.Masaha004350-ara1",
+      "size_bytes": 258628,
+      "checksum_sha256": "22010437c5bc6562e77ef34f6f163ecfc5ec054d08535deb5f69fac219cd76b5",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "التكوين"
+    }
+  ]
+}

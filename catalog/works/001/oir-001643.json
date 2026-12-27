@@ -1,0 +1,49 @@
+{
+  "id": "oir-001643",
+  "slug": "0383-ibn-abbas-khwarizmi-mufid-ulum",
+  "title": {
+    "canonical": "Mufid Ulum",
+    "ar": "مفيد العلوم ومبيد الهموم"
+  },
+  "author": {
+    "canonical": "Ibn Abbas Khwarizmi",
+    "ar": "محمد بن العباس الخوارزمي، أبو بكر"
+  },
+  "aliases": [],
+  "author_death_hijri": 383,
+  "author_death_ce": 993,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0383IbnCabbasKhwarizmi.MufidCulum.Shamela0010262-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0383IbnCabbasKhwarizmi/0383IbnCabbasKhwarizmi.MufidCulum/0383IbnCabbasKhwarizmi.MufidCulum.Shamela0010262-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0383/0383IbnCabbasKhwarizmi.MufidCulum.Shamela0010262-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0383IbnCabbasKhwarizmi/0383IbnCabbasKhwarizmi.MufidCulum/0383IbnCabbasKhwarizmi.MufidCulum.Shamela0010262-ara1.completed",
+      "size_bytes": 1070988,
+      "checksum_sha256": "80f843a8fbb10efca1086e8ca1a97f294f57506805baa69a050c73f0024ca65a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/1107074244 | 1418 هـ | المكتبة العنصرية، بيروت"
+    }
+  ]
+}

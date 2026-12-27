@@ -1,0 +1,70 @@
+{
+  "id": "oir-000151",
+  "slug": "0022-shammakh-ibn-dirar-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "ar": "ديوان الشماخ بن ضرار"
+  },
+  "author": {
+    "canonical": "Shammakh Ibn Dirar",
+    "ar": "الشماخ بن ضرار"
+  },
+  "aliases": [],
+  "author_death_hijri": 22,
+  "author_death_ce": 643,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0022ShammakhIbnDirar.Diwan.JK007533-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0022ShammakhIbnDirar/0022ShammakhIbnDirar.Diwan/0022ShammakhIbnDirar.Diwan.JK007533-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0022/0022ShammakhIbnDirar.Diwan.JK007533-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0022ShammakhIbnDirar/0022ShammakhIbnDirar.Diwan/0022ShammakhIbnDirar.Diwan.JK007533-ara1",
+      "size_bytes": 60921,
+      "checksum_sha256": "5b8e7bafe023f35b11f1e98b0630239fdbeada3d7d791664812b551ff12385ed",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0022ShammakhIbnDirar.Diwan.ShamAY0037892-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0022ShammakhIbnDirar/0022ShammakhIbnDirar.Diwan/0022ShammakhIbnDirar.Diwan.ShamAY0037892-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0022/0022ShammakhIbnDirar.Diwan.ShamAY0037892-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0022ShammakhIbnDirar/0022ShammakhIbnDirar.Diwan/0022ShammakhIbnDirar.Diwan.ShamAY0037892-ara1",
+      "size_bytes": 59355,
+      "checksum_sha256": "7ee0a327d05c74aa09fe905cf8368a72c28c5f8f998fb46087b2266c5dea743b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

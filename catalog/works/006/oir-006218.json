@@ -1,0 +1,49 @@
+{
+  "id": "oir-006218",
+  "slug": "1107-qadi-said-qummi-fawaid-radawiyya",
+  "title": {
+    "canonical": "Fawaid Radawiyya",
+    "ar": "التعليقة على الفوائد الرضوية"
+  },
+  "author": {
+    "canonical": "al-Qadi Said al-Qummi",
+    "ar": "القاضي سعيد القمي"
+  },
+  "aliases": [],
+  "author_death_hijri": 1107,
+  "author_death_ce": 1696,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1107QadiSacidQummi.FawaidRadawiyya.Shia004006BK1-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1107QadiSacidQummi/1107QadiSacidQummi.FawaidRadawiyya/1107QadiSacidQummi.FawaidRadawiyya.Shia004006BK1-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1107/1107QadiSacidQummi.FawaidRadawiyya.Shia004006BK1-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1107QadiSacidQummi/1107QadiSacidQummi.FawaidRadawiyya/1107QadiSacidQummi.FawaidRadawiyya.Shia004006BK1-ara1.completed",
+      "size_bytes": 122825,
+      "checksum_sha256": "1a8d3fc96f8d3c095111089c0a5d31c89877a9855dbd779c01a6de038d5e5ca1",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/929504057"
+    }
+  ]
+}

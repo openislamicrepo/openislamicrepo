@@ -1,0 +1,99 @@
+{
+  "id": "oir-004567",
+  "slug": "0751-ibn-qayyim-jawziyya-risala-tabukiyya",
+  "title": {
+    "canonical": "Risala Tabukiyya",
+    "ar": "زاد المهاجر"
+  },
+  "author": {
+    "canonical": "Ibn Qayyim al-Jawziyya",
+    "ar": "ابن قيم الجوزية",
+    "tr": "İbn Kayyim el-Cevziyye"
+  },
+  "aliases": [
+    "الرسالة التبوكية = زاد المهاجر إلى ربه ط عالم الفوائد",
+    "الرسالة التبوكية = زاد المهاجر إلى ربه"
+  ],
+  "author_death_hijri": 751,
+  "author_death_ce": 1350,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tasawwuf",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0751IbnQayyimJawziyya.RisalaTabukiyya.JK000058-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0751IbnQayyimJawziyya/0751IbnQayyimJawziyya.RisalaTabukiyya/0751IbnQayyimJawziyya.RisalaTabukiyya.JK000058-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0751/0751IbnQayyimJawziyya.RisalaTabukiyya.JK000058-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0751IbnQayyimJawziyya/0751IbnQayyimJawziyya.RisalaTabukiyya/0751IbnQayyimJawziyya.RisalaTabukiyya.JK000058-ara1",
+      "size_bytes": 109198,
+      "checksum_sha256": "b23822571c10c925b7f1fe1e7021d52bf94a5e9c1b386a003a4048274b4573a2",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. محمد جميل غازي | جدة | مكتبة المدني"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0751IbnQayyimJawziyya.RisalaTabukiyya.Sham19Y0014211-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0751IbnQayyimJawziyya/0751IbnQayyimJawziyya.RisalaTabukiyya/0751IbnQayyimJawziyya.RisalaTabukiyya.Sham19Y0014211-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0751/0751IbnQayyimJawziyya.RisalaTabukiyya.Sham19Y0014211-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0751IbnQayyimJawziyya/0751IbnQayyimJawziyya.RisalaTabukiyya/0751IbnQayyimJawziyya.RisalaTabukiyya.Sham19Y0014211-ara1",
+      "size_bytes": 183055,
+      "checksum_sha256": "9c513e3e8b7e606d5515ca102d55cdc4147ac7fe4ed757c65c25a192f83b7fa0",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد عزير شمس | الأولى، 1425 ه | دار عالم الفوائد - مكة المكرمة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0751IbnQayyimJawziyya.RisalaTabukiyya.Shamela0007632-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0751IbnQayyimJawziyya/0751IbnQayyimJawziyya.RisalaTabukiyya/0751IbnQayyimJawziyya.RisalaTabukiyya.Shamela0007632-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0751/0751IbnQayyimJawziyya.RisalaTabukiyya.Shamela0007632-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0751IbnQayyimJawziyya/0751IbnQayyimJawziyya.RisalaTabukiyya/0751IbnQayyimJawziyya.RisalaTabukiyya.Shamela0007632-ara1",
+      "size_bytes": 110257,
+      "checksum_sha256": "00a7242981c4341b3c106dbc900da65639401d29cb0fe29ce0b76cc5ea1de3ce",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. محمد جميل غازي | مكتبة المدني - جدة"
+    }
+  ]
+}

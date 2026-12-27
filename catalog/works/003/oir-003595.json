@@ -1,0 +1,49 @@
+{
+  "id": "oir-003595",
+  "slug": "0642-ibn-mawaq-bughyat-nuqqad",
+  "title": {
+    "canonical": "Bughyat Nuqqad",
+    "ar": "بغية النقاد النقلة فيما أخل به كتاب «البيان» وأغفله أو ألم به فما تممه ولا كمله"
+  },
+  "author": {
+    "canonical": "Ibn Mawaq",
+    "ar": "أبو عبد الله محمد بن أبي بكر بن خلف بن فرج بن صاف المراكشي المالكي المعروف بابن المواق"
+  },
+  "aliases": [],
+  "author_death_hijri": 642,
+  "author_death_ce": 1244,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0642IbnMawaq.BughyatNuqqad.Sham19Y0016636-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0642IbnMawaq/0642IbnMawaq.BughyatNuqqad/0642IbnMawaq.BughyatNuqqad.Sham19Y0016636-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0642/0642IbnMawaq.BughyatNuqqad.Sham19Y0016636-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0642IbnMawaq/0642IbnMawaq.BughyatNuqqad/0642IbnMawaq.BughyatNuqqad.Sham19Y0016636-ara1",
+      "size_bytes": 723970,
+      "checksum_sha256": "2dcf884144b69c8345206455eb0f7a0377ffe8e43b7dc1cb8ba804c1758f5839",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الأولى، 1425 ه - 2004 م | مكتبة أضواء السلف، الرياض - المملكة العربية السعودية"
+    }
+  ]
+}

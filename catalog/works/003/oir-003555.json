@@ -1,0 +1,74 @@
+{
+  "id": "oir-003555",
+  "slug": "0633-ibn-dihya-jumayyil-kalbi-ada-ma-wajaba",
+  "title": {
+    "canonical": "Ada Ma Wajaba",
+    "ar": "كتاب أداء ما وجب من بيان الوضاعين في رجب"
+  },
+  "author": {
+    "canonical": "Ibn Dihya Jumayyil al-Kalbi",
+    "ar": "ابن ضحية جميل الكلبي"
+  },
+  "aliases": [
+    "أداء ما وجب من بيان وضع الوضاعين في رجب"
+  ],
+  "author_death_hijri": 633,
+  "author_death_ce": 1236,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0633IbnDihyaJumayyilKalbi.AdaMaWajaba.JK009389-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0633IbnDihyaJumayyilKalbi/0633IbnDihyaJumayyilKalbi.AdaMaWajaba/0633IbnDihyaJumayyilKalbi.AdaMaWajaba.JK009389-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0633/0633IbnDihyaJumayyilKalbi.AdaMaWajaba.JK009389-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0633IbnDihyaJumayyilKalbi/0633IbnDihyaJumayyilKalbi.AdaMaWajaba/0633IbnDihyaJumayyilKalbi.AdaMaWajaba.JK009389-ara1",
+      "size_bytes": 175844,
+      "checksum_sha256": "6171e73b0d85330a2294d3044bc0ca4ee95b75670647d69805ee5f2695a61ed7",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "جمال عزون | بيروت /لبنان | 1421هـ /2000م | مؤسسة الريان"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0633IbnDihyaJumayyilKalbi.AdaMaWajaba.Shamela0023163-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0633IbnDihyaJumayyilKalbi/0633IbnDihyaJumayyilKalbi.AdaMaWajaba/0633IbnDihyaJumayyilKalbi.AdaMaWajaba.Shamela0023163-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0633/0633IbnDihyaJumayyilKalbi.AdaMaWajaba.Shamela0023163-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0633IbnDihyaJumayyilKalbi/0633IbnDihyaJumayyilKalbi.AdaMaWajaba/0633IbnDihyaJumayyilKalbi.AdaMaWajaba.Shamela0023163-ara1",
+      "size_bytes": 189436,
+      "checksum_sha256": "36c15e632f1d4a5ab034b1ec8e805e4d0f52b1ba91b706a2753ded847f8e59bd",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد زهير الشاويش | المكتب الإسلامي"
+    }
+  ]
+}

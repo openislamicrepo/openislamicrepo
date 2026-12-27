@@ -1,0 +1,49 @@
+{
+  "id": "oir-001174",
+  "slug": "0325-ibn-muhammad-naysaburi-ahadith-min-musnad",
+  "title": {
+    "canonical": "Ahadith Min Musnad",
+    "ar": "أحاديث من المسند الصحيح"
+  },
+  "author": {
+    "canonical": "Ibn Muhammad Naysaburi",
+    "ar": "أحمد بن محمد بن الحسن النيسابورى، أبو حامد ابن الشرقي"
+  },
+  "aliases": [],
+  "author_death_hijri": 325,
+  "author_death_ce": 937,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0325IbnMuhammadNaysaburi.AhadithMinMusnad.Shamela0026567-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0325IbnMuhammadNaysaburi/0325IbnMuhammadNaysaburi.AhadithMinMusnad/0325IbnMuhammadNaysaburi.AhadithMinMusnad.Shamela0026567-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0325/0325IbnMuhammadNaysaburi.AhadithMinMusnad.Shamela0026567-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0325IbnMuhammadNaysaburi/0325IbnMuhammadNaysaburi.AhadithMinMusnad/0325IbnMuhammadNaysaburi.AhadithMinMusnad.Shamela0026567-ara1",
+      "size_bytes": 15645,
+      "checksum_sha256": "97c8a1f9ce22ad1802b5e7eb94c24884119c69e3cdb17efcedf23f3592c1488e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عامر حسن صبري | دار البشائر الإسلامية [ضمن سلسلة الأجزاء والكتب الحديثية 39]"
+    }
+  ]
+}

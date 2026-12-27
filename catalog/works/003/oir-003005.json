@@ -1,0 +1,70 @@
+{
+  "id": "oir-003005",
+  "slug": "0565-ibn-funduq-bayhaqi-tatimmat-siwan-hikma",
+  "title": {
+    "canonical": "Tatimmat Siwan Hikma",
+    "ar": "تتمة صوان الحكمة"
+  },
+  "author": {
+    "canonical": "Ibn Funduq",
+    "ar": "ابن فندق"
+  },
+  "aliases": [],
+  "author_death_hijri": 565,
+  "author_death_ce": 1170,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "philosophy",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0565IbnFunduqBayhaqi.TatimmatSiwanHikma.Shamela0000273-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0565IbnFunduqBayhaqi/0565IbnFunduqBayhaqi.TatimmatSiwanHikma/0565IbnFunduqBayhaqi.TatimmatSiwanHikma.Shamela0000273-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0565/0565IbnFunduqBayhaqi.TatimmatSiwanHikma.Shamela0000273-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0565IbnFunduqBayhaqi/0565IbnFunduqBayhaqi.TatimmatSiwanHikma/0565IbnFunduqBayhaqi.TatimmatSiwanHikma.Shamela0000273-ara1.completed",
+      "size_bytes": 207920,
+      "checksum_sha256": "37dbaa3b0d7495ffc2114ecd6bbbb0596922b52afaecbcff70f7b460de36a8f7",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0565IbnFunduqBayhaqi.TatimmatSiwanHikma.JK010273-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0565IbnFunduqBayhaqi/0565IbnFunduqBayhaqi.TatimmatSiwanHikma/0565IbnFunduqBayhaqi.TatimmatSiwanHikma.JK010273-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0565/0565IbnFunduqBayhaqi.TatimmatSiwanHikma.JK010273-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0565IbnFunduqBayhaqi/0565IbnFunduqBayhaqi.TatimmatSiwanHikma/0565IbnFunduqBayhaqi.TatimmatSiwanHikma.JK010273-ara1",
+      "size_bytes": 207304,
+      "checksum_sha256": "105a953d56fece0471d0e49cc6af1bcefeb1859ad5ac39e2ed005796112cfee7",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

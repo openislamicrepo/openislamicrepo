@@ -1,0 +1,71 @@
+{
+  "id": "oir-004162",
+  "slug": "0726-allama-hilli-kitab-alfayn",
+  "title": {
+    "canonical": "Kitab Alfayn",
+    "ar": "كتاب الألفين"
+  },
+  "author": {
+    "canonical": "al-Allama al-Hilli",
+    "ar": "العلامة الحلي"
+  },
+  "aliases": [],
+  "author_death_hijri": 726,
+  "author_death_ce": 1326,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0726CallamaHilli.KitabAlfayn.Shia004015-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0726CallamaHilli/0726CallamaHilli.KitabAlfayn/0726CallamaHilli.KitabAlfayn.Shia004015-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0726/0726CallamaHilli.KitabAlfayn.Shia004015-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0726CallamaHilli/0726CallamaHilli.KitabAlfayn/0726CallamaHilli.KitabAlfayn.Shia004015-ara1",
+      "size_bytes": 1121763,
+      "checksum_sha256": "e8d11ec7a1eb572d1553bc9739c25a45a0e7c7aa752c2f81f8ff94a3b6fba6e9",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "1405 - 1985 م"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0726CallamaHilli.KitabAlfayn.Masaha004040Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0726CallamaHilli/0726CallamaHilli.KitabAlfayn/0726CallamaHilli.KitabAlfayn.Masaha004040Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0726/0726CallamaHilli.KitabAlfayn.Masaha004040Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0726CallamaHilli/0726CallamaHilli.KitabAlfayn/0726CallamaHilli.KitabAlfayn.Masaha004040Vols-ara1",
+      "size_bytes": 1625903,
+      "checksum_sha256": "00372de126ea53f4d618fef555a52f9fb96cad0382076b4b159ed4d885472479",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

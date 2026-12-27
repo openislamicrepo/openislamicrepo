@@ -1,0 +1,48 @@
+{
+  "id": "oir-004836",
+  "slug": "0794-badr-din-zarkashi-tasil-buna",
+  "title": {
+    "canonical": "Tasil Buna",
+    "ar": "(تأصيل البنى في تعليل البنا) للإمام بدر الدين محمد بن عبد الله الزركشي دراسة وتحقيقا"
+  },
+  "author": {
+    "canonical": "Badr al-Din al-Zarkashi",
+    "ar": "بدر الدين الزركشي"
+  },
+  "aliases": [],
+  "author_death_hijri": 794,
+  "author_death_ce": 1392,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "grammar",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0794BadrDinZarkashi.TasilBuna.ShamAY0037101-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0794BadrDinZarkashi/0794BadrDinZarkashi.TasilBuna/0794BadrDinZarkashi.TasilBuna.ShamAY0037101-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0794/0794BadrDinZarkashi.TasilBuna.ShamAY0037101-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0794BadrDinZarkashi/0794BadrDinZarkashi.TasilBuna/0794BadrDinZarkashi.TasilBuna.ShamAY0037101-ara1",
+      "size_bytes": 105937,
+      "checksum_sha256": "b050052b16a5fd8acb5ea76b04ac8f6448e7ee3b644837a8a06427d8fd6aaa93",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "id": "oir-002594",
+  "slug": "0483-ibn-ahmad-sarakhsi-sharh-siyar-kabir",
+  "title": {
+    "canonical": "Sharh Siyar Kabir",
+    "ar": "شرح كتاب السير الكبير"
+  },
+  "author": {
+    "canonical": "Muhammad ibn Ahmad al-Sarakhsi",
+    "ar": "محمد بن أحمد السرخسي",
+    "tr": "İmam Serahsî"
+  },
+  "aliases": [
+    "شرح السير الكبير"
+  ],
+  "author_death_hijri": 483,
+  "author_death_ce": 1090,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "sira",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0483IbnAhmadSarakhsi.SharhSiyarKabir.JK009218-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0483IbnAhmadSarakhsi/0483IbnAhmadSarakhsi.SharhSiyarKabir/0483IbnAhmadSarakhsi.SharhSiyarKabir.JK009218-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0483/0483IbnAhmadSarakhsi.SharhSiyarKabir.JK009218-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0483IbnAhmadSarakhsi/0483IbnAhmadSarakhsi.SharhSiyarKabir/0483IbnAhmadSarakhsi.SharhSiyarKabir.JK009218-ara1",
+      "size_bytes": 3798242,
+      "checksum_sha256": "0ec948d21bb95696530fb42828e173df25bbdd970e3451f839a0a9e4836013a8",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. صلاح الدين المنجد | القاهرة | - | معهد المخطوطات"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0483IbnAhmadSarakhsi.SharhSiyarKabir.Shamela0005434-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0483IbnAhmadSarakhsi/0483IbnAhmadSarakhsi.SharhSiyarKabir/0483IbnAhmadSarakhsi.SharhSiyarKabir.Shamela0005434-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0483/0483IbnAhmadSarakhsi.SharhSiyarKabir.Shamela0005434-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0483IbnAhmadSarakhsi/0483IbnAhmadSarakhsi.SharhSiyarKabir/0483IbnAhmadSarakhsi.SharhSiyarKabir.Shamela0005434-ara1",
+      "size_bytes": 3680255,
+      "checksum_sha256": "2e96b80101b602fc20fe44db8788e12bb9051de574da0d5ceb03cb425f796024",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "1971م | الشركة الشرقية للإعلانات"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0483IbnAhmadSarakhsi.SharhSiyarKabir.Shia003154Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0483IbnAhmadSarakhsi/0483IbnAhmadSarakhsi.SharhSiyarKabir/0483IbnAhmadSarakhsi.SharhSiyarKabir.Shia003154Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0483/0483IbnAhmadSarakhsi.SharhSiyarKabir.Shia003154Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0483IbnAhmadSarakhsi/0483IbnAhmadSarakhsi.SharhSiyarKabir/0483IbnAhmadSarakhsi.SharhSiyarKabir.Shia003154Vols-ara1",
+      "size_bytes": 1929302,
+      "checksum_sha256": "487c63711f09e529780b269ab844b03a54906472a09bd0c7f9c385f931e605b1",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الدكتور صلاح الدين المنجد | 1960 م"
+    }
+  ]
+}

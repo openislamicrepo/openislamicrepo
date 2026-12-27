@@ -1,0 +1,48 @@
+{
+  "id": "oir-003929",
+  "slug": "0685-ibn-quff-karaki-sharh-fusul-abuqrat",
+  "title": {
+    "canonical": "Sharh Fusul Abuqrat",
+    "ar": "شرح فصول أبقراط"
+  },
+  "author": {
+    "canonical": "Yaqub ibn Ishaq Ibn al-Quff al-Karaki",
+    "ar": "يعقوب بن اسحاق ابن القف الكركي"
+  },
+  "aliases": [],
+  "author_death_hijri": 685,
+  "author_death_ce": 1286,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "science",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0685IbnQuffKaraki.SharhFusulAbuqrat.ArabCommAph052131919Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0685IbnQuffKaraki/0685IbnQuffKaraki.SharhFusulAbuqrat/0685IbnQuffKaraki.SharhFusulAbuqrat.ArabCommAph052131919Vols-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0685/0685IbnQuffKaraki.SharhFusulAbuqrat.ArabCommAph052131919Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0685IbnQuffKaraki/0685IbnQuffKaraki.SharhFusulAbuqrat/0685IbnQuffKaraki.SharhFusulAbuqrat.ArabCommAph052131919Vols-ara1.completed",
+      "size_bytes": 3028380,
+      "checksum_sha256": "7f1d39317adf2524c27cb95e1123c02f5d4b4468c71af7716a5fe642dc53c53b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

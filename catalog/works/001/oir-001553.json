@@ -1,0 +1,48 @@
+{
+  "id": "oir-001553",
+  "slug": "0375-ibn-jafar-jabari-ahadith",
+  "title": {
+    "canonical": "Ahadith",
+    "ar": "أحاديث أبي محمد عبد الله بن جعفر بن إسحاق الجابري"
+  },
+  "author": {
+    "canonical": "Ibn Jafar al-Tabari",
+    "ar": "ابن جعفر الطبري"
+  },
+  "aliases": [],
+  "author_death_hijri": 375,
+  "author_death_ce": 985,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0375IbnJacfarJabari.Ahadith.ShamAY0032772-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0375IbnJacfarJabari/0375IbnJacfarJabari.Ahadith/0375IbnJacfarJabari.Ahadith.ShamAY0032772-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0375/0375IbnJacfarJabari.Ahadith.ShamAY0032772-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0375IbnJacfarJabari/0375IbnJacfarJabari.Ahadith/0375IbnJacfarJabari.Ahadith.ShamAY0032772-ara1",
+      "size_bytes": 27481,
+      "checksum_sha256": "67b1e0082128391708e044228b52b00a78b84d87cb1e82a5c71b8f7ea8a782b0",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

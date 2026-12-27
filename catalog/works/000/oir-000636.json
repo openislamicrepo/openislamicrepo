@@ -1,0 +1,97 @@
+{
+  "id": "oir-000636",
+  "slug": "0262-yaqub-ibn-shayba-musnad-umar-ibn-khattab",
+  "title": {
+    "canonical": "Musnad Umar Ibn Khattab",
+    "ar": "مسند عمر بن الخطاب"
+  },
+  "author": {
+    "canonical": "Yaqub ibn Shayba",
+    "ar": "يعقوب بن شيبة"
+  },
+  "aliases": [
+    "الجزء العاشر من مسند عمر بن الخطاب"
+  ],
+  "author_death_hijri": 262,
+  "author_death_ce": 876,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0262YacqubIbnShayba.MusnadCumarIbnKhattab.JK000713-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0262YacqubIbnShayba/0262YacqubIbnShayba.MusnadCumarIbnKhattab/0262YacqubIbnShayba.MusnadCumarIbnKhattab.JK000713-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0262/0262YacqubIbnShayba.MusnadCumarIbnKhattab.JK000713-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0262YacqubIbnShayba/0262YacqubIbnShayba.MusnadCumarIbnKhattab/0262YacqubIbnShayba.MusnadCumarIbnKhattab.JK000713-ara1",
+      "size_bytes": 75028,
+      "checksum_sha256": "e71f7452a9e3db4b2e482beb459a98acf9ff5c7495a492617665d7350bf39c6c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "كمال يوسف الحوت | بيروت | 1405 | مؤسسة الكتب الثقافية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0262YacqubIbnShayba.MusnadCumarIbnKhattab.ShamAY0033697-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0262YacqubIbnShayba/0262YacqubIbnShayba.MusnadCumarIbnKhattab/0262YacqubIbnShayba.MusnadCumarIbnKhattab.ShamAY0033697-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0262/0262YacqubIbnShayba.MusnadCumarIbnKhattab.ShamAY0033697-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0262YacqubIbnShayba/0262YacqubIbnShayba.MusnadCumarIbnKhattab/0262YacqubIbnShayba.MusnadCumarIbnKhattab.ShamAY0033697-ara1",
+      "size_bytes": 83823,
+      "checksum_sha256": "ffde647461562f133a11f412a71f84a90cd5dea1452474d65a03645035d2c63b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "علي بن عبد الله الصياح | الأولى، 1426 ه - 2005 م | أضواء السلف - الرياض"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0262YacqubIbnShayba.MusnadCumarIbnKhattab.Shamela0013172-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0262YacqubIbnShayba/0262YacqubIbnShayba.MusnadCumarIbnKhattab/0262YacqubIbnShayba.MusnadCumarIbnKhattab.Shamela0013172-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0262/0262YacqubIbnShayba.MusnadCumarIbnKhattab.Shamela0013172-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0262YacqubIbnShayba/0262YacqubIbnShayba.MusnadCumarIbnKhattab/0262YacqubIbnShayba.MusnadCumarIbnKhattab.Shamela0013172-ara1",
+      "size_bytes": 79314,
+      "checksum_sha256": "3cdff02fc41c065f47611533dffc46d0ea8a5cefd7651c67885f2283d5fa1735",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "كمال يوسف الحوت | مؤسسة الكتب الثقافية - بيروت"
+    }
+  ]
+}

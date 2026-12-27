@@ -1,0 +1,73 @@
+{
+  "id": "oir-000965",
+  "slug": "0301-abu-bakr-faryabi-fadail-quran",
+  "title": {
+    "canonical": "Fadail Quran",
+    "ar": "فضائل القرآن للفريابي"
+  },
+  "author": {
+    "canonical": "Abu Bakr Faryabi",
+    "ar": "أبو بكر جعفر بن محمد بن الحسن بن المستفاض الفريابي"
+  },
+  "aliases": [
+    "فضائل القرآن"
+  ],
+  "author_death_hijri": 301,
+  "author_death_ce": 914,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "ulum-al-quran",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0301AbuBakrFaryabi.FadailQuran.JK011564-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0301AbuBakrFaryabi/0301AbuBakrFaryabi.FadailQuran/0301AbuBakrFaryabi.FadailQuran.JK011564-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0301/0301AbuBakrFaryabi.FadailQuran.JK011564-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0301AbuBakrFaryabi/0301AbuBakrFaryabi.FadailQuran/0301AbuBakrFaryabi.FadailQuran.JK011564-ara1",
+      "size_bytes": 102474,
+      "checksum_sha256": "ae677048c82d8fca84aa6d18cfec32227d81a5cd2af1626a856ad1a10afbbda4",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0301AbuBakrFaryabi.FadailQuran.Shamela0009320-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0301AbuBakrFaryabi/0301AbuBakrFaryabi.FadailQuran/0301AbuBakrFaryabi.FadailQuran.Shamela0009320-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0301/0301AbuBakrFaryabi.FadailQuran.Shamela0009320-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0301AbuBakrFaryabi/0301AbuBakrFaryabi.FadailQuran/0301AbuBakrFaryabi.FadailQuran.Shamela0009320-ara1",
+      "size_bytes": 108053,
+      "checksum_sha256": "4229f1acf4b7a861e94d4554af477afbe9ce10db9342e5b4cca99da4604e667c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "يوسف عثمان فضل الله جبريل | مكتبة الرشد، الرياض"
+    }
+  ]
+}

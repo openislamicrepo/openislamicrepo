@@ -1,0 +1,97 @@
+{
+  "id": "oir-000312",
+  "slug": "0209-abu-ali-ashyab-baghdadi-juz-ashyab",
+  "title": {
+    "canonical": "Juz Ashyab",
+    "ar": "جزء أشيب"
+  },
+  "author": {
+    "canonical": "Abu Ali Ashyab Baghdadi",
+    "ar": "الحسن بن موسى أبو علي الأشيب البغدادي"
+  },
+  "aliases": [
+    "جزء فيه أحاديث الحسن بن موسى الأشيب"
+  ],
+  "author_death_hijri": 209,
+  "author_death_ce": 824,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0209AbuCaliAshyabBaghdadi.JuzAshyab.JK000490-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0209AbuCaliAshyabBaghdadi/0209AbuCaliAshyabBaghdadi.JuzAshyab/0209AbuCaliAshyabBaghdadi.JuzAshyab.JK000490-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0209/0209AbuCaliAshyabBaghdadi.JuzAshyab.JK000490-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0209AbuCaliAshyabBaghdadi/0209AbuCaliAshyabBaghdadi.JuzAshyab/0209AbuCaliAshyabBaghdadi.JuzAshyab.JK000490-ara1",
+      "size_bytes": 30338,
+      "checksum_sha256": "0ae9ad6ce1e9eed90bab36f2c69174231d8ca9c46d513e651a995f87db444a2c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "خالد بن قاسم | الفجيرة | 1410 - 1990 | دار علوم الحديث"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0209AbuCaliAshyabBaghdadi.JuzAshyab.Shamela0025783-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0209AbuCaliAshyabBaghdadi/0209AbuCaliAshyabBaghdadi.JuzAshyab/0209AbuCaliAshyabBaghdadi.JuzAshyab.Shamela0025783-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0209/0209AbuCaliAshyabBaghdadi.JuzAshyab.Shamela0025783-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0209AbuCaliAshyabBaghdadi/0209AbuCaliAshyabBaghdadi.JuzAshyab/0209AbuCaliAshyabBaghdadi.JuzAshyab.Shamela0025783-ara1",
+      "size_bytes": 31844,
+      "checksum_sha256": "0f8fc8525b2e6089bf7b4cca8a8df9499386665a706baa8e066a2d20511b9224",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أبو ياسر خالد بن قاسم الردادي | دار علوم الحديث - الفجيرة، الإمارات"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0209AbuCaliAshyabBaghdadi.JuzAshyab.Shia001886-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0209AbuCaliAshyabBaghdadi/0209AbuCaliAshyabBaghdadi.JuzAshyab/0209AbuCaliAshyabBaghdadi.JuzAshyab.Shia001886-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0209/0209AbuCaliAshyabBaghdadi.JuzAshyab.Shia001886-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0209AbuCaliAshyabBaghdadi/0209AbuCaliAshyabBaghdadi.JuzAshyab/0209AbuCaliAshyabBaghdadi.JuzAshyab.Shia001886-ara1",
+      "size_bytes": 47071,
+      "checksum_sha256": "0aec8412db620a5a631e59085812eaf4f14b10a5038013046508b945eee538d4",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أبي ياسر خالد بن قاسم الردادي | 1410 - 1990 م"
+    }
+  ]
+}

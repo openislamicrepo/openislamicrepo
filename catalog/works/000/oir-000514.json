@@ -1,0 +1,71 @@
+{
+  "id": "oir-000514",
+  "slug": "0251-ibn-zanjawayh-amwal",
+  "title": {
+    "canonical": "Amwal",
+    "ar": "الأموال لابن زنجويه"
+  },
+  "author": {
+    "canonical": "Ibn Zanjawayh",
+    "ar": "ابن زنجويه"
+  },
+  "aliases": [],
+  "author_death_hijri": 251,
+  "author_death_ce": 865,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0251IbnZanjawayh.Amwal.Shamela0000338-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0251IbnZanjawayh/0251IbnZanjawayh.Amwal/0251IbnZanjawayh.Amwal.Shamela0000338-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0251/0251IbnZanjawayh.Amwal.Shamela0000338-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0251IbnZanjawayh/0251IbnZanjawayh.Amwal/0251IbnZanjawayh.Amwal.Shamela0000338-ara1",
+      "size_bytes": 1572613,
+      "checksum_sha256": "b89d866825a0b3d97e24230def2c4292390cba80493dbbd699a9eebb3e028773",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "شاكر ذيب فياض الأستاذ المساعد - بجامعة الملك سعود | مركز الملك فيصل للبحوث والدراسات الإسلامية، السعودية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0251IbnZanjawayh.Amwal.JK011302-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0251IbnZanjawayh/0251IbnZanjawayh.Amwal/0251IbnZanjawayh.Amwal.JK011302-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0251/0251IbnZanjawayh.Amwal.JK011302-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0251IbnZanjawayh/0251IbnZanjawayh.Amwal/0251IbnZanjawayh.Amwal.JK011302-ara1",
+      "size_bytes": 1736454,
+      "checksum_sha256": "5f23fe1ac5958b104e508470967ee17b34e66fdc4f1b5572758f4ea56082fa1a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

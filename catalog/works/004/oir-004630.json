@@ -1,0 +1,49 @@
+{
+  "id": "oir-004630",
+  "slug": "0761-jamal-din-ibn-hisham-matn-shudhur-dhahab",
+  "title": {
+    "canonical": "Matn Shudhur Dhahab",
+    "ar": "متن شذور الذهب"
+  },
+  "author": {
+    "canonical": "Jamal Din Ibn Hisham",
+    "ar": "عبد الله بن يوسف بن أحمد بن عبد الله ابن يوسف، أبو محمد، جمال الدين، ابن هشام"
+  },
+  "aliases": [],
+  "author_death_hijri": 761,
+  "author_death_ce": 1360,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "grammar",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0761JamalDinIbnHisham.MatnShudhurDhahab.Shamela0096770-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0761JamalDinIbnHisham/0761JamalDinIbnHisham.MatnShudhurDhahab/0761JamalDinIbnHisham.MatnShudhurDhahab.Shamela0096770-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0761/0761JamalDinIbnHisham.MatnShudhurDhahab.Shamela0096770-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0761JamalDinIbnHisham/0761JamalDinIbnHisham.MatnShudhurDhahab/0761JamalDinIbnHisham.MatnShudhurDhahab.Shamela0096770-ara1",
+      "size_bytes": 45755,
+      "checksum_sha256": "9dc98ccdd2ff4d20fdb5519c358f21dab7d63cf1ad83c9981f657d52fb067c73",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مطبعة مصطفى البابي الحلبي"
+    }
+  ]
+}

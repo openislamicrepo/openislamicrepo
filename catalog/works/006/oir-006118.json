@@ -1,0 +1,92 @@
+{
+  "id": "oir-006118",
+  "slug": "1079-habal-shair-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "ar": "ديوان الهبل"
+  },
+  "author": {
+    "canonical": "Habal Shair",
+    "ar": "الهبل"
+  },
+  "aliases": [],
+  "author_death_hijri": 1079,
+  "author_death_ce": 1668,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1079HabalShacir.Diwan.JK007637-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1079HabalShacir/1079HabalShacir.Diwan/1079HabalShacir.Diwan.JK007637-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1079/1079HabalShacir.Diwan.JK007637-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1079HabalShacir/1079HabalShacir.Diwan/1079HabalShacir.Diwan.JK007637-ara1",
+      "size_bytes": 381996,
+      "checksum_sha256": "7f16415efbca1ca397e0db686fc545d49324322fb717d66f33616b9b8fea4564",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1079HabalShacir.Diwan.ShamAY0037831-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1079HabalShacir/1079HabalShacir.Diwan/1079HabalShacir.Diwan.ShamAY0037831-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1079/1079HabalShacir.Diwan.ShamAY0037831-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1079HabalShacir/1079HabalShacir.Diwan/1079HabalShacir.Diwan.ShamAY0037831-ara1",
+      "size_bytes": 357546,
+      "checksum_sha256": "7b05b4661190d8907df41935e8ecc522e7dab916e64673c470ba8bf31e5b8690",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1079HabalShacir.Diwan.Zaydiyya0000249-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1079HabalShacir/1079HabalShacir.Diwan/1079HabalShacir.Diwan.Zaydiyya0000249-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1079/1079HabalShacir.Diwan.Zaydiyya0000249-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1079HabalShacir/1079HabalShacir.Diwan/1079HabalShacir.Diwan.Zaydiyya0000249-ara1",
+      "size_bytes": 401173,
+      "checksum_sha256": "603a9ceaa02ea2d16680643ac69a0717feefaa1cc3ebf6b105d7f531f05685e2",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

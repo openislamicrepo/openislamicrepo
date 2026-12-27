@@ -1,0 +1,74 @@
+{
+  "id": "oir-006636",
+  "slug": "1280-qadi-mulk-hindi-dhayl-qawl-musaddad",
+  "title": {
+    "canonical": "Dhayl Qawl Musaddad",
+    "ar": "ذيل القول المسدد"
+  },
+  "author": {
+    "canonical": "Qadi Mulk Hindi",
+    "ar": "صبغة الله المدراسي الهندي"
+  },
+  "aliases": [
+    "ذيل القول المسدد في الذب عن المسند للإمام أحمد"
+  ],
+  "author_death_hijri": 1280,
+  "author_death_ce": 1863,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1280QadiMulkHindi.DhaylQawlMusaddad.JK006923-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1280QadiMulkHindi/1280QadiMulkHindi.DhaylQawlMusaddad/1280QadiMulkHindi.DhaylQawlMusaddad.JK006923-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1280/1280QadiMulkHindi.DhaylQawlMusaddad.JK006923-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1280QadiMulkHindi/1280QadiMulkHindi.DhaylQawlMusaddad/1280QadiMulkHindi.DhaylQawlMusaddad.JK006923-ara1",
+      "size_bytes": 119778,
+      "checksum_sha256": "34124dcf483abb299b37c5f4f878ab72d6a37f50ee092e5434c6a678c6cce74f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مكتبة ابن تيمية | القاهرة | 1401 | مكتبة ابن تيمية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1280QadiMulkHindi.DhaylQawlMusaddad.Shamela0008637-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1280QadiMulkHindi/1280QadiMulkHindi.DhaylQawlMusaddad/1280QadiMulkHindi.DhaylQawlMusaddad.Shamela0008637-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1280/1280QadiMulkHindi.DhaylQawlMusaddad.Shamela0008637-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1280QadiMulkHindi/1280QadiMulkHindi.DhaylQawlMusaddad/1280QadiMulkHindi.DhaylQawlMusaddad.Shamela0008637-ara1",
+      "size_bytes": 120445,
+      "checksum_sha256": "1218ed3a58c9b836e3892b9cae24c084ea081f91d77714101ff1164b413de45c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مكتبة ابن تيمية - القاهرة"
+    }
+  ]
+}

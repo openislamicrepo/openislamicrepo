@@ -1,0 +1,49 @@
+{
+  "id": "oir-005735",
+  "slug": "0953-ibn-tulun-dawr-falak",
+  "title": {
+    "canonical": "Dawr Falak",
+    "ar": "دور الفلك في حكم الماء المستعمل في البرك"
+  },
+  "author": {
+    "canonical": "Ibn Tulun",
+    "ar": "ابن طولون"
+  },
+  "aliases": [],
+  "author_death_hijri": 953,
+  "author_death_ce": 1546,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "science",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0953IbnTulun.DawrFalak.ShamAY0034303-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0953IbnTulun/0953IbnTulun.DawrFalak/0953IbnTulun.DawrFalak.ShamAY0034303-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0953/0953IbnTulun.DawrFalak.ShamAY0034303-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0953IbnTulun/0953IbnTulun.DawrFalak/0953IbnTulun.DawrFalak.ShamAY0034303-ara1",
+      "size_bytes": 58998,
+      "checksum_sha256": "b27a8a89ec7d2075b439f1ac24678f03292b108ede6c1dbdeaea2752a3f9e3ab",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد خير رمضان يوسف | الأولى 1426 ه - 2005 م | دار البشائر الإسلامية [ضمن سلسلة لقاء العشر الأواخر (77)]"
+    }
+  ]
+}

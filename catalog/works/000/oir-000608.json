@@ -1,0 +1,49 @@
+{
+  "id": "oir-000608",
+  "slug": "0259-hunayn-ibn-ishaq-jalinus-fi-mihnat-afdal-atibba",
+  "title": {
+    "canonical": "Jalinus Fi Mihnat Afdal Atibba",
+    "ar": "كتاب جالينوس محنة أفضل الأطباء"
+  },
+  "author": {
+    "canonical": "Hunayn ibn Ishaq",
+    "ar": "هنين بن اسحاق"
+  },
+  "aliases": [],
+  "author_death_hijri": 259,
+  "author_death_ce": 873,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "science",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0259HunaynIbnIshaq.JalinusFiMihnatAfdalAtibba.GRAR000083-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0259HunaynIbnIshaq/0259HunaynIbnIshaq.JalinusFiMihnatAfdalAtibba/0259HunaynIbnIshaq.JalinusFiMihnatAfdalAtibba.GRAR000083-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0259/0259HunaynIbnIshaq.JalinusFiMihnatAfdalAtibba.GRAR000083-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0259HunaynIbnIshaq/0259HunaynIbnIshaq.JalinusFiMihnatAfdalAtibba/0259HunaynIbnIshaq.JalinusFiMihnatAfdalAtibba.GRAR000083-ara1.mARkdown",
+      "size_bytes": 113276,
+      "checksum_sha256": "23ab8bc1aad005bb80cd080f88dc14bc4c5bc2db60520477b8bb310a3a1546dd",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://www.jstor.org/stable/813718041 | https://www.graeco-arabic-studies.org/single-text/text/iskandar-30.html"
+    }
+  ]
+}

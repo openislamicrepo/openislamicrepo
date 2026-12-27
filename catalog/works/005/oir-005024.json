@@ -1,0 +1,49 @@
+{
+  "id": "oir-005024",
+  "slug": "0826-miqdad-suyuri-nadad-qawaid",
+  "title": {
+    "canonical": "Nadad Qawaid",
+    "ar": "نضد القواعد الفقهية"
+  },
+  "author": {
+    "canonical": "Miqdad Suyuri",
+    "ar": "المقداد السيوري"
+  },
+  "aliases": [],
+  "author_death_hijri": 826,
+  "author_death_ce": 1423,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0826MiqdadSuyuri.NadadQawacid.Shia001084-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0826MiqdadSuyuri/0826MiqdadSuyuri.NadadQawacid/0826MiqdadSuyuri.NadadQawacid.Shia001084-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0826/0826MiqdadSuyuri.NadadQawacid.Shia001084-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0826MiqdadSuyuri/0826MiqdadSuyuri.NadadQawacid/0826MiqdadSuyuri.NadadQawacid.Shia001084-ara1.completed",
+      "size_bytes": 986757,
+      "checksum_sha256": "fca778f505b825c071984902b3801e324dea5b7a2e457f3cc8c430db0bc28913",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/55877845 | مكتبة آية الله العظمي المرعشي, 1403 (ه)"
+    }
+  ]
+}

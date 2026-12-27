@@ -1,0 +1,71 @@
+{
+  "id": "oir-006703",
+  "slug": "1299-ibn-muhammad-najafi-qurashi-hamasa",
+  "title": {
+    "canonical": "Hamasa",
+    "ar": "حماسة القرشي"
+  },
+  "author": {
+    "canonical": "Ibn Muhammad Najafi Qurashi",
+    "ar": "عباس بن محمد بن مسعود القرشي النجفي"
+  },
+  "aliases": [],
+  "author_death_hijri": 1299,
+  "author_death_ce": 1882,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1299IbnMuhammadNajafiQurashi.Hamasa.JK010727-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1299IbnMuhammadNajafiQurashi/1299IbnMuhammadNajafiQurashi.Hamasa/1299IbnMuhammadNajafiQurashi.Hamasa.JK010727-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1299/1299IbnMuhammadNajafiQurashi.Hamasa.JK010727-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1299IbnMuhammadNajafiQurashi/1299IbnMuhammadNajafiQurashi.Hamasa/1299IbnMuhammadNajafiQurashi.Hamasa.JK010727-ara1",
+      "size_bytes": 172219,
+      "checksum_sha256": "409b1846b7a66856507b91db2ad1a52b9aabfbaee3c8192ef5a00579af1d9bc9",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1299IbnMuhammadNajafiQurashi.Hamasa.Shamela0002512-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1299IbnMuhammadNajafiQurashi/1299IbnMuhammadNajafiQurashi.Hamasa/1299IbnMuhammadNajafiQurashi.Hamasa.Shamela0002512-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1299/1299IbnMuhammadNajafiQurashi.Hamasa.Shamela0002512-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1299IbnMuhammadNajafiQurashi/1299IbnMuhammadNajafiQurashi.Hamasa/1299IbnMuhammadNajafiQurashi.Hamasa.Shamela0002512-ara1",
+      "size_bytes": 177644,
+      "checksum_sha256": "04faebe967750c1b5b645bda16eac3355d9860ed82b68f516babaf282ca4566c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "خير الدين محمود قبلاوي | وزارة الثقافة، الجمهورية العربية السورية، دمشق"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "oir-002161",
+  "slug": "0432-ibn-muhammad-nasafi-fadail-quran",
+  "title": {
+    "canonical": "Fadail Quran",
+    "ar": "فضائل القرآن"
+  },
+  "author": {
+    "canonical": "Ibn Muhammad Nasafi",
+    "ar": "أبو العباس جعفر بن محمد بن المعتز بن محمد بن المستغفر بن الفتح بن إدريس المستغفري، النسفي"
+  },
+  "aliases": [],
+  "author_death_hijri": 432,
+  "author_death_ce": 1041,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "ulum-al-quran",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0432IbnMuhammadNasafi.FadailQuran.Shamela0021315-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0432IbnMuhammadNasafi/0432IbnMuhammadNasafi.FadailQuran/0432IbnMuhammadNasafi.FadailQuran.Shamela0021315-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0432/0432IbnMuhammadNasafi.FadailQuran.Shamela0021315-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0432IbnMuhammadNasafi/0432IbnMuhammadNasafi.FadailQuran/0432IbnMuhammadNasafi.FadailQuran.Shamela0021315-ara1",
+      "size_bytes": 843569,
+      "checksum_sha256": "ebb61011c2ad47b284ac2b66deaf9c8a9fc3a2d5802a28d49bf976936b94ca33",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أحمد بن فارس السلوم | دار ابن حزم"
+    }
+  ]
+}

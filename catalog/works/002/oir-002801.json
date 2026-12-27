@@ -1,0 +1,74 @@
+{
+  "id": "oir-002801",
+  "slug": "0520-ibn-rushd-jadd-radd-ala-man-dhahaba",
+  "title": {
+    "canonical": "Radd Ala Man Dhahaba",
+    "ar": "الرد على تصحيح علم الغيب"
+  },
+  "author": {
+    "canonical": "Ibn Rushd Jadd",
+    "ar": "أبو الوليد محمد بن أحمد بن رشد القرطبي"
+  },
+  "aliases": [
+    "الرد على من ذهب إلى تصحيح علم الغيب من جهة الحظ"
+  ],
+  "author_death_hijri": 520,
+  "author_death_ce": 1126,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0520IbnRushdJadd.RaddCalaManDhahaba.JK000338-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0520IbnRushdJadd/0520IbnRushdJadd.RaddCalaManDhahaba/0520IbnRushdJadd.RaddCalaManDhahaba.JK000338-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0520/0520IbnRushdJadd.RaddCalaManDhahaba.JK000338-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0520IbnRushdJadd/0520IbnRushdJadd.RaddCalaManDhahaba/0520IbnRushdJadd.RaddCalaManDhahaba.JK000338-ara1",
+      "size_bytes": 17290,
+      "checksum_sha256": "8c13fed436b523fabfbfe4618a3ea5f598ed03b3699230fa034afa26e800ec76",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مشهور حسن سلمان | بيروت | 1413 | دار ابن حزم"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0520IbnRushdJadd.RaddCalaManDhahaba.Shamela0006542-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0520IbnRushdJadd/0520IbnRushdJadd.RaddCalaManDhahaba/0520IbnRushdJadd.RaddCalaManDhahaba.Shamela0006542-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0520/0520IbnRushdJadd.RaddCalaManDhahaba.Shamela0006542-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0520IbnRushdJadd/0520IbnRushdJadd.RaddCalaManDhahaba/0520IbnRushdJadd.RaddCalaManDhahaba.Shamela0006542-ara1",
+      "size_bytes": 16922,
+      "checksum_sha256": "aa8fae8216adc689224d13121749606772bade4b21f1e636de3ce214f5bf1c6b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مشهور حسن سلمان | دار ابن حزم - بيروت"
+    }
+  ]
+}

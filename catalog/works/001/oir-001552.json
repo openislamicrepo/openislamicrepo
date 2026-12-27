@@ -1,0 +1,70 @@
+{
+  "id": "oir-001552",
+  "slug": "0375-ibn-hamza-basri-tanbihat",
+  "title": {
+    "canonical": "Tanbihat",
+    "ar": "التنبيهات على أغاليط الرواة"
+  },
+  "author": {
+    "canonical": "Ibn Hamza Basri",
+    "ar": "علي بن حمزة البصري"
+  },
+  "aliases": [],
+  "author_death_hijri": 375,
+  "author_death_ce": 985,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0375IbnHamzaBasri.Tanbihat.JK010226-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0375IbnHamzaBasri/0375IbnHamzaBasri.Tanbihat/0375IbnHamzaBasri.Tanbihat.JK010226-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0375/0375IbnHamzaBasri.Tanbihat.JK010226-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0375IbnHamzaBasri/0375IbnHamzaBasri.Tanbihat/0375IbnHamzaBasri.Tanbihat.JK010226-ara1",
+      "size_bytes": 198628,
+      "checksum_sha256": "db6004d0a06cb7558269c8def75f2434ccc3631680adb6844d6fac2c3daadd0b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0375IbnHamzaBasri.Tanbihat.Shamela0000226-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0375IbnHamzaBasri/0375IbnHamzaBasri.Tanbihat/0375IbnHamzaBasri.Tanbihat.Shamela0000226-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0375/0375IbnHamzaBasri.Tanbihat.Shamela0000226-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0375IbnHamzaBasri/0375IbnHamzaBasri.Tanbihat/0375IbnHamzaBasri.Tanbihat.Shamela0000226-ara1",
+      "size_bytes": 199786,
+      "checksum_sha256": "f4c653cdad20f3ca2d7f4bf9e11f25591170a5618f0d8dbe0aa7b57874c41960",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

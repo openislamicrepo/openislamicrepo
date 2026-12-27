@@ -1,0 +1,74 @@
+{
+  "id": "oir-006108",
+  "slug": "1072-ibn-ahmad-mayyara-fasi-sharh-mayyara",
+  "title": {
+    "canonical": "Sharh Mayyara",
+    "ar": "شرح ميارة الفاسي"
+  },
+  "author": {
+    "canonical": "Ibn Ahmad Mayyara Fasi",
+    "ar": "محمد بن أحمد ميارة المالكي"
+  },
+  "aliases": [
+    "الإتقان والإحكام في شرح تحفة الحكام المعروف بشرح ميارة"
+  ],
+  "author_death_hijri": 1072,
+  "author_death_ce": 1662,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1072IbnAhmadMayyaraFasi.SharhMayyara.JK007115-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1072IbnAhmadMayyaraFasi/1072IbnAhmadMayyaraFasi.SharhMayyara/1072IbnAhmadMayyaraFasi.SharhMayyara.JK007115-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1072/1072IbnAhmadMayyaraFasi.SharhMayyara.JK007115-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1072IbnAhmadMayyaraFasi/1072IbnAhmadMayyaraFasi.SharhMayyara/1072IbnAhmadMayyaraFasi.SharhMayyara.JK007115-ara1",
+      "size_bytes": 2840274,
+      "checksum_sha256": "b9680de9268f711ef70f7cd3f5739050aee6cd076643b9f8c60b7ebf979f3b5f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد اللطيف حسن عبد الرحمن | لبنان/ بيروت | 1420هـ - 2000م | دار الكتب العلمية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1072IbnAhmadMayyaraFasi.SharhMayyara.Shamela0021643-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1072IbnAhmadMayyaraFasi/1072IbnAhmadMayyaraFasi.SharhMayyara/1072IbnAhmadMayyaraFasi.SharhMayyara.Shamela0021643-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1072/1072IbnAhmadMayyaraFasi.SharhMayyara.Shamela0021643-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1072IbnAhmadMayyaraFasi/1072IbnAhmadMayyaraFasi.SharhMayyara/1072IbnAhmadMayyaraFasi.SharhMayyara.Shamela0021643-ara1",
+      "size_bytes": 2895049,
+      "checksum_sha256": "ad2ccacfb9d27a4777feab79bfd9359d6d5f68ca3df97421595b33a96b762a89",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دار المعرفة"
+    }
+  ]
+}

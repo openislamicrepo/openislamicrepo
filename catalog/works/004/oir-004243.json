@@ -1,0 +1,50 @@
+{
+  "id": "oir-004243",
+  "slug": "0728-ibn-taymiyya-muqaddima-fi-usul-tafsir",
+  "title": {
+    "canonical": "Muqaddima Fi Usul Tafsir",
+    "ar": "مقدمة في أصول التفسير"
+  },
+  "author": {
+    "canonical": "Taqi al-Din ibn Taymiyya",
+    "ar": "تقي الدين ابن تيمية",
+    "tr": "Takıyyüddin İbn Teymiyye"
+  },
+  "aliases": [],
+  "author_death_hijri": 728,
+  "author_death_ce": 1328,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tafsir",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0728IbnTaymiyya.MuqaddimaFiUsulTafsir.Shamela0012081-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0728IbnTaymiyya/0728IbnTaymiyya.MuqaddimaFiUsulTafsir/0728IbnTaymiyya.MuqaddimaFiUsulTafsir.Shamela0012081-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0728/0728IbnTaymiyya.MuqaddimaFiUsulTafsir.Shamela0012081-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0728IbnTaymiyya/0728IbnTaymiyya.MuqaddimaFiUsulTafsir/0728IbnTaymiyya.MuqaddimaFiUsulTafsir.Shamela0012081-ara1",
+      "size_bytes": 89951,
+      "checksum_sha256": "eb5cf54102e9a301a87a83449c4f16c6913d0541fa071ab39c1533b18b195f0f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دار مكتبة الحياة، بيروت، لبنان"
+    }
+  ]
+}

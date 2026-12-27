@@ -1,0 +1,70 @@
+{
+  "id": "oir-000138",
+  "slug": "0001-salama-ibn-jandal-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "ar": "ديوان سلامة بن جندل"
+  },
+  "author": {
+    "canonical": "Salama Ibn Jandal",
+    "ar": "سلامة بن جندل"
+  },
+  "aliases": [],
+  "author_death_hijri": 1,
+  "author_death_ce": 623,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0001SalamaIbnJandal.Diwan.JK007517-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0001SalamaIbnJandal/0001SalamaIbnJandal.Diwan/0001SalamaIbnJandal.Diwan.JK007517-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0001/0001SalamaIbnJandal.Diwan.JK007517-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0001SalamaIbnJandal/0001SalamaIbnJandal.Diwan/0001SalamaIbnJandal.Diwan.JK007517-ara1",
+      "size_bytes": 24417,
+      "checksum_sha256": "6021a855aed24283a57ccd5938cf3f4aa2cab8e20890e7c075b0b90aaa75995d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0001SalamaIbnJandal.Diwan.ShamAY0037950-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0001SalamaIbnJandal/0001SalamaIbnJandal.Diwan/0001SalamaIbnJandal.Diwan.ShamAY0037950-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0001/0001SalamaIbnJandal.Diwan.ShamAY0037950-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0001SalamaIbnJandal/0001SalamaIbnJandal.Diwan/0001SalamaIbnJandal.Diwan.ShamAY0037950-ara1",
+      "size_bytes": 23995,
+      "checksum_sha256": "e14675e0761b6e14cf67ac0d407468f2ab46fabb49245b0c1acdf714dbfc497d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

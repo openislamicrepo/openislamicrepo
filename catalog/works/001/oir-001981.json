@@ -1,0 +1,48 @@
+{
+  "id": "oir-001981",
+  "slug": "0414-abu-zakariya-muzakki-fawaid",
+  "title": {
+    "canonical": "Fawaid",
+    "ar": "الجزء السابع من فوائد أبي زكريا المزكي"
+  },
+  "author": {
+    "canonical": "Abu Zakariya Muzakki",
+    "ar": "أبو زكريا يحيى بن إبراهيم بن محمد المزكي النيسابوري"
+  },
+  "aliases": [],
+  "author_death_hijri": 414,
+  "author_death_ce": 1023,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0414AbuZakariyaMuzakki.Fawaid.ShamAY0032925-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0414AbuZakariyaMuzakki/0414AbuZakariyaMuzakki.Fawaid/0414AbuZakariyaMuzakki.Fawaid.ShamAY0032925-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0414/0414AbuZakariyaMuzakki.Fawaid.ShamAY0032925-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0414AbuZakariyaMuzakki/0414AbuZakariyaMuzakki.Fawaid/0414AbuZakariyaMuzakki.Fawaid.ShamAY0032925-ara1",
+      "size_bytes": 36160,
+      "checksum_sha256": "7d3fd7c6cd49fd240d9565e51bd2f2298fe43860cf4b05dfd303abb6edc441f4",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

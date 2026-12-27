@@ -1,0 +1,73 @@
+{
+  "id": "oir-004288",
+  "slug": "0728-ibn-taymiyya-risala-qubrusiyya",
+  "title": {
+    "canonical": "Risala Qubrusiyya",
+    "ar": "الرسالة القبرصية(م)"
+  },
+  "author": {
+    "canonical": "Taqi al-Din ibn Taymiyya",
+    "ar": "تقي الدين ابن تيمية",
+    "tr": "Takıyyüddin İbn Teymiyye"
+  },
+  "aliases": [
+    "الرسالة القبرصية"
+  ],
+  "author_death_hijri": 728,
+  "author_death_ce": 1328,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0728IbnTaymiyya.RisalaQubrusiyya.JK006984-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0728IbnTaymiyya/0728IbnTaymiyya.RisalaQubrusiyya/0728IbnTaymiyya.RisalaQubrusiyya.JK006984-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0728/0728IbnTaymiyya.RisalaQubrusiyya.JK006984-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0728IbnTaymiyya/0728IbnTaymiyya.RisalaQubrusiyya/0728IbnTaymiyya.RisalaQubrusiyya.JK006984-ara1",
+      "size_bytes": 52949,
+      "checksum_sha256": "6a6ed487997e05f61794b3f8f87da1bcb981b89068d79c023588586ad731c166",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0728IbnTaymiyya.RisalaQubrusiyya.ShamAY0034378-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0728IbnTaymiyya/0728IbnTaymiyya.RisalaQubrusiyya/0728IbnTaymiyya.RisalaQubrusiyya.ShamAY0034378-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0728/0728IbnTaymiyya.RisalaQubrusiyya.ShamAY0034378-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0728IbnTaymiyya/0728IbnTaymiyya.RisalaQubrusiyya/0728IbnTaymiyya.RisalaQubrusiyya.ShamAY0034378-ara1",
+      "size_bytes": 161739,
+      "checksum_sha256": "444c226ed2ecb92292481085d593ad8141b926992f4dfbc894da0a20afdb9c88",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "oir-005355",
+  "slug": "0893-amiri-haradi-bahjat-mahafil",
+  "title": {
+    "canonical": "Bahjat Mahafil",
+    "ar": "بهجة المحافل و بغية الأماثل"
+  },
+  "author": {
+    "canonical": "al-Amiri al-Haradi",
+    "ar": "العامري الحرضي"
+  },
+  "aliases": [
+    "بهجة المحافل وبغية الأماثل في تلخيص المعجزات والسير والشمائل"
+  ],
+  "author_death_hijri": 893,
+  "author_death_ce": 1488,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "sira",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0893CamiriHaradi.BahjatMahafil.Masaha001946Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0893CamiriHaradi/0893CamiriHaradi.BahjatMahafil/0893CamiriHaradi.BahjatMahafil.Masaha001946Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0893/0893CamiriHaradi.BahjatMahafil.Masaha001946Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0893CamiriHaradi/0893CamiriHaradi.BahjatMahafil/0893CamiriHaradi.BahjatMahafil.Masaha001946Vols-ara1",
+      "size_bytes": 3850285,
+      "checksum_sha256": "fac68204a35a555255bd51b10287a9c3582bdf32b933ff9f3fe87240b9abfffd",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دار الصادر"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0893CamiriHaradi.BahjatMahafil.Shamela0009780-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0893CamiriHaradi/0893CamiriHaradi.BahjatMahafil/0893CamiriHaradi.BahjatMahafil.Shamela0009780-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0893/0893CamiriHaradi.BahjatMahafil.Shamela0009780-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0893CamiriHaradi/0893CamiriHaradi.BahjatMahafil/0893CamiriHaradi.BahjatMahafil.Shamela0009780-ara1",
+      "size_bytes": 3839220,
+      "checksum_sha256": "8df7057383eb0e3f759379e3befa4cdfdd0f61a288f13df943e927323322d4fb",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دار صادر - بيروت"
+    }
+  ]
+}

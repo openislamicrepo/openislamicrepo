@@ -1,0 +1,71 @@
+{
+  "id": "oir-002258",
+  "slug": "0446-abu-yala-khalili-fawaid",
+  "title": {
+    "canonical": "Fawaid",
+    "ar": "فوائد أبي يعلى الخليلي"
+  },
+  "author": {
+    "canonical": "al-Khalili",
+    "ar": "الخليلي"
+  },
+  "aliases": [],
+  "author_death_hijri": 446,
+  "author_death_ce": 1054,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0446AbuYaclaKhalili.Fawaid.JK011577-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0446AbuYaclaKhalili/0446AbuYaclaKhalili.Fawaid/0446AbuYaclaKhalili.Fawaid.JK011577-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0446/0446AbuYaclaKhalili.Fawaid.JK011577-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0446AbuYaclaKhalili/0446AbuYaclaKhalili.Fawaid/0446AbuYaclaKhalili.Fawaid.JK011577-ara1",
+      "size_bytes": 29917,
+      "checksum_sha256": "35410048553d0f3f31e9deed7888faca353a026ea88075e1e59b6a19cb2f15ab",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0446AbuYaclaKhalili.Fawaid.Shamela0008240-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0446AbuYaclaKhalili/0446AbuYaclaKhalili.Fawaid/0446AbuYaclaKhalili.Fawaid.Shamela0008240-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0446/0446AbuYaclaKhalili.Fawaid.Shamela0008240-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0446AbuYaclaKhalili/0446AbuYaclaKhalili.Fawaid/0446AbuYaclaKhalili.Fawaid.Shamela0008240-ara1",
+      "size_bytes": 29591,
+      "checksum_sha256": "93953f742e8b25e2cd74dcc4ed50a2c5ed130c3ae65a6b0d608f398933483f5c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أبي مصعب طلعت بن فؤاد الحلواني | دار ماجد عسيري، جدة - المملكة العربية السعودية"
+    }
+  ]
+}

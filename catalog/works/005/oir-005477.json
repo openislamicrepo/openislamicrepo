@@ -1,0 +1,49 @@
+{
+  "id": "oir-005477",
+  "slug": "0909-ibn-mabrid-zubad-ulum",
+  "title": {
+    "canonical": "Zubad Ulum",
+    "ar": "زبد العلوم وصاحب المنطوق والمفهوم"
+  },
+  "author": {
+    "canonical": "Ibn al-Mabrid",
+    "ar": "ابن المبرد، ابن عبد الهادي"
+  },
+  "aliases": [],
+  "author_death_hijri": 909,
+  "author_death_ce": 1504,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0909IbnMabrid.ZubadCulum.Sham19Y0133413-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0909IbnMabrid/0909IbnMabrid.ZubadCulum/0909IbnMabrid.ZubadCulum.Sham19Y0133413-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0909/0909IbnMabrid.ZubadCulum.Sham19Y0133413-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0909IbnMabrid/0909IbnMabrid.ZubadCulum/0909IbnMabrid.ZubadCulum.Sham19Y0133413-ara1",
+      "size_bytes": 970298,
+      "checksum_sha256": "7e77ba823c71589ac966783ae0f4d26f6b0854b17270f0a36f093b3bab3efe62",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أ. د/ عبد الله بن حسين الموجان | الأولى، 1431 ه - 2010 م | مركز الكون"
+    }
+  ]
+}

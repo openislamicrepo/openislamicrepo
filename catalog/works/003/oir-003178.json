@@ -1,0 +1,73 @@
+{
+  "id": "oir-003178",
+  "slug": "0585-ibn-ali-ibn-zuhra-halabi-ghunyat-nuzu",
+  "title": {
+    "canonical": "Ghunyat Nuzu",
+    "ar": "غنية النزوع"
+  },
+  "author": {
+    "canonical": "Ibn Ali Ibn Zuhra Halabi",
+    "ar": "حمزة بن علي الحسيني الحلبي"
+  },
+  "aliases": [
+    "غنية النزوع إلى علمي الأصول والفروع"
+  ],
+  "author_death_hijri": 585,
+  "author_death_ce": 1189,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0585IbnCaliIbnZuhraHalabi.GhunyatNuzuc.Shia000048-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0585IbnCaliIbnZuhraHalabi/0585IbnCaliIbnZuhraHalabi.GhunyatNuzuc/0585IbnCaliIbnZuhraHalabi.GhunyatNuzuc.Shia000048-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0585/0585IbnCaliIbnZuhraHalabi.GhunyatNuzuc.Shia000048-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0585IbnCaliIbnZuhraHalabi/0585IbnCaliIbnZuhraHalabi.GhunyatNuzuc/0585IbnCaliIbnZuhraHalabi.GhunyatNuzuc.Shia000048-ara1",
+      "size_bytes": 809129,
+      "checksum_sha256": "e4c680ba77c4132da747e6a7c8a2550863f6b6e255765c0a7e8fdb724efadaf7",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الشيخ إبراهيم البهادري / إشراف : جعفر السبحاني | محرم الحرام 1417"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0585IbnCaliIbnZuhraHalabi.GhunyatNuzuc.Masaha000707-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0585IbnCaliIbnZuhraHalabi/0585IbnCaliIbnZuhraHalabi.GhunyatNuzuc/0585IbnCaliIbnZuhraHalabi.GhunyatNuzuc.Masaha000707-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0585/0585IbnCaliIbnZuhraHalabi.GhunyatNuzuc.Masaha000707-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0585IbnCaliIbnZuhraHalabi/0585IbnCaliIbnZuhraHalabi.GhunyatNuzuc/0585IbnCaliIbnZuhraHalabi.GhunyatNuzuc.Masaha000707-ara1",
+      "size_bytes": 1056347,
+      "checksum_sha256": "bb9b58984c7fdd0adff8da9e25babca575a74f65a0d9e1a9c5aab08dd8ba2f8a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

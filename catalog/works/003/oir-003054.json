@@ -1,0 +1,72 @@
+{
+  "id": "oir-003054",
+  "slug": "0571-ibn-asakir-tabyin-kadhib",
+  "title": {
+    "canonical": "Tabyin Kadhib",
+    "ar": "تبيين كذب المفتري فيما نسب الى الإمام أبي الحسن الأشعري"
+  },
+  "author": {
+    "canonical": "Ibn Asakir",
+    "ar": "ابن عساكر"
+  },
+  "aliases": [],
+  "author_death_hijri": 571,
+  "author_death_ce": 1176,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0571IbnCasakir.TabyinKadhib.Shamela0006549-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0571IbnCasakir/0571IbnCasakir.TabyinKadhib/0571IbnCasakir.TabyinKadhib.Shamela0006549-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0571/0571IbnCasakir.TabyinKadhib.Shamela0006549-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0571IbnCasakir/0571IbnCasakir.TabyinKadhib/0571IbnCasakir.TabyinKadhib.Shamela0006549-ara1.completed",
+      "size_bytes": 861561,
+      "checksum_sha256": "91b10c970667bd54721ca8afa71bcd61ab5790836633d96cc92f1b7c2fdcc323",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/4770280071 | دار الكتاب العربي - بيروت"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0571IbnCasakir.TabyinKadhib.JK000318-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0571IbnCasakir/0571IbnCasakir.TabyinKadhib/0571IbnCasakir.TabyinKadhib.JK000318-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0571/0571IbnCasakir.TabyinKadhib.JK000318-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0571IbnCasakir/0571IbnCasakir.TabyinKadhib/0571IbnCasakir.TabyinKadhib.JK000318-ara1",
+      "size_bytes": 863884,
+      "checksum_sha256": "2f0172f6a035d5e78bcf839ea113b5968f75fda00b9c122d98689650edd4ea14",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "بيروت | 1404 | دار الكتاب العربي"
+    }
+  ]
+}

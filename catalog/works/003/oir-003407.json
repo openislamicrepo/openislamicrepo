@@ -1,0 +1,71 @@
+{
+  "id": "oir-003407",
+  "slug": "0613-ali-ibn-zafir-gharaib-tanbihat",
+  "title": {
+    "canonical": "Gharaib Tanbihat",
+    "ar": "غرائب التنبيهات على عجائب التشبيهات"
+  },
+  "author": {
+    "canonical": "Ali ibn Zafir",
+    "ar": "علي بن ظافر"
+  },
+  "aliases": [],
+  "author_death_hijri": 613,
+  "author_death_ce": 1216,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0613CaliIbnZafir.GharaibTanbihat.JK010744-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0613CaliIbnZafir/0613CaliIbnZafir.GharaibTanbihat/0613CaliIbnZafir.GharaibTanbihat.JK010744-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0613/0613CaliIbnZafir.GharaibTanbihat.JK010744-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0613CaliIbnZafir/0613CaliIbnZafir.GharaibTanbihat/0613CaliIbnZafir.GharaibTanbihat.JK010744-ara1",
+      "size_bytes": 182867,
+      "checksum_sha256": "9ac79d5159939a39a89c1b67573922fa938d2f1619619ebecff71ce938f792bc",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0613CaliIbnZafir.GharaibTanbihat.Shamela0001595-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0613CaliIbnZafir/0613CaliIbnZafir.GharaibTanbihat/0613CaliIbnZafir.GharaibTanbihat.Shamela0001595-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0613/0613CaliIbnZafir.GharaibTanbihat.Shamela0001595-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0613CaliIbnZafir/0613CaliIbnZafir.GharaibTanbihat/0613CaliIbnZafir.GharaibTanbihat.Shamela0001595-ara1",
+      "size_bytes": 185110,
+      "checksum_sha256": "e75ca01fd8ee68119b90e5ae6477cf070a762057af61c7fc27e2fa0cba23d2c2",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دكتور محمد زغلول سلام، دكتور مصطفى الصاوي الجويني | دار المعارف، القاهرة"
+    }
+  ]
+}

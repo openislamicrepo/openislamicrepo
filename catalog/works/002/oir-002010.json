@@ -1,0 +1,49 @@
+{
+  "id": "oir-002010",
+  "slug": "0419-ibn-muhammad-bushanji-hadith",
+  "title": {
+    "canonical": "Hadith",
+    "ar": "حديث أبي الحسين بن العالي"
+  },
+  "author": {
+    "canonical": "Ibn Muhammad Bushanji",
+    "ar": "أبو الحسين العالي، أحمد بن محمد بن منصور العالي البوشنجي"
+  },
+  "aliases": [],
+  "author_death_hijri": 419,
+  "author_death_ce": 1028,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0419IbnMuhammadBushanji.Hadith.Shamela0029749-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0419IbnMuhammadBushanji/0419IbnMuhammadBushanji.Hadith/0419IbnMuhammadBushanji.Hadith.Shamela0029749-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0419/0419IbnMuhammadBushanji.Hadith.Shamela0029749-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0419IbnMuhammadBushanji/0419IbnMuhammadBushanji.Hadith/0419IbnMuhammadBushanji.Hadith.Shamela0029749-ara1",
+      "size_bytes": 30400,
+      "checksum_sha256": "486584832bffdd4b59a9087394673e28a27c30df40120f34c4f11d33d8743b97",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مخطوط نشر في برنامج جوامع الكلم المجاني التابع لموقع الشبكة الإسلامية"
+    }
+  ]
+}

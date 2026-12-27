@@ -1,0 +1,70 @@
+{
+  "id": "oir-000135",
+  "slug": "0001-nabigha-dhubyani-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "ar": "ديوان النابغة الذبياني"
+  },
+  "author": {
+    "canonical": "Nabigha Dhubyani",
+    "ar": "النابغة الذبياني"
+  },
+  "aliases": [],
+  "author_death_hijri": 1,
+  "author_death_ce": 623,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0001NabighaDhubyani.Diwan.JK007511-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0001NabighaDhubyani/0001NabighaDhubyani.Diwan/0001NabighaDhubyani.Diwan.JK007511-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0001/0001NabighaDhubyani.Diwan.JK007511-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0001NabighaDhubyani/0001NabighaDhubyani.Diwan/0001NabighaDhubyani.Diwan.JK007511-ara1",
+      "size_bytes": 79084,
+      "checksum_sha256": "8c3ddf06368369be35d619d9d11b4a56d16e620171bf8953666d824f04535445",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0001NabighaDhubyani.Diwan.ShamAY0037896-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0001NabighaDhubyani/0001NabighaDhubyani.Diwan/0001NabighaDhubyani.Diwan.ShamAY0037896-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0001/0001NabighaDhubyani.Diwan.ShamAY0037896-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0001NabighaDhubyani/0001NabighaDhubyani.Diwan/0001NabighaDhubyani.Diwan.ShamAY0037896-ara1",
+      "size_bytes": 76129,
+      "checksum_sha256": "31852001824f6f11269b9be5724915d38eb464383fe42736493dd2ac0e51efd6",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "oir-004077",
+  "slug": "0710-ibn-rifa-nafais",
+  "title": {
+    "canonical": "Nafais",
+    "ar": "النفائس في أدلة هدم الكنائس"
+  },
+  "author": {
+    "canonical": "Ibn al-Rifa",
+    "ar": "ابن الرفعة"
+  },
+  "aliases": [],
+  "author_death_hijri": 710,
+  "author_death_ce": 1310,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0710IbnRifca.Nafais.GVDB20190213-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0710IbnRifca/0710IbnRifca.Nafais/0710IbnRifca.Nafais.GVDB20190213-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0710/0710IbnRifca.Nafais.GVDB20190213-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0710IbnRifca/0710IbnRifca.Nafais/0710IbnRifca.Nafais.GVDB20190213-ara1.mARkdown",
+      "size_bytes": 50108,
+      "checksum_sha256": "b695857dccfc0ecad639786a6b3c6b776ab428016ac781499f125c0f9147e141",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "Manuscript"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0710IbnRifca.Nafais.ShamAY0036029-ara2",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0710IbnRifca/0710IbnRifca.Nafais/0710IbnRifca.Nafais.ShamAY0036029-ara2",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0710/0710IbnRifca.Nafais.ShamAY0036029-ara2",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0710IbnRifca/0710IbnRifca.Nafais/0710IbnRifca.Nafais.ShamAY0036029-ara2",
+      "size_bytes": 86814,
+      "checksum_sha256": "4bb11b36afd323a01ee21dcc1088d3b845ecdb059fe8002083ff89feda0dd16e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الدكتور جميل عبد الله عويضة | 1431ه/2010م"
+    }
+  ]
+}

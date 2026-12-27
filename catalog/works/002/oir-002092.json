@@ -1,0 +1,49 @@
+{
+  "id": "oir-002092",
+  "slug": "0428-ibn-sina-taliqat",
+  "title": {
+    "canonical": "Taliqat"
+  },
+  "author": {
+    "canonical": "Abu Ali ibn Sina",
+    "ar": "أبو علي ابن سينا",
+    "tr": "İbn Sînâ"
+  },
+  "aliases": [],
+  "author_death_hijri": 428,
+  "author_death_ce": 1037,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0428IbnSina.Tacliqat.Rafed0001723-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0428IbnSina/0428IbnSina.Tacliqat/0428IbnSina.Tacliqat.Rafed0001723-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0428/0428IbnSina.Tacliqat.Rafed0001723-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0428IbnSina/0428IbnSina.Tacliqat/0428IbnSina.Tacliqat.Rafed0001723-ara1",
+      "size_bytes": 630036,
+      "checksum_sha256": "c54a1da78d93c76aa3b07037b053a6ad9d353ed7878920d8d4a6a7fac76751bc",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الدكتور عبد الرحمن بدوي | 0 | مكتب الإعلام الإسلامي"
+    }
+  ]
+}

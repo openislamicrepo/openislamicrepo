@@ -1,0 +1,50 @@
+{
+  "id": "oir-005206",
+  "slug": "0852-ibn-hajar-asqalani-mashyakha-basima",
+  "title": {
+    "canonical": "Mashyakha Basima",
+    "ar": "المشيخة الباسمة للقبابي وفاطمة بالسماع والإجازة"
+  },
+  "author": {
+    "canonical": "Ibn Hajar al-Asqalani",
+    "ar": "ابن حجر العسقلاني",
+    "tr": "İbn Hacer el-Askalânî"
+  },
+  "aliases": [],
+  "author_death_hijri": 852,
+  "author_death_ce": 1449,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0852IbnHajarCasqalani.MashyakhaBasima.ShamAY0033565-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0852IbnHajarCasqalani/0852IbnHajarCasqalani.MashyakhaBasima/0852IbnHajarCasqalani.MashyakhaBasima.ShamAY0033565-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0852/0852IbnHajarCasqalani.MashyakhaBasima.ShamAY0033565-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0852IbnHajarCasqalani/0852IbnHajarCasqalani.MashyakhaBasima/0852IbnHajarCasqalani.MashyakhaBasima.ShamAY0033565-ara1.completed",
+      "size_bytes": 152791,
+      "checksum_sha256": "8e137463f18ee46ee731242186499826a65245050623d7ad7905ac83f2e0065a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://worldcat.org/en/title/49966736 | الدكتور محمد مطيع الحافظ | الأولى 1422 ه - 2002 م | دار الفرفور"
+    }
+  ]
+}

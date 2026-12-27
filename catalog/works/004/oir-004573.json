@@ -1,0 +1,50 @@
+{
+  "id": "oir-004573",
+  "slug": "0751-ibn-qayyim-jawziyya-tafsir-quran",
+  "title": {
+    "canonical": "Tafsir Quran",
+    "ar": "تفسير القرآن الكريم (ابن القيم)"
+  },
+  "author": {
+    "canonical": "Ibn Qayyim al-Jawziyya",
+    "ar": "ابن قيم الجوزية",
+    "tr": "İbn Kayyim el-Cevziyye"
+  },
+  "aliases": [],
+  "author_death_hijri": 751,
+  "author_death_ce": 1350,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tafsir",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0751IbnQayyimJawziyya.TafsirQuran.Shamela0023606-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0751IbnQayyimJawziyya/0751IbnQayyimJawziyya.TafsirQuran/0751IbnQayyimJawziyya.TafsirQuran.Shamela0023606-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0751/0751IbnQayyimJawziyya.TafsirQuran.Shamela0023606-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0751IbnQayyimJawziyya/0751IbnQayyimJawziyya.TafsirQuran/0751IbnQayyimJawziyya.TafsirQuran.Shamela0023606-ara1",
+      "size_bytes": 1448606,
+      "checksum_sha256": "4428121c58111c2c826140f3188add6360d44e8d98bf0ea09d9b14c08b3678bc",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مكتب الدراسات والبحوث العربية والإسلامية بإشراف الشيخ إبراهيم رمضان | دار ومكتبة الهلال - بيروت"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "oir-006099",
+  "slug": "1069-shihab-din-khafaji-rayhanat-alibba",
+  "title": {
+    "canonical": "Rayhanat Alibba",
+    "ar": "ريحانة الألبا وزهرة الحياة الدنيا"
+  },
+  "author": {
+    "canonical": "Shihab Din Khafaji",
+    "ar": "الشهاب الخفاجي"
+  },
+  "aliases": [],
+  "author_death_hijri": 1069,
+  "author_death_ce": 1659,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1069ShihabDinKhafaji.RayhanatAlibba.Shamela0001522-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1069ShihabDinKhafaji/1069ShihabDinKhafaji.RayhanatAlibba/1069ShihabDinKhafaji.RayhanatAlibba.Shamela0001522-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1069/1069ShihabDinKhafaji.RayhanatAlibba.Shamela0001522-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1069ShihabDinKhafaji/1069ShihabDinKhafaji.RayhanatAlibba/1069ShihabDinKhafaji.RayhanatAlibba.Shamela0001522-ara1.completed",
+      "size_bytes": 577989,
+      "checksum_sha256": "d85c679be7edbbe260fef0646bf457825805757d9f92b1ec6cffed53870cc2a8",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/929744688 | عبد الفتاح محمد الحلو | مطبعة عيسى البابى الحلبى وشركاه"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1069ShihabDinKhafaji.RayhanatAlibba.JK010792-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1069ShihabDinKhafaji/1069ShihabDinKhafaji.RayhanatAlibba/1069ShihabDinKhafaji.RayhanatAlibba.JK010792-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1069/1069ShihabDinKhafaji.RayhanatAlibba.JK010792-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1069ShihabDinKhafaji/1069ShihabDinKhafaji.RayhanatAlibba/1069ShihabDinKhafaji.RayhanatAlibba.JK010792-ara1",
+      "size_bytes": 572347,
+      "checksum_sha256": "416ebcd03f1c7041a8556d82c202854deaadf582776c98259d7ee214c6c6a95a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

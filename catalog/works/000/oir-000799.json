@@ -1,0 +1,72 @@
+{
+  "id": "oir-000799",
+  "slug": "0282-ibn-ishaq-jahdami-juz-fihi-hadith",
+  "title": {
+    "canonical": "Juz Fihi Hadith",
+    "ar": "جزء فيه من أحاديث الإمام أيوب السختياني"
+  },
+  "author": {
+    "canonical": "Ibn Ishaq Jahdami",
+    "ar": "القاضي أبو إسحاق إسماعيل بن إسحاق بن إسماعيل بن حماد بن زيد الأزدي البصري ثم البغدادي المالكي الجهضمي"
+  },
+  "aliases": [],
+  "author_death_hijri": 282,
+  "author_death_ce": 895,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0282IbnIshaqJahdami.JuzFihiHadith.JK001235-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0282IbnIshaqJahdami/0282IbnIshaqJahdami.JuzFihiHadith/0282IbnIshaqJahdami.JuzFihiHadith.JK001235-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0282/0282IbnIshaqJahdami.JuzFihiHadith.JK001235-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0282IbnIshaqJahdami/0282IbnIshaqJahdami.JuzFihiHadith/0282IbnIshaqJahdami.JuzFihiHadith.JK001235-ara1",
+      "size_bytes": 37839,
+      "checksum_sha256": "ed3b57e08f1ad2b0eb7e0c1fdc9f3f9c51ab760e8a2856cf481c3e89c4754906",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د سليمان بن عبد العزيز العريني | الرياض - السعودية | 1418هـ - 1998م | شركة الرياض"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0282IbnIshaqJahdami.JuzFihiHadith.Shamela0008474-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0282IbnIshaqJahdami/0282IbnIshaqJahdami.JuzFihiHadith/0282IbnIshaqJahdami.JuzFihiHadith.Shamela0008474-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0282/0282IbnIshaqJahdami.JuzFihiHadith.Shamela0008474-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0282IbnIshaqJahdami/0282IbnIshaqJahdami.JuzFihiHadith/0282IbnIshaqJahdami.JuzFihiHadith.Shamela0008474-ara1",
+      "size_bytes": 38155,
+      "checksum_sha256": "e02c72f668d44ec35af0755f4ac13644e339751c5fafdab6acf82226ded7eb45",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د سليمان بن عبد العزيز العريني | مكتبة الرشد وشركة الرياض - السعودية"
+    }
+  ]
+}

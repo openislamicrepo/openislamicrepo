@@ -1,0 +1,49 @@
+{
+  "id": "oir-002513",
+  "slug": "0469-ibn-hazarmard-sarifini-majlis",
+  "title": {
+    "canonical": "Majlis",
+    "ar": "مجلس ابن هزارمرد"
+  },
+  "author": {
+    "canonical": "Ibn Hazarmard Sarifini",
+    "ar": "ابن هزارمرد الصريفيني"
+  },
+  "aliases": [],
+  "author_death_hijri": 469,
+  "author_death_ce": 1077,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0469IbnHazarmardSarifini.Majlis.ShamAY0035223-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0469IbnHazarmardSarifini/0469IbnHazarmardSarifini.Majlis/0469IbnHazarmardSarifini.Majlis.ShamAY0035223-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0469/0469IbnHazarmardSarifini.Majlis.ShamAY0035223-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0469IbnHazarmardSarifini/0469IbnHazarmardSarifini.Majlis/0469IbnHazarmardSarifini.Majlis.ShamAY0035223-ara1",
+      "size_bytes": 23258,
+      "checksum_sha256": "3a1ac54649ba453ff050e2800ab99a183ae881c59e4c043e74edbfdcbde5ac2f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "نبيل سعد الدين جرار"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "oir-007239",
+  "slug": "1357-allama-iqbal-asrar-khudi",
+  "title": {
+    "canonical": "Asrar Khudi",
+    "fa": "أسرارا خودي"
+  },
+  "author": {
+    "canonical": "Allama Iqbal",
+    "fa": "علام اقبال"
+  },
+  "aliases": [],
+  "author_death_hijri": 1357,
+  "author_death_ce": 1938,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1357CallamaIqbal.AsrarKhudi.PDL00104-per1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1357CallamaIqbal/1357CallamaIqbal.AsrarKhudi/1357CallamaIqbal.AsrarKhudi.PDL00104-per1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1357/1357CallamaIqbal.AsrarKhudi.PDL00104-per1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1357CallamaIqbal/1357CallamaIqbal.AsrarKhudi/1357CallamaIqbal.AsrarKhudi.PDL00104-per1",
+      "size_bytes": 88710,
+      "checksum_sha256": "b18fc4f86d566f8aac29aa9a21d53f3fbf8f3c6d082da1efd7d3b868c27a2882",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://ganjoor.net/iqbal/asrar-khodi/"
+    }
+  ]
+}

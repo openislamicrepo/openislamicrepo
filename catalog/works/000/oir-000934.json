@@ -1,0 +1,49 @@
+{
+  "id": "oir-000934",
+  "slug": "0300-anon-translator-muadhalat-nafs-li-aflatun",
+  "title": {
+    "canonical": "Muadhalat Nafs Li Aflatun",
+    "ar": "كتاب معادلة النفس لأفلاطون"
+  },
+  "author": {
+    "canonical": "(mutarjim majhul)",
+    "ar": "(مترجم مجهول)"
+  },
+  "aliases": [],
+  "author_death_hijri": 300,
+  "author_death_ce": 913,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "philosophy",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0300AnonTranslator.MucadhalatNafsLiAflatun.GRAR000071-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0300AnonTranslator/0300AnonTranslator.MucadhalatNafsLiAflatun/0300AnonTranslator.MucadhalatNafsLiAflatun.GRAR000071-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0300/0300AnonTranslator.MucadhalatNafsLiAflatun.GRAR000071-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0300AnonTranslator/0300AnonTranslator.MucadhalatNafsLiAflatun/0300AnonTranslator.MucadhalatNafsLiAflatun.GRAR000071-ara1",
+      "size_bytes": 116247,
+      "checksum_sha256": "62be669e48c64f44c31c0796e0944843722537dbec2222c8626db9cce196a210",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/473938010 | https://www.graeco-arabic-studies.org/single-text/text/badawi-103.html"
+    }
+  ]
+}

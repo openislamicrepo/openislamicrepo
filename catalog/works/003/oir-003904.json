@@ -1,0 +1,49 @@
+{
+  "id": "oir-003904",
+  "slug": "0682-ibn-yahya-ghassani-takhrij-ahadith-diaf",
+  "title": {
+    "canonical": "Takhrij Ahadith Diaf",
+    "ar": "تخريج الأحاديث الضعاف من سنن الدارقطني"
+  },
+  "author": {
+    "canonical": "Ibn Yahya Ghassani",
+    "ar": "الغساني"
+  },
+  "aliases": [],
+  "author_death_hijri": 682,
+  "author_death_ce": 1283,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0682IbnYahyaGhassani.TakhrijAhadithDicaf.JK005008-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0682IbnYahyaGhassani/0682IbnYahyaGhassani.TakhrijAhadithDicaf/0682IbnYahyaGhassani.TakhrijAhadithDicaf.JK005008-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0682/0682IbnYahyaGhassani.TakhrijAhadithDicaf.JK005008-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0682IbnYahyaGhassani/0682IbnYahyaGhassani.TakhrijAhadithDicaf/0682IbnYahyaGhassani.TakhrijAhadithDicaf.JK005008-ara1",
+      "size_bytes": 436577,
+      "checksum_sha256": "c81fcfe521b8f36a00a3e928d8a4e29c7bfa938bb3c2bfa5ca91c61694bfa7c6",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أشرف عبد المقصود عبد الرحيم | الرياض | 1411 هـ | دار عالم الكتب"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "oir-000386",
+  "slug": "0232-isa-ibn-said-shashi-hadith",
+  "title": {
+    "canonical": "Hadith",
+    "ar": "من حديث أبي سعيد عيسى بن سالم الشاشي"
+  },
+  "author": {
+    "canonical": "Isa Ibn Said Shashi",
+    "ar": "أبو سعيد الشاشي"
+  },
+  "aliases": [],
+  "author_death_hijri": 232,
+  "author_death_ce": 847,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0232CisaIbnSacidShashi.Hadith.ShamAY0033604-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0232CisaIbnSacidShashi/0232CisaIbnSacidShashi.Hadith/0232CisaIbnSacidShashi.Hadith.ShamAY0033604-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0232/0232CisaIbnSacidShashi.Hadith.ShamAY0033604-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0232CisaIbnSacidShashi/0232CisaIbnSacidShashi.Hadith/0232CisaIbnSacidShashi.Hadith.ShamAY0033604-ara1",
+      "size_bytes": 60830,
+      "checksum_sha256": "17c2d39fdd73e2e882afdc4e198ff684eddfa2c8fea8eeb6bdeb8dad1856433c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد العزيز الكبيسي | مجلة الأحمدية - العدد (11)"
+    }
+  ]
+}

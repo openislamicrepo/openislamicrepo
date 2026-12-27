@@ -1,0 +1,73 @@
+{
+  "id": "oir-004188",
+  "slug": "0728-ibn-taymiyya-ahadith-qussas",
+  "title": {
+    "canonical": "Ahadith Qussas",
+    "ar": "أحاديث القصاص"
+  },
+  "author": {
+    "canonical": "Taqi al-Din ibn Taymiyya",
+    "ar": "تقي الدين ابن تيمية",
+    "tr": "Takıyyüddin İbn Teymiyye"
+  },
+  "aliases": [],
+  "author_death_hijri": 728,
+  "author_death_ce": 1328,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0728IbnTaymiyya.AhadithQussas.JK005009-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0728IbnTaymiyya/0728IbnTaymiyya.AhadithQussas/0728IbnTaymiyya.AhadithQussas.JK005009-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0728/0728IbnTaymiyya.AhadithQussas.JK005009-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0728IbnTaymiyya/0728IbnTaymiyya.AhadithQussas/0728IbnTaymiyya.AhadithQussas.JK005009-ara1",
+      "size_bytes": 27649,
+      "checksum_sha256": "6236fbb44f16af439012250ad521eb7aa537e5f94326fb30cfac4aae0b1c56e6",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد الصباغ | بيروت | 1392 هـ -1972م | المكتب الإسلامي"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0728IbnTaymiyya.AhadithQussas.Shamela0022812-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0728IbnTaymiyya/0728IbnTaymiyya.AhadithQussas/0728IbnTaymiyya.AhadithQussas.Shamela0022812-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0728/0728IbnTaymiyya.AhadithQussas.Shamela0022812-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0728IbnTaymiyya/0728IbnTaymiyya.AhadithQussas/0728IbnTaymiyya.AhadithQussas.Shamela0022812-ara1",
+      "size_bytes": 30671,
+      "checksum_sha256": "cb26e6bf9c0cdf193f034598edc6bf99f5d059cca62b41ae38f80f4ba3577488",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. محمد بن لطفي الصباغ | المكتب الإسلامي - بيروت"
+    }
+  ]
+}

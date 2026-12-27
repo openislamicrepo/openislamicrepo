@@ -1,0 +1,49 @@
+{
+  "id": "oir-003123",
+  "slug": "0578-ibn-bashkuwal-athar-marwiyya",
+  "title": {
+    "canonical": "Athar Marwiyya",
+    "ar": "الآثار المروية في الأطعمة السرية"
+  },
+  "author": {
+    "canonical": "Ibn Bashkuwal",
+    "ar": "ابن بشكوال"
+  },
+  "aliases": [],
+  "author_death_hijri": 578,
+  "author_death_ce": 1182,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0578IbnBashkuwal.AtharMarwiyya.Shamela0026426-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0578IbnBashkuwal/0578IbnBashkuwal.AtharMarwiyya/0578IbnBashkuwal.AtharMarwiyya.Shamela0026426-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0578/0578IbnBashkuwal.AtharMarwiyya.Shamela0026426-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0578IbnBashkuwal/0578IbnBashkuwal.AtharMarwiyya/0578IbnBashkuwal.AtharMarwiyya.Shamela0026426-ara1",
+      "size_bytes": 116121,
+      "checksum_sha256": "1c6eabfbb7492c1aea549ca39983ad94b9a211a08cc9ce3b019f2ab0ac1a3855",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أبو عمار محمد ياسر الشعيري | أضواء السلف - الرياض"
+    }
+  ]
+}

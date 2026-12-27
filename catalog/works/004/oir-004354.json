@@ -1,0 +1,74 @@
+{
+  "id": "oir-004354",
+  "slug": "0734-ibn-sayyid-nas-nafh-shadhi",
+  "title": {
+    "canonical": "Nafh Shadhi",
+    "ar": "النفح الشذي شرح جامع الترمذي ط الصميعي"
+  },
+  "author": {
+    "canonical": "Ibn Sayyid al-Nas",
+    "ar": "ابن سيد الناس"
+  },
+  "aliases": [
+    "النفح الشذي في شرح جامع الترمذي"
+  ],
+  "author_death_hijri": 734,
+  "author_death_ce": 1334,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith-commentary",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0734IbnSayyidNas.NafhShadhi.Sham19Y0016599-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0734IbnSayyidNas/0734IbnSayyidNas.NafhShadhi/0734IbnSayyidNas.NafhShadhi.Sham19Y0016599-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0734/0734IbnSayyidNas.NafhShadhi.Sham19Y0016599-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0734IbnSayyidNas/0734IbnSayyidNas.NafhShadhi/0734IbnSayyidNas.NafhShadhi.Sham19Y0016599-ara1",
+      "size_bytes": 3746954,
+      "checksum_sha256": "e90fe09059b85f380ddd75dad701e3f36467781085fe7434a8f36d76eaf23ab7",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أبو جابر الأنصاري، عبد العزيز أبو رحلة، صالح اللحام | الأولى، 1428 ه - 2007 م | دار الصميعي للنشر والتوزيع، الرياض - المملكة العربية السعودية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0734IbnSayyidNas.NafhShadhi.Sham19Y0007488-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0734IbnSayyidNas/0734IbnSayyidNas.NafhShadhi/0734IbnSayyidNas.NafhShadhi.Sham19Y0007488-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0734/0734IbnSayyidNas.NafhShadhi.Sham19Y0007488-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0734IbnSayyidNas/0734IbnSayyidNas.NafhShadhi/0734IbnSayyidNas.NafhShadhi.Sham19Y0007488-ara1",
+      "size_bytes": 2348556,
+      "checksum_sha256": "67ccce798769e419fcc188372015574531720127f88f3b2f557b37cdf42b452f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الأولى، 1409 ه | دار العاصمة، الرياض - المملكة العربية السعودية"
+    }
+  ]
+}

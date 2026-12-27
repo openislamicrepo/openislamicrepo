@@ -1,0 +1,73 @@
+{
+  "id": "oir-002380",
+  "slug": "0458-bayhaqi-bayan-khata",
+  "title": {
+    "canonical": "Bayan Khata",
+    "ar": "بيان خطأ من أخطأ على الشافعي"
+  },
+  "author": {
+    "canonical": "Ahmad ibn al-Husayn al-Bayhaqi",
+    "ar": "أحمد بن الحسين البيهقي",
+    "tr": "İmam Beyhakî"
+  },
+  "aliases": [],
+  "author_death_hijri": 458,
+  "author_death_ce": 1066,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0458Bayhaqi.BayanKhata.JK000711-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0458Bayhaqi/0458Bayhaqi.BayanKhata/0458Bayhaqi.BayanKhata.JK000711-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0458/0458Bayhaqi.BayanKhata.JK000711-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0458Bayhaqi/0458Bayhaqi.BayanKhata/0458Bayhaqi.BayanKhata.JK000711-ara1.completed",
+      "size_bytes": 173772,
+      "checksum_sha256": "f9df02e8de93d1ddc6e6f1381c8873471ad294bd651faad766273689456645b7",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/1039753753 | د. الشريف نايف الدعيس | بيروت | 1402 | مؤسسة الرسالة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0458Bayhaqi.BayanKhata.Shamela0013085-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0458Bayhaqi/0458Bayhaqi.BayanKhata/0458Bayhaqi.BayanKhata.Shamela0013085-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0458/0458Bayhaqi.BayanKhata.Shamela0013085-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0458Bayhaqi/0458Bayhaqi.BayanKhata/0458Bayhaqi.BayanKhata.Shamela0013085-ara1",
+      "size_bytes": 184993,
+      "checksum_sha256": "19d6b947bf53b2371c4018da115201a1bcf345351e1a23b8f1049efd87d75960",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. الشريف نايف الدعيس | مؤسسة الرسالة - بيروت"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "oir-004902",
+  "slug": "0803-ibn-musa-jamal-din-malati-mutasar-min-mukhtasar",
+  "title": {
+    "canonical": "Mutasar Min Mukhtasar",
+    "ar": "معتصر المختصر"
+  },
+  "author": {
+    "canonical": "Ibn Musa Jamal Din Malati",
+    "ar": "أبو المحاسن يوسف بن موسى الحنفي"
+  },
+  "aliases": [
+    "المعتصر من المختصر من مشكل الآثار"
+  ],
+  "author_death_hijri": 803,
+  "author_death_ce": 1401,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0803IbnMusaJamalDinMalati.MuctasarMinMukhtasar.JK000232-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0803IbnMusaJamalDinMalati/0803IbnMusaJamalDinMalati.MuctasarMinMukhtasar/0803IbnMusaJamalDinMalati.MuctasarMinMukhtasar.JK000232-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0803/0803IbnMusaJamalDinMalati.MuctasarMinMukhtasar.JK000232-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0803IbnMusaJamalDinMalati/0803IbnMusaJamalDinMalati.MuctasarMinMukhtasar/0803IbnMusaJamalDinMalati.MuctasarMinMukhtasar.JK000232-ara1",
+      "size_bytes": 2058078,
+      "checksum_sha256": "3218cc8179f0941cd6f2701b70d2dfce073aa65ac4d074d71ecaef482a79ef53",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "بيروت / القاهرة / دمشق | عالم الكتب / مكتبة المتنبي / مكتبة سعد الدين"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0803IbnMusaJamalDinMalati.MuctasarMinMukhtasar.Shamela0011816-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0803IbnMusaJamalDinMalati/0803IbnMusaJamalDinMalati.MuctasarMinMukhtasar/0803IbnMusaJamalDinMalati.MuctasarMinMukhtasar.Shamela0011816-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0803/0803IbnMusaJamalDinMalati.MuctasarMinMukhtasar.Shamela0011816-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0803IbnMusaJamalDinMalati/0803IbnMusaJamalDinMalati.MuctasarMinMukhtasar/0803IbnMusaJamalDinMalati.MuctasarMinMukhtasar.Shamela0011816-ara1",
+      "size_bytes": 2087544,
+      "checksum_sha256": "14127142a07dea1e3d7394b25b6c64bd2d8c00751eabf05edb6ec46765b1a874",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عالم الكتب - بيروت"
+    }
+  ]
+}

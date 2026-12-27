@@ -1,0 +1,48 @@
+{
+  "id": "oir-003128",
+  "slug": "0578-ibn-bashkuwal-shuyukh-ibn-wahb",
+  "title": {
+    "canonical": "Shuyukh Ibn Wahb"
+  },
+  "author": {
+    "canonical": "Ibn Bashkuwal",
+    "ar": "ابن بشكوال"
+  },
+  "aliases": [],
+  "author_death_hijri": 578,
+  "author_death_ce": 1182,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0578IbnBashkuwal.ShuyukhIbnWahb.ShamAY0033580-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0578IbnBashkuwal/0578IbnBashkuwal.ShuyukhIbnWahb/0578IbnBashkuwal.ShuyukhIbnWahb.ShamAY0033580-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0578/0578IbnBashkuwal.ShuyukhIbnWahb.ShamAY0033580-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0578IbnBashkuwal/0578IbnBashkuwal.ShuyukhIbnWahb/0578IbnBashkuwal.ShuyukhIbnWahb.ShamAY0033580-ara1.completed",
+      "size_bytes": 220050,
+      "checksum_sha256": "5a830609f95e1c1df29ac265c3a55fa81ec6aaad17a2eb2e62fc051951d5f9c6",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://worldcat.org/en/title/236042380 | الدكتور عامر حسن صبري | الأولى 1428 ه - 2007 م | دار البشائر الإسلامية"
+    }
+  ]
+}

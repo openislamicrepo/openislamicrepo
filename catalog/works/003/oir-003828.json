@@ -1,0 +1,49 @@
+{
+  "id": "oir-003828",
+  "slug": "0671-ibn-abd-munim-hanbali-harrani-juz",
+  "title": {
+    "canonical": "Juz",
+    "ar": "جزء فيه أحاديث عوال من مسموعات محمد بن عبد المنعم بن عمار بن هامل"
+  },
+  "author": {
+    "canonical": "Ibn Abd Munim Hanbali Harrani",
+    "ar": "محمد بن عبد المنعم ابن عمار بن هامل الحراني الحنبلي"
+  },
+  "aliases": [],
+  "author_death_hijri": 671,
+  "author_death_ce": 1273,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0671IbnCabdMuncimHanbaliHarrani.Juz.Shamela0026557-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0671IbnCabdMuncimHanbaliHarrani/0671IbnCabdMuncimHanbaliHarrani.Juz/0671IbnCabdMuncimHanbaliHarrani.Juz.Shamela0026557-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0671/0671IbnCabdMuncimHanbaliHarrani.Juz.Shamela0026557-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0671IbnCabdMuncimHanbaliHarrani/0671IbnCabdMuncimHanbaliHarrani.Juz/0671IbnCabdMuncimHanbaliHarrani.Juz.Shamela0026557-ara1",
+      "size_bytes": 24273,
+      "checksum_sha256": "f4076bf99e04961d10aaf6e62e108e38430826f76b3cd1802a176c9f25327054",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أبي عبد الله حمزة الجزائري | الدار الأثرية [ضمن مجموع كتاب سلوك طريق السلف وستة أجزاء أخرى]"
+    }
+  ]
+}

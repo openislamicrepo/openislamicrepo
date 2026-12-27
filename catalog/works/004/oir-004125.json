@@ -1,0 +1,49 @@
+{
+  "id": "oir-004125",
+  "slug": "0721-ibn-banna-marrakushi-unwan-dalil",
+  "title": {
+    "canonical": "Unwan Dalil",
+    "ar": "عنوان الدليل من مرسوم خط التنزيل"
+  },
+  "author": {
+    "canonical": "Ibn Banna Marrakushi",
+    "ar": "أبو العباس أحمد بن محمد بن عثمان الأزدي المعروف بابن البناء المراكشي"
+  },
+  "aliases": [],
+  "author_death_hijri": 721,
+  "author_death_ce": 1321,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "ulum-al-quran",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0721IbnBannaMarrakushi.CunwanDalil.Shamela0001594-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0721IbnBannaMarrakushi/0721IbnBannaMarrakushi.CunwanDalil/0721IbnBannaMarrakushi.CunwanDalil.Shamela0001594-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0721/0721IbnBannaMarrakushi.CunwanDalil.Shamela0001594-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0721IbnBannaMarrakushi/0721IbnBannaMarrakushi.CunwanDalil/0721IbnBannaMarrakushi.CunwanDalil.Shamela0001594-ara1",
+      "size_bytes": 142384,
+      "checksum_sha256": "4e23b5fe60666563e9baa0d83ef1456bba141488c8d11b26464c2661f1974c6c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "هند شلبي | دار الغرب الإسلامي، بيروت - لبنان"
+    }
+  ]
+}

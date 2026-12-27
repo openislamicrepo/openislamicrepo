@@ -1,0 +1,72 @@
+{
+  "id": "oir-004685",
+  "slug": "0768-yafii-marham-ilal-mudila",
+  "title": {
+    "canonical": "Marham Ilal Mudila",
+    "ar": "مرهم العلل المعضلة في الرد على أئمة المعتزلة"
+  },
+  "author": {
+    "canonical": "al-Yafii",
+    "ar": "اليافعي"
+  },
+  "aliases": [],
+  "author_death_hijri": 768,
+  "author_death_ce": 1367,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0768Yafici.MarhamCilalMucdila.JK001140-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0768Yafici/0768Yafici.MarhamCilalMucdila/0768Yafici.MarhamCilalMucdila.JK001140-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0768/0768Yafici.MarhamCilalMucdila.JK001140-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0768Yafici/0768Yafici.MarhamCilalMucdila/0768Yafici.MarhamCilalMucdila.JK001140-ara1",
+      "size_bytes": 285493,
+      "checksum_sha256": "1f55a64dc6df45d8523ed2ede988cd270806bb986a3e6803250c5f7c4db29b39",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمود محمد محمود حسن نصار | لبنان - بيروت | 1412هـ - 1992م | دار الجيل"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0768Yafici.MarhamCilalMucdila.Shamela0006555-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0768Yafici/0768Yafici.MarhamCilalMucdila/0768Yafici.MarhamCilalMucdila.Shamela0006555-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0768/0768Yafici.MarhamCilalMucdila.Shamela0006555-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0768Yafici/0768Yafici.MarhamCilalMucdila/0768Yafici.MarhamCilalMucdila.Shamela0006555-ara1",
+      "size_bytes": 284283,
+      "checksum_sha256": "8410e1ebe2af5aa5334b1db39e0ee072145f86bae27cbc23deeb8a122014d77c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمود محمد محمود حسن نصار | دار الجيل - لبنان - بيروت"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "oir-002300",
+  "slug": "0450-anonymous-nukat-mughni",
+  "title": {
+    "canonical": "Nukat Mughni",
+    "ar": "نكت المغني"
+  },
+  "author": {
+    "canonical": "Muallif majhul",
+    "ar": "مؤلف مجهول"
+  },
+  "aliases": [],
+  "author_death_hijri": 450,
+  "author_death_ce": 1058,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0450Anonymous.NukatMughni.JMIHE03-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0450Anonymous/0450Anonymous.NukatMughni/0450Anonymous.NukatMughni.JMIHE03-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0450/0450Anonymous.NukatMughni.JMIHE03-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0450Anonymous/0450Anonymous.NukatMughni/0450Anonymous.NukatMughni.JMIHE03-ara1.mARkdown",
+      "size_bytes": 159059,
+      "checksum_sha256": "50eff40b17938ce5dda689fafa8e40d294e552ff20167aee89a3fae3337532b4",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/1183959723"
+    }
+  ]
+}

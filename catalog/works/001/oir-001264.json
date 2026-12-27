@@ -1,0 +1,49 @@
+{
+  "id": "oir-001264",
+  "slug": "0336-ibn-humam-iskafi-kifayat-talib",
+  "title": {
+    "canonical": "Kifayat Talib",
+    "ar": "كفاية الطالب في مناقب علي بن أبي طالب"
+  },
+  "author": {
+    "canonical": "Ibn Humam Iskafi",
+    "ar": "محمد بن همام الاسكافي"
+  },
+  "aliases": [],
+  "author_death_hijri": 336,
+  "author_death_ce": 948,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0336IbnHumamIskafi.KifayatTalib.Masaha002473-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0336IbnHumamIskafi/0336IbnHumamIskafi.KifayatTalib/0336IbnHumamIskafi.KifayatTalib.Masaha002473-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0336/0336IbnHumamIskafi.KifayatTalib.Masaha002473-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0336IbnHumamIskafi/0336IbnHumamIskafi.KifayatTalib/0336IbnHumamIskafi.KifayatTalib.Masaha002473-ara1",
+      "size_bytes": 768150,
+      "checksum_sha256": "adb1b226dc80fa6f086269c25fe3c6e3b1b6e43ef0196e352ddf469811147f60",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دار إحياء تراث أهل البيت عليهم السلام"
+    }
+  ]
+}

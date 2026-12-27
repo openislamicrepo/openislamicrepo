@@ -1,0 +1,49 @@
+{
+  "id": "oir-002872",
+  "slug": "0536-ibn-ali-mazari-tamimi-sharh-talqin",
+  "title": {
+    "canonical": "Sharh Talqin",
+    "ar": "شرح التلقين"
+  },
+  "author": {
+    "canonical": "Ibn Ali Mazari Tamimi",
+    "ar": "أبو عبد الله محمد بن علي بن عمر التميمي المازري المالكي"
+  },
+  "aliases": [],
+  "author_death_hijri": 536,
+  "author_death_ce": 1142,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0536IbnCaliMazariTamimi.SharhTalqin.Shamela0121376-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0536IbnCaliMazariTamimi/0536IbnCaliMazariTamimi.SharhTalqin/0536IbnCaliMazariTamimi.SharhTalqin.Shamela0121376-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0536/0536IbnCaliMazariTamimi.SharhTalqin.Shamela0121376-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0536IbnCaliMazariTamimi/0536IbnCaliMazariTamimi.SharhTalqin/0536IbnCaliMazariTamimi.SharhTalqin.Shamela0121376-ara1",
+      "size_bytes": 7806049,
+      "checksum_sha256": "4075b17be8f2008464726c091f77ec04ad545d1a7acfbcf11014149339d32b5e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "سماحة الشيخ محمد المختار السلامي | دار الغرب الإسلامي"
+    }
+  ]
+}

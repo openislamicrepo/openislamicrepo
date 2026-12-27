@@ -1,0 +1,70 @@
+{
+  "id": "oir-000851",
+  "slug": "0291-ibn-yahya-thalab-majalis-thalab",
+  "title": {
+    "canonical": "Majalis Thalab",
+    "ar": "مجالس ثعلب"
+  },
+  "author": {
+    "canonical": "Ibn Yahya Thalab",
+    "ar": "أحمد بن يحيى بن زيد بن سيار الشيباني بالولاء، أبو العباس"
+  },
+  "aliases": [],
+  "author_death_hijri": 291,
+  "author_death_ce": 904,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0291IbnYahyaThaclab.MajalisThaclab.JK010605-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0291IbnYahyaThaclab/0291IbnYahyaThaclab.MajalisThaclab/0291IbnYahyaThaclab.MajalisThaclab.JK010605-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0291/0291IbnYahyaThaclab.MajalisThaclab.JK010605-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0291IbnYahyaThaclab/0291IbnYahyaThaclab.MajalisThaclab/0291IbnYahyaThaclab.MajalisThaclab.JK010605-ara1",
+      "size_bytes": 631882,
+      "checksum_sha256": "1ead042cefbe4c472108f0b1cd967a2ca104f2f6a3ab841bdce4424ac32611b8",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0291IbnYahyaThaclab.MajalisThaclab.Shamela0000605-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0291IbnYahyaThaclab/0291IbnYahyaThaclab.MajalisThaclab/0291IbnYahyaThaclab.MajalisThaclab.Shamela0000605-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0291/0291IbnYahyaThaclab.MajalisThaclab.Shamela0000605-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0291IbnYahyaThaclab/0291IbnYahyaThaclab.MajalisThaclab/0291IbnYahyaThaclab.MajalisThaclab.Shamela0000605-ara1",
+      "size_bytes": 632517,
+      "checksum_sha256": "a8175f5b6657ac264466e9b77c1ba583cfd4d53289e932f45271bd67ec6f1eb1",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

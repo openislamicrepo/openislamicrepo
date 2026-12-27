@@ -1,0 +1,50 @@
+{
+  "id": "oir-003203",
+  "slug": "0595-ibn-rushd-hafid-daruri-fi-usul-fiqh",
+  "title": {
+    "canonical": "Daruri Fi Usul Fiqh",
+    "ar": "الضروري في أصول الفقه أو مختصر المستصفى"
+  },
+  "author": {
+    "canonical": "Ibn Rushd al-Hafid (Averroes)",
+    "ar": "ابن رشد الحفيد",
+    "tr": "İbn Rüşd"
+  },
+  "aliases": [],
+  "author_death_hijri": 595,
+  "author_death_ce": 1198,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0595IbnRushdHafid.DaruriFiUsulFiqh.Shamela0001703-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0595IbnRushdHafid/0595IbnRushdHafid.DaruriFiUsulFiqh/0595IbnRushdHafid.DaruriFiUsulFiqh.Shamela0001703-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0595/0595IbnRushdHafid.DaruriFiUsulFiqh.Shamela0001703-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0595IbnRushdHafid/0595IbnRushdHafid.DaruriFiUsulFiqh/0595IbnRushdHafid.DaruriFiUsulFiqh.Shamela0001703-ara1",
+      "size_bytes": 209615,
+      "checksum_sha256": "b0102e12543e242f67e6c9e6614c237cfe10ead6309c3937ef51bc4db390a79d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "جمال الدين العلوي | دار الغرب الإسلامي، بيروت - لبنان"
+    }
+  ]
+}

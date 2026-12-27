@@ -1,0 +1,48 @@
+{
+  "id": "oir-002232",
+  "slug": "0443-ibn-ali-basri-hadith-malik",
+  "title": {
+    "canonical": "Hadith Malik",
+    "ar": "من حديث مالك بن أنس"
+  },
+  "author": {
+    "canonical": "Ibn Ali Basri",
+    "ar": "أبو الحسن محمد بن علي بن محمد بن صخر الأزدي، البصري"
+  },
+  "aliases": [],
+  "author_death_hijri": 443,
+  "author_death_ce": 1051,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0443IbnCaliBasri.HadithMalik.Shamela0021696-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0443IbnCaliBasri/0443IbnCaliBasri.HadithMalik/0443IbnCaliBasri.HadithMalik.Shamela0021696-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0443/0443IbnCaliBasri.HadithMalik.Shamela0021696-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0443IbnCaliBasri/0443IbnCaliBasri.HadithMalik/0443IbnCaliBasri.HadithMalik.Shamela0021696-ara1",
+      "size_bytes": 58686,
+      "checksum_sha256": "e7010ad434b351e1c03d3ac7537498b3c4f9dc1ba784c9af2e2fc47844503ba8",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

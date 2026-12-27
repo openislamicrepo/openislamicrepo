@@ -1,0 +1,72 @@
+{
+  "id": "oir-004036",
+  "slug": "0700-yahya-ibn-qasim-ibn-yahya-sirat-abi-tayr",
+  "title": {
+    "canonical": "Sirat Abi Tayr",
+    "ar": "سيرة أبي طير"
+  },
+  "author": {
+    "canonical": "Yahya ibn al-Qasim ibn Yahya",
+    "ar": "يحيى بن القاسم بن يحيى"
+  },
+  "aliases": [],
+  "author_death_hijri": 700,
+  "author_death_ce": 1301,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0700YahyaIbnQasimIbnYahya.SiratAbiTayr.Zaydiyya0000299-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0700YahyaIbnQasimIbnYahya/0700YahyaIbnQasimIbnYahya.SiratAbiTayr/0700YahyaIbnQasimIbnYahya.SiratAbiTayr.Zaydiyya0000299-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0700/0700YahyaIbnQasimIbnYahya.SiratAbiTayr.Zaydiyya0000299-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0700YahyaIbnQasimIbnYahya/0700YahyaIbnQasimIbnYahya.SiratAbiTayr/0700YahyaIbnQasimIbnYahya.SiratAbiTayr.Zaydiyya0000299-ara1",
+      "size_bytes": 1371870,
+      "checksum_sha256": "fc8aebee05911f3507d9d376b16c3daf409e5f3c0335c1f3f352f0f3d4dfbd33",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الله بن عبد الله بن أحمد الحوثي | (مؤسسة الإمام زيد بن علي(ع) الثقافية)"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0700YahyaIbnQasimIbnYahya.SiratAbiTayr.Zaydiyya0000406-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0700YahyaIbnQasimIbnYahya/0700YahyaIbnQasimIbnYahya.SiratAbiTayr/0700YahyaIbnQasimIbnYahya.SiratAbiTayr.Zaydiyya0000406-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0700/0700YahyaIbnQasimIbnYahya.SiratAbiTayr.Zaydiyya0000406-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0700YahyaIbnQasimIbnYahya/0700YahyaIbnQasimIbnYahya.SiratAbiTayr/0700YahyaIbnQasimIbnYahya.SiratAbiTayr.Zaydiyya0000406-ara1",
+      "size_bytes": 1373239,
+      "checksum_sha256": "dfdf2e7e4335f8c1d43680d835d89e3c37954b886e63afcebc6a6dd4b702c4ec",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الله بن عبد الله بن أحمد الحوثي | (مؤسسة الإمام زيد بن علي(ع) الثقافية)"
+    }
+  ]
+}

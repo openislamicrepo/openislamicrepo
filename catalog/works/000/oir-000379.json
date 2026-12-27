@@ -1,0 +1,72 @@
+{
+  "id": "oir-000379",
+  "slug": "0231-abu-tamam-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "ar": "ديوان أبو تمام"
+  },
+  "author": {
+    "canonical": "Abu Tamam",
+    "ar": "حبيب بن أوس بن الحارث الطائي، أبو تمام: الشاعر، الأديب"
+  },
+  "aliases": [
+    "ديوان أبي تمام"
+  ],
+  "author_death_hijri": 231,
+  "author_death_ce": 846,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0231AbuTamam.Diwan.JK007583-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0231AbuTamam/0231AbuTamam.Diwan/0231AbuTamam.Diwan.JK007583-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0231/0231AbuTamam.Diwan.JK007583-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0231AbuTamam/0231AbuTamam.Diwan/0231AbuTamam.Diwan.JK007583-ara1",
+      "size_bytes": 717812,
+      "checksum_sha256": "d71b0703c445d68f20d051732047fb125578863c6dc2007a4d23c1fabafea9fe",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0231AbuTamam.Diwan.ShamAY0037821-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0231AbuTamam/0231AbuTamam.Diwan/0231AbuTamam.Diwan.ShamAY0037821-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0231/0231AbuTamam.Diwan.ShamAY0037821-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0231AbuTamam/0231AbuTamam.Diwan/0231AbuTamam.Diwan.ShamAY0037821-ara1",
+      "size_bytes": 686616,
+      "checksum_sha256": "c241de1a5ad27698fb817826c61400a46d8102e9d87e84ba79a38c98b39ce2fe",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

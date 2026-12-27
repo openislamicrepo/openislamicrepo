@@ -1,0 +1,72 @@
+{
+  "id": "oir-006785",
+  "slug": "1307-qannawji-hitta-fi-dhikr",
+  "title": {
+    "canonical": "Hitta Fi Dhikr",
+    "ar": "الحطة في ذكر الصحاح الستة"
+  },
+  "author": {
+    "canonical": "Qannawji",
+    "ar": "أبو الطيب محمد صديق خان بن حسن بن علي ابن لطف الله الحسيني البخاري القنوجي"
+  },
+  "aliases": [],
+  "author_death_hijri": 1307,
+  "author_death_ce": 1890,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "bibliography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1307Qannawji.HittaFiDhikr.Shamela0010717-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1307Qannawji/1307Qannawji.HittaFiDhikr/1307Qannawji.HittaFiDhikr.Shamela0010717-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1307/1307Qannawji.HittaFiDhikr.Shamela0010717-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1307Qannawji/1307Qannawji.HittaFiDhikr/1307Qannawji.HittaFiDhikr.Shamela0010717-ara1.completed",
+      "size_bytes": 677273,
+      "checksum_sha256": "053eea0636446a1beb0b123f00d5751289ea3bfd709fb6476e6dd65caa7254f4",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/4771107649 | دار الكتب التعليمية - بيروت"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1307Qannawji.HittaFiDhikr.JK000971-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1307Qannawji/1307Qannawji.HittaFiDhikr/1307Qannawji.HittaFiDhikr.JK000971-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1307/1307Qannawji.HittaFiDhikr.JK000971-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1307Qannawji/1307Qannawji.HittaFiDhikr/1307Qannawji.HittaFiDhikr.JK000971-ara1",
+      "size_bytes": 676374,
+      "checksum_sha256": "4369545068c691a1cd1b423a14be8fbc005d18ea5ed7489eda75765ce482f038",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "بيروت | 1405هـ/ 1985م | دار الكتب التعليمية"
+    }
+  ]
+}

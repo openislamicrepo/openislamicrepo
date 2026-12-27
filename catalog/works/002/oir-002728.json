@@ -1,0 +1,72 @@
+{
+  "id": "oir-002728",
+  "slug": "0507-abu-bakr-shashi-fawaid",
+  "title": {
+    "canonical": "Fawaid",
+    "ar": "من فوائد أبي بكر الشاشي"
+  },
+  "author": {
+    "canonical": "al-Shashi",
+    "ar": "الشاشي"
+  },
+  "aliases": [],
+  "author_death_hijri": 507,
+  "author_death_ce": 1113,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0507AbuBakrShashi.Fawaid.JK008003-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0507AbuBakrShashi/0507AbuBakrShashi.Fawaid/0507AbuBakrShashi.Fawaid.JK008003-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0507/0507AbuBakrShashi.Fawaid.JK008003-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0507AbuBakrShashi/0507AbuBakrShashi.Fawaid/0507AbuBakrShashi.Fawaid.JK008003-ara1",
+      "size_bytes": 11220,
+      "checksum_sha256": "28f915518f5720cb59cede12f03f283d9474bf741aeea05e6483e36522270785",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أ[و الحسن سمير بن حسين ولد سعدي القرشي الهاشمي الحسني | الرياض | 1418هـ - 1998م | مكتبة الرشد"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0507AbuBakrShashi.Fawaid.Shamela0005695-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0507AbuBakrShashi/0507AbuBakrShashi.Fawaid/0507AbuBakrShashi.Fawaid.Shamela0005695-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0507/0507AbuBakrShashi.Fawaid.Shamela0005695-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0507AbuBakrShashi/0507AbuBakrShashi.Fawaid/0507AbuBakrShashi.Fawaid.Shamela0005695-ara1",
+      "size_bytes": 10560,
+      "checksum_sha256": "dd4d07b51c0cbd13d00c807c92c32a0287ce59dca16abff247bcd8223566a80e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أبو الحسن سمير بن حسين ولد سعدي القرشي الهاشمي الحسني | مكتبة الرشد - الرياض"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "oir-002579",
+  "slug": "0480-ibn-haddad-qaysi-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "ar": "ديوان الحداد القيسي"
+  },
+  "author": {
+    "canonical": "Ibn Haddad Qaysi",
+    "ar": "الحداد القيسي"
+  },
+  "aliases": [],
+  "author_death_hijri": 480,
+  "author_death_ce": 1087,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0480IbnHaddadQaysi.Diwan.JK007573-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0480IbnHaddadQaysi/0480IbnHaddadQaysi.Diwan/0480IbnHaddadQaysi.Diwan.JK007573-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0480/0480IbnHaddadQaysi.Diwan.JK007573-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0480IbnHaddadQaysi/0480IbnHaddadQaysi.Diwan/0480IbnHaddadQaysi.Diwan.JK007573-ara1",
+      "size_bytes": 65457,
+      "checksum_sha256": "aa1e9c261cd788a422e32a78d6b79a25fb87fbcb8ec3f37c37433cc0909aeea8",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0480IbnHaddadQaysi.Diwan.ShamAY0037849-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0480IbnHaddadQaysi/0480IbnHaddadQaysi.Diwan/0480IbnHaddadQaysi.Diwan.ShamAY0037849-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0480/0480IbnHaddadQaysi.Diwan.ShamAY0037849-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0480IbnHaddadQaysi/0480IbnHaddadQaysi.Diwan/0480IbnHaddadQaysi.Diwan.ShamAY0037849-ara1",
+      "size_bytes": 62364,
+      "checksum_sha256": "e73504b07160cd700349d5eee4034c8e9a6384ab656f1ad978f3aaeefb149d90",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

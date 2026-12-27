@@ -1,0 +1,74 @@
+{
+  "id": "oir-006592",
+  "slug": "1255-shawkani-qawl-mufid",
+  "title": {
+    "canonical": "Qawl Mufid",
+    "ar": "القول المفيد"
+  },
+  "author": {
+    "canonical": "Shawkani",
+    "ar": "محمد بن علي بن محمد بن عبد الله الشوكاني اليمني"
+  },
+  "aliases": [
+    "القول المفيد في أدلة الاجتهاد والتقليد"
+  ],
+  "author_death_hijri": 1255,
+  "author_death_ce": 1839,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1255Shawkani.QawlMufid.JK000187-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1255Shawkani/1255Shawkani.QawlMufid/1255Shawkani.QawlMufid.JK000187-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1255/1255Shawkani.QawlMufid.JK000187-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1255Shawkani/1255Shawkani.QawlMufid/1255Shawkani.QawlMufid.JK000187-ara1",
+      "size_bytes": 165290,
+      "checksum_sha256": "215b53a5311aaf79e0c5322b96f8574ed96dc7f0f9ebc0de2f74421619a29caf",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الرحمن عبد الخالق | الكويت | 1396 | دار القلم"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1255Shawkani.QawlMufid.Shamela0006359-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1255Shawkani/1255Shawkani.QawlMufid/1255Shawkani.QawlMufid.Shamela0006359-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1255/1255Shawkani.QawlMufid.Shamela0006359-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1255Shawkani/1255Shawkani.QawlMufid/1255Shawkani.QawlMufid.Shamela0006359-ara1",
+      "size_bytes": 165067,
+      "checksum_sha256": "5436657fe2aa851efac0e2a1ff44691956103f9cb1b74045765da1564eb4594b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الرحمن عبد الخالق | دار القلم - الكويت"
+    }
+  ]
+}

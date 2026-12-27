@@ -1,0 +1,97 @@
+{
+  "id": "oir-000446",
+  "slug": "0243-ibn-yahya-adani-iman",
+  "title": {
+    "canonical": "Iman",
+    "ar": "الإيمان للعدني"
+  },
+  "author": {
+    "canonical": "Ibn Abi Umar al-Adani",
+    "ar": "ابن أبي عمر العدني"
+  },
+  "aliases": [
+    "كتاب الإيمان"
+  ],
+  "author_death_hijri": 243,
+  "author_death_ce": 857,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0243IbnYahyaCadani.Iman.JK000321-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0243IbnYahyaCadani/0243IbnYahyaCadani.Iman/0243IbnYahyaCadani.Iman.JK000321-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0243/0243IbnYahyaCadani.Iman.JK000321-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0243IbnYahyaCadani/0243IbnYahyaCadani.Iman/0243IbnYahyaCadani.Iman.JK000321-ara1",
+      "size_bytes": 67762,
+      "checksum_sha256": "58c7c19c97295236f0518418247d2b1a02c678c08d2c9bf5737d2871e2763bf5",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "حمد بن حمدي الجابري الحربي | الكويت | 1407 | الدار السلفية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0243IbnYahyaCadani.Iman.Shamela0013006-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0243IbnYahyaCadani/0243IbnYahyaCadani.Iman/0243IbnYahyaCadani.Iman.Shamela0013006-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0243/0243IbnYahyaCadani.Iman.Shamela0013006-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0243IbnYahyaCadani/0243IbnYahyaCadani.Iman/0243IbnYahyaCadani.Iman.Shamela0013006-ara1",
+      "size_bytes": 66681,
+      "checksum_sha256": "36089eaf3a595ba713ffe9c7c9151e818254fa5f612ba3610c650d2f9fabbb74",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "حمد بن حمدي الجابري الحربي | الدار السلفية - الكويت"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0243IbnYahyaCadani.Iman.Shia001918-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0243IbnYahyaCadani/0243IbnYahyaCadani.Iman/0243IbnYahyaCadani.Iman.Shia001918-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0243/0243IbnYahyaCadani.Iman.Shia001918-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0243IbnYahyaCadani/0243IbnYahyaCadani.Iman/0243IbnYahyaCadani.Iman.Shia001918-ara1",
+      "size_bytes": 66835,
+      "checksum_sha256": "3136bf23273cd484f0953b6886130a6bd28f52ac6343bdb6109f0c361a6dd9d8",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "حمد بن حمدي الجابري الحربي | 1407"
+    }
+  ]
+}

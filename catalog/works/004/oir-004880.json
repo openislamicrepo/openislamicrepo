@@ -1,0 +1,49 @@
+{
+  "id": "oir-004880",
+  "slug": "0800-anonymous-sirat-antara",
+  "title": {
+    "canonical": "Sirat Antara"
+  },
+  "author": {
+    "canonical": "Muallif majhul",
+    "ar": "مؤلف مجهول"
+  },
+  "aliases": [],
+  "author_death_hijri": 800,
+  "author_death_ce": 1398,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0800Anonymous.SiratCantara.Kraken220415100046Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0800Anonymous/0800Anonymous.SiratCantara/0800Anonymous.SiratCantara.Kraken220415100046Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0800/0800Anonymous.SiratCantara.Kraken220415100046Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0800Anonymous/0800Anonymous.SiratCantara/0800Anonymous.SiratCantara.Kraken220415100046Vols-ara1",
+      "size_bytes": 10912551,
+      "checksum_sha256": "59bd2661d6dc00fc5f78847e9a20fa3bbdaf8acae932f92ef894ebb46a8ff9bc",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/987285052",
+      "uncorrected_ocr": true
+    }
+  ]
+}

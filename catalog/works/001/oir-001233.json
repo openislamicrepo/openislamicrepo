@@ -1,0 +1,72 @@
+{
+  "id": "oir-001233",
+  "slug": "0333-abu-arab-tamimi-mihan",
+  "title": {
+    "canonical": "Mihan",
+    "ar": "المحن"
+  },
+  "author": {
+    "canonical": "Abu Arab Tamimi",
+    "ar": "محمد بن أحمد بن تميم التميمي المغربي الإفريقي، أبو العرب"
+  },
+  "aliases": [],
+  "author_death_hijri": 333,
+  "author_death_ce": 945,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0333AbuCarabTamimi.Mihan.Shamela0006706-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0333AbuCarabTamimi/0333AbuCarabTamimi.Mihan/0333AbuCarabTamimi.Mihan.Shamela0006706-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0333/0333AbuCarabTamimi.Mihan.Shamela0006706-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0333AbuCarabTamimi/0333AbuCarabTamimi.Mihan/0333AbuCarabTamimi.Mihan.Shamela0006706-ara1.completed",
+      "size_bytes": 627173,
+      "checksum_sha256": "01c1f67b2fa68a79c5864cc13287e50ab317398fd153c257dbfbbcedc7b6549a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/19026848 | د عمر سليمان العقيلي | دار العلوم - الرياض - السعودية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0333AbuCarabTamimi.Mihan.JK001147-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0333AbuCarabTamimi/0333AbuCarabTamimi.Mihan/0333AbuCarabTamimi.Mihan.JK001147-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0333/0333AbuCarabTamimi.Mihan.JK001147-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0333AbuCarabTamimi/0333AbuCarabTamimi.Mihan/0333AbuCarabTamimi.Mihan.JK001147-ara1",
+      "size_bytes": 626765,
+      "checksum_sha256": "db998892f89210e09625453dc65b5e69bde5c3f2fa615c96570cc5cf88a29409",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د عمر سليمان العقيلي | الرياض - السعودية | 1404هـ - 1984م | دار العلوم"
+    }
+  ]
+}

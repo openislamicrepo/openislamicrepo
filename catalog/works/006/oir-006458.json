@@ -1,0 +1,72 @@
+{
+  "id": "oir-006458",
+  "slug": "1206-ibn-abd-wahhab-mukhtasar-zad-maad",
+  "title": {
+    "canonical": "Mukhtasar Zad Maad",
+    "ar": "مختصر زاد المعاد"
+  },
+  "author": {
+    "canonical": "Ibn Abd Wahhab",
+    "ar": "محمد بن عبد الوهاب بن سليمان التميمي النجدي"
+  },
+  "aliases": [],
+  "author_death_hijri": 1206,
+  "author_death_ce": 1792,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "sira",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1206IbnCabdWahhab.MukhtasarZadMacad.JK006890-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1206IbnCabdWahhab/1206IbnCabdWahhab.MukhtasarZadMacad/1206IbnCabdWahhab.MukhtasarZadMacad.JK006890-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1206/1206IbnCabdWahhab.MukhtasarZadMacad.JK006890-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1206IbnCabdWahhab/1206IbnCabdWahhab.MukhtasarZadMacad/1206IbnCabdWahhab.MukhtasarZadMacad.JK006890-ara1",
+      "size_bytes": 594611,
+      "checksum_sha256": "473ae2535939370472e54de7a1adf611a5519086d173e72e418a66736ceca761",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الله بن عبد الرحمن بن جبرين | الرياض | مطابع الرياض"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1206IbnCabdWahhab.MukhtasarZadMacad.Shamela0031457-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1206IbnCabdWahhab/1206IbnCabdWahhab.MukhtasarZadMacad/1206IbnCabdWahhab.MukhtasarZadMacad.Shamela0031457-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1206/1206IbnCabdWahhab.MukhtasarZadMacad.Shamela0031457-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1206IbnCabdWahhab/1206IbnCabdWahhab.MukhtasarZadMacad/1206IbnCabdWahhab.MukhtasarZadMacad.Shamela0031457-ara1",
+      "size_bytes": 620034,
+      "checksum_sha256": "13ed4f97c89a1fe3a68e44e8ebe2f7898481df097b9b96c5d4526959e336ae0c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دار الريان للتراث - القاهرة"
+    }
+  ]
+}

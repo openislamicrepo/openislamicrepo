@@ -1,0 +1,72 @@
+{
+  "id": "oir-002987",
+  "slug": "0562-ibn-hamdun-tadhkira-hamduniyya",
+  "title": {
+    "canonical": "Tadhkira Hamduniyya",
+    "ar": "التذكرة الحمدونية"
+  },
+  "author": {
+    "canonical": "Ibn Hamdun",
+    "ar": "ابن حمدون محمد بن الحسن بن محمد بن علي"
+  },
+  "aliases": [],
+  "author_death_hijri": 562,
+  "author_death_ce": 1167,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0562IbnHamdun.TadhkiraHamduniyya.JK009325-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0562IbnHamdun/0562IbnHamdun.TadhkiraHamduniyya/0562IbnHamdun.TadhkiraHamduniyya.JK009325-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0562/0562IbnHamdun.TadhkiraHamduniyya.JK009325-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0562IbnHamdun/0562IbnHamdun.TadhkiraHamduniyya/0562IbnHamdun.TadhkiraHamduniyya.JK009325-ara1",
+      "size_bytes": 6770080,
+      "checksum_sha256": "b422c62b7f1829403abfe35ff638a66f5a5d18193ef9a490ac5ffedc7ca9eddd",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "إحسان عباس ، بكر عباس | بيروت/لبنان | 1996م | دار صادر"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0562IbnHamdun.TadhkiraHamduniyya.Shamela0010646-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0562IbnHamdun/0562IbnHamdun.TadhkiraHamduniyya/0562IbnHamdun.TadhkiraHamduniyya.Shamela0010646-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0562/0562IbnHamdun.TadhkiraHamduniyya.Shamela0010646-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0562IbnHamdun/0562IbnHamdun.TadhkiraHamduniyya/0562IbnHamdun.TadhkiraHamduniyya.Shamela0010646-ara1",
+      "size_bytes": 7631948,
+      "checksum_sha256": "46ed4f990c95b8583e5a4cdba04caa438bce2aca2a08df83450916db20ef2373",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دار صادر، بيروت"
+    }
+  ]
+}

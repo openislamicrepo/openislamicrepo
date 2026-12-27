@@ -1,0 +1,49 @@
+{
+  "id": "oir-003657",
+  "slug": "0643-ibn-yaish-sharh-mufassal",
+  "title": {
+    "canonical": "Sharh Mufassal",
+    "ar": "شرح المفصل لابن يعيش"
+  },
+  "author": {
+    "canonical": "Ibn Yaish",
+    "ar": "يعيش بن علي بن يعيش ابن أبي السرايا محمد بن علي، أبو البقاء، موفق الدين الأسدي الموصلي"
+  },
+  "aliases": [],
+  "author_death_hijri": 643,
+  "author_death_ce": 1245,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "grammar",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0643IbnYacish.SharhMufassal.Sham19Y0013301-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0643IbnYacish/0643IbnYacish.SharhMufassal/0643IbnYacish.SharhMufassal.Sham19Y0013301-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0643/0643IbnYacish.SharhMufassal.Sham19Y0013301-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0643IbnYacish/0643IbnYacish.SharhMufassal/0643IbnYacish.SharhMufassal.Sham19Y0013301-ara1",
+      "size_bytes": 5661214,
+      "checksum_sha256": "f49a6f9274ec3e1939ba222be3509dfda3e395ddc8db467d2970d90278084e35",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الأولى، 1422 ه - 2001 م | دار الكتب العلمية، بيروت - لبنان"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "id": "oir-005827",
+  "slug": "0974-ibn-hajar-haytami-ifsah-an-hadith-nikah",
+  "title": {
+    "canonical": "Ifsah An Hadith Nikah",
+    "ar": "الإفصاح عن أحاديث النكاح"
+  },
+  "author": {
+    "canonical": "Ibn Hajar al-Haytami",
+    "ar": "ابن حجر الهيتمي",
+    "tr": "İbn Hacer el-Heytemî"
+  },
+  "aliases": [],
+  "author_death_hijri": 974,
+  "author_death_ce": 1567,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0974IbnHajarHaytami.IfsahCanHadithNikah.JK000678-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0974IbnHajarHaytami/0974IbnHajarHaytami.IfsahCanHadithNikah/0974IbnHajarHaytami.IfsahCanHadithNikah.JK000678-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0974/0974IbnHajarHaytami.IfsahCanHadithNikah.JK000678-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0974IbnHajarHaytami/0974IbnHajarHaytami.IfsahCanHadithNikah/0974IbnHajarHaytami.IfsahCanHadithNikah.JK000678-ara1",
+      "size_bytes": 107245,
+      "checksum_sha256": "0ba1c923efa2242e0ac9c4b6b3ecc84a1c7ca245c6328b6ed0ec23afddfdd307",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد شكور أمرير المياديني | عمان - الأردن | 1406 | دار عمار"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0974IbnHajarHaytami.IfsahCanHadithNikah.Shamela0006247-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0974IbnHajarHaytami/0974IbnHajarHaytami.IfsahCanHadithNikah/0974IbnHajarHaytami.IfsahCanHadithNikah.Shamela0006247-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0974/0974IbnHajarHaytami.IfsahCanHadithNikah.Shamela0006247-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0974IbnHajarHaytami/0974IbnHajarHaytami.IfsahCanHadithNikah/0974IbnHajarHaytami.IfsahCanHadithNikah.Shamela0006247-ara1",
+      "size_bytes": 106790,
+      "checksum_sha256": "2eac0c5a71ad1d4a171172f7f0c8b52c0fd23c0bd81675d6e98697a218f4b6d1",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد شكور أمرير المياديني | دار عمار - عمان - الأردن"
+    }
+  ]
+}

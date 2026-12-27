@@ -1,0 +1,74 @@
+{
+  "id": "oir-000467",
+  "slug": "0246-husayn-marwazi-birr-wa-sila",
+  "title": {
+    "canonical": "Birr Wa Sila",
+    "ar": "البر والصلة"
+  },
+  "author": {
+    "canonical": "Husayn Marwazi",
+    "ar": "المروزي"
+  },
+  "aliases": [
+    "البر والصلة (عن ابن المبارك وغيره)"
+  ],
+  "author_death_hijri": 246,
+  "author_death_ce": 860,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0246HusaynMarwazi.BirrWaSila.JK000033-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0246HusaynMarwazi/0246HusaynMarwazi.BirrWaSila/0246HusaynMarwazi.BirrWaSila.JK000033-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0246/0246HusaynMarwazi.BirrWaSila.JK000033-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0246HusaynMarwazi/0246HusaynMarwazi.BirrWaSila/0246HusaynMarwazi.BirrWaSila.JK000033-ara1",
+      "size_bytes": 153094,
+      "checksum_sha256": "86a30fbf140b1e9a2c58c1291f01f9de0766dc68c62a16eb576cfc05d3ffd4f7",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. محمد سعيد بخاري | الرياض | 1419 | دار الوطن"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0246HusaynMarwazi.BirrWaSila.Shamela0013007-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0246HusaynMarwazi/0246HusaynMarwazi.BirrWaSila/0246HusaynMarwazi.BirrWaSila.Shamela0013007-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0246/0246HusaynMarwazi.BirrWaSila.Shamela0013007-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0246HusaynMarwazi/0246HusaynMarwazi.BirrWaSila/0246HusaynMarwazi.BirrWaSila.Shamela0013007-ara1",
+      "size_bytes": 167146,
+      "checksum_sha256": "94ce0b111f652aa965837713ee4929ebeeb8da7ff5cee4d711d35c176aea1941",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. محمد سعيد بخاري | دار الوطن - الرياض"
+    }
+  ]
+}

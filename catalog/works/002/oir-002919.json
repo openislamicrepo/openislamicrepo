@@ -1,0 +1,49 @@
+{
+  "id": "oir-002919",
+  "slug": "0543-ibn-arabi-ishbili-nasikh-wa-mansukh",
+  "title": {
+    "canonical": "Nasikh Wa Mansukh",
+    "ar": "الناسخ والمنسوخ في القرآن الكريم"
+  },
+  "author": {
+    "canonical": "Ibn Arabi Ishbili",
+    "ar": "القاضي محمد بن عبد الله أبو بكر بن العربي المعافري الاشبيلي المالكي"
+  },
+  "aliases": [],
+  "author_death_hijri": 543,
+  "author_death_ce": 1148,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "ulum-al-quran",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0543IbnCarabiIshbili.NasikhWaMansukh.Sham19Y0133367-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0543IbnCarabiIshbili/0543IbnCarabiIshbili.NasikhWaMansukh/0543IbnCarabiIshbili.NasikhWaMansukh.Sham19Y0133367-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0543/0543IbnCarabiIshbili.NasikhWaMansukh.Sham19Y0133367-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0543IbnCarabiIshbili/0543IbnCarabiIshbili.NasikhWaMansukh/0543IbnCarabiIshbili.NasikhWaMansukh.Sham19Y0133367-ara1",
+      "size_bytes": 767165,
+      "checksum_sha256": "c63d34cbe3ef9a8c6b5403326008e6624c8e1471a6e22ef572e938070a98103e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الدكتور عبد الكبير العلوي المدغري | الأولى، 1413 ه - 1992 م | مكتبة الثقافة الدينية"
+    }
+  ]
+}

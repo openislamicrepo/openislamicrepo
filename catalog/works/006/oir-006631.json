@@ -1,0 +1,46 @@
+{
+  "id": "oir-006631",
+  "slug": "1275-salah-din-arai-tarjama-zahira",
+  "title": {
+    "canonical": "Tarjama Zahira"
+  },
+  "author": {
+    "canonical": "Salah Din Arai"
+  },
+  "aliases": [],
+  "author_death_hijri": 1275,
+  "author_death_ce": 1859,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1275SalahDinArai.TarjamaZahira.GVDB20240129-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1275SalahDinArai/1275SalahDinArai.TarjamaZahira/1275SalahDinArai.TarjamaZahira.GVDB20240129-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1275/1275SalahDinArai.TarjamaZahira.GVDB20240129-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1275SalahDinArai/1275SalahDinArai.TarjamaZahira/1275SalahDinArai.TarjamaZahira.GVDB20240129-ara1.completed",
+      "size_bytes": 14022,
+      "checksum_sha256": "31a3eeefc581d5e39e37dc06a7a8d4397ac4a128ca78d4e0e68665c7ea9ce4b1",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

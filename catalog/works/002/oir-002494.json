@@ -1,0 +1,49 @@
+{
+  "id": "oir-002494",
+  "slug": "0465-ibn-muhtadi-juz",
+  "title": {
+    "canonical": "Juz",
+    "ar": "جزء ابن المهتدي"
+  },
+  "author": {
+    "canonical": "Ibn al-Muhtadi",
+    "ar": "ابن المهتدي"
+  },
+  "aliases": [],
+  "author_death_hijri": 465,
+  "author_death_ce": 1073,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0465IbnMuhtadi.Juz.ShamAY0035235-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0465IbnMuhtadi/0465IbnMuhtadi.Juz/0465IbnMuhtadi.Juz.ShamAY0035235-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0465/0465IbnMuhtadi.Juz.ShamAY0035235-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0465IbnMuhtadi/0465IbnMuhtadi.Juz/0465IbnMuhtadi.Juz.ShamAY0035235-ara1",
+      "size_bytes": 43325,
+      "checksum_sha256": "dbcec6404777bb8cb29c2894e75751f66b9cbab5b11a250ea18db1be2e69dce8",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "طارق بن مصطفى التطواني"
+    }
+  ]
+}

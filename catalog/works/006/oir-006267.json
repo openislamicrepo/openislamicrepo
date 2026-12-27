@@ -1,0 +1,48 @@
+{
+  "id": "oir-006267",
+  "slug": "1126-muhammad-hanbali-mashyakha",
+  "title": {
+    "canonical": "Mashyakha",
+    "ar": "مشيخة أبي المواهب الحنبلي"
+  },
+  "author": {
+    "canonical": "Muhammad Hanbali",
+    "ar": "محمد بن عبد الباقي الحنبلي البعلي الدمشقي"
+  },
+  "aliases": [],
+  "author_death_hijri": 1126,
+  "author_death_ce": 1714,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1126MuhammadHanbali.Mashyakha.Shamela0000202-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1126MuhammadHanbali/1126MuhammadHanbali.Mashyakha/1126MuhammadHanbali.Mashyakha.Shamela0000202-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1126/1126MuhammadHanbali.Mashyakha.Shamela0000202-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1126MuhammadHanbali/1126MuhammadHanbali.Mashyakha/1126MuhammadHanbali.Mashyakha.Shamela0000202-ara1.completed",
+      "size_bytes": 154752,
+      "checksum_sha256": "7917bcbc12cac124634db492b5b16005c37a31f99f83b7e1237504a9f95b8a60",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

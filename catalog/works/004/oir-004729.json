@@ -1,0 +1,50 @@
+{
+  "id": "oir-004729",
+  "slug": "0774-ibn-kathir-takmil",
+  "title": {
+    "canonical": "Takmil",
+    "ar": "التكميل في الجرح والتعديل و معرفة الثقات وال ضعفاء والمجاهيل"
+  },
+  "author": {
+    "canonical": "Ismail ibn Umar ibn Kathir",
+    "ar": "إسماعيل بن عمر ابن كثير",
+    "tr": "İbn Kesîr"
+  },
+  "aliases": [],
+  "author_death_hijri": 774,
+  "author_death_ce": 1373,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "rijal",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0774IbnKathir.Takmil.Shamela0096228-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0774IbnKathir/0774IbnKathir.Takmil/0774IbnKathir.Takmil.Shamela0096228-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0774/0774IbnKathir.Takmil.Shamela0096228-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0774IbnKathir/0774IbnKathir.Takmil/0774IbnKathir.Takmil.Shamela0096228-ara1.mARkdown",
+      "size_bytes": 2337404,
+      "checksum_sha256": "677a9bc15280cdec6949bdec5a36171f38fb61ec5e301bceff0c6c60b1f22a2d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/6993306312 | د. شادي بن محمد بن سالم آل نعمان | مركز النعمان للبحوث والدراسات الإسلامية وتحقيق التراث والترجمة، اليمن"
+    }
+  ]
+}

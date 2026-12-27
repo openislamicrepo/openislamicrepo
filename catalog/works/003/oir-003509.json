@@ -1,0 +1,49 @@
+{
+  "id": "oir-003509",
+  "slug": "0625-anonymous-akhbar-dawla-saljuqiyya",
+  "title": {
+    "canonical": "Akhbar Dawla Saljuqiyya"
+  },
+  "author": {
+    "canonical": "Muallif majhul",
+    "ar": "مؤلف مجهول"
+  },
+  "aliases": [],
+  "author_death_hijri": 625,
+  "author_death_ce": 1228,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0625Anonymous.AkhbarDawlaSaljuqiyya.Kraken220413202151-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0625Anonymous/0625Anonymous.AkhbarDawlaSaljuqiyya/0625Anonymous.AkhbarDawlaSaljuqiyya.Kraken220413202151-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0625/0625Anonymous.AkhbarDawlaSaljuqiyya.Kraken220413202151-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0625Anonymous/0625Anonymous.AkhbarDawlaSaljuqiyya/0625Anonymous.AkhbarDawlaSaljuqiyya.Kraken220413202151-ara1",
+      "size_bytes": 510774,
+      "checksum_sha256": "f4c5d32f83727dbab776f229ead3c8902649727fa18f252f60fac364c7a6d88e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/4770933391",
+      "uncorrected_ocr": true
+    }
+  ]
+}

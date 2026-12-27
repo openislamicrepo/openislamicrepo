@@ -1,0 +1,49 @@
+{
+  "id": "oir-003339",
+  "slug": "0600-ammar-bidlisi-sawm-qalb",
+  "title": {
+    "canonical": "Sawm Qalb"
+  },
+  "author": {
+    "canonical": "Ammar al-Bidlisi",
+    "ar": "عمار البدليسي"
+  },
+  "aliases": [],
+  "author_death_hijri": 600,
+  "author_death_ce": 1204,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0600CammarBidlisi.SawmQalb.Kraken220413202141-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0600CammarBidlisi/0600CammarBidlisi.SawmQalb/0600CammarBidlisi.SawmQalb.Kraken220413202141-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0600/0600CammarBidlisi.SawmQalb.Kraken220413202141-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0600CammarBidlisi/0600CammarBidlisi.SawmQalb/0600CammarBidlisi.SawmQalb.Kraken220413202141-ara1",
+      "size_bytes": 115567,
+      "checksum_sha256": "e009decb47da115f79f39839f9e5a49cb7c660483ab749cf8e8ef488fab2d176",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/1159601093",
+      "uncorrected_ocr": true
+    }
+  ]
+}

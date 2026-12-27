@@ -1,0 +1,75 @@
+{
+  "id": "oir-004229",
+  "slug": "0728-ibn-taymiyya-majmu-fatawa",
+  "title": {
+    "canonical": "Majmu Fatawa",
+    "ar": "كتب ورسائل وفتاوى شيخ الإسلام ابن تيمية"
+  },
+  "author": {
+    "canonical": "Taqi al-Din ibn Taymiyya",
+    "ar": "تقي الدين ابن تيمية",
+    "tr": "Takıyyüddin İbn Teymiyye"
+  },
+  "aliases": [
+    "مجموع الفتاوى"
+  ],
+  "author_death_hijri": 728,
+  "author_death_ce": 1328,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0728IbnTaymiyya.MajmucFatawa.JK000381-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0728IbnTaymiyya/0728IbnTaymiyya.MajmucFatawa/0728IbnTaymiyya.MajmucFatawa.JK000381-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0728/0728IbnTaymiyya.MajmucFatawa.JK000381-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0728IbnTaymiyya/0728IbnTaymiyya.MajmucFatawa/0728IbnTaymiyya.MajmucFatawa.JK000381-ara1",
+      "size_bytes": 28662193,
+      "checksum_sha256": "589f12cbb9117a15ae8f555de97e7d04d3da82c2eead149ae800c9e9ea538041",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الرحمن بن محمد بن قاسم العاصمي النجدي | مكتبة ابن تيمية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0728IbnTaymiyya.MajmucFatawa.Shamela0007289-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0728IbnTaymiyya/0728IbnTaymiyya.MajmucFatawa/0728IbnTaymiyya.MajmucFatawa.Shamela0007289-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0728/0728IbnTaymiyya.MajmucFatawa.Shamela0007289-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0728IbnTaymiyya/0728IbnTaymiyya.MajmucFatawa/0728IbnTaymiyya.MajmucFatawa.Shamela0007289-ara1",
+      "size_bytes": 29192521,
+      "checksum_sha256": "411bb82b015f9a6099bf917fd9d7ec1d5c4bded2a6ce50fe7c6560a6aaef1b7b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الرحمن بن محمد بن قاسم | 1416هـ/1995م | مجمع الملك فهد لطباعة المصحف الشريف، المدينة النبوية، المملكة العربية السعودية"
+    }
+  ]
+}

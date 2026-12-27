@@ -1,0 +1,72 @@
+{
+  "id": "oir-003797",
+  "slug": "0665-abu-shama-baith-ala-inkar-bida",
+  "title": {
+    "canonical": "Baith Ala Inkar Bida",
+    "ar": "الباعث على إنكار البدع والحوادث"
+  },
+  "author": {
+    "canonical": "Abu Shama",
+    "ar": "أبو شامة"
+  },
+  "aliases": [],
+  "author_death_hijri": 665,
+  "author_death_ce": 1267,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0665AbuShama.BacithCalaInkarBidac.JK000873-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0665AbuShama/0665AbuShama.BacithCalaInkarBidac/0665AbuShama.BacithCalaInkarBidac.JK000873-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0665/0665AbuShama.BacithCalaInkarBidac.JK000873-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0665AbuShama/0665AbuShama.BacithCalaInkarBidac/0665AbuShama.BacithCalaInkarBidac.JK000873-ara1",
+      "size_bytes": 281550,
+      "checksum_sha256": "e21997dea30476a737f5bc3d2909adade467c997b7b677277e52587efd72eb17",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عثمان أحمد عنبر | القاهرة | 1398 - 1978 | دار الهدى"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0665AbuShama.BacithCalaInkarBidac.Shamela0006276-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0665AbuShama/0665AbuShama.BacithCalaInkarBidac/0665AbuShama.BacithCalaInkarBidac.Shamela0006276-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0665/0665AbuShama.BacithCalaInkarBidac.Shamela0006276-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0665AbuShama/0665AbuShama.BacithCalaInkarBidac/0665AbuShama.BacithCalaInkarBidac.Shamela0006276-ara1",
+      "size_bytes": 281412,
+      "checksum_sha256": "859e1ee0cf4a3d8f58e064187db860c3a2a6fe73f83daaaa238cf66d1ea33b08",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عثمان أحمد عنبر | دار الهدى - القاهرة"
+    }
+  ]
+}

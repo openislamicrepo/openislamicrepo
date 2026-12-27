@@ -1,0 +1,49 @@
+{
+  "id": "oir-001485",
+  "slug": "0366-ibn-abd-jabbar-niffari-mawaqif",
+  "title": {
+    "canonical": "Mawaqif",
+    "ar": "كتاب المواقف"
+  },
+  "author": {
+    "canonical": "al-Niffari",
+    "ar": "النفري"
+  },
+  "aliases": [],
+  "author_death_hijri": 366,
+  "author_death_ce": 977,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tasawwuf",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0366IbnCabdJabbarNiffari.Mawaqif.JK009292-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0366IbnCabdJabbarNiffari/0366IbnCabdJabbarNiffari.Mawaqif/0366IbnCabdJabbarNiffari.Mawaqif.JK009292-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0366/0366IbnCabdJabbarNiffari.Mawaqif.JK009292-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0366IbnCabdJabbarNiffari/0366IbnCabdJabbarNiffari.Mawaqif/0366IbnCabdJabbarNiffari.Mawaqif.JK009292-ara1",
+      "size_bytes": 240811,
+      "checksum_sha256": "6755970593544185fa882c02d44f86b4e69f69ede8608b5b7c54a8adb909ec34",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "لا يوج | بيروت / لبنان | 1417 هـ - 1997م | درا الكتب العلمية"
+    }
+  ]
+}

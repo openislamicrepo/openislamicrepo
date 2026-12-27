@@ -1,0 +1,48 @@
+{
+  "id": "oir-002941",
+  "slug": "0548-shahrastani-mafatih-asrar",
+  "title": {
+    "canonical": "Mafatih Asrar"
+  },
+  "author": {
+    "canonical": "al-Shahrastani",
+    "ar": "الشهرستاني"
+  },
+  "aliases": [],
+  "author_death_hijri": 548,
+  "author_death_ce": 1153,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0548Shahrastani.MafatihAsrar.Kraken210622021806-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0548Shahrastani/0548Shahrastani.MafatihAsrar/0548Shahrastani.MafatihAsrar.Kraken210622021806-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0548/0548Shahrastani.MafatihAsrar.Kraken210622021806-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0548Shahrastani/0548Shahrastani.MafatihAsrar/0548Shahrastani.MafatihAsrar.Kraken210622021806-ara1",
+      "size_bytes": 3972663,
+      "checksum_sha256": "616dc65a3b1208abd2e6f7f39314f118d07e20f380cd39cdb3e822e5433fc009",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "uncorrected_ocr": true
+    }
+  ]
+}

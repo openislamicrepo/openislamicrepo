@@ -1,0 +1,73 @@
+{
+  "id": "oir-000303",
+  "slug": "0204-shafii-tafsir-shafii",
+  "title": {
+    "canonical": "Tafsir Shafii",
+    "ar": "تفسير الإمام الشافعي"
+  },
+  "author": {
+    "canonical": "Muhammad ibn Idris al-Shafii",
+    "ar": "محمد بن إدريس الشافعي",
+    "tr": "İmam Şâfiî"
+  },
+  "aliases": [],
+  "author_death_hijri": 204,
+  "author_death_ce": 820,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tafsir",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0204Shafici.TafsirShafici.Shamela0009182-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0204Shafici/0204Shafici.TafsirShafici/0204Shafici.TafsirShafici.Shamela0009182-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0204/0204Shafici.TafsirShafici.Shamela0009182-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0204Shafici/0204Shafici.TafsirShafici/0204Shafici.TafsirShafici.Shamela0009182-ara1",
+      "size_bytes": 2198024,
+      "checksum_sha256": "34614d094a98192acba3d92eada060357a3531272e70055ce3556396cbd92e41",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. أحمد بن مصطفى الفران (رسالة دكتوراه) | دار التدمرية - المملكة العربية السعودية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0204Shafici.TafsirShafici.ShamAY0034050-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0204Shafici/0204Shafici.TafsirShafici/0204Shafici.TafsirShafici.ShamAY0034050-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0204/0204Shafici.TafsirShafici.ShamAY0034050-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0204Shafici/0204Shafici.TafsirShafici/0204Shafici.TafsirShafici.ShamAY0034050-ara1",
+      "size_bytes": 2246854,
+      "checksum_sha256": "216332426d402786457c9575cfb4f93c549fe707ef87e0d35ec2ecb02ce5ecd1",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دار التدمرية - المملكة العربية السعودية"
+    }
+  ]
+}

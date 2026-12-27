@@ -1,0 +1,48 @@
+{
+  "id": "oir-005749",
+  "slug": "0954-hattab-ruayni-maghribi-qurrat-ayn",
+  "title": {
+    "canonical": "Qurrat Ayn",
+    "ar": "قرة العين لشرح ورقات إمام الحرمين"
+  },
+  "author": {
+    "canonical": "al-Hattab al-Ruayni",
+    "ar": "الحطاب الرعيني"
+  },
+  "aliases": [],
+  "author_death_hijri": 954,
+  "author_death_ce": 1547,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "science",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0954HattabRucayniMaghribi.QurratCayn.ShamAY0037540-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0954HattabRucayniMaghribi/0954HattabRucayniMaghribi.QurratCayn/0954HattabRucayniMaghribi.QurratCayn.ShamAY0037540-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0954/0954HattabRucayniMaghribi.QurratCayn.ShamAY0037540-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0954HattabRucayniMaghribi/0954HattabRucayniMaghribi.QurratCayn/0954HattabRucayniMaghribi.QurratCayn.ShamAY0037540-ara1",
+      "size_bytes": 125547,
+      "checksum_sha256": "fb3c5f04b24883a160dcbd67740e0a56c811ca1ad863610156c9623d3d76417d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

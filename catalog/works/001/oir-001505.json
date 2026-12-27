@@ -1,0 +1,49 @@
+{
+  "id": "oir-001505",
+  "slug": "0369-abu-shaykh-isbahani-awali",
+  "title": {
+    "canonical": "Awali",
+    "ar": "العوالي"
+  },
+  "author": {
+    "canonical": "Abu al-Shaykh al-Hafiz al-Isbahani",
+    "ar": "أبو الشيخ الحافظ الاصبهاني"
+  },
+  "aliases": [],
+  "author_death_hijri": 369,
+  "author_death_ce": 980,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0369AbuShaykhIsbahani.Cawali.Shamela0026572-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0369AbuShaykhIsbahani/0369AbuShaykhIsbahani.Cawali/0369AbuShaykhIsbahani.Cawali.Shamela0026572-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0369/0369AbuShaykhIsbahani.Cawali.Shamela0026572-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0369AbuShaykhIsbahani/0369AbuShaykhIsbahani.Cawali/0369AbuShaykhIsbahani.Cawali.Shamela0026572-ara1",
+      "size_bytes": 25529,
+      "checksum_sha256": "74694f6aecd40673ca284e5a5ca5495d88310c27520253d237824cbea47da991",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مسعد السعدني | دار الكتب العلمية [طبع مع ذكر الأقران]"
+    }
+  ]
+}

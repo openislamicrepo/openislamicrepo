@@ -1,0 +1,48 @@
+{
+  "id": "oir-005005",
+  "slug": "0821-abu-shamil-shumuni-nukhbat-fikr",
+  "title": {
+    "canonical": "Nukhbat Fikr",
+    "ar": "نخبة الفكر - كمال الدين الشمني - نهائي"
+  },
+  "author": {
+    "canonical": "Abu Shamil Shumuni",
+    "ar": "أبو شامل محمد بن محمد بن حسن الشمني التميمي الداري الإسكندراني المالكي (821 ه)"
+  },
+  "aliases": [],
+  "author_death_hijri": 821,
+  "author_death_ce": 1418,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0821AbuShamilShumuni.NukhbatFikr.ShamAY0037305-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0821AbuShamilShumuni/0821AbuShamilShumuni.NukhbatFikr/0821AbuShamilShumuni.NukhbatFikr.ShamAY0037305-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0821/0821AbuShamilShumuni.NukhbatFikr.ShamAY0037305-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0821AbuShamilShumuni/0821AbuShamilShumuni.NukhbatFikr/0821AbuShamilShumuni.NukhbatFikr.ShamAY0037305-ara1",
+      "size_bytes": 21977,
+      "checksum_sha256": "2352882372edc4b8118782829307513c5223aa929d85d765e5b49ca6392745a1",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

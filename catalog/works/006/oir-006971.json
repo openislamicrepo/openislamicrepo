@@ -1,0 +1,48 @@
+{
+  "id": "oir-006971",
+  "slug": "1332-nur-din-salimi-sharh-talat-shams",
+  "title": {
+    "canonical": "Sharh Talat Shams",
+    "ar": "شرح طلعة الشمس على الألفية"
+  },
+  "author": {
+    "canonical": "Nur Din Salimi",
+    "ar": "نور الدين أبو محمد عبد الله بن حميد السالمي"
+  },
+  "aliases": [],
+  "author_death_hijri": 1332,
+  "author_death_ce": 1914,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "grammar",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1332NurDinSalimi.SharhTalcatShams.ShamIbadiyya0000150-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1332NurDinSalimi/1332NurDinSalimi.SharhTalcatShams/1332NurDinSalimi.SharhTalcatShams.ShamIbadiyya0000150-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1332/1332NurDinSalimi.SharhTalcatShams.ShamIbadiyya0000150-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1332NurDinSalimi/1332NurDinSalimi.SharhTalcatShams/1332NurDinSalimi.SharhTalcatShams.ShamIbadiyya0000150-ara1",
+      "size_bytes": 1511562,
+      "checksum_sha256": "0593409e4a8192c10554b33c92d4b25050937e38b1f0d2f23cc4ce6f48a91efe",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

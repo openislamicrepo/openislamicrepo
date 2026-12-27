@@ -1,0 +1,49 @@
+{
+  "id": "oir-001626",
+  "slug": "0381-ibn-husayn-naysaburi-mabsut-fi-qiraat-ashar",
+  "title": {
+    "canonical": "Mabsut Fi Qiraat Ashar",
+    "ar": "المبسوط في القراءات العشر"
+  },
+  "author": {
+    "canonical": "Ibn Husayn Naysaburi",
+    "ar": "أحمد بن الحسين بن مهران النيسابورى، أبو بكر"
+  },
+  "aliases": [],
+  "author_death_hijri": 381,
+  "author_death_ce": 991,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "ulum-al-quran",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0381IbnHusaynNaysaburi.MabsutFiQiraatCashar.Shamela0036104-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0381IbnHusaynNaysaburi/0381IbnHusaynNaysaburi.MabsutFiQiraatCashar/0381IbnHusaynNaysaburi.MabsutFiQiraatCashar.Shamela0036104-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0381/0381IbnHusaynNaysaburi.MabsutFiQiraatCashar.Shamela0036104-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0381IbnHusaynNaysaburi/0381IbnHusaynNaysaburi.MabsutFiQiraatCashar/0381IbnHusaynNaysaburi.MabsutFiQiraatCashar.Shamela0036104-ara1",
+      "size_bytes": 604905,
+      "checksum_sha256": "c153c4d1670594b9bde6748f6a9114adbdae2e70e8ad6e251d7d3ee27e9b7b0f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "سبيع حمزة حاكيمي | 1981 م | مجمع اللغة العربية - دمشق"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "oir-000099",
+  "slug": "0751-ibn-qayyim-al-jawziyya-zad-al-maad",
+  "title": {
+    "canonical": "Zad al-Maad",
+    "ar": "زاد المعاد في هدي خير العباد",
+    "tr": "Zâdü'l-Meâd",
+    "en": "Provisions for the Hereafter"
+  },
+  "author": {
+    "canonical": "Ibn Qayyim al-Jawziyya",
+    "ar": "ابن قيم الجوزية",
+    "tr": "İbn Kayyim el-Cevziyye"
+  },
+  "aliases": [],
+  "author_death_hijri": 751,
+  "author_death_ce": 1350,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "sira",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0751IbnQayyimJawziyya.ZadMacad.JK000105-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0751IbnQayyimJawziyya/0751IbnQayyimJawziyya.ZadMacad/0751IbnQayyimJawziyya.ZadMacad.JK000105-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0751/0751IbnQayyimJawziyya.ZadMacad.JK000105-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0751IbnQayyimJawziyya/0751IbnQayyimJawziyya.ZadMacad/0751IbnQayyimJawziyya.ZadMacad.JK000105-ara1",
+      "size_bytes": 5240666,
+      "checksum_sha256": "cafb03a4b4569cafab913d77684fca5b57d983ca8d7b1ef36baee662a4f2c7af",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "شعيب الأرناؤوط - عبد القادر الأرناؤوط | بيروت - الكويت | 1407 - 1986 | مؤسسة الرسالة - مكتبة المنار الإسلامية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0751IbnQayyimJawziyya.ZadMacad.Shamela0021713-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0751IbnQayyimJawziyya/0751IbnQayyimJawziyya.ZadMacad/0751IbnQayyimJawziyya.ZadMacad.Shamela0021713-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0751/0751IbnQayyimJawziyya.ZadMacad.Shamela0021713-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0751IbnQayyimJawziyya/0751IbnQayyimJawziyya.ZadMacad/0751IbnQayyimJawziyya.ZadMacad.Shamela0021713-ara1",
+      "size_bytes": 5548469,
+      "checksum_sha256": "dd84cbf058cb192f10d9c8bc617a5ad6b43b69b840cc3fb4fabb8574568e0d8a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مؤسسة الرسالة، بيروت - مكتبة المنار الإسلامية، الكويت"
+    }
+  ]
+}

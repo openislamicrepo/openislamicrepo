@@ -1,0 +1,71 @@
+{
+  "id": "oir-001120",
+  "slug": "0320-hakim-tirmidhi-manhiyyat",
+  "title": {
+    "canonical": "Manhiyyat",
+    "ar": "المنهيات"
+  },
+  "author": {
+    "canonical": "al-Hakim al-Tirmidhi",
+    "ar": "الحكيم الترمذي"
+  },
+  "aliases": [],
+  "author_death_hijri": 320,
+  "author_death_ce": 932,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tasawwuf",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0320HakimTirmidhi.Manhiyyat.JK010216-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0320HakimTirmidhi/0320HakimTirmidhi.Manhiyyat/0320HakimTirmidhi.Manhiyyat.JK010216-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0320/0320HakimTirmidhi.Manhiyyat.JK010216-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0320HakimTirmidhi/0320HakimTirmidhi.Manhiyyat/0320HakimTirmidhi.Manhiyyat.JK010216-ara1",
+      "size_bytes": 305771,
+      "checksum_sha256": "5ca5cf5f00981be5cbe81d830457a5cf900ad966a3ca89ae19a699f9dd335f69",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0320HakimTirmidhi.Manhiyyat.Shamela0025950-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0320HakimTirmidhi/0320HakimTirmidhi.Manhiyyat/0320HakimTirmidhi.Manhiyyat.Shamela0025950-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0320/0320HakimTirmidhi.Manhiyyat.Shamela0025950-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0320HakimTirmidhi/0320HakimTirmidhi.Manhiyyat/0320HakimTirmidhi.Manhiyyat.Shamela0025950-ara1",
+      "size_bytes": 309033,
+      "checksum_sha256": "18a27379911f6f38ab52ce1bd1f0ee350c041d37691bec56227e48360f18c67a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد عثمان الخشت | 1406هـ، 1986م | مكتبة القرآن للطبع والنشر والتوزيع -القاهرة، مصر"
+    }
+  ]
+}

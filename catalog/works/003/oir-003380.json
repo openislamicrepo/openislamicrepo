@@ -1,0 +1,48 @@
+{
+  "id": "oir-003380",
+  "slug": "0606-ibn-mamati-lataif-dhakhira",
+  "title": {
+    "canonical": "Lataif Dhakhira",
+    "ar": "لطائف الذخيرة وطرائف الجزيرة (مستخلص من كتاب الذخيرة لابن بسام)"
+  },
+  "author": {
+    "canonical": "Ibn Mamati",
+    "ar": "ابن مماتي"
+  },
+  "aliases": [],
+  "author_death_hijri": 606,
+  "author_death_ce": 1210,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0606IbnMamati.LataifDhakhira.Shamela0005392-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0606IbnMamati/0606IbnMamati.LataifDhakhira/0606IbnMamati.LataifDhakhira.Shamela0005392-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0606/0606IbnMamati.LataifDhakhira.Shamela0005392-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0606IbnMamati/0606IbnMamati.LataifDhakhira/0606IbnMamati.LataifDhakhira.Shamela0005392-ara1.completed",
+      "size_bytes": 416846,
+      "checksum_sha256": "5732182f99360f87671443825013384f3f4ddf1e4dc7f732f5279562128d1eb7",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

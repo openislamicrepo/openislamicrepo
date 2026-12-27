@@ -1,0 +1,72 @@
+{
+  "id": "oir-004332",
+  "slug": "0732-ibn-yaqub-janadi-suluk-fi-tabaqat",
+  "title": {
+    "canonical": "Suluk Fi Tabaqat",
+    "ar": "السلوك في طبقات العلماء والملوك"
+  },
+  "author": {
+    "canonical": "al-Janadi",
+    "ar": "الجندي"
+  },
+  "aliases": [],
+  "author_death_hijri": 732,
+  "author_death_ce": 1332,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0732IbnYacqubJanadi.SulukFiTabaqat.JK007011-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0732IbnYacqubJanadi/0732IbnYacqubJanadi.SulukFiTabaqat/0732IbnYacqubJanadi.SulukFiTabaqat.JK007011-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0732/0732IbnYacqubJanadi.SulukFiTabaqat.JK007011-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0732IbnYacqubJanadi/0732IbnYacqubJanadi.SulukFiTabaqat/0732IbnYacqubJanadi.SulukFiTabaqat.JK007011-ara1.mARkdown",
+      "size_bytes": 2603714,
+      "checksum_sha256": "edff401683a1d4514cfbe3eb6b96bd505128f930b69b8cdb1b0e164c56996d37",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/4770373755 | محمد بن علي بن الحسين الأكوع الحوالي | صنعاء | 1995م | مكتبة الإرشاد"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0732IbnYacqubJanadi.SulukFiTabaqat.Shamela0006668-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0732IbnYacqubJanadi/0732IbnYacqubJanadi.SulukFiTabaqat/0732IbnYacqubJanadi.SulukFiTabaqat.Shamela0006668-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0732/0732IbnYacqubJanadi.SulukFiTabaqat.Shamela0006668-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0732IbnYacqubJanadi/0732IbnYacqubJanadi.SulukFiTabaqat/0732IbnYacqubJanadi.SulukFiTabaqat.Shamela0006668-ara1",
+      "size_bytes": 2606911,
+      "checksum_sha256": "1b6e4203a33b232a28009d80d43c3dcc9840b523f118e5487e28e4c585d6ffa7",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد بن علي بن الحسين الأكوع الحوالي | مكتبة الإرشاد - صنعاء - 1995م"
+    }
+  ]
+}

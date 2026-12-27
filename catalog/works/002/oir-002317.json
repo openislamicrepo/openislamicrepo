@@ -1,0 +1,73 @@
+{
+  "id": "oir-002317",
+  "slug": "0453-ali-ibn-ridwan-taaliq-li-tafsir-jalinus",
+  "title": {
+    "canonical": "Taaliq min kitab Qatitriyun li-Abuqrat tafsir Jalinus",
+    "ar": "تعاليق علي ابن رضوان لفوائد في كتاب الفصول لأبقراط بتفسير جالينوس"
+  },
+  "author": {
+    "canonical": "Ali Ibn Ridwan",
+    "ar": "علي ابن رضوان"
+  },
+  "aliases": [
+    "Taaliq Li Tafsir Jalinus"
+  ],
+  "author_death_hijri": 453,
+  "author_death_ce": 1061,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "science",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0453CaliIbnRidwan.TacaliqLiTafsirJalinus.ArabCommAph052065977-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0453CaliIbnRidwan/0453CaliIbnRidwan.TacaliqLiTafsirJalinus/0453CaliIbnRidwan.TacaliqLiTafsirJalinus.ArabCommAph052065977-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0453/0453CaliIbnRidwan.TacaliqLiTafsirJalinus.ArabCommAph052065977-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0453CaliIbnRidwan/0453CaliIbnRidwan.TacaliqLiTafsirJalinus/0453CaliIbnRidwan.TacaliqLiTafsirJalinus.ArabCommAph052065977-ara1.completed",
+      "size_bytes": 91275,
+      "checksum_sha256": "a7ba4bc4bfc98c318968722516eb34d066017611a539ea4dbc278effbdccaca2",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0453CaliIbnRidwan.TacaliqLiTafsirJalinus.GRAR000031-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0453CaliIbnRidwan/0453CaliIbnRidwan.TacaliqLiTafsirJalinus/0453CaliIbnRidwan.TacaliqLiTafsirJalinus.GRAR000031-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0453/0453CaliIbnRidwan.TacaliqLiTafsirJalinus.GRAR000031-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0453CaliIbnRidwan/0453CaliIbnRidwan.TacaliqLiTafsirJalinus/0453CaliIbnRidwan.TacaliqLiTafsirJalinus.GRAR000031-ara1",
+      "size_bytes": 30302,
+      "checksum_sha256": "8c77cc661fc5d109db3c87a701e0c7e52c2b7aada9e576181a7997e66ac5fa78",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://www.graeco-arabic-studies.org/single- text/text/lyons-40.html | http://www.worldcat.org/oclc/14603325"
+    }
+  ]
+}

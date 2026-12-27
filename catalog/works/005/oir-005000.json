@@ -1,0 +1,48 @@
+{
+  "id": "oir-005000",
+  "slug": "0819-izz-din-ibn-jamaa-ghurar-wa-durar",
+  "title": {
+    "canonical": "Ghurar Wa Durar",
+    "ar": "الغرر و الدرر فى سيرة خير البشر"
+  },
+  "author": {
+    "canonical": "Izz Din Ibn Jamaa",
+    "ar": "عز الدين محمد بن جماعة"
+  },
+  "aliases": [],
+  "author_death_hijri": 819,
+  "author_death_ce": 1416,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0819CizzDinIbnJamaca.GhurarWaDurar.Masaha002066-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0819CizzDinIbnJamaca/0819CizzDinIbnJamaca.GhurarWaDurar/0819CizzDinIbnJamaca.GhurarWaDurar.Masaha002066-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0819/0819CizzDinIbnJamaca.GhurarWaDurar.Masaha002066-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0819CizzDinIbnJamaca/0819CizzDinIbnJamaca.GhurarWaDurar/0819CizzDinIbnJamaca.GhurarWaDurar.Masaha002066-ara1",
+      "size_bytes": 45844,
+      "checksum_sha256": "56135c7089fa913d9f9475ba74f946cf37d2526fc0a589212e18c1a892253efc",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

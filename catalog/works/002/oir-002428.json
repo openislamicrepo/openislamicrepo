@@ -1,0 +1,95 @@
+{
+  "id": "oir-002428",
+  "slug": "0460-shaykh-tusi-rasail-ashar",
+  "title": {
+    "canonical": "Rasail Ashar",
+    "ar": "الرسائل العشر (للشيخ الطوسي)"
+  },
+  "author": {
+    "canonical": "al-Shaykh al-Tusi",
+    "ar": "الشيخ الطوسي"
+  },
+  "aliases": [
+    "الرسائل العشر"
+  ],
+  "author_death_hijri": 460,
+  "author_death_ce": 1068,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0460ShaykhTusi.RasailCashar.Masaha001023-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0460ShaykhTusi/0460ShaykhTusi.RasailCashar/0460ShaykhTusi.RasailCashar.Masaha001023-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0460/0460ShaykhTusi.RasailCashar.Masaha001023-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0460ShaykhTusi/0460ShaykhTusi.RasailCashar/0460ShaykhTusi.RasailCashar.Masaha001023-ara1",
+      "size_bytes": 352208,
+      "checksum_sha256": "c21542cc4a64c26537338871c6c908b9e620856d29b1133d72a2915173d02e06",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0460ShaykhTusi.RasailCashar.Rafed0001252-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0460ShaykhTusi/0460ShaykhTusi.RasailCashar/0460ShaykhTusi.RasailCashar.Rafed0001252-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0460/0460ShaykhTusi.RasailCashar.Rafed0001252-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0460ShaykhTusi/0460ShaykhTusi.RasailCashar/0460ShaykhTusi.RasailCashar.Rafed0001252-ara1",
+      "size_bytes": 805528,
+      "checksum_sha256": "b7acc8b6b14c0d3a5a6ee6a4652378230002671c28a8ba70a771976d52895d77",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "0 | مؤسسة النشر الإسلامي"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0460ShaykhTusi.RasailCashar.Shia000032-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0460ShaykhTusi/0460ShaykhTusi.RasailCashar/0460ShaykhTusi.RasailCashar.Shia000032-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0460/0460ShaykhTusi.RasailCashar.Shia000032-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0460ShaykhTusi/0460ShaykhTusi.RasailCashar/0460ShaykhTusi.RasailCashar.Shia000032-ara1",
+      "size_bytes": 763965,
+      "checksum_sha256": "6590f4259e3fe279a80fffdbe711dcb410f748856b9fa6c7c4c9c09c8cd59354",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

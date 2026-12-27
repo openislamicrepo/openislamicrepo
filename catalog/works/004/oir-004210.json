@@ -1,0 +1,72 @@
+{
+  "id": "oir-004210",
+  "slug": "0728-ibn-taymiyya-hijab-mara",
+  "title": {
+    "canonical": "Hijab Mara",
+    "ar": "حجاب المرأة ولباسها في الصلاة"
+  },
+  "author": {
+    "canonical": "Taqi al-Din ibn Taymiyya",
+    "ar": "تقي الدين ابن تيمية",
+    "tr": "Takıyyüddin İbn Teymiyye"
+  },
+  "aliases": [],
+  "author_death_hijri": 728,
+  "author_death_ce": 1328,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0728IbnTaymiyya.HijabMara.Shamela0011150-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0728IbnTaymiyya/0728IbnTaymiyya.HijabMara/0728IbnTaymiyya.HijabMara.Shamela0011150-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0728/0728IbnTaymiyya.HijabMara.Shamela0011150-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0728IbnTaymiyya/0728IbnTaymiyya.HijabMara/0728IbnTaymiyya.HijabMara.Shamela0011150-ara1",
+      "size_bytes": 62043,
+      "checksum_sha256": "c1662050cd530640fded536d0fffdacece2a1c6a1dbc6b7f653549d1a36badde",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد ناصر الدين الألباني | المكتب الإسلامي"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0728IbnTaymiyya.HijabMara.JK010398-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0728IbnTaymiyya/0728IbnTaymiyya.HijabMara/0728IbnTaymiyya.HijabMara.JK010398-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0728/0728IbnTaymiyya.HijabMara.JK010398-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0728IbnTaymiyya/0728IbnTaymiyya.HijabMara/0728IbnTaymiyya.HijabMara.JK010398-ara1",
+      "size_bytes": 81110,
+      "checksum_sha256": "a8a91927e58488052873468d12816b3284e1bb54256dc4e6d1555b869a58c31f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

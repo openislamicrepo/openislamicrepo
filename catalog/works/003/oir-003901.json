@@ -1,0 +1,48 @@
+{
+  "id": "oir-003901",
+  "slug": "0682-abd-rahman-ibn-qudama-fawaid-ikhwan",
+  "title": {
+    "canonical": "Fawaid Ikhwan",
+    "ar": "الجزء السادس من فوائد الإخوان من الأحاديث الموافقات والأبدال والعوالي الحسان (مشيخة ابن أبي عمر)"
+  },
+  "author": {
+    "canonical": "Abd Rahman Ibn Qudama",
+    "ar": "شمس الدين أبو الفرج عبد الرحمن بن محمد بن أحمد بن قدامة المقدسي المعروف بابن أبي عمر"
+  },
+  "aliases": [],
+  "author_death_hijri": 682,
+  "author_death_ce": 1283,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0682CabdRahmanIbnQudama.FawaidIkhwan.ShamAY0032960-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0682CabdRahmanIbnQudama/0682CabdRahmanIbnQudama.FawaidIkhwan/0682CabdRahmanIbnQudama.FawaidIkhwan.ShamAY0032960-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0682/0682CabdRahmanIbnQudama.FawaidIkhwan.ShamAY0032960-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0682CabdRahmanIbnQudama/0682CabdRahmanIbnQudama.FawaidIkhwan/0682CabdRahmanIbnQudama.FawaidIkhwan.ShamAY0032960-ara1",
+      "size_bytes": 76798,
+      "checksum_sha256": "dbdcd0f1b149b1138264dfcbf167e01205399103e89096fc8d532447e439959b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "id": "oir-004639",
+  "slug": "0762-ibn-yusuf-zaylai-takhrij-ahadith",
+  "title": {
+    "canonical": "Takhrij Ahadith",
+    "ar": "تخريج الأحاديث والآثار"
+  },
+  "author": {
+    "canonical": "Ibn Yusuf Zaylai",
+    "ar": "جمال الدين أبو محمد عبد الله بن يوسف بن محمد الزيلعي"
+  },
+  "aliases": [
+    "تخريج الأحاديث والآثار الواقعة في تفسير الكشاف للزمخشري"
+  ],
+  "author_death_hijri": 762,
+  "author_death_ce": 1361,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0762IbnYusufZaylaci.TakhrijAhadith.JK001492-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0762IbnYusufZaylaci/0762IbnYusufZaylaci.TakhrijAhadith/0762IbnYusufZaylaci.TakhrijAhadith.JK001492-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0762/0762IbnYusufZaylaci.TakhrijAhadith.JK001492-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0762IbnYusufZaylaci/0762IbnYusufZaylaci.TakhrijAhadith/0762IbnYusufZaylaci.TakhrijAhadith.JK001492-ara1",
+      "size_bytes": 3103853,
+      "checksum_sha256": "df626d4a5662a3cb11545bcb861d888520e328810923ce0b3f7587915020c752",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الله بن عبد الرحمن السعد | الرياض | 1414هـ | دار ابن خزيمة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0762IbnYusufZaylaci.TakhrijAhadith.Shamela0008636-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0762IbnYusufZaylaci/0762IbnYusufZaylaci.TakhrijAhadith/0762IbnYusufZaylaci.TakhrijAhadith.Shamela0008636-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0762/0762IbnYusufZaylaci.TakhrijAhadith.Shamela0008636-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0762IbnYusufZaylaci/0762IbnYusufZaylaci.TakhrijAhadith/0762IbnYusufZaylaci.TakhrijAhadith.Shamela0008636-ara1",
+      "size_bytes": 3100995,
+      "checksum_sha256": "a5a6f061a2052687dd100ec6529cd46e578c06918b0b2c368684407f6daaf273",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الله بن عبد الرحمن السعد | دار ابن خزيمة - الرياض"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0762IbnYusufZaylaci.TakhrijAhadith.Shia002218Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0762IbnYusufZaylaci/0762IbnYusufZaylaci.TakhrijAhadith/0762IbnYusufZaylaci.TakhrijAhadith.Shia002218Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0762/0762IbnYusufZaylaci.TakhrijAhadith.Shia002218Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0762IbnYusufZaylaci/0762IbnYusufZaylaci.TakhrijAhadith/0762IbnYusufZaylaci.TakhrijAhadith.Shia002218Vols-ara1",
+      "size_bytes": 3080285,
+      "checksum_sha256": "80b9e9941b0eb53cda739152dfefc4d026c42a9d0bc9b02df6c56d400392cce1",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الله بن عبد الرحمن السعد | 1414"
+    }
+  ]
+}

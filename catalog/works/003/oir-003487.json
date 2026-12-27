@@ -1,0 +1,73 @@
+{
+  "id": "oir-003487",
+  "slug": "0620-ibn-qudama-maqdisi-tahrim-nazar",
+  "title": {
+    "canonical": "Tahrim Nazar",
+    "ar": "تحريم النظر في كتب الكلام"
+  },
+  "author": {
+    "canonical": "Muwaffaq al-Din ibn Qudama al-Maqdisi",
+    "ar": "موفق الدين ابن قدامة المقدسي",
+    "tr": "Muvaffakuddin İbn Kudâme"
+  },
+  "aliases": [],
+  "author_death_hijri": 620,
+  "author_death_ce": 1223,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0620IbnQudamaMaqdisi.TahrimNazar.JK000941-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0620IbnQudamaMaqdisi/0620IbnQudamaMaqdisi.TahrimNazar/0620IbnQudamaMaqdisi.TahrimNazar.JK000941-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0620/0620IbnQudamaMaqdisi.TahrimNazar.JK000941-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0620IbnQudamaMaqdisi/0620IbnQudamaMaqdisi.TahrimNazar/0620IbnQudamaMaqdisi.TahrimNazar.JK000941-ara1",
+      "size_bytes": 88445,
+      "checksum_sha256": "44a8f085b127ffd77bad1554f6b8f5a03e89a94cdd22b4f35de25f37cd675b77",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الرحمن بن محمد سعيد دمشقية | السعودية - الرياض | 1410هـ - 1990م | عالم الكتب"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0620IbnQudamaMaqdisi.TahrimNazar.Shamela0006467-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0620IbnQudamaMaqdisi/0620IbnQudamaMaqdisi.TahrimNazar/0620IbnQudamaMaqdisi.TahrimNazar.Shamela0006467-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0620/0620IbnQudamaMaqdisi.TahrimNazar.Shamela0006467-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0620IbnQudamaMaqdisi/0620IbnQudamaMaqdisi.TahrimNazar/0620IbnQudamaMaqdisi.TahrimNazar.Shamela0006467-ara1",
+      "size_bytes": 88385,
+      "checksum_sha256": "4ea1054284b3bcf0029c5c592a4357024fe9e6eeb93a51469cc3b6a117e7022a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الرحمن بن محمد سعيد دمشقية | عالم الكتب - السعودية - الرياض"
+    }
+  ]
+}

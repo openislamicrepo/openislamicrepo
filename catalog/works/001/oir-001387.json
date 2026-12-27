@@ -1,0 +1,72 @@
+{
+  "id": "oir-001387",
+  "slug": "0357-abu-firas-hamdani-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "ar": "ديوان أبو فراس الحمداني"
+  },
+  "author": {
+    "canonical": "Abu Firas Hamdani",
+    "ar": "أبو فراس الحمداني"
+  },
+  "aliases": [
+    "ديوان أبي فراس الحمداني"
+  ],
+  "author_death_hijri": 357,
+  "author_death_ce": 968,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0357AbuFirasHamdani.Diwan.JK007584-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0357AbuFirasHamdani/0357AbuFirasHamdani.Diwan/0357AbuFirasHamdani.Diwan.JK007584-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0357/0357AbuFirasHamdani.Diwan.JK007584-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0357AbuFirasHamdani/0357AbuFirasHamdani.Diwan/0357AbuFirasHamdani.Diwan.JK007584-ara1",
+      "size_bytes": 263628,
+      "checksum_sha256": "eeba4d7abd4568a2cf97cf216c5d862288d3049532b2f73d887fbea4d15e46b3",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0357AbuFirasHamdani.Diwan.ShamAY0037823-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0357AbuFirasHamdani/0357AbuFirasHamdani.Diwan/0357AbuFirasHamdani.Diwan.ShamAY0037823-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0357/0357AbuFirasHamdani.Diwan.ShamAY0037823-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0357AbuFirasHamdani/0357AbuFirasHamdani.Diwan/0357AbuFirasHamdani.Diwan.ShamAY0037823-ara1",
+      "size_bytes": 252048,
+      "checksum_sha256": "6e8df33e7f9e5e54014fd61513f8ff33b53e5b95a34cc5b4727fd463666f0069",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

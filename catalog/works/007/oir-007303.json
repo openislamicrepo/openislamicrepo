@@ -1,0 +1,49 @@
+{
+  "id": "oir-007303",
+  "slug": "1360-parwin-itisami-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "fa": "ديوان"
+  },
+  "author": {
+    "canonical": "Parwin Itisami",
+    "fa": "پروين اعتصامي"
+  },
+  "aliases": [],
+  "author_death_hijri": 1360,
+  "author_death_ce": 1941,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1360ParwinIctisami.Diwan.PDL00110-per1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1360ParwinIctisami/1360ParwinIctisami.Diwan/1360ParwinIctisami.Diwan.PDL00110-per1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1360/1360ParwinIctisami.Diwan.PDL00110-per1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1360ParwinIctisami/1360ParwinIctisami.Diwan/1360ParwinIctisami.Diwan.PDL00110-per1",
+      "size_bytes": 614564,
+      "checksum_sha256": "a76b83027985e4bab870e09c2604c4c26fc023d21fe5e840b6e19227f275ed6b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://ganjoor.net/parvin/divan/"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "oir-005920",
+  "slug": "1011-ibn-shahid-thani-maalim-din",
+  "title": {
+    "canonical": "Maalim Din",
+    "ar": "معالم الدين وملاذ المجتهدين"
+  },
+  "author": {
+    "canonical": "Ibn Shahid Thani",
+    "ar": "الشيخ حسن صاحب المعالم"
+  },
+  "aliases": [],
+  "author_death_hijri": 1011,
+  "author_death_ce": 1602,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1011IbnShahidThani.MacalimDin.Shia002755-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1011IbnShahidThani/1011IbnShahidThani.MacalimDin/1011IbnShahidThani.MacalimDin.Shia002755-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1011/1011IbnShahidThani.MacalimDin.Shia002755-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1011IbnShahidThani/1011IbnShahidThani.MacalimDin/1011IbnShahidThani.MacalimDin.Shia002755-ara1",
+      "size_bytes": 504220,
+      "checksum_sha256": "3bc194b149aa0913263f26b9193888c677be411cde44875768d7632512aadfd7",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "لجنة التحقيق"
+    }
+  ]
+}

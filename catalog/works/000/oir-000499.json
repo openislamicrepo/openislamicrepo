@@ -1,0 +1,71 @@
+{
+  "id": "oir-000499",
+  "slug": "0246-qasim-rassi-tafsir-quran",
+  "title": {
+    "canonical": "Tafsir Quran",
+    "ar": "تفسير القرآن"
+  },
+  "author": {
+    "canonical": "al-Qasim al-Rassi",
+    "ar": "القاسم الرسي"
+  },
+  "aliases": [],
+  "author_death_hijri": 246,
+  "author_death_ce": 860,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tafsir",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0246QasimRassi.TafsirQuran.Zaydiyya0000075BK29-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0246QasimRassi/0246QasimRassi.TafsirQuran/0246QasimRassi.TafsirQuran.Zaydiyya0000075BK29-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0246/0246QasimRassi.TafsirQuran.Zaydiyya0000075BK29-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0246QasimRassi/0246QasimRassi.TafsirQuran/0246QasimRassi.TafsirQuran.Zaydiyya0000075BK29-ara1",
+      "size_bytes": 139300,
+      "checksum_sha256": "a3fe3711bf417a8f2f5df56309b3b5f69a82dc67df3011f2417b51bae1bf996b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0246QasimRassi.TafsirQuran.Rafed0003477VolsBK18-ara2",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0246QasimRassi/0246QasimRassi.TafsirQuran/0246QasimRassi.TafsirQuran.Rafed0003477VolsBK18-ara2",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0246/0246QasimRassi.TafsirQuran.Rafed0003477VolsBK18-ara2",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0246QasimRassi/0246QasimRassi.TafsirQuran/0246QasimRassi.TafsirQuran.Rafed0003477VolsBK18-ara2",
+      "size_bytes": 158126,
+      "checksum_sha256": "17ce5c5c4f52fa5b399a0e42e4b1d55f18b781db0b6e36c631d0fae3747742a2",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبدالكريم أحمد جدبان | 1 | دار الحكمة اليمانية للتجارة والتوكيلات العامة"
+    }
+  ]
+}

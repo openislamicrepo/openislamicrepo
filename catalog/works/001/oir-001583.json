@@ -1,0 +1,49 @@
+{
+  "id": "oir-001583",
+  "slug": "0378-ibn-jallab-tafri",
+  "title": {
+    "canonical": "Tafri",
+    "ar": "التفريع في فقه الإمام مالك بن أنس - رحمه الله"
+  },
+  "author": {
+    "canonical": "Ibn Jallab",
+    "ar": "ابن الجلاب"
+  },
+  "aliases": [],
+  "author_death_hijri": 378,
+  "author_death_ce": 988,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0378IbnJallab.Tafric.Sham19Y0014590-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0378IbnJallab/0378IbnJallab.Tafric/0378IbnJallab.Tafric.Sham19Y0014590-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0378/0378IbnJallab.Tafric.Sham19Y0014590-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0378IbnJallab/0378IbnJallab.Tafric/0378IbnJallab.Tafric.Sham19Y0014590-ara1",
+      "size_bytes": 835393,
+      "checksum_sha256": "1cc158bf93006185e8a73dba962fe712385c8f7b6c861788066eca30812dc2ea",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "سيد كسروي حسن | الأولى، 1428 ه - 2007 م | دار الكتب العلمية، بيروت - لبنان"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "oir-004311",
+  "slug": "0729-ibn-ukhuwwa-ahadith-wa-hikayat",
+  "title": {
+    "canonical": "Ahadith Wa Hikayat",
+    "ar": "أحاديث وحكايات وأشعار"
+  },
+  "author": {
+    "canonical": "Ibn Ukhuwwa",
+    "ar": "ابن الأخوة"
+  },
+  "aliases": [],
+  "author_death_hijri": 729,
+  "author_death_ce": 1329,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0729IbnUkhuwwa.AhadithWaHikayat.ShamAY0038109-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0729IbnUkhuwwa/0729IbnUkhuwwa.AhadithWaHikayat/0729IbnUkhuwwa.AhadithWaHikayat.ShamAY0038109-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0729/0729IbnUkhuwwa.AhadithWaHikayat.ShamAY0038109-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0729IbnUkhuwwa/0729IbnUkhuwwa.AhadithWaHikayat/0729IbnUkhuwwa.AhadithWaHikayat.ShamAY0038109-ara1",
+      "size_bytes": 8060,
+      "checksum_sha256": "c69a02b9986172055d0282be510adbe08daa62225ef4283cc98b42e2b6d8b575",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

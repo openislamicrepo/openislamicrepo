@@ -1,0 +1,73 @@
+{
+  "id": "oir-005550",
+  "slug": "0911-suyuti-laali-masnua",
+  "title": {
+    "canonical": "Laali Masnua",
+    "ar": "اللآلىء المصنوعة في الأحاديث الموضوعة"
+  },
+  "author": {
+    "canonical": "Jalal al-Din al-Suyuti",
+    "ar": "جلال الدين السيوطي",
+    "tr": "Celâleddin es-Süyûtî"
+  },
+  "aliases": [],
+  "author_death_hijri": 911,
+  "author_death_ce": 1505,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0911Suyuti.LaaliMasnuca.JK005004-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0911Suyuti/0911Suyuti.LaaliMasnuca/0911Suyuti.LaaliMasnuca.JK005004-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0911/0911Suyuti.LaaliMasnuca.JK005004-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0911Suyuti/0911Suyuti.LaaliMasnuca/0911Suyuti.LaaliMasnuca.JK005004-ara1",
+      "size_bytes": 2883432,
+      "checksum_sha256": "cc14e9f68d3b8ed5a4b072fa63182047d3eeabd0bb72a1a40ee77afb0a47a47b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أبو عبد الرحمن صلاح بن محمد بن عويضة | بيروت | 1417 هـ - 1996م | دار الكتب العلمية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0911Suyuti.LaaliMasnuca.Shamela0006062-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0911Suyuti/0911Suyuti.LaaliMasnuca/0911Suyuti.LaaliMasnuca.Shamela0006062-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0911/0911Suyuti.LaaliMasnuca.Shamela0006062-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0911Suyuti/0911Suyuti.LaaliMasnuca/0911Suyuti.LaaliMasnuca.Shamela0006062-ara1",
+      "size_bytes": 2868112,
+      "checksum_sha256": "8b53d361574d0b0d4a7acb2c2627dd1f400920832e8fc1329b185e2fde719106",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أبو عبد الرحمن صلاح بن محمد بن عويضة | دار الكتب العلمية - بيروت"
+    }
+  ]
+}

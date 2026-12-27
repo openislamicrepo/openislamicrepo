@@ -1,0 +1,49 @@
+{
+  "id": "oir-004984",
+  "slug": "0816-ibn-hijji-tarikh",
+  "title": {
+    "canonical": "Tarikh",
+    "ar": "تاريخ ابن حجي"
+  },
+  "author": {
+    "canonical": "Ibn Hijji",
+    "ar": "ابن حجي"
+  },
+  "aliases": [],
+  "author_death_hijri": 816,
+  "author_death_ce": 1413,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0816IbnHijji.Tarikh.Sham19Y0019065-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0816IbnHijji/0816IbnHijji.Tarikh/0816IbnHijji.Tarikh.Sham19Y0019065-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0816/0816IbnHijji.Tarikh.Sham19Y0019065-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0816IbnHijji/0816IbnHijji.Tarikh/0816IbnHijji.Tarikh.Sham19Y0019065-ara1",
+      "size_bytes": 2021941,
+      "checksum_sha256": "caed7f22b970c817fc40528d782ab899b0ff5a1932f09f13a22b020e3cec7c32",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الأولى، 1424 ه - 2003 م | دار ابن حزم للطباعة والنشر والتوزيع، بيروت - لبنان"
+    }
+  ]
+}

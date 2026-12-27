@@ -1,0 +1,93 @@
+{
+  "id": "oir-000950",
+  "slug": "0300-ibn-jafar-himyari-qurb-isnad",
+  "title": {
+    "canonical": "Qurb Isnad",
+    "ar": "قرب الاسناد"
+  },
+  "author": {
+    "canonical": "Ibn Jafar Himyari",
+    "ar": "الحميري القمي"
+  },
+  "aliases": [],
+  "author_death_hijri": 300,
+  "author_death_ce": 913,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0300IbnJacfarHimyari.QurbIsnad.Shia001119-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0300IbnJacfarHimyari/0300IbnJacfarHimyari.QurbIsnad/0300IbnJacfarHimyari.QurbIsnad.Shia001119-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0300/0300IbnJacfarHimyari.QurbIsnad.Shia001119-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0300IbnJacfarHimyari/0300IbnJacfarHimyari.QurbIsnad/0300IbnJacfarHimyari.QurbIsnad.Shia001119-ara1",
+      "size_bytes": 558214,
+      "checksum_sha256": "226bac0af0dd83be18b83d69e2e0badf63e874ab228138d7f50d02685afafb54",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مؤسسة آل البيت عليهم السلام لإحياء التراث | 1413"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0300IbnJacfarHimyari.QurbIsnad.Masaha000690-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0300IbnJacfarHimyari/0300IbnJacfarHimyari.QurbIsnad/0300IbnJacfarHimyari.QurbIsnad.Masaha000690-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0300/0300IbnJacfarHimyari.QurbIsnad.Masaha000690-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0300IbnJacfarHimyari/0300IbnJacfarHimyari.QurbIsnad/0300IbnJacfarHimyari.QurbIsnad.Masaha000690-ara1",
+      "size_bytes": 1089500,
+      "checksum_sha256": "639936c20ffa0855694de162e619bd834f5acce0b175ef01e4e525b36a68a161",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0300IbnJacfarHimyari.QurbIsnad.Zaydiyya0000112-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0300IbnJacfarHimyari/0300IbnJacfarHimyari.QurbIsnad/0300IbnJacfarHimyari.QurbIsnad.Zaydiyya0000112-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0300/0300IbnJacfarHimyari.QurbIsnad.Zaydiyya0000112-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0300IbnJacfarHimyari/0300IbnJacfarHimyari.QurbIsnad/0300IbnJacfarHimyari.QurbIsnad.Zaydiyya0000112-ara1",
+      "size_bytes": 866143,
+      "checksum_sha256": "9590c81b97c3419182db7db42a76cca4cda6d954c1c99e91e6b59d79e62c2e8d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

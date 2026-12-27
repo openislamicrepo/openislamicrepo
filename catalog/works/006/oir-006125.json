@@ -1,0 +1,50 @@
+{
+  "id": "oir-006125",
+  "slug": "1082-kanbuh-lahawri-shah-jahan-nama",
+  "title": {
+    "canonical": "Shah Jahan Nama",
+    "fa": "سهاه جهان نامه"
+  },
+  "author": {
+    "canonical": "Muhammad Salih Kanbuh Lahawri",
+    "fa": "محمد صالح كنبوه لهوري"
+  },
+  "aliases": [],
+  "author_death_hijri": 1082,
+  "author_death_ce": 1671,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1082KanbuhLahawri.ShahJahanNama.AOCP20251111862Vols-per1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1082KanbuhLahawri/1082KanbuhLahawri.ShahJahanNama/1082KanbuhLahawri.ShahJahanNama.AOCP20251111862Vols-per1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1082/1082KanbuhLahawri.ShahJahanNama.AOCP20251111862Vols-per1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1082KanbuhLahawri/1082KanbuhLahawri.ShahJahanNama/1082KanbuhLahawri.ShahJahanNama.AOCP20251111862Vols-per1",
+      "size_bytes": 4480661,
+      "checksum_sha256": "c4493eb1e34b64b203555e5496e6cd422857c55c2bc8d8b1ea4a3d8f83d0f649",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://search.worldcat.org/title/27137133",
+      "uncorrected_ocr": true
+    }
+  ]
+}

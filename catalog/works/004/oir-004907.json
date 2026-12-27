@@ -1,0 +1,72 @@
+{
+  "id": "oir-004907",
+  "slug": "0804-ibn-mulaqqin-badr-munir",
+  "title": {
+    "canonical": "Badr Munir",
+    "ar": "البدر المنير في تخريج الأحاديث والأثار الواقعة في الشرح الكبير"
+  },
+  "author": {
+    "canonical": "Ibn Mulaqqin",
+    "ar": "ابن الملقن سراج الدين أبو حفص عمر بن علي بن أحمد الشافعي المصري"
+  },
+  "aliases": [],
+  "author_death_hijri": 804,
+  "author_death_ce": 1402,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0804IbnMulaqqin.BadrMunir.JK009137-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0804IbnMulaqqin/0804IbnMulaqqin.BadrMunir/0804IbnMulaqqin.BadrMunir.JK009137-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0804/0804IbnMulaqqin.BadrMunir.JK009137-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0804IbnMulaqqin/0804IbnMulaqqin.BadrMunir/0804IbnMulaqqin.BadrMunir.JK009137-ara1",
+      "size_bytes": 9703554,
+      "checksum_sha256": "565cd5c00a9f79309634c37924c6fd01dce4c6446c4b53649fe7cedf300e1969",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مصطفى أبو الغيط و عبدالله بن سليمان وياسر بن كمال | الرياض-السعودية | 1425هـ-2004م | دار الهجرة للنشر والتوزيع"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0804IbnMulaqqin.BadrMunir.Shamela0005922-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0804IbnMulaqqin/0804IbnMulaqqin.BadrMunir/0804IbnMulaqqin.BadrMunir.Shamela0005922-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0804/0804IbnMulaqqin.BadrMunir.Shamela0005922-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0804IbnMulaqqin/0804IbnMulaqqin.BadrMunir/0804IbnMulaqqin.BadrMunir.Shamela0005922-ara1",
+      "size_bytes": 9195630,
+      "checksum_sha256": "88b0081cacec4c0baa6e7594ea5199c264bc252b99239f3dd0c850dafc7cc62f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مصطفى أبو الغيط وعبد الله بن سليمان وياسر بن كمال | دار الهجرة للنشر والتوزيع - الرياض-السعودية"
+    }
+  ]
+}

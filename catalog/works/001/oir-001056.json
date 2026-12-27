@@ -1,0 +1,71 @@
+{
+  "id": "oir-001056",
+  "slug": "0313-ibn-ishaq-sarraj-baytuta",
+  "title": {
+    "canonical": "Baytuta",
+    "ar": "البيتوتة"
+  },
+  "author": {
+    "canonical": "Ibn Ishaq Sarraj",
+    "ar": "أبو العباس محمد بن إسحاق بن إبراهيم بن مهران الخراساني النيسابوري المعروف بالسراج"
+  },
+  "aliases": [],
+  "author_death_hijri": 313,
+  "author_death_ce": 925,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0313IbnIshaqSarraj.Baytuta.JK011321-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0313IbnIshaqSarraj/0313IbnIshaqSarraj.Baytuta/0313IbnIshaqSarraj.Baytuta.JK011321-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0313/0313IbnIshaqSarraj.Baytuta.JK011321-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0313IbnIshaqSarraj/0313IbnIshaqSarraj.Baytuta/0313IbnIshaqSarraj.Baytuta.JK011321-ara1",
+      "size_bytes": 20301,
+      "checksum_sha256": "30c3cd2f1b62a8ee781ebe69c0ce00e2d55cfc98be5e9154a780d8fad34a72c6",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0313IbnIshaqSarraj.Baytuta.Shamela0008252-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0313IbnIshaqSarraj/0313IbnIshaqSarraj.Baytuta/0313IbnIshaqSarraj.Baytuta.Shamela0008252-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0313/0313IbnIshaqSarraj.Baytuta.Shamela0008252-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0313IbnIshaqSarraj/0313IbnIshaqSarraj.Baytuta/0313IbnIshaqSarraj.Baytuta.Shamela0008252-ara1",
+      "size_bytes": 19745,
+      "checksum_sha256": "4fd476d977e59f21f50dfdb99c708722e866d9773fc39c00913e8df3d058eb02",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أبو الأشبال الزهيري حسن بن أمين بن المندوه | دار الريان للتراث، القاهرة - مصر"
+    }
+  ]
+}

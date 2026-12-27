@@ -1,0 +1,72 @@
+{
+  "id": "oir-002538",
+  "slug": "0471-ibn-muhammad-isfaraini-tabsir-fi-din",
+  "title": {
+    "canonical": "Tabsir Fi Din",
+    "ar": "التبصير في الدين وتمييز الفرقة الناجية عن الفرق الهالكين"
+  },
+  "author": {
+    "canonical": "Ibn Muhammad Isfaraini",
+    "ar": "أبو المظفر الإسفراييني"
+  },
+  "aliases": [],
+  "author_death_hijri": 471,
+  "author_death_ce": 1079,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0471IbnMuhammadIsfaraini.TabsirFiDin.JK001248-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0471IbnMuhammadIsfaraini/0471IbnMuhammadIsfaraini.TabsirFiDin/0471IbnMuhammadIsfaraini.TabsirFiDin.JK001248-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0471/0471IbnMuhammadIsfaraini.TabsirFiDin.JK001248-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0471IbnMuhammadIsfaraini/0471IbnMuhammadIsfaraini.TabsirFiDin/0471IbnMuhammadIsfaraini.TabsirFiDin.JK001248-ara1",
+      "size_bytes": 398328,
+      "checksum_sha256": "f267ff7bfbb53ccbe5c0686d99e9f140a06cd99a55b66034fe10453c80f9a8f3",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "كمال يوسف الحوت | لبنان | 1403هـ - 1983م | عالم الكتب"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0471IbnMuhammadIsfaraini.TabsirFiDin.Shamela0006376-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0471IbnMuhammadIsfaraini/0471IbnMuhammadIsfaraini.TabsirFiDin/0471IbnMuhammadIsfaraini.TabsirFiDin.Shamela0006376-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0471/0471IbnMuhammadIsfaraini.TabsirFiDin.Shamela0006376-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0471IbnMuhammadIsfaraini/0471IbnMuhammadIsfaraini.TabsirFiDin/0471IbnMuhammadIsfaraini.TabsirFiDin.Shamela0006376-ara1",
+      "size_bytes": 397698,
+      "checksum_sha256": "dd36c510f920445dcaa9798f21f25a448ee8c765a468f469db791d53bd479a0d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "كمال يوسف الحوت | عالم الكتب - لبنان"
+    }
+  ]
+}

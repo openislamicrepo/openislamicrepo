@@ -1,0 +1,48 @@
+{
+  "id": "oir-006871",
+  "slug": "1325-muhammad-zaki-nafha-zakiyya",
+  "title": {
+    "canonical": "Nafha Zakiyya",
+    "ar": "النفحة الزكية في تاريخ مصر وأخبار الدولة الإسلامية"
+  },
+  "author": {
+    "canonical": "Muhammad Zaki",
+    "ar": "محمد زكي"
+  },
+  "aliases": [],
+  "author_death_hijri": 1325,
+  "author_death_ce": 1907,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1325MuhammadZaki.NafhaZakiyya.Hindawi079420805-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1325MuhammadZaki/1325MuhammadZaki.NafhaZakiyya/1325MuhammadZaki.NafhaZakiyya.Hindawi079420805-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1325/1325MuhammadZaki.NafhaZakiyya.Hindawi079420805-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1325MuhammadZaki/1325MuhammadZaki.NafhaZakiyya/1325MuhammadZaki.NafhaZakiyya.Hindawi079420805-ara1",
+      "size_bytes": 276632,
+      "checksum_sha256": "2be9d94b4463c77bf1fdc1308ed4bcc5072b1b599666ecf20d1c1ed07d000fe4",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

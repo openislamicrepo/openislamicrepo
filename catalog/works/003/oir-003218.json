@@ -1,0 +1,96 @@
+{
+  "id": "oir-003218",
+  "slug": "0595-ibn-rushd-hafid-talkhis-qiyas",
+  "title": {
+    "canonical": "Talkhis Qiyas",
+    "ar": "تلخيص كتاب القياس"
+  },
+  "author": {
+    "canonical": "Ibn Rushd al-Hafid (Averroes)",
+    "ar": "ابن رشد الحفيد",
+    "tr": "İbn Rüşd"
+  },
+  "aliases": [
+    "القياس"
+  ],
+  "author_death_hijri": 595,
+  "author_death_ce": 1198,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "philosophy",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0595IbnRushdHafid.TalkhisQiyas.DARE00107-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0595IbnRushdHafid/0595IbnRushdHafid.TalkhisQiyas/0595IbnRushdHafid.TalkhisQiyas.DARE00107-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0595/0595IbnRushdHafid.TalkhisQiyas.DARE00107-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0595IbnRushdHafid/0595IbnRushdHafid.TalkhisQiyas/0595IbnRushdHafid.TalkhisQiyas.DARE00107-ara1",
+      "size_bytes": 551956,
+      "checksum_sha256": "561912c90ec505fdc9e4907f024a972633f81a91d4bfdd0e403bf0be8553780f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0595IbnRushdHafid.TalkhisQiyas.ShamAY0034178-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0595IbnRushdHafid/0595IbnRushdHafid.TalkhisQiyas/0595IbnRushdHafid.TalkhisQiyas.ShamAY0034178-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0595/0595IbnRushdHafid.TalkhisQiyas.ShamAY0034178-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0595IbnRushdHafid/0595IbnRushdHafid.TalkhisQiyas/0595IbnRushdHafid.TalkhisQiyas.ShamAY0034178-ara1",
+      "size_bytes": 643517,
+      "checksum_sha256": "7894b8c70d52b7c322d3c07e815ec4e315e367ef1a08112028d64163dcba9f57",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. محمود قاسم وتتميم وتقديم وتعليق الدكتور بترورث وهريدي | الهيئة المصرية - القاهرة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0595IbnRushdHafid.TalkhisQiyas.Shamela0009707-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0595IbnRushdHafid/0595IbnRushdHafid.TalkhisQiyas/0595IbnRushdHafid.TalkhisQiyas.Shamela0009707-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0595/0595IbnRushdHafid.TalkhisQiyas.Shamela0009707-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0595IbnRushdHafid/0595IbnRushdHafid.TalkhisQiyas/0595IbnRushdHafid.TalkhisQiyas.Shamela0009707-ara1",
+      "size_bytes": 549132,
+      "checksum_sha256": "2f0893b7ac9186dd4bc41564dc7aa49760fb931626230e5f1befaa9492817c88",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

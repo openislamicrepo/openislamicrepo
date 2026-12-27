@@ -1,0 +1,49 @@
+{
+  "id": "oir-002995",
+  "slug": "0563-abu-ala-kirmani-mafatih-aghani",
+  "title": {
+    "canonical": "Mafatih Aghani",
+    "ar": "مفاتيح الأغاني في القراءات والمعاني"
+  },
+  "author": {
+    "canonical": "Abu Ala Kirmani",
+    "ar": "محمد بن أبي المحاسن محمود بن أبي الفتح محمد بن أبي شجاع أحمد الكرماني، أبو العلاء الحنفي"
+  },
+  "aliases": [],
+  "author_death_hijri": 563,
+  "author_death_ce": 1168,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "ulum-al-quran",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0563AbuCalaKirmani.MafatihAghani.Shamela0021819-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0563AbuCalaKirmani/0563AbuCalaKirmani.MafatihAghani/0563AbuCalaKirmani.MafatihAghani.Shamela0021819-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0563/0563AbuCalaKirmani.MafatihAghani.Shamela0021819-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0563AbuCalaKirmani/0563AbuCalaKirmani.MafatihAghani/0563AbuCalaKirmani.MafatihAghani.Shamela0021819-ara1",
+      "size_bytes": 310540,
+      "checksum_sha256": "d31750d311e75557c8f3c247d26a6069a4073a3095b81c2a84729b8690ca065e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الكريم مصطفى مدلج | دار ابن حزم للطباعة والنشر والتوزيع، بيروت - لبنان"
+    }
+  ]
+}

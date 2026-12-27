@@ -1,0 +1,74 @@
+{
+  "id": "oir-004990",
+  "slug": "0816-ibn-muhammad-sharif-jurjani-tarifat",
+  "title": {
+    "canonical": "Tarifat",
+    "ar": "التعريفات"
+  },
+  "author": {
+    "canonical": "Ibn Muhammad al-Sharif al-Jurjani",
+    "ar": "ابن محمد الشريف الجرجاني"
+  },
+  "aliases": [
+    "كتاب التعريفات"
+  ],
+  "author_death_hijri": 816,
+  "author_death_ce": 1413,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "lexicography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0816IbnMuhammadSharifJurjani.Tacrifat.JK000768-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0816IbnMuhammadSharifJurjani/0816IbnMuhammadSharifJurjani.Tacrifat/0816IbnMuhammadSharifJurjani.Tacrifat.JK000768-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0816/0816IbnMuhammadSharifJurjani.Tacrifat.JK000768-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0816IbnMuhammadSharifJurjani/0816IbnMuhammadSharifJurjani.Tacrifat/0816IbnMuhammadSharifJurjani.Tacrifat.JK000768-ara1",
+      "size_bytes": 497840,
+      "checksum_sha256": "1a54009d54f27a4aa82ed9a63b6d9e0a7646fc22b71ecb7eeb6305261ad147b6",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "إبراهيم الأبياري | بيروت | 1405 | دار الكتاب العربي"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0816IbnMuhammadSharifJurjani.Tacrifat.Shamela0007312-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0816IbnMuhammadSharifJurjani/0816IbnMuhammadSharifJurjani.Tacrifat/0816IbnMuhammadSharifJurjani.Tacrifat.Shamela0007312-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0816/0816IbnMuhammadSharifJurjani.Tacrifat.Shamela0007312-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0816IbnMuhammadSharifJurjani/0816IbnMuhammadSharifJurjani.Tacrifat/0816IbnMuhammadSharifJurjani.Tacrifat.Shamela0007312-ara1",
+      "size_bytes": 516207,
+      "checksum_sha256": "7eb469f3a7d27785d456111e02456798dca66e9f256c7c01a2d207c6da19c3fe",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "ضبطه وصححه جماعة من العلماء بإشراف الناشر | دار الكتب العلمية بيروت -لبنان"
+    }
+  ]
+}

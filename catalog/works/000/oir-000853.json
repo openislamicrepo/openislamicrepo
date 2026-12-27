@@ -1,0 +1,74 @@
+{
+  "id": "oir-000853",
+  "slug": "0292-abu-bakr-bazzar-bahr-zakhkhar",
+  "title": {
+    "canonical": "Bahr Zakhkhar",
+    "ar": "مسند البزار المنشور باسم البحر الزخار"
+  },
+  "author": {
+    "canonical": "Abu Bakr Bazzar",
+    "ar": "أبو بكر أحمد بن عمرو بن عبد الخالق البزار"
+  },
+  "aliases": [
+    "مسند البزار"
+  ],
+  "author_death_hijri": 292,
+  "author_death_ce": 905,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0292AbuBakrBazzar.BahrZakhkhar.Shamela0012981-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0292AbuBakrBazzar/0292AbuBakrBazzar.BahrZakhkhar/0292AbuBakrBazzar.BahrZakhkhar.Shamela0012981-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0292/0292AbuBakrBazzar.BahrZakhkhar.Shamela0012981-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0292AbuBakrBazzar/0292AbuBakrBazzar.BahrZakhkhar/0292AbuBakrBazzar.BahrZakhkhar.Shamela0012981-ara1",
+      "size_bytes": 6839841,
+      "checksum_sha256": "160a4947267c5a7c121f03a93e76b0944aa267d9510bb127564e88d3af03d970",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محفوظ الرحمن زين الله، (حقق الأجزاء من 1 إلى 9) | مكتبة العلوم والحكم - المدينة المنورة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0292AbuBakrBazzar.BahrZakhkhar.JK000783-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0292AbuBakrBazzar/0292AbuBakrBazzar.BahrZakhkhar/0292AbuBakrBazzar.BahrZakhkhar.JK000783-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0292/0292AbuBakrBazzar.BahrZakhkhar.JK000783-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0292AbuBakrBazzar/0292AbuBakrBazzar.BahrZakhkhar/0292AbuBakrBazzar.BahrZakhkhar.JK000783-ara1",
+      "size_bytes": 5597194,
+      "checksum_sha256": "cb7db59bcae193cdc3362b4e09cac48e730e1f43827ade3a136d5412d0628eea",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. محفوظ الرحمن زين الله | بيروت , المدينة | 1409 | مؤسسة علوم القرآن , مكتبة العلوم والحكم"
+    }
+  ]
+}

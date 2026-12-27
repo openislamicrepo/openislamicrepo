@@ -1,0 +1,72 @@
+{
+  "id": "oir-001845",
+  "slug": "0402-muhammad-saydawi-mujam-shuyukh",
+  "title": {
+    "canonical": "Mujam Shuyukh",
+    "ar": "معجم الشيوخ"
+  },
+  "author": {
+    "canonical": "Muhammad Saydawi",
+    "ar": "الصيداوي"
+  },
+  "aliases": [],
+  "author_death_hijri": 402,
+  "author_death_ce": 1012,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "lexicography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0402MuhammadSaydawi.MucjamShuyukh.JK000667-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0402MuhammadSaydawi/0402MuhammadSaydawi.MucjamShuyukh/0402MuhammadSaydawi.MucjamShuyukh.JK000667-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0402/0402MuhammadSaydawi.MucjamShuyukh.JK000667-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0402MuhammadSaydawi/0402MuhammadSaydawi.MucjamShuyukh/0402MuhammadSaydawi.MucjamShuyukh.JK000667-ara1",
+      "size_bytes": 238647,
+      "checksum_sha256": "100d0505966411a11459e3f6558b2a4e516cf5d2458fc9ae4a214280551d591f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. عمر عبد السلام تدمري | بيروت , طرابلس | 1405 | مؤسسة الرسالة , دار الإيمان"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0402MuhammadSaydawi.MucjamShuyukh.Shamela0013177-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0402MuhammadSaydawi/0402MuhammadSaydawi.MucjamShuyukh/0402MuhammadSaydawi.MucjamShuyukh.Shamela0013177-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0402/0402MuhammadSaydawi.MucjamShuyukh.Shamela0013177-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0402MuhammadSaydawi/0402MuhammadSaydawi.MucjamShuyukh/0402MuhammadSaydawi.MucjamShuyukh.Shamela0013177-ara1",
+      "size_bytes": 248425,
+      "checksum_sha256": "5be1970f7b0b97550971e328df7b0ec629dc9429b69cd4b474dcc1bb10e2b2e6",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. عمر عبد السلام تدمري | مؤسسة الرسالة , دار الإيمان - بيروت , طرابلس"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "oir-004182",
+  "slug": "0726-yunini-dhayl-mirat-zaman",
+  "title": {
+    "canonical": "Dhayl Mirat Zaman",
+    "ar": "ذيل مرآة الزمان"
+  },
+  "author": {
+    "canonical": "Yunini",
+    "ar": "قطب الدين أبو الفتح موسى بن محمد اليونيني"
+  },
+  "aliases": [],
+  "author_death_hijri": 726,
+  "author_death_ce": 1326,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0726Yunini.DhaylMiratZaman.Shamela0012722-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0726Yunini/0726Yunini.DhaylMiratZaman/0726Yunini.DhaylMiratZaman.Shamela0012722-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0726/0726Yunini.DhaylMiratZaman.Shamela0012722-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0726Yunini/0726Yunini.DhaylMiratZaman/0726Yunini.DhaylMiratZaman.Shamela0012722-ara1.completed",
+      "size_bytes": 3238525,
+      "checksum_sha256": "1c141587421ca5a71288513ba4792e65d616d5acef353609eb32b15b9a49b095",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/223282426 | دار الكتاب الإسلامي، القاهرة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0726Yunini.DhaylMiratZaman.JK010379-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0726Yunini/0726Yunini.DhaylMiratZaman/0726Yunini.DhaylMiratZaman.JK010379-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0726/0726Yunini.DhaylMiratZaman.JK010379-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0726Yunini/0726Yunini.DhaylMiratZaman/0726Yunini.DhaylMiratZaman.JK010379-ara1",
+      "size_bytes": 3220790,
+      "checksum_sha256": "0264b12c3dc8ee085b67c076d177b0198111f01f71ebe29886e0d7e9094c15bb",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

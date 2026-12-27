@@ -1,0 +1,97 @@
+{
+  "id": "oir-004352",
+  "slug": "0734-ibn-sayyid-nas-uyun-athar",
+  "title": {
+    "canonical": "Uyun Athar",
+    "ar": "عيون الأثر في فنون المغازي والشمائل والسير"
+  },
+  "author": {
+    "canonical": "Ibn Sayyid al-Nas",
+    "ar": "ابن سيد الناس"
+  },
+  "aliases": [
+    "عيون الأثر"
+  ],
+  "author_death_hijri": 734,
+  "author_death_ce": 1334,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "sira",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0734IbnSayyidNas.CuyunAthar.Shamela0023653-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0734IbnSayyidNas/0734IbnSayyidNas.CuyunAthar/0734IbnSayyidNas.CuyunAthar.Shamela0023653-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0734/0734IbnSayyidNas.CuyunAthar.Shamela0023653-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0734IbnSayyidNas/0734IbnSayyidNas.CuyunAthar/0734IbnSayyidNas.CuyunAthar.Shamela0023653-ara1",
+      "size_bytes": 2023627,
+      "checksum_sha256": "f46e7c087b7198578ad68a78f1d57ce9b683e81830e5039da788d096e6525727",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دار القلم - بيروت"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0734IbnSayyidNas.CuyunAthar.Masaha002308Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0734IbnSayyidNas/0734IbnSayyidNas.CuyunAthar/0734IbnSayyidNas.CuyunAthar.Masaha002308Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0734/0734IbnSayyidNas.CuyunAthar.Masaha002308Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0734IbnSayyidNas/0734IbnSayyidNas.CuyunAthar/0734IbnSayyidNas.CuyunAthar.Masaha002308Vols-ara1",
+      "size_bytes": 2253285,
+      "checksum_sha256": "437ee41a27e919d18cbc922a6b52147cfb7d3ee7ce0f7d33b9e9380560ad3f5f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دار القلم"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0734IbnSayyidNas.CuyunAthar.Shia003714Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0734IbnSayyidNas/0734IbnSayyidNas.CuyunAthar/0734IbnSayyidNas.CuyunAthar.Shia003714Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0734/0734IbnSayyidNas.CuyunAthar.Shia003714Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0734IbnSayyidNas/0734IbnSayyidNas.CuyunAthar/0734IbnSayyidNas.CuyunAthar.Shia003714Vols-ara1",
+      "size_bytes": 2021070,
+      "checksum_sha256": "581e58b64b2bb76047554a66a30f6b66b9c6846c749bfa6e505d5efe5b6b83f3",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "1406 - 1986 م"
+    }
+  ]
+}

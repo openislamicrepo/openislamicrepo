@@ -1,0 +1,97 @@
+{
+  "id": "oir-001503",
+  "slug": "0369-abu-shaykh-isbahani-akhlaq-nabi",
+  "title": {
+    "canonical": "Akhlaq Nabi",
+    "ar": "أخلاق النبي وآدابه"
+  },
+  "author": {
+    "canonical": "Abu al-Shaykh al-Hafiz al-Isbahani",
+    "ar": "أبو الشيخ الحافظ الاصبهاني"
+  },
+  "aliases": [
+    "أخلاق النبي"
+  ],
+  "author_death_hijri": 369,
+  "author_death_ce": 980,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "sira",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0369AbuShaykhIsbahani.AkhlaqNabi.JK000918-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0369AbuShaykhIsbahani/0369AbuShaykhIsbahani.AkhlaqNabi/0369AbuShaykhIsbahani.AkhlaqNabi.JK000918-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0369/0369AbuShaykhIsbahani.AkhlaqNabi.JK000918-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0369AbuShaykhIsbahani/0369AbuShaykhIsbahani.AkhlaqNabi/0369AbuShaykhIsbahani.AkhlaqNabi.JK000918-ara1",
+      "size_bytes": 620532,
+      "checksum_sha256": "f1b244b50ef0c1bf3cb29b1a17f39f996c74dc4ea057e2b8613dd6de8e7e9648",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "صالح بن محمد الونيان | 1998 | دار المسلم للنشر والتوزيع"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0369AbuShaykhIsbahani.AkhlaqNabi.ShamAY0034449-ara2",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0369AbuShaykhIsbahani/0369AbuShaykhIsbahani.AkhlaqNabi/0369AbuShaykhIsbahani.AkhlaqNabi.ShamAY0034449-ara2",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0369/0369AbuShaykhIsbahani.AkhlaqNabi.ShamAY0034449-ara2",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0369AbuShaykhIsbahani/0369AbuShaykhIsbahani.AkhlaqNabi/0369AbuShaykhIsbahani.AkhlaqNabi.ShamAY0034449-ara2",
+      "size_bytes": 453500,
+      "checksum_sha256": "7006a86c528e6f3e204ac46ae16345fda6916ca4f46601e9eea6028b8b5cc30f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عصام الدين سيد الصبابطي | القاهرة | الثانية | 1413 هـ، 1993 م. | الدار المصرية اللبنانية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0369AbuShaykhIsbahani.AkhlaqNabi.Shamela0012980-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0369AbuShaykhIsbahani/0369AbuShaykhIsbahani.AkhlaqNabi/0369AbuShaykhIsbahani.AkhlaqNabi.Shamela0012980-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0369/0369AbuShaykhIsbahani.AkhlaqNabi.Shamela0012980-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0369AbuShaykhIsbahani/0369AbuShaykhIsbahani.AkhlaqNabi/0369AbuShaykhIsbahani.AkhlaqNabi.Shamela0012980-ara1",
+      "size_bytes": 453690,
+      "checksum_sha256": "00bbc600ae55a437f58413cc0b9ffec26139997d59b1b9eb3254cacfc43e1bf0",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "صالح بن محمد الونيان | دار المسلم للنشر والتوزيع"
+    }
+  ]
+}

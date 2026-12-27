@@ -1,0 +1,97 @@
+{
+  "id": "oir-004505",
+  "slug": "0749-ibn-dimyati-mustafad",
+  "title": {
+    "canonical": "Mustafad",
+    "ar": "تاريخ بغداد وذيوله"
+  },
+  "author": {
+    "canonical": "Ibn Dimyati",
+    "ar": "ابن الدمياطي"
+  },
+  "aliases": [
+    "المستفاد من ذيل تاريخ بغداد"
+  ],
+  "author_death_hijri": 749,
+  "author_death_ce": 1348,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0749IbnDimyati.Mustafad.Shamela0023764BK4-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0749IbnDimyati/0749IbnDimyati.Mustafad/0749IbnDimyati.Mustafad.Shamela0023764BK4-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0749/0749IbnDimyati.Mustafad.Shamela0023764BK4-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0749IbnDimyati/0749IbnDimyati.Mustafad/0749IbnDimyati.Mustafad.Shamela0023764BK4-ara1.completed",
+      "size_bytes": 430026,
+      "checksum_sha256": "190fb5fbf04e3a7610db942642345a14326b257d6dbd0bba358ee86e6f47d893",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/4770621272 | مصطفى عبد القادر عطا | دار الكتب العلمية - بيروت"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0749IbnDimyati.Mustafad.JK009162-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0749IbnDimyati/0749IbnDimyati.Mustafad/0749IbnDimyati.Mustafad.JK009162-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0749/0749IbnDimyati.Mustafad.JK009162-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0749IbnDimyati/0749IbnDimyati.Mustafad/0749IbnDimyati.Mustafad.JK009162-ara1",
+      "size_bytes": 441967,
+      "checksum_sha256": "d43803e34d10466dac01d424eae4ebbdf53716544b7943ac30f4edf44d391b26",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "لبنان / بيروت | دار الكتب العلمية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0749IbnDimyati.Mustafad.Shia003310-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0749IbnDimyati/0749IbnDimyati.Mustafad/0749IbnDimyati.Mustafad.Shia003310-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0749/0749IbnDimyati.Mustafad.Shia003310-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0749IbnDimyati/0749IbnDimyati.Mustafad/0749IbnDimyati.Mustafad.Shia003310-ara1",
+      "size_bytes": 482748,
+      "checksum_sha256": "48c013f731f258f4d64e67e72f472b55cf9ea84e5497af261073a8640c3aeb50",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دراسة وتحقيق : مصطفى عبد القادر عطا | 1417 - 1997 م"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "oir-001772",
+  "slug": "0395-ibn-faris-qazwini-ittiba",
+  "title": {
+    "canonical": "Ittiba",
+    "ar": "الإتباع والمزاوجة"
+  },
+  "author": {
+    "canonical": "Ibn Faris Qazwini",
+    "ar": "أحمد بن فارس بن زكرياء القزويني الرازي، أبو الحسين"
+  },
+  "aliases": [],
+  "author_death_hijri": 395,
+  "author_death_ce": 1005,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0395IbnFarisQazwini.Ittibac.JK009165-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0395IbnFarisQazwini/0395IbnFarisQazwini.Ittibac/0395IbnFarisQazwini.Ittibac.JK009165-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0395/0395IbnFarisQazwini.Ittibac.JK009165-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0395IbnFarisQazwini/0395IbnFarisQazwini.Ittibac/0395IbnFarisQazwini.Ittibac.JK009165-ara1",
+      "size_bytes": 43368,
+      "checksum_sha256": "9c03c5fb3e602b0c871fa38c4273504c6719210ca11061eee40109fcd5bc5649",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "كمال مصطفى | القاهر / مصر | مكتبة الخانجي"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0395IbnFarisQazwini.Ittibac.Shamela0006933-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0395IbnFarisQazwini/0395IbnFarisQazwini.Ittibac/0395IbnFarisQazwini.Ittibac.Shamela0006933-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0395/0395IbnFarisQazwini.Ittibac.Shamela0006933-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0395IbnFarisQazwini/0395IbnFarisQazwini.Ittibac/0395IbnFarisQazwini.Ittibac.Shamela0006933-ara1",
+      "size_bytes": 41193,
+      "checksum_sha256": "9e612a6b56b3d05814ddd3047da718e40b1a4fb1a4130fd08afeea5dd93a5f38",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "كمال مصطفى | مكتبة الخانجي - القاهر / مصر"
+    }
+  ]
+}

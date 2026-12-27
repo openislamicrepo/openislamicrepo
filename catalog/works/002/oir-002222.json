@@ -1,0 +1,48 @@
+{
+  "id": "oir-002222",
+  "slug": "0441-bishrawayh-maqili-hadith",
+  "title": {
+    "canonical": "Hadith",
+    "ar": "من حديث بشرويه"
+  },
+  "author": {
+    "canonical": "Bishrawayh Maqili",
+    "ar": "أبو نعيم بشرويه بن محمد المعقلي الاسفراييني"
+  },
+  "aliases": [],
+  "author_death_hijri": 441,
+  "author_death_ce": 1049,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0441BishrawayhMacqili.Hadith.ShamAY0032901-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0441BishrawayhMacqili/0441BishrawayhMacqili.Hadith/0441BishrawayhMacqili.Hadith.ShamAY0032901-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0441/0441BishrawayhMacqili.Hadith.ShamAY0032901-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0441BishrawayhMacqili/0441BishrawayhMacqili.Hadith/0441BishrawayhMacqili.Hadith.ShamAY0032901-ara1",
+      "size_bytes": 80690,
+      "checksum_sha256": "3ad9c68cec7d0a3efac0b6df80ca576b9f876e2be13cba4869391370d2029444",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

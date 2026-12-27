@@ -1,0 +1,75 @@
+{
+  "id": "oir-000695",
+  "slug": "0276-ibn-qutayba-dinawari-gharib-quran",
+  "title": {
+    "canonical": "Gharib Quran",
+    "ar": "غريب القرآن"
+  },
+  "author": {
+    "canonical": "Ibn Qutayba al-Dinawari",
+    "ar": "ابن قتيبة الدينوري",
+    "tr": "İbn Kuteybe ed-Dîneverî"
+  },
+  "aliases": [
+    "غريب القرآن لابن قتيبة"
+  ],
+  "author_death_hijri": 276,
+  "author_death_ce": 889,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "lexicography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0276IbnQutaybaDinawari.GharibQuran.Shamela0003259-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0276IbnQutaybaDinawari/0276IbnQutaybaDinawari.GharibQuran/0276IbnQutaybaDinawari.GharibQuran.Shamela0003259-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0276/0276IbnQutaybaDinawari.GharibQuran.Shamela0003259-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0276IbnQutaybaDinawari/0276IbnQutaybaDinawari.GharibQuran/0276IbnQutaybaDinawari.GharibQuran.Shamela0003259-ara1",
+      "size_bytes": 612726,
+      "checksum_sha256": "dcd085ae51ed24f8ff382a43d32bb329295ceb60b6a166748a3f593cbd93fc36",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أحمد صقر | دار الكتب العلمية (لعلها مصورة عن الطبعة المصرية)"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0276IbnQutaybaDinawari.GharibQuran.Shamela0023621-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0276IbnQutaybaDinawari/0276IbnQutaybaDinawari.GharibQuran/0276IbnQutaybaDinawari.GharibQuran.Shamela0023621-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0276/0276IbnQutaybaDinawari.GharibQuran.Shamela0023621-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0276IbnQutaybaDinawari/0276IbnQutaybaDinawari.GharibQuran/0276IbnQutaybaDinawari.GharibQuran.Shamela0023621-ara1",
+      "size_bytes": 616127,
+      "checksum_sha256": "ce940a0edcba19128c9005fa6a85fe0b6bcc36e94564ba8f3792efc349460dce",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "سعيد اللحام"
+    }
+  ]
+}

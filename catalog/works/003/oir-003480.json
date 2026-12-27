@@ -1,0 +1,73 @@
+{
+  "id": "oir-003480",
+  "slug": "0620-ibn-qudama-maqdisi-lumat-itiqad",
+  "title": {
+    "canonical": "Lumat Itiqad",
+    "ar": "لمعة الاعتقاد"
+  },
+  "author": {
+    "canonical": "Muwaffaq al-Din ibn Qudama al-Maqdisi",
+    "ar": "موفق الدين ابن قدامة المقدسي",
+    "tr": "Muvaffakuddin İbn Kudâme"
+  },
+  "aliases": [],
+  "author_death_hijri": 620,
+  "author_death_ce": 1223,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0620IbnQudamaMaqdisi.LumcatIctiqad.JK000352-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0620IbnQudamaMaqdisi/0620IbnQudamaMaqdisi.LumcatIctiqad/0620IbnQudamaMaqdisi.LumcatIctiqad.JK000352-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0620/0620IbnQudamaMaqdisi.LumcatIctiqad.JK000352-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0620IbnQudamaMaqdisi/0620IbnQudamaMaqdisi.LumcatIctiqad/0620IbnQudamaMaqdisi.LumcatIctiqad.JK000352-ara1",
+      "size_bytes": 36449,
+      "checksum_sha256": "89f70204e5603f51b031cb7c31a2520aa9fb9eecec0326bff6c1444f56b32c59",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "بدر بن عبد الله البدر | الكويت | 1406 | الدار السلفية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0620IbnQudamaMaqdisi.LumcatIctiqad.Shamela0030855-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0620IbnQudamaMaqdisi/0620IbnQudamaMaqdisi.LumcatIctiqad/0620IbnQudamaMaqdisi.LumcatIctiqad.Shamela0030855-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0620/0620IbnQudamaMaqdisi.LumcatIctiqad.Shamela0030855-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0620IbnQudamaMaqdisi/0620IbnQudamaMaqdisi.LumcatIctiqad/0620IbnQudamaMaqdisi.LumcatIctiqad.Shamela0030855-ara1",
+      "size_bytes": 37704,
+      "checksum_sha256": "780bd713913af4f380d3b7b427027a6b8a07a1a5fab83a867d263e942d0db76c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "وزارة الشؤون الإسلامية والأوقاف والدعوة والإرشاد - المملكة العربية السعودية"
+    }
+  ]
+}

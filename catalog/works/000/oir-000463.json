@@ -1,0 +1,70 @@
+{
+  "id": "oir-000463",
+  "slug": "0246-dibil-khuzai-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "ar": "ديوان دعبل بن علي"
+  },
+  "author": {
+    "canonical": "Dibil Khuzai",
+    "ar": "دعبل بن علي"
+  },
+  "aliases": [],
+  "author_death_hijri": 246,
+  "author_death_ce": 860,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0246DicbilKhuzaci.Diwan.JK007615-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0246DicbilKhuzaci/0246DicbilKhuzaci.Diwan/0246DicbilKhuzaci.Diwan.JK007615-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0246/0246DicbilKhuzaci.Diwan.JK007615-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0246DicbilKhuzaci/0246DicbilKhuzaci.Diwan/0246DicbilKhuzaci.Diwan.JK007615-ara1",
+      "size_bytes": 120382,
+      "checksum_sha256": "9947b44b1b6944efec135730d1edd65c2c7868be9d1b1fa5d02dcc698557da1b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0246DicbilKhuzaci.Diwan.ShamAY0037947-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0246DicbilKhuzaci/0246DicbilKhuzaci.Diwan/0246DicbilKhuzaci.Diwan.ShamAY0037947-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0246/0246DicbilKhuzaci.Diwan.ShamAY0037947-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0246DicbilKhuzaci/0246DicbilKhuzaci.Diwan/0246DicbilKhuzaci.Diwan.ShamAY0037947-ara1",
+      "size_bytes": 116462,
+      "checksum_sha256": "4b1a1495c820be51cb1d970fd50c6ce169ac90f68b5a5fbd1a555995143f281d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

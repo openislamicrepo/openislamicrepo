@@ -1,0 +1,49 @@
+{
+  "id": "oir-000802",
+  "slug": "0283-baghandi-kabir-amali-baghandi",
+  "title": {
+    "canonical": "Amali Baghandi",
+    "ar": "أمالي الباغندي"
+  },
+  "author": {
+    "canonical": "Baghandi Kabir",
+    "ar": "الباغندي الكبير محمد بن سليمان بن الحارث الواسطي، أبو بكر الباغندي، والد الحافظ محمد بن محمد الباغندي"
+  },
+  "aliases": [],
+  "author_death_hijri": 283,
+  "author_death_ce": 896,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0283BaghandiKabir.AmaliBaghandi.Shamela0008202-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0283BaghandiKabir/0283BaghandiKabir.AmaliBaghandi/0283BaghandiKabir.AmaliBaghandi.Shamela0008202-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0283/0283BaghandiKabir.AmaliBaghandi.Shamela0008202-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0283BaghandiKabir/0283BaghandiKabir.AmaliBaghandi/0283BaghandiKabir.AmaliBaghandi.Shamela0008202-ara1",
+      "size_bytes": 42257,
+      "checksum_sha256": "e578f1877d9da8ec48494de5cf0c37cd0fcae3a11936e0565ef51a7da8b4d8b5",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أشرف صلاح علي | مؤسسة قرطبة، مصر"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "oir-000819",
+  "slug": "0285-ibn-yazid-mubarrad-sharh-lamiyya",
+  "title": {
+    "canonical": "Sharh Lamiyya",
+    "ar": "شرح المبرد على لامية العرب"
+  },
+  "author": {
+    "canonical": "Ibn Yazid al-Mubarrad",
+    "ar": "ابن يزيد المبرد"
+  },
+  "aliases": [],
+  "author_death_hijri": 285,
+  "author_death_ce": 898,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0285IbnYazidMubarrad.SharhLamiyya.ShamAY0037226-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0285IbnYazidMubarrad/0285IbnYazidMubarrad.SharhLamiyya/0285IbnYazidMubarrad.SharhLamiyya.ShamAY0037226-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0285/0285IbnYazidMubarrad.SharhLamiyya.ShamAY0037226-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0285IbnYazidMubarrad/0285IbnYazidMubarrad.SharhLamiyya/0285IbnYazidMubarrad.SharhLamiyya.ShamAY0037226-ara1",
+      "size_bytes": 43138,
+      "checksum_sha256": "aeb161d767145d4b25c1b6b2173e150a3e737c09129ae1740b1bba3cb425ce4a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الدكتور جميل عبد الله عويضة"
+    }
+  ]
+}

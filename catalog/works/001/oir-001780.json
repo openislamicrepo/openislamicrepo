@@ -1,0 +1,49 @@
+{
+  "id": "oir-001780",
+  "slug": "0395-ibn-jazzar-siyasat-sibyan",
+  "title": {
+    "canonical": "Siyasat Sibyan",
+    "ar": "كتاب سياسة الصبيان وتدبيرهم"
+  },
+  "author": {
+    "canonical": "Ibn al-Jazzar",
+    "ar": "ابن الجزار"
+  },
+  "aliases": [],
+  "author_death_hijri": 395,
+  "author_death_ce": 1005,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0395IbnJazzar.SiyasatSibyan.AOCP20251104019-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0395IbnJazzar/0395IbnJazzar.SiyasatSibyan/0395IbnJazzar.SiyasatSibyan.AOCP20251104019-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0395/0395IbnJazzar.SiyasatSibyan.AOCP20251104019-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0395IbnJazzar/0395IbnJazzar.SiyasatSibyan/0395IbnJazzar.SiyasatSibyan.AOCP20251104019-ara1",
+      "size_bytes": 114106,
+      "checksum_sha256": "204a64f802d4ad34cceacf912b66bbaa51e939ca5c0d83a73200b4badfc23070",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "uncorrected_ocr": true
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "oir-003463",
+  "slug": "0619-ibn-nabih-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "ar": "ديوان ابن النبيه"
+  },
+  "author": {
+    "canonical": "Ibn Nabih",
+    "ar": "ابن النبيه"
+  },
+  "aliases": [],
+  "author_death_hijri": 619,
+  "author_death_ce": 1222,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0619IbnNabih.Diwan.JK007593-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0619IbnNabih/0619IbnNabih.Diwan/0619IbnNabih.Diwan.JK007593-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0619/0619IbnNabih.Diwan.JK007593-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0619IbnNabih/0619IbnNabih.Diwan/0619IbnNabih.Diwan.JK007593-ara1",
+      "size_bytes": 186793,
+      "checksum_sha256": "977d494c86d8a028d50ccfc2f83652e5f719a552115769b141f23a240d4d984d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0619IbnNabih.Diwan.ShamAY0037842-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0619IbnNabih/0619IbnNabih.Diwan/0619IbnNabih.Diwan.ShamAY0037842-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0619/0619IbnNabih.Diwan.ShamAY0037842-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0619IbnNabih/0619IbnNabih.Diwan/0619IbnNabih.Diwan.ShamAY0037842-ara1",
+      "size_bytes": 172920,
+      "checksum_sha256": "430388a7b141b028efa74c368d06d6c50c9c2934f7468f6916340c1bda61e6e4",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

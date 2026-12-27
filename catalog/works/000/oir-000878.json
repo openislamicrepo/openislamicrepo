@@ -1,0 +1,73 @@
+{
+  "id": "oir-000878",
+  "slug": "0298-hadi-ila-haqq-yahya-ahkam",
+  "title": {
+    "canonical": "Ahkam",
+    "ar": "الأحكام"
+  },
+  "author": {
+    "canonical": "al-Hadi Ila al-Haqq Yahya",
+    "ar": "الهادي الى الحقق يحيى"
+  },
+  "aliases": [
+    "كتاب الأحكام في الحلال والحرام"
+  ],
+  "author_death_hijri": 298,
+  "author_death_ce": 911,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0298HadiIlaHaqqYahya.Ahkam.Shia000812Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0298HadiIlaHaqqYahya/0298HadiIlaHaqqYahya.Ahkam/0298HadiIlaHaqqYahya.Ahkam.Shia000812Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0298/0298HadiIlaHaqqYahya.Ahkam.Shia000812Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0298HadiIlaHaqqYahya/0298HadiIlaHaqqYahya.Ahkam/0298HadiIlaHaqqYahya.Ahkam.Shia000812Vols-ara1",
+      "size_bytes": 2036889,
+      "checksum_sha256": "96f70c266776927ed7dbd643ecd41a70a269e99a933d80a746e9d52470109421",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "تجميع : أبو الحسن علي بن أحمد بن أبي حريصة | 1410 - 1990 م"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0298HadiIlaHaqqYahya.Ahkam.Zaydiyya0000064-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0298HadiIlaHaqqYahya/0298HadiIlaHaqqYahya.Ahkam/0298HadiIlaHaqqYahya.Ahkam.Zaydiyya0000064-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0298/0298HadiIlaHaqqYahya.Ahkam.Zaydiyya0000064-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0298HadiIlaHaqqYahya/0298HadiIlaHaqqYahya.Ahkam/0298HadiIlaHaqqYahya.Ahkam.Zaydiyya0000064-ara1",
+      "size_bytes": 2144851,
+      "checksum_sha256": "e515776c18a809f8858bc18f390331bb362c1231188f82763eb9b2fb3fe341b4",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

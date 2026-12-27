@@ -1,0 +1,49 @@
+{
+  "id": "oir-003120",
+  "slug": "0578-ahmad-rifai-burhan-muayyid",
+  "title": {
+    "canonical": "Burhan Muayyid",
+    "ar": "البرهان المؤيد"
+  },
+  "author": {
+    "canonical": "Ahmad al-Rifai",
+    "ar": "أحمد الرفاعي"
+  },
+  "aliases": [],
+  "author_death_hijri": 578,
+  "author_death_ce": 1182,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "philosophy",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0578AhmadRifaci.BurhanMuayyid.JK001000-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0578AhmadRifaci/0578AhmadRifaci.BurhanMuayyid/0578AhmadRifaci.BurhanMuayyid.JK001000-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0578/0578AhmadRifaci.BurhanMuayyid.JK001000-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0578AhmadRifaci/0578AhmadRifaci.BurhanMuayyid/0578AhmadRifaci.BurhanMuayyid.JK001000-ara1",
+      "size_bytes": 257414,
+      "checksum_sha256": "a89a3859d93795f056c71afee18d9ec4109655103bfc009644ccf74304805ddd",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الغني نكه مي | لبنان | 1408هـ | دار الكتاب النفيس"
+    }
+  ]
+}

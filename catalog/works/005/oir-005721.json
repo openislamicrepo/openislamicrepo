@@ -1,0 +1,49 @@
+{
+  "id": "oir-005721",
+  "slug": "0948-muhammad-ibn-khidr-rumi-tuhfa-latifa",
+  "title": {
+    "canonical": "Tuhfa Latifa",
+    "ar": "التحفة اللطيفة في عمارة المسجد النبوي وسور المدينة الشريفة"
+  },
+  "author": {
+    "canonical": "Muhammad Ibn Khidr Rumi",
+    "ar": "محمد بن خضر الرومي"
+  },
+  "aliases": [],
+  "author_death_hijri": 948,
+  "author_death_ce": 1541,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0948MuhammadIbnKhidrRumi.TuhfaLatifa.ShamAY0038423-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0948MuhammadIbnKhidrRumi/0948MuhammadIbnKhidrRumi.TuhfaLatifa/0948MuhammadIbnKhidrRumi.TuhfaLatifa.ShamAY0038423-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0948/0948MuhammadIbnKhidrRumi.TuhfaLatifa.ShamAY0038423-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0948MuhammadIbnKhidrRumi/0948MuhammadIbnKhidrRumi.TuhfaLatifa/0948MuhammadIbnKhidrRumi.TuhfaLatifa.ShamAY0038423-ara1",
+      "size_bytes": 25363,
+      "checksum_sha256": "2760167f9fcfb76e8e5ad7866e76e140bfe3638245639532fed339950e3a43b8",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "تهامة"
+    }
+  ]
+}

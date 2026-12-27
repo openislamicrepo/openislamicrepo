@@ -1,0 +1,97 @@
+{
+  "id": "oir-001280",
+  "slug": "0338-abu-jafar-nahhas-maani-quran",
+  "title": {
+    "canonical": "Maani Quran",
+    "ar": "معاني القرآن الكريم"
+  },
+  "author": {
+    "canonical": "Abu Jafar Nahhas",
+    "ar": "أبو جعفر النحاس أحمد بن محمد بن إسماعيل بن يونس المرادي النحوي"
+  },
+  "aliases": [
+    "معاني القرآن"
+  ],
+  "author_death_hijri": 338,
+  "author_death_ce": 950,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tafsir",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0338AbuJacfarNahhas.MacaniQuran.JK000447-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0338AbuJacfarNahhas/0338AbuJacfarNahhas.MacaniQuran/0338AbuJacfarNahhas.MacaniQuran.JK000447-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0338/0338AbuJacfarNahhas.MacaniQuran.JK000447-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0338AbuJacfarNahhas/0338AbuJacfarNahhas.MacaniQuran/0338AbuJacfarNahhas.MacaniQuran.JK000447-ara1",
+      "size_bytes": 2324458,
+      "checksum_sha256": "bd04f4a909c0ab63dc11518958015079dad32cd471f1494bde79216399c59176",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد علي الصابوني | مكة المرمة | 1409 | جامعة أم القرى"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0338AbuJacfarNahhas.MacaniQuran.Shamela0000940-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0338AbuJacfarNahhas/0338AbuJacfarNahhas.MacaniQuran/0338AbuJacfarNahhas.MacaniQuran.Shamela0000940-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0338/0338AbuJacfarNahhas.MacaniQuran.Shamela0000940-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0338AbuJacfarNahhas/0338AbuJacfarNahhas.MacaniQuran/0338AbuJacfarNahhas.MacaniQuran.Shamela0000940-ara1",
+      "size_bytes": 2323218,
+      "checksum_sha256": "0809ee9683ae2922b0a19f97e42ec6fb91561fab440c552b13b0765b8d41e396",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد علي الصابوني | جامعة أم القرى - مكة المرمة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0338AbuJacfarNahhas.MacaniQuran.Shia002508Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0338AbuJacfarNahhas/0338AbuJacfarNahhas.MacaniQuran/0338AbuJacfarNahhas.MacaniQuran.Shia002508Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0338/0338AbuJacfarNahhas.MacaniQuran.Shia002508Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0338AbuJacfarNahhas/0338AbuJacfarNahhas.MacaniQuran/0338AbuJacfarNahhas.MacaniQuran.Shia002508Vols-ara1",
+      "size_bytes": 2466581,
+      "checksum_sha256": "f85a1d6f476b2adad12d7bf04e6fb3c21425e8a2296dec9c09dd9bf0187b4479",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الشيخ محمد علي الصابوني | 1409"
+    }
+  ]
+}

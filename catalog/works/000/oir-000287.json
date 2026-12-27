@@ -1,0 +1,49 @@
+{
+  "id": "oir-000287",
+  "slug": "0200-yahya-ibn-sallam-tasarif",
+  "title": {
+    "canonical": "Tasarif",
+    "ar": "التصاريف لتفسير القرآن مما اشتبهت أسمائه وتصرفت معانيه"
+  },
+  "author": {
+    "canonical": "Yahya Ibn Sallam",
+    "ar": "يحيى بن سلام بن أبي ثعلبة، التيمي بالولاء، من تيم ربيعة، البصري ثم الإفريقي القيرواني"
+  },
+  "aliases": [],
+  "author_death_hijri": 200,
+  "author_death_ce": 816,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tafsir",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0200YahyaIbnSallam.Tasarif.Shamela0011783-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0200YahyaIbnSallam/0200YahyaIbnSallam.Tasarif/0200YahyaIbnSallam.Tasarif.Shamela0011783-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0200/0200YahyaIbnSallam.Tasarif.Shamela0011783-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0200YahyaIbnSallam/0200YahyaIbnSallam.Tasarif/0200YahyaIbnSallam.Tasarif.Shamela0011783-ara1",
+      "size_bytes": 276100,
+      "checksum_sha256": "03f1a2699d58d8a0dfa66a0027db1bc7ac0e35737818a60f05d80a1563d412d4",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "1979 م | الشركة التونسية للتوزيع"
+    }
+  ]
+}

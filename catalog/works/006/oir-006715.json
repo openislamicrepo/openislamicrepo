@@ -1,0 +1,48 @@
+{
+  "id": "oir-006715",
+  "slug": "1300-mansur-kharusi-sharh-lamiya-ibn-nadr-kitab-hajj",
+  "title": {
+    "canonical": "Sharh Lamiya Ibn Nadr Kitab Hajj",
+    "ar": "شرح لامية ابن النضر - كتاب الحج"
+  },
+  "author": {
+    "canonical": "Mansur al-Kharusi",
+    "ar": "منصور الخروصي"
+  },
+  "aliases": [],
+  "author_death_hijri": 1300,
+  "author_death_ce": 1883,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1300MansurKharusi.SharhLamiyaIbnNadrKitabHajj.ShamIbadiyya0000771-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1300MansurKharusi/1300MansurKharusi.SharhLamiyaIbnNadrKitabHajj/1300MansurKharusi.SharhLamiyaIbnNadrKitabHajj.ShamIbadiyya0000771-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1300/1300MansurKharusi.SharhLamiyaIbnNadrKitabHajj.ShamIbadiyya0000771-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1300MansurKharusi/1300MansurKharusi.SharhLamiyaIbnNadrKitabHajj/1300MansurKharusi.SharhLamiyaIbnNadrKitabHajj.ShamIbadiyya0000771-ara1",
+      "size_bytes": 1163278,
+      "checksum_sha256": "c021837a456885fc4d52dc67ab89190e90a2cdc1198e822498618a522a81a231",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

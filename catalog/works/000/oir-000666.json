@@ -1,0 +1,49 @@
+{
+  "id": "oir-000666",
+  "slug": "0274-ahmad-barqi-mahasin",
+  "title": {
+    "canonical": "Mahasin",
+    "ar": "المحاسن"
+  },
+  "author": {
+    "canonical": "Ahmad Barqi",
+    "ar": "أحمد بن محمد بن خالد البرقي"
+  },
+  "aliases": [],
+  "author_death_hijri": 274,
+  "author_death_ce": 887,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0274AhmadBarqi.Mahasin.Shia001115Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0274AhmadBarqi/0274AhmadBarqi.Mahasin/0274AhmadBarqi.Mahasin.Shia001115Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0274/0274AhmadBarqi.Mahasin.Shia001115Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0274AhmadBarqi/0274AhmadBarqi.Mahasin/0274AhmadBarqi.Mahasin.Shia001115Vols-ara1",
+      "size_bytes": 2256973,
+      "checksum_sha256": "732174f6a7bc03cec02bad4ddcf40a74fb81c7ee1e4c6cd06fed44bd120a5c83",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "تصحيح وتعليق : السيد جلال الدين الحسيني (المحدث) | 1370 - 1330 ش"
+    }
+  ]
+}

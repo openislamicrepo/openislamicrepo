@@ -1,0 +1,96 @@
+{
+  "id": "oir-003948",
+  "slug": "0686-radi-din-astarabadhi-sharh-radi-ala-kafiya",
+  "title": {
+    "canonical": "Sharh Radi Ala Kafiya",
+    "ar": "شرح الرضي على الكافية"
+  },
+  "author": {
+    "canonical": "Radi Din Astarabadhi",
+    "ar": "رضي الدين الأستراباذي"
+  },
+  "aliases": [
+    "شرح الرضي على الكافية لابن الحاجب"
+  ],
+  "author_death_hijri": 686,
+  "author_death_ce": 1287,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "grammar",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0686RadiDinAstarabadhi.SharhRadiCalaKafiya.Shia003928Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0686RadiDinAstarabadhi/0686RadiDinAstarabadhi.SharhRadiCalaKafiya/0686RadiDinAstarabadhi.SharhRadiCalaKafiya.Shia003928Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0686/0686RadiDinAstarabadhi.SharhRadiCalaKafiya.Shia003928Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0686RadiDinAstarabadhi/0686RadiDinAstarabadhi.SharhRadiCalaKafiya/0686RadiDinAstarabadhi.SharhRadiCalaKafiya.Shia003928Vols-ara1",
+      "size_bytes": 3672133,
+      "checksum_sha256": "50654769f671097d21268b0aea2590cae463f376574755f2dc368eee44361e5c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "تصحيح وتعليق : يوسف حسن عمر | 1395 - 1975 م"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0686RadiDinAstarabadhi.SharhRadiCalaKafiya.ShamAY0034696-ara3",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0686RadiDinAstarabadhi/0686RadiDinAstarabadhi.SharhRadiCalaKafiya/0686RadiDinAstarabadhi.SharhRadiCalaKafiya.ShamAY0034696-ara3",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0686/0686RadiDinAstarabadhi.SharhRadiCalaKafiya.ShamAY0034696-ara3",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0686RadiDinAstarabadhi/0686RadiDinAstarabadhi.SharhRadiCalaKafiya/0686RadiDinAstarabadhi.SharhRadiCalaKafiya.ShamAY0034696-ara3",
+      "size_bytes": 3694433,
+      "checksum_sha256": "4c3c45b44710b1c7ae513576b8e8a7a831149e449c1ab7eeaac199d931441311",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "جامعة قار يونس - ليبيا"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0686RadiDinAstarabadhi.SharhRadiCalaKafiya.ShamAY0034703-ara2",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0686RadiDinAstarabadhi/0686RadiDinAstarabadhi.SharhRadiCalaKafiya/0686RadiDinAstarabadhi.SharhRadiCalaKafiya.ShamAY0034703-ara2",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0686/0686RadiDinAstarabadhi.SharhRadiCalaKafiya.ShamAY0034703-ara2",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0686RadiDinAstarabadhi/0686RadiDinAstarabadhi.SharhRadiCalaKafiya/0686RadiDinAstarabadhi.SharhRadiCalaKafiya.ShamAY0034703-ara2",
+      "size_bytes": 4646584,
+      "checksum_sha256": "3580575b3d8e37a65a18fe3ed46ded859b422bbbc374a403226ffb1e2684f7fc",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

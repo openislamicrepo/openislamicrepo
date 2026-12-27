@@ -1,0 +1,49 @@
+{
+  "id": "oir-004756",
+  "slug": "0776-muhammad-ibn-hasan-wasiti-majma-ahbab",
+  "title": {
+    "canonical": "Majma Ahbab"
+  },
+  "author": {
+    "canonical": "Muhammad ibn al-Hasan al-Wasiti",
+    "ar": "محمد بن الحسن الواسطي"
+  },
+  "aliases": [],
+  "author_death_hijri": 776,
+  "author_death_ce": 1374,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0776MuhammadIbnHasanWasiti.MajmacAhbab.Kraken220413030759-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0776MuhammadIbnHasanWasiti/0776MuhammadIbnHasanWasiti.MajmacAhbab/0776MuhammadIbnHasanWasiti.MajmacAhbab.Kraken220413030759-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0776/0776MuhammadIbnHasanWasiti.MajmacAhbab.Kraken220413030759-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0776MuhammadIbnHasanWasiti/0776MuhammadIbnHasanWasiti.MajmacAhbab/0776MuhammadIbnHasanWasiti.MajmacAhbab.Kraken220413030759-ara1",
+      "size_bytes": 6260832,
+      "checksum_sha256": "853fa32b11c1f30cc3205a924290c659138a47219b6a669148a0cddeb36ed64a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/949442552",
+      "uncorrected_ocr": true
+    }
+  ]
+}

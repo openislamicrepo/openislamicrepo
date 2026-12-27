@@ -1,0 +1,72 @@
+{
+  "id": "oir-002658",
+  "slug": "0498-abu-ali-jayyani-alqab-sahaba",
+  "title": {
+    "canonical": "Alqab Sahaba",
+    "ar": "ألقاب الصحابة والتابعين في المسندين الصحيحين"
+  },
+  "author": {
+    "canonical": "Abu Ali Jayyani",
+    "ar": "أبو علي الحسين بن محمد الغساني وكان يكره أن يقال له الجياني"
+  },
+  "aliases": [],
+  "author_death_hijri": 498,
+  "author_death_ce": 1105,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0498AbuCaliJayyani.AlqabSahaba.Shamela0005895-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0498AbuCaliJayyani/0498AbuCaliJayyani.AlqabSahaba/0498AbuCaliJayyani.AlqabSahaba.Shamela0005895-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0498/0498AbuCaliJayyani.AlqabSahaba.Shamela0005895-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0498AbuCaliJayyani/0498AbuCaliJayyani.AlqabSahaba/0498AbuCaliJayyani.AlqabSahaba.Shamela0005895-ara1.completed",
+      "size_bytes": 86941,
+      "checksum_sha256": "fcca864b947bb430e527050f7bb9ffb3f9b29726372c1d67364c844a300c64fc",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/745232653 | د محمد زينهم محمد عزب ومحمود نصار | دار الفضيلة - القاهرة - مصر"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0498AbuCaliJayyani.AlqabSahaba.JK007034-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0498AbuCaliJayyani/0498AbuCaliJayyani.AlqabSahaba/0498AbuCaliJayyani.AlqabSahaba.JK007034-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0498/0498AbuCaliJayyani.AlqabSahaba.JK007034-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0498AbuCaliJayyani/0498AbuCaliJayyani.AlqabSahaba/0498AbuCaliJayyani.AlqabSahaba.JK007034-ara1",
+      "size_bytes": 89314,
+      "checksum_sha256": "e47bd005d40e1be11a47aaadb27d3516e9b199d75a526c9f91be54e3dff5e6c8",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د محمد زينهم محمد عزب + محمود نصار | القاهرة - مصر | 1994م | دار الفضيلة"
+    }
+  ]
+}

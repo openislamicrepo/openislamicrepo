@@ -1,0 +1,49 @@
+{
+  "id": "oir-003725",
+  "slug": "0656-ibn-abd-qawi-mundhiri-mukhtasar-sahih-muslim",
+  "title": {
+    "canonical": "Mukhtasar Sahih Muslim",
+    "ar": "مختصر صحيح مسلم للمنذري ت الألباني"
+  },
+  "author": {
+    "canonical": "Ibn Abd Qawi Mundhiri",
+    "ar": "عبد العظيم المنذري"
+  },
+  "aliases": [],
+  "author_death_hijri": 656,
+  "author_death_ce": 1258,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0656IbnCabdQawiMundhiri.MukhtasarSahihMuslim.Sham19Y0017616-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0656IbnCabdQawiMundhiri/0656IbnCabdQawiMundhiri.MukhtasarSahihMuslim/0656IbnCabdQawiMundhiri.MukhtasarSahihMuslim.Sham19Y0017616-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0656/0656IbnCabdQawiMundhiri.MukhtasarSahihMuslim.Sham19Y0017616-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0656IbnCabdQawiMundhiri/0656IbnCabdQawiMundhiri.MukhtasarSahihMuslim/0656IbnCabdQawiMundhiri.MukhtasarSahihMuslim.Sham19Y0017616-ara1",
+      "size_bytes": 1567099,
+      "checksum_sha256": "1af6e2a890fb0c68ca01d4219c12784571ab940c51b08cf1871b1f87703d6a95",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد ناصر الدين الألباني | السادسة، 1407 ه - 1987 م | المكتب الإسلامي، بيروت - لبنان"
+    }
+  ]
+}

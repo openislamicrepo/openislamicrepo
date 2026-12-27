@@ -1,0 +1,74 @@
+{
+  "id": "oir-006332",
+  "slug": "1172-ibn-khalifa-masakini-fahrasa",
+  "title": {
+    "canonical": "Fahrasa",
+    "ar": "فهرسة الشيخ علي بن خليفة المساكني"
+  },
+  "author": {
+    "canonical": "Ibn Khalifa Masakini",
+    "ar": "علي بن خليفة الحسيني الشريف المساكني"
+  },
+  "aliases": [
+    "فهرسة علي بن خليفة المساكني"
+  ],
+  "author_death_hijri": 1172,
+  "author_death_ce": 1759,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "bibliography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1172IbnKhalifaMasakini.Fahrasa.JK001086-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1172IbnKhalifaMasakini/1172IbnKhalifaMasakini.Fahrasa/1172IbnKhalifaMasakini.Fahrasa.JK001086-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1172/1172IbnKhalifaMasakini.Fahrasa.JK001086-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1172IbnKhalifaMasakini/1172IbnKhalifaMasakini.Fahrasa/1172IbnKhalifaMasakini.Fahrasa.JK001086-ara1",
+      "size_bytes": 36198,
+      "checksum_sha256": "6ff389c12f3301a2deeab89169ab191d6caa06f8195288bb618e74e91b25cb9d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد محفوظ | بيروت-لبنان | 1992 | دار الغرب الاسلامي"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1172IbnKhalifaMasakini.Fahrasa.Shamela0010732-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1172IbnKhalifaMasakini/1172IbnKhalifaMasakini.Fahrasa/1172IbnKhalifaMasakini.Fahrasa.Shamela0010732-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1172/1172IbnKhalifaMasakini.Fahrasa.Shamela0010732-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1172IbnKhalifaMasakini/1172IbnKhalifaMasakini.Fahrasa/1172IbnKhalifaMasakini.Fahrasa.Shamela0010732-ara1",
+      "size_bytes": 36265,
+      "checksum_sha256": "76b29a5f7a0d76a7e104ab31d49c25eaa45d7fef53b1bfca37fefa82f856defa",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد محفوظ | دار الغرب الاسلامي - بيروت-لبنان"
+    }
+  ]
+}

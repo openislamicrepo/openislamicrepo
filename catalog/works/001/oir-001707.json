@@ -1,0 +1,49 @@
+{
+  "id": "oir-001707",
+  "slug": "0386-ibn-umar-harbi-mashyakha",
+  "title": {
+    "canonical": "Mashyakha",
+    "ar": "مشيخة أبي الحسن السكري"
+  },
+  "author": {
+    "canonical": "Ibn Umar al-Harbi",
+    "ar": "ابن عمر الحربي"
+  },
+  "aliases": [],
+  "author_death_hijri": 386,
+  "author_death_ce": 996,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0386IbnCumarHarbi.Mashyakha.Shamela0030075-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0386IbnCumarHarbi/0386IbnCumarHarbi.Mashyakha/0386IbnCumarHarbi.Mashyakha.Shamela0030075-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0386/0386IbnCumarHarbi.Mashyakha.Shamela0030075-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0386IbnCumarHarbi/0386IbnCumarHarbi.Mashyakha/0386IbnCumarHarbi.Mashyakha.Shamela0030075-ara1.completed",
+      "size_bytes": 44941,
+      "checksum_sha256": "3502e6dabaa16288a7a2d97bcb0e2c0f322c002da13641863850a5cc426695a7",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مخطوط نشر في برنامج جوامع الكلم المجاني التابع لموقع الشبكة الإسلامية"
+    }
+  ]
+}

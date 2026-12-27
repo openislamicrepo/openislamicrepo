@@ -1,0 +1,70 @@
+{
+  "id": "oir-000871",
+  "slug": "0296-ibn-mutazz-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "ar": "ديوان ابن المعتز"
+  },
+  "author": {
+    "canonical": "Ibn Mutazz",
+    "ar": "عبد الله بن محمد ابن المعتز العباسي"
+  },
+  "aliases": [],
+  "author_death_hijri": 296,
+  "author_death_ce": 909,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0296IbnMuctazz.Diwan.JK007592-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0296IbnMuctazz/0296IbnMuctazz.Diwan/0296IbnMuctazz.Diwan.JK007592-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0296/0296IbnMuctazz.Diwan.JK007592-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0296IbnMuctazz/0296IbnMuctazz.Diwan/0296IbnMuctazz.Diwan.JK007592-ara1.completed",
+      "size_bytes": 492182,
+      "checksum_sha256": "a6a14e6d0ce4ef5e489543355bfe0b36dc6046d3d2fc1fa56ea5f5beb9bfcf64",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0296IbnMuctazz.Diwan.ShamAY0037841-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0296IbnMuctazz/0296IbnMuctazz.Diwan/0296IbnMuctazz.Diwan.ShamAY0037841-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0296/0296IbnMuctazz.Diwan.ShamAY0037841-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0296IbnMuctazz/0296IbnMuctazz.Diwan/0296IbnMuctazz.Diwan.ShamAY0037841-ara1",
+      "size_bytes": 470009,
+      "checksum_sha256": "935812f0ad0cbaa1b6fcf1dab03729b64101e41abab46508ab1f3aeed745e94f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

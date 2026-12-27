@@ -1,0 +1,49 @@
+{
+  "id": "oir-003852",
+  "slug": "0673-abu-maali-qunawi-miftah-ghayb",
+  "title": {
+    "canonical": "Miftah Ghayb",
+    "ar": "مفتاح الغيب"
+  },
+  "author": {
+    "canonical": "Sadr al-Din al-Qunawi",
+    "ar": "صدر الدين القوناوي"
+  },
+  "aliases": [],
+  "author_death_hijri": 673,
+  "author_death_ce": 1275,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "philosophy",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0673AbuMacaliQunawi.MiftahGhayb.Shia004691-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0673AbuMacaliQunawi/0673AbuMacaliQunawi.MiftahGhayb/0673AbuMacaliQunawi.MiftahGhayb.Shia004691-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0673/0673AbuMacaliQunawi.MiftahGhayb.Shia004691-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0673AbuMacaliQunawi/0673AbuMacaliQunawi.MiftahGhayb/0673AbuMacaliQunawi.MiftahGhayb.Shia004691-ara1",
+      "size_bytes": 347138,
+      "checksum_sha256": "b5917fcce9afce711ee39517a6f2a24cf13ecf8b408b52b6544d84a5c2a85dca",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "تصحيح وتقديم : محمد خواجوي | 1416 - 1374 ش"
+    }
+  ]
+}

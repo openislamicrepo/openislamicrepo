@@ -1,0 +1,73 @@
+{
+  "id": "oir-002132",
+  "slug": "0430-abu-nuaym-isbahani-juz-ahadith-an-abi-ali-sawwaf",
+  "title": {
+    "canonical": "Juz Ahadith An Abi Ali Sawwaf",
+    "ar": "جزء فيه من أحاديث الإمام أبي نعيم"
+  },
+  "author": {
+    "canonical": "al-Isbahani",
+    "ar": "الاصبهاني"
+  },
+  "aliases": [
+    "حديث أبي نعيم عن أبي علي الصواف"
+  ],
+  "author_death_hijri": 430,
+  "author_death_ce": 1039,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0430AbuNucaymIsbahani.JuzAhadithCanAbiCaliSawwaf.Shamela0009416-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0430AbuNucaymIsbahani/0430AbuNucaymIsbahani.JuzAhadithCanAbiCaliSawwaf/0430AbuNucaymIsbahani.JuzAhadithCanAbiCaliSawwaf.Shamela0009416-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0430/0430AbuNucaymIsbahani.JuzAhadithCanAbiCaliSawwaf.Shamela0009416-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0430AbuNucaymIsbahani/0430AbuNucaymIsbahani.JuzAhadithCanAbiCaliSawwaf/0430AbuNucaymIsbahani.JuzAhadithCanAbiCaliSawwaf.Shamela0009416-ara1",
+      "size_bytes": 12660,
+      "checksum_sha256": "999a7fc8abfb233c149d3bb4d063c4b5036c6a4771459b084ac39b1fc045c3f9",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "سليمان بن عبد العزيز العريني أستاذ مساعد بكلية الحديث الشريف بالجامعة الإسلامية - المدينة المنورة | مكتبة الرشد، الرياض"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0430AbuNucaymIsbahani.JuzAhadithCanAbiCaliSawwaf.JK011498-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0430AbuNucaymIsbahani/0430AbuNucaymIsbahani.JuzAhadithCanAbiCaliSawwaf/0430AbuNucaymIsbahani.JuzAhadithCanAbiCaliSawwaf.JK011498-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0430/0430AbuNucaymIsbahani.JuzAhadithCanAbiCaliSawwaf.JK011498-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0430AbuNucaymIsbahani/0430AbuNucaymIsbahani.JuzAhadithCanAbiCaliSawwaf/0430AbuNucaymIsbahani.JuzAhadithCanAbiCaliSawwaf.JK011498-ara1",
+      "size_bytes": 13074,
+      "checksum_sha256": "d23cd4faa2fa5664eb6b7b7e5a4640f61c180a731d38596f98cf594b24816b6f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

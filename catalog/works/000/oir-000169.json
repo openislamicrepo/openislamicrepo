@@ -1,0 +1,70 @@
+{
+  "id": "oir-000169",
+  "slug": "0080-uqayshir-asadi-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "ar": "ديوان الأقيشر السعدي"
+  },
+  "author": {
+    "canonical": "Uqayshir Asadi",
+    "ar": "الأقيشر السعدي"
+  },
+  "aliases": [],
+  "author_death_hijri": 80,
+  "author_death_ce": 699,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0080UqayshirAsadi.Diwan.JK007539-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0080UqayshirAsadi/0080UqayshirAsadi.Diwan/0080UqayshirAsadi.Diwan.JK007539-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0080/0080UqayshirAsadi.Diwan.JK007539-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0080UqayshirAsadi/0080UqayshirAsadi.Diwan/0080UqayshirAsadi.Diwan.JK007539-ara1",
+      "size_bytes": 22036,
+      "checksum_sha256": "47ac6fdd6d202d4e6a58cf46259deab644573e11001bed6da18c1c572165d5d5",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0080UqayshirAsadi.Diwan.ShamAY0037940-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0080UqayshirAsadi/0080UqayshirAsadi.Diwan/0080UqayshirAsadi.Diwan.ShamAY0037940-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0080/0080UqayshirAsadi.Diwan.ShamAY0037940-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0080UqayshirAsadi/0080UqayshirAsadi.Diwan/0080UqayshirAsadi.Diwan.ShamAY0037940-ara1",
+      "size_bytes": 21557,
+      "checksum_sha256": "40705571071e8f61a09155bf43ef81123726ce086438de9e958c9ce455827862",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "oir-002590",
+  "slug": "0482-abu-hamid-shujai-sarakhsi-amali",
+  "title": {
+    "canonical": "Amali",
+    "ar": "من أمالي أبي حامد أحمد بن محمد الشجاعي السرخسي"
+  },
+  "author": {
+    "canonical": "Abu Hamid Shujai Sarakhsi",
+    "ar": "أبو حامد الشجاعي السرخسي"
+  },
+  "aliases": [],
+  "author_death_hijri": 482,
+  "author_death_ce": 1089,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0482AbuHamidShujaciSarakhsi.Amali.ShamAY0032936-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0482AbuHamidShujaciSarakhsi/0482AbuHamidShujaciSarakhsi.Amali/0482AbuHamidShujaciSarakhsi.Amali.ShamAY0032936-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0482/0482AbuHamidShujaciSarakhsi.Amali.ShamAY0032936-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0482AbuHamidShujaciSarakhsi/0482AbuHamidShujaciSarakhsi.Amali/0482AbuHamidShujaciSarakhsi.Amali.ShamAY0032936-ara1",
+      "size_bytes": 20403,
+      "checksum_sha256": "59b3bd2f83bca8d51299eecae00da0df318734a8698ecc86a365910133bdf897",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

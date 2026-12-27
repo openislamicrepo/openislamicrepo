@@ -1,0 +1,48 @@
+{
+  "id": "oir-005840",
+  "slug": "0975-ghaffari-qazwini-tarikh-jahan-ara",
+  "title": {
+    "canonical": "Tarikh Jahan Ara"
+  },
+  "author": {
+    "canonical": "Ghaffari Qazwini"
+  },
+  "aliases": [],
+  "author_death_hijri": 975,
+  "author_death_ce": 1568,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0975GhaffariQazwini.TarikhJahanAra.AOCP20250220695-per1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0975GhaffariQazwini/0975GhaffariQazwini.TarikhJahanAra/0975GhaffariQazwini.TarikhJahanAra.AOCP20250220695-per1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0975/0975GhaffariQazwini.TarikhJahanAra.AOCP20250220695-per1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0975GhaffariQazwini/0975GhaffariQazwini.TarikhJahanAra/0975GhaffariQazwini.TarikhJahanAra.AOCP20250220695-per1",
+      "size_bytes": 1033559,
+      "checksum_sha256": "20949c7bb27c08739294129d2b682c8631fd9452e3a96f774782a9e8168e5b57",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://search.worldcat.org/title/29707341",
+      "uncorrected_ocr": true
+    }
+  ]
+}

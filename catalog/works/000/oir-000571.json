@@ -1,0 +1,75 @@
+{
+  "id": "oir-000571",
+  "slug": "0255-jahiz-tarbi-wa-tadwir",
+  "title": {
+    "canonical": "Tarbi Wa Tadwir",
+    "ar": "الرسائل الأدبية"
+  },
+  "author": {
+    "canonical": "Amr ibn Bahr al-Jahiz",
+    "ar": "عمرو بن بحر الجاحظ",
+    "tr": "Câhiz"
+  },
+  "aliases": [
+    "رسائل الجاحظ"
+  ],
+  "author_death_hijri": 255,
+  "author_death_ce": 869,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0255Jahiz.TarbicWaTadwir.Shamela0010670BK21-ara2",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0255Jahiz/0255Jahiz.TarbicWaTadwir/0255Jahiz.TarbicWaTadwir.Shamela0010670BK21-ara2.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0255/0255Jahiz.TarbicWaTadwir.Shamela0010670BK21-ara2",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0255Jahiz/0255Jahiz.TarbicWaTadwir/0255Jahiz.TarbicWaTadwir.Shamela0010670BK21-ara2.mARkdown",
+      "size_bytes": 151869,
+      "checksum_sha256": "5d67fda6b44b9a26f401d1e4b9ccfe42c631de6db274c8dacef42779eeaeb508",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/241363642 | دار ومكتبة الهلال، بيروت"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0255Jahiz.TarbicWaTadwir.Shamela0010428BK22-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0255Jahiz/0255Jahiz.TarbicWaTadwir/0255Jahiz.TarbicWaTadwir.Shamela0010428BK22-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0255/0255Jahiz.TarbicWaTadwir.Shamela0010428BK22-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0255Jahiz/0255Jahiz.TarbicWaTadwir/0255Jahiz.TarbicWaTadwir.Shamela0010428BK22-ara1.mARkdown",
+      "size_bytes": 68066,
+      "checksum_sha256": "4862a147860fec1be95f82bc1d1495da6e5d71ef254d2a67ff67651f437a573a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/14187964 | عبد السلام محمد هارون | 1384 ه - 1964 م | مكتبة الخانجي، القاهرة"
+    }
+  ]
+}

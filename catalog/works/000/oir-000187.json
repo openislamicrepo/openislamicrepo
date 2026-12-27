@@ -1,0 +1,48 @@
+{
+  "id": "oir-000187",
+  "slug": "0122-zayd-ibn-ali-majmu-rasail",
+  "title": {
+    "canonical": "Majmu Rasail",
+    "ar": "مجموع رسائل الإمام زيد بن علي عليهم السلام"
+  },
+  "author": {
+    "canonical": "Zayd Ibn Ali",
+    "ar": "زيد بن علي بن الحسين بن علي بن أبي طالب"
+  },
+  "aliases": [],
+  "author_death_hijri": 122,
+  "author_death_ce": 740,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0122ZaydIbnCali.MajmucRasail.Zaydiyya0000074-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0122ZaydIbnCali/0122ZaydIbnCali.MajmucRasail/0122ZaydIbnCali.MajmucRasail.Zaydiyya0000074-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0122/0122ZaydIbnCali.MajmucRasail.Zaydiyya0000074-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0122ZaydIbnCali/0122ZaydIbnCali.MajmucRasail/0122ZaydIbnCali.MajmucRasail.Zaydiyya0000074-ara1",
+      "size_bytes": 488516,
+      "checksum_sha256": "efce47311371dc9521fe0dfbc24158e3316931bf973d181aba3945416f8471a0",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

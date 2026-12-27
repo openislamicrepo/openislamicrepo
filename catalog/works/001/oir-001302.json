@@ -1,0 +1,48 @@
+{
+  "id": "oir-001302",
+  "slug": "0340-ibn-musa-tabari-majalis",
+  "title": {
+    "canonical": "Majalis",
+    "ar": "مجالس الطبري"
+  },
+  "author": {
+    "canonical": "Ibn Musa Tabari",
+    "ar": "أحمد بن موسى الطبري"
+  },
+  "aliases": [],
+  "author_death_hijri": 340,
+  "author_death_ce": 951,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "science",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0340IbnMusaTabari.Majalis.Zaydiyya0000082-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0340IbnMusaTabari/0340IbnMusaTabari.Majalis/0340IbnMusaTabari.Majalis.Zaydiyya0000082-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0340/0340IbnMusaTabari.Majalis.Zaydiyya0000082-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0340IbnMusaTabari/0340IbnMusaTabari.Majalis/0340IbnMusaTabari.Majalis.Zaydiyya0000082-ara1",
+      "size_bytes": 115371,
+      "checksum_sha256": "bf9c0fac94b653c56874767af6c9aa355112406a821216cd08841229ffa74176",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

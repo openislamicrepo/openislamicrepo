@@ -1,0 +1,48 @@
+{
+  "id": "oir-003189",
+  "slug": "0590-abu-khayr-qazwini-mukhtasar-siwak",
+  "title": {
+    "canonical": "Mukhtasar Siwak",
+    "ar": "مختصر السواك لأبي الخير القزويني"
+  },
+  "author": {
+    "canonical": "Abu Khayr Qazwini",
+    "ar": "أبو الخير الطالقاني القزويني"
+  },
+  "aliases": [],
+  "author_death_hijri": 590,
+  "author_death_ce": 1194,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0590AbuKhayrQazwini.MukhtasarSiwak.ShamAY0038070-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0590AbuKhayrQazwini/0590AbuKhayrQazwini.MukhtasarSiwak/0590AbuKhayrQazwini.MukhtasarSiwak.ShamAY0038070-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0590/0590AbuKhayrQazwini.MukhtasarSiwak.ShamAY0038070-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0590AbuKhayrQazwini/0590AbuKhayrQazwini.MukhtasarSiwak/0590AbuKhayrQazwini.MukhtasarSiwak.ShamAY0038070-ara1",
+      "size_bytes": 20618,
+      "checksum_sha256": "989b78be8fbb84f1515a25c0f11e900165a36da5c7ed51619889fd45914906cb",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

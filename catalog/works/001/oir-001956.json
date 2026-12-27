@@ -1,0 +1,95 @@
+{
+  "id": "oir-001956",
+  "slug": "0413-shaykh-mufid-mazar",
+  "title": {
+    "canonical": "Mazar",
+    "ar": "المزار"
+  },
+  "author": {
+    "canonical": "Shaykh Mufid",
+    "ar": "الشيخ المفيد"
+  },
+  "aliases": [
+    "كتاب المزار"
+  ],
+  "author_death_hijri": 413,
+  "author_death_ce": 1022,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0413ShaykhMufid.Mazar.Shia001305-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0413ShaykhMufid/0413ShaykhMufid.Mazar/0413ShaykhMufid.Mazar.Shia001305-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0413/0413ShaykhMufid.Mazar.Shia001305-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0413ShaykhMufid/0413ShaykhMufid.Mazar/0413ShaykhMufid.Mazar.Shia001305-ara1",
+      "size_bytes": 228501,
+      "checksum_sha256": "7542e37f718e1faafff8469d6f1237f862501e594b5c9482411e3746f256f285",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "السيد محمد باقر الأبطحي | 1414 - 1993 م"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0413ShaykhMufid.Mazar.Masaha000699Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0413ShaykhMufid/0413ShaykhMufid.Mazar/0413ShaykhMufid.Mazar.Masaha000699Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0413/0413ShaykhMufid.Mazar.Masaha000699Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0413ShaykhMufid/0413ShaykhMufid.Mazar/0413ShaykhMufid.Mazar.Masaha000699Vols-ara1",
+      "size_bytes": 552306,
+      "checksum_sha256": "2dbe8d60f23ed1cc5b6a1a2ac84708be643c955f6ba04aa560c0020562ee754a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0413ShaykhMufid.Mazar.Zaydiyya0000320-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0413ShaykhMufid/0413ShaykhMufid.Mazar/0413ShaykhMufid.Mazar.Zaydiyya0000320-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0413/0413ShaykhMufid.Mazar.Zaydiyya0000320-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0413ShaykhMufid/0413ShaykhMufid.Mazar/0413ShaykhMufid.Mazar.Zaydiyya0000320-ara1",
+      "size_bytes": 417999,
+      "checksum_sha256": "6c73d9bfc9e6c63119078cbe5638819d8ae2ec04860f02c683df7bcee72d8414",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

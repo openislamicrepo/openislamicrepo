@@ -1,0 +1,74 @@
+{
+  "id": "oir-006413",
+  "slug": "1204-sulayman-jamal-hashiya",
+  "title": {
+    "canonical": "Hashiya",
+    "ar": "حاشية الشيخ سليمان الجمل على شرح المنهج ( لزكريا الأنصاري )"
+  },
+  "author": {
+    "canonical": "Sulayman Jamal",
+    "ar": "زكريا الأنصاري"
+  },
+  "aliases": [
+    "فتوحات الوهاب بتوضيح شرح منهج الطلاب المعروف بحاشية الجمل (منهج الطلاب اختصره زكريا الأنصاري من منهاج الطالبين للنووي ثم شرحه في شرح منهج الطلاب)"
+  ],
+  "author_death_hijri": 1204,
+  "author_death_ce": 1790,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1204SulaymanJamal.Hashiya.JK007041-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1204SulaymanJamal/1204SulaymanJamal.Hashiya/1204SulaymanJamal.Hashiya.JK007041-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1204/1204SulaymanJamal.Hashiya.JK007041-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1204SulaymanJamal/1204SulaymanJamal.Hashiya/1204SulaymanJamal.Hashiya.JK007041-ara1",
+      "size_bytes": 17451134,
+      "checksum_sha256": "05e042639fa6867951f6121b8485323d35c6d481397cddff367d95932eaea659",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "بلا | بيروت | بلا | دار الفكر"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1204SulaymanJamal.Hashiya.Shamela0021598-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1204SulaymanJamal/1204SulaymanJamal.Hashiya/1204SulaymanJamal.Hashiya.Shamela0021598-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1204/1204SulaymanJamal.Hashiya.Shamela0021598-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1204SulaymanJamal/1204SulaymanJamal.Hashiya/1204SulaymanJamal.Hashiya.Shamela0021598-ara1",
+      "size_bytes": 20953114,
+      "checksum_sha256": "220139e7e93b5d0ca9c2353926c15e88e22c59734b9d374b58b9f875ab381bc7",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دار الفكر"
+    }
+  ]
+}

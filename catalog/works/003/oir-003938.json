@@ -1,0 +1,50 @@
+{
+  "id": "oir-003938",
+  "slug": "0685-nasir-din-baydawi-tuhfat-abrar",
+  "title": {
+    "canonical": "Tuhfat Abrar",
+    "ar": "تحفة الأبرار شرح مصابيح السنة"
+  },
+  "author": {
+    "canonical": "Nasir al-Din al-Baydawi",
+    "ar": "ناصر الدين البيضاوي",
+    "tr": "Kâdî Beyzâvî"
+  },
+  "aliases": [],
+  "author_death_hijri": 685,
+  "author_death_ce": 1286,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith-commentary",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0685NasirDinBaydawi.TuhfatAbrar.Sham19Y0013614-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0685NasirDinBaydawi/0685NasirDinBaydawi.TuhfatAbrar/0685NasirDinBaydawi.TuhfatAbrar.Sham19Y0013614-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0685/0685NasirDinBaydawi.TuhfatAbrar.Sham19Y0013614-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0685NasirDinBaydawi/0685NasirDinBaydawi.TuhfatAbrar/0685NasirDinBaydawi.TuhfatAbrar.Sham19Y0013614-ara1",
+      "size_bytes": 2566669,
+      "checksum_sha256": "2ad2e22080aebcfa6da8c3fb007828bf3974d938fbf9124bfd8f372a82a7e978",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "لجنة مختصة بإشراف نور الدين طالب | 1433 ه - 2012م | وزارة الأوقاف والشؤون الإسلامية بالكويت"
+    }
+  ]
+}

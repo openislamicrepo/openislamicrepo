@@ -1,0 +1,49 @@
+{
+  "id": "oir-000385",
+  "slug": "0232-abd-allah-ibn-awn-kharraz-nuskha",
+  "title": {
+    "canonical": "Nuskha",
+    "ar": "نسخة عبد الله بن عون الخراز عن شيوخه"
+  },
+  "author": {
+    "canonical": "Abd Allah Ibn Awn Kharraz",
+    "ar": "عبد الله بن عون الخراز"
+  },
+  "aliases": [],
+  "author_death_hijri": 232,
+  "author_death_ce": 847,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0232CabdAllahIbnCawnKharraz.Nuskha.ShamAY0033610-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0232CabdAllahIbnCawnKharraz/0232CabdAllahIbnCawnKharraz.Nuskha/0232CabdAllahIbnCawnKharraz.Nuskha.ShamAY0033610-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0232/0232CabdAllahIbnCawnKharraz.Nuskha.ShamAY0033610-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0232CabdAllahIbnCawnKharraz/0232CabdAllahIbnCawnKharraz.Nuskha/0232CabdAllahIbnCawnKharraz.Nuskha.ShamAY0033610-ara1",
+      "size_bytes": 25493,
+      "checksum_sha256": "c8674cc81276ed97801e47267a1f380b25b2dd52d0b2cce65413c37465832b38",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أحمد عبد القادر غزي | الأولى، 2008 م | مجلة الشريعة والدراسات الإسلامية بالكويت - العدد (72)"
+    }
+  ]
+}

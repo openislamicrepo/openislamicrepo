@@ -1,0 +1,97 @@
+{
+  "id": "oir-003292",
+  "slug": "0597-ibn-jawzi-talbis-iblis",
+  "title": {
+    "canonical": "Talbis Iblis",
+    "ar": "تلبيس إبليس"
+  },
+  "author": {
+    "canonical": "Ibn al-Jawzi",
+    "ar": "ابن الجوزي"
+  },
+  "aliases": [
+    "تلبيس إبليس - الكتاب العربي"
+  ],
+  "author_death_hijri": 597,
+  "author_death_ce": 1201,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tasawwuf",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0597IbnJawzi.TalbisIblis.Shamela0011438-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0597IbnJawzi/0597IbnJawzi.TalbisIblis/0597IbnJawzi.TalbisIblis.Shamela0011438-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0597/0597IbnJawzi.TalbisIblis.Shamela0011438-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0597IbnJawzi/0597IbnJawzi.TalbisIblis/0597IbnJawzi.TalbisIblis.Shamela0011438-ara1.mARkdown",
+      "size_bytes": 1216185,
+      "checksum_sha256": "00fdf93832cfb1ec67a192dfeebd4a7f0fb26a4250113be532632f617df2c1f7",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دار الفكر للطباعة والنشر، بيرزت، لبنان"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0597IbnJawzi.TalbisIblis.JK000072-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0597IbnJawzi/0597IbnJawzi.TalbisIblis/0597IbnJawzi.TalbisIblis.JK000072-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0597/0597IbnJawzi.TalbisIblis.JK000072-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0597IbnJawzi/0597IbnJawzi.TalbisIblis/0597IbnJawzi.TalbisIblis.JK000072-ara1",
+      "size_bytes": 1217276,
+      "checksum_sha256": "987eae09e2c037a75483d6343f5508fbbfba0d59ba34b654be8ba4871c560e21",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. السيد الجميلي | بيروت | 1405 - 1985 | دار الكتاب العربي"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0597IbnJawzi.TalbisIblis.ShamAY0033755-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0597IbnJawzi/0597IbnJawzi.TalbisIblis/0597IbnJawzi.TalbisIblis.ShamAY0033755-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0597/0597IbnJawzi.TalbisIblis.ShamAY0033755-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0597IbnJawzi/0597IbnJawzi.TalbisIblis/0597IbnJawzi.TalbisIblis.ShamAY0033755-ara1",
+      "size_bytes": 1200375,
+      "checksum_sha256": "95ea1842552f9334b51cc7b14772e174fa0ab22a6bc8653149e8cbbef94825f2",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. السيد الجميلي | دار الكتاب العربي - بيروت"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "oir-004163",
+  "slug": "0726-allama-hilli-mabadi-wusul",
+  "title": {
+    "canonical": "Mabadi Wusul",
+    "ar": "مبادئ الوصول"
+  },
+  "author": {
+    "canonical": "al-Allama al-Hilli",
+    "ar": "العلامة الحلي"
+  },
+  "aliases": [],
+  "author_death_hijri": 726,
+  "author_death_ce": 1326,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0726CallamaHilli.MabadiWusul.Shia002754-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0726CallamaHilli/0726CallamaHilli.MabadiWusul/0726CallamaHilli.MabadiWusul.Shia002754-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0726/0726CallamaHilli.MabadiWusul.Shia002754-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0726CallamaHilli/0726CallamaHilli.MabadiWusul/0726CallamaHilli.MabadiWusul.Shia002754-ara1",
+      "size_bytes": 99810,
+      "checksum_sha256": "0d1c51a88e958c697cb9133089ae448c1b006c1f7864cbce4a098fd1b3a80d95",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "إخراج وتعليق وتحقيق : عبد الحسين محمد علي البقال | رمضان 1404"
+    }
+  ]
+}

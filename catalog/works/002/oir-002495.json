@@ -1,0 +1,72 @@
+{
+  "id": "oir-002495",
+  "slug": "0465-ibn-muhtadi-mashyakha",
+  "title": {
+    "canonical": "Mashyakha",
+    "ar": "الجزء الأول من مشيخة أبي الحسين ابن المهتدي"
+  },
+  "author": {
+    "canonical": "Ibn al-Muhtadi",
+    "ar": "ابن المهتدي"
+  },
+  "aliases": [
+    "الجزء الأول والثاني من مشيخة أبي الحسين ابن المهتدي"
+  ],
+  "author_death_hijri": 465,
+  "author_death_ce": 1073,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0465IbnMuhtadi.Mashyakha.ShamAY0032750-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0465IbnMuhtadi/0465IbnMuhtadi.Mashyakha/0465IbnMuhtadi.Mashyakha.ShamAY0032750-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0465/0465IbnMuhtadi.Mashyakha.ShamAY0032750-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0465IbnMuhtadi/0465IbnMuhtadi.Mashyakha/0465IbnMuhtadi.Mashyakha.ShamAY0032750-ara1",
+      "size_bytes": 98905,
+      "checksum_sha256": "b0693fd16287c29375d8b922dc0fc96739ae298375d367d105839b2ad1648e69",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0465IbnMuhtadi.Mashyakha.ShamAY0032959-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0465IbnMuhtadi/0465IbnMuhtadi.Mashyakha/0465IbnMuhtadi.Mashyakha.ShamAY0032959-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0465/0465IbnMuhtadi.Mashyakha.ShamAY0032959-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0465IbnMuhtadi/0465IbnMuhtadi.Mashyakha/0465IbnMuhtadi.Mashyakha.ShamAY0032959-ara1",
+      "size_bytes": 202640,
+      "checksum_sha256": "6eef33567088b8f11203d6c9f4af2d3ddaf9fae30a466bbdc6429bce428fe817",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

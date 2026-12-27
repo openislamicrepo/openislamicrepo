@@ -1,0 +1,49 @@
+{
+  "id": "oir-005475",
+  "slug": "0909-ibn-mabrid-takhrij-saghir-wa-tahbir-kabir",
+  "title": {
+    "canonical": "Takhrij Saghir Wa Tahbir Kabir",
+    "ar": "التخريج الصغير والتحبير الكبير"
+  },
+  "author": {
+    "canonical": "Ibn al-Mabrid",
+    "ar": "ابن المبرد، ابن عبد الهادي"
+  },
+  "aliases": [],
+  "author_death_hijri": 909,
+  "author_death_ce": 1504,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0909IbnMabrid.TakhrijSaghirWaTahbirKabir.Sham19Y0017531-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0909IbnMabrid/0909IbnMabrid.TakhrijSaghirWaTahbirKabir/0909IbnMabrid.TakhrijSaghirWaTahbirKabir.Sham19Y0017531-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0909/0909IbnMabrid.TakhrijSaghirWaTahbirKabir.Sham19Y0017531-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0909IbnMabrid/0909IbnMabrid.TakhrijSaghirWaTahbirKabir/0909IbnMabrid.TakhrijSaghirWaTahbirKabir.Sham19Y0017531-ara1",
+      "size_bytes": 280957,
+      "checksum_sha256": "6c4a37db815c1672242e9fe9b62fed4b449d3eb518ede262dc1b1ba05d7d3e5f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الأولى، 1432 ه - 2011 م | دار النوادر، سوريا"
+    }
+  ]
+}

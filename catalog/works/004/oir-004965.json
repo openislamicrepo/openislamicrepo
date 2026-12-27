@@ -1,0 +1,50 @@
+{
+  "id": "oir-004965",
+  "slug": "0809-ibn-ilyas-shirazi-kifaya-mansuri",
+  "title": {
+    "canonical": "Kifaya Mansuri",
+    "fa": "كفاية"
+  },
+  "author": {
+    "canonical": "Ibn Ilyas al-Shirazi",
+    "fa": "ابن الياس الشيرازي"
+  },
+  "aliases": [],
+  "author_death_hijri": 809,
+  "author_death_ce": 1406,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0809IbnIlyasShirazi.KifayaMansuri.AOCP20251117026-per1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0809IbnIlyasShirazi/0809IbnIlyasShirazi.KifayaMansuri/0809IbnIlyasShirazi.KifayaMansuri.AOCP20251117026-per1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0809/0809IbnIlyasShirazi.KifayaMansuri.AOCP20251117026-per1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0809IbnIlyasShirazi/0809IbnIlyasShirazi.KifayaMansuri/0809IbnIlyasShirazi.KifayaMansuri.AOCP20251117026-per1",
+      "size_bytes": 1038918,
+      "checksum_sha256": "65456d012263474f8058e579b91679b5aa74024231ad5066c6ee8ce236ba2a56",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://search.worldcat.org/title/1129015710",
+      "uncorrected_ocr": true
+    }
+  ]
+}

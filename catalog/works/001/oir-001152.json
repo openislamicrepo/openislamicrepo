@@ -1,0 +1,72 @@
+{
+  "id": "oir-001152",
+  "slug": "0322-ibn-tabataba-iyar-shir",
+  "title": {
+    "canonical": "Iyar Shir",
+    "ar": "عيار الشعر"
+  },
+  "author": {
+    "canonical": "Ibn Tabataba",
+    "ar": "أبو الحسن محمد بن أحمد بن طباطبا العلوي"
+  },
+  "aliases": [],
+  "author_death_hijri": 322,
+  "author_death_ce": 934,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0322IbnTabataba.CiyarShicr.Shamela0006911-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0322IbnTabataba/0322IbnTabataba.CiyarShicr/0322IbnTabataba.CiyarShicr.Shamela0006911-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0322/0322IbnTabataba.CiyarShicr.Shamela0006911-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0322IbnTabataba/0322IbnTabataba.CiyarShicr/0322IbnTabataba.CiyarShicr.Shamela0006911-ara1.completed",
+      "size_bytes": 189354,
+      "checksum_sha256": "28720b988bc14f04344762466bb83d87b56ed982875e1779f6f25b9d5c2c591c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/4770767494 | عبد العزيز بن ناصر المانع | مكتبة الخانجي - القاهرة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0322IbnTabataba.CiyarShicr.JK007023-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0322IbnTabataba/0322IbnTabataba.CiyarShicr/0322IbnTabataba.CiyarShicr.JK007023-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0322/0322IbnTabataba.CiyarShicr.JK007023-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0322IbnTabataba/0322IbnTabataba.CiyarShicr/0322IbnTabataba.CiyarShicr.JK007023-ara1",
+      "size_bytes": 195594,
+      "checksum_sha256": "874b643ee59d3b7a4c4fb4ccc02e205c88087c134b52711aaabe21116712a6b2",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد العزيز بن ناصر المانع | القاهرة | مكتبة الخانجي"
+    }
+  ]
+}

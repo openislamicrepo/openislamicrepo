@@ -1,0 +1,49 @@
+{
+  "id": "oir-006668",
+  "slug": "1285-ibn-hasan-al-shaykh-maqamat",
+  "title": {
+    "canonical": "Maqamat",
+    "ar": "المقامات"
+  },
+  "author": {
+    "canonical": "Ibn Hasan Al Shaykh",
+    "ar": "عبد الرحمن بن حسن بن محمد بن عبد الوهاب بن سليمان التميمي"
+  },
+  "aliases": [],
+  "author_death_hijri": 1285,
+  "author_death_ce": 1868,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1285IbnHasanAlShaykh.Maqamat.Shamela0008561-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1285IbnHasanAlShaykh/1285IbnHasanAlShaykh.Maqamat/1285IbnHasanAlShaykh.Maqamat.Shamela0008561-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1285/1285IbnHasanAlShaykh.Maqamat.Shamela0008561-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1285IbnHasanAlShaykh/1285IbnHasanAlShaykh.Maqamat/1285IbnHasanAlShaykh.Maqamat.Shamela0008561-ara1",
+      "size_bytes": 71006,
+      "checksum_sha256": "f947a1f86374e625c2c649d04e295c84fb81e08ffc4d2100cbf12df9e667cff7",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مكتبة دار الهداية الرياض"
+    }
+  ]
+}

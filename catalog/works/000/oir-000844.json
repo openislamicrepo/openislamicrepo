@@ -1,0 +1,71 @@
+{
+  "id": "oir-000844",
+  "slug": "0290-ibn-ahmad-ibn-hanbal-fadail-uthman",
+  "title": {
+    "canonical": "Fadail Uthman",
+    "ar": "فضائل عثمان بن عفان"
+  },
+  "author": {
+    "canonical": "Ibn Ahmad Ibn Hanbal",
+    "ar": "أبو عبد الرحمان عبد الله بن أحمد بن محمد بن حنبل الشيباني"
+  },
+  "aliases": [],
+  "author_death_hijri": 290,
+  "author_death_ce": 903,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0290IbnAhmadIbnHanbal.FadailCuthman.Shamela0009322-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0290IbnAhmadIbnHanbal/0290IbnAhmadIbnHanbal.FadailCuthman/0290IbnAhmadIbnHanbal.FadailCuthman.Shamela0009322-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0290/0290IbnAhmadIbnHanbal.FadailCuthman.Shamela0009322-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0290IbnAhmadIbnHanbal/0290IbnAhmadIbnHanbal.FadailCuthman/0290IbnAhmadIbnHanbal.FadailCuthman.Shamela0009322-ara1.mARkdown",
+      "size_bytes": 160538,
+      "checksum_sha256": "3f933b44e205602fa9069504309813721ce26a9b843444cf036959a65262b6de",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/756049237 | أبو مصعب طلعت بن فؤاد الحلواني | دار ماجد عسيري، السعودية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0290IbnAhmadIbnHanbal.FadailCuthman.JK011571-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0290IbnAhmadIbnHanbal/0290IbnAhmadIbnHanbal.FadailCuthman/0290IbnAhmadIbnHanbal.FadailCuthman.JK011571-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0290/0290IbnAhmadIbnHanbal.FadailCuthman.JK011571-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0290IbnAhmadIbnHanbal/0290IbnAhmadIbnHanbal.FadailCuthman/0290IbnAhmadIbnHanbal.FadailCuthman.JK011571-ara1",
+      "size_bytes": 166559,
+      "checksum_sha256": "d3c0647ba5b8d484c4066e1c1fa11981014a40bc8fd141b74d3a86e4a8db9781",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

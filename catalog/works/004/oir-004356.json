@@ -1,0 +1,49 @@
+{
+  "id": "oir-004356",
+  "slug": "0735-ibn-tarkhan-mashyakha",
+  "title": {
+    "canonical": "Mashyakha",
+    "ar": "مشيخة ابن طرخان"
+  },
+  "author": {
+    "canonical": "Ibn Tarkhan",
+    "ar": "ابن طرخان"
+  },
+  "aliases": [],
+  "author_death_hijri": 735,
+  "author_death_ce": 1335,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0735IbnTarkhan.Mashyakha.ShamAY0033705-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0735IbnTarkhan/0735IbnTarkhan.Mashyakha/0735IbnTarkhan.Mashyakha.ShamAY0033705-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0735/0735IbnTarkhan.Mashyakha.ShamAY0033705-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0735IbnTarkhan/0735IbnTarkhan.Mashyakha/0735IbnTarkhan.Mashyakha.ShamAY0033705-ara1",
+      "size_bytes": 223202,
+      "checksum_sha256": "59aefbef5ad8e9aa46fff5538c0b72fd396ba185276ba8e76c34c1bcf0650584",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "حسام كمال توفيق، وعبد الله أحمد فؤاد | الأولى، 1434 ه - 2013 م | دار النوادر"
+    }
+  ]
+}

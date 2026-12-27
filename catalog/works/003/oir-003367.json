@@ -1,0 +1,50 @@
+{
+  "id": "oir-003367",
+  "slug": "0606-fakhr-din-razi-lawami-bayyinat",
+  "title": {
+    "canonical": "Lawami Bayyinat"
+  },
+  "author": {
+    "canonical": "Fakhr al-Din al-Razi",
+    "ar": "فخر الدين الرازي",
+    "tr": "Fahreddin er-Râzî"
+  },
+  "aliases": [],
+  "author_death_hijri": 606,
+  "author_death_ce": 1210,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0606FakhrDinRazi.LawamicBayyinat.Kraken220221161405-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0606FakhrDinRazi/0606FakhrDinRazi.LawamicBayyinat/0606FakhrDinRazi.LawamicBayyinat.Kraken220221161405-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0606/0606FakhrDinRazi.LawamicBayyinat.Kraken220221161405-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0606FakhrDinRazi/0606FakhrDinRazi.LawamicBayyinat/0606FakhrDinRazi.LawamicBayyinat.Kraken220221161405-ara1",
+      "size_bytes": 747792,
+      "checksum_sha256": "7a85d637db0be6ac1ebd69d4f9d8e327747b05178187542986ef9ec8656edf24",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/30751323",
+      "uncorrected_ocr": true
+    }
+  ]
+}

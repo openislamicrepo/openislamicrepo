@@ -1,0 +1,71 @@
+{
+  "id": "oir-002586",
+  "slug": "0481-ibn-barraj-tarabulusi-muhadhdhib",
+  "title": {
+    "canonical": "Muhadhdhib",
+    "ar": "المهذب"
+  },
+  "author": {
+    "canonical": "Ibn Barraj Tarabulusi",
+    "ar": "القاضي ابن البراج"
+  },
+  "aliases": [],
+  "author_death_hijri": 481,
+  "author_death_ce": 1088,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0481IbnBarrajTarabulusi.Muhadhdhib.Masaha000722Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0481IbnBarrajTarabulusi/0481IbnBarrajTarabulusi.Muhadhdhib/0481IbnBarrajTarabulusi.Muhadhdhib.Masaha000722Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0481/0481IbnBarrajTarabulusi.Muhadhdhib.Masaha000722Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0481IbnBarrajTarabulusi/0481IbnBarrajTarabulusi.Muhadhdhib/0481IbnBarrajTarabulusi.Muhadhdhib.Masaha000722Vols-ara1",
+      "size_bytes": 2309179,
+      "checksum_sha256": "ad4ecec5adce0c832ac9bbe02916e79576c399ecec36f866ef6be50865d4dc26",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0481IbnBarrajTarabulusi.Muhadhdhib.Shia000043Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0481IbnBarrajTarabulusi/0481IbnBarrajTarabulusi.Muhadhdhib/0481IbnBarrajTarabulusi.Muhadhdhib.Shia000043Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0481/0481IbnBarrajTarabulusi.Muhadhdhib.Shia000043Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0481IbnBarrajTarabulusi/0481IbnBarrajTarabulusi.Muhadhdhib/0481IbnBarrajTarabulusi.Muhadhdhib.Shia000043Vols-ara1",
+      "size_bytes": 2945113,
+      "checksum_sha256": "1e59c8b6a62d8026732fc29cf2ff084534a46a2431fecea8ca1113aa7f748a81",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "إعداد : مؤسسة سيد الشهداء العلمية / إشراف : جعفر السبحاني | 1406"
+    }
+  ]
+}

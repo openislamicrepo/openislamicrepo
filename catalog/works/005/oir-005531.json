@@ -1,0 +1,75 @@
+{
+  "id": "oir-005531",
+  "slug": "0911-suyuti-hawi-li-fatawi",
+  "title": {
+    "canonical": "Hawi Li Fatawi",
+    "ar": "الحاوي للفتاوي في الفقه وعلوم التفسير والحديث والاصول والنحو والاعراب وسائر الفنون"
+  },
+  "author": {
+    "canonical": "Jalal al-Din al-Suyuti",
+    "ar": "جلال الدين السيوطي",
+    "tr": "Celâleddin es-Süyûtî"
+  },
+  "aliases": [
+    "الحاوي للفتاوي"
+  ],
+  "author_death_hijri": 911,
+  "author_death_ce": 1505,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0911Suyuti.HawiLiFatawi.JK009241-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0911Suyuti/0911Suyuti.HawiLiFatawi/0911Suyuti.HawiLiFatawi.JK009241-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0911/0911Suyuti.HawiLiFatawi.JK009241-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0911Suyuti/0911Suyuti.HawiLiFatawi/0911Suyuti.HawiLiFatawi.JK009241-ara1",
+      "size_bytes": 2952920,
+      "checksum_sha256": "14b91df4ee762284f32a48e6d436c00c870dfd82affc92df5c104df4e3e9a03f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد اللطيف حسن عبد الرحمن | بيروت / لبنان | 1421هـ - 2000م | دار الكتب العلمية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0911Suyuti.HawiLiFatawi.Shamela0021723-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0911Suyuti/0911Suyuti.HawiLiFatawi/0911Suyuti.HawiLiFatawi.Shamela0021723-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0911/0911Suyuti.HawiLiFatawi.Shamela0021723-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0911Suyuti/0911Suyuti.HawiLiFatawi/0911Suyuti.HawiLiFatawi.Shamela0021723-ara1",
+      "size_bytes": 2982088,
+      "checksum_sha256": "1168712a1be7f5acac42a16abbbcbeb710e243c13037dc006e05827d3231d4b4",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "1424 هـ - 2004 م | دار الفكر للطباعة والنشر، بيروت-لبنان"
+    }
+  ]
+}

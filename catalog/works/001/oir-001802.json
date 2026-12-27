@@ -1,0 +1,70 @@
+{
+  "id": "oir-001802",
+  "slug": "0398-badi-zaman-hamadhani-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "ar": "ديوان بديع الزمان الهمذاني"
+  },
+  "author": {
+    "canonical": "Badi Zaman Hamadhani",
+    "ar": "أبو الفضل أحمد بن الحسين بن يحيى بديع الزمان الهمذاني"
+  },
+  "aliases": [],
+  "author_death_hijri": 398,
+  "author_death_ce": 1008,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0398BadicZamanHamadhani.Diwan.JK007612-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0398BadicZamanHamadhani/0398BadicZamanHamadhani.Diwan/0398BadicZamanHamadhani.Diwan.JK007612-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0398/0398BadicZamanHamadhani.Diwan.JK007612-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0398BadicZamanHamadhani/0398BadicZamanHamadhani.Diwan/0398BadicZamanHamadhani.Diwan.JK007612-ara1",
+      "size_bytes": 145963,
+      "checksum_sha256": "4f7d25752b2064af7bacd08518080dc455b44a0b238697d6870e4df93fac28bb",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0398BadicZamanHamadhani.Diwan.ShamAY0037929-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0398BadicZamanHamadhani/0398BadicZamanHamadhani.Diwan/0398BadicZamanHamadhani.Diwan.ShamAY0037929-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0398/0398BadicZamanHamadhani.Diwan.ShamAY0037929-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0398BadicZamanHamadhani/0398BadicZamanHamadhani.Diwan/0398BadicZamanHamadhani.Diwan.ShamAY0037929-ara1",
+      "size_bytes": 136845,
+      "checksum_sha256": "2d0ec0dcc60363276c380429d7a426d2552f12e125c80826a89536a359bac3bd",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

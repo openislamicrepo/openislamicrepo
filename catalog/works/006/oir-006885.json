@@ -1,0 +1,72 @@
+{
+  "id": "oir-006885",
+  "slug": "1328-abu-huda-sayyadi-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "ar": "ديوان أبي الهدى الصيادي"
+  },
+  "author": {
+    "canonical": "Abu Huda Sayyadi",
+    "ar": "أبو الهدى الصيادي"
+  },
+  "aliases": [
+    "ديوان أبو الهدى الصيادي"
+  ],
+  "author_death_hijri": 1328,
+  "author_death_ce": 1910,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1328AbuHudaSayyadi.Diwan.ShamAY0037820-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1328AbuHudaSayyadi/1328AbuHudaSayyadi.Diwan/1328AbuHudaSayyadi.Diwan.ShamAY0037820-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1328/1328AbuHudaSayyadi.Diwan.ShamAY0037820-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1328AbuHudaSayyadi/1328AbuHudaSayyadi.Diwan/1328AbuHudaSayyadi.Diwan.ShamAY0037820-ara1",
+      "size_bytes": 324387,
+      "checksum_sha256": "0a9bfcf895d691adddc30d166a45ba97bf62066210cedc7178219c4d2a30d5b5",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1328AbuHudaSayyadi.Diwan.JK007631-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1328AbuHudaSayyadi/1328AbuHudaSayyadi.Diwan/1328AbuHudaSayyadi.Diwan.JK007631-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1328/1328AbuHudaSayyadi.Diwan.JK007631-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1328AbuHudaSayyadi/1328AbuHudaSayyadi.Diwan/1328AbuHudaSayyadi.Diwan.JK007631-ara1",
+      "size_bytes": 354506,
+      "checksum_sha256": "0a4072ae0195ce5afc289bf3204889438485b42cd325a5f910b01e4279b90886",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "oir-005954",
+  "slug": "1016-muhibb-din-hamawi-hadi-azan",
+  "title": {
+    "canonical": "Hadi Azan",
+    "ar": "حادي الأظعان النجدية إلى الديار المصرية"
+  },
+  "author": {
+    "canonical": "Muhibb Din Hamawi",
+    "ar": "محب الدين ، محمد بن أبي بكر الحموي"
+  },
+  "aliases": [],
+  "author_death_hijri": 1016,
+  "author_death_ce": 1607,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "geography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1016MuhibbDinHamawi.HadiAzcan.JK010476-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1016MuhibbDinHamawi/1016MuhibbDinHamawi.HadiAzcan/1016MuhibbDinHamawi.HadiAzcan.JK010476-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1016/1016MuhibbDinHamawi.HadiAzcan.JK010476-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1016MuhibbDinHamawi/1016MuhibbDinHamawi.HadiAzcan/1016MuhibbDinHamawi.HadiAzcan.JK010476-ara1",
+      "size_bytes": 179339,
+      "checksum_sha256": "0f7f16ba4fc2f67b4030cb5bfda5ac13e6543cb39b3fd4ddb1e92f2706cf176d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1016MuhibbDinHamawi.HadiAzcan.Shamela0000476-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1016MuhibbDinHamawi/1016MuhibbDinHamawi.HadiAzcan/1016MuhibbDinHamawi.HadiAzcan.Shamela0000476-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1016/1016MuhibbDinHamawi.HadiAzcan.Shamela0000476-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1016MuhibbDinHamawi/1016MuhibbDinHamawi.HadiAzcan/1016MuhibbDinHamawi.HadiAzcan.Shamela0000476-ara1",
+      "size_bytes": 179536,
+      "checksum_sha256": "57acc50b2dd3cf0639d2af6a714a140fabcb5086b59cbe724d0dc43ec422d941",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

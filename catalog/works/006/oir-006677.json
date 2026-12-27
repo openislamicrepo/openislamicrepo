@@ -1,0 +1,49 @@
+{
+  "id": "oir-006677",
+  "slug": "1287-nasif-nasrani-yaziji-majma-bahrayn",
+  "title": {
+    "canonical": "Majma Bahrayn",
+    "ar": "مجمع البحرين لليازجي"
+  },
+  "author": {
+    "canonical": "Nasif Nasrani Yaziji",
+    "ar": "ناصيف اليازجي"
+  },
+  "aliases": [],
+  "author_death_hijri": 1287,
+  "author_death_ce": 1870,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1287NasifNasraniYaziji.MajmacBahrayn.Shamela0000189-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1287NasifNasraniYaziji/1287NasifNasraniYaziji.MajmacBahrayn/1287NasifNasraniYaziji.MajmacBahrayn.Shamela0000189-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1287/1287NasifNasraniYaziji.MajmacBahrayn.Shamela0000189-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1287NasifNasraniYaziji/1287NasifNasraniYaziji.MajmacBahrayn/1287NasifNasraniYaziji.MajmacBahrayn.Shamela0000189-ara1",
+      "size_bytes": 392900,
+      "checksum_sha256": "eedd38b16756dea53204d267642fcf8c36ece481bd1635ad7d60ff5347a0ce58",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "المطبعة الأدبية، بيروت"
+    }
+  ]
+}

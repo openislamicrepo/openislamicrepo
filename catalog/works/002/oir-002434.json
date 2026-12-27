@@ -1,0 +1,72 @@
+{
+  "id": "oir-002434",
+  "slug": "0461-ibn-husayn-sughdi-nutaf-fifatawa",
+  "title": {
+    "canonical": "Nutaf Fifatawa",
+    "ar": "النتف في الفتاوى"
+  },
+  "author": {
+    "canonical": "Ibn Husayn Sughdi",
+    "ar": "السغدي"
+  },
+  "aliases": [],
+  "author_death_hijri": 461,
+  "author_death_ce": 1069,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0461IbnHusaynSughdi.NutafFifatawa.JK000282-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0461IbnHusaynSughdi/0461IbnHusaynSughdi.NutafFifatawa/0461IbnHusaynSughdi.NutafFifatawa.JK000282-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0461/0461IbnHusaynSughdi.NutafFifatawa.JK000282-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0461IbnHusaynSughdi/0461IbnHusaynSughdi.NutafFifatawa/0461IbnHusaynSughdi.NutafFifatawa.JK000282-ara1",
+      "size_bytes": 1250094,
+      "checksum_sha256": "813736f48452343ba53022653e0bb87155cdd9670b7edc4356f9141008b506ed",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "المحامي الدكتور صلاح الدين الناهي | عمان الأردن / بيروت لبنان | 1404 - 1984 | دار الفرقان / مؤسسة الرسالة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0461IbnHusaynSughdi.NutafFifatawa.Shamela0006178-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0461IbnHusaynSughdi/0461IbnHusaynSughdi.NutafFifatawa/0461IbnHusaynSughdi.NutafFifatawa.Shamela0006178-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0461/0461IbnHusaynSughdi.NutafFifatawa.Shamela0006178-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0461IbnHusaynSughdi/0461IbnHusaynSughdi.NutafFifatawa/0461IbnHusaynSughdi.NutafFifatawa.Shamela0006178-ara1",
+      "size_bytes": 1256803,
+      "checksum_sha256": "8d23450c32f77029785f3955405914a1c59876b1feaa4f9fb2437923c1461280",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "المحامي الدكتور صلاح الدين الناهي | دار الفرقان / مؤسسة الرسالة - عمان الأردن / بيروت لبنان"
+    }
+  ]
+}

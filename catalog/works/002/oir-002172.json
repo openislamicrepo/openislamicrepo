@@ -1,0 +1,49 @@
+{
+  "id": "oir-002172",
+  "slug": "0435-muhallab-andalusi-mukhtasar-nasih",
+  "title": {
+    "canonical": "Mukhtasar Nasih",
+    "ar": "المختصر النصيح في تهذيب الكتاب الجامع الصحيح"
+  },
+  "author": {
+    "canonical": "Muhallab Andalusi",
+    "ar": "المهلب بن أحمد بن أبي صفرة أسيد بن عبد الله الأسدي الأندلسي، المريي"
+  },
+  "aliases": [],
+  "author_death_hijri": 435,
+  "author_death_ce": 1044,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith-commentary",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0435MuhallabAndalusi.MukhtasarNasih.Shamela0037837-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0435MuhallabAndalusi/0435MuhallabAndalusi.MukhtasarNasih/0435MuhallabAndalusi.MukhtasarNasih.Shamela0037837-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0435/0435MuhallabAndalusi.MukhtasarNasih.Shamela0037837-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0435MuhallabAndalusi/0435MuhallabAndalusi.MukhtasarNasih/0435MuhallabAndalusi.MukhtasarNasih.Shamela0037837-ara1",
+      "size_bytes": 2897541,
+      "checksum_sha256": "be43a15ac08d2bebee961785f6ddbf940d99b33defdffbc96d391037ad954a95",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أحمد بن فارس السلوم | دار التوحيد، دار أهل السنة - الرياض"
+    }
+  ]
+}

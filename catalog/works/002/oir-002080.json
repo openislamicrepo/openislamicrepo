@@ -1,0 +1,48 @@
+{
+  "id": "oir-002080",
+  "slug": "0428-ibn-sina-najat",
+  "title": {
+    "canonical": "Najat"
+  },
+  "author": {
+    "canonical": "Abu Ali ibn Sina",
+    "ar": "أبو علي ابن سينا",
+    "tr": "İbn Sînâ"
+  },
+  "aliases": [],
+  "author_death_hijri": 428,
+  "author_death_ce": 1037,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0428IbnSina.Najat.MP002-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0428IbnSina/0428IbnSina.Najat/0428IbnSina.Najat.MP002-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0428/0428IbnSina.Najat.MP002-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0428IbnSina/0428IbnSina.Najat/0428IbnSina.Najat.MP002-ara1",
+      "size_bytes": 810778,
+      "checksum_sha256": "c7bb2d967a553928c13239d344e8f2ce899dfb336eb5711537694600e4cc0c39",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

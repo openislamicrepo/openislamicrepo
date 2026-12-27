@@ -1,0 +1,74 @@
+{
+  "id": "oir-005280",
+  "slug": "0864-radi-din-ghazzi-bahjat-nazirin",
+  "title": {
+    "canonical": "Bahjat al-Nazirin ila Tarajim al-Mutaakhkhirin min al-Shafiiya al-Bariin",
+    "ar": "بهجة الناظرين إلى تراجم المتأخرين من الشافعية البارعين"
+  },
+  "author": {
+    "canonical": "Radi Din Ghazzi",
+    "ar": "رضي الدين أبو البركات محمد بن أحمد بن عبد الله الغزي العامري الشافعي"
+  },
+  "aliases": [
+    "Bahjat Nazirin"
+  ],
+  "author_death_hijri": 864,
+  "author_death_ce": 1460,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0864RadiDinGhazzi.BahjatNazirin.Sham19Y0020578-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0864RadiDinGhazzi/0864RadiDinGhazzi.BahjatNazirin/0864RadiDinGhazzi.BahjatNazirin.Sham19Y0020578-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0864/0864RadiDinGhazzi.BahjatNazirin.Sham19Y0020578-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0864RadiDinGhazzi/0864RadiDinGhazzi.BahjatNazirin/0864RadiDinGhazzi.BahjatNazirin.Sham19Y0020578-ara1.completed",
+      "size_bytes": 460214,
+      "checksum_sha256": "2df871a4e9fc105749546dd9f9729b029f20f79a7dccb9dac335b800a0a6516f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://worldcat.org/en/title/45642142 | الأولى، 1421 ه - 2000 م | دار ابن حزم للطباعة والنشر والتوزيع، بيروت - لبنان"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0864RadiDinGhazzi.BahjatNazirin.MMS00025-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0864RadiDinGhazzi/0864RadiDinGhazzi.BahjatNazirin/0864RadiDinGhazzi.BahjatNazirin.MMS00025-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0864/0864RadiDinGhazzi.BahjatNazirin.MMS00025-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0864RadiDinGhazzi/0864RadiDinGhazzi.BahjatNazirin/0864RadiDinGhazzi.BahjatNazirin.MMS00025-ara1",
+      "size_bytes": 446602,
+      "checksum_sha256": "e0112477cc68eaabdee5f46787f90ac66c93ecd86336f4b824b7b92be8d483fc",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "Abū Yaḥya ʿAbd Allah al-Kandarī | Beirut | Dār Ibn Ḥazm"
+    }
+  ]
+}

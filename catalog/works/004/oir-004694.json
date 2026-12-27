@@ -1,0 +1,49 @@
+{
+  "id": "oir-004694",
+  "slug": "0770-ibn-allama-hilli-idah-fawaid",
+  "title": {
+    "canonical": "Idah Fawaid",
+    "ar": "إيضاح الفوائد"
+  },
+  "author": {
+    "canonical": "Ibn Allama Hilli",
+    "ar": "ابن العلامة"
+  },
+  "aliases": [],
+  "author_death_hijri": 770,
+  "author_death_ce": 1369,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0770IbnCallamaHilli.IdahFawaid.Shia000111Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0770IbnCallamaHilli/0770IbnCallamaHilli.IdahFawaid/0770IbnCallamaHilli.IdahFawaid.Shia000111Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0770/0770IbnCallamaHilli.IdahFawaid.Shia000111Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0770IbnCallamaHilli/0770IbnCallamaHilli.IdahFawaid/0770IbnCallamaHilli.IdahFawaid.Shia000111Vols-ara1",
+      "size_bytes": 7587974,
+      "checksum_sha256": "3aed2726feed351032bafd645457709bd4241b6fe3a50d81508631b300ad26fa",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "تعليق : السيد حسين الموسوي الكرماني ، الشيخ علي پناه الإشتهاردي ، الشيخ عبد الرحيم البروجردي | 1387"
+    }
+  ]
+}

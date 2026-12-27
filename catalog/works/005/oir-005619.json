@@ -1,0 +1,50 @@
+{
+  "id": "oir-005619",
+  "slug": "0911-suyuti-wushshah",
+  "title": {
+    "canonical": "Wushshah"
+  },
+  "author": {
+    "canonical": "Jalal al-Din al-Suyuti",
+    "ar": "جلال الدين السيوطي",
+    "tr": "Celâleddin es-Süyûtî"
+  },
+  "aliases": [],
+  "author_death_hijri": 911,
+  "author_death_ce": 1505,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0911Suyuti.Wushshah.Kraken22021802055302-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0911Suyuti/0911Suyuti.Wushshah/0911Suyuti.Wushshah.Kraken22021802055302-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0911/0911Suyuti.Wushshah.Kraken22021802055302-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0911Suyuti/0911Suyuti.Wushshah/0911Suyuti.Wushshah.Kraken22021802055302-ara1",
+      "size_bytes": 226298,
+      "checksum_sha256": "a6fdb85fd2e9bc0f4437aad13a2d34c38baaac4ed3e539ac715666923e73c6a6",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/929504168",
+      "uncorrected_ocr": true
+    }
+  ]
+}

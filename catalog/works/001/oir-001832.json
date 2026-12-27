@@ -1,0 +1,74 @@
+{
+  "id": "oir-001832",
+  "slug": "0400-ibn-jarir-tabari-saghir-nawadir-mujizat",
+  "title": {
+    "canonical": "Nawadir Mujizat",
+    "ar": "نوادر المعجزات في مناقب الأئمة الهداة(ع)"
+  },
+  "author": {
+    "canonical": "Ibn Jarir Tabari Saghir",
+    "ar": "محمد بن جرير الطبري ( الشيعي)"
+  },
+  "aliases": [
+    "نوادر المعجزات"
+  ],
+  "author_death_hijri": 400,
+  "author_death_ce": 1010,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0400IbnJarirTabariSaghir.NawadirMucjizat.Masaha003034-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0400IbnJarirTabariSaghir/0400IbnJarirTabariSaghir.NawadirMucjizat/0400IbnJarirTabariSaghir.NawadirMucjizat.Masaha003034-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0400/0400IbnJarirTabariSaghir.NawadirMucjizat.Masaha003034-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0400IbnJarirTabariSaghir/0400IbnJarirTabariSaghir.NawadirMucjizat/0400IbnJarirTabariSaghir.NawadirMucjizat.Masaha003034-ara1",
+      "size_bytes": 348514,
+      "checksum_sha256": "cb8d7c4f1c40a18936da5cb92508a01d53917b30e9137ea0d634c854cdcdd8ee",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دليلنا"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0400IbnJarirTabariSaghir.NawadirMucjizat.Shia001287-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0400IbnJarirTabariSaghir/0400IbnJarirTabariSaghir.NawadirMucjizat/0400IbnJarirTabariSaghir.NawadirMucjizat.Shia001287-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0400/0400IbnJarirTabariSaghir.NawadirMucjizat.Shia001287-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0400IbnJarirTabariSaghir/0400IbnJarirTabariSaghir.NawadirMucjizat/0400IbnJarirTabariSaghir.NawadirMucjizat.Shia001287-ara1",
+      "size_bytes": 531973,
+      "checksum_sha256": "4f58619d28eceed113230ddfab26c5688ae0775da8299c2e8ee6344194ddf8d0",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مؤسسة الإمام المهدي (ع) | 1410"
+    }
+  ]
+}

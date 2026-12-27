@@ -1,0 +1,73 @@
+{
+  "id": "oir-002248",
+  "slug": "0444-abu-fadl-ibn-mahdi-dhikr-shuyukh",
+  "title": {
+    "canonical": "Dhikr Shuyukh",
+    "ar": "جزء فيه ذكر شيوخ الشريف ابن المهدي محمد بن العباس ابن المهدي وذكر حالهم وتاريخ وفاتهم ومختار حديثهم وغير ذلك"
+  },
+  "author": {
+    "canonical": "Abu Fadl Ibn Mahdi",
+    "ar": "أبو الفضل بن المهدي"
+  },
+  "aliases": [
+    "ذكر شيوخ الشريف أبي الفضل ابن المهدي"
+  ],
+  "author_death_hijri": 444,
+  "author_death_ce": 1052,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0444AbuFadlIbnMahdi.DhikrShuyukh.ShamAY0033644-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0444AbuFadlIbnMahdi/0444AbuFadlIbnMahdi.DhikrShuyukh/0444AbuFadlIbnMahdi.DhikrShuyukh.ShamAY0033644-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0444/0444AbuFadlIbnMahdi.DhikrShuyukh.ShamAY0033644-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0444AbuFadlIbnMahdi/0444AbuFadlIbnMahdi.DhikrShuyukh/0444AbuFadlIbnMahdi.DhikrShuyukh.ShamAY0033644-ara1.completed",
+      "size_bytes": 105340,
+      "checksum_sha256": "4b07e5a425f3d5759584625dbf9ec5c40f67cb1a50c7da9b3693103946d8bdb3",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الله محمد الكندري | الأولى 1431 ه - 2010 م | دار البشائر الإسلامية [طبع ضمن سلسلة لقاء العشر الأواخر بالمسجد الحرام (145)]"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0444AbuFadlIbnMahdi.DhikrShuyukh.Shamela0021641-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0444AbuFadlIbnMahdi/0444AbuFadlIbnMahdi.DhikrShuyukh/0444AbuFadlIbnMahdi.DhikrShuyukh.Shamela0021641-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0444/0444AbuFadlIbnMahdi.DhikrShuyukh.Shamela0021641-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0444AbuFadlIbnMahdi/0444AbuFadlIbnMahdi.DhikrShuyukh/0444AbuFadlIbnMahdi.DhikrShuyukh.Shamela0021641-ara1",
+      "size_bytes": 100380,
+      "checksum_sha256": "56bddcf9c55eb1775375f95f571fd3ebc1458397ac258694ab6f24b019760136",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

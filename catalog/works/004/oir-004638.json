@@ -1,0 +1,98 @@
+{
+  "id": "oir-004638",
+  "slug": "0762-ibn-yusuf-zaylai-nasb-raya",
+  "title": {
+    "canonical": "Nasb Raya",
+    "ar": "نصب الراية لأحاديث الهداية"
+  },
+  "author": {
+    "canonical": "Ibn Yusuf Zaylai",
+    "ar": "جمال الدين أبو محمد عبد الله بن يوسف بن محمد الزيلعي"
+  },
+  "aliases": [
+    "نصب الراية لأحاديث الهداية مع حاشيته بغية الألمعي في تخريج الزيلعي",
+    "نصب الراية"
+  ],
+  "author_death_hijri": 762,
+  "author_death_ce": 1361,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0762IbnYusufZaylaci.NasbRaya.JK000471-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0762IbnYusufZaylaci/0762IbnYusufZaylaci.NasbRaya/0762IbnYusufZaylaci.NasbRaya.JK000471-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0762/0762IbnYusufZaylaci.NasbRaya.JK000471-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0762IbnYusufZaylaci/0762IbnYusufZaylaci.NasbRaya/0762IbnYusufZaylaci.NasbRaya.JK000471-ara1",
+      "size_bytes": 5502530,
+      "checksum_sha256": "ef6688d1e57f7becd5e78ae41da5a4e2e64dd5d4bf041acfa773472c3d009c17",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد يوسف البنوري | مصر | 1357 | دار الحديث"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0762IbnYusufZaylaci.NasbRaya.Shamela0011428-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0762IbnYusufZaylaci/0762IbnYusufZaylaci.NasbRaya/0762IbnYusufZaylaci.NasbRaya.Shamela0011428-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0762/0762IbnYusufZaylaci.NasbRaya.Shamela0011428-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0762IbnYusufZaylaci/0762IbnYusufZaylaci.NasbRaya/0762IbnYusufZaylaci.NasbRaya.Shamela0011428-ara1",
+      "size_bytes": 5976032,
+      "checksum_sha256": "bf5c6e1a6037f0e363490d18b38cae00b7f4c6b9d71db79c46ecc5d921ee2c81",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد عوامة | مؤسسة الريان للطباعة والنشر - بيروت -لبنان/ دار القبلة للثقافة الإسلامية- جدة - السعودية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0762IbnYusufZaylaci.NasbRaya.Shia002222Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0762IbnYusufZaylaci/0762IbnYusufZaylaci.NasbRaya/0762IbnYusufZaylaci.NasbRaya.Shia002222Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0762/0762IbnYusufZaylaci.NasbRaya.Shia002222Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0762IbnYusufZaylaci/0762IbnYusufZaylaci.NasbRaya/0762IbnYusufZaylaci.NasbRaya.Shia002222Vols-ara1",
+      "size_bytes": 5675308,
+      "checksum_sha256": "21cd9e2c94056091bbfd2d60dfcfe76b057770aa7bd02bb9b76992bf6058fff2",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "اعتنى بهما : أيمن صالح شعبان | 1415 - 1995 م"
+    }
+  ]
+}

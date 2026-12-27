@@ -170,6 +170,13 @@
           "type": "string",
           "minLength": 1
         },
+        "edition_note": {
+          "type": "string",
+          "minLength": 1
+        },
+        "uncorrected_ocr": {
+          "type": "boolean"
+        },
         "commercial_use": {
           "enum": [
             true,
@@ -278,7 +285,8 @@
         "literature",
         "grammar",
         "lexicography",
-        "bibliography"
+        "bibliography",
+        "other"
       ]
     },
     "original_language": {
@@ -317,6 +325,9 @@
           }
         }
       }
+    },
+    "generated": {
+      "type": "boolean"
     },
     "sources": {
       "type": "array",

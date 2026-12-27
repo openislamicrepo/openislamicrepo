@@ -1,0 +1,72 @@
+{
+  "id": "oir-003249",
+  "slug": "0597-ibn-jawzi-daf-shubah-tashbih",
+  "title": {
+    "canonical": "Daf Shubah Tashbih",
+    "ar": "دفع شبه التشبيه بأكف التنزيه"
+  },
+  "author": {
+    "canonical": "Ibn al-Jawzi",
+    "ar": "ابن الجوزي"
+  },
+  "aliases": [],
+  "author_death_hijri": 597,
+  "author_death_ce": 1201,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0597IbnJawzi.DafcShubahTashbih.JK001469-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0597IbnJawzi/0597IbnJawzi.DafcShubahTashbih/0597IbnJawzi.DafcShubahTashbih.JK001469-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0597/0597IbnJawzi.DafcShubahTashbih.JK001469-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0597IbnJawzi/0597IbnJawzi.DafcShubahTashbih/0597IbnJawzi.DafcShubahTashbih.JK001469-ara1",
+      "size_bytes": 195231,
+      "checksum_sha256": "415b38e628e13941cd230ba084e9ea1864856fa4cd2e2249a38721abaa3f33d5",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "حسن السقاف | الأردن | 1413هـ - 1992م | دار الإمام النووي"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0597IbnJawzi.DafcShubahTashbih.Shia002178-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0597IbnJawzi/0597IbnJawzi.DafcShubahTashbih/0597IbnJawzi.DafcShubahTashbih.Shia002178-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0597/0597IbnJawzi.DafcShubahTashbih.Shia002178-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0597IbnJawzi/0597IbnJawzi.DafcShubahTashbih/0597IbnJawzi.DafcShubahTashbih.Shia002178-ara1",
+      "size_bytes": 634425,
+      "checksum_sha256": "e5d162bd34af4520286f35cbb264123e39f4839e7882f46c0827a4aee45c274a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "تحقيق وتقديم : حسن السقاف | 1413 - 1992 م"
+    }
+  ]
+}

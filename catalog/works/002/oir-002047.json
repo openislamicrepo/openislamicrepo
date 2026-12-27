@@ -1,0 +1,49 @@
+{
+  "id": "oir-002047",
+  "slug": "0425-ibn-yasir-jawbari-ahadith",
+  "title": {
+    "canonical": "Ahadith",
+    "ar": "أحاديث أبي الحسن الجوبري"
+  },
+  "author": {
+    "canonical": "Ibn Yasir Jawbari",
+    "ar": "أبو الحسن عبد الرحمن بن ياسر الجوبري"
+  },
+  "aliases": [],
+  "author_death_hijri": 425,
+  "author_death_ce": 1034,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0425IbnYasirJawbari.Ahadith.Shamela0029814-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0425IbnYasirJawbari/0425IbnYasirJawbari.Ahadith/0425IbnYasirJawbari.Ahadith.Shamela0029814-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0425/0425IbnYasirJawbari.Ahadith.Shamela0029814-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0425IbnYasirJawbari/0425IbnYasirJawbari.Ahadith/0425IbnYasirJawbari.Ahadith.Shamela0029814-ara1",
+      "size_bytes": 12661,
+      "checksum_sha256": "c14d083fb705e383f0eb34bdd022db06c1f24a8ea25f032a1f4faa301a7e18ca",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مخطوط نشر في برنامج جوامع الكلم المجاني التابع لموقع الشبكة الإسلامية"
+    }
+  ]
+}

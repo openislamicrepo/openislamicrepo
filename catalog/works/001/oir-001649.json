@@ -1,0 +1,72 @@
+{
+  "id": "oir-001649",
+  "slug": "0384-abu-hasan-rummani-risalat-hudud",
+  "title": {
+    "canonical": "Risalat Hudud",
+    "ar": "رسالة الحدود"
+  },
+  "author": {
+    "canonical": "al-Rummani",
+    "ar": "الرماني"
+  },
+  "aliases": [],
+  "author_death_hijri": 384,
+  "author_death_ce": 994,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "grammar",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0384AbuHasanRummani.RisalatHudud.JK006988-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0384AbuHasanRummani/0384AbuHasanRummani.RisalatHudud/0384AbuHasanRummani.RisalatHudud.JK006988-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0384/0384AbuHasanRummani.RisalatHudud.JK006988-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0384AbuHasanRummani/0384AbuHasanRummani.RisalatHudud/0384AbuHasanRummani.RisalatHudud.JK006988-ara1.completed",
+      "size_bytes": 28865,
+      "checksum_sha256": "8f3adc0e85083b8c013aca28772f7c868aaf6a1c178de8b72985da4e92aef0a7",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/4771444716 | إبراهيم السامرائي | عمان | دار الفكر"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0384AbuHasanRummani.RisalatHudud.Shamela0006981-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0384AbuHasanRummani/0384AbuHasanRummani.RisalatHudud/0384AbuHasanRummani.RisalatHudud.Shamela0006981-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0384/0384AbuHasanRummani.RisalatHudud.Shamela0006981-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0384AbuHasanRummani/0384AbuHasanRummani.RisalatHudud/0384AbuHasanRummani.RisalatHudud.Shamela0006981-ara1",
+      "size_bytes": 29592,
+      "checksum_sha256": "db17c752ca3d96cfa2bfa4380ba57fe90449166e289d8903fa61f2a8cd43fea5",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/4771444716 | إبراهيم السامرائي | دار الفكر - عمان"
+    }
+  ]
+}

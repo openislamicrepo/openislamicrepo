@@ -1,0 +1,49 @@
+{
+  "id": "oir-001016",
+  "slug": "0307-ibn-khalaf-duri-dhamm-liwat",
+  "title": {
+    "canonical": "Dhamm Liwat",
+    "ar": "ذم اللواط"
+  },
+  "author": {
+    "canonical": "Ibn Khalaf Duri",
+    "ar": "أبو محمد الهيثم بن خلف الدوري"
+  },
+  "aliases": [],
+  "author_death_hijri": 307,
+  "author_death_ce": 919,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0307IbnKhalafDuri.DhammLiwat.ShamAY0035245-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0307IbnKhalafDuri/0307IbnKhalafDuri.DhammLiwat/0307IbnKhalafDuri.DhammLiwat.ShamAY0035245-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0307/0307IbnKhalafDuri.DhammLiwat.ShamAY0035245-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0307IbnKhalafDuri/0307IbnKhalafDuri.DhammLiwat/0307IbnKhalafDuri.DhammLiwat.ShamAY0035245-ara1",
+      "size_bytes": 52918,
+      "checksum_sha256": "d905e76b6ffa89b399d38a3bbf53eb40b2427319f87fd8eb2c04d5779d8f5101",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "خالد علي محمد | الأولى 1409ه | مكتبة الصفحات الذهبية - الرياض"
+    }
+  ]
+}

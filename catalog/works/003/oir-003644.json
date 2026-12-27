@@ -1,0 +1,48 @@
+{
+  "id": "oir-003644",
+  "slug": "0643-ibn-umar-maqdisi-juz",
+  "title": {
+    "canonical": "Juz",
+    "ar": "جزء عبد الله بن عمر بن أبي بكر المقدسي"
+  },
+  "author": {
+    "canonical": "Ibn Umar al-Maqdisi",
+    "ar": "ابن عمر المقدسي"
+  },
+  "aliases": [],
+  "author_death_hijri": 643,
+  "author_death_ce": 1245,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0643IbnCumarMaqdisi.Juz.ShamAY0032774-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0643IbnCumarMaqdisi/0643IbnCumarMaqdisi.Juz/0643IbnCumarMaqdisi.Juz.ShamAY0032774-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0643/0643IbnCumarMaqdisi.Juz.ShamAY0032774-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0643IbnCumarMaqdisi/0643IbnCumarMaqdisi.Juz/0643IbnCumarMaqdisi.Juz.ShamAY0032774-ara1",
+      "size_bytes": 27893,
+      "checksum_sha256": "018fab57311137f4c937705725d3af647fccf619b176852e8fcf637c0e0ae9d5",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

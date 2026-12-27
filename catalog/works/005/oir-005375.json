@@ -1,0 +1,74 @@
+{
+  "id": "oir-005375",
+  "slug": "0896-ibn-ali-ibn-azraq-gharnati-badai-silk",
+  "title": {
+    "canonical": "Badai Silk",
+    "ar": "بدائع السلك 1-2(م)"
+  },
+  "author": {
+    "canonical": "Ibn Ali Ibn Azraq Gharnati",
+    "ar": "الأزرق"
+  },
+  "aliases": [
+    "بدائع السلك في طبائع الملك"
+  ],
+  "author_death_hijri": 896,
+  "author_death_ce": 1491,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0896IbnCaliIbnAzraqGharnati.BadaicSilk.JK001412-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0896IbnCaliIbnAzraqGharnati/0896IbnCaliIbnAzraqGharnati.BadaicSilk/0896IbnCaliIbnAzraqGharnati.BadaicSilk.JK001412-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0896/0896IbnCaliIbnAzraqGharnati.BadaicSilk.JK001412-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0896IbnCaliIbnAzraqGharnati/0896IbnCaliIbnAzraqGharnati.BadaicSilk/0896IbnCaliIbnAzraqGharnati.BadaicSilk.JK001412-ara1",
+      "size_bytes": 1698346,
+      "checksum_sha256": "ea9e60216611c849d991ea51c23f658a43990438b419a5e24ca5c0a6f3d44904",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د.علي سامي النشار | العراق | وزارة الإعلام"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0896IbnCaliIbnAzraqGharnati.BadaicSilk.Shamela0007236-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0896IbnCaliIbnAzraqGharnati/0896IbnCaliIbnAzraqGharnati.BadaicSilk/0896IbnCaliIbnAzraqGharnati.BadaicSilk.Shamela0007236-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0896/0896IbnCaliIbnAzraqGharnati.BadaicSilk.Shamela0007236-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0896IbnCaliIbnAzraqGharnati/0896IbnCaliIbnAzraqGharnati.BadaicSilk/0896IbnCaliIbnAzraqGharnati.BadaicSilk.Shamela0007236-ara1",
+      "size_bytes": 1699763,
+      "checksum_sha256": "5d8c6d2d22baf2b9d5eae92fec8819a167a010ec0ac2fa0213fbd8e724a19171",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. علي سامي النشار | وزارة الإعلام - العراق"
+    }
+  ]
+}

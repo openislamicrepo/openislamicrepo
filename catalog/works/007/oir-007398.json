@@ -1,0 +1,49 @@
+{
+  "id": "oir-007398",
+  "slug": "1368-ali-jarim-nahw-wadih",
+  "title": {
+    "canonical": "Nahw Wadih",
+    "ar": "النحو الواضح في قواعد اللغة العربية"
+  },
+  "author": {
+    "canonical": "Ali Jarim",
+    "ar": "علي الجارم"
+  },
+  "aliases": [],
+  "author_death_hijri": 1368,
+  "author_death_ce": 1949,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "grammar",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1368CaliJarim.NahwWadih.Shamela0010018-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1368CaliJarim/1368CaliJarim.NahwWadih/1368CaliJarim.NahwWadih.Shamela0010018-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1368/1368CaliJarim.NahwWadih.Shamela0010018-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1368CaliJarim/1368CaliJarim.NahwWadih/1368CaliJarim.NahwWadih.Shamela0010018-ara1",
+      "size_bytes": 1198463,
+      "checksum_sha256": "8b9ad2e547c7171b31418bb156e77b1cde850e07b131e08b5be238b0fecb11f7",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الدار المصرية السعودية للطباعة والنشر والتوزيع"
+    }
+  ]
+}

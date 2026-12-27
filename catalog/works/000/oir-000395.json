@@ -1,0 +1,72 @@
+{
+  "id": "oir-000395",
+  "slug": "0234-ali-ibn-madini-tasmiyat-man-ruwiya",
+  "title": {
+    "canonical": "Tasmiyat Man Ruwiya",
+    "ar": "تسمية من روي عنه من أولاد العشرة"
+  },
+  "author": {
+    "canonical": "Ali Ibn Madini",
+    "ar": "علي بن عبد الله بن جعفر السعدي بالولاء المديني، البصري، أبو الحسن"
+  },
+  "aliases": [],
+  "author_death_hijri": 234,
+  "author_death_ce": 849,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0234CaliIbnMadini.TasmiyatManRuwiya.JK000504-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0234CaliIbnMadini/0234CaliIbnMadini.TasmiyatManRuwiya/0234CaliIbnMadini.TasmiyatManRuwiya.JK000504-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0234/0234CaliIbnMadini.TasmiyatManRuwiya.JK000504-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0234CaliIbnMadini/0234CaliIbnMadini.TasmiyatManRuwiya/0234CaliIbnMadini.TasmiyatManRuwiya.JK000504-ara1",
+      "size_bytes": 62289,
+      "checksum_sha256": "b3083c8d7eee208dbdd577d089ad08d5112028bf0c2bed9f711381a2e9516040",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/23932364 | د. علي محمد جماز | الكويت | 1402 - 1982 | دار القلم"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0234CaliIbnMadini.TasmiyatManRuwiya.Shamela0005893-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0234CaliIbnMadini/0234CaliIbnMadini.TasmiyatManRuwiya/0234CaliIbnMadini.TasmiyatManRuwiya.Shamela0005893-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0234/0234CaliIbnMadini.TasmiyatManRuwiya.Shamela0005893-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0234CaliIbnMadini/0234CaliIbnMadini.TasmiyatManRuwiya/0234CaliIbnMadini.TasmiyatManRuwiya.Shamela0005893-ara1",
+      "size_bytes": 67232,
+      "checksum_sha256": "ff9f2d24385abb72dc39e9739fa9b4118f694fe8504cc1e266bf9be79d469c28",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/23932364 | د. علي محمد جماز | دار القلم - الكويت"
+    }
+  ]
+}

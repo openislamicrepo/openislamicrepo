@@ -1,0 +1,72 @@
+{
+  "id": "oir-000278",
+  "slug": "0200-abu-shis-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "ar": "ديوان أبو الشيص محمد"
+  },
+  "author": {
+    "canonical": "Abu Shis",
+    "ar": "أبو الشيص محمد"
+  },
+  "aliases": [
+    "ديوان أبي الشيص الخزاعي"
+  ],
+  "author_death_hijri": 200,
+  "author_death_ce": 816,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0200AbuShis.Diwan.JK007578-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0200AbuShis/0200AbuShis.Diwan/0200AbuShis.Diwan.JK007578-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0200/0200AbuShis.Diwan.JK007578-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0200AbuShis/0200AbuShis.Diwan/0200AbuShis.Diwan.JK007578-ara1",
+      "size_bytes": 44513,
+      "checksum_sha256": "8c6cf7e839714be29b87fb73d6909cc438b78d56e091139d1f11b8c881c5c91a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0200AbuShis.Diwan.ShamAY0037814-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0200AbuShis/0200AbuShis.Diwan/0200AbuShis.Diwan.ShamAY0037814-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0200/0200AbuShis.Diwan.ShamAY0037814-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0200AbuShis/0200AbuShis.Diwan/0200AbuShis.Diwan.ShamAY0037814-ara1",
+      "size_bytes": 42446,
+      "checksum_sha256": "27e4b1b8b829fa9fd5ed43469e21a2605927351613d3855b78e7113f5523d5c0",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

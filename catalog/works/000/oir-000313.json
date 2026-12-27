@@ -1,0 +1,70 @@
+{
+  "id": "oir-000313",
+  "slug": "0209-abu-ubayda-dibaj",
+  "title": {
+    "canonical": "Dibaj",
+    "ar": "كتاب الديباج"
+  },
+  "author": {
+    "canonical": "Abu Ubayda",
+    "ar": "أبو عبيدة"
+  },
+  "aliases": [],
+  "author_death_hijri": 209,
+  "author_death_ce": 824,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0209AbuCubayda.Dibaj.Shamela0000636-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0209AbuCubayda/0209AbuCubayda.Dibaj/0209AbuCubayda.Dibaj.Shamela0000636-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0209/0209AbuCubayda.Dibaj.Shamela0000636-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0209AbuCubayda/0209AbuCubayda.Dibaj/0209AbuCubayda.Dibaj.Shamela0000636-ara1.mARkdown",
+      "size_bytes": 143652,
+      "checksum_sha256": "d994e67a62712076ec1ea818b6f33ea839ed6ab94cde955b5e5f3276bd708499",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0209AbuCubayda.Dibaj.JK010636-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0209AbuCubayda/0209AbuCubayda.Dibaj/0209AbuCubayda.Dibaj.JK010636-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0209/0209AbuCubayda.Dibaj.JK010636-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0209AbuCubayda/0209AbuCubayda.Dibaj/0209AbuCubayda.Dibaj.JK010636-ara1",
+      "size_bytes": 143431,
+      "checksum_sha256": "58cb3a05629146ec16bb88c20b79adf78d41fded5a56bcd06693000756366b8e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

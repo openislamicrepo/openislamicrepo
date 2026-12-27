@@ -1,0 +1,48 @@
+{
+  "id": "oir-000676",
+  "slug": "0275-abu-hawari-umani-diraya",
+  "title": {
+    "canonical": "Diraya",
+    "ar": "كتاب الدراية تفسير العلامة أبي الحواري العماني"
+  },
+  "author": {
+    "canonical": "Abu al-Hawari al-Ama",
+    "ar": "أبو الحواري الأعمى"
+  },
+  "aliases": [],
+  "author_death_hijri": 275,
+  "author_death_ce": 888,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tafsir",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0275AbuHawariCumani.Diraya.ShamIbadiyya0000441-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0275AbuHawariCumani/0275AbuHawariCumani.Diraya/0275AbuHawariCumani.Diraya.ShamIbadiyya0000441-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0275/0275AbuHawariCumani.Diraya.ShamIbadiyya0000441-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0275AbuHawariCumani/0275AbuHawariCumani.Diraya/0275AbuHawariCumani.Diraya.ShamIbadiyya0000441-ara1",
+      "size_bytes": 626403,
+      "checksum_sha256": "afafd988c7afe22db8734b855c9025021a28178d58b5c12e19f6996648ede854",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "oir-006618",
+  "slug": "1270-ibn-muhammad-ihsai-hanafi-tanbih-afham",
+  "title": {
+    "canonical": "Tanbih Afham",
+    "ar": "جامع تفاسير الأحلام(تنبيه الأفهام بتأويل الأحلام)"
+  },
+  "author": {
+    "canonical": "Ibn Muhammad Ihsai Hanafi",
+    "ar": "أبو بكر محمد بن عمر الإحسائي"
+  },
+  "aliases": [],
+  "author_death_hijri": 1270,
+  "author_death_ce": 1854,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "science",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1270IbnMuhammadIhsaiHanafi.TanbihAfham.JK006853-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1270IbnMuhammadIhsaiHanafi/1270IbnMuhammadIhsaiHanafi.TanbihAfham/1270IbnMuhammadIhsaiHanafi.TanbihAfham.JK006853-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1270/1270IbnMuhammadIhsaiHanafi.TanbihAfham.JK006853-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1270IbnMuhammadIhsaiHanafi/1270IbnMuhammadIhsaiHanafi.TanbihAfham/1270IbnMuhammadIhsaiHanafi.TanbihAfham.JK006853-ara1",
+      "size_bytes": 385328,
+      "checksum_sha256": "5cc5f8293f5403f05872eff58fd70c5c815e2dbc40aeac283c6df3bc3d97e062",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الدوحة - قطر | 1408 هـ - 1988م | دار الثقافة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1270IbnMuhammadIhsaiHanafi.TanbihAfham.Shamela0010652-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1270IbnMuhammadIhsaiHanafi/1270IbnMuhammadIhsaiHanafi.TanbihAfham/1270IbnMuhammadIhsaiHanafi.TanbihAfham.Shamela0010652-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1270/1270IbnMuhammadIhsaiHanafi.TanbihAfham.Shamela0010652-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1270IbnMuhammadIhsaiHanafi/1270IbnMuhammadIhsaiHanafi.TanbihAfham/1270IbnMuhammadIhsaiHanafi.TanbihAfham.Shamela0010652-ara1",
+      "size_bytes": 381559,
+      "checksum_sha256": "c7e778ee42c773a1d9d36f6c0667c97bd01d527da29f356f811de794c4b94769",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دار الثقافة - الدوحة - قطر"
+    }
+  ]
+}

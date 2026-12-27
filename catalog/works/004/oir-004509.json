@@ -1,0 +1,49 @@
+{
+  "id": "oir-004509",
+  "slug": "0749-ibn-hafiz-mizzi-ahadith-sihah",
+  "title": {
+    "canonical": "Ahadith Sihah",
+    "ar": "الأحاديث الصحاح الغرائب للمزي"
+  },
+  "author": {
+    "canonical": "Ibn Hafiz Mizzi",
+    "ar": "عبد الرحمن بن يوسف بن الزكي عبد الرحمن زين الدين أبو الفرج (ابن الحافظ جمال الدين المزي)"
+  },
+  "aliases": [],
+  "author_death_hijri": 749,
+  "author_death_ce": 1348,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0749IbnHafizMizzi.AhadithSihah.Shamela0009709-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0749IbnHafizMizzi/0749IbnHafizMizzi.AhadithSihah/0749IbnHafizMizzi.AhadithSihah.Shamela0009709-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0749/0749IbnHafizMizzi.AhadithSihah.Shamela0009709-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0749IbnHafizMizzi/0749IbnHafizMizzi.AhadithSihah/0749IbnHafizMizzi.AhadithSihah.Shamela0009709-ara1",
+      "size_bytes": 19185,
+      "checksum_sha256": "dfd7f829bbe526f400624e308879b362904b9821def381605a3c80c02000806e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "إبراهيم بن علي بن محمد آل كليب | مكتبة العبيكان، السعودية"
+    }
+  ]
+}

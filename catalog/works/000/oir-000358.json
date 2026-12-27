@@ -1,0 +1,49 @@
+{
+  "id": "oir-000358",
+  "slug": "0224-qasim-ibn-sallam-gharib-musannaf",
+  "title": {
+    "canonical": "Gharib Musannaf",
+    "ar": "الغريب المصنف"
+  },
+  "author": {
+    "canonical": "al-Qasim ibn Sallam",
+    "ar": "القاسم بن سلام"
+  },
+  "aliases": [],
+  "author_death_hijri": 224,
+  "author_death_ce": 839,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0224QasimIbnSallam.GharibMusannaf.Shamela0001536-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0224QasimIbnSallam/0224QasimIbnSallam.GharibMusannaf/0224QasimIbnSallam.GharibMusannaf.Shamela0001536-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0224/0224QasimIbnSallam.GharibMusannaf.Shamela0001536-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0224QasimIbnSallam/0224QasimIbnSallam.GharibMusannaf/0224QasimIbnSallam.GharibMusannaf.Shamela0001536-ara1",
+      "size_bytes": 198522,
+      "checksum_sha256": "04ce897b650a498791e319a3b5f4cb621860f8b9968695e07d243f0fe2adf022",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "صفوان عدنان داوودي | مجلة الجامعة الإسلامية بالمدينة المنورة"
+    }
+  ]
+}

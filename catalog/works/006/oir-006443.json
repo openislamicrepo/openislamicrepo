@@ -1,0 +1,72 @@
+{
+  "id": "oir-006443",
+  "slug": "1206-ibn-abd-wahhab-kashf-shubuhat",
+  "title": {
+    "canonical": "Kashf Shubuhat",
+    "ar": "كشف الشبهات"
+  },
+  "author": {
+    "canonical": "Ibn Abd Wahhab",
+    "ar": "محمد بن عبد الوهاب بن سليمان التميمي النجدي"
+  },
+  "aliases": [],
+  "author_death_hijri": 1206,
+  "author_death_ce": 1792,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1206IbnCabdWahhab.KashfShubuhat.JK006871-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1206IbnCabdWahhab/1206IbnCabdWahhab.KashfShubuhat/1206IbnCabdWahhab.KashfShubuhat.JK006871-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1206/1206IbnCabdWahhab.KashfShubuhat.JK006871-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1206IbnCabdWahhab/1206IbnCabdWahhab.KashfShubuhat/1206IbnCabdWahhab.KashfShubuhat.JK006871-ara1",
+      "size_bytes": 52441,
+      "checksum_sha256": "30b6b2ac7176316535d6566b6c1dee0bb12eeda61f6344cb0ec0ae3492896272",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "ناصر بن عبد الله الطريم ، سعود بن محمد البشر ، عبد الكريم اللاحم | الرياض | مطابع الرياض"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1206IbnCabdWahhab.KashfShubuhat.Shamela0030850-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1206IbnCabdWahhab/1206IbnCabdWahhab.KashfShubuhat/1206IbnCabdWahhab.KashfShubuhat.Shamela0030850-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1206/1206IbnCabdWahhab.KashfShubuhat.Shamela0030850-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1206IbnCabdWahhab/1206IbnCabdWahhab.KashfShubuhat/1206IbnCabdWahhab.KashfShubuhat.Shamela0030850-ara1",
+      "size_bytes": 55493,
+      "checksum_sha256": "87a66026671f4e5e16375e9146b6c5ac3fb57fb94ccc9dac63587bbe9c834fbc",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "وزارة الشؤون الإسلامية والأوقاف والدعوة والإرشاد - المملكة العربية السعودية"
+    }
+  ]
+}

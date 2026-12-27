@@ -1,0 +1,50 @@
+{
+  "id": "oir-004722",
+  "slug": "0774-ibn-kathir-jami-masanid",
+  "title": {
+    "canonical": "Jami Masanid",
+    "ar": "جامع المسانيد والسنن الهادي لأقوم سنن"
+  },
+  "author": {
+    "canonical": "Ismail ibn Umar ibn Kathir",
+    "ar": "إسماعيل بن عمر ابن كثير",
+    "tr": "İbn Kesîr"
+  },
+  "aliases": [],
+  "author_death_hijri": 774,
+  "author_death_ce": 1373,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0774IbnKathir.JamicMasanid.Shamela0021809-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0774IbnKathir/0774IbnKathir.JamicMasanid/0774IbnKathir.JamicMasanid.Shamela0021809-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0774/0774IbnKathir.JamicMasanid.Shamela0021809-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0774IbnKathir/0774IbnKathir.JamicMasanid/0774IbnKathir.JamicMasanid.Shamela0021809-ara1.mARkdown",
+      "size_bytes": 10144621,
+      "checksum_sha256": "18cc0433596b47e4fd4d47130ca9ee8c17bcaae8aa59ea2ec3a63ded25928c08",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/42385449 | د عبد الملك بن عبد الله الدهيش | دار خضر للطباعة والنشر والتوزيع بيروت - لبنان، طبع على نفقة المحقق ويطلب من مكتبة النهضة الحديثة - مكة المكرمة"
+    }
+  ]
+}

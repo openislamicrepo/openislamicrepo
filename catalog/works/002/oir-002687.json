@@ -1,0 +1,48 @@
+{
+  "id": "oir-002687",
+  "slug": "0500-multiple-opti-siyar-aba-batarika",
+  "title": {
+    "canonical": "Siyar Aba Batarika"
+  },
+  "author": {
+    "canonical": "Muallifun Aqbat mutaaddidun",
+    "ar": "مؤلفون أقباط متعددون"
+  },
+  "aliases": [],
+  "author_death_hijri": 500,
+  "author_death_ce": 1107,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0500MultipleCoptic.SiyarAbaBatarika.Kraken220321170803-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0500MultipleCoptic/0500MultipleCoptic.SiyarAbaBatarika/0500MultipleCoptic.SiyarAbaBatarika.Kraken220321170803-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0500/0500MultipleCoptic.SiyarAbaBatarika.Kraken220321170803-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0500MultipleCoptic/0500MultipleCoptic.SiyarAbaBatarika/0500MultipleCoptic.SiyarAbaBatarika.Kraken220321170803-ara1",
+      "size_bytes": 1784030,
+      "checksum_sha256": "b12a0f95121b5922b8793eaade20a549666a5fb3ddd4a85b79e6f263eab46d7e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "uncorrected_ocr": true
+    }
+  ]
+}

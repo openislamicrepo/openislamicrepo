@@ -1,0 +1,50 @@
+{
+  "id": "oir-004483",
+  "slug": "0748-dhahabi-tarjamat-abi-yusuf",
+  "title": {
+    "canonical": "Tarjamat Abi Yusuf",
+    "ar": "مناقب الإمام أبي حنيفة وصاحبيه"
+  },
+  "author": {
+    "canonical": "Shams al-Din al-Dhahabi",
+    "ar": "شمس الدين الذهبي",
+    "tr": "Şemseddin ez-Zehebî"
+  },
+  "aliases": [],
+  "author_death_hijri": 748,
+  "author_death_ce": 1348,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0748Dhahabi.TarjamatAbiYusuf.Shamela0010461BK2-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0748Dhahabi/0748Dhahabi.TarjamatAbiYusuf/0748Dhahabi.TarjamatAbiYusuf.Shamela0010461BK2-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0748/0748Dhahabi.TarjamatAbiYusuf.Shamela0010461BK2-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0748Dhahabi/0748Dhahabi.TarjamatAbiYusuf/0748Dhahabi.TarjamatAbiYusuf.Shamela0010461BK2-ara1.mARkdown",
+      "size_bytes": 25098,
+      "checksum_sha256": "718f48d345928c24ca8fa5cf5360615a7a11b7fcdb5a90d7d7b99af3836fc54a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/4771106866 | محمد زاهد الكوثري، أبو الوفاء الأفغاني | لجنة إحياء المعارف النعمانية، حيدر آباد الدكن بالهند"
+    }
+  ]
+}

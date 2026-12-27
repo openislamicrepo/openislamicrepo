@@ -1,0 +1,49 @@
+{
+  "id": "oir-006257",
+  "slug": "1122-muhammad-zurqani-sharh-ala-mawahib",
+  "title": {
+    "canonical": "Sharh Ala Mawahib",
+    "ar": "شرح الزرقاني على المواهب اللدنية بالمنح المحمدية"
+  },
+  "author": {
+    "canonical": "Muhammad Zurqani",
+    "ar": "محمد بن عبد الباقي بن يوسف الزرقاني"
+  },
+  "aliases": [],
+  "author_death_hijri": 1122,
+  "author_death_ce": 1710,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "sira",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1122MuhammadZurqani.SharhCalaMawahib.Shamela0026568-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1122MuhammadZurqani/1122MuhammadZurqani.SharhCalaMawahib/1122MuhammadZurqani.SharhCalaMawahib.Shamela0026568-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1122/1122MuhammadZurqani.SharhCalaMawahib.Shamela0026568-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1122MuhammadZurqani/1122MuhammadZurqani.SharhCalaMawahib/1122MuhammadZurqani.SharhCalaMawahib.Shamela0026568-ara1",
+      "size_bytes": 4153438,
+      "checksum_sha256": "ab277665e472c5f9900077d2a010d0b089093452a3f8bc6691c02e9f48d612ba",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دار الكتب العلمية"
+    }
+  ]
+}

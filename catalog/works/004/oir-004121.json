@@ -1,0 +1,48 @@
+{
+  "id": "oir-004121",
+  "slug": "0720-ibn-nashw-dimashqi-awali-wa-fawaid",
+  "title": {
+    "canonical": "Awali Wa Fawaid",
+    "ar": "الجزء الثاني من العوالي والفوائد المنتقاة عن مشائخ ابن النشو"
+  },
+  "author": {
+    "canonical": "Ibn Nashw Dimashqi",
+    "ar": "شرف الدين أبو الفتح محمد بن عبد الرحيم بن عباس القرشي ابن النشو"
+  },
+  "aliases": [],
+  "author_death_hijri": 720,
+  "author_death_ce": 1320,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0720IbnNashwDimashqi.CawaliWaFawaid.ShamAY0032918-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0720IbnNashwDimashqi/0720IbnNashwDimashqi.CawaliWaFawaid/0720IbnNashwDimashqi.CawaliWaFawaid.ShamAY0032918-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0720/0720IbnNashwDimashqi.CawaliWaFawaid.ShamAY0032918-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0720IbnNashwDimashqi/0720IbnNashwDimashqi.CawaliWaFawaid/0720IbnNashwDimashqi.CawaliWaFawaid.ShamAY0032918-ara1",
+      "size_bytes": 32955,
+      "checksum_sha256": "8e3dfad4ef13d3871abea6d801bb8763b56cbc79082a3175c4d65866f899724b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

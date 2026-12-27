@@ -1,0 +1,72 @@
+{
+  "id": "oir-004372",
+  "slug": "0739-birzali-mashyakha",
+  "title": {
+    "canonical": "Mashyakha",
+    "ar": "مشيخة أبي بكر بن أحمد بن عبد الدائم المقدسي الحنبلي"
+  },
+  "author": {
+    "canonical": "Birzali",
+    "ar": "القاسم بن محمد البرزالي الدمشقي"
+  },
+  "aliases": [],
+  "author_death_hijri": 739,
+  "author_death_ce": 1339,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0739Birzali.Mashyakha.Shamela0005724-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0739Birzali/0739Birzali.Mashyakha/0739Birzali.Mashyakha.Shamela0005724-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0739/0739Birzali.Mashyakha.Shamela0005724-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0739Birzali/0739Birzali.Mashyakha/0739Birzali.Mashyakha.Shamela0005724-ara1.completed",
+      "size_bytes": 79285,
+      "checksum_sha256": "e366943fc63bc82b975edbf08f6bc70cb1b10fde982d1ea1115c27abac399d22",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/4771279822 | إبراهيم صالح | دار البشائر - دمشق - سوريا"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0739Birzali.Mashyakha.JK001188-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0739Birzali/0739Birzali.Mashyakha/0739Birzali.Mashyakha.JK001188-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0739/0739Birzali.Mashyakha.JK001188-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0739Birzali/0739Birzali.Mashyakha/0739Birzali.Mashyakha.JK001188-ara1",
+      "size_bytes": 78729,
+      "checksum_sha256": "65ea3eccbedc96f4b56e1e4fffb2167523e807b748b4d4cf88dbb3e52ead089e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "إبراهيم صالح | دمشق - سوريا | 1417هـ - 1997م | دار البشائر"
+    }
+  ]
+}

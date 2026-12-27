@@ -1,0 +1,95 @@
+{
+  "id": "oir-001928",
+  "slug": "0413-shaykh-mufid-ashraf",
+  "title": {
+    "canonical": "Ashraf",
+    "ar": "الإشراف في عامّة فرائض أهل الإسلام"
+  },
+  "author": {
+    "canonical": "Shaykh Mufid",
+    "ar": "الشيخ المفيد"
+  },
+  "aliases": [
+    "الأشراف"
+  ],
+  "author_death_hijri": 413,
+  "author_death_ce": 1022,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0413ShaykhMufid.Ashraf.Masaha000976-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0413ShaykhMufid/0413ShaykhMufid.Ashraf/0413ShaykhMufid.Ashraf.Masaha000976-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0413/0413ShaykhMufid.Ashraf.Masaha000976-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0413ShaykhMufid/0413ShaykhMufid.Ashraf/0413ShaykhMufid.Ashraf.Masaha000976-ara1",
+      "size_bytes": 41158,
+      "checksum_sha256": "1bd02781c02b7ed41b6121b136c67534e3e1d480044c1a550b0ced1543830f84",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0413ShaykhMufid.Ashraf.Shia001296-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0413ShaykhMufid/0413ShaykhMufid.Ashraf/0413ShaykhMufid.Ashraf.Shia001296-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0413/0413ShaykhMufid.Ashraf.Shia001296-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0413ShaykhMufid/0413ShaykhMufid.Ashraf/0413ShaykhMufid.Ashraf.Shia001296-ara1",
+      "size_bytes": 55418,
+      "checksum_sha256": "005d98936af80490566ad765ca76e8469c3b9678c0ed60b525d932e8a9a65bdf",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "1414 - 1993 م"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0413ShaykhMufid.Ashraf.Zaydiyya0000307-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0413ShaykhMufid/0413ShaykhMufid.Ashraf/0413ShaykhMufid.Ashraf.Zaydiyya0000307-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0413/0413ShaykhMufid.Ashraf.Zaydiyya0000307-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0413ShaykhMufid/0413ShaykhMufid.Ashraf/0413ShaykhMufid.Ashraf.Zaydiyya0000307-ara1",
+      "size_bytes": 55351,
+      "checksum_sha256": "2d926f126048671ff8dbf6faaa67722294c8861ea4e57e13c62686a4de15a30e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

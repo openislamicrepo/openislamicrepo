@@ -1,0 +1,73 @@
+{
+  "id": "oir-002464",
+  "slug": "0463-khatib-baghdadi-fasl-li-wasl-mudraj-fi-naql",
+  "title": {
+    "canonical": "Fasl Li Wasl Mudraj Fi Naql",
+    "ar": "الفصل للوصل المدرج في النقل"
+  },
+  "author": {
+    "canonical": "al-Khatib al-Baghdadi",
+    "ar": "الخطيب البغدادي",
+    "tr": "Hatîb el-Bağdâdî"
+  },
+  "aliases": [],
+  "author_death_hijri": 463,
+  "author_death_ce": 1071,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0463KhatibBaghdadi.FaslLiWaslMudrajFiNaql.JK000720-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0463KhatibBaghdadi/0463KhatibBaghdadi.FaslLiWaslMudrajFiNaql/0463KhatibBaghdadi.FaslLiWaslMudrajFiNaql.JK000720-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0463/0463KhatibBaghdadi.FaslLiWaslMudrajFiNaql.JK000720-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0463KhatibBaghdadi/0463KhatibBaghdadi.FaslLiWaslMudrajFiNaql/0463KhatibBaghdadi.FaslLiWaslMudrajFiNaql.JK000720-ara1",
+      "size_bytes": 1098622,
+      "checksum_sha256": "fba193dc4cbe1f54d62361eea66e32d820ebf0bfd5b80fa145b74dda0ec78372",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد مطر الزهراني | الرياض | 1418 | دار الهجرة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0463KhatibBaghdadi.FaslLiWaslMudrajFiNaql.Shamela0010842-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0463KhatibBaghdadi/0463KhatibBaghdadi.FaslLiWaslMudrajFiNaql/0463KhatibBaghdadi.FaslLiWaslMudrajFiNaql.Shamela0010842-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0463/0463KhatibBaghdadi.FaslLiWaslMudrajFiNaql.Shamela0010842-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0463KhatibBaghdadi/0463KhatibBaghdadi.FaslLiWaslMudrajFiNaql/0463KhatibBaghdadi.FaslLiWaslMudrajFiNaql.Shamela0010842-ara1",
+      "size_bytes": 1300188,
+      "checksum_sha256": "4d688e9feeb10345940f550c7bb9accaad969b24bda43dfca9824ad0662e36f5",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد بن مطر الزهراني | دار الهجرة"
+    }
+  ]
+}

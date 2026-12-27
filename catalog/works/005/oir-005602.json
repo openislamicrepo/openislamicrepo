@@ -1,0 +1,98 @@
+{
+  "id": "oir-005602",
+  "slug": "0911-suyuti-tadrib-rawi",
+  "title": {
+    "canonical": "Tadrib Rawi",
+    "ar": "تدريب الراوي"
+  },
+  "author": {
+    "canonical": "Jalal al-Din al-Suyuti",
+    "ar": "جلال الدين السيوطي",
+    "tr": "Celâleddin es-Süyûtî"
+  },
+  "aliases": [
+    "تدريب الراوي في شرح تقريب النواوي"
+  ],
+  "author_death_hijri": 911,
+  "author_death_ce": 1505,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0911Suyuti.TadribRawi.JK000138-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0911Suyuti/0911Suyuti.TadribRawi/0911Suyuti.TadribRawi.JK000138-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0911/0911Suyuti.TadribRawi.JK000138-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0911Suyuti/0911Suyuti.TadribRawi/0911Suyuti.TadribRawi.JK000138-ara1",
+      "size_bytes": 1468852,
+      "checksum_sha256": "4e4d2aeefca71ed3b75f152b11fd1d33f680bd4a4584f3a7db215ddb213e4296",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الوهاب عبد اللطيف | الرياض | مكتبة الرياض الحديثة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0911Suyuti.TadribRawi.ShamAY0034038-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0911Suyuti/0911Suyuti.TadribRawi/0911Suyuti.TadribRawi.ShamAY0034038-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0911/0911Suyuti.TadribRawi.ShamAY0034038-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0911Suyuti/0911Suyuti.TadribRawi/0911Suyuti.TadribRawi.ShamAY0034038-ara1",
+      "size_bytes": 1432387,
+      "checksum_sha256": "707164ebddc3dcd6832d69de33a27a3ec57963a02f72ddce7056baca827401bc",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الوهاب عبد اللطيف | مكتبة الرياض الحديثة - الرياض"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0911Suyuti.TadribRawi.Shamela0009329-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0911Suyuti/0911Suyuti.TadribRawi/0911Suyuti.TadribRawi.Shamela0009329-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0911/0911Suyuti.TadribRawi.Shamela0009329-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0911Suyuti/0911Suyuti.TadribRawi/0911Suyuti.TadribRawi.Shamela0009329-ara1",
+      "size_bytes": 1685583,
+      "checksum_sha256": "e14f0da14beb9f0512a933bec54d3a2be45228214ccd14aea2e9ce3c29821fbd",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أبو قتيبة نظر محمد الفاريابي | دار طيبة"
+    }
+  ]
+}

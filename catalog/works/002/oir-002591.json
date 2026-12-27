@@ -1,0 +1,72 @@
+{
+  "id": "oir-002591",
+  "slug": "0482-abu-ishaq-habbal-wafayat-misriyyin",
+  "title": {
+    "canonical": "Wafayat Misriyyin",
+    "ar": "وفيات المصريين"
+  },
+  "author": {
+    "canonical": "al-Habbal",
+    "ar": "الهبال"
+  },
+  "aliases": [],
+  "author_death_hijri": 482,
+  "author_death_ce": 1089,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0482AbuIshaqHabbal.WafayatMisriyyin.JK000712-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0482AbuIshaqHabbal/0482AbuIshaqHabbal.WafayatMisriyyin/0482AbuIshaqHabbal.WafayatMisriyyin.JK000712-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0482/0482AbuIshaqHabbal.WafayatMisriyyin.JK000712-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0482AbuIshaqHabbal/0482AbuIshaqHabbal.WafayatMisriyyin/0482AbuIshaqHabbal.WafayatMisriyyin.JK000712-ara1.mARkdown",
+      "size_bytes": 65336,
+      "checksum_sha256": "93cdc73a54df8425ebf988865d9885ddae6d791e0b05c829252f174ecd282b9e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/4771275146 | محمود بن محمد الحداد | الرياض | 1408 | دار العاصمة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0482AbuIshaqHabbal.WafayatMisriyyin.Shamela0005871-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0482AbuIshaqHabbal/0482AbuIshaqHabbal.WafayatMisriyyin/0482AbuIshaqHabbal.WafayatMisriyyin.Shamela0005871-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0482/0482AbuIshaqHabbal.WafayatMisriyyin.Shamela0005871-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0482AbuIshaqHabbal/0482AbuIshaqHabbal.WafayatMisriyyin/0482AbuIshaqHabbal.WafayatMisriyyin.Shamela0005871-ara1",
+      "size_bytes": 69147,
+      "checksum_sha256": "57ee843e3ef06736cc4d7dd12bca22249dcf38b10f0bfccd506d08f035ccb4ab",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمود بن محمد الحداد | دار العاصمة - الرياض"
+    }
+  ]
+}

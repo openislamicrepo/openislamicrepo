@@ -1,0 +1,72 @@
+{
+  "id": "oir-001244",
+  "slug": "0334-ibn-hamdan-khusaybi-hidaya-kubra",
+  "title": {
+    "canonical": "Hidaya Kubra",
+    "ar": "الهداية الكبرى"
+  },
+  "author": {
+    "canonical": "Ibn Hamdan Khusaybi",
+    "ar": "حسين بن حمدان الخصيبي"
+  },
+  "aliases": [],
+  "author_death_hijri": 334,
+  "author_death_ce": 946,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0334IbnHamdanKhusaybi.HidayaKubra.Masaha002865-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0334IbnHamdanKhusaybi/0334IbnHamdanKhusaybi.HidayaKubra/0334IbnHamdanKhusaybi.HidayaKubra.Masaha002865-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0334/0334IbnHamdanKhusaybi.HidayaKubra.Masaha002865-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0334IbnHamdanKhusaybi/0334IbnHamdanKhusaybi.HidayaKubra/0334IbnHamdanKhusaybi.HidayaKubra.Masaha002865-ara1",
+      "size_bytes": 1045688,
+      "checksum_sha256": "c5aa192324621f79e78dfc73f5da16fe553b794a564427e1ab3490a52bc7695e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "البلاغ"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0334IbnHamdanKhusaybi.HidayaKubra.Shia001276-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0334IbnHamdanKhusaybi/0334IbnHamdanKhusaybi.HidayaKubra/0334IbnHamdanKhusaybi.HidayaKubra.Shia001276-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0334/0334IbnHamdanKhusaybi.HidayaKubra.Shia001276-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0334IbnHamdanKhusaybi/0334IbnHamdanKhusaybi.HidayaKubra/0334IbnHamdanKhusaybi.HidayaKubra.Shia001276-ara1",
+      "size_bytes": 1066932,
+      "checksum_sha256": "0db4013dd71363722a74df2fa58f33bc67aca0b0e7fb555f5922efda7f5e8d7f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "1411 - 1991 م"
+    }
+  ]
+}

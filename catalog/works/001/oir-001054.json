@@ -1,0 +1,97 @@
+{
+  "id": "oir-001054",
+  "slug": "0312-baghandi-saghir-musnad-umar",
+  "title": {
+    "canonical": "Musnad Umar",
+    "ar": "مسند أمير المؤمنين عمر بن عبد العزيز"
+  },
+  "author": {
+    "canonical": "Baghandi Saghir",
+    "ar": "الباغندي الصغير محمد بن محمد بن سليمان بن الحارث الأزدي، أبو بكر الواسطي"
+  },
+  "aliases": [
+    "مسند عمر بن عبد العزيز"
+  ],
+  "author_death_hijri": 312,
+  "author_death_ce": 924,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0312BaghandiSaghir.MusnadCumar.JK000623-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0312BaghandiSaghir/0312BaghandiSaghir.MusnadCumar/0312BaghandiSaghir.MusnadCumar.JK000623-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0312/0312BaghandiSaghir.MusnadCumar.JK000623-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0312BaghandiSaghir/0312BaghandiSaghir.MusnadCumar/0312BaghandiSaghir.MusnadCumar.JK000623-ara1",
+      "size_bytes": 65478,
+      "checksum_sha256": "30993a5288f96016b6009d6698699a534d28eba5c3e951e57da57d2017c231a8",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد عوامة | دمشق | مؤسسة علوم القرآن"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0312BaghandiSaghir.MusnadCumar.Shamela0013173-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0312BaghandiSaghir/0312BaghandiSaghir.MusnadCumar/0312BaghandiSaghir.MusnadCumar.Shamela0013173-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0312/0312BaghandiSaghir.MusnadCumar.Shamela0013173-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0312BaghandiSaghir/0312BaghandiSaghir.MusnadCumar/0312BaghandiSaghir.MusnadCumar.Shamela0013173-ara1",
+      "size_bytes": 70175,
+      "checksum_sha256": "dd1b26fcaac6c186c207ed22fb852699b55bda9b3603d46f98c54b6c65a8b13e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد عوامة | مؤسسة علوم القرآن - دمشق"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0312BaghandiSaghir.MusnadCumar.Shia001997-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0312BaghandiSaghir/0312BaghandiSaghir.MusnadCumar/0312BaghandiSaghir.MusnadCumar.Shia001997-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0312/0312BaghandiSaghir.MusnadCumar.Shia001997-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0312BaghandiSaghir/0312BaghandiSaghir.MusnadCumar/0312BaghandiSaghir.MusnadCumar.Shia001997-ara1",
+      "size_bytes": 64594,
+      "checksum_sha256": "60466ddc39e63da14669afbb88d986da4faff22db50b729080f30cfbdf29cf33",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد عوامة | 1404"
+    }
+  ]
+}

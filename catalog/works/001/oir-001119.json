@@ -1,0 +1,49 @@
+{
+  "id": "oir-001119",
+  "slug": "0320-hakim-tirmidhi-khatm-awliya",
+  "title": {
+    "canonical": "Khatm Awliya",
+    "ar": "ختم الأولياء"
+  },
+  "author": {
+    "canonical": "al-Hakim al-Tirmidhi",
+    "ar": "الحكيم الترمذي"
+  },
+  "aliases": [],
+  "author_death_hijri": 320,
+  "author_death_ce": 932,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tasawwuf",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0320HakimTirmidhi.KhatmAwliya.ShamAY0033732-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0320HakimTirmidhi/0320HakimTirmidhi.KhatmAwliya/0320HakimTirmidhi.KhatmAwliya.ShamAY0033732-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0320/0320HakimTirmidhi.KhatmAwliya.ShamAY0033732-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0320HakimTirmidhi/0320HakimTirmidhi.KhatmAwliya/0320HakimTirmidhi.KhatmAwliya.ShamAY0033732-ara1",
+      "size_bytes": 242170,
+      "checksum_sha256": "9b705e4a07ab020d8a4d8bc2766f54004c74f999312ac88a9d9ed6e6e297874b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الشيخ عبد الوارث محمد علي | الأولى 1420 ه - 1999 م | دار الكتب العلمية"
+    }
+  ]
+}

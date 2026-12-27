@@ -1,0 +1,97 @@
+{
+  "id": "oir-001790",
+  "slug": "0395-ibn-manda-muhammad-musnad-ibn-adham",
+  "title": {
+    "canonical": "Musnad Ibn Adham",
+    "ar": "مسند إبراهيم بن أدهم"
+  },
+  "author": {
+    "canonical": "Ibn Manda Muhammad",
+    "ar": "أبو عبد الله محمد بن إسحاق بن محمد بن يحيى بن منده العبدي"
+  },
+  "aliases": [
+    "مسند إبراهيم بن أدهم الزاهد"
+  ],
+  "author_death_hijri": 395,
+  "author_death_ce": 1005,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0395IbnMandaMuhammad.MusnadIbnAdham.JK000570-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0395IbnMandaMuhammad/0395IbnMandaMuhammad.MusnadIbnAdham/0395IbnMandaMuhammad.MusnadIbnAdham.JK000570-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0395/0395IbnMandaMuhammad.MusnadIbnAdham.JK000570-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0395IbnMandaMuhammad/0395IbnMandaMuhammad.MusnadIbnAdham/0395IbnMandaMuhammad.MusnadIbnAdham.JK000570-ara1",
+      "size_bytes": 33115,
+      "checksum_sha256": "44b8405f09402dba8c466437b3ee5300d74ca549b56d7796dcf16609e404c4d5",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مجدي السيد إبراهيم | القاهرة | مكتبة القرآن"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0395IbnMandaMuhammad.MusnadIbnAdham.Shamela0013153-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0395IbnMandaMuhammad/0395IbnMandaMuhammad.MusnadIbnAdham/0395IbnMandaMuhammad.MusnadIbnAdham.Shamela0013153-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0395/0395IbnMandaMuhammad.MusnadIbnAdham.Shamela0013153-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0395IbnMandaMuhammad/0395IbnMandaMuhammad.MusnadIbnAdham/0395IbnMandaMuhammad.MusnadIbnAdham.Shamela0013153-ara1",
+      "size_bytes": 36009,
+      "checksum_sha256": "7b34c980a3e0699ab6faabb2059003a14408b8f2f29a624a459295af43bab1a3",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مجدي السيد إبراهيم | مكتبة القرآن - القاهرة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0395IbnMandaMuhammad.MusnadIbnAdham.Shia002091-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0395IbnMandaMuhammad/0395IbnMandaMuhammad.MusnadIbnAdham/0395IbnMandaMuhammad.MusnadIbnAdham.Shia002091-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0395/0395IbnMandaMuhammad.MusnadIbnAdham.Shia002091-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0395IbnMandaMuhammad/0395IbnMandaMuhammad.MusnadIbnAdham/0395IbnMandaMuhammad.MusnadIbnAdham.Shia002091-ara1",
+      "size_bytes": 53848,
+      "checksum_sha256": "7c6af7a9c64c98bdbf580a229260b908abedd95e6eb7eb0f9bf221c2c39d4253",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مجدي السيد إبراهيم"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "oir-000590",
+  "slug": "0257-abu-said-ashajj-juz",
+  "title": {
+    "canonical": "Juz",
+    "ar": "جزء فيه حديث أبي سعيد الأشج"
+  },
+  "author": {
+    "canonical": "Abu Said Ashajj",
+    "ar": "أبو سعيد الأشج عبد الله بن سعيد بن حصين الكندي، الكوفي"
+  },
+  "aliases": [],
+  "author_death_hijri": 257,
+  "author_death_ce": 871,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0257AbuSacidAshajj.Juz.Shamela0026353-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0257AbuSacidAshajj/0257AbuSacidAshajj.Juz/0257AbuSacidAshajj.Juz.Shamela0026353-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0257/0257AbuSacidAshajj.Juz.Shamela0026353-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0257AbuSacidAshajj/0257AbuSacidAshajj.Juz/0257AbuSacidAshajj.Juz.Shamela0026353-ara1",
+      "size_bytes": 66710,
+      "checksum_sha256": "97070aa6a56c7afaa6af05c27ff18655b0451f615f515dcf427a3d475eed35a1",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أبو نجيد إسماعيل بن محمد سيد علي الجزائري | دار المغني للنشر والتوزيع"
+    }
+  ]
+}

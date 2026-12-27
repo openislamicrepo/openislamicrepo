@@ -1,0 +1,72 @@
+{
+  "id": "oir-004633",
+  "slug": "0761-jamal-din-ibn-hisham-sharh-qatr-nada",
+  "title": {
+    "canonical": "Sharh Qatr Nada",
+    "ar": "شرح قطر الندى وبل الصدى"
+  },
+  "author": {
+    "canonical": "Jamal Din Ibn Hisham",
+    "ar": "عبد الله بن يوسف بن أحمد بن عبد الله ابن يوسف، أبو محمد، جمال الدين، ابن هشام"
+  },
+  "aliases": [],
+  "author_death_hijri": 761,
+  "author_death_ce": 1360,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "grammar",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0761JamalDinIbnHisham.SharhQatrNada.JK000007-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0761JamalDinIbnHisham/0761JamalDinIbnHisham.SharhQatrNada/0761JamalDinIbnHisham.SharhQatrNada.JK000007-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0761/0761JamalDinIbnHisham.SharhQatrNada.JK000007-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0761JamalDinIbnHisham/0761JamalDinIbnHisham.SharhQatrNada/0761JamalDinIbnHisham.SharhQatrNada.JK000007-ara1",
+      "size_bytes": 365360,
+      "checksum_sha256": "03d7e5452f3068179200329c6197fc2ad4e4eb288da00ec515ac877179069e19",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد محيى الدين عبد الحميد | القاهرة | 1383"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0761JamalDinIbnHisham.SharhQatrNada.Shamela0006970-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0761JamalDinIbnHisham/0761JamalDinIbnHisham.SharhQatrNada/0761JamalDinIbnHisham.SharhQatrNada.Shamela0006970-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0761/0761JamalDinIbnHisham.SharhQatrNada.Shamela0006970-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0761JamalDinIbnHisham/0761JamalDinIbnHisham.SharhQatrNada/0761JamalDinIbnHisham.SharhQatrNada.Shamela0006970-ara1",
+      "size_bytes": 365865,
+      "checksum_sha256": "9a418d9b6af0123a565302a9a14b60f9e017ef91a43c1f322fee197a2a5187b9",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد محيى الدين عبد الحميد | القاهرة"
+    }
+  ]
+}

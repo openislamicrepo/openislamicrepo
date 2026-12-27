@@ -1,0 +1,96 @@
+{
+  "id": "oir-003179",
+  "slug": "0586-ibn-muhammad-abu-nasr-attabi-sharh-nukat",
+  "title": {
+    "canonical": "Sharh Nukat",
+    "ar": "النكت"
+  },
+  "author": {
+    "canonical": "Ibn Muhammad Abu Nasr Attabi",
+    "ar": "السرخسي"
+  },
+  "aliases": [
+    "شرح النكت"
+  ],
+  "author_death_hijri": 586,
+  "author_death_ce": 1190,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0586IbnMuhammadAbuNasrCattabi.SharhNukat.JK000285-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0586IbnMuhammadAbuNasrCattabi/0586IbnMuhammadAbuNasrCattabi.SharhNukat/0586IbnMuhammadAbuNasrCattabi.SharhNukat.JK000285-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0586/0586IbnMuhammadAbuNasrCattabi.SharhNukat.JK000285-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0586IbnMuhammadAbuNasrCattabi/0586IbnMuhammadAbuNasrCattabi.SharhNukat/0586IbnMuhammadAbuNasrCattabi.SharhNukat.JK000285-ara1",
+      "size_bytes": 260319,
+      "checksum_sha256": "39f2eb0426042d43721f6c8b1255903e525822178bcf862d8742e223eb567423",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أبو الوفا الأفغاني | بيروت | 1406 | عالم الكتب"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0586IbnMuhammadAbuNasrCattabi.SharhNukat.JK000891-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0586IbnMuhammadAbuNasrCattabi/0586IbnMuhammadAbuNasrCattabi.SharhNukat/0586IbnMuhammadAbuNasrCattabi.SharhNukat.JK000891-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0586/0586IbnMuhammadAbuNasrCattabi.SharhNukat.JK000891-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0586IbnMuhammadAbuNasrCattabi/0586IbnMuhammadAbuNasrCattabi.SharhNukat/0586IbnMuhammadAbuNasrCattabi.SharhNukat.JK000891-ara1",
+      "size_bytes": 88082,
+      "checksum_sha256": "754c877f6cf985939aaa9804b5071d6f1284e201646c5ed5492cf26feb8a5954",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0586IbnMuhammadAbuNasrCattabi.SharhNukat.Shamela0022362-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0586IbnMuhammadAbuNasrCattabi/0586IbnMuhammadAbuNasrCattabi.SharhNukat/0586IbnMuhammadAbuNasrCattabi.SharhNukat.Shamela0022362-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0586/0586IbnMuhammadAbuNasrCattabi.SharhNukat.Shamela0022362-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0586IbnMuhammadAbuNasrCattabi/0586IbnMuhammadAbuNasrCattabi.SharhNukat/0586IbnMuhammadAbuNasrCattabi.SharhNukat.Shamela0022362-ara1",
+      "size_bytes": 273474,
+      "checksum_sha256": "6034c8e5fc320f8d7c9c83b8d581422b4c673333d15517c5dc5e0c24ea69e03c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أبو الوفا الأفغاني | عالم الكتب - بيروت"
+    }
+  ]
+}

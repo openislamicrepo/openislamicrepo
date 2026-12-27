@@ -1,0 +1,72 @@
+{
+  "id": "oir-003831",
+  "slug": "0672-ibn-malik-alfaz-mukhtalifa",
+  "title": {
+    "canonical": "Alfaz Mukhtalifa",
+    "ar": "الألفاظ المختلفة في المعاني المؤتلفة"
+  },
+  "author": {
+    "canonical": "Ibn Malik",
+    "ar": "جمال الدين أبي عبد الله محمد بن عبد الله بن محمد بن عبد الله بن مالك الطاعي الجياني"
+  },
+  "aliases": [],
+  "author_death_hijri": 672,
+  "author_death_ce": 1274,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "lexicography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0672IbnMalik.AlfazMukhtalifa.JK000739-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0672IbnMalik/0672IbnMalik.AlfazMukhtalifa/0672IbnMalik.AlfazMukhtalifa.JK000739-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0672/0672IbnMalik.AlfazMukhtalifa.JK000739-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0672IbnMalik/0672IbnMalik.AlfazMukhtalifa/0672IbnMalik.AlfazMukhtalifa.JK000739-ara1",
+      "size_bytes": 38774,
+      "checksum_sha256": "b1250718907b4bae0614b2dd6bb309801a03d6c158b7e640dbcc8eaf1337464e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. محمد حسن عواد | بيروت | 1411 | دار الجيل"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0672IbnMalik.AlfazMukhtalifa.Shamela0007049-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0672IbnMalik/0672IbnMalik.AlfazMukhtalifa/0672IbnMalik.AlfazMukhtalifa.Shamela0007049-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0672/0672IbnMalik.AlfazMukhtalifa.Shamela0007049-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0672IbnMalik/0672IbnMalik.AlfazMukhtalifa/0672IbnMalik.AlfazMukhtalifa.Shamela0007049-ara1",
+      "size_bytes": 38639,
+      "checksum_sha256": "76a5267194087cd0ab958f5f4a896ab0946d0c8d575fdfe7f47a6db980bc351d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. محمد حسن عواد | دار الجيل - بيروت"
+    }
+  ]
+}

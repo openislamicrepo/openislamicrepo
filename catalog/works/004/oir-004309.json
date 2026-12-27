@@ -1,0 +1,73 @@
+{
+  "id": "oir-004309",
+  "slug": "0728-ibn-taymiyya-zuhd-wa-wara",
+  "title": {
+    "canonical": "Zuhd Wa Wara",
+    "ar": "الزهد والورع والعبادة"
+  },
+  "author": {
+    "canonical": "Taqi al-Din ibn Taymiyya",
+    "ar": "تقي الدين ابن تيمية",
+    "tr": "Takıyyüddin İbn Teymiyye"
+  },
+  "aliases": [],
+  "author_death_hijri": 728,
+  "author_death_ce": 1328,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tasawwuf",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0728IbnTaymiyya.ZuhdWaWarac.JK000077-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0728IbnTaymiyya/0728IbnTaymiyya.ZuhdWaWarac/0728IbnTaymiyya.ZuhdWaWarac.JK000077-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0728/0728IbnTaymiyya.ZuhdWaWarac.JK000077-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0728IbnTaymiyya/0728IbnTaymiyya.ZuhdWaWarac/0728IbnTaymiyya.ZuhdWaWarac.JK000077-ara1",
+      "size_bytes": 342008,
+      "checksum_sha256": "d55c3bb642bcf0c3f0bb4641a93e2b03341effd3da336e1cb69590c27c9b0167",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "حماد سلامة , محمد عويضة | الأردن | 1407 | مكتبة المنار"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0728IbnTaymiyya.ZuhdWaWarac.Shamela0006826-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0728IbnTaymiyya/0728IbnTaymiyya.ZuhdWaWarac/0728IbnTaymiyya.ZuhdWaWarac.Shamela0006826-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0728/0728IbnTaymiyya.ZuhdWaWarac.Shamela0006826-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0728IbnTaymiyya/0728IbnTaymiyya.ZuhdWaWarac/0728IbnTaymiyya.ZuhdWaWarac.Shamela0006826-ara1",
+      "size_bytes": 342616,
+      "checksum_sha256": "434985845c78e798840611d207f1bc3b7c80b8792ca401e8b557f14fd30380d6",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "حماد سلامة , محمد عويضة | مكتبة المنار - الأردن"
+    }
+  ]
+}

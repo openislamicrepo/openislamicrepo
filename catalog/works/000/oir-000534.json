@@ -1,0 +1,73 @@
+{
+  "id": "oir-000534",
+  "slug": "0255-jahiz-hijab",
+  "title": {
+    "canonical": "Hijab",
+    "ar": "رسالة الحجاب"
+  },
+  "author": {
+    "canonical": "Amr ibn Bahr al-Jahiz",
+    "ar": "عمرو بن بحر الجاحظ",
+    "tr": "Câhiz"
+  },
+  "aliases": [],
+  "author_death_hijri": 255,
+  "author_death_ce": 869,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0255Jahiz.Hijab.Shamela0010428BK14-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0255Jahiz/0255Jahiz.Hijab/0255Jahiz.Hijab.Shamela0010428BK14-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0255/0255Jahiz.Hijab.Shamela0010428BK14-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0255Jahiz/0255Jahiz.Hijab/0255Jahiz.Hijab.Shamela0010428BK14-ara1.mARkdown",
+      "size_bytes": 70065,
+      "checksum_sha256": "28125bb4e7b89e5ed716cbbb2e8ec310bc0ad55ab721c2a89161c787db679052",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/14187964 | عبد السلام محمد هارون | 1384 ه - 1964 م | مكتبة الخانجي، القاهرة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0255Jahiz.Hijab.Shamela0010709BK8-ara2",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0255Jahiz/0255Jahiz.Hijab/0255Jahiz.Hijab.Shamela0010709BK8-ara2.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0255/0255Jahiz.Hijab.Shamela0010709BK8-ara2",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0255Jahiz/0255Jahiz.Hijab/0255Jahiz.Hijab.Shamela0010709BK8-ara2.mARkdown",
+      "size_bytes": 69346,
+      "checksum_sha256": "bc3f9bb6af686a6dd920a9d20f9c094e2758be6e29bd666a30b4f153ed2d8757",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/241398908 | دار ومكتبة الهلال، بيروت"
+    }
+  ]
+}

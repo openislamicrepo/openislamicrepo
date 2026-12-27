@@ -1,0 +1,70 @@
+{
+  "id": "oir-000155",
+  "slug": "0037-ibn-muqbil-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "ar": "ديوان ابن مقبل"
+  },
+  "author": {
+    "canonical": "Ibn Muqbil",
+    "ar": "ابن مقبل"
+  },
+  "aliases": [],
+  "author_death_hijri": 37,
+  "author_death_ce": 657,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0037IbnMuqbil.Diwan.JK007530-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0037IbnMuqbil/0037IbnMuqbil.Diwan/0037IbnMuqbil.Diwan.JK007530-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0037/0037IbnMuqbil.Diwan.JK007530-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0037IbnMuqbil/0037IbnMuqbil.Diwan/0037IbnMuqbil.Diwan.JK007530-ara1",
+      "size_bytes": 143387,
+      "checksum_sha256": "68a677b796d8398b1e525cc28319a13a326ec34f0f83e2973b74b12d8076d436",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0037IbnMuqbil.Diwan.ShamAY0037879-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0037IbnMuqbil/0037IbnMuqbil.Diwan/0037IbnMuqbil.Diwan.ShamAY0037879-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0037/0037IbnMuqbil.Diwan.ShamAY0037879-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0037IbnMuqbil/0037IbnMuqbil.Diwan/0037IbnMuqbil.Diwan.ShamAY0037879-ara1",
+      "size_bytes": 139574,
+      "checksum_sha256": "844e8a414e7b5b8b9d74a38048c181cfa7bbc81907a04a8df727870b87c16d53",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

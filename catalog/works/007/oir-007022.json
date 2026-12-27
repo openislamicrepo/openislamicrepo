@@ -1,0 +1,72 @@
+{
+  "id": "oir-007022",
+  "slug": "1338-muhammad-farid-bey-tarikh",
+  "title": {
+    "canonical": "Tarikh",
+    "ar": "تاريخ الدولة العلية العثمانية"
+  },
+  "author": {
+    "canonical": "Muhammad Farid Bey",
+    "ar": "محمد فريد بك"
+  },
+  "aliases": [],
+  "author_death_hijri": 1338,
+  "author_death_ce": 1920,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1338MuhammadFaridBey.Tarikh.Shamela0006638-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1338MuhammadFaridBey/1338MuhammadFaridBey.Tarikh/1338MuhammadFaridBey.Tarikh.Shamela0006638-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1338/1338MuhammadFaridBey.Tarikh.Shamela0006638-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1338MuhammadFaridBey/1338MuhammadFaridBey.Tarikh/1338MuhammadFaridBey.Tarikh.Shamela0006638-ara1.completed",
+      "size_bytes": 1630224,
+      "checksum_sha256": "2ceb7d088718bcaa43a5a8b006e1a29529a6f940f9bfa4074ac96c58a1c59739",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/4769973627 | إحسان حقي | دار النفائس - بيروت | دار النفائس، بيروت - لبنان"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1338MuhammadFaridBey.Tarikh.JK000411-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1338MuhammadFaridBey/1338MuhammadFaridBey.Tarikh/1338MuhammadFaridBey.Tarikh.JK000411-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1338/1338MuhammadFaridBey.Tarikh.JK000411-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1338MuhammadFaridBey/1338MuhammadFaridBey.Tarikh/1338MuhammadFaridBey.Tarikh.JK000411-ara1",
+      "size_bytes": 1627993,
+      "checksum_sha256": "4388c3f3a07b97c0266ad260d9e5df923adad17c150542f1a97afd727cdae986",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "بيروت | دار النفائس"
+    }
+  ]
+}

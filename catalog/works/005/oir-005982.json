@@ -1,0 +1,72 @@
+{
+  "id": "oir-005982",
+  "slug": "1031-baha-din-amili-kashkul",
+  "title": {
+    "canonical": "Kashkul",
+    "ar": "الكشكول"
+  },
+  "author": {
+    "canonical": "Baha al-Din al-Amili",
+    "ar": "بهاء الدين العاملي"
+  },
+  "aliases": [],
+  "author_death_hijri": 1031,
+  "author_death_ce": 1622,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1031BahaDinCamili.Kashkul.JK009365-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1031BahaDinCamili/1031BahaDinCamili.Kashkul/1031BahaDinCamili.Kashkul.JK009365-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1031/1031BahaDinCamili.Kashkul.JK009365-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1031BahaDinCamili/1031BahaDinCamili.Kashkul/1031BahaDinCamili.Kashkul.JK009365-ara1",
+      "size_bytes": 1798482,
+      "checksum_sha256": "0539e3219ad706ef092923f48a7b8341275be141eca5fa398f607661a54a133d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد عبد الكريم النمري | بيروت / لبنان | 1418هـ -1998م | دار الكتب العلمية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1031BahaDinCamili.Kashkul.Shamela0001571-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1031BahaDinCamili/1031BahaDinCamili.Kashkul/1031BahaDinCamili.Kashkul.Shamela0001571-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1031/1031BahaDinCamili.Kashkul.Shamela0001571-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1031BahaDinCamili/1031BahaDinCamili.Kashkul/1031BahaDinCamili.Kashkul.Shamela0001571-ara1",
+      "size_bytes": 1768989,
+      "checksum_sha256": "ec6e917ea355bdfc47c07d04192f7df79f80ab23e7fb346aae3d3e0511ff5e99",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد عبد الكريم النمري | دار الكتب العلمية، بيروت - لبنان"
+    }
+  ]
+}

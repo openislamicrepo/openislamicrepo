@@ -1,0 +1,48 @@
+{
+  "id": "oir-001208",
+  "slug": "0329-ibn-umar-kashshi-rijal",
+  "title": {
+    "canonical": "Rijal",
+    "ar": "رجال الكشي مع تعليقات الميرداماد"
+  },
+  "author": {
+    "canonical": "Ibn Umar Kashshi",
+    "ar": "أبو عمرو محمد بن عمر بن عبد العزيز الكشي"
+  },
+  "aliases": [],
+  "author_death_hijri": 329,
+  "author_death_ce": 941,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "rijal",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0329IbnCumarKashshi.Rijal.Masaha005108Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0329IbnCumarKashshi/0329IbnCumarKashshi.Rijal/0329IbnCumarKashshi.Rijal.Masaha005108Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0329/0329IbnCumarKashshi.Rijal.Masaha005108Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0329IbnCumarKashshi/0329IbnCumarKashshi.Rijal/0329IbnCumarKashshi.Rijal.Masaha005108Vols-ara1",
+      "size_bytes": 2003654,
+      "checksum_sha256": "594ee581b514e6abe2975685dbe06f318d935bf47ce5ea8e98808743f0cb7293",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

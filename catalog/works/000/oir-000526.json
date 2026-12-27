@@ -1,0 +1,98 @@
+{
+  "id": "oir-000526",
+  "slug": "0255-jahiz-uthmaniyya",
+  "title": {
+    "canonical": "Uthmaniyya",
+    "ar": "العثمانية"
+  },
+  "author": {
+    "canonical": "Amr ibn Bahr al-Jahiz",
+    "ar": "عمرو بن بحر الجاحظ",
+    "tr": "Câhiz"
+  },
+  "aliases": [
+    "رسائل الجاحظ"
+  ],
+  "author_death_hijri": 255,
+  "author_death_ce": 869,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0255Jahiz.Cuthmaniyya.Shia003459BK1-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0255Jahiz/0255Jahiz.Cuthmaniyya/0255Jahiz.Cuthmaniyya.Shia003459BK1-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0255/0255Jahiz.Cuthmaniyya.Shia003459BK1-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0255Jahiz/0255Jahiz.Cuthmaniyya/0255Jahiz.Cuthmaniyya.Shia003459BK1-ara1.mARkdown",
+      "size_bytes": 501182,
+      "checksum_sha256": "e1a5489d9989cab52e36e43c3c00d02fc394e319809b040a9fc7881f8eeb5dcb",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/985754555 | تحقيق وشرح : عبد السلام محمد هارون"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0255Jahiz.Cuthmaniyya.Shamela0010428BK31-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0255Jahiz/0255Jahiz.Cuthmaniyya/0255Jahiz.Cuthmaniyya.Shamela0010428BK31-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0255/0255Jahiz.Cuthmaniyya.Shamela0010428BK31-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0255Jahiz/0255Jahiz.Cuthmaniyya/0255Jahiz.Cuthmaniyya.Shamela0010428BK31-ara1.mARkdown",
+      "size_bytes": 39981,
+      "checksum_sha256": "2d6155a1da39b6769e2704bf031d9fc00b0af12279ca6ed7db90f5d30244635f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/14187964 | عبد السلام محمد هارون | 1384 ه - 1964 م | مكتبة الخانجي، القاهرة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0255Jahiz.Cuthmaniyya.Shamela0096338-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0255Jahiz/0255Jahiz.Cuthmaniyya/0255Jahiz.Cuthmaniyya.Shamela0096338-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0255/0255Jahiz.Cuthmaniyya.Shamela0096338-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0255Jahiz/0255Jahiz.Cuthmaniyya/0255Jahiz.Cuthmaniyya.Shamela0096338-ara1",
+      "size_bytes": 509752,
+      "checksum_sha256": "a39a9af3593811068e16c828bb2d2d3dd5dea66efb8cb2301ed3b0d3d5981fbe",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد السلام محمد هارون | دار الجيل، بيروت"
+    }
+  ]
+}

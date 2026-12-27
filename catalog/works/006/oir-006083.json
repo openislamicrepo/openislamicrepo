@@ -1,0 +1,72 @@
+{
+  "id": "oir-006083",
+  "slug": "1062-abd-allah-sharafi-masabih-satia",
+  "title": {
+    "canonical": "Masabih Satia",
+    "ar": "المصابيح (الأول)"
+  },
+  "author": {
+    "canonical": "Abd Allah Sharafi",
+    "ar": "عبدالله بن أحمد الشرفي"
+  },
+  "aliases": [
+    "المصابيح الساطعة الأنوار"
+  ],
+  "author_death_hijri": 1062,
+  "author_death_ce": 1652,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tafsir",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1062CabdAllahSharafi.MasabihSatica.Zaydiyya0000295Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1062CabdAllahSharafi/1062CabdAllahSharafi.MasabihSatica/1062CabdAllahSharafi.MasabihSatica.Zaydiyya0000295Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1062/1062CabdAllahSharafi.MasabihSatica.Zaydiyya0000295Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1062CabdAllahSharafi/1062CabdAllahSharafi.MasabihSatica/1062CabdAllahSharafi.MasabihSatica.Zaydiyya0000295Vols-ara1",
+      "size_bytes": 9999521,
+      "checksum_sha256": "cf0baf877d6ef255e32f7b624a992b21c9eba9c099de3315ddfb6f45c1ffb3de",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1062CabdAllahSharafi.MasabihSatica.Zaydiyya0000020-ara2",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1062CabdAllahSharafi/1062CabdAllahSharafi.MasabihSatica/1062CabdAllahSharafi.MasabihSatica.Zaydiyya0000020-ara2",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1062/1062CabdAllahSharafi.MasabihSatica.Zaydiyya0000020-ara2",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1062CabdAllahSharafi/1062CabdAllahSharafi.MasabihSatica/1062CabdAllahSharafi.MasabihSatica.Zaydiyya0000020-ara2",
+      "size_bytes": 658389,
+      "checksum_sha256": "c95fede688ea8b64618a5938717ff9dca2e87221604eba49f6a30af50af87bde",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

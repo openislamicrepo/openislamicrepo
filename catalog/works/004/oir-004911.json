@@ -1,0 +1,72 @@
+{
+  "id": "oir-004911",
+  "slug": "0804-ibn-mulaqqin-ilam-bi-fawaid",
+  "title": {
+    "canonical": "Ilam Bi Fawaid",
+    "ar": "الإعلام بفوائد عمدة الأحكام"
+  },
+  "author": {
+    "canonical": "Ibn Mulaqqin",
+    "ar": "ابن الملقن سراج الدين أبو حفص عمر بن علي بن أحمد الشافعي المصري"
+  },
+  "aliases": [],
+  "author_death_hijri": 804,
+  "author_death_ce": 1402,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0804IbnMulaqqin.IclamBiFawaid.Sham19Y0013769-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0804IbnMulaqqin/0804IbnMulaqqin.IclamBiFawaid/0804IbnMulaqqin.IclamBiFawaid.Sham19Y0013769-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0804/0804IbnMulaqqin.IclamBiFawaid.Sham19Y0013769-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0804IbnMulaqqin/0804IbnMulaqqin.IclamBiFawaid/0804IbnMulaqqin.IclamBiFawaid.Sham19Y0013769-ara1",
+      "size_bytes": 5692811,
+      "checksum_sha256": "bef4e0bf2ae8135747e300707e1b5a008b58a1066bebe812895eb5f47d5b7025",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد العزيز بن أحمد بن محمد المشيقح | الأولى، 1417 ه - 1997 م | دار العاصمة للنشر والتوزيع، المملكة العربية السعودية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0804IbnMulaqqin.IclamBiFawaid.ShamAY0031785-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0804IbnMulaqqin/0804IbnMulaqqin.IclamBiFawaid/0804IbnMulaqqin.IclamBiFawaid.ShamAY0031785-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0804/0804IbnMulaqqin.IclamBiFawaid.ShamAY0031785-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0804IbnMulaqqin/0804IbnMulaqqin.IclamBiFawaid/0804IbnMulaqqin.IclamBiFawaid.ShamAY0031785-ara1",
+      "size_bytes": 9244923,
+      "checksum_sha256": "295ac802794f0db1a6dc804b8a14caeacafaf99d47e7d8a5ab9c66c995a3f28f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد العزيز بن أحمد بن محمد المشيقح | الأولى، 1417 هـ - 1997 م | دار العاصمة للنشر والتوزيع، المملكة العربية السعودية"
+    }
+  ]
+}

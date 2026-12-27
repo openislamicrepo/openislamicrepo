@@ -1,0 +1,72 @@
+{
+  "id": "oir-005784",
+  "slug": "0965-shahid-thani-munyat-murid",
+  "title": {
+    "canonical": "Munyat Murid",
+    "ar": "منية المريد"
+  },
+  "author": {
+    "canonical": "Shahid Thani",
+    "ar": "الشهيد الثاني"
+  },
+  "aliases": [],
+  "author_death_hijri": 965,
+  "author_death_ce": 1558,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0965ShahidThani.MunyatMurid.Shia001402-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0965ShahidThani/0965ShahidThani.MunyatMurid/0965ShahidThani.MunyatMurid.Shia001402-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0965/0965ShahidThani.MunyatMurid.Shia001402-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0965ShahidThani/0965ShahidThani.MunyatMurid/0965ShahidThani.MunyatMurid.Shia001402-ara1",
+      "size_bytes": 481121,
+      "checksum_sha256": "f684de809183f65a3935f5d32828a7acb9b4b210d580d46cfb1bd087040a6ce5",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "رضا المختاري | 1409 - 1368 ش"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0965ShahidThani.MunyatMurid.Masaha004698-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0965ShahidThani/0965ShahidThani.MunyatMurid/0965ShahidThani.MunyatMurid.Masaha004698-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0965/0965ShahidThani.MunyatMurid.Masaha004698-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0965ShahidThani/0965ShahidThani.MunyatMurid/0965ShahidThani.MunyatMurid.Masaha004698-ara1",
+      "size_bytes": 1241807,
+      "checksum_sha256": "bd162b88b1e34cd23f5423b66b61f1878768358129920cc4a6c99f10ebd91614",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مكتب الإعلام الإسلامي"
+    }
+  ]
+}

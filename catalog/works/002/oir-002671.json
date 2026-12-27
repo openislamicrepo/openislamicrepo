@@ -1,0 +1,49 @@
+{
+  "id": "oir-002671",
+  "slug": "0500-anonymous-uyun-wa-hadaiq",
+  "title": {
+    "canonical": "Uyun Wa Hadaiq"
+  },
+  "author": {
+    "canonical": "Muallif majhul",
+    "ar": "مؤلف مجهول"
+  },
+  "aliases": [],
+  "author_death_hijri": 500,
+  "author_death_ce": 1107,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0500Anonymous.CuyunWaHadaiq.Kraken220603212428-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0500Anonymous/0500Anonymous.CuyunWaHadaiq/0500Anonymous.CuyunWaHadaiq.Kraken220603212428-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0500/0500Anonymous.CuyunWaHadaiq.Kraken220603212428-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0500Anonymous/0500Anonymous.CuyunWaHadaiq/0500Anonymous.CuyunWaHadaiq.Kraken220603212428-ara1",
+      "size_bytes": 1363290,
+      "checksum_sha256": "ccfa92fc5929946c5fc7dcefc79bf36fe9bb29f6efc6b9248626c884b5b025c9",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/999497481",
+      "uncorrected_ocr": true
+    }
+  ]
+}

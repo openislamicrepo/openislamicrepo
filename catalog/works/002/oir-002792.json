@@ -1,0 +1,72 @@
+{
+  "id": "oir-002792",
+  "slug": "0516-ibn-ali-hariri-mulhat-irab",
+  "title": {
+    "canonical": "Mulhat Irab",
+    "ar": "ملحة الإعراب"
+  },
+  "author": {
+    "canonical": "Ibn Ali Hariri",
+    "ar": "القاسم بن علي الحريري"
+  },
+  "aliases": [],
+  "author_death_hijri": 516,
+  "author_death_ce": 1122,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "grammar",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0516IbnCaliHariri.MulhatIcrab.JK009281-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0516IbnCaliHariri/0516IbnCaliHariri.MulhatIcrab/0516IbnCaliHariri.MulhatIcrab.JK009281-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0516/0516IbnCaliHariri.MulhatIcrab.JK009281-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0516IbnCaliHariri/0516IbnCaliHariri.MulhatIcrab/0516IbnCaliHariri.MulhatIcrab.JK009281-ara1",
+      "size_bytes": 39613,
+      "checksum_sha256": "777d219f496f62713be8e4d8a93844b63d4b2cb2c85a7d938432da3ec8dfd2e4",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "لا يوجد | القاهرة/ مصر | 1426هـ -2005م | دار السلام"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0516IbnCaliHariri.MulhatIcrab.Shamela0007840-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0516IbnCaliHariri/0516IbnCaliHariri.MulhatIcrab/0516IbnCaliHariri.MulhatIcrab.Shamela0007840-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0516/0516IbnCaliHariri.MulhatIcrab.Shamela0007840-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0516IbnCaliHariri/0516IbnCaliHariri.MulhatIcrab/0516IbnCaliHariri.MulhatIcrab.Shamela0007840-ara1",
+      "size_bytes": 38063,
+      "checksum_sha256": "19079f5c5f12a2ed32a80edfa0f419367321ae2fbc4ed4b1e9f6fad4f506df19",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "لا يوجد | دار السلام - القاهرة/ مصر"
+    }
+  ]
+}

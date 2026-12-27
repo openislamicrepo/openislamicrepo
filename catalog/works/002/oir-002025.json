@@ -1,0 +1,71 @@
+{
+  "id": "oir-002025",
+  "slug": "0421-ibn-muhammad-marzuqi-sharh-diwan-hamasa",
+  "title": {
+    "canonical": "Sharh Diwan Hamasa",
+    "ar": "شرح ديوان الحماسة"
+  },
+  "author": {
+    "canonical": "Ibn Muhammad Marzuqi",
+    "ar": "المرزوقي"
+  },
+  "aliases": [],
+  "author_death_hijri": 421,
+  "author_death_ce": 1030,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0421IbnMuhammadMarzuqi.SharhDiwanHamasa.Shamela0026536-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0421IbnMuhammadMarzuqi/0421IbnMuhammadMarzuqi.SharhDiwanHamasa/0421IbnMuhammadMarzuqi.SharhDiwanHamasa.Shamela0026536-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0421/0421IbnMuhammadMarzuqi.SharhDiwanHamasa.Shamela0026536-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0421IbnMuhammadMarzuqi/0421IbnMuhammadMarzuqi.SharhDiwanHamasa/0421IbnMuhammadMarzuqi.SharhDiwanHamasa.Shamela0026536-ara1.completed",
+      "size_bytes": 3240491,
+      "checksum_sha256": "82d8eb095ea00b3e5b832a0314086bf1efab35392e9251e516f527f96a0e7260",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/4770417455 | غريد الشيخ | دار الكتب العلمية، بيروت - لبنان"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0421IbnMuhammadMarzuqi.SharhDiwanHamasa.JK010521-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0421IbnMuhammadMarzuqi/0421IbnMuhammadMarzuqi.SharhDiwanHamasa/0421IbnMuhammadMarzuqi.SharhDiwanHamasa.JK010521-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0421/0421IbnMuhammadMarzuqi.SharhDiwanHamasa.JK010521-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0421IbnMuhammadMarzuqi/0421IbnMuhammadMarzuqi.SharhDiwanHamasa/0421IbnMuhammadMarzuqi.SharhDiwanHamasa.JK010521-ara1",
+      "size_bytes": 3224960,
+      "checksum_sha256": "a25cf6404328563ef966a3fbaca7d1cff7a21f121bd3ec221b5874b6d329073f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

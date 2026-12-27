@@ -1,0 +1,75 @@
+{
+  "id": "oir-000561",
+  "slug": "0255-jahiz-risala-ila-abi-faraj",
+  "title": {
+    "canonical": "Risala Ila Abi Faraj",
+    "ar": "رسائل الجاحظ"
+  },
+  "author": {
+    "canonical": "Amr ibn Bahr al-Jahiz",
+    "ar": "عمرو بن بحر الجاحظ",
+    "tr": "Câhiz"
+  },
+  "aliases": [
+    "الرسائل الأدبية"
+  ],
+  "author_death_hijri": 255,
+  "author_death_ce": 869,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0255Jahiz.RisalaIlaAbiFaraj.Shamela0010428BK10-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0255Jahiz/0255Jahiz.RisalaIlaAbiFaraj/0255Jahiz.RisalaIlaAbiFaraj.Shamela0010428BK10-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0255/0255Jahiz.RisalaIlaAbiFaraj.Shamela0010428BK10-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0255Jahiz/0255Jahiz.RisalaIlaAbiFaraj/0255Jahiz.RisalaIlaAbiFaraj.Shamela0010428BK10-ara1.mARkdown",
+      "size_bytes": 8990,
+      "checksum_sha256": "30eeee02b6fd57a59c7f98f1e5875d5fbb97ebb38ed3521d4abe5ca7a23fdba9",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/14187964 | عبد السلام محمد هارون | 1384 ه - 1964 م | مكتبة الخانجي، القاهرة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0255Jahiz.RisalaIlaAbiFaraj.Shamela0010670BK18-ara2",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0255Jahiz/0255Jahiz.RisalaIlaAbiFaraj/0255Jahiz.RisalaIlaAbiFaraj.Shamela0010670BK18-ara2.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0255/0255Jahiz.RisalaIlaAbiFaraj.Shamela0010670BK18-ara2",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0255Jahiz/0255Jahiz.RisalaIlaAbiFaraj/0255Jahiz.RisalaIlaAbiFaraj.Shamela0010670BK18-ara2.mARkdown",
+      "size_bytes": 9431,
+      "checksum_sha256": "98788d84d38b69577ab608b28780262ff5222ed453d5c5bee29742178958ee6b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/241363642 | دار ومكتبة الهلال، بيروت"
+    }
+  ]
+}

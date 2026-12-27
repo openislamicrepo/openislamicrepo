@@ -1,0 +1,49 @@
+{
+  "id": "oir-000336",
+  "slug": "0216-ibn-qurayb-asmai-ibl",
+  "title": {
+    "canonical": "Ibl",
+    "ar": "الإبل"
+  },
+  "author": {
+    "canonical": "al-Asmai",
+    "ar": "الأصمعي"
+  },
+  "aliases": [],
+  "author_death_hijri": 216,
+  "author_death_ce": 831,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0216IbnQuraybAsmaci.Ibl.Shamela0009208-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0216IbnQuraybAsmaci/0216IbnQuraybAsmaci.Ibl/0216IbnQuraybAsmaci.Ibl.Shamela0009208-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0216/0216IbnQuraybAsmaci.Ibl.Shamela0009208-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0216IbnQuraybAsmaci/0216IbnQuraybAsmaci.Ibl/0216IbnQuraybAsmaci.Ibl.Shamela0009208-ara1",
+      "size_bytes": 168410,
+      "checksum_sha256": "f40a60c7bb7d2d2b95c47e04d9d2d8332cb6393dedb80ee5868f6aa5452f4ed3",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أ. د. حاتم صالح الضامن | دار البشائر، دمشق - سورية"
+    }
+  ]
+}

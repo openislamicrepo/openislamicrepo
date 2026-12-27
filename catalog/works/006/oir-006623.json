@@ -1,0 +1,72 @@
+{
+  "id": "oir-006623",
+  "slug": "1270-shihab-din-alusi-gharaib-ightirab",
+  "title": {
+    "canonical": "Gharaib Ightirab",
+    "ar": "غرائب الاغتراب"
+  },
+  "author": {
+    "canonical": "Shihab Din Alusi",
+    "ar": "شهاب الدين محمود بن عبد الله الحسيني الألوسي"
+  },
+  "aliases": [
+    "غرائب الاغتراب ونزهة الألباب في الذهاب والإقامة والإياب"
+  ],
+  "author_death_hijri": 1270,
+  "author_death_ce": 1854,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "geography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1270ShihabDinAlusi.GharaibIghtirab.JK010475-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1270ShihabDinAlusi/1270ShihabDinAlusi.GharaibIghtirab/1270ShihabDinAlusi.GharaibIghtirab.JK010475-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1270/1270ShihabDinAlusi.GharaibIghtirab.JK010475-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1270ShihabDinAlusi/1270ShihabDinAlusi.GharaibIghtirab/1270ShihabDinAlusi.GharaibIghtirab.JK010475-ara1",
+      "size_bytes": 1108593,
+      "checksum_sha256": "7d611dc8dcdb61234954c282b4ccddc557551027243e11871a23a57e7955731d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1270ShihabDinAlusi.GharaibIghtirab.Shamela0000475-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1270ShihabDinAlusi/1270ShihabDinAlusi.GharaibIghtirab/1270ShihabDinAlusi.GharaibIghtirab.Shamela0000475-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1270/1270ShihabDinAlusi.GharaibIghtirab.Shamela0000475-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1270ShihabDinAlusi/1270ShihabDinAlusi.GharaibIghtirab/1270ShihabDinAlusi.GharaibIghtirab.Shamela0000475-ara1",
+      "size_bytes": 1110046,
+      "checksum_sha256": "09a622172442c60eb71ffcb883164850491b064a89ad016c78d9f759ff203e37",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

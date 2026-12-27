@@ -1,0 +1,74 @@
+{
+  "id": "oir-004391",
+  "slug": "0741-ibn-yahya-andalusi-malaqi-tamhid-wa-bayan",
+  "title": {
+    "canonical": "Tamhid Wa Bayan",
+    "ar": "مقتل الشهيد عثمان"
+  },
+  "author": {
+    "canonical": "Ibn Yahya Andalusi Malaqi",
+    "ar": "المالقي"
+  },
+  "aliases": [
+    "التمهيد والبيان في مقتل الشهيد عثمان"
+  ],
+  "author_death_hijri": 741,
+  "author_death_ce": 1341,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0741IbnYahyaAndalusiMalaqi.TamhidWaBayan.JK000803-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0741IbnYahyaAndalusiMalaqi/0741IbnYahyaAndalusiMalaqi.TamhidWaBayan/0741IbnYahyaAndalusiMalaqi.TamhidWaBayan.JK000803-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0741/0741IbnYahyaAndalusiMalaqi.TamhidWaBayan.JK000803-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0741IbnYahyaAndalusiMalaqi/0741IbnYahyaAndalusiMalaqi.TamhidWaBayan/0741IbnYahyaAndalusiMalaqi.TamhidWaBayan.JK000803-ara1",
+      "size_bytes": 479270,
+      "checksum_sha256": "e0408317b0de787a48a0325a35a894662e2824e8d237a4a05587fb91abe8818a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. محمود يوسف زايد | الدوحة - قطر | 1405 | دار الثقافة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0741IbnYahyaAndalusiMalaqi.TamhidWaBayan.Shamela0006649-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0741IbnYahyaAndalusiMalaqi/0741IbnYahyaAndalusiMalaqi.TamhidWaBayan/0741IbnYahyaAndalusiMalaqi.TamhidWaBayan.Shamela0006649-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0741/0741IbnYahyaAndalusiMalaqi.TamhidWaBayan.Shamela0006649-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0741IbnYahyaAndalusiMalaqi/0741IbnYahyaAndalusiMalaqi.TamhidWaBayan/0741IbnYahyaAndalusiMalaqi.TamhidWaBayan.Shamela0006649-ara1",
+      "size_bytes": 479012,
+      "checksum_sha256": "f17d95c5c7147faccd7478db0dad95e5d35d63c3014d6ee2032932fde1ab6e3f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. محمود يوسف زايد | دار الثقافة - الدوحة - قطر"
+    }
+  ]
+}

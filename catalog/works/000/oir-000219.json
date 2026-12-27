@@ -1,0 +1,49 @@
+{
+  "id": "oir-000219",
+  "slug": "0161-sufyan-thawri-hadith",
+  "title": {
+    "canonical": "Hadith",
+    "ar": "من حديث الإمام سفيان بن سعيد الثوري"
+  },
+  "author": {
+    "canonical": "Sufyan al-Thawri",
+    "ar": "سفيان الثوري"
+  },
+  "aliases": [],
+  "author_death_hijri": 161,
+  "author_death_ce": 778,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0161SufyanThawri.Hadith.Shamela0026548-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0161SufyanThawri/0161SufyanThawri.Hadith/0161SufyanThawri.Hadith.Shamela0026548-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0161/0161SufyanThawri.Hadith.Shamela0026548-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0161SufyanThawri/0161SufyanThawri.Hadith/0161SufyanThawri.Hadith.Shamela0026548-ara1",
+      "size_bytes": 133784,
+      "checksum_sha256": "1a76c63895415a69b188be7221582f7ed493c9f1eb1b2076bcbb5ef760e23cf6",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عامر حسن صبري | دار البشائر الإسلامية [ضمن سلسلة الأجزاء والكتب الحديثية (31)]"
+    }
+  ]
+}

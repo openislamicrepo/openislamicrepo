@@ -1,0 +1,75 @@
+{
+  "id": "oir-004435",
+  "slug": "0748-dhahabi-ahadith-mukhtara-min-mawduat",
+  "title": {
+    "canonical": "Ahadith Mukhtara Min Mawduat",
+    "ar": "أحاديث مختارة"
+  },
+  "author": {
+    "canonical": "Shams al-Din al-Dhahabi",
+    "ar": "شمس الدين الذهبي",
+    "tr": "Şemseddin ez-Zehebî"
+  },
+  "aliases": [
+    "أحاديث مختارة من موضوعات الجورقاني وابن الجوزي"
+  ],
+  "author_death_hijri": 748,
+  "author_death_ce": 1348,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0748Dhahabi.AhadithMukhtaraMinMawducat.JK005013-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0748Dhahabi/0748Dhahabi.AhadithMukhtaraMinMawducat/0748Dhahabi.AhadithMukhtaraMinMawducat.JK005013-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0748/0748Dhahabi.AhadithMukhtaraMinMawducat.JK005013-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0748Dhahabi/0748Dhahabi.AhadithMukhtaraMinMawducat/0748Dhahabi.AhadithMukhtaraMinMawducat.JK005013-ara1",
+      "size_bytes": 57006,
+      "checksum_sha256": "bed674850cdc9c3c7b2bd664423b07600b2edfb4cd92ccfc0783e1fb0938ee45",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الرحمن بن عبد الجبار الفريوائي | المدينة المنورة | 1404 هـ | مكتبة الدار"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0748Dhahabi.AhadithMukhtaraMinMawducat.Shamela0006071-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0748Dhahabi/0748Dhahabi.AhadithMukhtaraMinMawducat/0748Dhahabi.AhadithMukhtaraMinMawducat.Shamela0006071-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0748/0748Dhahabi.AhadithMukhtaraMinMawducat.Shamela0006071-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0748Dhahabi/0748Dhahabi.AhadithMukhtaraMinMawducat/0748Dhahabi.AhadithMukhtaraMinMawducat.Shamela0006071-ara1",
+      "size_bytes": 56026,
+      "checksum_sha256": "e2a91024f7d260c70abf871d963579c16ed0baec79f2deb3a319fd26371fe2df",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الرحمن بن عبد الجبار الفريوائي | مكتبة الدار - المدينة المنورة"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "oir-007406",
+  "slug": "1368-hasan-amin-mustadrakat-ayan-shia",
+  "title": {
+    "canonical": "Mustadrakat Ayan Shia",
+    "ar": "مستدركات أعيان الشيعة"
+  },
+  "author": {
+    "canonical": "Hasan Amin",
+    "ar": "حسن الأمين"
+  },
+  "aliases": [],
+  "author_death_hijri": 1368,
+  "author_death_ce": 1949,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1368HasanAmin.MustadrakatAcyanShica.Shia003634Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1368HasanAmin/1368HasanAmin.MustadrakatAcyanShica/1368HasanAmin.MustadrakatAcyanShica.Shia003634Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1368/1368HasanAmin.MustadrakatAcyanShica.Shia003634Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1368HasanAmin/1368HasanAmin.MustadrakatAcyanShica/1368HasanAmin.MustadrakatAcyanShica.Shia003634Vols-ara1",
+      "size_bytes": 5281727,
+      "checksum_sha256": "b64f947a1b2c3ca8afc157bb0c972321d2836636112147900da538daa6d789b1",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "1418 - 1997 م"
+    }
+  ]
+}

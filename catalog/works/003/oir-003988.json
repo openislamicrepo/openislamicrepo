@@ -1,0 +1,74 @@
+{
+  "id": "oir-003988",
+  "slug": "0694-muhibb-din-tabari-riyad-nadira",
+  "title": {
+    "canonical": "Riyad Nadira",
+    "ar": "الرياض النضرة في مناقب العشرة"
+  },
+  "author": {
+    "canonical": "Muhibb al-Din al-Tabari",
+    "ar": "محب الدين الطبري"
+  },
+  "aliases": [
+    "الرياض النضرة"
+  ],
+  "author_death_hijri": 694,
+  "author_death_ce": 1295,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0694MuhibbDinTabari.RiyadNadira.Shamela0008657-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0694MuhibbDinTabari/0694MuhibbDinTabari.RiyadNadira/0694MuhibbDinTabari.RiyadNadira.Shamela0008657-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0694/0694MuhibbDinTabari.RiyadNadira.Shamela0008657-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0694MuhibbDinTabari/0694MuhibbDinTabari.RiyadNadira/0694MuhibbDinTabari.RiyadNadira.Shamela0008657-ara1.completed",
+      "size_bytes": 1859816,
+      "checksum_sha256": "c2fa3c0800cc48ef24602088b0fab329f15a79da5b30d57acb33f194ddf40d1a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/4769989165 | دار الكتب العلمية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0694MuhibbDinTabari.RiyadNadira.JK000701-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0694MuhibbDinTabari/0694MuhibbDinTabari.RiyadNadira/0694MuhibbDinTabari.RiyadNadira.JK000701-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0694/0694MuhibbDinTabari.RiyadNadira.JK000701-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0694MuhibbDinTabari/0694MuhibbDinTabari.RiyadNadira/0694MuhibbDinTabari.RiyadNadira.JK000701-ara1",
+      "size_bytes": 804693,
+      "checksum_sha256": "4306a1be2c46f2360571b6dd950b41756c17a7eb45045a2580ca470e6eb48b01",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عيسى عبد الله محمد مانع الحميري | بيروت | 1996 | دار الغرب الإسلامي"
+    }
+  ]
+}

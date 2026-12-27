@@ -1,0 +1,73 @@
+{
+  "id": "oir-000791",
+  "slug": "0281-ibn-abi-dunya-zuhd",
+  "title": {
+    "canonical": "Zuhd",
+    "ar": "الزهد لابن أبي الدنيا"
+  },
+  "author": {
+    "canonical": "Ibn Abi al-Dunya",
+    "ar": "ابن أبي الدنيا"
+  },
+  "aliases": [
+    "الزهد"
+  ],
+  "author_death_hijri": 281,
+  "author_death_ce": 894,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tasawwuf",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0281IbnAbiDunya.Zuhd.Shamela0008216-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0281IbnAbiDunya/0281IbnAbiDunya.Zuhd/0281IbnAbiDunya.Zuhd.Shamela0008216-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0281/0281IbnAbiDunya.Zuhd.Shamela0008216-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0281IbnAbiDunya/0281IbnAbiDunya.Zuhd/0281IbnAbiDunya.Zuhd.Shamela0008216-ara1",
+      "size_bytes": 373224,
+      "checksum_sha256": "cb365c3eaeda4a5dd12cca48e08f01391299fe78d7397781a7c04e41096d6919",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دار ابن كثير، دمشق"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0281IbnAbiDunya.Zuhd.JK011361-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0281IbnAbiDunya/0281IbnAbiDunya.Zuhd/0281IbnAbiDunya.Zuhd.JK011361-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0281/0281IbnAbiDunya.Zuhd.JK011361-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0281IbnAbiDunya/0281IbnAbiDunya.Zuhd/0281IbnAbiDunya.Zuhd.JK011361-ara1",
+      "size_bytes": 364308,
+      "checksum_sha256": "e69c3bf435b69b036214c632e0e02067b4110529a4cbc93749941c9a3283dbe5",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "oir-005126",
+  "slug": "0842-ibn-nasir-din-dimashqi-tawdih-mushtabih",
+  "title": {
+    "canonical": "Tawdih Mushtabih",
+    "ar": "توضيح المشتبه في ضبط أسماء الرواة وأنسابهم وألقابهم وكناهم"
+  },
+  "author": {
+    "canonical": "Ibn Nasir al-Din",
+    "ar": "ابن ناصر الدين"
+  },
+  "aliases": [],
+  "author_death_hijri": 842,
+  "author_death_ce": 1438,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0842IbnNasirDinDimashqi.TawdihMushtabih.JK007097-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0842IbnNasirDinDimashqi/0842IbnNasirDinDimashqi.TawdihMushtabih/0842IbnNasirDinDimashqi.TawdihMushtabih.JK007097-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0842/0842IbnNasirDinDimashqi.TawdihMushtabih.JK007097-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0842IbnNasirDinDimashqi/0842IbnNasirDinDimashqi.TawdihMushtabih/0842IbnNasirDinDimashqi.TawdihMushtabih.JK007097-ara1",
+      "size_bytes": 5441455,
+      "checksum_sha256": "b3b0452c4dc0e220b307dded0319b6ed5eb6f580daa9b38a7193b4437d2499ce",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد نعيم العرقسوسي | بيروت | 1993م | مؤسسة الرسالة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0842IbnNasirDinDimashqi.TawdihMushtabih.Shamela0005812-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0842IbnNasirDinDimashqi/0842IbnNasirDinDimashqi.TawdihMushtabih/0842IbnNasirDinDimashqi.TawdihMushtabih.Shamela0005812-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0842/0842IbnNasirDinDimashqi.TawdihMushtabih.Shamela0005812-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0842IbnNasirDinDimashqi/0842IbnNasirDinDimashqi.TawdihMushtabih/0842IbnNasirDinDimashqi.TawdihMushtabih.Shamela0005812-ara1",
+      "size_bytes": 5272595,
+      "checksum_sha256": "8c99e9a6a659deef19b4545655cf2371fe3c44170d3d1c889ccc3f194a21e19c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد نعيم العرقسوسي | مؤسسة الرسالة - بيروت"
+    }
+  ]
+}

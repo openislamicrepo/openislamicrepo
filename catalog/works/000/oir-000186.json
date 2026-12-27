@@ -1,0 +1,97 @@
+{
+  "id": "oir-000186",
+  "slug": "0117-ibn-diama-sadusi-nasikh-wa-mansukh",
+  "title": {
+    "canonical": "Nasikh Wa Mansukh",
+    "ar": "الناسخ والنسوخ"
+  },
+  "author": {
+    "canonical": "Ibn Diama Sadusi",
+    "ar": "قتادة بن دعامة بن قتادة السدوسي أبو الخطاب"
+  },
+  "aliases": [
+    "الناسخ والمنسوخ"
+  ],
+  "author_death_hijri": 117,
+  "author_death_ce": 735,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "ulum-al-quran",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0117IbnDicamaSadusi.NasikhWaMansukh.JK000163-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0117IbnDicamaSadusi/0117IbnDicamaSadusi.NasikhWaMansukh/0117IbnDicamaSadusi.NasikhWaMansukh.JK000163-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0117/0117IbnDicamaSadusi.NasikhWaMansukh.JK000163-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0117IbnDicamaSadusi/0117IbnDicamaSadusi.NasikhWaMansukh/0117IbnDicamaSadusi.NasikhWaMansukh.JK000163-ara1",
+      "size_bytes": 33402,
+      "checksum_sha256": "9936d12ec1036b9c302ff869eaf39f07b0e3844e750b976350350b2bec649bb5",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. حاتم صالح الضامن | بيروت | 1404 | مؤسسة الرسالة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0117IbnDicamaSadusi.NasikhWaMansukh.Shamela0008491-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0117IbnDicamaSadusi/0117IbnDicamaSadusi.NasikhWaMansukh/0117IbnDicamaSadusi.NasikhWaMansukh.Shamela0008491-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0117/0117IbnDicamaSadusi.NasikhWaMansukh.Shamela0008491-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0117IbnDicamaSadusi/0117IbnDicamaSadusi.NasikhWaMansukh/0117IbnDicamaSadusi.NasikhWaMansukh.Shamela0008491-ara1",
+      "size_bytes": 68848,
+      "checksum_sha256": "ffdb9770f38b125d9f1b0454dc9ec29e1c08f28fabae097373cb3a206d827aa7",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "حاتم صالح الضامن، كلية الآداب - جامعة بغداد | مؤسسة الرسالة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0117IbnDicamaSadusi.NasikhWaMansukh.Shia002458-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0117IbnDicamaSadusi/0117IbnDicamaSadusi.NasikhWaMansukh/0117IbnDicamaSadusi.NasikhWaMansukh.Shia002458-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0117/0117IbnDicamaSadusi.NasikhWaMansukh.Shia002458-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0117IbnDicamaSadusi/0117IbnDicamaSadusi.NasikhWaMansukh/0117IbnDicamaSadusi.NasikhWaMansukh.Shia002458-ara1",
+      "size_bytes": 98073,
+      "checksum_sha256": "fe881b3fc1eb2fc73be391b21009a9e823693e0a81935e24531da4828017df9c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الدكتور حاتم صالح الضامن | 1409"
+    }
+  ]
+}

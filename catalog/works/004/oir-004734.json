@@ -1,0 +1,74 @@
+{
+  "id": "oir-004734",
+  "slug": "0774-ibn-rafi-sallami-mashyakhat-bayani",
+  "title": {
+    "canonical": "Mashyakhat Bayani",
+    "ar": "مشيخة المسند محمد بن إبراهيم البياني المعروف بابن إمام الصخرة"
+  },
+  "author": {
+    "canonical": "Ibn Rafi Sallami",
+    "ar": "تقي الدين محمد بن هجرس بن رافع السلامي"
+  },
+  "aliases": [
+    "مشيخة البياني"
+  ],
+  "author_death_hijri": 774,
+  "author_death_ce": 1373,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0774IbnRaficSallami.MashyakhatBayani.Shamela0027103-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0774IbnRaficSallami/0774IbnRaficSallami.MashyakhatBayani/0774IbnRaficSallami.MashyakhatBayani.Shamela0027103-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0774/0774IbnRaficSallami.MashyakhatBayani.Shamela0027103-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0774IbnRaficSallami/0774IbnRaficSallami.MashyakhatBayani/0774IbnRaficSallami.MashyakhatBayani.Shamela0027103-ara1.completed",
+      "size_bytes": 62128,
+      "checksum_sha256": "2b6dc0b261a92aa6b667baa1577806be85d55b1650d96dc7693558aaf158b516",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/62676178 | محمد بن ناصر العجمي | دار البشائر الإسلامية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0774IbnRaficSallami.MashyakhatBayani.Shamela0009620-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0774IbnRaficSallami/0774IbnRaficSallami.MashyakhatBayani/0774IbnRaficSallami.MashyakhatBayani.Shamela0009620-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0774/0774IbnRaficSallami.MashyakhatBayani.Shamela0009620-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0774IbnRaficSallami/0774IbnRaficSallami.MashyakhatBayani/0774IbnRaficSallami.MashyakhatBayani.Shamela0009620-ara1",
+      "size_bytes": 62447,
+      "checksum_sha256": "ecd8aac3ab4285e4dd217d2bf1427271ca20abe234ec9ab17fdbe7c7addc4a93",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دار البشائر الإسلامية، بيروت - لبنان"
+    }
+  ]
+}

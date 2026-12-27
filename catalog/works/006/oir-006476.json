@@ -1,0 +1,72 @@
+{
+  "id": "oir-006476",
+  "slug": "1208-sulayman-jamzuri-affandi-tuhfat-atfal",
+  "title": {
+    "canonical": "Tuhfat Atfal",
+    "ar": "تحفة الأطفال"
+  },
+  "author": {
+    "canonical": "Sulayman Jamzuri Affandi",
+    "ar": "سليمان الجمزوري"
+  },
+  "aliases": [
+    "تحفة الأطفال والغلمان في تجويد القرآن"
+  ],
+  "author_death_hijri": 1208,
+  "author_death_ce": 1794,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "ulum-al-quran",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1208SulaymanJamzuriAffandi.TuhfatAtfal.JK000963-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1208SulaymanJamzuriAffandi/1208SulaymanJamzuriAffandi.TuhfatAtfal/1208SulaymanJamzuriAffandi.TuhfatAtfal.JK000963-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1208/1208SulaymanJamzuriAffandi.TuhfatAtfal.JK000963-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1208SulaymanJamzuriAffandi/1208SulaymanJamzuriAffandi.TuhfatAtfal/1208SulaymanJamzuriAffandi.TuhfatAtfal.JK000963-ara1",
+      "size_bytes": 7238,
+      "checksum_sha256": "a3c1e8e046b925a796dc6b6cfe2abce056f7bb5a18ba155a6c9f61109e9bfc4b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1208SulaymanJamzuriAffandi.TuhfatAtfal.Shamela0009632-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1208SulaymanJamzuriAffandi/1208SulaymanJamzuriAffandi.TuhfatAtfal/1208SulaymanJamzuriAffandi.TuhfatAtfal.Shamela0009632-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1208/1208SulaymanJamzuriAffandi.TuhfatAtfal.Shamela0009632-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1208SulaymanJamzuriAffandi/1208SulaymanJamzuriAffandi.TuhfatAtfal/1208SulaymanJamzuriAffandi.TuhfatAtfal.Shamela0009632-ara1",
+      "size_bytes": 7691,
+      "checksum_sha256": "812bf636496a0d3fd029d6c04375eef49f15144095eba2ab8f7b297d6a82b0a1",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "oir-000006",
+  "slug": "0182-abu-yusuf-kitab-al-kharaj",
+  "title": {
+    "canonical": "Kitab al-Kharaj",
+    "ar": "كتاب الخراج",
+    "tr": "Kitâbü'l-Harâc",
+    "en": "The Book of Land Tax"
+  },
+  "author": {
+    "canonical": "Abu Yusuf Yaqub ibn Ibrahim",
+    "ar": "أبو يوسف يعقوب بن إبراهيم",
+    "tr": "İmam Ebû Yûsuf"
+  },
+  "aliases": [],
+  "author_death_hijri": 182,
+  "author_death_ce": 798,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0182AbuYusufYacqub.Kharaj.ShamAY0034334-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0182AbuYusufYacqub/0182AbuYusufYacqub.Kharaj/0182AbuYusufYacqub.Kharaj.ShamAY0034334-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0182/0182AbuYusufYacqub.Kharaj.ShamAY0034334-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0182AbuYusufYacqub/0182AbuYusufYacqub.Kharaj/0182AbuYusufYacqub.Kharaj.ShamAY0034334-ara1",
+      "size_bytes": 625528,
+      "checksum_sha256": "8a43921bcc3dfad74e23fa8d9e97ea4be65df22b02377cf3d0a61cc919802977",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الثالثة عام 1382ه | المطبعة السلفية ومكتبتها القاهرة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0182AbuYusufYacqub.Kharaj.Shamela0026333-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0182AbuYusufYacqub/0182AbuYusufYacqub.Kharaj/0182AbuYusufYacqub.Kharaj.Shamela0026333-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0182/0182AbuYusufYacqub.Kharaj.Shamela0026333-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0182AbuYusufYacqub/0182AbuYusufYacqub.Kharaj/0182AbuYusufYacqub.Kharaj.Shamela0026333-ara1",
+      "size_bytes": 710167,
+      "checksum_sha256": "8d48e6456e774afe94399a662f5910e8781d52f27f25098b3f2c95dabda9e263",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "طه عبد الرءوف سعد، سعد حسن محمد | المكتبة الأزهرية للتراث"
+    }
+  ]
+}

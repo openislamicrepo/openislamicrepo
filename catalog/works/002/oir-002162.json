@@ -1,0 +1,49 @@
+{
+  "id": "oir-002162",
+  "slug": "0432-mustaghfiri-dalail-nubuwwa",
+  "title": {
+    "canonical": "Dalail Nubuwwa",
+    "ar": "دلائل النبوة"
+  },
+  "author": {
+    "canonical": "al-Mustaghfiri",
+    "ar": "المستغفري"
+  },
+  "aliases": [],
+  "author_death_hijri": 432,
+  "author_death_ce": 1041,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "sira",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0432Mustaghfiri.DalailNubuwwa.ShamAY0034438-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0432Mustaghfiri/0432Mustaghfiri.DalailNubuwwa/0432Mustaghfiri.DalailNubuwwa.ShamAY0034438-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0432/0432Mustaghfiri.DalailNubuwwa.ShamAY0034438-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0432Mustaghfiri/0432Mustaghfiri.DalailNubuwwa/0432Mustaghfiri.DalailNubuwwa.ShamAY0034438-ara1",
+      "size_bytes": 666277,
+      "checksum_sha256": "6febd57847b8ab023e7f7c94a0ca66b028cc859fc0f180aa528fbfc4b30f5fe5",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أحمد بن فارس السلوم | الأولى , 2010 م | دار النوادر"
+    }
+  ]
+}

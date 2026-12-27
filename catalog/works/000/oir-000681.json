@@ -1,0 +1,49 @@
+{
+  "id": "oir-000681",
+  "slug": "0275-istifan-ibn-basil-aqwal-minandar",
+  "title": {
+    "canonical": "Aqwal Minandar",
+    "ar": "[أقوال ميناندر]"
+  },
+  "author": {
+    "canonical": "Istifan ibn Basil",
+    "ar": "اصطفن ابن بسيل"
+  },
+  "aliases": [],
+  "author_death_hijri": 275,
+  "author_death_ce": 888,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0275IstifanIbnBasil.AqwalMinandar.GRAR000072-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0275IstifanIbnBasil/0275IstifanIbnBasil.AqwalMinandar/0275IstifanIbnBasil.AqwalMinandar.GRAR000072-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0275/0275IstifanIbnBasil.AqwalMinandar.GRAR000072-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0275IstifanIbnBasil/0275IstifanIbnBasil.AqwalMinandar/0275IstifanIbnBasil.AqwalMinandar.GRAR000072-ara1",
+      "size_bytes": 35841,
+      "checksum_sha256": "9cf91bf022f531e411675be8ab26354b9994d91b90a966fac15df7a89cfc5dd3",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/951777821 | https://www.graeco-arabic-studies.org/single-text/text/ullmann-5.html"
+    }
+  ]
+}

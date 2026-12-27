@@ -1,0 +1,71 @@
+{
+  "id": "oir-002600",
+  "slug": "0485-nizam-mulk-wazir-amali",
+  "title": {
+    "canonical": "Amali",
+    "ar": "مجلسان من أمالي نظام الملك"
+  },
+  "author": {
+    "canonical": "al-Wazir Nizam al-Mulk",
+    "ar": "الوزير نظام الملك"
+  },
+  "aliases": [],
+  "author_death_hijri": 485,
+  "author_death_ce": 1092,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0485NizamMulkWazir.Amali.Shamela0009608-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0485NizamMulkWazir/0485NizamMulkWazir.Amali/0485NizamMulkWazir.Amali.Shamela0009608-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0485/0485NizamMulkWazir.Amali.Shamela0009608-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0485NizamMulkWazir/0485NizamMulkWazir.Amali/0485NizamMulkWazir.Amali.Shamela0009608-ara1",
+      "size_bytes": 24026,
+      "checksum_sha256": "e4e143f79244ed015ed20bc8098f20157b1280722405e94ee042db5de8be9a62",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أبو إسحاق الحويني الأثري | مكتبة ابن تيمية، القاهرة، مكتبة العلم، جدة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0485NizamMulkWazir.Amali.JK000563-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0485NizamMulkWazir/0485NizamMulkWazir.Amali/0485NizamMulkWazir.Amali.JK000563-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0485/0485NizamMulkWazir.Amali.JK000563-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0485NizamMulkWazir/0485NizamMulkWazir.Amali/0485NizamMulkWazir.Amali.JK000563-ara1",
+      "size_bytes": 11976,
+      "checksum_sha256": "d2a64d3147654c5cc5b0059369e303f07d76561b31212179d3100390a8214c87",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

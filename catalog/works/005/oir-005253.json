@@ -1,0 +1,73 @@
+{
+  "id": "oir-005253",
+  "slug": "0855-badr-din-ayni-maghani-akhyar",
+  "title": {
+    "canonical": "Maghani Akhyar",
+    "ar": "مغاني الأخيار في شرح أسامي رجال معاني الآثار"
+  },
+  "author": {
+    "canonical": "Badr al-Din al-Ayni",
+    "ar": "بدر الدين العيني"
+  },
+  "aliases": [
+    "مغانى الأخيار"
+  ],
+  "author_death_hijri": 855,
+  "author_death_ce": 1451,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "rijal",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0855BadrDinCayni.MaghaniAkhyar.Shamela0010452-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0855BadrDinCayni/0855BadrDinCayni.MaghaniAkhyar/0855BadrDinCayni.MaghaniAkhyar.Shamela0010452-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0855/0855BadrDinCayni.MaghaniAkhyar.Shamela0010452-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0855BadrDinCayni/0855BadrDinCayni.MaghaniAkhyar/0855BadrDinCayni.MaghaniAkhyar.Shamela0010452-ara1.completed",
+      "size_bytes": 4080863,
+      "checksum_sha256": "09184182eed741228ffa112615e6467280830b85c1e0e9282584569fe7b58531",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/76862710 | محمد حسن محمد حسن إسماعيل | دار الكتب العلمية، بيروت - لبنان"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0855BadrDinCayni.MaghaniAkhyar.JK011148-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0855BadrDinCayni/0855BadrDinCayni.MaghaniAkhyar/0855BadrDinCayni.MaghaniAkhyar.JK011148-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0855/0855BadrDinCayni.MaghaniAkhyar.JK011148-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0855BadrDinCayni/0855BadrDinCayni.MaghaniAkhyar/0855BadrDinCayni.MaghaniAkhyar.JK011148-ara1",
+      "size_bytes": 4086730,
+      "checksum_sha256": "a0b7e7cefccbbb561b2ca5a56a2e485a1b4c8dc3d8788bc11b614ab4867d7ac2",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

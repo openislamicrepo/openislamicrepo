@@ -1,0 +1,70 @@
+{
+  "id": "oir-000136",
+  "slug": "0001-qays-ibn-khatim-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "ar": "ديوان قيس بن الخطيم"
+  },
+  "author": {
+    "canonical": "Qays Ibn Khatim",
+    "ar": "قيس بن الخطيم"
+  },
+  "aliases": [],
+  "author_death_hijri": 1,
+  "author_death_ce": 623,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0001QaysIbnKhatim.Diwan.JK007527-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0001QaysIbnKhatim/0001QaysIbnKhatim.Diwan/0001QaysIbnKhatim.Diwan.JK007527-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0001/0001QaysIbnKhatim.Diwan.JK007527-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0001QaysIbnKhatim/0001QaysIbnKhatim.Diwan/0001QaysIbnKhatim.Diwan.JK007527-ara1",
+      "size_bytes": 35265,
+      "checksum_sha256": "5282f6feb803e56f83eaf81268b989dc301ae6e9cfdef7fc0b5feb7e66d27183",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0001QaysIbnKhatim.Diwan.ShamAY0037907-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0001QaysIbnKhatim/0001QaysIbnKhatim.Diwan/0001QaysIbnKhatim.Diwan.ShamAY0037907-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0001/0001QaysIbnKhatim.Diwan.ShamAY0037907-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0001QaysIbnKhatim/0001QaysIbnKhatim.Diwan/0001QaysIbnKhatim.Diwan.ShamAY0037907-ara1",
+      "size_bytes": 34669,
+      "checksum_sha256": "8e893e8e706f6b3dc87601ec94e290b35ce82986dc188a17176da4973e2e2262",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

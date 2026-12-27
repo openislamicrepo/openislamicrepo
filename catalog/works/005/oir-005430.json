@@ -1,0 +1,49 @@
+{
+  "id": "oir-005430",
+  "slug": "0905-ibn-abd-allah-waqqad-azhari-sharh-azhariyya",
+  "title": {
+    "canonical": "Sharh Azhariyya",
+    "ar": "شرح الأزهرية"
+  },
+  "author": {
+    "canonical": "Ibn Abd Allah Waqqad Azhari",
+    "ar": "خالد بن عبد الله بن أبي بكر بن محمد الجرجاوي الأزهري، زين الدين المصري، وكان يعرف بالوقاد"
+  },
+  "aliases": [],
+  "author_death_hijri": 905,
+  "author_death_ce": 1500,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "grammar",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0905IbnCabdAllahWaqqadAzhari.SharhAzhariyya.Shamela0096610-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0905IbnCabdAllahWaqqadAzhari/0905IbnCabdAllahWaqqadAzhari.SharhAzhariyya/0905IbnCabdAllahWaqqadAzhari.SharhAzhariyya.Shamela0096610-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0905/0905IbnCabdAllahWaqqadAzhari.SharhAzhariyya.Shamela0096610-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0905IbnCabdAllahWaqqadAzhari/0905IbnCabdAllahWaqqadAzhari.SharhAzhariyya/0905IbnCabdAllahWaqqadAzhari.SharhAzhariyya.Shamela0096610-ara1",
+      "size_bytes": 196830,
+      "checksum_sha256": "c5fc53e16152a7d4636f458f843088fa168a573da436695350a7b9b641716454",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "المطبعة الكبرى ببولاق، القاهرة"
+    }
+  ]
+}

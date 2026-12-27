@@ -1,0 +1,96 @@
+{
+  "id": "oir-006268",
+  "slug": "1127-ismail-haqqi-burusawi-ruh-bayan",
+  "title": {
+    "canonical": "Ruh Bayan",
+    "ar": "روح البيان - إحياء التراث"
+  },
+  "author": {
+    "canonical": "Ismail Haqqi Burusawi",
+    "ar": "إسماعيل حقي بن مصطفى الإستانبولي الحنفي الخلوتي"
+  },
+  "aliases": [
+    "روح البيان",
+    "روح البيان في تفسير القرآن"
+  ],
+  "author_death_hijri": 1127,
+  "author_death_ce": 1715,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tafsir",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1127IsmacilHaqqiBurusawi.RuhBayan.ShamAY0034059-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1127IsmacilHaqqiBurusawi/1127IsmacilHaqqiBurusawi.RuhBayan/1127IsmacilHaqqiBurusawi.RuhBayan.ShamAY0034059-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1127/1127IsmacilHaqqiBurusawi.RuhBayan.ShamAY0034059-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1127IsmacilHaqqiBurusawi/1127IsmacilHaqqiBurusawi.RuhBayan/1127IsmacilHaqqiBurusawi.RuhBayan.ShamAY0034059-ara1",
+      "size_bytes": 24337470,
+      "checksum_sha256": "a4b044bc6da1761a6eb87c742a23cc93f5cb8377061317e61759e94f4ed96c96",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1127IsmacilHaqqiBurusawi.RuhBayan.Shamela0023612-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1127IsmacilHaqqiBurusawi/1127IsmacilHaqqiBurusawi.RuhBayan/1127IsmacilHaqqiBurusawi.RuhBayan.Shamela0023612-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1127/1127IsmacilHaqqiBurusawi.RuhBayan.Shamela0023612-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1127IsmacilHaqqiBurusawi/1127IsmacilHaqqiBurusawi.RuhBayan/1127IsmacilHaqqiBurusawi.RuhBayan.Shamela0023612-ara1",
+      "size_bytes": 23592960,
+      "checksum_sha256": "26da4b1902d41681d4c3ad92438bd0549ed3da73cb49d4e51415da9fd62b4cfe",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دار الفكر - بيروت"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1127IsmacilHaqqiBurusawi.RuhBayan.Tafsir03036-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1127IsmacilHaqqiBurusawi/1127IsmacilHaqqiBurusawi.RuhBayan/1127IsmacilHaqqiBurusawi.RuhBayan.Tafsir03036-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1127/1127IsmacilHaqqiBurusawi.RuhBayan.Tafsir03036-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1127IsmacilHaqqiBurusawi/1127IsmacilHaqqiBurusawi.RuhBayan/1127IsmacilHaqqiBurusawi.RuhBayan.Tafsir03036-ara1",
+      "size_bytes": 23662509,
+      "checksum_sha256": "4c4b6345755eca085a867a27d8c7a80ca9787949631deeaaaa729948a6e3ff2d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

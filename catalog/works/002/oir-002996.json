@@ -1,0 +1,49 @@
+{
+  "id": "oir-002996",
+  "slug": "0563-ibn-ali-tamidhi-juz",
+  "title": {
+    "canonical": "Juz",
+    "ar": "الجزء من فوائد أبي محمد عبد الله بن علي الطامذي"
+  },
+  "author": {
+    "canonical": "Ibn Ali Tamidhi",
+    "ar": "عبد الله بن علي الطامذي"
+  },
+  "aliases": [],
+  "author_death_hijri": 563,
+  "author_death_ce": 1168,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0563IbnCaliTamidhi.Juz.ShamAY0033582-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0563IbnCaliTamidhi/0563IbnCaliTamidhi.Juz/0563IbnCaliTamidhi.Juz.ShamAY0033582-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0563/0563IbnCaliTamidhi.Juz.ShamAY0033582-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0563IbnCaliTamidhi/0563IbnCaliTamidhi.Juz/0563IbnCaliTamidhi.Juz.ShamAY0033582-ara1",
+      "size_bytes": 52089,
+      "checksum_sha256": "046346e80d574eb73294d7e214bec7af7cd1bbe0a93314d81a290df54966ad9d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "سعود بن عبد الله بن بردي الديحاني | الأولى ، 2006 م | دار العاصمة [طبع مع الجزء الأول من فوائد محمد بن أحمد القطان]"
+    }
+  ]
+}

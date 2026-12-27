@@ -1,0 +1,70 @@
+{
+  "id": "oir-000518",
+  "slug": "0255-abu-hatim-sijistani-muammarun",
+  "title": {
+    "canonical": "Muammarun",
+    "ar": "المعمرون والوصايا"
+  },
+  "author": {
+    "canonical": "Abu Hatim Sijistani",
+    "ar": "أبو حاتم سهل بن محمد بن عثمان الجشمي السجستاني"
+  },
+  "aliases": [],
+  "author_death_hijri": 255,
+  "author_death_ce": 869,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tasawwuf",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0255AbuHatimSijistani.Mucammarun.JK010671-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0255AbuHatimSijistani/0255AbuHatimSijistani.Mucammarun/0255AbuHatimSijistani.Mucammarun.JK010671-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0255/0255AbuHatimSijistani.Mucammarun.JK010671-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0255AbuHatimSijistani/0255AbuHatimSijistani.Mucammarun/0255AbuHatimSijistani.Mucammarun.JK010671-ara1",
+      "size_bytes": 291301,
+      "checksum_sha256": "564d7226ed99a0402403613df9b08a4a8b59febdc3e4f2b25f94b2dd8d22b84f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0255AbuHatimSijistani.Mucammarun.Shamela0000671-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0255AbuHatimSijistani/0255AbuHatimSijistani.Mucammarun/0255AbuHatimSijistani.Mucammarun.Shamela0000671-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0255/0255AbuHatimSijistani.Mucammarun.Shamela0000671-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0255AbuHatimSijistani/0255AbuHatimSijistani.Mucammarun/0255AbuHatimSijistani.Mucammarun.Shamela0000671-ara1",
+      "size_bytes": 291325,
+      "checksum_sha256": "6833b907acd47c880ba8c6aca22dbca53033934b72bc59ad9ec9e1f521f15202",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

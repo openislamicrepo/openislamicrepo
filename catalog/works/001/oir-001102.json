@@ -1,0 +1,49 @@
+{
+  "id": "oir-001102",
+  "slug": "0318-ibn-muhammad-hashimi-amali",
+  "title": {
+    "canonical": "Amali",
+    "ar": "مجلسان من أمالي ابن صاعد"
+  },
+  "author": {
+    "canonical": "Ibn Muhammad al-Hashimi",
+    "ar": "ابن محمد الهاشمي"
+  },
+  "aliases": [],
+  "author_death_hijri": 318,
+  "author_death_ce": 930,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0318IbnMuhammadHashimi.Amali.Shamela0029852-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0318IbnMuhammadHashimi/0318IbnMuhammadHashimi.Amali/0318IbnMuhammadHashimi.Amali.Shamela0029852-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0318/0318IbnMuhammadHashimi.Amali.Shamela0029852-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0318IbnMuhammadHashimi/0318IbnMuhammadHashimi.Amali/0318IbnMuhammadHashimi.Amali.Shamela0029852-ara1",
+      "size_bytes": 40432,
+      "checksum_sha256": "06b9208f6d0946b2e3765884bd37ba04f7dd8ff247705b9fa0a00aebd14b673c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مخطوط نشر في برنامج جوامع الكلم المجاني التابع لموقع الشبكة الإسلامية"
+    }
+  ]
+}

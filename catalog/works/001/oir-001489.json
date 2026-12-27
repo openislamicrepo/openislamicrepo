@@ -1,0 +1,49 @@
+{
+  "id": "oir-001489",
+  "slug": "0366-ibn-najid-naysaburi-juz",
+  "title": {
+    "canonical": "Juz",
+    "ar": "جزء من أحاديث أبي عمرو السلمي شيوخه"
+  },
+  "author": {
+    "canonical": "Ibn Najid Naysaburi",
+    "ar": "إسماعيل بن نجيد بن أحمد بن يوسف السلمي النيسابوري، أبو عمرو"
+  },
+  "aliases": [],
+  "author_death_hijri": 366,
+  "author_death_ce": 977,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0366IbnNajidNaysaburi.Juz.Shamela0009397-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0366IbnNajidNaysaburi/0366IbnNajidNaysaburi.Juz/0366IbnNajidNaysaburi.Juz.Shamela0009397-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0366/0366IbnNajidNaysaburi.Juz.Shamela0009397-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0366IbnNajidNaysaburi/0366IbnNajidNaysaburi.Juz/0366IbnNajidNaysaburi.Juz.Shamela0009397-ara1",
+      "size_bytes": 28692,
+      "checksum_sha256": "0477f9ed16dc20b2ba4fbc61d739ff84b46b4b2a74f8324d2320ccd10ed7f1e5",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "خلاف محمود عبد السميع | دار الكتب العلمية، بيروت - لبنان"
+    }
+  ]
+}

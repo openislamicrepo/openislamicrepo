@@ -1,0 +1,49 @@
+{
+  "id": "oir-002511",
+  "slug": "0469-ibn-babshadh-sharh-muqaddima",
+  "title": {
+    "canonical": "Sharh Muqaddima",
+    "ar": "شرح المقدمة المحسبة"
+  },
+  "author": {
+    "canonical": "Ibn Babshadh",
+    "ar": "ابن بابشاذ"
+  },
+  "aliases": [],
+  "author_death_hijri": 469,
+  "author_death_ce": 1077,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "grammar",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0469IbnBabshadh.SharhMuqaddima.Sham19Y0018278-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0469IbnBabshadh/0469IbnBabshadh.SharhMuqaddima/0469IbnBabshadh.SharhMuqaddima.Sham19Y0018278-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0469/0469IbnBabshadh.SharhMuqaddima.Sham19Y0018278-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0469IbnBabshadh/0469IbnBabshadh.SharhMuqaddima/0469IbnBabshadh.SharhMuqaddima.Sham19Y0018278-ara1",
+      "size_bytes": 599795,
+      "checksum_sha256": "87098769e7f41ee57425caf2bcf0fa01e2a067a952f54b78e0d898491a4772e9",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "خالد عبد الكريم | الأولى، 1977 م | المطبعة العصرية - الكويت"
+    }
+  ]
+}

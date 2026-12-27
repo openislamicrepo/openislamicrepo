@@ -1,0 +1,71 @@
+{
+  "id": "oir-000488",
+  "slug": "0246-qasim-rassi-mustarshid",
+  "title": {
+    "canonical": "Mustarshid",
+    "ar": "المسترشد"
+  },
+  "author": {
+    "canonical": "al-Qasim al-Rassi",
+    "ar": "القاسم الرسي"
+  },
+  "aliases": [],
+  "author_death_hijri": 246,
+  "author_death_ce": 860,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0246QasimRassi.Mustarshid.Zaydiyya0000075BK8-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0246QasimRassi/0246QasimRassi.Mustarshid/0246QasimRassi.Mustarshid.Zaydiyya0000075BK8-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0246/0246QasimRassi.Mustarshid.Zaydiyya0000075BK8-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0246QasimRassi/0246QasimRassi.Mustarshid/0246QasimRassi.Mustarshid.Zaydiyya0000075BK8-ara1",
+      "size_bytes": 92350,
+      "checksum_sha256": "09232d4c738b4aa47261ba4055a22e718511bff806510606004b556f5d158f79",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0246QasimRassi.Mustarshid.Rafed0003477VolsBK6-ara2",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0246QasimRassi/0246QasimRassi.Mustarshid/0246QasimRassi.Mustarshid.Rafed0003477VolsBK6-ara2",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0246/0246QasimRassi.Mustarshid.Rafed0003477VolsBK6-ara2",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0246QasimRassi/0246QasimRassi.Mustarshid/0246QasimRassi.Mustarshid.Rafed0003477VolsBK6-ara2",
+      "size_bytes": 106418,
+      "checksum_sha256": "93e663c4f47fc4bb62dda768b82916fe2655fbb6c4675e422ce595e2204fc0f0",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبدالكريم أحمد جدبان | 1 | دار الحكمة اليمانية للتجارة والتوكيلات العامة"
+    }
+  ]
+}

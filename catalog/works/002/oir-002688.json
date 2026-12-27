@@ -1,0 +1,48 @@
+{
+  "id": "oir-002688",
+  "slug": "0500-sinjari-taysir-wusul",
+  "title": {
+    "canonical": "Taysir Wusul",
+    "ar": "كتاب تيسير الوصول إلى تفسير الفصول لأبقراط"
+  },
+  "author": {
+    "canonical": "al-Sinjari",
+    "ar": "السنجاري، الشجري"
+  },
+  "aliases": [],
+  "author_death_hijri": 500,
+  "author_death_ce": 1107,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "science",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0500Sinjari.TaysirWusul.ArabCommAph052132317Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0500Sinjari/0500Sinjari.TaysirWusul/0500Sinjari.TaysirWusul.ArabCommAph052132317Vols-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0500/0500Sinjari.TaysirWusul.ArabCommAph052132317Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0500Sinjari/0500Sinjari.TaysirWusul/0500Sinjari.TaysirWusul.ArabCommAph052132317Vols-ara1.completed",
+      "size_bytes": 496103,
+      "checksum_sha256": "7bc88107f5f539aae735887b20e2816cfb405fdf2ccafbdcc5b3b8f4e8353065",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

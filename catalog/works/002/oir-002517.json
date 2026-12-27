@@ -1,0 +1,49 @@
+{
+  "id": "oir-002517",
+  "slug": "0470-ali-ibn-ghanaim-fawaid",
+  "title": {
+    "canonical": "Fawaid",
+    "ar": "الفوائد المخرجة من أصول سماعات أبي الحسين علي بن غنائم"
+  },
+  "author": {
+    "canonical": "Ali Ibn Ghanaim",
+    "ar": "أبي الحسين علي بن غنائم"
+  },
+  "aliases": [],
+  "author_death_hijri": 470,
+  "author_death_ce": 1078,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0470CaliIbnGhanaim.Fawaid.Shamela0029922-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0470CaliIbnGhanaim/0470CaliIbnGhanaim.Fawaid/0470CaliIbnGhanaim.Fawaid.Shamela0029922-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0470/0470CaliIbnGhanaim.Fawaid.Shamela0029922-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0470CaliIbnGhanaim/0470CaliIbnGhanaim.Fawaid/0470CaliIbnGhanaim.Fawaid.Shamela0029922-ara1",
+      "size_bytes": 39556,
+      "checksum_sha256": "50832442817b4e7d8c277dfd1177cf36d38f519bc976ba2e4dc94ca9b3e965cb",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مخطوط نشر في برنامج جوامع الكلم المجاني التابع لموقع الشبكة الإسلامية"
+    }
+  ]
+}

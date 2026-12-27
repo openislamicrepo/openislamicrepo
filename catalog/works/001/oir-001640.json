@@ -1,0 +1,71 @@
+{
+  "id": "oir-001640",
+  "slug": "0382-ibn-abd-allah-askari-masun-fi-adab",
+  "title": {
+    "canonical": "Masun Fi Adab",
+    "ar": "المصون في الأدب"
+  },
+  "author": {
+    "canonical": "Ibn Abd Allah Askari",
+    "ar": "أبو أحمد الحسن بن عبد الله بن سعيد بن إسماعيل العسكري"
+  },
+  "aliases": [],
+  "author_death_hijri": 382,
+  "author_death_ce": 992,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0382IbnCabdAllahCaskari.MasunFiAdab.Shamela0005502-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0382IbnCabdAllahCaskari/0382IbnCabdAllahCaskari.MasunFiAdab/0382IbnCabdAllahCaskari.MasunFiAdab.Shamela0005502-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0382/0382IbnCabdAllahCaskari.MasunFiAdab.Shamela0005502-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0382IbnCabdAllahCaskari/0382IbnCabdAllahCaskari.MasunFiAdab/0382IbnCabdAllahCaskari.MasunFiAdab.Shamela0005502-ara1.completed",
+      "size_bytes": 201445,
+      "checksum_sha256": "cf07f467d6cd57647a2afd7e1496505668177f3e4dd9b284a739ee381ea34c8c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/4771346611 | عبد السلام محمد هارون | مطبعة حكومة الكويت"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0382IbnCabdAllahCaskari.MasunFiAdab.JK010726-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0382IbnCabdAllahCaskari/0382IbnCabdAllahCaskari.MasunFiAdab/0382IbnCabdAllahCaskari.MasunFiAdab.JK010726-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0382/0382IbnCabdAllahCaskari.MasunFiAdab.JK010726-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0382IbnCabdAllahCaskari/0382IbnCabdAllahCaskari.MasunFiAdab/0382IbnCabdAllahCaskari.MasunFiAdab.JK010726-ara1",
+      "size_bytes": 198485,
+      "checksum_sha256": "979099c89119e2f920642daead1832511d3ab2290909847a148bf21147a2c43b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

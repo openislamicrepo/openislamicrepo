@@ -1,0 +1,72 @@
+{
+  "id": "oir-001041",
+  "slug": "0311-abu-bakr-khallal-sunna",
+  "title": {
+    "canonical": "Sunna",
+    "ar": "السنة"
+  },
+  "author": {
+    "canonical": "al-Khallal",
+    "ar": "الخلال"
+  },
+  "aliases": [],
+  "author_death_hijri": 311,
+  "author_death_ce": 923,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0311AbuBakrKhallal.Sunna.JK000839-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0311AbuBakrKhallal/0311AbuBakrKhallal.Sunna/0311AbuBakrKhallal.Sunna.JK000839-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0311/0311AbuBakrKhallal.Sunna.JK000839-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0311AbuBakrKhallal/0311AbuBakrKhallal.Sunna/0311AbuBakrKhallal.Sunna.JK000839-ara1",
+      "size_bytes": 637360,
+      "checksum_sha256": "456fe6b212775e482ec288b75be373908de0ba0a5d2e3cc3741d7eaba783c82a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د.عطية الزهراني | الرياض | 1410هـ - 1989م | دار الراية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0311AbuBakrKhallal.Sunna.Shamela0001077-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0311AbuBakrKhallal/0311AbuBakrKhallal.Sunna/0311AbuBakrKhallal.Sunna.Shamela0001077-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0311/0311AbuBakrKhallal.Sunna.Shamela0001077-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0311AbuBakrKhallal/0311AbuBakrKhallal.Sunna/0311AbuBakrKhallal.Sunna.Shamela0001077-ara1",
+      "size_bytes": 1007028,
+      "checksum_sha256": "2c5a3550047d30210149b92a4e215eb8d0754df3d128d082ab2c50dd782e5f87",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. عطية الزهراني | دار الراية - الرياض"
+    }
+  ]
+}

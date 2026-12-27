@@ -1,0 +1,49 @@
+{
+  "id": "oir-003182",
+  "slug": "0587-muwaffaq-din-ibn-mutran-bustan-atibba",
+  "title": {
+    "canonical": "Bustan Atibba",
+    "ar": "بستان الأطباء وروضة الألباء"
+  },
+  "author": {
+    "canonical": "Asad ibn Ilyas Ibn al-Mitran",
+    "ar": "أسعد بن الياس ابن المطران"
+  },
+  "aliases": [],
+  "author_death_hijri": 587,
+  "author_death_ce": 1191,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0587MuwaffaqDinIbnMutran.BustanAtibba.AOCP20251104048-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0587MuwaffaqDinIbnMutran/0587MuwaffaqDinIbnMutran.BustanAtibba/0587MuwaffaqDinIbnMutran.BustanAtibba.AOCP20251104048-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0587/0587MuwaffaqDinIbnMutran.BustanAtibba.AOCP20251104048-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0587MuwaffaqDinIbnMutran/0587MuwaffaqDinIbnMutran.BustanAtibba/0587MuwaffaqDinIbnMutran.BustanAtibba.AOCP20251104048-ara1",
+      "size_bytes": 601061,
+      "checksum_sha256": "f628ca423bd57a221ca0359982bb11b0b2083ce95a8efb71fce0c1dca1157503",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "uncorrected_ocr": true
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "oir-007211",
+  "slug": "1353-ibn-abd-rahim-mubarakfuri-sharh-kitab-ilal",
+  "title": {
+    "canonical": "Sharh Kitab Ilal",
+    "ar": "علل الترمذي"
+  },
+  "author": {
+    "canonical": "Ibn Abd Rahim Mubarakfuri",
+    "ar": "محمد بن سورة"
+  },
+  "aliases": [],
+  "author_death_hijri": 1353,
+  "author_death_ce": 1934,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "science",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1353IbnCabdRahimMubarakfuri.SharhKitabCilal.Shia003074-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1353IbnCabdRahimMubarakfuri/1353IbnCabdRahimMubarakfuri.SharhKitabCilal/1353IbnCabdRahimMubarakfuri.SharhKitabCilal.Shia003074-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1353/1353IbnCabdRahimMubarakfuri.SharhKitabCilal.Shia003074-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1353IbnCabdRahimMubarakfuri/1353IbnCabdRahimMubarakfuri.SharhKitabCilal/1353IbnCabdRahimMubarakfuri.SharhKitabCilal.Shia003074-ara1",
+      "size_bytes": 49475,
+      "checksum_sha256": "da46e32dd7b78d088d806c0f644191ffd4cc9e7f053f8dd65e633f221528e7e0",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "1403"
+    }
+  ]
+}

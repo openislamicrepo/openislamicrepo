@@ -1,0 +1,96 @@
+{
+  "id": "oir-006280",
+  "slug": "1138-ibn-abd-hadi-nur-din-sindi-hashiya-ala-nasai",
+  "title": {
+    "canonical": "Hashiya Ala Nasai",
+    "ar": "حاشية السندي على النسائي"
+  },
+  "author": {
+    "canonical": "Ibn Abd Hadi Nur Din Sindi",
+    "ar": "محمد بن عبد الهادي التتوي، أبو الحسن، نور الدين السندي"
+  },
+  "aliases": [
+    "حاشية السندي على سنن النسائي"
+  ],
+  "author_death_hijri": 1138,
+  "author_death_ce": 1726,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith-commentary",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1138IbnCabdHadiNurDinSindi.HashiyaCalaNasai.JK000554-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1138IbnCabdHadiNurDinSindi/1138IbnCabdHadiNurDinSindi.HashiyaCalaNasai/1138IbnCabdHadiNurDinSindi.HashiyaCalaNasai.JK000554-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1138/1138IbnCabdHadiNurDinSindi.HashiyaCalaNasai.JK000554-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1138IbnCabdHadiNurDinSindi/1138IbnCabdHadiNurDinSindi.HashiyaCalaNasai/1138IbnCabdHadiNurDinSindi.HashiyaCalaNasai.JK000554-ara1",
+      "size_bytes": 1703663,
+      "checksum_sha256": "b8d3950f82919813bb9c737146afde81c2b1e929bec7b7e3ed24f04f80c792c0",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبدالفتاح أبو غدة | حلب | 1406 - 1986 | مكتب المطبوعات الإسلامية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1138IbnCabdHadiNurDinSindi.HashiyaCalaNasai.Shamela0000522-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1138IbnCabdHadiNurDinSindi/1138IbnCabdHadiNurDinSindi.HashiyaCalaNasai/1138IbnCabdHadiNurDinSindi.HashiyaCalaNasai.Shamela0000522-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1138/1138IbnCabdHadiNurDinSindi.HashiyaCalaNasai.Shamela0000522-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1138IbnCabdHadiNurDinSindi/1138IbnCabdHadiNurDinSindi.HashiyaCalaNasai/1138IbnCabdHadiNurDinSindi.HashiyaCalaNasai.Shamela0000522-ara1",
+      "size_bytes": 1713910,
+      "checksum_sha256": "a789c032cc795f6600ba306e890ac11167d60f7f8f2bf4b60aa2ed44fc3d7f29",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مكتب المطبوعات الإسلامية - حلب"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1138IbnCabdHadiNurDinSindi.HashiyaCalaNasai.Shia001845Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1138IbnCabdHadiNurDinSindi/1138IbnCabdHadiNurDinSindi.HashiyaCalaNasai/1138IbnCabdHadiNurDinSindi.HashiyaCalaNasai.Shia001845Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1138/1138IbnCabdHadiNurDinSindi.HashiyaCalaNasai.Shia001845Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1138IbnCabdHadiNurDinSindi/1138IbnCabdHadiNurDinSindi.HashiyaCalaNasai/1138IbnCabdHadiNurDinSindi.HashiyaCalaNasai.Shia001845Vols-ara1",
+      "size_bytes": 1705373,
+      "checksum_sha256": "0765ed0ac26d088bb410094ab56f1196c3e1e933dcab66c38b75d5b6e6b81aed",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

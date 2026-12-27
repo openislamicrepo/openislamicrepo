@@ -1,0 +1,97 @@
+{
+  "id": "oir-001469",
+  "slug": "0363-qadi-numan-sharh-akhbar",
+  "title": {
+    "canonical": "Sharh Akhbar",
+    "ar": "شرح الأخبار"
+  },
+  "author": {
+    "canonical": "al-Qadi al-Numan",
+    "ar": "القاضي النعمان"
+  },
+  "aliases": [
+    "شرح الأخبار في فضائل الأئمة الأطهار(ع)"
+  ],
+  "author_death_hijri": 363,
+  "author_death_ce": 974,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0363QadiNucman.SharhAkhbar.Shia001278Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0363QadiNucman/0363QadiNucman.SharhAkhbar/0363QadiNucman.SharhAkhbar.Shia001278Vols-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0363/0363QadiNucman.SharhAkhbar.Shia001278Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0363QadiNucman/0363QadiNucman.SharhAkhbar/0363QadiNucman.SharhAkhbar.Shia001278Vols-ara1.completed",
+      "size_bytes": 2148840,
+      "checksum_sha256": "5d588f4bd5bbabc3b2c477e173e65ff98edeaf87e7ca607d9a70d03cf6d13d7e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/949390834 | السيد محمد الحسيني الجلالي | 1414"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0363QadiNucman.SharhAkhbar.Masaha002225Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0363QadiNucman/0363QadiNucman.SharhAkhbar/0363QadiNucman.SharhAkhbar.Masaha002225Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0363/0363QadiNucman.SharhAkhbar.Masaha002225Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0363QadiNucman/0363QadiNucman.SharhAkhbar/0363QadiNucman.SharhAkhbar.Masaha002225Vols-ara1",
+      "size_bytes": 3392058,
+      "checksum_sha256": "bddbb9d77cf212a3bc782441ae2d91c0850fdb9cb0e7220549fe62069c7e7797",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "جماعة المدرسين"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0363QadiNucman.SharhAkhbar.Rafed0000785Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0363QadiNucman/0363QadiNucman.SharhAkhbar/0363QadiNucman.SharhAkhbar.Rafed0000785Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0363/0363QadiNucman.SharhAkhbar.Rafed0000785Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0363QadiNucman/0363QadiNucman.SharhAkhbar/0363QadiNucman.SharhAkhbar.Rafed0000785Vols-ara1",
+      "size_bytes": 3400586,
+      "checksum_sha256": "ae68eb2fa4b1d3ce5b98c1c607d88844e9d4986214deab5db25b8078a3c8c6ca",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "السيد محمّد الحسيني الجلالي | 1 | مؤسسة النشر الإسلامي"
+    }
+  ]
+}

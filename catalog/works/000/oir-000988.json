@@ -1,0 +1,72 @@
+{
+  "id": "oir-000988",
+  "slug": "0303-nasai-juma",
+  "title": {
+    "canonical": "Juma",
+    "ar": "الجمعة"
+  },
+  "author": {
+    "canonical": "Ahmad ibn Shuayb al-Nasai",
+    "ar": "أحمد بن شعيب النسائي",
+    "tr": "İmam Nesâî"
+  },
+  "aliases": [],
+  "author_death_hijri": 303,
+  "author_death_ce": 915,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0303Nasai.Jumca.Shamela0021577-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0303Nasai/0303Nasai.Jumca/0303Nasai.Jumca.Shamela0021577-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0303/0303Nasai.Jumca.Shamela0021577-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0303Nasai/0303Nasai.Jumca/0303Nasai.Jumca.Shamela0021577-ara1.mARkdown",
+      "size_bytes": 61654,
+      "checksum_sha256": "b7fe7411651429dafd2c0fdb7165134c7057a0bc074d904e3646a3e4605de98b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/754756158 | أبو هاجر محمد السعيد زغلول | مكتبة التراث الإسلامي"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0303Nasai.Jumca.JK010206-ara2",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0303Nasai/0303Nasai.Jumca/0303Nasai.Jumca.JK010206-ara2",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0303/0303Nasai.Jumca.JK010206-ara2",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0303Nasai/0303Nasai.Jumca/0303Nasai.Jumca.JK010206-ara2",
+      "size_bytes": 88161,
+      "checksum_sha256": "fb0617d76f7ad145fd02cabdc007c8f138ad7fc50690abd23b3fd9d874d28eff",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

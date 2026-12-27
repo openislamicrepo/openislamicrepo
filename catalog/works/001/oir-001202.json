@@ -1,0 +1,96 @@
+{
+  "id": "oir-001202",
+  "slug": "0329-barbahari-sharh-sunna",
+  "title": {
+    "canonical": "Sharh Sunna",
+    "ar": "كتاب شرح السنة"
+  },
+  "author": {
+    "canonical": "Barbahari",
+    "ar": "البربهاري"
+  },
+  "aliases": [
+    "شرح السنة"
+  ],
+  "author_death_hijri": 329,
+  "author_death_ce": 941,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0329Barbahari.SharhSunna.JK000752-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0329Barbahari/0329Barbahari.SharhSunna/0329Barbahari.SharhSunna.JK000752-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0329/0329Barbahari.SharhSunna.JK000752-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0329Barbahari/0329Barbahari.SharhSunna/0329Barbahari.SharhSunna.JK000752-ara1",
+      "size_bytes": 66331,
+      "checksum_sha256": "9a4e4d79c23cd493876c8d01a5371c236ee3f33ce8b534c4dbedf989bf430552",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. محمد سعيد سالم القحطاني | الدمام | 1408 | دار ابن القيم"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0329Barbahari.SharhSunna.ShamAY0033891-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0329Barbahari/0329Barbahari.SharhSunna/0329Barbahari.SharhSunna.ShamAY0033891-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0329/0329Barbahari.SharhSunna.ShamAY0033891-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0329Barbahari/0329Barbahari.SharhSunna/0329Barbahari.SharhSunna.ShamAY0033891-ara1",
+      "size_bytes": 68339,
+      "checksum_sha256": "ca0fd1c5d66cbd3854d1840ec2847616f5a5598ebb14a407dbf180d507ea2044",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. محمد سعيد سالم القحطاني | دار ابن القيم - الدمام"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0329Barbahari.SharhSunna.Shamela0008601-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0329Barbahari/0329Barbahari.SharhSunna/0329Barbahari.SharhSunna.Shamela0008601-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0329/0329Barbahari.SharhSunna.Shamela0008601-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0329Barbahari/0329Barbahari.SharhSunna/0329Barbahari.SharhSunna.Shamela0008601-ara1",
+      "size_bytes": 71283,
+      "checksum_sha256": "4a7d13de59ffcf02c420e1341649407054fdf35097a81fd55e23f89bfb401226",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

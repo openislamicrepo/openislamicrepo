@@ -1,0 +1,73 @@
+{
+  "id": "oir-001957",
+  "slug": "0413-shaykh-mufid-muqnia",
+  "title": {
+    "canonical": "Muqnia",
+    "ar": "المقنعة (للشيخ المفيد)"
+  },
+  "author": {
+    "canonical": "Shaykh Mufid",
+    "ar": "الشيخ المفيد"
+  },
+  "aliases": [
+    "المقنعة"
+  ],
+  "author_death_hijri": 413,
+  "author_death_ce": 1022,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0413ShaykhMufid.Muqnica.Masaha000989-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0413ShaykhMufid/0413ShaykhMufid.Muqnica/0413ShaykhMufid.Muqnica.Masaha000989-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0413/0413ShaykhMufid.Muqnica.Masaha000989-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0413ShaykhMufid/0413ShaykhMufid.Muqnica/0413ShaykhMufid.Muqnica.Masaha000989-ara1",
+      "size_bytes": 1250811,
+      "checksum_sha256": "5bc2efe8ebfe18ac067b0b40b43305857b689c7692057a10a584a180890547d6",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0413ShaykhMufid.Muqnica.Shia000011-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0413ShaykhMufid/0413ShaykhMufid.Muqnica/0413ShaykhMufid.Muqnica.Shia000011-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0413/0413ShaykhMufid.Muqnica.Shia000011-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0413ShaykhMufid/0413ShaykhMufid.Muqnica/0413ShaykhMufid.Muqnica.Shia000011-ara1",
+      "size_bytes": 1779615,
+      "checksum_sha256": "e98d0f3d512e30deb8018c07840546462b2cc5ca424cc504d9de76fd57714a6d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مؤسسة النشر الإسلامي | 1410"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "oir-003344",
+  "slug": "0600-ibn-hasan-ibn-bitriq-khasais-wahy",
+  "title": {
+    "canonical": "Khasais Wahy",
+    "ar": "خصائص الوحي المبين"
+  },
+  "author": {
+    "canonical": "Ibn Hasan Ibn Bitriq",
+    "ar": "ابن البطريق"
+  },
+  "aliases": [],
+  "author_death_hijri": 600,
+  "author_death_ce": 1204,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tafsir",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0600IbnHasanIbnBitriq.KhasaisWahy.Shia002371-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0600IbnHasanIbnBitriq/0600IbnHasanIbnBitriq.KhasaisWahy/0600IbnHasanIbnBitriq.KhasaisWahy.Shia002371-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0600/0600IbnHasanIbnBitriq.KhasaisWahy.Shia002371-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0600IbnHasanIbnBitriq/0600IbnHasanIbnBitriq.KhasaisWahy/0600IbnHasanIbnBitriq.KhasaisWahy.Shia002371-ara1",
+      "size_bytes": 336016,
+      "checksum_sha256": "2165926ae97d0dd50a7b7a4e60654457dc4f433345ed4a4f51a1f8465d6bff75",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الشيخ مالك المحمودي | 1417"
+    }
+  ]
+}

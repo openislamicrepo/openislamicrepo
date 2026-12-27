@@ -1,0 +1,73 @@
+{
+  "id": "oir-003173",
+  "slug": "0584-ibn-musa-hazimi-amakin",
+  "title": {
+    "canonical": "Amakin",
+    "ar": "الأماكن أو ما اتفق لفظه وافترق مسماه من الأمكنة"
+  },
+  "author": {
+    "canonical": "Ibn Musa Hazimi",
+    "ar": "أبو بكر محمد بن موسى بن عثمان الحازمي الهمداني، زين الدين"
+  },
+  "aliases": [
+    "الأماكن، ما اتفق لفظه وافترق مسماه"
+  ],
+  "author_death_hijri": 584,
+  "author_death_ce": 1188,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "geography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0584IbnMusaHazimi.Amakin.Shamela0000122-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0584IbnMusaHazimi/0584IbnMusaHazimi.Amakin/0584IbnMusaHazimi.Amakin.Shamela0000122-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0584/0584IbnMusaHazimi.Amakin.Shamela0000122-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0584IbnMusaHazimi/0584IbnMusaHazimi.Amakin/0584IbnMusaHazimi.Amakin.Shamela0000122-ara1.completed",
+      "size_bytes": 663189,
+      "checksum_sha256": "1e85d861cca859514ab0e3b1f830754b834c38230f28f1090e2466ea8ae6e1b5",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/4770048767 | حمد بن محمد الجاسر | 1415 هـ | دار اليمامة للبحث والترجمة والنشر"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0584IbnMusaHazimi.Amakin.JK010104-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0584IbnMusaHazimi/0584IbnMusaHazimi.Amakin/0584IbnMusaHazimi.Amakin.JK010104-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0584/0584IbnMusaHazimi.Amakin.JK010104-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0584IbnMusaHazimi/0584IbnMusaHazimi.Amakin/0584IbnMusaHazimi.Amakin.JK010104-ara1",
+      "size_bytes": 649528,
+      "checksum_sha256": "5cd8967d0b2decdf972fba0fddf5a4819b5e38600f999eba44ec09f74937a0ec",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

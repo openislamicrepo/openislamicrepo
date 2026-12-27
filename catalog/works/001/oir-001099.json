@@ -1,0 +1,73 @@
+{
+  "id": "oir-001099",
+  "slug": "0318-abu-aruba-harrani-juz-bi-riwayat-antaki",
+  "title": {
+    "canonical": "Juz Bi Riwayat Antaki",
+    "ar": "جزء أبي عروبة الحراني برواية الأنطاكي"
+  },
+  "author": {
+    "canonical": "Abu Aruba Harrani",
+    "ar": "أبو عروبة الحسين بن محمد بن أبي معشر مودود السلمي الجزري الحراني"
+  },
+  "aliases": [
+    "جزء أبي عروبة برواية الأنطاكي"
+  ],
+  "author_death_hijri": 318,
+  "author_death_ce": 930,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0318AbuCarubaHarrani.JuzBiRiwayatAntaki.JK011471-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0318AbuCarubaHarrani/0318AbuCarubaHarrani.JuzBiRiwayatAntaki/0318AbuCarubaHarrani.JuzBiRiwayatAntaki.JK011471-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0318/0318AbuCarubaHarrani.JuzBiRiwayatAntaki.JK011471-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0318AbuCarubaHarrani/0318AbuCarubaHarrani.JuzBiRiwayatAntaki/0318AbuCarubaHarrani.JuzBiRiwayatAntaki.JK011471-ara1",
+      "size_bytes": 36483,
+      "checksum_sha256": "60447b5e18096dede1875b6dedc6c693e70196fcfc3d1caa07d35a54fbde46e3",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0318AbuCarubaHarrani.JuzBiRiwayatAntaki.Shamela0001288-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0318AbuCarubaHarrani/0318AbuCarubaHarrani.JuzBiRiwayatAntaki/0318AbuCarubaHarrani.JuzBiRiwayatAntaki.Shamela0001288-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0318/0318AbuCarubaHarrani.JuzBiRiwayatAntaki.Shamela0001288-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0318AbuCarubaHarrani/0318AbuCarubaHarrani.JuzBiRiwayatAntaki/0318AbuCarubaHarrani.JuzBiRiwayatAntaki.Shamela0001288-ara1",
+      "size_bytes": 39029,
+      "checksum_sha256": "d49f6b7244d6dd1a9e392e644574195cccf6bdc8c5efa28c4ac47128858963a4",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الرحيم محمد أحمد القشقري | مكتبة الرشد - الرياض"
+    }
+  ]
+}

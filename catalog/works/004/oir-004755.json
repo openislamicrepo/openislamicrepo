@@ -1,0 +1,72 @@
+{
+  "id": "oir-004755",
+  "slug": "0776-lisan-din-ibn-khatib-rayhanat-kitab",
+  "title": {
+    "canonical": "Rayhanat Kitab",
+    "ar": "ريحانة الكتاب ونجعة المنتاب"
+  },
+  "author": {
+    "canonical": "Lisan Din Ibn Khatib",
+    "ar": "محمد بن عبد الله بن سعيد السلماني اللوشي الأصل، الغرناطي الأندلسي، أبو عبد الله، الشهير بلسان الدين ابن الخطيب"
+  },
+  "aliases": [],
+  "author_death_hijri": 776,
+  "author_death_ce": 1374,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0776LisanDinIbnKhatib.RayhanatKitab.JK007042-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0776LisanDinIbnKhatib/0776LisanDinIbnKhatib.RayhanatKitab/0776LisanDinIbnKhatib.RayhanatKitab.JK007042-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0776/0776LisanDinIbnKhatib.RayhanatKitab.JK007042-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0776LisanDinIbnKhatib/0776LisanDinIbnKhatib.RayhanatKitab/0776LisanDinIbnKhatib.RayhanatKitab.JK007042-ara1",
+      "size_bytes": 2321322,
+      "checksum_sha256": "1e00069890be9bb6597bf0865c5e4ee4930a868d5eec21c9de4b1652aa818ae2",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد عبد الله عنان | القاهرة | 1980م | مكتبة الخانجي"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0776LisanDinIbnKhatib.RayhanatKitab.Shamela0006955-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0776LisanDinIbnKhatib/0776LisanDinIbnKhatib.RayhanatKitab/0776LisanDinIbnKhatib.RayhanatKitab.Shamela0006955-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0776/0776LisanDinIbnKhatib.RayhanatKitab.Shamela0006955-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0776LisanDinIbnKhatib/0776LisanDinIbnKhatib.RayhanatKitab/0776LisanDinIbnKhatib.RayhanatKitab.Shamela0006955-ara1",
+      "size_bytes": 2242977,
+      "checksum_sha256": "c04e0fa23088ed9a648fe6f73a5b68991fac2913a1f10f211d99d292610ba2a9",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد عبد الله عنان | مكتبة الخانجي - القاهرة"
+    }
+  ]
+}

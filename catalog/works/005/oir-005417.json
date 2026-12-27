@@ -1,0 +1,72 @@
+{
+  "id": "oir-005417",
+  "slug": "0902-sakhawi-manhal-adhb",
+  "title": {
+    "canonical": "Manhal Adhb",
+    "ar": "المنهل العذب الروي"
+  },
+  "author": {
+    "canonical": "al-Sakhawi",
+    "ar": "السخاوي"
+  },
+  "aliases": [
+    "المنهل العذب الروي في ترجمة قطب الأولياء النووي"
+  ],
+  "author_death_hijri": 902,
+  "author_death_ce": 1497,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0902Sakhawi.ManhalCadhb.JK010317-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0902Sakhawi/0902Sakhawi.ManhalCadhb/0902Sakhawi.ManhalCadhb.JK010317-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0902/0902Sakhawi.ManhalCadhb.JK010317-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0902Sakhawi/0902Sakhawi.ManhalCadhb/0902Sakhawi.ManhalCadhb.JK010317-ara1",
+      "size_bytes": 290021,
+      "checksum_sha256": "c6865e62112b15a2c5f8494787028dca9b5ab4018c852dba0c0016cbfae82c74",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0902Sakhawi.ManhalCadhb.Shamela0000317-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0902Sakhawi/0902Sakhawi.ManhalCadhb/0902Sakhawi.ManhalCadhb.Shamela0000317-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0902/0902Sakhawi.ManhalCadhb.Shamela0000317-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0902Sakhawi/0902Sakhawi.ManhalCadhb/0902Sakhawi.ManhalCadhb.Shamela0000317-ara1",
+      "size_bytes": 290136,
+      "checksum_sha256": "2e5a2c20f521b5442c79462c42f39cf153a4a54c55f884ec0c3c22234ac1e908",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "oir-003247",
+  "slug": "0597-ibn-jawzi-bustan-waizin",
+  "title": {
+    "canonical": "Bustan Waizin",
+    "ar": "بستان الواعظين ورياض السامعين"
+  },
+  "author": {
+    "canonical": "Ibn al-Jawzi",
+    "ar": "ابن الجوزي"
+  },
+  "aliases": [],
+  "author_death_hijri": 597,
+  "author_death_ce": 1201,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0597IbnJawzi.BustanWacizin.JK000999-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0597IbnJawzi/0597IbnJawzi.BustanWacizin/0597IbnJawzi.BustanWacizin.JK000999-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0597/0597IbnJawzi.BustanWacizin.JK000999-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0597IbnJawzi/0597IbnJawzi.BustanWacizin/0597IbnJawzi.BustanWacizin.JK000999-ara1",
+      "size_bytes": 830827,
+      "checksum_sha256": "b7c7a08ed3518d3deb8b9ebc300d3900b6346bbaa942a68a15783059a79166e2",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أيمن البحيري | بيروت - لبنان | 1419 - 1998 | مؤسسة الكتب الثقافية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0597IbnJawzi.BustanWacizin.Shamela0006948-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0597IbnJawzi/0597IbnJawzi.BustanWacizin/0597IbnJawzi.BustanWacizin.Shamela0006948-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0597/0597IbnJawzi.BustanWacizin.Shamela0006948-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0597IbnJawzi/0597IbnJawzi.BustanWacizin/0597IbnJawzi.BustanWacizin.Shamela0006948-ara1",
+      "size_bytes": 830870,
+      "checksum_sha256": "9ac5372318ff0d0d159d34ae1a575bda90ffa37d8a5a885eaf66c5bc67dc51d9",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أيمن البحيري | مؤسسة الكتب الثقافية - بيروت - لبنان"
+    }
+  ]
+}

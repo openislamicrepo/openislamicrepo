@@ -1,0 +1,49 @@
+{
+  "id": "oir-002711",
+  "slug": "0505-ghazali-maqasid-falasifa",
+  "title": {
+    "canonical": "Maqasid Falasifa",
+    "ar": "مقاصد الفلاسفة"
+  },
+  "author": {
+    "canonical": "Abu Hamid al-Ghazali",
+    "ar": "أبو حامد الغزالي",
+    "tr": "İmam Gazzâlî"
+  },
+  "aliases": [],
+  "author_death_hijri": 505,
+  "author_death_ce": 1111,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0505Ghazali.MaqasidFalasifa.ALCorpus00027-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0505Ghazali/0505Ghazali.MaqasidFalasifa/0505Ghazali.MaqasidFalasifa.ALCorpus00027-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0505/0505Ghazali.MaqasidFalasifa.ALCorpus00027-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0505Ghazali/0505Ghazali.MaqasidFalasifa/0505Ghazali.MaqasidFalasifa.ALCorpus00027-ara1",
+      "size_bytes": 553621,
+      "checksum_sha256": "b452d98470c57431fb5b2f977b105f3024e4746535690f3b7e8a74075a6dea87",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "oir-002796",
+  "slug": "0518-ibn-muhammad-maydani-naysaburi-majma-amthal",
+  "title": {
+    "canonical": "Majma Amthal",
+    "ar": "مجمع الأمثال"
+  },
+  "author": {
+    "canonical": "Ibn Muhammad al-Maydani al-Naysaburi",
+    "ar": "ابن محمد الميداني النيسابوري"
+  },
+  "aliases": [],
+  "author_death_hijri": 518,
+  "author_death_ce": 1124,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0518IbnMuhammadMaydaniNaysaburi.MajmacAmthal.JK000882-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0518IbnMuhammadMaydaniNaysaburi/0518IbnMuhammadMaydaniNaysaburi.MajmacAmthal/0518IbnMuhammadMaydaniNaysaburi.MajmacAmthal.JK000882-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0518/0518IbnMuhammadMaydaniNaysaburi.MajmacAmthal.JK000882-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0518IbnMuhammadMaydaniNaysaburi/0518IbnMuhammadMaydaniNaysaburi.MajmacAmthal/0518IbnMuhammadMaydaniNaysaburi.MajmacAmthal.JK000882-ara1",
+      "size_bytes": 2194784,
+      "checksum_sha256": "4149aa31dd4b8daed755615001f317e21dfe71e7d8d9003dce4fbec08e4ae06f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد محيى الدين عبد الحميد | بيروت | دار المعرفة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0518IbnMuhammadMaydaniNaysaburi.MajmacAmthal.Shamela0012929-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0518IbnMuhammadMaydaniNaysaburi/0518IbnMuhammadMaydaniNaysaburi.MajmacAmthal/0518IbnMuhammadMaydaniNaysaburi.MajmacAmthal.Shamela0012929-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0518/0518IbnMuhammadMaydaniNaysaburi.MajmacAmthal.Shamela0012929-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0518IbnMuhammadMaydaniNaysaburi/0518IbnMuhammadMaydaniNaysaburi.MajmacAmthal/0518IbnMuhammadMaydaniNaysaburi.MajmacAmthal.Shamela0012929-ara1",
+      "size_bytes": 2444327,
+      "checksum_sha256": "286d02d4c051909afaa3f4aec78202af83744b8f749288cdf5274b60ee5e9b9b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد محيى الدين عبد الحميد | دار المعرفة - بيروت، لبنان"
+    }
+  ]
+}

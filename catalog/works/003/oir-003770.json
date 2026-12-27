@@ -1,0 +1,71 @@
+{
+  "id": "oir-003770",
+  "slug": "0662-husayn-ibn-badr-din-iqd-thamin",
+  "title": {
+    "canonical": "Iqd Thamin",
+    "ar": "العقد الثمين في معرفة رب العالمين"
+  },
+  "author": {
+    "canonical": "Husayn Ibn Badr Din",
+    "ar": "حسين بن بدر الدين"
+  },
+  "aliases": [],
+  "author_death_hijri": 662,
+  "author_death_ce": 1264,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0662HusaynIbnBadrDin.CiqdThamin.Shia004485-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0662HusaynIbnBadrDin/0662HusaynIbnBadrDin.CiqdThamin/0662HusaynIbnBadrDin.CiqdThamin.Shia004485-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0662/0662HusaynIbnBadrDin.CiqdThamin.Shia004485-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0662HusaynIbnBadrDin/0662HusaynIbnBadrDin.CiqdThamin/0662HusaynIbnBadrDin.CiqdThamin.Shia004485-ara1",
+      "size_bytes": 49995,
+      "checksum_sha256": "998200dc9fc43b5c62f4f7ad9e2ef25bee9d9cfc500daf6af275e699a31df59c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "تحقيق وتعليق : محمد يحيى سالم عزان | 1415 - 1995 م"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0662HusaynIbnBadrDin.CiqdThamin.Zaydiyya0000138-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0662HusaynIbnBadrDin/0662HusaynIbnBadrDin.CiqdThamin/0662HusaynIbnBadrDin.CiqdThamin.Zaydiyya0000138-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0662/0662HusaynIbnBadrDin.CiqdThamin.Zaydiyya0000138-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0662HusaynIbnBadrDin/0662HusaynIbnBadrDin.CiqdThamin/0662HusaynIbnBadrDin.CiqdThamin.Zaydiyya0000138-ara1",
+      "size_bytes": 58275,
+      "checksum_sha256": "fe7009644fd3f51060c9ed79c60a42ccebfc12158c83d63f9e95cb0d00e45de7",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

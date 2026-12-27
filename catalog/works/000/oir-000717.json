@@ -1,0 +1,50 @@
+{
+  "id": "oir-000717",
+  "slug": "0279-tirmidhi-mukhtasar-shamail-muhammadiyya",
+  "title": {
+    "canonical": "Mukhtasar Shamail Muhammadiyya",
+    "ar": "مختصر الشمائل المحمدية"
+  },
+  "author": {
+    "canonical": "Muhammad ibn Isa al-Tirmidhi",
+    "ar": "محمد بن عيسى الترمذي",
+    "tr": "İmam Tirmizî"
+  },
+  "aliases": [],
+  "author_death_hijri": 279,
+  "author_death_ce": 892,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0279Tirmidhi.MukhtasarShamailMuhammadiyya.Shamela0000700-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0279Tirmidhi/0279Tirmidhi.MukhtasarShamailMuhammadiyya/0279Tirmidhi.MukhtasarShamailMuhammadiyya.Shamela0000700-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0279/0279Tirmidhi.MukhtasarShamailMuhammadiyya.Shamela0000700-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0279Tirmidhi/0279Tirmidhi.MukhtasarShamailMuhammadiyya/0279Tirmidhi.MukhtasarShamailMuhammadiyya.Shamela0000700-ara1",
+      "size_bytes": 153698,
+      "checksum_sha256": "ee415876fc1c28b5e322469d406420650b55ebd4e9f187b0208ae54716eeca2e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "اختصره وحققه محمد ناصر الدين الألباني | المكتبة الإسلامية - عمان - الأردن"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "oir-004040",
+  "slug": "0702-ibn-daqiq-id-qushayri-arbauna-hadithan-tusaiyat-isnad",
+  "title": {
+    "canonical": "Arbauna Hadithan Tusaiyat Isnad",
+    "ar": "أربعون حديثا تساعية الإسناد"
+  },
+  "author": {
+    "canonical": "Ibn Daqiq Id Qushayri",
+    "ar": "تقي الدين أبو الفتح محمد بن علي بن وهب بن مطيع القشيري"
+  },
+  "aliases": [],
+  "author_death_hijri": 702,
+  "author_death_ce": 1303,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0702IbnDaqiqCidQushayri.ArbacunaHadithanTusaciyatIsnad.Shamela0030246-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0702IbnDaqiqCidQushayri/0702IbnDaqiqCidQushayri.ArbacunaHadithanTusaciyatIsnad/0702IbnDaqiqCidQushayri.ArbacunaHadithanTusaciyatIsnad.Shamela0030246-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0702/0702IbnDaqiqCidQushayri.ArbacunaHadithanTusaciyatIsnad.Shamela0030246-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0702IbnDaqiqCidQushayri/0702IbnDaqiqCidQushayri.ArbacunaHadithanTusaciyatIsnad/0702IbnDaqiqCidQushayri.ArbacunaHadithanTusaciyatIsnad.Shamela0030246-ara1",
+      "size_bytes": 49010,
+      "checksum_sha256": "463d3f2772abcd5f1089722a9811bedd75d398c1464ffeb45dd1c5e451c334f3",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مخطوط نشر في برنامج جوامع الكلم المجاني التابع لموقع الشبكة الإسلامية"
+    }
+  ]
+}

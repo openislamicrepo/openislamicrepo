@@ -1,0 +1,48 @@
+{
+  "id": "oir-007543",
+  "slug": "1373-muhammad-lutfi-juma-maidat-aflatun",
+  "title": {
+    "canonical": "Maidat Aflatun",
+    "ar": "مائدة أفلاطون: كلام في الحب"
+  },
+  "author": {
+    "canonical": "Muhammad Lutfi Juma",
+    "ar": "محمد لطفي جمعة"
+  },
+  "aliases": [],
+  "author_death_hijri": 1373,
+  "author_death_ce": 1954,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "philosophy",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1373MuhammadLutfiJumca.MaidatAflatun.Hindawi095280646-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1373MuhammadLutfiJumca/1373MuhammadLutfiJumca.MaidatAflatun/1373MuhammadLutfiJumca.MaidatAflatun.Hindawi095280646-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1373/1373MuhammadLutfiJumca.MaidatAflatun.Hindawi095280646-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1373MuhammadLutfiJumca/1373MuhammadLutfiJumca.MaidatAflatun/1373MuhammadLutfiJumca.MaidatAflatun.Hindawi095280646-ara1",
+      "size_bytes": 434936,
+      "checksum_sha256": "07e9c2c17cf05331c2f31766a2c6db86f4766766178f8ad7143a2390ab973123",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

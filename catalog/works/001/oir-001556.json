@@ -1,0 +1,48 @@
+{
+  "id": "oir-001556",
+  "slug": "0375-ikhwan-safa-jamiat-jamia-bohra",
+  "title": {
+    "canonical": "Jamiat Jamia Bohra",
+    "ar": "رسالة الجامعة الجامعة"
+  },
+  "author": {
+    "canonical": "Ikhwan al-Safa",
+    "ar": "اخوان الصفا"
+  },
+  "aliases": [],
+  "author_death_hijri": 375,
+  "author_death_ce": 985,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0375IkhwanSafa.JamicatJamicaBohra.GVDB20230116-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0375IkhwanSafa/0375IkhwanSafa.JamicatJamicaBohra/0375IkhwanSafa.JamicatJamicaBohra.GVDB20230116-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0375/0375IkhwanSafa.JamicatJamicaBohra.GVDB20230116-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0375IkhwanSafa/0375IkhwanSafa.JamicatJamicaBohra/0375IkhwanSafa.JamicatJamicaBohra.GVDB20230116-ara1.completed",
+      "size_bytes": 166920,
+      "checksum_sha256": "431121cf89bf4f675cae95af0b4541c06855ba4e0e2ddf0b83ff6613c73a8614",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

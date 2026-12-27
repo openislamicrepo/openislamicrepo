@@ -1,0 +1,72 @@
+{
+  "id": "oir-005794",
+  "slug": "0966-husayn-diyarbakri-tarikh-khamis",
+  "title": {
+    "canonical": "Tarikh Khamis",
+    "ar": "تاريخ الخميس في أحوال أنفس النفيس"
+  },
+  "author": {
+    "canonical": "Husayn Diyarbakri",
+    "ar": "الشيخ حسين ديار البكري"
+  },
+  "aliases": [],
+  "author_death_hijri": 966,
+  "author_death_ce": 1559,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0966HusaynDiyarbakri.TarikhKhamis.Masaha001961Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0966HusaynDiyarbakri/0966HusaynDiyarbakri.TarikhKhamis/0966HusaynDiyarbakri.TarikhKhamis.Masaha001961Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0966/0966HusaynDiyarbakri.TarikhKhamis.Masaha001961Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0966HusaynDiyarbakri/0966HusaynDiyarbakri.TarikhKhamis/0966HusaynDiyarbakri.TarikhKhamis.Masaha001961Vols-ara1",
+      "size_bytes": 5162148,
+      "checksum_sha256": "523104f969a2d5056a1df3e536462755c63b45e27d43d853b22658c8ae80f50a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دار الصادر"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0966HusaynDiyarbakri.TarikhKhamis.Shamela0009784-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0966HusaynDiyarbakri/0966HusaynDiyarbakri.TarikhKhamis/0966HusaynDiyarbakri.TarikhKhamis.Shamela0009784-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0966/0966HusaynDiyarbakri.TarikhKhamis.Shamela0009784-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0966HusaynDiyarbakri/0966HusaynDiyarbakri.TarikhKhamis/0966HusaynDiyarbakri.TarikhKhamis.Shamela0009784-ara1",
+      "size_bytes": 5186844,
+      "checksum_sha256": "716b6038d116701a97988ecc0666bb0b0e585aad1874a39473d5e3b46b4ab57f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دار صادر - بيروت"
+    }
+  ]
+}

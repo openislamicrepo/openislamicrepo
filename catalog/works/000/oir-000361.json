@@ -1,0 +1,48 @@
+{
+  "id": "oir-000361",
+  "slug": "0224-qasim-ibn-sallam-lughat-qabail",
+  "title": {
+    "canonical": "Lughat Qabail",
+    "ar": "لغات القبائل الواردة في القرآن الكريم"
+  },
+  "author": {
+    "canonical": "al-Qasim ibn Sallam",
+    "ar": "القاسم بن سلام"
+  },
+  "aliases": [],
+  "author_death_hijri": 224,
+  "author_death_ce": 839,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "ulum-al-quran",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0224QasimIbnSallam.LughatQabail.Shamela0000920-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0224QasimIbnSallam/0224QasimIbnSallam.LughatQabail/0224QasimIbnSallam.LughatQabail.Shamela0000920-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0224/0224QasimIbnSallam.LughatQabail.Shamela0000920-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0224QasimIbnSallam/0224QasimIbnSallam.LughatQabail/0224QasimIbnSallam.LughatQabail.Shamela0000920-ara1",
+      "size_bytes": 27950,
+      "checksum_sha256": "990cb9384b5f48a29d78416933e5f8c53f98929e11e75108d16938672d85d361",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "oir-003419",
+  "slug": "0616-burhan-din-bukhari-muhit-burhani",
+  "title": {
+    "canonical": "Muhit Burhani",
+    "ar": "المحيط البرهاني في الفقه النعماني فقه الإمام أبي حنيفة رضي الله عنه"
+  },
+  "author": {
+    "canonical": "Burhan al-Din al-Bukhari",
+    "ar": "برهان الدين البخاري"
+  },
+  "aliases": [
+    "المحيط البرهاني في الفقه النعماني - إحياء التراث"
+  ],
+  "author_death_hijri": 616,
+  "author_death_ce": 1219,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "philosophy",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0616BurhanDinBukhari.MuhitBurhani.Shamela0010875-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0616BurhanDinBukhari/0616BurhanDinBukhari.MuhitBurhani/0616BurhanDinBukhari.MuhitBurhani.Shamela0010875-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0616/0616BurhanDinBukhari.MuhitBurhani.Shamela0010875-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0616BurhanDinBukhari/0616BurhanDinBukhari.MuhitBurhani/0616BurhanDinBukhari.MuhitBurhani.Shamela0010875-ara1",
+      "size_bytes": 18488261,
+      "checksum_sha256": "12f05b4e325271f75bb4b6698805c553acdf93f309a6ac37cd02093a9da683b1",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الكريم سامي الجندي | دار الكتب العلمية، بيروت - لبنان"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0616BurhanDinBukhari.MuhitBurhani.ShamAY0034208-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0616BurhanDinBukhari/0616BurhanDinBukhari.MuhitBurhani/0616BurhanDinBukhari.MuhitBurhani.ShamAY0034208-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0616/0616BurhanDinBukhari.MuhitBurhani.ShamAY0034208-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0616BurhanDinBukhari/0616BurhanDinBukhari.MuhitBurhani/0616BurhanDinBukhari.MuhitBurhani.ShamAY0034208-ara1",
+      "size_bytes": 18610615,
+      "checksum_sha256": "130f27205ad4b86594329dca3e07d10197e6bc2724b580df9d1ea01558c5fa04",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دار إحياء التراث العربي"
+    }
+  ]
+}

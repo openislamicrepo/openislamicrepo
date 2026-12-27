@@ -1,0 +1,48 @@
+{
+  "id": "oir-006500",
+  "slug": "1223-diya-din-thamini-taj-manzur",
+  "title": {
+    "canonical": "Taj Manzur",
+    "ar": "التاج المنظوم من درر المنهاج المعلوم لعبد العزيز الثميني مج2 من المخطوط"
+  },
+  "author": {
+    "canonical": "Diya Din Thamini",
+    "ar": "ضياء الدين عبد العزيز الثميني"
+  },
+  "aliases": [],
+  "author_death_hijri": 1223,
+  "author_death_ce": 1808,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1223DiyaDinThamini.TajManzur.ShamIbadiyya0000773-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1223DiyaDinThamini/1223DiyaDinThamini.TajManzur/1223DiyaDinThamini.TajManzur.ShamIbadiyya0000773-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1223/1223DiyaDinThamini.TajManzur.ShamIbadiyya0000773-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1223DiyaDinThamini/1223DiyaDinThamini.TajManzur/1223DiyaDinThamini.TajManzur.ShamIbadiyya0000773-ara1",
+      "size_bytes": 7366649,
+      "checksum_sha256": "16eb0cd2ed13a7d00d59eafac13e9dedda65842e1f2bd4d9bbe6311e05f33f89",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

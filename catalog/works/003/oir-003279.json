@@ -1,0 +1,74 @@
+{
+  "id": "oir-003279",
+  "slug": "0597-ibn-jawzi-muthir-gharam",
+  "title": {
+    "canonical": "Muthir Gharam",
+    "ar": "مثير الغرام الساكن إلى أشرف الأماكن لابن الجوزي"
+  },
+  "author": {
+    "canonical": "Ibn al-Jawzi",
+    "ar": "ابن الجوزي"
+  },
+  "aliases": [
+    "مثير العزم الساكن إلى أشرف الأماكن"
+  ],
+  "author_death_hijri": 597,
+  "author_death_ce": 1201,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "geography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0597IbnJawzi.MuthirGharam.Shamela0010437-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0597IbnJawzi/0597IbnJawzi.MuthirGharam/0597IbnJawzi.MuthirGharam.Shamela0010437-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0597/0597IbnJawzi.MuthirGharam.Shamela0010437-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0597IbnJawzi/0597IbnJawzi.MuthirGharam/0597IbnJawzi.MuthirGharam.Shamela0010437-ara1.completed",
+      "size_bytes": 746667,
+      "checksum_sha256": "470956118a2bce1d832005881aa1f58e651a7da3929d2893dd5206a26d94392b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/4770923412 | دار الحديث، القاهرة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0597IbnJawzi.MuthirGharam.Shamela0026674-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0597IbnJawzi/0597IbnJawzi.MuthirGharam/0597IbnJawzi.MuthirGharam.Shamela0026674-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0597/0597IbnJawzi.MuthirGharam.Shamela0026674-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0597IbnJawzi/0597IbnJawzi.MuthirGharam/0597IbnJawzi.MuthirGharam.Shamela0026674-ara1",
+      "size_bytes": 783944,
+      "checksum_sha256": "ceda48a76b7217f275a0228cd47840c77dd29c9e2cb512eb7ddaba0d0efadb64",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مرزوق علي إبراهيم | دار الراية"
+    }
+  ]
+}

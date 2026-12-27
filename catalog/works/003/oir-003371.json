@@ -1,0 +1,50 @@
+{
+  "id": "oir-003371",
+  "slug": "0606-fakhr-din-razi-min-asrar-tanzil",
+  "title": {
+    "canonical": "Min Asrar Tanzil",
+    "ar": "من أسرار التنزيل"
+  },
+  "author": {
+    "canonical": "Fakhr al-Din al-Razi",
+    "ar": "فخر الدين الرازي",
+    "tr": "Fahreddin er-Râzî"
+  },
+  "aliases": [],
+  "author_death_hijri": 606,
+  "author_death_ce": 1210,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tafsir",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0606FakhrDinRazi.MinAsrarTanzil.ShamAY0034048-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0606FakhrDinRazi/0606FakhrDinRazi.MinAsrarTanzil/0606FakhrDinRazi.MinAsrarTanzil.ShamAY0034048-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0606/0606FakhrDinRazi.MinAsrarTanzil.ShamAY0034048-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0606FakhrDinRazi/0606FakhrDinRazi.MinAsrarTanzil/0606FakhrDinRazi.MinAsrarTanzil.ShamAY0034048-ara1",
+      "size_bytes": 251083,
+      "checksum_sha256": "91ed0996f93ea2579dd59e25ad15c207da1ecdf8f9123c3b8fb22c00d9c70649",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد القادر أحمد عطا | دار المسلم جمهورية مصر العربية"
+    }
+  ]
+}

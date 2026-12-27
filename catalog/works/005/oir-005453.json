@@ -1,0 +1,49 @@
+{
+  "id": "oir-005453",
+  "slug": "0909-ibn-mabrid-idah-maqala",
+  "title": {
+    "canonical": "Idah Maqala",
+    "ar": "إيضاح المقالة فيما ورد بالإمالة"
+  },
+  "author": {
+    "canonical": "Ibn al-Mabrid",
+    "ar": "ابن المبرد، ابن عبد الهادي"
+  },
+  "aliases": [],
+  "author_death_hijri": 909,
+  "author_death_ce": 1504,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0909IbnMabrid.IdahMaqala.ShamAY0034299-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0909IbnMabrid/0909IbnMabrid.IdahMaqala/0909IbnMabrid.IdahMaqala.ShamAY0034299-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0909/0909IbnMabrid.IdahMaqala.ShamAY0034299-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0909IbnMabrid/0909IbnMabrid.IdahMaqala/0909IbnMabrid.IdahMaqala.ShamAY0034299-ara1",
+      "size_bytes": 26320,
+      "checksum_sha256": "1202e6a1d6240d501bacc6a121fcb2b7705d5635c7b561c75fb1f0727608d07e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. سعاد صبيح براك الصبيح | الأولى 1430 ه - 2009 م | دار البشائر الإسلامية [ضمن سلسلة لقاء العشر الأواخر (131)]"
+    }
+  ]
+}

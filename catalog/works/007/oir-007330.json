@@ -1,0 +1,49 @@
+{
+  "id": "oir-007330",
+  "slug": "1363-abd-rahman-barquqi-majallat-bayan",
+  "title": {
+    "canonical": "Majallat Bayan",
+    "ar": "مجلة البيان"
+  },
+  "author": {
+    "canonical": "Abd Rahman Barquqi",
+    "ar": "عبد الرحمن البرقوقي"
+  },
+  "aliases": [],
+  "author_death_hijri": 1363,
+  "author_death_ce": 1944,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1363CabdRahmanBarquqi.MajallatBayan.Sham19Y0073348-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1363CabdRahmanBarquqi/1363CabdRahmanBarquqi.MajallatBayan/1363CabdRahmanBarquqi.MajallatBayan.Sham19Y0073348-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1363/1363CabdRahmanBarquqi.MajallatBayan.Sham19Y0073348-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1363CabdRahmanBarquqi/1363CabdRahmanBarquqi.MajallatBayan/1363CabdRahmanBarquqi.MajallatBayan.Sham19Y0073348-ara1",
+      "size_bytes": 10355573,
+      "checksum_sha256": "332a6fc0dbaf58dab22fc740ff4feb6836f8b84d928d7ee645ca677f5f9e201e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الرحمن بن عبد الرحمن بن سيد بن أحمد البرقوقي الأديب المصري (المتوفى: 1363هـ)"
+    }
+  ]
+}

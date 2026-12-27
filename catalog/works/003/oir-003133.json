@@ -1,0 +1,49 @@
+{
+  "id": "oir-003133",
+  "slug": "0580-ibn-awwam-filaha",
+  "title": {
+    "canonical": "Filaha"
+  },
+  "author": {
+    "canonical": "Ibn al-Awamm",
+    "ar": "ابن العوام"
+  },
+  "aliases": [],
+  "author_death_hijri": 580,
+  "author_death_ce": 1184,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0580IbnCawwam.Filaha.Kraken220413202957-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0580IbnCawwam/0580IbnCawwam.Filaha/0580IbnCawwam.Filaha.Kraken220413202957-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0580/0580IbnCawwam.Filaha.Kraken220413202957-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0580IbnCawwam/0580IbnCawwam.Filaha/0580IbnCawwam.Filaha.Kraken220413202957-ara1",
+      "size_bytes": 624705,
+      "checksum_sha256": "7e4743df878f1ed8cadfbaa650e02ffef83fe98117255ea75b40c253b937922d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/1123870457",
+      "uncorrected_ocr": true
+    }
+  ]
+}

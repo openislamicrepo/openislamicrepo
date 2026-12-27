@@ -1,0 +1,49 @@
+{
+  "id": "oir-002036",
+  "slug": "0423-abu-qasim-hurfi-amali",
+  "title": {
+    "canonical": "Amali",
+    "ar": "أمالي أبي القاسم الحرفي"
+  },
+  "author": {
+    "canonical": "Abu Qasim Hurfi",
+    "ar": "عبد الرحمن بن عبيد الله بن عبد الله ابن محمد، أبو القاسم الحربي الحرفي"
+  },
+  "aliases": [],
+  "author_death_hijri": 423,
+  "author_death_ce": 1032,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0423AbuQasimHurfi.Amali.ShamAY0033567-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0423AbuQasimHurfi/0423AbuQasimHurfi.Amali/0423AbuQasimHurfi.Amali.ShamAY0033567-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0423/0423AbuQasimHurfi.Amali.ShamAY0033567-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0423AbuQasimHurfi/0423AbuQasimHurfi.Amali/0423AbuQasimHurfi.Amali.ShamAY0033567-ara1",
+      "size_bytes": 94045,
+      "checksum_sha256": "ffdd4c50624b066c390c063d90842f9c087301518a6b70180da0df32eaf6f8da",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد بن عبد الله آل عامر | الأولى، 2007 م | الدار الأثرية"
+    }
+  ]
+}

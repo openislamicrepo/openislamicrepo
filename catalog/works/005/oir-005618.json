@@ -1,0 +1,49 @@
+{
+  "id": "oir-005618",
+  "slug": "0911-suyuti-unmudhaj-labib",
+  "title": {
+    "canonical": "Unmudhaj Labib",
+    "ar": "أنموذج اللبيب في خصائص الحبيب"
+  },
+  "author": {
+    "canonical": "Jalal al-Din al-Suyuti",
+    "ar": "جلال الدين السيوطي",
+    "tr": "Celâleddin es-Süyûtî"
+  },
+  "aliases": [],
+  "author_death_hijri": 911,
+  "author_death_ce": 1505,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "sira",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0911Suyuti.UnmudhajLabib.Shamela0012824-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0911Suyuti/0911Suyuti.UnmudhajLabib/0911Suyuti.UnmudhajLabib.Shamela0012824-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0911/0911Suyuti.UnmudhajLabib.Shamela0012824-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0911Suyuti/0911Suyuti.UnmudhajLabib/0911Suyuti.UnmudhajLabib.Shamela0012824-ara1",
+      "size_bytes": 120233,
+      "checksum_sha256": "4cbb3ad2c2d4a3907430629b1c02d7c556735049847ddfddb55d3c81388e43c3",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

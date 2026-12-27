@@ -1,0 +1,71 @@
+{
+  "id": "oir-003111",
+  "slug": "0576-ibn-abd-salam-qadi-arbaun-alawiyya",
+  "title": {
+    "canonical": "Arbaun Alawiyya",
+    "ar": "الأربعون العلوية وشرحها"
+  },
+  "author": {
+    "canonical": "Ibn Abd al-Salam al-Qadi",
+    "ar": "ابن عبد السلام القاضي"
+  },
+  "aliases": [],
+  "author_death_hijri": 576,
+  "author_death_ce": 1180,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0576IbnCabdSalamQadi.ArbacunCalawiyya.Zaydiyya0000399-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0576IbnCabdSalamQadi/0576IbnCabdSalamQadi.ArbacunCalawiyya/0576IbnCabdSalamQadi.ArbacunCalawiyya.Zaydiyya0000399-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0576/0576IbnCabdSalamQadi.ArbacunCalawiyya.Zaydiyya0000399-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0576IbnCabdSalamQadi/0576IbnCabdSalamQadi.ArbacunCalawiyya/0576IbnCabdSalamQadi.ArbacunCalawiyya.Zaydiyya0000399-ara1",
+      "size_bytes": 100816,
+      "checksum_sha256": "a3b04072d3c519431b4d444324e4aac8dc6661aaed74f4715bf823ae58cdf831",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0576IbnCabdSalamQadi.ArbacunCalawiyya.Zaydiyya0000340-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0576IbnCabdSalamQadi/0576IbnCabdSalamQadi.ArbacunCalawiyya/0576IbnCabdSalamQadi.ArbacunCalawiyya.Zaydiyya0000340-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0576/0576IbnCabdSalamQadi.ArbacunCalawiyya.Zaydiyya0000340-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0576IbnCabdSalamQadi/0576IbnCabdSalamQadi.ArbacunCalawiyya/0576IbnCabdSalamQadi.ArbacunCalawiyya.Zaydiyya0000340-ara1",
+      "size_bytes": 182459,
+      "checksum_sha256": "ed3cf230dcc082031ef0ba6ca6976f18b03dd5615bdef072c1364f387bf591ef",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "(مؤسسة الإمام زيد بن علي(ع) الثقافية)"
+    }
+  ]
+}

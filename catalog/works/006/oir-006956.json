@@ -1,0 +1,70 @@
+{
+  "id": "oir-006956",
+  "slug": "1332-mahmud-sami-barudi-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "ar": "ديوان محمود سامي البارودي"
+  },
+  "author": {
+    "canonical": "Mahmud Sami Barudi",
+    "ar": "محمود سامي البارودي"
+  },
+  "aliases": [],
+  "author_death_hijri": 1332,
+  "author_death_ce": 1914,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1332MahmudSamiBarudi.Diwan.Hindawi041969168-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1332MahmudSamiBarudi/1332MahmudSamiBarudi.Diwan/1332MahmudSamiBarudi.Diwan.Hindawi041969168-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1332/1332MahmudSamiBarudi.Diwan.Hindawi041969168-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1332MahmudSamiBarudi/1332MahmudSamiBarudi.Diwan/1332MahmudSamiBarudi.Diwan.Hindawi041969168-ara1",
+      "size_bytes": 642394,
+      "checksum_sha256": "136d2e191ad70d146ab487c045f190686a04d4421b3dc9ac111596ba74ac0c9c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1332MahmudSamiBarudi.Diwan.ShamAY0037857-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1332MahmudSamiBarudi/1332MahmudSamiBarudi.Diwan/1332MahmudSamiBarudi.Diwan.ShamAY0037857-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1332/1332MahmudSamiBarudi.Diwan.ShamAY0037857-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1332MahmudSamiBarudi/1332MahmudSamiBarudi.Diwan/1332MahmudSamiBarudi.Diwan.ShamAY0037857-ara1",
+      "size_bytes": 493083,
+      "checksum_sha256": "bb887d989d4676510cd00015e128384d96a043f555f216d76fcb0b1be6723139",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

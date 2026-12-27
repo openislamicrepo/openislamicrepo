@@ -1,0 +1,49 @@
+{
+  "id": "oir-003305",
+  "slug": "0598-ibn-idris-hilli-mustatrafat-sarair",
+  "title": {
+    "canonical": "Mustatrafat Sarair",
+    "ar": "مستطرفات السرائر"
+  },
+  "author": {
+    "canonical": "Ibn Idris Hilli",
+    "ar": "ابن إدريس الحلي"
+  },
+  "aliases": [],
+  "author_death_hijri": 598,
+  "author_death_ce": 1202,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0598IbnIdrisHilli.MustatrafatSarair.Shia001352-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0598IbnIdrisHilli/0598IbnIdrisHilli.MustatrafatSarair/0598IbnIdrisHilli.MustatrafatSarair.Shia001352-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0598/0598IbnIdrisHilli.MustatrafatSarair.Shia001352-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0598IbnIdrisHilli/0598IbnIdrisHilli.MustatrafatSarair/0598IbnIdrisHilli.MustatrafatSarair.Shia001352-ara1",
+      "size_bytes": 230239,
+      "checksum_sha256": "eed82053bcfc66847cf2c5d5b783f81cc6a60daa4ce4189bf91e07fbc35688ff",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "لجنة التحقيق | 1411"
+    }
+  ]
+}

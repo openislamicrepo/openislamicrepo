@@ -1,0 +1,97 @@
+{
+  "id": "oir-000241",
+  "slug": "0181-ibn-mubarak-musnad",
+  "title": {
+    "canonical": "Musnad",
+    "ar": "مسند الإمام عبد الله بن المبارك"
+  },
+  "author": {
+    "canonical": "Ibn Mubarak",
+    "ar": "ابن مبارك"
+  },
+  "aliases": [
+    "مسند ابن المبارك"
+  ],
+  "author_death_hijri": 181,
+  "author_death_ce": 797,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0181IbnMubarak.Musnad.JK000568-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0181IbnMubarak/0181IbnMubarak.Musnad/0181IbnMubarak.Musnad.JK000568-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0181/0181IbnMubarak.Musnad.JK000568-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0181IbnMubarak/0181IbnMubarak.Musnad/0181IbnMubarak.Musnad.JK000568-ara1",
+      "size_bytes": 175869,
+      "checksum_sha256": "f0dfada547e0d21ec749589d74c37474c2ab1c764783cfac139c678401dd3eb8",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "صبحي البدري السامرائي | الرياض | 1407 | مكتبة المعارف"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0181IbnMubarak.Musnad.Shamela0023101-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0181IbnMubarak/0181IbnMubarak.Musnad/0181IbnMubarak.Musnad.Shamela0023101-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0181/0181IbnMubarak.Musnad.Shamela0023101-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0181IbnMubarak/0181IbnMubarak.Musnad/0181IbnMubarak.Musnad.Shamela0023101-ara1",
+      "size_bytes": 193993,
+      "checksum_sha256": "1c23c08fa4e531466c5998a5907d861d8542bd1ad51bc3b83d1a305bda047618",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "صبحي البدري السامرائي | مكتبة المعارف - الرياض"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0181IbnMubarak.Musnad.Shia001881-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0181IbnMubarak/0181IbnMubarak.Musnad/0181IbnMubarak.Musnad.Shia001881-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0181/0181IbnMubarak.Musnad.Shia001881-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0181IbnMubarak/0181IbnMubarak.Musnad/0181IbnMubarak.Musnad.Shia001881-ara1",
+      "size_bytes": 359755,
+      "checksum_sha256": "abf505f1d7f9281cbf1fcb524b3fddf01a0fa140e66c248f27a1aa247fcbb90e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د . مصطفى عثمان محمد | 1411 - 1991 م"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "oir-002299",
+  "slug": "0450-anonymous-nihayat-arab-fi-akhbar",
+  "title": {
+    "canonical": "Nihayat Arab Fi Akhbar"
+  },
+  "author": {
+    "canonical": "Muallif majhul",
+    "ar": "مؤلف مجهول"
+  },
+  "aliases": [],
+  "author_death_hijri": 450,
+  "author_death_ce": 1058,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0450Anonymous.NihayatArabFiAkhbar.Kraken211130003107-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0450Anonymous/0450Anonymous.NihayatArabFiAkhbar/0450Anonymous.NihayatArabFiAkhbar.Kraken211130003107-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0450/0450Anonymous.NihayatArabFiAkhbar.Kraken211130003107-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0450Anonymous/0450Anonymous.NihayatArabFiAkhbar/0450Anonymous.NihayatArabFiAkhbar.Kraken211130003107-ara1",
+      "size_bytes": 1631318,
+      "checksum_sha256": "4f6f9e86cad063646e7ffce30c2af2d37f0eccf029953cfcc81de433667be769",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/236014594",
+      "uncorrected_ocr": true
+    }
+  ]
+}

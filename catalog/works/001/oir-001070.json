@@ -1,0 +1,74 @@
+{
+  "id": "oir-001070",
+  "slug": "0314-ibn-atham-kufi-futuh",
+  "title": {
+    "canonical": "Futuh",
+    "ar": "كتاب الفتوح"
+  },
+  "author": {
+    "canonical": "Ibn Atham Kufi",
+    "ar": "ابن الأعثم الكوفي"
+  },
+  "aliases": [
+    "الفتوح"
+  ],
+  "author_death_hijri": 314,
+  "author_death_ce": 926,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0314IbnActhamKufi.Futuh.Shia003675Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0314IbnActhamKufi/0314IbnActhamKufi.Futuh/0314IbnActhamKufi.Futuh.Shia003675Vols-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0314/0314IbnActhamKufi.Futuh.Shia003675Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0314IbnActhamKufi/0314IbnActhamKufi.Futuh/0314IbnActhamKufi.Futuh.Shia003675Vols-ara1.completed",
+      "size_bytes": 4129401,
+      "checksum_sha256": "5c6650843192c023da6cfe8b803c3c96beb83230ef683181776e3d03e47a8891",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/716122446 | علي شيري ( ماجستر في التاريخ الإسلامي ) | 1411"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0314IbnActhamKufi.Futuh.Masaha002954Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0314IbnActhamKufi/0314IbnActhamKufi.Futuh/0314IbnActhamKufi.Futuh.Masaha002954Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0314/0314IbnActhamKufi.Futuh.Masaha002954Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0314IbnActhamKufi/0314IbnActhamKufi.Futuh/0314IbnActhamKufi.Futuh.Masaha002954Vols-ara1",
+      "size_bytes": 5627781,
+      "checksum_sha256": "f6feb7254245b87b285987924e9ae5a653075d01fd629c28f47a8d38939cceb1",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دار الاضواء"
+    }
+  ]
+}

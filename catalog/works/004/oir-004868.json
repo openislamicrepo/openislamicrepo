@@ -1,0 +1,70 @@
+{
+  "id": "oir-004868",
+  "slug": "0795-ibn-zumruq-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "ar": "ديوان ابن زمرك"
+  },
+  "author": {
+    "canonical": "Ibn Zumruq",
+    "ar": "ابن زمرك"
+  },
+  "aliases": [],
+  "author_death_hijri": 795,
+  "author_death_ce": 1393,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0795IbnZumruq.Diwan.JK007567-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0795IbnZumruq/0795IbnZumruq.Diwan/0795IbnZumruq.Diwan.JK007567-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0795/0795IbnZumruq.Diwan.JK007567-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0795IbnZumruq/0795IbnZumruq.Diwan/0795IbnZumruq.Diwan.JK007567-ara1",
+      "size_bytes": 334590,
+      "checksum_sha256": "78e856e2bb6e308fb083587f68a3d15e94790cc050f742027551b207bf0926c1",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0795IbnZumruq.Diwan.ShamAY0037869-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0795IbnZumruq/0795IbnZumruq.Diwan/0795IbnZumruq.Diwan.ShamAY0037869-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0795/0795IbnZumruq.Diwan.ShamAY0037869-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0795IbnZumruq/0795IbnZumruq.Diwan/0795IbnZumruq.Diwan.ShamAY0037869-ara1",
+      "size_bytes": 309411,
+      "checksum_sha256": "31f4320404e4c22599d9453101d7e05977fa714c4023a49d1f404c530dfc1cb9",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

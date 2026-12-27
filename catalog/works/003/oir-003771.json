@@ -1,0 +1,48 @@
+{
+  "id": "oir-003771",
+  "slug": "0662-husayn-ibn-badr-din-shifa-uwam",
+  "title": {
+    "canonical": "Shifa Uwam",
+    "ar": "شفاء الأوام في أحاديث الأحكام للتمييز بين الحلال والحرام"
+  },
+  "author": {
+    "canonical": "Husayn Ibn Badr Din",
+    "ar": "حسين بن بدر الدين"
+  },
+  "aliases": [],
+  "author_death_hijri": 662,
+  "author_death_ce": 1264,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0662HusaynIbnBadrDin.ShifaUwam.Zaydiyya0000361-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0662HusaynIbnBadrDin/0662HusaynIbnBadrDin.ShifaUwam/0662HusaynIbnBadrDin.ShifaUwam.Zaydiyya0000361-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0662/0662HusaynIbnBadrDin.ShifaUwam.Zaydiyya0000361-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0662HusaynIbnBadrDin/0662HusaynIbnBadrDin.ShifaUwam/0662HusaynIbnBadrDin.ShifaUwam.Zaydiyya0000361-ara1",
+      "size_bytes": 3644186,
+      "checksum_sha256": "0c60114342713cc58f1f383856473256704ab68751f0ecb56149d49b4a9886d6",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

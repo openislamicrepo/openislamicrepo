@@ -1,0 +1,74 @@
+{
+  "id": "oir-001589",
+  "slug": "0379-ibn-muzaffar-bazzaz-hadith-shuba",
+  "title": {
+    "canonical": "Hadith Shuba",
+    "ar": "حديث شعبة"
+  },
+  "author": {
+    "canonical": "Ibn Muzaffar al-Bazzaz",
+    "ar": "ابن مظفر البزاز"
+  },
+  "aliases": [
+    "حديث شعبة بن الحجاج"
+  ],
+  "author_death_hijri": 379,
+  "author_death_ce": 989,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0379IbnMuzaffarBazzaz.HadithShucba.JK007105-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0379IbnMuzaffarBazzaz/0379IbnMuzaffarBazzaz.HadithShucba/0379IbnMuzaffarBazzaz.HadithShucba.JK007105-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0379/0379IbnMuzaffarBazzaz.HadithShucba.JK007105-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0379IbnMuzaffarBazzaz/0379IbnMuzaffarBazzaz.HadithShucba/0379IbnMuzaffarBazzaz.HadithShucba.JK007105-ara1",
+      "size_bytes": 95739,
+      "checksum_sha256": "03b08a082226850682d893c1836314751d0ccf2d380f843e44ad02f9d8a889cc",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "صالح عثمان اللحام | الأردن / عمان | 1424هـ - 2003م | الدار العثمانية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0379IbnMuzaffarBazzaz.HadithShucba.Shamela0005732-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0379IbnMuzaffarBazzaz/0379IbnMuzaffarBazzaz.HadithShucba/0379IbnMuzaffarBazzaz.HadithShucba.Shamela0005732-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0379/0379IbnMuzaffarBazzaz.HadithShucba.Shamela0005732-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0379IbnMuzaffarBazzaz/0379IbnMuzaffarBazzaz.HadithShucba/0379IbnMuzaffarBazzaz.HadithShucba.Shamela0005732-ara1",
+      "size_bytes": 97830,
+      "checksum_sha256": "9285756c1e6aa294caa6c02bdd13295789bd79e1504ca05e71a27345661923f8",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "صالح عثمان اللحام | الدار العثمانية - الأردن / عمان"
+    }
+  ]
+}

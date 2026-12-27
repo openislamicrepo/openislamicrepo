@@ -1,0 +1,96 @@
+{
+  "id": "oir-001600",
+  "slug": "0380-ibn-ibrahim-numani-ghayba",
+  "title": {
+    "canonical": "Ghayba",
+    "ar": "الغيبة للنعماني"
+  },
+  "author": {
+    "canonical": "Ibn Ibrahim Numani",
+    "ar": "محمد بن إبراهيم النعماني"
+  },
+  "aliases": [
+    "كتاب الغيبة",
+    "كتاب الغيبة(النعماني)"
+  ],
+  "author_death_hijri": 380,
+  "author_death_ce": 990,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0380IbnIbrahimNucmani.Ghayba.Masaha002070-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0380IbnIbrahimNucmani/0380IbnIbrahimNucmani.Ghayba/0380IbnIbrahimNucmani.Ghayba.Masaha002070-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0380/0380IbnIbrahimNucmani.Ghayba.Masaha002070-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0380IbnIbrahimNucmani/0380IbnIbrahimNucmani.Ghayba/0380IbnIbrahimNucmani.Ghayba.Masaha002070-ara1",
+      "size_bytes": 585286,
+      "checksum_sha256": "a579800e313c9cc65162b9d0b2ddb26d4a87ee6c10a166f2e78d288edb8969b2",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0380IbnIbrahimNucmani.Ghayba.Shia001281-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0380IbnIbrahimNucmani/0380IbnIbrahimNucmani.Ghayba/0380IbnIbrahimNucmani.Ghayba.Shia001281-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0380/0380IbnIbrahimNucmani.Ghayba.Shia001281-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0380IbnIbrahimNucmani/0380IbnIbrahimNucmani.Ghayba/0380IbnIbrahimNucmani.Ghayba.Shia001281-ara1",
+      "size_bytes": 823529,
+      "checksum_sha256": "c1982096dc0822b88bc6be29b4d4eee2b1d5ff1972aeb9316aaf2e4e0bfdca06",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "فارس حسون كريم | 1422"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0380IbnIbrahimNucmani.Ghayba.Zaydiyya0000198-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0380IbnIbrahimNucmani/0380IbnIbrahimNucmani.Ghayba/0380IbnIbrahimNucmani.Ghayba.Zaydiyya0000198-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0380/0380IbnIbrahimNucmani.Ghayba.Zaydiyya0000198-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0380IbnIbrahimNucmani/0380IbnIbrahimNucmani.Ghayba/0380IbnIbrahimNucmani.Ghayba.Zaydiyya0000198-ara1",
+      "size_bytes": 997812,
+      "checksum_sha256": "64271dfe2e2f5a1b708d4cc69e238cec905678abb30f9670b03d4486c585bc37",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "oir-002670",
+  "slug": "0500-anonymous-azama",
+  "title": {
+    "canonical": "Azama"
+  },
+  "author": {
+    "canonical": "Muallif majhul",
+    "ar": "مؤلف مجهول"
+  },
+  "aliases": [],
+  "author_death_hijri": 500,
+  "author_death_ce": 1107,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0500Anonymous.Cazama.Kraken21090100-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0500Anonymous/0500Anonymous.Cazama/0500Anonymous.Cazama.Kraken21090100-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0500/0500Anonymous.Cazama.Kraken21090100-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0500Anonymous/0500Anonymous.Cazama/0500Anonymous.Cazama.Kraken21090100-ara1",
+      "size_bytes": 64440,
+      "checksum_sha256": "51539d020c46d81ec38d724976dc17a7967a7dc84009f0f97fdac2c31e989492",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "uncorrected_ocr": true
+    }
+  ]
+}

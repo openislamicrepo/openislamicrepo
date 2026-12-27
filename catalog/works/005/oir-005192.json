@@ -1,0 +1,50 @@
+{
+  "id": "oir-005192",
+  "slug": "0852-ibn-hajar-asqalani-itraf-musnad-mutali",
+  "title": {
+    "canonical": "Itraf Musnad Mutali",
+    "ar": "إطراف المسند المعتلي بأطراف المسند الحنبلي"
+  },
+  "author": {
+    "canonical": "Ibn Hajar al-Asqalani",
+    "ar": "ابن حجر العسقلاني",
+    "tr": "İbn Hacer el-Askalânî"
+  },
+  "aliases": [],
+  "author_death_hijri": 852,
+  "author_death_ce": 1449,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0852IbnHajarCasqalani.ItrafMusnadMuctali.Shamela0012220-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0852IbnHajarCasqalani/0852IbnHajarCasqalani.ItrafMusnadMuctali/0852IbnHajarCasqalani.ItrafMusnadMuctali.Shamela0012220-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0852/0852IbnHajarCasqalani.ItrafMusnadMuctali.Shamela0012220-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0852IbnHajarCasqalani/0852IbnHajarCasqalani.ItrafMusnadMuctali/0852IbnHajarCasqalani.ItrafMusnadMuctali.Shamela0012220-ara1",
+      "size_bytes": 6190252,
+      "checksum_sha256": "9cdf3b1c051d2f5af3f4c2866e624cc2f5a9ff039190ef1c9791cd1ff9ae4e22",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "(دار ابن كثير - دمشق، دار الكلم الطيب - بيروت)"
+    }
+  ]
+}

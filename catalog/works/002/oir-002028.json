@@ -1,0 +1,73 @@
+{
+  "id": "oir-002028",
+  "slug": "0421-miskawayh-tahdhib-akhlaq",
+  "title": {
+    "canonical": "Tahdhib Akhlaq",
+    "ar": "تهذيب الأخلاق وتطهير الأعراق"
+  },
+  "author": {
+    "canonical": "Miskawayh",
+    "ar": "مسكويه"
+  },
+  "aliases": [
+    "تهذيب الأخلاق"
+  ],
+  "author_death_hijri": 421,
+  "author_death_ce": 1030,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tasawwuf",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0421Miskawayh.TahdhibAkhlaq.Shamela0012720-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0421Miskawayh/0421Miskawayh.TahdhibAkhlaq/0421Miskawayh.TahdhibAkhlaq.Shamela0012720-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0421/0421Miskawayh.TahdhibAkhlaq.Shamela0012720-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0421Miskawayh/0421Miskawayh.TahdhibAkhlaq/0421Miskawayh.TahdhibAkhlaq.Shamela0012720-ara1.completed",
+      "size_bytes": 430474,
+      "checksum_sha256": "a97457f0a8538a9520a003a0d464e0f9f6f1b85a1b7c1bb410b324ae57a2a05e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/4770203083 | ابن الخطيب | مكتبة الثقافة الدينية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0421Miskawayh.TahdhibAkhlaq.JK010252-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0421Miskawayh/0421Miskawayh.TahdhibAkhlaq/0421Miskawayh.TahdhibAkhlaq.JK010252-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0421/0421Miskawayh.TahdhibAkhlaq.JK010252-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0421Miskawayh/0421Miskawayh.TahdhibAkhlaq/0421Miskawayh.TahdhibAkhlaq.JK010252-ara1",
+      "size_bytes": 427720,
+      "checksum_sha256": "0123523af39890996c11415ffd919948f00fedb16c46095ceb6beef854a32b2e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

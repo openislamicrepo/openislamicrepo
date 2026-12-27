@@ -1,0 +1,49 @@
+{
+  "id": "oir-005439",
+  "slug": "0906-ibn-majid-hawiyat-ikhtisar",
+  "title": {
+    "canonical": "Hawiyat Ikhtisar",
+    "ar": "حاوية الاختصار في أصول علم البحار"
+  },
+  "author": {
+    "canonical": "Ibn Majid",
+    "ar": "ابن ماجد"
+  },
+  "aliases": [],
+  "author_death_hijri": 906,
+  "author_death_ce": 1501,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0906IbnMajid.HawiyatIkhtisar.AOCP2023071329-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0906IbnMajid/0906IbnMajid.HawiyatIkhtisar/0906IbnMajid.HawiyatIkhtisar.AOCP2023071329-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0906/0906IbnMajid.HawiyatIkhtisar.AOCP2023071329-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0906IbnMajid/0906IbnMajid.HawiyatIkhtisar/0906IbnMajid.HawiyatIkhtisar.AOCP2023071329-ara1",
+      "size_bytes": 119835,
+      "checksum_sha256": "9653da2437907fbb1aa8ecf8158b5c2886cb3f5b0404551f68b4dd1499defeb3",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "uncorrected_ocr": true
+    }
+  ]
+}

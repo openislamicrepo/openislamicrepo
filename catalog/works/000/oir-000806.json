@@ -1,0 +1,73 @@
+{
+  "id": "oir-000806",
+  "slug": "0283-sahl-tustari-tafsir",
+  "title": {
+    "canonical": "Tafsir",
+    "ar": "تفسير القرآن"
+  },
+  "author": {
+    "canonical": "Sahl Tustari",
+    "ar": "أبو محمد سهل بن عبد الله بن يونس بن رفيع التستري"
+  },
+  "aliases": [
+    "تفسير التستري"
+  ],
+  "author_death_hijri": 283,
+  "author_death_ce": 896,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tafsir",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0283SahlTustari.Tafsir.Tafsir03029-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0283SahlTustari/0283SahlTustari.Tafsir/0283SahlTustari.Tafsir.Tafsir03029-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0283/0283SahlTustari.Tafsir.Tafsir03029-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0283SahlTustari/0283SahlTustari.Tafsir/0283SahlTustari.Tafsir.Tafsir03029-ara1",
+      "size_bytes": 530769,
+      "checksum_sha256": "bc67f91b4e85f50cc04d2b2353b858e9c40b6ce22b2562b03aff1bc5a1c921b5",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0283SahlTustari.Tafsir.Shamela0023600-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0283SahlTustari/0283SahlTustari.Tafsir/0283SahlTustari.Tafsir.Shamela0023600-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0283/0283SahlTustari.Tafsir.Shamela0023600-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0283SahlTustari/0283SahlTustari.Tafsir/0283SahlTustari.Tafsir.Shamela0023600-ara1",
+      "size_bytes": 767514,
+      "checksum_sha256": "b6efe89a478c77f17431b9217e3d30d7e888dfa072d923c112e698f32f1dfe1c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد باسل عيون السود | منشورات محمد علي بيضون / دارالكتب العلمية - بيروت"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "oir-002022",
+  "slug": "0421-ibn-ibrahim-jammal-fawaid",
+  "title": {
+    "canonical": "Fawaid",
+    "ar": "فوائد أبي عبد الله الحسين بن إبراهيم الجمال"
+  },
+  "author": {
+    "canonical": "Ibn Ibrahim al-Jammal",
+    "ar": "ابن ابراهيم الجمال"
+  },
+  "aliases": [],
+  "author_death_hijri": 421,
+  "author_death_ce": 1030,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0421IbnIbrahimJammal.Fawaid.ShamAY0032783-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0421IbnIbrahimJammal/0421IbnIbrahimJammal.Fawaid/0421IbnIbrahimJammal.Fawaid.ShamAY0032783-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0421/0421IbnIbrahimJammal.Fawaid.ShamAY0032783-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0421IbnIbrahimJammal/0421IbnIbrahimJammal.Fawaid/0421IbnIbrahimJammal.Fawaid.ShamAY0032783-ara1",
+      "size_bytes": 17088,
+      "checksum_sha256": "2b7447aa5145e7b4a444ed22ba2306a246750ce5e389f6aa13386cd3c4983ebd",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

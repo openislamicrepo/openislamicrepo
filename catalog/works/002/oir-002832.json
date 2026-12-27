@@ -1,0 +1,48 @@
+{
+  "id": "oir-002832",
+  "slug": "0527-abu-ghalib-ibn-banna-mashyaka",
+  "title": {
+    "canonical": "Mashyaka",
+    "ar": "الجزء الخامس من مشيخة أبي غالب ابن البناء المقرئ"
+  },
+  "author": {
+    "canonical": "Abu Ghalib Ibn Banna",
+    "ar": "أبو غالب أحمد بن الحسن بن أحمد البناء المقرئ"
+  },
+  "aliases": [],
+  "author_death_hijri": 527,
+  "author_death_ce": 1133,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0527AbuGhalibIbnBanna.Mashyaka.ShamAY0032852-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0527AbuGhalibIbnBanna/0527AbuGhalibIbnBanna.Mashyaka/0527AbuGhalibIbnBanna.Mashyaka.ShamAY0032852-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0527/0527AbuGhalibIbnBanna.Mashyaka.ShamAY0032852-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0527AbuGhalibIbnBanna/0527AbuGhalibIbnBanna.Mashyaka/0527AbuGhalibIbnBanna.Mashyaka.ShamAY0032852-ara1",
+      "size_bytes": 24391,
+      "checksum_sha256": "6dd88b2dc1ed801fee59e29a98d9f3c44c6718c11bb1abe952d510e58d13bc72",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

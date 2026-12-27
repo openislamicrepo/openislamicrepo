@@ -1,0 +1,73 @@
+{
+  "id": "oir-002975",
+  "slug": "0560-ibn-hamza-tusi-wasila",
+  "title": {
+    "canonical": "Wasila",
+    "ar": "الوسيلة"
+  },
+  "author": {
+    "canonical": "Ibn Hamza Tusi",
+    "ar": "ابن حمزة الطوسي"
+  },
+  "aliases": [
+    "الوسيلة إلى نيل الفضيلة"
+  ],
+  "author_death_hijri": 560,
+  "author_death_ce": 1165,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0560IbnHamzaTusi.Wasila.Shia000046-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0560IbnHamzaTusi/0560IbnHamzaTusi.Wasila/0560IbnHamzaTusi.Wasila.Shia000046-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0560/0560IbnHamzaTusi.Wasila.Shia000046-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0560IbnHamzaTusi/0560IbnHamzaTusi.Wasila/0560IbnHamzaTusi.Wasila.Shia000046-ara1",
+      "size_bytes": 898768,
+      "checksum_sha256": "b1f76ede7d4a464b393fbf5b88cd26448d64cc2cdcb9ec2d9395a91094b263ff",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "تحقيق : الشيخ محمد الحسون / إشراف : السيد محمود المرعشي | 1408"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0560IbnHamzaTusi.Wasila.Masaha000627-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0560IbnHamzaTusi/0560IbnHamzaTusi.Wasila/0560IbnHamzaTusi.Wasila.Masaha000627-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0560/0560IbnHamzaTusi.Wasila.Masaha000627-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0560IbnHamzaTusi/0560IbnHamzaTusi.Wasila/0560IbnHamzaTusi.Wasila.Masaha000627-ara1",
+      "size_bytes": 936413,
+      "checksum_sha256": "08229870df1ccfa032a726623317bd28c675fc2f9641c4cb8e442a1d387beca2",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

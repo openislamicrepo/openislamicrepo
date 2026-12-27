@@ -1,0 +1,97 @@
+{
+  "id": "oir-000829",
+  "slug": "0287-ibn-abi-asim-awail",
+  "title": {
+    "canonical": "Awail",
+    "ar": "الأوائل لابن أبي عاصم"
+  },
+  "author": {
+    "canonical": "Ibn Abi Asim",
+    "ar": "ابن أبي عاصم"
+  },
+  "aliases": [
+    "كتاب الأوائل"
+  ],
+  "author_death_hijri": 287,
+  "author_death_ce": 900,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0287IbnAbiCasim.Awail.JK000633-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0287IbnAbiCasim/0287IbnAbiCasim.Awail/0287IbnAbiCasim.Awail.JK000633-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0287/0287IbnAbiCasim.Awail.JK000633-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0287IbnAbiCasim/0287IbnAbiCasim.Awail/0287IbnAbiCasim.Awail.JK000633-ara1",
+      "size_bytes": 83288,
+      "checksum_sha256": "12f18ec224f4e9dc898c417cd399696ab3c7f2226430af62fe979e7d0f8cca0c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد بن ناصر العجمي | الكويت | دار الخلفاء للكتاب الإسلامي"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0287IbnAbiCasim.Awail.Shamela0013001-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0287IbnAbiCasim/0287IbnAbiCasim.Awail/0287IbnAbiCasim.Awail.Shamela0013001-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0287/0287IbnAbiCasim.Awail.Shamela0013001-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0287IbnAbiCasim/0287IbnAbiCasim.Awail/0287IbnAbiCasim.Awail.Shamela0013001-ara1",
+      "size_bytes": 86493,
+      "checksum_sha256": "98196ebcc6a294c163b6fe092cdcab19df36f91fa517a769bef263387d82661d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد بن ناصر العجمي | دار الخلفاء للكتاب الإسلامي - الكويت"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0287IbnAbiCasim.Awail.Shia001959-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0287IbnAbiCasim/0287IbnAbiCasim.Awail/0287IbnAbiCasim.Awail.Shia001959-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0287/0287IbnAbiCasim.Awail.Shia001959-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0287IbnAbiCasim/0287IbnAbiCasim.Awail/0287IbnAbiCasim.Awail.Shia001959-ara1",
+      "size_bytes": 94442,
+      "checksum_sha256": "c9cc10f153f637d383d9d8fb17f8cb34ed73ed89610135867b9630e0bb4811db",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد بن ناصر العجمي"
+    }
+  ]
+}

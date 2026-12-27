@@ -1,0 +1,48 @@
+{
+  "id": "oir-006781",
+  "slug": "1307-khayr-din-tunisi-aqwam-masalik",
+  "title": {
+    "canonical": "Aqwam Masalik",
+    "ar": "أقوَم المسالك في معرفة أحوال الممالك"
+  },
+  "author": {
+    "canonical": "Khayr Din Tunisi",
+    "ar": "خير الدين التونسي"
+  },
+  "aliases": [],
+  "author_death_hijri": 1307,
+  "author_death_ce": 1890,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "geography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1307KhayrDinTunisi.AqwamMasalik.Hindawi036480695-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1307KhayrDinTunisi/1307KhayrDinTunisi.AqwamMasalik/1307KhayrDinTunisi.AqwamMasalik.Hindawi036480695-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1307/1307KhayrDinTunisi.AqwamMasalik.Hindawi036480695-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1307KhayrDinTunisi/1307KhayrDinTunisi.AqwamMasalik/1307KhayrDinTunisi.AqwamMasalik.Hindawi036480695-ara1",
+      "size_bytes": 1116245,
+      "checksum_sha256": "a61bff41e3e10e031ae8a99a79a4d520aee690f3b9a4409b15e3e1598f2fbcee",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "oir-004002",
+  "slug": "0697-abu-abbas-shihab-din-nabulusi-qawaid-tafsir-ahlam",
+  "title": {
+    "canonical": "Qawaid Tafsir Ahlam",
+    "ar": "قواعد تفسير الأحلام"
+  },
+  "author": {
+    "canonical": "Abu Abbas Shihab Din Nabulusi",
+    "ar": "أحمد بن سلطان بن سرور"
+  },
+  "aliases": [
+    "قواعد تفسير الأحلام = البدر المنير في علم التعبير"
+  ],
+  "author_death_hijri": 697,
+  "author_death_ce": 1298,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tafsir",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0697AbuCabbasShihabDinNabulusi.QawacidTafsirAhlam.JK006858-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0697AbuCabbasShihabDinNabulusi/0697AbuCabbasShihabDinNabulusi.QawacidTafsirAhlam/0697AbuCabbasShihabDinNabulusi.QawacidTafsirAhlam.JK006858-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0697/0697AbuCabbasShihabDinNabulusi.QawacidTafsirAhlam.JK006858-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0697AbuCabbasShihabDinNabulusi/0697AbuCabbasShihabDinNabulusi.QawacidTafsirAhlam/0697AbuCabbasShihabDinNabulusi.QawacidTafsirAhlam.JK006858-ara1",
+      "size_bytes": 483837,
+      "checksum_sha256": "30ecbb67dca8e24b5a3562a5912f3a9a3f7ca40922f3087e7f211590f5c80ede",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "حسين بن محمد جمعة | بيروت | 1421هـ - 2000م | مؤسسة الريان"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0697AbuCabbasShihabDinNabulusi.QawacidTafsirAhlam.Shamela0010703-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0697AbuCabbasShihabDinNabulusi/0697AbuCabbasShihabDinNabulusi.QawacidTafsirAhlam/0697AbuCabbasShihabDinNabulusi.QawacidTafsirAhlam.Shamela0010703-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0697/0697AbuCabbasShihabDinNabulusi.QawacidTafsirAhlam.Shamela0010703-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0697AbuCabbasShihabDinNabulusi/0697AbuCabbasShihabDinNabulusi.QawacidTafsirAhlam/0697AbuCabbasShihabDinNabulusi.QawacidTafsirAhlam.Shamela0010703-ara1",
+      "size_bytes": 471832,
+      "checksum_sha256": "79e3e835915e2da892351b7830eb4b6448ddd7bea084f702b3a4e4a80a79d892",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "حسين بن محمد جمعة | مؤسسة الريان - بيروت"
+    }
+  ]
+}

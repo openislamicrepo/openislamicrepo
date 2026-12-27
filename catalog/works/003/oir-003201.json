@@ -1,0 +1,73 @@
+{
+  "id": "oir-003201",
+  "slug": "0595-daylami-sharh-anfas-ruhaniyya",
+  "title": {
+    "canonical": "Sharh Anfas Ruhaniyya"
+  },
+  "author": {
+    "canonical": "al-Daylami",
+    "ar": "الديلمي"
+  },
+  "aliases": [],
+  "author_death_hijri": 595,
+  "author_death_ce": 1199,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0595Daylami.SharhAnfasRuhaniyya.Kraken220413202903-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0595Daylami/0595Daylami.SharhAnfasRuhaniyya/0595Daylami.SharhAnfasRuhaniyya.Kraken220413202903-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0595/0595Daylami.SharhAnfasRuhaniyya.Kraken220413202903-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0595Daylami/0595Daylami.SharhAnfasRuhaniyya/0595Daylami.SharhAnfasRuhaniyya.Kraken220413202903-ara1",
+      "size_bytes": 727625,
+      "checksum_sha256": "a77c0638302da4f961e034ed47eba886463cddd0e6b4df8db74ef9df09d818c2",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/162106164",
+      "uncorrected_ocr": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0595Daylami.SharhAnfasRuhaniyya.EScr20112317-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0595Daylami/0595Daylami.SharhAnfasRuhaniyya/0595Daylami.SharhAnfasRuhaniyya.EScr20112317-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0595/0595Daylami.SharhAnfasRuhaniyya.EScr20112317-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0595Daylami/0595Daylami.SharhAnfasRuhaniyya/0595Daylami.SharhAnfasRuhaniyya.EScr20112317-ara1",
+      "size_bytes": 385372,
+      "checksum_sha256": "108103c83f81bf88b49e68073bc85b66ea61d93b9dc3ef41d084e99ef3a951f6",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/162106164",
+      "uncorrected_ocr": true
+    }
+  ]
+}

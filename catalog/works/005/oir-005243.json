@@ -1,0 +1,49 @@
+{
+  "id": "oir-005243",
+  "slug": "0854-ibn-arabshah-marzuban-namah",
+  "title": {
+    "canonical": "Marzuban Namah",
+    "ar": "مرزبان نامه"
+  },
+  "author": {
+    "canonical": "Ibn Arabshah",
+    "ar": "ابن عربشاه"
+  },
+  "aliases": [],
+  "author_death_hijri": 854,
+  "author_death_ce": 1450,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0854IbnCarabshah.MarzubanNamah.Shamela0008305-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0854IbnCarabshah/0854IbnCarabshah.MarzubanNamah/0854IbnCarabshah.MarzubanNamah.Shamela0008305-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0854/0854IbnCarabshah.MarzubanNamah.Shamela0008305-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0854IbnCarabshah/0854IbnCarabshah.MarzubanNamah/0854IbnCarabshah.MarzubanNamah.Shamela0008305-ara1",
+      "size_bytes": 435788,
+      "checksum_sha256": "9aaf4082e60ddb4f922d2e123a1c3d5c1aeb252651116d15dfa3710279b8a36a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مؤسسة الانتشار العربي، بيروت - لبنان، عن طبعة حجرية في مطبعة أحمد أفندي الازمرلي في القاهرة 1287 هـ، 1858 م"
+    }
+  ]
+}

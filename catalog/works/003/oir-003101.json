@@ -1,0 +1,73 @@
+{
+  "id": "oir-003101",
+  "slug": "0576-abu-tahir-silafi-mashyakha-baghdadiyya",
+  "title": {
+    "canonical": "Mashyakha Baghdadiyya",
+    "ar": "الجزء الثاني من المشيخة البغدادية"
+  },
+  "author": {
+    "canonical": "Abu Tahir al-Silafi",
+    "ar": "أبو طاهر السلفي"
+  },
+  "aliases": [
+    "المشيخة البغدادية"
+  ],
+  "author_death_hijri": 576,
+  "author_death_ce": 1180,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0576AbuTahirSilafi.MashyakhaBaghdadiyya.Shamela0030623Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0576AbuTahirSilafi/0576AbuTahirSilafi.MashyakhaBaghdadiyya/0576AbuTahirSilafi.MashyakhaBaghdadiyya.Shamela0030623Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0576/0576AbuTahirSilafi.MashyakhaBaghdadiyya.Shamela0030623Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0576AbuTahirSilafi/0576AbuTahirSilafi.MashyakhaBaghdadiyya/0576AbuTahirSilafi.MashyakhaBaghdadiyya.Shamela0030623Vols-ara1",
+      "size_bytes": 1664035,
+      "checksum_sha256": "434b37c3a5f2b223e19cf4bfeee9fb0ea75993200bcf645dd6bb7cf7e65758fc",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مخطوط نشر في برنامج جوامع الكلم المجاني التابع لموقع الشبكة الإسلامية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0576AbuTahirSilafi.MashyakhaBaghdadiyya.Shamela0021634-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0576AbuTahirSilafi/0576AbuTahirSilafi.MashyakhaBaghdadiyya/0576AbuTahirSilafi.MashyakhaBaghdadiyya.Shamela0021634-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0576/0576AbuTahirSilafi.MashyakhaBaghdadiyya.Shamela0021634-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0576AbuTahirSilafi/0576AbuTahirSilafi.MashyakhaBaghdadiyya/0576AbuTahirSilafi.MashyakhaBaghdadiyya.Shamela0021634-ara1",
+      "size_bytes": 1250260,
+      "checksum_sha256": "e47a4b1f7bc0ec04fb3e30427ff49d9a183511c8835fe6093182a8312082e265",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

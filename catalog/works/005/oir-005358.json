@@ -1,0 +1,49 @@
+{
+  "id": "oir-005358",
+  "slug": "0893-ibn-abi-bakr-ayni-hanafi-sharh-alfiyyat-iraqi",
+  "title": {
+    "canonical": "Sharh Alfiyyat Iraqi",
+    "ar": "شرح ألفية العراقي في علوم الحديث"
+  },
+  "author": {
+    "canonical": "Ibn Abi Bakr Ayni Hanafi",
+    "ar": "عبد الرحمن بن أبي بكر بن محمد، زين الدين المعروف بابن العيني الحنفي"
+  },
+  "aliases": [],
+  "author_death_hijri": 893,
+  "author_death_ce": 1488,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "grammar",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0893IbnAbiBakrCayniHanafi.SharhAlfiyyatCiraqi.Shamela0096618-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0893IbnAbiBakrCayniHanafi/0893IbnAbiBakrCayniHanafi.SharhAlfiyyatCiraqi/0893IbnAbiBakrCayniHanafi.SharhAlfiyyatCiraqi.Shamela0096618-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0893/0893IbnAbiBakrCayniHanafi.SharhAlfiyyatCiraqi.Shamela0096618-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0893IbnAbiBakrCayniHanafi/0893IbnAbiBakrCayniHanafi.SharhAlfiyyatCiraqi/0893IbnAbiBakrCayniHanafi.SharhAlfiyyatCiraqi.Shamela0096618-ara1",
+      "size_bytes": 455706,
+      "checksum_sha256": "257a7b1200af291736401f06e9050821828c135035b9c94966e3a3e99202978c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. شادي بن محمد بن سالم آل نعمان | مركز النعمان للبحوث والدراسات الإسلامية وتحقيق التراث والترجمة، اليمن"
+    }
+  ]
+}

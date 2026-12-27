@@ -1,0 +1,74 @@
+{
+  "id": "oir-006071",
+  "slug": "1057-ibn-allan-ithaf-fadil",
+  "title": {
+    "canonical": "Ithaf Fadil",
+    "ar": "إتحاف الفاضل"
+  },
+  "author": {
+    "canonical": "Ibn Allan",
+    "ar": "محمد علي بن محمد بن علان بن إبراهيم البكري الصديقي الشافعي"
+  },
+  "aliases": [
+    "اتحاف الفاضل بالفعل المبني لغير الفاعل"
+  ],
+  "author_death_hijri": 1057,
+  "author_death_ce": 1647,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "grammar",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1057IbnCallan.IthafFadil.JK006710-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1057IbnCallan/1057IbnCallan.IthafFadil/1057IbnCallan.IthafFadil.JK006710-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1057/1057IbnCallan.IthafFadil.JK006710-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1057IbnCallan/1057IbnCallan.IthafFadil/1057IbnCallan.IthafFadil.JK006710-ara1",
+      "size_bytes": 113167,
+      "checksum_sha256": "52c8f270722616e60652a09dfb14af4e6450911748276a25df709b8fcc30704b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "إبراهيم شمس الدين | بيروت | 2001م | دار الكتب العلمية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1057IbnCallan.IthafFadil.Shamela0006977-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1057IbnCallan/1057IbnCallan.IthafFadil/1057IbnCallan.IthafFadil.Shamela0006977-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1057/1057IbnCallan.IthafFadil.Shamela0006977-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1057IbnCallan/1057IbnCallan.IthafFadil/1057IbnCallan.IthafFadil.Shamela0006977-ara1",
+      "size_bytes": 111351,
+      "checksum_sha256": "afe1153df7291358a201ff18e4211473e7562bb1b8305c55a8d9e48f8f2c77bc",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "إبراهيم شمس الدين | دار الكتب العلمية - بيروت"
+    }
+  ]
+}

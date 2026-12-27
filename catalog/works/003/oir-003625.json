@@ -1,0 +1,49 @@
+{
+  "id": "oir-003625",
+  "slug": "0643-diya-din-maqdisi-manaqib-jafar-ibn-abi-talib",
+  "title": {
+    "canonical": "Manaqib Jafar Ibn Abi Talib",
+    "ar": "مناقب جعفر بن أبى طالب"
+  },
+  "author": {
+    "canonical": "Diya al-Din al-Maqdisi",
+    "ar": "ضياء الدين المقدسي"
+  },
+  "aliases": [],
+  "author_death_hijri": 643,
+  "author_death_ce": 1245,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0643DiyaDinMaqdisi.ManaqibJacfarIbnAbiTalib.Shamela0029937-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0643DiyaDinMaqdisi/0643DiyaDinMaqdisi.ManaqibJacfarIbnAbiTalib/0643DiyaDinMaqdisi.ManaqibJacfarIbnAbiTalib.Shamela0029937-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0643/0643DiyaDinMaqdisi.ManaqibJacfarIbnAbiTalib.Shamela0029937-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0643DiyaDinMaqdisi/0643DiyaDinMaqdisi.ManaqibJacfarIbnAbiTalib/0643DiyaDinMaqdisi.ManaqibJacfarIbnAbiTalib.Shamela0029937-ara1",
+      "size_bytes": 17315,
+      "checksum_sha256": "0b284b6427f1dd72208e447e6e7fb2d34bce77836068a09d7d3bcbbe8b2a67fd",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مخطوط نشر في برنامج جوامع الكلم المجاني التابع لموقع الشبكة الإسلامية"
+    }
+  ]
+}

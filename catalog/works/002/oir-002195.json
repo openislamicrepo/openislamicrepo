@@ -1,0 +1,72 @@
+{
+  "id": "oir-002195",
+  "slug": "0438-ibn-yusuf-juwayni-risala-fi-ithbat",
+  "title": {
+    "canonical": "Risala Fi Ithbat",
+    "ar": "رسالة في إثبات الاستواء والفوقية ومسألة الحرف والصوت في القرآن المجيد"
+  },
+  "author": {
+    "canonical": "Ibn Yusuf Juwayni",
+    "ar": "عبد الله بن يوسف بن محمد بن حيويه الجويني، أبو محمد"
+  },
+  "aliases": [],
+  "author_death_hijri": 438,
+  "author_death_ce": 1047,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0438IbnYusufJuwayni.RisalaFiIthbat.JK001045-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0438IbnYusufJuwayni/0438IbnYusufJuwayni.RisalaFiIthbat/0438IbnYusufJuwayni.RisalaFiIthbat.JK001045-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0438/0438IbnYusufJuwayni.RisalaFiIthbat.JK001045-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0438IbnYusufJuwayni/0438IbnYusufJuwayni.RisalaFiIthbat/0438IbnYusufJuwayni.RisalaFiIthbat.JK001045-ara1",
+      "size_bytes": 48370,
+      "checksum_sha256": "674781c33269fd4f0262052a09a80a4ef6a4e1cc9a78866962c49b5539034333",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أحمد معاذ بن علوان حقي | الرياض | 1419هـ 1998م | دار طويق للنشر والتوزيع"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0438IbnYusufJuwayni.RisalaFiIthbat.Shamela0006475-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0438IbnYusufJuwayni/0438IbnYusufJuwayni.RisalaFiIthbat/0438IbnYusufJuwayni.RisalaFiIthbat.Shamela0006475-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0438/0438IbnYusufJuwayni.RisalaFiIthbat.Shamela0006475-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0438IbnYusufJuwayni/0438IbnYusufJuwayni.RisalaFiIthbat/0438IbnYusufJuwayni.RisalaFiIthbat.Shamela0006475-ara1",
+      "size_bytes": 48260,
+      "checksum_sha256": "bf2c1576c1dd13d5341b5ca35b61cd9940c2b1cc257a21570945cec41b3d17e8",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أحمد معاذ بن علوان حقي | دار طويق للنشر والتوزيع - الرياض"
+    }
+  ]
+}

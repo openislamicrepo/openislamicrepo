@@ -1,0 +1,73 @@
+{
+  "id": "oir-004069",
+  "slug": "0709-ibn-tiqtaqa-fakhri-fi-adab",
+  "title": {
+    "canonical": "Fakhri Fi Adab",
+    "ar": "الفخري في الآداب السلطانية"
+  },
+  "author": {
+    "canonical": "Ibn Tiqtaqa",
+    "ar": "محمد بن علي بن طباطبا المعروف بابن الطقطقي"
+  },
+  "aliases": [
+    "الفخري في الآداب السلطانية والدول الإسلامية"
+  ],
+  "author_death_hijri": 709,
+  "author_death_ce": 1309,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0709IbnTiqtaqa.FakhriFiAdab.JK010372-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0709IbnTiqtaqa/0709IbnTiqtaqa.FakhriFiAdab/0709IbnTiqtaqa.FakhriFiAdab.JK010372-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0709/0709IbnTiqtaqa.FakhriFiAdab.JK010372-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0709IbnTiqtaqa/0709IbnTiqtaqa.FakhriFiAdab/0709IbnTiqtaqa.FakhriFiAdab.JK010372-ara1",
+      "size_bytes": 694813,
+      "checksum_sha256": "69f6d7ba567baf4bdaf8a9c5f79f4273076723852421175911e3bc76ce5c5fd7",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0709IbnTiqtaqa.FakhriFiAdab.Shamela0012400-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0709IbnTiqtaqa/0709IbnTiqtaqa.FakhriFiAdab/0709IbnTiqtaqa.FakhriFiAdab.Shamela0012400-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0709/0709IbnTiqtaqa.FakhriFiAdab.Shamela0012400-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0709IbnTiqtaqa/0709IbnTiqtaqa.FakhriFiAdab/0709IbnTiqtaqa.FakhriFiAdab.Shamela0012400-ara1.completed",
+      "size_bytes": 721526,
+      "checksum_sha256": "4e91d5252ce9d995e74d39946aa934eaf5afbd3152393db19c7614e631983809",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/4770642298 | عبد القادر محمد مايو | دار القلم العربي، بيروت"
+    }
+  ]
+}

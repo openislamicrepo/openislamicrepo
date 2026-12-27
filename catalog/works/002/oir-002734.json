@@ -1,0 +1,74 @@
+{
+  "id": "oir-002734",
+  "slug": "0507-ibn-qaysarani-dhakhirat-huffaz",
+  "title": {
+    "canonical": "Dhakhirat Huffaz",
+    "ar": "ذخيرة الحفاظ"
+  },
+  "author": {
+    "canonical": "Ibn Qaysarani",
+    "ar": "أبو الفضل محمد بن طاهر بن علي بن أحمد المقدسي الشيباني"
+  },
+  "aliases": [
+    "ذخيرة الحفاظ (من الكامل لابن عدي)"
+  ],
+  "author_death_hijri": 507,
+  "author_death_ce": 1113,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0507IbnQaysarani.DhakhiratHuffaz.JK005020-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0507IbnQaysarani/0507IbnQaysarani.DhakhiratHuffaz/0507IbnQaysarani.DhakhiratHuffaz.JK005020-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0507/0507IbnQaysarani.DhakhiratHuffaz.JK005020-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0507IbnQaysarani/0507IbnQaysarani.DhakhiratHuffaz/0507IbnQaysarani.DhakhiratHuffaz.JK005020-ara1",
+      "size_bytes": 3391071,
+      "checksum_sha256": "73103ac8909b44f49e9c0aebc426900612e201cdf6507d79d5d00289653ba0e8",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د.عبد الرحمن الفريوائي | الرياض | 1416 هـ -1996م | دار السلف"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0507IbnQaysarani.DhakhiratHuffaz.Shamela0006060-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0507IbnQaysarani/0507IbnQaysarani.DhakhiratHuffaz/0507IbnQaysarani.DhakhiratHuffaz.Shamela0006060-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0507/0507IbnQaysarani.DhakhiratHuffaz.Shamela0006060-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0507IbnQaysarani/0507IbnQaysarani.DhakhiratHuffaz/0507IbnQaysarani.DhakhiratHuffaz.Shamela0006060-ara1",
+      "size_bytes": 3480231,
+      "checksum_sha256": "fdf03b7ea07472fff79526d575b4ba893479bb7c5b0dd3f631331d3d53b55e19",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. عبد الرحمن الفريوائي | دار السلف - الرياض"
+    }
+  ]
+}

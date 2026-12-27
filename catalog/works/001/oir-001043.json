@@ -1,0 +1,49 @@
+{
+  "id": "oir-001043",
+  "slug": "0311-ibn-bajir-bajiri-fadail-quran",
+  "title": {
+    "canonical": "Fadail Quran",
+    "ar": "فضائل القرآن للبجيري"
+  },
+  "author": {
+    "canonical": "Ibn Bajir Bajiri",
+    "ar": "أبو حفص عمر بن محمد بن بجير البجيري (311 ه)"
+  },
+  "aliases": [],
+  "author_death_hijri": 311,
+  "author_death_ce": 923,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "ulum-al-quran",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0311IbnBajirBajiri.FadailQuran.ShamAY0033630-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0311IbnBajirBajiri/0311IbnBajirBajiri.FadailQuran/0311IbnBajirBajiri.FadailQuran.ShamAY0033630-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0311/0311IbnBajirBajiri.FadailQuran.ShamAY0033630-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0311IbnBajirBajiri/0311IbnBajirBajiri.FadailQuran/0311IbnBajirBajiri.FadailQuran.ShamAY0033630-ara1",
+      "size_bytes": 58682,
+      "checksum_sha256": "997968ff571c48d56f4f9270e07738395132972791776daf2994eeeecd2740c3",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الدكتور محمد بن بكر إبراهيم عابد | الأولى 1430 ه - 2009 م | مكتبة العلوم والحكم - المدينة، دار العلوم والحكم - دمشق"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "oir-001870",
+  "slug": "0406-ibn-muhammad-saqati-fadail-muawiya",
+  "title": {
+    "canonical": "Fadail Muawiya",
+    "ar": "فضائل أمير المؤمنين معاوية بن أبي سفيان"
+  },
+  "author": {
+    "canonical": "Ibn Muhammad Saqati",
+    "ar": "أبو القاسم عبيد الله بن محمد بن أحمد بن جعفر البغدادي، السقطي"
+  },
+  "aliases": [],
+  "author_death_hijri": 406,
+  "author_death_ce": 1015,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0406IbnMuhammadSaqati.FadailMucawiya.Shamela0021647-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0406IbnMuhammadSaqati/0406IbnMuhammadSaqati.FadailMucawiya/0406IbnMuhammadSaqati.FadailMucawiya.Shamela0021647-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0406/0406IbnMuhammadSaqati.FadailMucawiya.Shamela0021647-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0406IbnMuhammadSaqati/0406IbnMuhammadSaqati.FadailMucawiya/0406IbnMuhammadSaqati.FadailMucawiya.Shamela0021647-ara1",
+      "size_bytes": 44809,
+      "checksum_sha256": "67b161a3a099c64463370e171fec84ce31581835ab2b03fa8bd4b7e81998e136",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

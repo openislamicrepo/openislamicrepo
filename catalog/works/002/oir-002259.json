@@ -1,0 +1,72 @@
+{
+  "id": "oir-002259",
+  "slug": "0446-abu-yala-khalili-irshad-fi-marifa-ulama",
+  "title": {
+    "canonical": "Irshad Fi Marifa Ulama",
+    "ar": "الإرشاد في معرفة علماء الحديث"
+  },
+  "author": {
+    "canonical": "al-Khalili",
+    "ar": "الخليلي"
+  },
+  "aliases": [],
+  "author_death_hijri": 446,
+  "author_death_ce": 1054,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0446AbuYaclaKhalili.IrshadFiMacrifaCulama.JK000732-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0446AbuYaclaKhalili/0446AbuYaclaKhalili.IrshadFiMacrifaCulama/0446AbuYaclaKhalili.IrshadFiMacrifaCulama.JK000732-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0446/0446AbuYaclaKhalili.IrshadFiMacrifaCulama.JK000732-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0446AbuYaclaKhalili/0446AbuYaclaKhalili.IrshadFiMacrifaCulama/0446AbuYaclaKhalili.IrshadFiMacrifaCulama.JK000732-ara1.mARkdown",
+      "size_bytes": 767608,
+      "checksum_sha256": "ee792555a91104a4593e85d7bb10c398e67667de6f8e5d0d2894d99336120467",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/4771394425 | د. محمد سعيد عمر إدريس | الرياض | 1409 | مكتبة الرشد"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0446AbuYaclaKhalili.IrshadFiMacrifaCulama.Shamela0012993-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0446AbuYaclaKhalili/0446AbuYaclaKhalili.IrshadFiMacrifaCulama/0446AbuYaclaKhalili.IrshadFiMacrifaCulama.Shamela0012993-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0446/0446AbuYaclaKhalili.IrshadFiMacrifaCulama.Shamela0012993-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0446AbuYaclaKhalili/0446AbuYaclaKhalili.IrshadFiMacrifaCulama/0446AbuYaclaKhalili.IrshadFiMacrifaCulama.Shamela0012993-ara1",
+      "size_bytes": 796544,
+      "checksum_sha256": "e7202995f06c320b37f82d14fe720778622b1973166a67e1a610f1b80443b20c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. محمد سعيد عمر إدريس | مكتبة الرشد - الرياض"
+    }
+  ]
+}

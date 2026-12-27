@@ -1,0 +1,49 @@
+{
+  "id": "oir-005055",
+  "slug": "0833-ibn-jazari-manzuma-jazariyya",
+  "title": {
+    "canonical": "Manzuma Jazariyya",
+    "ar": "منظومة المقدمة فيما يجب على القارئ أن يعلمه (الجزرية)"
+  },
+  "author": {
+    "canonical": "Ibn Jazari",
+    "ar": "شمس الدين أبو الخير ابن الجزري، محمد بن محمد بن يوسف"
+  },
+  "aliases": [],
+  "author_death_hijri": 833,
+  "author_death_ce": 1430,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "ulum-al-quran",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0833IbnJazari.ManzumaJazariyya.Shamela0012093-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0833IbnJazari/0833IbnJazari.ManzumaJazariyya/0833IbnJazari.ManzumaJazariyya.Shamela0012093-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0833/0833IbnJazari.ManzumaJazariyya.Shamela0012093-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0833IbnJazari/0833IbnJazari.ManzumaJazariyya/0833IbnJazari.ManzumaJazariyya.Shamela0012093-ara1",
+      "size_bytes": 12416,
+      "checksum_sha256": "78a09ca9cba86d5c70ca70c2de70cb93f6b1b956cd8a25fd1055e2327dc4ce3b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دار المغني للنشر والتوزيع"
+    }
+  ]
+}

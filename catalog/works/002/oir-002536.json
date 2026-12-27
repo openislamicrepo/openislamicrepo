@@ -1,0 +1,74 @@
+{
+  "id": "oir-002536",
+  "slug": "0471-ibn-ahmad-ibn-banna-baghdadi-risala-mughniyya",
+  "title": {
+    "canonical": "Risala Mughniyya",
+    "ar": "الرسالة المغنية"
+  },
+  "author": {
+    "canonical": "Ibn Ahmad Ibn Banna Baghdadi",
+    "ar": "الحسن بن أحمد بن عبد الله بن البنا، أبو علي، البغدادي الحنبلي"
+  },
+  "aliases": [
+    "الرسالة المغنية في السكوت ولزوم البيوت"
+  ],
+  "author_death_hijri": 471,
+  "author_death_ce": 1079,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0471IbnAhmadIbnBannaBaghdadi.RisalaMughniyya.JK000051-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0471IbnAhmadIbnBannaBaghdadi/0471IbnAhmadIbnBannaBaghdadi.RisalaMughniyya/0471IbnAhmadIbnBannaBaghdadi.RisalaMughniyya.JK000051-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0471/0471IbnAhmadIbnBannaBaghdadi.RisalaMughniyya.JK000051-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0471IbnAhmadIbnBannaBaghdadi/0471IbnAhmadIbnBannaBaghdadi.RisalaMughniyya/0471IbnAhmadIbnBannaBaghdadi.RisalaMughniyya.JK000051-ara1",
+      "size_bytes": 24688,
+      "checksum_sha256": "67fff2b96b4b781f3c7088b3551e55b6690417b26e4ff2cb93dea54d9535e5a2",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الله يوسف الجديع | الرياض | 1409 | دار العاصمة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0471IbnAhmadIbnBannaBaghdadi.RisalaMughniyya.Shamela0006782-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0471IbnAhmadIbnBannaBaghdadi/0471IbnAhmadIbnBannaBaghdadi.RisalaMughniyya/0471IbnAhmadIbnBannaBaghdadi.RisalaMughniyya.Shamela0006782-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0471/0471IbnAhmadIbnBannaBaghdadi.RisalaMughniyya.Shamela0006782-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0471IbnAhmadIbnBannaBaghdadi/0471IbnAhmadIbnBannaBaghdadi.RisalaMughniyya/0471IbnAhmadIbnBannaBaghdadi.RisalaMughniyya.Shamela0006782-ara1",
+      "size_bytes": 25047,
+      "checksum_sha256": "a8a66a7abdc568980e4002a63a9fed84244a8fb63b448d6f3ea3eebf822078c3",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الله يوسف الجديع | دار العاصمة - الرياض"
+    }
+  ]
+}

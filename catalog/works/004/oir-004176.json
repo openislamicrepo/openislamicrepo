@@ -1,0 +1,49 @@
+{
+  "id": "oir-004176",
+  "slug": "0726-allama-hilli-risala-sadiyya",
+  "title": {
+    "canonical": "Risala Sadiyya",
+    "ar": "الرسالة السعدية"
+  },
+  "author": {
+    "canonical": "al-Allama al-Hilli",
+    "ar": "العلامة الحلي"
+  },
+  "aliases": [],
+  "author_death_hijri": 726,
+  "author_death_ce": 1326,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0726CallamaHilli.RisalaSacdiyya.Shia000068-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0726CallamaHilli/0726CallamaHilli.RisalaSacdiyya/0726CallamaHilli.RisalaSacdiyya.Shia000068-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0726/0726CallamaHilli.RisalaSacdiyya.Shia000068-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0726CallamaHilli/0726CallamaHilli.RisalaSacdiyya/0726CallamaHilli.RisalaSacdiyya.Shia000068-ara1",
+      "size_bytes": 153131,
+      "checksum_sha256": "da37a5937a188b3c5da3bba52afc5df1b13e1fad139d3611a8bc9dbb8605f573",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "إشراف : السيد محمود المرعشي / إخراج وتعليق وتحقيق: عبد الحسين محمد علي بقال | 1410"
+    }
+  ]
+}

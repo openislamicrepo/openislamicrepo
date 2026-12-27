@@ -1,0 +1,48 @@
+{
+  "id": "oir-001897",
+  "slug": "0411-hamid-din-kirmani-riyad",
+  "title": {
+    "canonical": "Riyad"
+  },
+  "author": {
+    "canonical": "al-Kirmani",
+    "ar": "الكرماني"
+  },
+  "aliases": [],
+  "author_death_hijri": 411,
+  "author_death_ce": 1020,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0411HamidDinKirmani.Riyad.Kraken2108160843551-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0411HamidDinKirmani/0411HamidDinKirmani.Riyad/0411HamidDinKirmani.Riyad.Kraken2108160843551-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0411/0411HamidDinKirmani.Riyad.Kraken2108160843551-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0411HamidDinKirmani/0411HamidDinKirmani.Riyad/0411HamidDinKirmani.Riyad.Kraken2108160843551-ara1",
+      "size_bytes": 548534,
+      "checksum_sha256": "d0cd4fed073b97f06b8b74c277ff6e2a18b21bf63c39155f07b207429232d472",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "uncorrected_ocr": true
+    }
+  ]
+}

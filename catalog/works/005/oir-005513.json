@@ -1,0 +1,50 @@
+{
+  "id": "oir-005513",
+  "slug": "0911-suyuti-darr-sahaba",
+  "title": {
+    "canonical": "Darr Sahaba",
+    "ar": "در السحابة في من دخل مصر من الصحابة"
+  },
+  "author": {
+    "canonical": "Jalal al-Din al-Suyuti",
+    "ar": "جلال الدين السيوطي",
+    "tr": "Celâleddin es-Süyûtî"
+  },
+  "aliases": [],
+  "author_death_hijri": 911,
+  "author_death_ce": 1505,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0911Suyuti.DarrSahaba.AOCP2023090620-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0911Suyuti/0911Suyuti.DarrSahaba/0911Suyuti.DarrSahaba.AOCP2023090620-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0911/0911Suyuti.DarrSahaba.AOCP2023090620-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0911Suyuti/0911Suyuti.DarrSahaba/0911Suyuti.DarrSahaba.AOCP2023090620-ara1",
+      "size_bytes": 159938,
+      "checksum_sha256": "fc3d9b85b11e8ae2bffa0a54d456b6b9a0467194312be43f87c3a05386de9429",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "uncorrected_ocr": true
+    }
+  ]
+}

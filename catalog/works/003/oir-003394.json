@@ -1,0 +1,73 @@
+{
+  "id": "oir-003394",
+  "slug": "0610-muhammad-ibn-mashhadi-mazar",
+  "title": {
+    "canonical": "Mazar",
+    "ar": "المزار"
+  },
+  "author": {
+    "canonical": "Muhammad Ibn Mashhadi",
+    "ar": "الشيخ محمد بن جعفر الحائري"
+  },
+  "aliases": [
+    "المزار الكبير (للمشهدي)"
+  ],
+  "author_death_hijri": 610,
+  "author_death_ce": 1213,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0610MuhammadIbnMashhadi.Mazar.Shia001357-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0610MuhammadIbnMashhadi/0610MuhammadIbnMashhadi.Mazar/0610MuhammadIbnMashhadi.Mazar.Shia001357-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0610/0610MuhammadIbnMashhadi.Mazar.Shia001357-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0610MuhammadIbnMashhadi/0610MuhammadIbnMashhadi.Mazar/0610MuhammadIbnMashhadi.Mazar.Shia001357-ara1",
+      "size_bytes": 971157,
+      "checksum_sha256": "3102b163a5bafa5d7a51709775d2ace07d8edd27529a678597333dd4ef466161",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "جواد القيومي الاصفهاني | رمضان المبارك 1419"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0610MuhammadIbnMashhadi.Mazar.Masaha001025-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0610MuhammadIbnMashhadi/0610MuhammadIbnMashhadi.Mazar/0610MuhammadIbnMashhadi.Mazar.Masaha001025-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0610/0610MuhammadIbnMashhadi.Mazar.Masaha001025-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0610MuhammadIbnMashhadi/0610MuhammadIbnMashhadi.Mazar/0610MuhammadIbnMashhadi.Mazar.Masaha001025-ara1",
+      "size_bytes": 1214901,
+      "checksum_sha256": "097be7ed43faf7c2326dc0f39a2a709a0da7360c9cb719b7d5f9f09e585ea872",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

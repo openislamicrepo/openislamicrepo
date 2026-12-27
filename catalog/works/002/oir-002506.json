@@ -1,0 +1,49 @@
+{
+  "id": "oir-002506",
+  "slug": "0468-ibn-ahmad-wahidi-naysaburi-tafsir-basit",
+  "title": {
+    "canonical": "Tafsir Basit",
+    "ar": "التفسير البسيط"
+  },
+  "author": {
+    "canonical": "Ali ibn Ahmad al-Wahidi al-Naysaburi",
+    "ar": "علي بن أحمد الواحدي النيسابوري"
+  },
+  "aliases": [],
+  "author_death_hijri": 468,
+  "author_death_ce": 1076,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tafsir",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0468IbnAhmadWahidiNaysaburi.TafsirBasit.Sham19Y0013231-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0468IbnAhmadWahidiNaysaburi/0468IbnAhmadWahidiNaysaburi.TafsirBasit/0468IbnAhmadWahidiNaysaburi.TafsirBasit.Sham19Y0013231-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0468/0468IbnAhmadWahidiNaysaburi.TafsirBasit.Sham19Y0013231-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0468IbnAhmadWahidiNaysaburi/0468IbnAhmadWahidiNaysaburi.TafsirBasit/0468IbnAhmadWahidiNaysaburi.TafsirBasit.Sham19Y0013231-ara1",
+      "size_bytes": 13890394,
+      "checksum_sha256": "e4a796b29566dedcc2381eec0e6459cbe57846fb6ec2231232a323d8d4a710df",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أصل تحقيقه في (15) رسالة دكتوراة بجامعة الإمام محمد بن سعود، ثم قامت لجنة علمية من الجامعة بسبكه وتنسيقه | الأولى، 1430 ه | عمادة البحث العلمي - جامعة الإمام محمد بن سعود الإسلامية."
+    }
+  ]
+}

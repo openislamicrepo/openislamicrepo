@@ -1,0 +1,71 @@
+{
+  "id": "oir-006229",
+  "slug": "1111-muhammad-amin-muhibbi-nafahat-rayhana",
+  "title": {
+    "canonical": "Nafahat Rayhana",
+    "ar": "نفحة الريحانة ورشحة طلاء الحانة"
+  },
+  "author": {
+    "canonical": "Muhammad Amin Muhibbi",
+    "ar": "محمد أمين المحبي"
+  },
+  "aliases": [],
+  "author_death_hijri": 1111,
+  "author_death_ce": 1699,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1111MuhammadAminMuhibbi.NafahatRayhana.JK009296-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1111MuhammadAminMuhibbi/1111MuhammadAminMuhibbi.NafahatRayhana/1111MuhammadAminMuhibbi.NafahatRayhana.JK009296-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1111/1111MuhammadAminMuhibbi.NafahatRayhana.JK009296-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1111MuhammadAminMuhibbi/1111MuhammadAminMuhibbi.NafahatRayhana/1111MuhammadAminMuhibbi.NafahatRayhana.JK009296-ara1",
+      "size_bytes": 3882537,
+      "checksum_sha256": "9d85912988dea346099b90c2bdf60067e55aeb9dd21c08fd4408673b27fdb864",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أحمد عناية | بيروت / لبنان | 1426هـ-2005م | دار الكتب العلمية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1111MuhammadAminMuhibbi.NafahatRayhana.Shamela0000579-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1111MuhammadAminMuhibbi/1111MuhammadAminMuhibbi.NafahatRayhana/1111MuhammadAminMuhibbi.NafahatRayhana.Shamela0000579-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1111/1111MuhammadAminMuhibbi.NafahatRayhana.Shamela0000579-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1111MuhammadAminMuhibbi/1111MuhammadAminMuhibbi.NafahatRayhana/1111MuhammadAminMuhibbi.NafahatRayhana.Shamela0000579-ara1",
+      "size_bytes": 3209795,
+      "checksum_sha256": "eca1e325c30f3b5cf7346ff9d2933b3f4e4cf9e4693790c62be52aaf1320df73",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

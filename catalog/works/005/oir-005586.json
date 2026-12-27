@@ -1,0 +1,73 @@
+{
+  "id": "oir-005586",
+  "slug": "0911-suyuti-sabab-wad",
+  "title": {
+    "canonical": "Sabab Wad",
+    "ar": "سبب وضع علم العربية"
+  },
+  "author": {
+    "canonical": "Jalal al-Din al-Suyuti",
+    "ar": "جلال الدين السيوطي",
+    "tr": "Celâleddin es-Süyûtî"
+  },
+  "aliases": [],
+  "author_death_hijri": 911,
+  "author_death_ce": 1505,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "grammar",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0911Suyuti.SababWadc.JK001221-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0911Suyuti/0911Suyuti.SababWadc/0911Suyuti.SababWadc.JK001221-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0911/0911Suyuti.SababWadc.JK001221-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0911Suyuti/0911Suyuti.SababWadc/0911Suyuti.SababWadc.JK001221-ara1",
+      "size_bytes": 17128,
+      "checksum_sha256": "6d09c656de22954cb19ae95c3ac542fbb7db79c9813ed4a2d601fe6465150cdd",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مروان العطية | بيروت / دمشق | 1409هـ 1988م | دار الهجرة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0911Suyuti.SababWadc.Shamela0006993-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0911Suyuti/0911Suyuti.SababWadc/0911Suyuti.SababWadc.Shamela0006993-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0911/0911Suyuti.SababWadc.Shamela0006993-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0911Suyuti/0911Suyuti.SababWadc/0911Suyuti.SababWadc.Shamela0006993-ara1",
+      "size_bytes": 17183,
+      "checksum_sha256": "22b57ca24ebfcf2a03ee520a4630f5b385e7d5c94eb0ebaffe795e8f521e779a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مروان العطية | دار الهجرة - بيروت / دمشق"
+    }
+  ]
+}

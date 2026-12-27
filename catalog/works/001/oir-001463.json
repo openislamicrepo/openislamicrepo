@@ -1,0 +1,71 @@
+{
+  "id": "oir-001463",
+  "slug": "0363-qadi-numan-daaim-islam",
+  "title": {
+    "canonical": "Daaim Islam",
+    "ar": "دعائم الاسلام و ذكر الحلال والحرام والقضايا والأحكام عن أهل بيت رسول الله"
+  },
+  "author": {
+    "canonical": "al-Qadi al-Numan",
+    "ar": "القاضي النعمان"
+  },
+  "aliases": [],
+  "author_death_hijri": 363,
+  "author_death_ce": 974,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0363QadiNucman.DacaimIslam.Shia001131Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0363QadiNucman/0363QadiNucman.DacaimIslam/0363QadiNucman.DacaimIslam.Shia001131Vols-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0363/0363QadiNucman.DacaimIslam.Shia001131Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0363QadiNucman/0363QadiNucman.DacaimIslam/0363QadiNucman.DacaimIslam.Shia001131Vols-ara1.mARkdown",
+      "size_bytes": 1799465,
+      "checksum_sha256": "6953e67da12f360a343b6faa10ce9e74a07072b2d78744cd73aa03c4f0ba6e31",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/122896760 | آصف بن علي أصغر فيضي | 1383 - 1963 م"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0363QadiNucman.DacaimIslam.Zaydiyya0000186-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0363QadiNucman/0363QadiNucman.DacaimIslam/0363QadiNucman.DacaimIslam.Zaydiyya0000186-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0363/0363QadiNucman.DacaimIslam.Zaydiyya0000186-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0363QadiNucman/0363QadiNucman.DacaimIslam/0363QadiNucman.DacaimIslam.Zaydiyya0000186-ara1",
+      "size_bytes": 2272169,
+      "checksum_sha256": "43aeb768eeb1be7dfe737d9eeb8113d7e9380f3a67d5504bf97a2642a9da8bf7",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

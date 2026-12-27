@@ -1,0 +1,49 @@
+{
+  "id": "oir-003818",
+  "slug": "0669-ibn-sabin-rasail",
+  "title": {
+    "canonical": "Rasail"
+  },
+  "author": {
+    "canonical": "Ibn Sabin",
+    "ar": "ابن سبعين"
+  },
+  "aliases": [],
+  "author_death_hijri": 669,
+  "author_death_ce": 1271,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0669IbnSabcin.Rasail.Kraken220218174022-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0669IbnSabcin/0669IbnSabcin.Rasail/0669IbnSabcin.Rasail.Kraken220218174022-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0669/0669IbnSabcin.Rasail.Kraken220218174022-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0669IbnSabcin/0669IbnSabcin.Rasail/0669IbnSabcin.Rasail.Kraken220218174022-ara1",
+      "size_bytes": 1475674,
+      "checksum_sha256": "1019e57b62e5fad199b149aa64c364f764622bbaa2e2c4377ed41b294fa61baf",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/929602150",
+      "uncorrected_ocr": true
+    }
+  ]
+}

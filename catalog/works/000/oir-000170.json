@@ -1,0 +1,70 @@
+{
+  "id": "oir-000170",
+  "slug": "0082-jamil-buthayna-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "ar": "ديوان جميل بثينة"
+  },
+  "author": {
+    "canonical": "Jamil Buthayna",
+    "ar": "جميل بثينة"
+  },
+  "aliases": [],
+  "author_death_hijri": 82,
+  "author_death_ce": 701,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0082JamilButhayna.Diwan.JK007550-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0082JamilButhayna/0082JamilButhayna.Diwan/0082JamilButhayna.Diwan.JK007550-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0082/0082JamilButhayna.Diwan.JK007550-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0082JamilButhayna/0082JamilButhayna.Diwan/0082JamilButhayna.Diwan.JK007550-ara1",
+      "size_bytes": 85126,
+      "checksum_sha256": "ebc5ae20f31516e9a8a6b4250cf440eecc153ef4a42c5f51cbffde1a55e99eec",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0082JamilButhayna.Diwan.ShamAY0037931-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0082JamilButhayna/0082JamilButhayna.Diwan/0082JamilButhayna.Diwan.ShamAY0037931-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0082/0082JamilButhayna.Diwan.ShamAY0037931-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0082JamilButhayna/0082JamilButhayna.Diwan/0082JamilButhayna.Diwan.ShamAY0037931-ara1",
+      "size_bytes": 81888,
+      "checksum_sha256": "f0c38afe63b233205fc73aeb5be4ae679851d6283c8d9a5d98bc575b41ce4a6b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

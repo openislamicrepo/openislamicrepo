@@ -1,0 +1,72 @@
+{
+  "id": "oir-004170",
+  "slug": "0726-allama-hilli-nahj-haqq",
+  "title": {
+    "canonical": "Nahj Haqq",
+    "ar": "نهج الحق وكشف الصدق"
+  },
+  "author": {
+    "canonical": "al-Allama al-Hilli",
+    "ar": "العلامة الحلي"
+  },
+  "aliases": [],
+  "author_death_hijri": 726,
+  "author_death_ce": 1326,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0726CallamaHilli.NahjHaqq.Shia004020-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0726CallamaHilli/0726CallamaHilli.NahjHaqq/0726CallamaHilli.NahjHaqq.Shia004020-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0726/0726CallamaHilli.NahjHaqq.Shia004020-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0726CallamaHilli/0726CallamaHilli.NahjHaqq/0726CallamaHilli.NahjHaqq.Shia004020-ara1",
+      "size_bytes": 838281,
+      "checksum_sha256": "b68c37ed3a9bccb5379d743b348705fef4ac9031aa585f8c0e959671b85e4978",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "تقديم : السيد رضا الصدر / تعليق : الشيخ عين الله الحسني الأرموي | ذي الحجة 1421"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0726CallamaHilli.NahjHaqq.Masaha004552-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0726CallamaHilli/0726CallamaHilli.NahjHaqq/0726CallamaHilli.NahjHaqq.Masaha004552-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0726/0726CallamaHilli.NahjHaqq.Masaha004552-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0726CallamaHilli/0726CallamaHilli.NahjHaqq/0726CallamaHilli.NahjHaqq.Masaha004552-ara1",
+      "size_bytes": 1325167,
+      "checksum_sha256": "1e711e7fe673e22f14a39a03fdb5bea078e6ebe145d44d269b95f8ec66178b2c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دار الكتاب اللبناني"
+    }
+  ]
+}

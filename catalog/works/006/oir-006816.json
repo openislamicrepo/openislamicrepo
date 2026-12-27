@@ -1,0 +1,48 @@
+{
+  "id": "oir-006816",
+  "slug": "1315-muhammad-uthman-jalal-madrasat-azwaj",
+  "title": {
+    "canonical": "Madrasat Azwaj",
+    "ar": "مدرسة الأزواج"
+  },
+  "author": {
+    "canonical": "Muhammad Uthman Jalal",
+    "ar": "محمد عثمان جلال"
+  },
+  "aliases": [],
+  "author_death_hijri": 1315,
+  "author_death_ce": 1897,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1315MuhammadCuthmanJalal.MadrasatAzwaj.Hindawi064803140-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1315MuhammadCuthmanJalal/1315MuhammadCuthmanJalal.MadrasatAzwaj/1315MuhammadCuthmanJalal.MadrasatAzwaj.Hindawi064803140-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1315/1315MuhammadCuthmanJalal.MadrasatAzwaj.Hindawi064803140-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1315MuhammadCuthmanJalal/1315MuhammadCuthmanJalal.MadrasatAzwaj/1315MuhammadCuthmanJalal.MadrasatAzwaj.Hindawi064803140-ara1",
+      "size_bytes": 67449,
+      "checksum_sha256": "121a19b541ff1532eb9b3a5425060b2b15f3da77e7b63e7c93aba422386617fd",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "oir-001326",
+  "slug": "0347-ibn-durustawayh-tashih-fasih",
+  "title": {
+    "canonical": "Tashih Fasih",
+    "ar": "تصحيح الفصيح وشرحه"
+  },
+  "author": {
+    "canonical": "Ibn Durustawayh",
+    "ar": "أبو محمد، عبد الله بن جعفر بن محمد بن درستويه ابن المرزبان"
+  },
+  "aliases": [],
+  "author_death_hijri": 347,
+  "author_death_ce": 958,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "lexicography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0347IbnDurustawayh.TashihFasih.Sham19Y0014443-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0347IbnDurustawayh/0347IbnDurustawayh.TashihFasih/0347IbnDurustawayh.TashihFasih.Sham19Y0014443-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0347/0347IbnDurustawayh.TashihFasih.Sham19Y0014443-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0347IbnDurustawayh/0347IbnDurustawayh.TashihFasih/0347IbnDurustawayh.TashihFasih.Sham19Y0014443-ara1",
+      "size_bytes": 1134109,
+      "checksum_sha256": "ff9ec476d17d3cf5b489a8d992ab8605db4abf358fb2d46f98f4dad6522f762f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. محمد بدوي المختون | 1419ه - 1998م | المجلس الأعلى للشئون الإسلامية [القاهرة]"
+    }
+  ]
+}

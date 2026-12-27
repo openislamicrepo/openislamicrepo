@@ -1,0 +1,49 @@
+{
+  "id": "oir-004124",
+  "slug": "0720-mahmud-shabistari-kanz-haqaiq",
+  "title": {
+    "canonical": "Kanz Haqaiq",
+    "fa": "كنز الحقائق"
+  },
+  "author": {
+    "canonical": "Mahmud Shabistari",
+    "fa": "محمود شبستري"
+  },
+  "aliases": [],
+  "author_death_hijri": 720,
+  "author_death_ce": 1320,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0720MahmudShabistari.KanzHaqaiq.PDL00054-per1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0720MahmudShabistari/0720MahmudShabistari.KanzHaqaiq/0720MahmudShabistari.KanzHaqaiq.PDL00054-per1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0720/0720MahmudShabistari.KanzHaqaiq.PDL00054-per1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0720MahmudShabistari/0720MahmudShabistari.KanzHaqaiq/0720MahmudShabistari.KanzHaqaiq.PDL00054-per1",
+      "size_bytes": 68705,
+      "checksum_sha256": "84f6ca0d277d3bbe90f7723c3274ec8983170b5f2549d071a6b21db984fe04af",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://ganjoor.net/shabestari/kanzolhaghayegh/"
+    }
+  ]
+}

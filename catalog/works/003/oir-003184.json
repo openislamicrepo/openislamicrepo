@@ -1,0 +1,73 @@
+{
+  "id": "oir-003184",
+  "slug": "0588-ibn-shahr-ashub-maalim-ulama",
+  "title": {
+    "canonical": "Maalim Ulama",
+    "ar": "معالم العلماء"
+  },
+  "author": {
+    "canonical": "Ibn Shahr Ashub",
+    "ar": "ابن شهر آشوب المازندراني"
+  },
+  "aliases": [
+    "معالم العلماء في فهرست كتب الشيعة و أسماء المصنفين قديما و حديثا‌"
+  ],
+  "author_death_hijri": 588,
+  "author_death_ce": 1192,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "bibliography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0588IbnShahrAshub.MacalimCulama.Shia002938-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0588IbnShahrAshub/0588IbnShahrAshub.MacalimCulama/0588IbnShahrAshub.MacalimCulama.Shia002938-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0588/0588IbnShahrAshub.MacalimCulama.Shia002938-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0588IbnShahrAshub/0588IbnShahrAshub.MacalimCulama/0588IbnShahrAshub.MacalimCulama.Shia002938-ara1",
+      "size_bytes": 164514,
+      "checksum_sha256": "d3ea4d8fb9b4bbc59052e218bc93aafd0075ed0d7f9ff9a78f1a77265c897d2f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0588IbnShahrAshub.MacalimCulama.Masaha003552-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0588IbnShahrAshub/0588IbnShahrAshub.MacalimCulama/0588IbnShahrAshub.MacalimCulama.Masaha003552-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0588/0588IbnShahrAshub.MacalimCulama.Masaha003552-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0588IbnShahrAshub/0588IbnShahrAshub.MacalimCulama/0588IbnShahrAshub.MacalimCulama.Masaha003552-ara1",
+      "size_bytes": 168410,
+      "checksum_sha256": "c087c83ea29b046ec49ce8f53e7337b1275177745b6aac6c5cef257432cb60da",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "منشورات المطبعة الحيدرية‌"
+    }
+  ]
+}

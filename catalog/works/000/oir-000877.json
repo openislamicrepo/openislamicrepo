@@ -1,0 +1,70 @@
+{
+  "id": "oir-000877",
+  "slug": "0297-ibn-dawud-zahiri-zahra",
+  "title": {
+    "canonical": "Zahra",
+    "ar": "الزهرة"
+  },
+  "author": {
+    "canonical": "Ibn Dawud Zahiri",
+    "ar": "ابن داود الظاهري"
+  },
+  "aliases": [],
+  "author_death_hijri": 297,
+  "author_death_ce": 910,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0297IbnDawudZahiri.Zahra.JK010738-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0297IbnDawudZahiri/0297IbnDawudZahiri.Zahra/0297IbnDawudZahiri.Zahra.JK010738-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0297/0297IbnDawudZahiri.Zahra.JK010738-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0297IbnDawudZahiri/0297IbnDawudZahiri.Zahra/0297IbnDawudZahiri.Zahra.JK010738-ara1",
+      "size_bytes": 1150854,
+      "checksum_sha256": "d5f3c1e4c8276b4ec461a8774775d3c61a76cd8f0d7b2cc1907d0a1aae77156f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0297IbnDawudZahiri.Zahra.Shamela0000738-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0297IbnDawudZahiri/0297IbnDawudZahiri.Zahra/0297IbnDawudZahiri.Zahra.Shamela0000738-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0297/0297IbnDawudZahiri.Zahra.Shamela0000738-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0297IbnDawudZahiri/0297IbnDawudZahiri.Zahra/0297IbnDawudZahiri.Zahra.Shamela0000738-ara1",
+      "size_bytes": 1152581,
+      "checksum_sha256": "d4e57bb04b5c8d9d5b4e5f4fe28e82c7ee87644077cc861950cd7bf1ac901d45",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "oir-002584",
+  "slug": "0481-ansari-harawi-manazil-sairin",
+  "title": {
+    "canonical": "Manazil Sairin",
+    "ar": "منازل السائرين"
+  },
+  "author": {
+    "canonical": "Abu Ismail al-Harawi",
+    "ar": "أبو اسماعيل الهروي"
+  },
+  "aliases": [],
+  "author_death_hijri": 481,
+  "author_death_ce": 1088,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tasawwuf",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0481AnsariHarawi.ManazilSairin.Shamela0006876-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0481AnsariHarawi/0481AnsariHarawi.ManazilSairin/0481AnsariHarawi.ManazilSairin.Shamela0006876-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0481/0481AnsariHarawi.ManazilSairin.Shamela0006876-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0481AnsariHarawi/0481AnsariHarawi.ManazilSairin/0481AnsariHarawi.ManazilSairin.Shamela0006876-ara1.completed",
+      "size_bytes": 115688,
+      "checksum_sha256": "ad3e4300bb076703a879b11c4c2bbba9c15958dc4514e83c455f24e57fe1f89f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/243590106 | دار الكتب العلمية - بيروت"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0481AnsariHarawi.ManazilSairin.JK000052-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0481AnsariHarawi/0481AnsariHarawi.ManazilSairin/0481AnsariHarawi.ManazilSairin.JK000052-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0481/0481AnsariHarawi.ManazilSairin.JK000052-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0481AnsariHarawi/0481AnsariHarawi.ManazilSairin/0481AnsariHarawi.ManazilSairin.JK000052-ara1",
+      "size_bytes": 115264,
+      "checksum_sha256": "3e26e12e1c78e882b1d994d26f622fe4d032ee4a7a31b9587dbc5cdfe7087ecf",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "بيروت | 1408 - 1988 | دار الكتب العلمية"
+    }
+  ]
+}

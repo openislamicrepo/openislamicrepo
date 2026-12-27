@@ -1,0 +1,72 @@
+{
+  "id": "oir-003739",
+  "slug": "0658-ibn-abbar-hulla-siyara",
+  "title": {
+    "canonical": "Hulla Siyara",
+    "ar": "الحلة السيراء"
+  },
+  "author": {
+    "canonical": "Ibn al-Abbar",
+    "ar": "ابن الأبار"
+  },
+  "aliases": [],
+  "author_death_hijri": 658,
+  "author_death_ce": 1260,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0658IbnAbbar.HullaSiyara.Shamela0006630-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0658IbnAbbar/0658IbnAbbar.HullaSiyara/0658IbnAbbar.HullaSiyara.Shamela0006630-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0658/0658IbnAbbar.HullaSiyara.Shamela0006630-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0658IbnAbbar/0658IbnAbbar.HullaSiyara/0658IbnAbbar.HullaSiyara.Shamela0006630-ara1.mARkdown",
+      "size_bytes": 955653,
+      "checksum_sha256": "be9358add2694066560bb140b6cebdd3ae4d76d0dd05500323dbf7fb3c04b8ce",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/4770481489 | الدكتور حسين مؤنس | دار المعارف - القاهرة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0658IbnAbbar.HullaSiyara.JK001300-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0658IbnAbbar/0658IbnAbbar.HullaSiyara/0658IbnAbbar.HullaSiyara.JK001300-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0658/0658IbnAbbar.HullaSiyara.JK001300-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0658IbnAbbar/0658IbnAbbar.HullaSiyara/0658IbnAbbar.HullaSiyara.JK001300-ara1",
+      "size_bytes": 959788,
+      "checksum_sha256": "2a181fac5e131cd613770733faa417268b5f0cadcc1c5821d4c6897e498216ae",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الدكتور حسني مؤنس | القاهرة | 1985م | دار المعارف"
+    }
+  ]
+}

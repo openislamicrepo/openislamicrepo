@@ -1,0 +1,70 @@
+{
+  "id": "oir-000938",
+  "slug": "0300-anonymous-risalata-hashimi-wa-kindi",
+  "title": {
+    "canonical": "Risalata Hashimi Wa Kindi",
+    "ar": "رسالة عبد الله بن اسماعيل الهاشمي الى عبد المسيح بن اسحاق الكندي يدعوه بها الى الاسلام ورسالة الكندي الى الهاشمي يرد بها عليه ويدعوه الى النصرانية"
+  },
+  "author": {
+    "canonical": "Muallif majhul",
+    "ar": "مؤلف مجهول"
+  },
+  "aliases": [],
+  "author_death_hijri": 300,
+  "author_death_ce": 913,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0300Anonymous.RisalataHashimiWaKindi.SyriacStudies00001-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0300Anonymous/0300Anonymous.RisalataHashimiWaKindi/0300Anonymous.RisalataHashimiWaKindi.SyriacStudies00001-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0300/0300Anonymous.RisalataHashimiWaKindi.SyriacStudies00001-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0300Anonymous/0300Anonymous.RisalataHashimiWaKindi/0300Anonymous.RisalataHashimiWaKindi.SyriacStudies00001-ara1",
+      "size_bytes": 325050,
+      "checksum_sha256": "a410f5c71ebbd616b51e9c411d3a6bdeaba9719126f908af62f39fbc8c595246",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0300Anonymous.RisalataHashimiWaKindi.Kalema00001-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0300Anonymous/0300Anonymous.RisalataHashimiWaKindi/0300Anonymous.RisalataHashimiWaKindi.Kalema00001-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0300/0300Anonymous.RisalataHashimiWaKindi.Kalema00001-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0300Anonymous/0300Anonymous.RisalataHashimiWaKindi/0300Anonymous.RisalataHashimiWaKindi.Kalema00001-ara1",
+      "size_bytes": 268989,
+      "checksum_sha256": "a51b6f0e9aa863a73f29bbf6b26be1ae0f986c541c1076f2914ccd2f77d3657c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

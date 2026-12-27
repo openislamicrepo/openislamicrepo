@@ -1,0 +1,48 @@
+{
+  "id": "oir-004654",
+  "slug": "0764-baha-din-ikhmimi-munqidh-min-zalal",
+  "title": {
+    "canonical": "Munqidh Min Zalal"
+  },
+  "author": {
+    "canonical": "Baha Din Ikhmimi",
+    "ar": "الأخميمي"
+  },
+  "aliases": [],
+  "author_death_hijri": 764,
+  "author_death_ce": 1363,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0764BahaDinIkhmimi.MunqidhMinZalal.AOCP20251104091Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0764BahaDinIkhmimi/0764BahaDinIkhmimi.MunqidhMinZalal/0764BahaDinIkhmimi.MunqidhMinZalal.AOCP20251104091Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0764/0764BahaDinIkhmimi.MunqidhMinZalal.AOCP20251104091Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0764BahaDinIkhmimi/0764BahaDinIkhmimi.MunqidhMinZalal/0764BahaDinIkhmimi.MunqidhMinZalal.AOCP20251104091Vols-ara1",
+      "size_bytes": 2226500,
+      "checksum_sha256": "450e15b47e08ed98421fdf7a526d79660c1568f2b42d31aa38dde9e315f79c92",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "uncorrected_ocr": true
+    }
+  ]
+}

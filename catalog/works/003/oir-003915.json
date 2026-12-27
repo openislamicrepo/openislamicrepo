@@ -1,0 +1,48 @@
+{
+  "id": "oir-003915",
+  "slug": "0684-ibn-hazim-qartajanni-minhaj-bulagha",
+  "title": {
+    "canonical": "Minhaj Bulagha",
+    "ar": "منهاج البلغاء وسراج الأدباء"
+  },
+  "author": {
+    "canonical": "Ibn Hazim al-Qartajanni",
+    "ar": "ابن حازم القرطاجني"
+  },
+  "aliases": [],
+  "author_death_hijri": 684,
+  "author_death_ce": 1285,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0684IbnHazimQartajanni.MinhajBulagha.Shamela0005388-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0684IbnHazimQartajanni/0684IbnHazimQartajanni.MinhajBulagha/0684IbnHazimQartajanni.MinhajBulagha.Shamela0005388-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0684/0684IbnHazimQartajanni.MinhajBulagha.Shamela0005388-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0684IbnHazimQartajanni/0684IbnHazimQartajanni.MinhajBulagha/0684IbnHazimQartajanni.MinhajBulagha.Shamela0005388-ara1",
+      "size_bytes": 712336,
+      "checksum_sha256": "945429e740f569c5de7678f9212e0dcf79afc296b1775742d3cf03e34e707810",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

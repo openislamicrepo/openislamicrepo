@@ -1,0 +1,71 @@
+{
+  "id": "oir-001297",
+  "slug": "0340-ibn-arabi-basri-mujam",
+  "title": {
+    "canonical": "Mujam",
+    "ar": "معجم ابن الأعرابي"
+  },
+  "author": {
+    "canonical": "Ibn Arabi Basri",
+    "ar": "أبو سعيد بن الأعرابي أحمد بن محمد بن زياد بن بشر بن درهم البصري الصوفي"
+  },
+  "aliases": [],
+  "author_death_hijri": 340,
+  "author_death_ce": 951,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "grammar",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0340IbnAcrabiBasri.Mucjam.Shamela0021494-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0340IbnAcrabiBasri/0340IbnAcrabiBasri.Mucjam/0340IbnAcrabiBasri.Mucjam.Shamela0021494-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0340/0340IbnAcrabiBasri.Mucjam.Shamela0021494-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0340IbnAcrabiBasri/0340IbnAcrabiBasri.Mucjam/0340IbnAcrabiBasri.Mucjam.Shamela0021494-ara1",
+      "size_bytes": 1210471,
+      "checksum_sha256": "04d2e51e14eff929e78e66e31c15cb228324029b5ad40d26c97234dbeffbdf41",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد المحسن بن إبراهيم بن أحمد الحسيني | دار ابن الجوزي، المملكة العربية السعودية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0340IbnAcrabiBasri.Mucjam.JK011633-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0340IbnAcrabiBasri/0340IbnAcrabiBasri.Mucjam/0340IbnAcrabiBasri.Mucjam.JK011633-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0340/0340IbnAcrabiBasri.Mucjam.JK011633-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0340IbnAcrabiBasri/0340IbnAcrabiBasri.Mucjam/0340IbnAcrabiBasri.Mucjam.JK011633-ara1",
+      "size_bytes": 1290277,
+      "checksum_sha256": "97319ad58ed3e7d1a19324c80e768c7c27f3a3805db54a55fa2303192dbb5f04",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

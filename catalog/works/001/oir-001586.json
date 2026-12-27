@@ -1,0 +1,48 @@
+{
+  "id": "oir-001586",
+  "slug": "0379-ibn-muzaffar-bazzaz-fawaid",
+  "title": {
+    "canonical": "Fawaid",
+    "ar": "الجزء الثاني من الفوائد المنتقاة الغرائب الحسان لابن المظفر"
+  },
+  "author": {
+    "canonical": "Ibn Muzaffar al-Bazzaz",
+    "ar": "ابن مظفر البزاز"
+  },
+  "aliases": [],
+  "author_death_hijri": 379,
+  "author_death_ce": 989,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0379IbnMuzaffarBazzaz.Fawaid.ShamAY0032753-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0379IbnMuzaffarBazzaz/0379IbnMuzaffarBazzaz.Fawaid/0379IbnMuzaffarBazzaz.Fawaid.ShamAY0032753-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0379/0379IbnMuzaffarBazzaz.Fawaid.ShamAY0032753-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0379IbnMuzaffarBazzaz/0379IbnMuzaffarBazzaz.Fawaid/0379IbnMuzaffarBazzaz.Fawaid.ShamAY0032753-ara1",
+      "size_bytes": 67675,
+      "checksum_sha256": "877f123b8b6f04145465df238317211728cb85be10effa6930c3d4d461248ec2",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

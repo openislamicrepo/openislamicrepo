@@ -1,0 +1,48 @@
+{
+  "id": "oir-002055",
+  "slug": "0426-ibn-muhammad-barqani-sahih",
+  "title": {
+    "canonical": "Sahih",
+    "ar": "(صحيح البرقاني)"
+  },
+  "author": {
+    "canonical": "Ibn Muhammad Barqani",
+    "ar": "البرقاني"
+  },
+  "aliases": [],
+  "author_death_hijri": 426,
+  "author_death_ce": 1035,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0426IbnMuhammadBarqani.Sahih.ShamAY0032828-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0426IbnMuhammadBarqani/0426IbnMuhammadBarqani.Sahih/0426IbnMuhammadBarqani.Sahih.ShamAY0032828-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0426/0426IbnMuhammadBarqani.Sahih.ShamAY0032828-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0426IbnMuhammadBarqani/0426IbnMuhammadBarqani.Sahih/0426IbnMuhammadBarqani.Sahih.ShamAY0032828-ara1",
+      "size_bytes": 35997,
+      "checksum_sha256": "86f7f19346143673b9e100db1143068d9b5e08a58c5a0aa8f874e1470f689f62",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

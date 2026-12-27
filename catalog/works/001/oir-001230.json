@@ -1,0 +1,48 @@
+{
+  "id": "oir-001230",
+  "slug": "0331-jahshiyari-wuzara",
+  "title": {
+    "canonical": "Wuzara",
+    "ar": "الوزراء والكتاب"
+  },
+  "author": {
+    "canonical": "al-Jahshiyari",
+    "ar": "الجهشياري"
+  },
+  "aliases": [],
+  "author_death_hijri": 331,
+  "author_death_ce": 943,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0331Jahshiyari.Wuzara.ShamAY0035858-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0331Jahshiyari/0331Jahshiyari.Wuzara/0331Jahshiyari.Wuzara.ShamAY0035858-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0331/0331Jahshiyari.Wuzara.ShamAY0035858-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0331Jahshiyari/0331Jahshiyari.Wuzara/0331Jahshiyari.Wuzara.ShamAY0035858-ara1",
+      "size_bytes": 638233,
+      "checksum_sha256": "a3f91e0fff3440e5ba4bcf827d21095c58e1770f5397800f3fe2bedf73253b71",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

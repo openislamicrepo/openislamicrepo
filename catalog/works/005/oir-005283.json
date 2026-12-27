@@ -1,0 +1,74 @@
+{
+  "id": "oir-005283",
+  "slug": "0869-ibn-khalil-zayn-din-qabuni-bisharat-mahbub",
+  "title": {
+    "canonical": "Bisharat Mahbub",
+    "ar": "بشارة المحبوب بغفران الذنوب"
+  },
+  "author": {
+    "canonical": "Ibn Khalil Zayn Din Qabuni",
+    "ar": "زين الدين عبد الرحمن بن خليل بن سلامة بن أحمد الأذرعي القابوني المعروف بابن الشيخ خليل"
+  },
+  "aliases": [
+    "بشارة المحبوب بتكفير الذنوب"
+  ],
+  "author_death_hijri": 869,
+  "author_death_ce": 1465,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0869IbnKhalilZaynDinQabuni.BisharatMahbub.JK009315-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0869IbnKhalilZaynDinQabuni/0869IbnKhalilZaynDinQabuni.BisharatMahbub/0869IbnKhalilZaynDinQabuni.BisharatMahbub.JK009315-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0869/0869IbnKhalilZaynDinQabuni.BisharatMahbub.JK009315-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0869IbnKhalilZaynDinQabuni/0869IbnKhalilZaynDinQabuni.BisharatMahbub/0869IbnKhalilZaynDinQabuni.BisharatMahbub.JK009315-ara1",
+      "size_bytes": 227270,
+      "checksum_sha256": "699116d66599aa16c96dba092795e5b52d05605c2868f90a07287a848a00efd3",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أبو عمرو الحسيني بن عمر بن عبد الرحيم | بيروت / لبنان | 1424هـ - 2003م | دار الكتب العلمية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0869IbnKhalilZaynDinQabuni.BisharatMahbub.Shamela0010922-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0869IbnKhalilZaynDinQabuni/0869IbnKhalilZaynDinQabuni.BisharatMahbub/0869IbnKhalilZaynDinQabuni.BisharatMahbub.Shamela0010922-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0869/0869IbnKhalilZaynDinQabuni.BisharatMahbub.Shamela0010922-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0869IbnKhalilZaynDinQabuni/0869IbnKhalilZaynDinQabuni.BisharatMahbub/0869IbnKhalilZaynDinQabuni.BisharatMahbub.Shamela0010922-ara1",
+      "size_bytes": 225186,
+      "checksum_sha256": "e0bd02ada424636a1b002bb768c9f1d7d3aca6150d496e2f1f0379a8cc7a6ca9",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مجدي السيد إبراهيم | مكتبة القرآن، القاهرة"
+    }
+  ]
+}

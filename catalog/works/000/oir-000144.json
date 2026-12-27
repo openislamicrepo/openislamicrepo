@@ -1,0 +1,70 @@
+{
+  "id": "oir-000144",
+  "slug": "0001-tufayl-ghanawi-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "ar": "ديوان طفيل الغنوي"
+  },
+  "author": {
+    "canonical": "Tufayl Ghanawi",
+    "ar": "طفيل الغنوي"
+  },
+  "aliases": [],
+  "author_death_hijri": 1,
+  "author_death_ce": 623,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0001TufaylGhanawi.Diwan.JK007519-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0001TufaylGhanawi/0001TufaylGhanawi.Diwan/0001TufaylGhanawi.Diwan.JK007519-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0001/0001TufaylGhanawi.Diwan.JK007519-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0001TufaylGhanawi/0001TufaylGhanawi.Diwan/0001TufaylGhanawi.Diwan.JK007519-ara1",
+      "size_bytes": 43460,
+      "checksum_sha256": "da5866b958ddd19f73e9cbcd369c810af8f7cc15555babfa29b1b554e4ad4518",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0001TufaylGhanawi.Diwan.ShamAY0037934-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0001TufaylGhanawi/0001TufaylGhanawi.Diwan/0001TufaylGhanawi.Diwan.ShamAY0037934-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0001/0001TufaylGhanawi.Diwan.ShamAY0037934-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0001TufaylGhanawi/0001TufaylGhanawi.Diwan/0001TufaylGhanawi.Diwan.ShamAY0037934-ara1",
+      "size_bytes": 42017,
+      "checksum_sha256": "b1444fe9d26c0ecb12c77142b201efdb8c059f5cd04eeca7e75e3ce94ca0281b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "id": "oir-002189",
+  "slug": "0437-makki-ibn-hammush-qaysi-hidaya",
+  "title": {
+    "canonical": "Hidaya",
+    "ar": "الهداية إلى بلوغ النهاية في علم معاني القرآن وتفسيره، وأحكامه، وجمل من فنون علومه"
+  },
+  "author": {
+    "canonical": "Makki ibn Hammush al-Qaysi",
+    "ar": "مكي بن حموش القيسي"
+  },
+  "aliases": [
+    "تفسير الهدايه إلى بلوغ النهايه"
+  ],
+  "author_death_hijri": 437,
+  "author_death_ce": 1046,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tafsir",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0437MakkiIbnHammushQaysi.Hidaya.Shamela0022593-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0437MakkiIbnHammushQaysi/0437MakkiIbnHammushQaysi.Hidaya/0437MakkiIbnHammushQaysi.Hidaya.Shamela0022593-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0437/0437MakkiIbnHammushQaysi.Hidaya.Shamela0022593-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0437MakkiIbnHammushQaysi/0437MakkiIbnHammushQaysi.Hidaya/0437MakkiIbnHammushQaysi.Hidaya.Shamela0022593-ara1.completed",
+      "size_bytes": 8715225,
+      "checksum_sha256": "da68a65743405f47cbe3e22f152894f0cc20fad7403be36e9442b4f3de2945f2",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/929614123 | مجموعة رسائل جامعية بكلية الدراسات العليا والبحث العلمي - جامعة الشارقة، بإشراف أ. د: الشاهد البوشيخي | مجموعة بحوث الكتاب والسنة - كلية الشريعة والدراسات الإسلامية - جامعة الشارقة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0437MakkiIbnHammushQaysi.Hidaya.Tafsir03092-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0437MakkiIbnHammushQaysi/0437MakkiIbnHammushQaysi.Hidaya/0437MakkiIbnHammushQaysi.Hidaya.Tafsir03092-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0437/0437MakkiIbnHammushQaysi.Hidaya.Tafsir03092-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0437MakkiIbnHammushQaysi/0437MakkiIbnHammushQaysi.Hidaya/0437MakkiIbnHammushQaysi.Hidaya.Tafsir03092-ara1",
+      "size_bytes": 8652360,
+      "checksum_sha256": "4a782fbdbcceed5d9fc1c774d737eb5affa474efb1124c8ee6938c8a22451872",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "oir-004913",
+  "slug": "0804-ibn-mulaqqin-muin",
+  "title": {
+    "canonical": "Muin",
+    "ar": "المعين على تفهم الأربعين"
+  },
+  "author": {
+    "canonical": "Ibn Mulaqqin",
+    "ar": "ابن الملقن سراج الدين أبو حفص عمر بن علي بن أحمد الشافعي المصري"
+  },
+  "aliases": [],
+  "author_death_hijri": 804,
+  "author_death_ce": 1402,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith-commentary",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0804IbnMulaqqin.Mucin.Sham19Y0017745-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0804IbnMulaqqin/0804IbnMulaqqin.Mucin/0804IbnMulaqqin.Mucin.Sham19Y0017745-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0804/0804IbnMulaqqin.Mucin.Sham19Y0017745-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0804IbnMulaqqin/0804IbnMulaqqin.Mucin/0804IbnMulaqqin.Mucin.Sham19Y0017745-ara1",
+      "size_bytes": 565117,
+      "checksum_sha256": "b8cd4dbd5204b7b7e8d0bc842a109c130ff206a672a0270ffbbe07b2c281a5e4",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الدكتور دغش بن شبيب العجمي | الأولى، 1433 ه - 2012 م | مكتبة أهل الأثر للنشر والتوزيع، حولي - الكويت"
+    }
+  ]
+}

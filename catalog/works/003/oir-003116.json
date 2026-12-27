@@ -1,0 +1,48 @@
+{
+  "id": "oir-003116",
+  "slug": "0577-ibn-hammuya-umar-muntakhab-min-arbain-saffar",
+  "title": {
+    "canonical": "Muntakhab Min Arbain Saffar",
+    "ar": "منتخب من كتاب الأربعين في شعب الدين لأبي القاسم الصفار"
+  },
+  "author": {
+    "canonical": "Ibn Hammuya Umar",
+    "ar": "ابن حموية عمر"
+  },
+  "aliases": [],
+  "author_death_hijri": 577,
+  "author_death_ce": 1181,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0577IbnHammuyaCumar.MuntakhabMinArbacinSaffar.ShamAY0032825-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0577IbnHammuyaCumar/0577IbnHammuyaCumar.MuntakhabMinArbacinSaffar/0577IbnHammuyaCumar.MuntakhabMinArbacinSaffar.ShamAY0032825-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0577/0577IbnHammuyaCumar.MuntakhabMinArbacinSaffar.ShamAY0032825-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0577IbnHammuyaCumar/0577IbnHammuyaCumar.MuntakhabMinArbacinSaffar/0577IbnHammuyaCumar.MuntakhabMinArbacinSaffar.ShamAY0032825-ara1",
+      "size_bytes": 30304,
+      "checksum_sha256": "3f0ac38646fe25b3d48dba7d3509ef88bd9d0331a519b130eaa6c49a524c8336",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

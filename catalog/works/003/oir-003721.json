@@ -1,0 +1,72 @@
+{
+  "id": "oir-003721",
+  "slug": "0656-ibn-ahmad-shihab-din-zanjani-takhrij-furu",
+  "title": {
+    "canonical": "Takhrij Furu",
+    "ar": "تخريج الفروع على الأصول"
+  },
+  "author": {
+    "canonical": "Ibn Ahmad Shihab Din Zanjani",
+    "ar": "محمود بن أحمد الزنجاني أبو المناقب"
+  },
+  "aliases": [],
+  "author_death_hijri": 656,
+  "author_death_ce": 1258,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0656IbnAhmadShihabDinZanjani.TakhrijFuruc.JK000212-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0656IbnAhmadShihabDinZanjani/0656IbnAhmadShihabDinZanjani.TakhrijFuruc/0656IbnAhmadShihabDinZanjani.TakhrijFuruc.JK000212-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0656/0656IbnAhmadShihabDinZanjani.TakhrijFuruc.JK000212-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0656IbnAhmadShihabDinZanjani/0656IbnAhmadShihabDinZanjani.TakhrijFuruc/0656IbnAhmadShihabDinZanjani.TakhrijFuruc.JK000212-ara1",
+      "size_bytes": 288709,
+      "checksum_sha256": "22e947088059a0d59a08a659a0b5e1286ee64b9bd5dfa89b9a6b4331f417a97a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. محمد أديب صالح | بيروت | 1398 | مؤسسة الرسالة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0656IbnAhmadShihabDinZanjani.TakhrijFuruc.Shamela0006298-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0656IbnAhmadShihabDinZanjani/0656IbnAhmadShihabDinZanjani.TakhrijFuruc/0656IbnAhmadShihabDinZanjani.TakhrijFuruc.Shamela0006298-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0656/0656IbnAhmadShihabDinZanjani.TakhrijFuruc.Shamela0006298-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0656IbnAhmadShihabDinZanjani/0656IbnAhmadShihabDinZanjani.TakhrijFuruc/0656IbnAhmadShihabDinZanjani.TakhrijFuruc.Shamela0006298-ara1",
+      "size_bytes": 290259,
+      "checksum_sha256": "5420549ab7f89a286e0f0ab9e3ef2c6a72d451e2ed619eccf26eccfc3dd69285",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. محمد أديب صالح | مؤسسة الرسالة - بيروت"
+    }
+  ]
+}

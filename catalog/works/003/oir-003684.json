@@ -1,0 +1,70 @@
+{
+  "id": "oir-003684",
+  "slug": "0649-ibn-sahl-andalusi-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "ar": "ديوان ابن سهل الأندلسي"
+  },
+  "author": {
+    "canonical": "Ibn Sahl Andalusi",
+    "ar": "ابن سهل الأندلسي"
+  },
+  "aliases": [],
+  "author_death_hijri": 649,
+  "author_death_ce": 1251,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0649IbnSahlAndalusi.Diwan.JK007569-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0649IbnSahlAndalusi/0649IbnSahlAndalusi.Diwan/0649IbnSahlAndalusi.Diwan.JK007569-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0649/0649IbnSahlAndalusi.Diwan.JK007569-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0649IbnSahlAndalusi/0649IbnSahlAndalusi.Diwan/0649IbnSahlAndalusi.Diwan.JK007569-ara1",
+      "size_bytes": 228379,
+      "checksum_sha256": "9034ba2618bb1782b19babb5604a709c3ff1795651714adb210654d6d229dc7c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0649IbnSahlAndalusi.Diwan.ShamAY0037871-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0649IbnSahlAndalusi/0649IbnSahlAndalusi.Diwan/0649IbnSahlAndalusi.Diwan.ShamAY0037871-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0649/0649IbnSahlAndalusi.Diwan.ShamAY0037871-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0649IbnSahlAndalusi/0649IbnSahlAndalusi.Diwan/0649IbnSahlAndalusi.Diwan.ShamAY0037871-ara1",
+      "size_bytes": 214725,
+      "checksum_sha256": "6d8998f9eb532ee73f2896f8ab0218929e4a3f1574d9b798829de8a3a0145ef6",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "oir-003303",
+  "slug": "0597-ibn-mubarak-baghdadi-muntaha-talab",
+  "title": {
+    "canonical": "Muntaha Talab",
+    "ar": "منتهى الطلب من أشعار العرب"
+  },
+  "author": {
+    "canonical": "Ibn Mubarak Baghdadi",
+    "ar": "ابن ميمون"
+  },
+  "aliases": [],
+  "author_death_hijri": 597,
+  "author_death_ce": 1201,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0597IbnMubarakBaghdadi.MuntahaTalab.JK010732-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0597IbnMubarakBaghdadi/0597IbnMubarakBaghdadi.MuntahaTalab/0597IbnMubarakBaghdadi.MuntahaTalab.JK010732-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0597/0597IbnMubarakBaghdadi.MuntahaTalab.JK010732-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0597IbnMubarakBaghdadi/0597IbnMubarakBaghdadi.MuntahaTalab/0597IbnMubarakBaghdadi.MuntahaTalab.JK010732-ara1",
+      "size_bytes": 1835484,
+      "checksum_sha256": "db4fd039c69aacb08a3712f5ab0364cee2bf7f4f06d3d1de06b50aeed6e95c4a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0597IbnMubarakBaghdadi.MuntahaTalab.Shamela0000732-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0597IbnMubarakBaghdadi/0597IbnMubarakBaghdadi.MuntahaTalab/0597IbnMubarakBaghdadi.MuntahaTalab.Shamela0000732-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0597/0597IbnMubarakBaghdadi.MuntahaTalab.Shamela0000732-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0597IbnMubarakBaghdadi/0597IbnMubarakBaghdadi.MuntahaTalab/0597IbnMubarakBaghdadi.MuntahaTalab.Shamela0000732-ara1",
+      "size_bytes": 1836782,
+      "checksum_sha256": "c29a1d1cbd95664fbbb9b061699f0bfc4a6b48fb8eeb897d5a9598c7f283e34b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

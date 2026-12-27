@@ -1,0 +1,48 @@
+{
+  "id": "oir-000670",
+  "slug": "0275-abu-ali-sharani-hadith",
+  "title": {
+    "canonical": "Hadith",
+    "ar": "حديث أبي علي الحسن بن علي الشعراني"
+  },
+  "author": {
+    "canonical": "Abu Ali al-Sharani",
+    "ar": "أبو علي الشعراني"
+  },
+  "aliases": [],
+  "author_death_hijri": 275,
+  "author_death_ce": 888,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0275AbuCaliShacrani.Hadith.ShamAY0032776-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0275AbuCaliShacrani/0275AbuCaliShacrani.Hadith/0275AbuCaliShacrani.Hadith.ShamAY0032776-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0275/0275AbuCaliShacrani.Hadith.ShamAY0032776-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0275AbuCaliShacrani/0275AbuCaliShacrani.Hadith/0275AbuCaliShacrani.Hadith.ShamAY0032776-ara1",
+      "size_bytes": 72081,
+      "checksum_sha256": "6c618c6188faa1d5e936e06272a979451d9d0588b85d88a55b1ef1197c2bbe76",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

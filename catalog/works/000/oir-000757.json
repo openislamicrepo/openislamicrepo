@@ -1,0 +1,72 @@
+{
+  "id": "oir-000757",
+  "slug": "0281-ibn-abi-dunya-ju",
+  "title": {
+    "canonical": "Ju",
+    "ar": "الجوع"
+  },
+  "author": {
+    "canonical": "Ibn Abi al-Dunya",
+    "ar": "ابن أبي الدنيا"
+  },
+  "aliases": [],
+  "author_death_hijri": 281,
+  "author_death_ce": 894,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0281IbnAbiDunya.Juc.Shamela0009306-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0281IbnAbiDunya/0281IbnAbiDunya.Juc/0281IbnAbiDunya.Juc.Shamela0009306-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0281/0281IbnAbiDunya.Juc.Shamela0009306-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0281IbnAbiDunya/0281IbnAbiDunya.Juc/0281IbnAbiDunya.Juc.Shamela0009306-ara1.mARkdown",
+      "size_bytes": 156263,
+      "checksum_sha256": "f9c6400acc92cf07a1bddb8aafea38ef4c803a5256473d19a16cf953b169bfed",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/956987804 | محمد خير رمضان يوسف | دار ابن حزم، بيروت لبنان"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0281IbnAbiDunya.Juc.ShamAY0038165-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0281IbnAbiDunya/0281IbnAbiDunya.Juc/0281IbnAbiDunya.Juc.ShamAY0038165-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0281/0281IbnAbiDunya.Juc.ShamAY0038165-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0281IbnAbiDunya/0281IbnAbiDunya.Juc/0281IbnAbiDunya.Juc.ShamAY0038165-ara1",
+      "size_bytes": 152318,
+      "checksum_sha256": "a280b37bff79945cf2375552837f92f100c50613d9a4243e96106f280a2d90eb",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "فاضل بن خلف الحمادة الرقي | الأولى، 1433 ه - 2012 م | دار أطلس الخضراء - الرياض"
+    }
+  ]
+}

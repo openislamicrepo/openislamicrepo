@@ -1,0 +1,74 @@
+{
+  "id": "oir-003281",
+  "slug": "0597-ibn-jawzi-nuzhat-ayun",
+  "title": {
+    "canonical": "Nuzhat Ayun",
+    "ar": "نزهة الأعين النواظر"
+  },
+  "author": {
+    "canonical": "Ibn al-Jawzi",
+    "ar": "ابن الجوزي"
+  },
+  "aliases": [
+    "نزهة الأعين النواظر في علم الوجوه والنظائر"
+  ],
+  "author_death_hijri": 597,
+  "author_death_ce": 1201,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0597IbnJawzi.NuzhatAcyun.JK007134-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0597IbnJawzi/0597IbnJawzi.NuzhatAcyun/0597IbnJawzi.NuzhatAcyun.JK007134-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0597/0597IbnJawzi.NuzhatAcyun.JK007134-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0597IbnJawzi/0597IbnJawzi.NuzhatAcyun/0597IbnJawzi.NuzhatAcyun.JK007134-ara1",
+      "size_bytes": 661715,
+      "checksum_sha256": "64037e51c700a7c3623bbb5b7e42b032b8d04f8389d279e50b6aea89d6bb8934",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد عبد الكريم كاظم الراضي | لبنان/ بيروت | 1404هـ - 1984م | مؤسسة الرسالة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0597IbnJawzi.NuzhatAcyun.Shamela0006334-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0597IbnJawzi/0597IbnJawzi.NuzhatAcyun/0597IbnJawzi.NuzhatAcyun.Shamela0006334-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0597/0597IbnJawzi.NuzhatAcyun.Shamela0006334-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0597IbnJawzi/0597IbnJawzi.NuzhatAcyun/0597IbnJawzi.NuzhatAcyun.Shamela0006334-ara1",
+      "size_bytes": 617763,
+      "checksum_sha256": "b167bfe32f757d718c635d0ad6f5bfc3ab2a9f3e74d3533aae968a04c14c2050",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد عبد الكريم كاظم الراضي | مؤسسة الرسالة - لبنان/ بيروت"
+    }
+  ]
+}

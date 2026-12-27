@@ -1,0 +1,75 @@
+{
+  "id": "oir-005616",
+  "slug": "0911-suyuti-tuhfat-abrar",
+  "title": {
+    "canonical": "Tuhfat Abrar",
+    "ar": "تحفة الأبرار بنكت الأذكار"
+  },
+  "author": {
+    "canonical": "Jalal al-Din al-Suyuti",
+    "ar": "جلال الدين السيوطي",
+    "tr": "Celâleddin es-Süyûtî"
+  },
+  "aliases": [
+    "تحفة الأبرار بنكت الأذكار للنووي"
+  ],
+  "author_death_hijri": 911,
+  "author_death_ce": 1505,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0911Suyuti.TuhfatAbrar.JK009249-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0911Suyuti/0911Suyuti.TuhfatAbrar/0911Suyuti.TuhfatAbrar.JK009249-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0911/0911Suyuti.TuhfatAbrar.JK009249-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0911Suyuti/0911Suyuti.TuhfatAbrar/0911Suyuti.TuhfatAbrar.JK009249-ara1",
+      "size_bytes": 116720,
+      "checksum_sha256": "a1d72639108e2aaca3507b2c4bc6ac38584d04917cb529306d1a90d45b800040",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محي الدين متو | المدينة المنورة / السعودية | 1407هـ /1987م | مكتبة دار التراث"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0911Suyuti.TuhfatAbrar.Shamela0021560-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0911Suyuti/0911Suyuti.TuhfatAbrar/0911Suyuti.TuhfatAbrar.Shamela0021560-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0911/0911Suyuti.TuhfatAbrar.Shamela0021560-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0911Suyuti/0911Suyuti.TuhfatAbrar/0911Suyuti.TuhfatAbrar.Shamela0021560-ara1",
+      "size_bytes": 114652,
+      "checksum_sha256": "4007cd6158f81c08d731b9b356cd3b212a3663e03dad5c438c6167438f395216",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محيي الدين مستو | مكتبة دار التراث، المدينة المنورة"
+    }
+  ]
+}

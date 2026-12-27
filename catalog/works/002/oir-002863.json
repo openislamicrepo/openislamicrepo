@@ -1,0 +1,49 @@
+{
+  "id": "oir-002863",
+  "slug": "0535-qawwam-sunna-targhib-wa-tarhib",
+  "title": {
+    "canonical": "Targhib Wa Tarhib",
+    "ar": "الترغيب والترهيب"
+  },
+  "author": {
+    "canonical": "Qawwam al-Sunna",
+    "ar": "قوام السنة"
+  },
+  "aliases": [],
+  "author_death_hijri": 535,
+  "author_death_ce": 1141,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0535QawwamSunna.TarghibWaTarhib.Shamela0026884-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0535QawwamSunna/0535QawwamSunna.TarghibWaTarhib/0535QawwamSunna.TarghibWaTarhib.Shamela0026884-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0535/0535QawwamSunna.TarghibWaTarhib.Shamela0026884-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0535QawwamSunna/0535QawwamSunna.TarghibWaTarhib/0535QawwamSunna.TarghibWaTarhib.Shamela0026884-ara1",
+      "size_bytes": 2157629,
+      "checksum_sha256": "df17b64f592239489bd1766bfa3e87ec2969ce5afa194d917a1c7b884bc298c1",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أيمن بن صالح بن شعبان | دار الحديث - القاهرة"
+    }
+  ]
+}

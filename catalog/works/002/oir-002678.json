@@ -1,0 +1,73 @@
+{
+  "id": "oir-002678",
+  "slug": "0500-ibn-ahmad-sarraj-baghdadi-fawaid",
+  "title": {
+    "canonical": "Fawaid",
+    "ar": "منتخب الفوائد الصحاح العوالي"
+  },
+  "author": {
+    "canonical": "Ibn Ahmad Sarraj Baghdadi",
+    "ar": "السراج القارئ"
+  },
+  "aliases": [
+    "الجزء الخامس من الفوائد المنتخبة العوالي (السراجيات)"
+  ],
+  "author_death_hijri": 500,
+  "author_death_ce": 1107,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0500IbnAhmadSarrajBaghdadi.Fawaid.ShamAY0038144-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0500IbnAhmadSarrajBaghdadi/0500IbnAhmadSarrajBaghdadi.Fawaid/0500IbnAhmadSarrajBaghdadi.Fawaid.ShamAY0038144-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0500/0500IbnAhmadSarrajBaghdadi.Fawaid.ShamAY0038144-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0500IbnAhmadSarrajBaghdadi/0500IbnAhmadSarrajBaghdadi.Fawaid/0500IbnAhmadSarrajBaghdadi.Fawaid.ShamAY0038144-ara1",
+      "size_bytes": 187035,
+      "checksum_sha256": "7279f30889d4d6eda6e0ddabdca65ffc17bec2e253be0a66598c16d2ce864b7b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أبو همام محمد بن علي الصومعي البيضاني | الأولى، 1431 ه - 2010 م | دار الاستقامة - القاهرة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0500IbnAhmadSarrajBaghdadi.Fawaid.ShamAY0038108-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0500IbnAhmadSarrajBaghdadi/0500IbnAhmadSarrajBaghdadi.Fawaid/0500IbnAhmadSarrajBaghdadi.Fawaid.ShamAY0038108-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0500/0500IbnAhmadSarrajBaghdadi.Fawaid.ShamAY0038108-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0500IbnAhmadSarrajBaghdadi/0500IbnAhmadSarrajBaghdadi.Fawaid/0500IbnAhmadSarrajBaghdadi.Fawaid.ShamAY0038108-ara1",
+      "size_bytes": 50181,
+      "checksum_sha256": "b17742c342d2895de4084d7a0ede33f0b7975cb7038958a16810513d6bb6a5a4",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

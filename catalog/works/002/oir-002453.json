@@ -1,0 +1,50 @@
+{
+  "id": "oir-002453",
+  "slug": "0463-ibn-abd-barr-taqassi-hadith-fi-muwatta",
+  "title": {
+    "canonical": "Taqassi Hadith Fi Muwatta",
+    "ar": "التقصي لما في الموطأ من حديث النبي صلى الله عليه وسلم = تجريد التمهيد لما في الموطأ من المعاني والأسانيد"
+  },
+  "author": {
+    "canonical": "Yusuf ibn Abd al-Barr",
+    "ar": "يوسف ابن عبد البر",
+    "tr": "İbn Abdülber en-Nemerî"
+  },
+  "aliases": [],
+  "author_death_hijri": 463,
+  "author_death_ce": 1071,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith-commentary",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0463IbnCabdBarr.TaqassiHadithFiMuwatta.Sham19Y0014462-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0463IbnCabdBarr/0463IbnCabdBarr.TaqassiHadithFiMuwatta/0463IbnCabdBarr.TaqassiHadithFiMuwatta.Sham19Y0014462-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0463/0463IbnCabdBarr.TaqassiHadithFiMuwatta.Sham19Y0014462-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0463IbnCabdBarr/0463IbnCabdBarr.TaqassiHadithFiMuwatta/0463IbnCabdBarr.TaqassiHadithFiMuwatta.Sham19Y0014462-ara1",
+      "size_bytes": 659497,
+      "checksum_sha256": "10ea9cad0aa1703534dc01c1c5cb410aa6e8eeb76e86fe2524f1678715016bfc",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الأولى، 1433 ه - 2012 م | وزارة الأوقاف والشؤون الإسلامية، الكويت [الإصدار 52 من إصدارات مجلة الوعي الإسلامي]"
+    }
+  ]
+}

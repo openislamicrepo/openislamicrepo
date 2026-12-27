@@ -1,0 +1,48 @@
+{
+  "id": "oir-001104",
+  "slug": "0318-ibn-muhammad-hashimi-hadith-ibn-masud",
+  "title": {
+    "canonical": "Hadith Ibn Masud",
+    "ar": "الجزء الثاني من حديث عبد الله بن مسعود"
+  },
+  "author": {
+    "canonical": "Ibn Muhammad al-Hashimi",
+    "ar": "ابن محمد الهاشمي"
+  },
+  "aliases": [],
+  "author_death_hijri": 318,
+  "author_death_ce": 930,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0318IbnMuhammadHashimi.HadithIbnMascud.ShamAY0032850-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0318IbnMuhammadHashimi/0318IbnMuhammadHashimi.HadithIbnMascud/0318IbnMuhammadHashimi.HadithIbnMascud.ShamAY0032850-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0318/0318IbnMuhammadHashimi.HadithIbnMascud.ShamAY0032850-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0318IbnMuhammadHashimi/0318IbnMuhammadHashimi.HadithIbnMascud/0318IbnMuhammadHashimi.HadithIbnMascud.ShamAY0032850-ara1",
+      "size_bytes": 55024,
+      "checksum_sha256": "740eba7bc65411edafcb7f0280a4035d4b7982108b58f16b3c2a4d20d8432e91",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

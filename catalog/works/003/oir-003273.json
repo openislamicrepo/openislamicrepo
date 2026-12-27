@@ -1,0 +1,72 @@
+{
+  "id": "oir-003273",
+  "slug": "0597-ibn-jawzi-mudhish",
+  "title": {
+    "canonical": "Mudhish",
+    "ar": "المدهش"
+  },
+  "author": {
+    "canonical": "Ibn al-Jawzi",
+    "ar": "ابن الجوزي"
+  },
+  "aliases": [],
+  "author_death_hijri": 597,
+  "author_death_ce": 1201,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0597IbnJawzi.Mudhish.JK001210-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0597IbnJawzi/0597IbnJawzi.Mudhish/0597IbnJawzi.Mudhish.JK001210-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0597/0597IbnJawzi.Mudhish.JK001210-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0597IbnJawzi/0597IbnJawzi.Mudhish/0597IbnJawzi.Mudhish.JK001210-ara1",
+      "size_bytes": 970368,
+      "checksum_sha256": "98dd363be95d8c60206f987b09e24ca775e0d5ca37bb4bba272e16284faacd44",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الدكتور مروان قباني | بيروت - لبنان | 1405هـ - 1985م | دار الكتب العلمية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0597IbnJawzi.Mudhish.Shamela0006940-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0597IbnJawzi/0597IbnJawzi.Mudhish/0597IbnJawzi.Mudhish.Shamela0006940-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0597/0597IbnJawzi.Mudhish.Shamela0006940-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0597IbnJawzi/0597IbnJawzi.Mudhish/0597IbnJawzi.Mudhish.Shamela0006940-ara1",
+      "size_bytes": 964191,
+      "checksum_sha256": "3f88d3fabc5f206c3b236198369b85d4e5162e6b1edb13b8c9d221d4a722e5ba",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الدكتور مروان قباني | دار الكتب العلمية - بيروت - لبنان"
+    }
+  ]
+}

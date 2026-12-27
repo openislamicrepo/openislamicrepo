@@ -1,0 +1,49 @@
+{
+  "id": "oir-001328",
+  "slug": "0347-ibn-hazlam-mashyakha",
+  "title": {
+    "canonical": "Mashyakha",
+    "ar": "مشيخة ابن حذلم"
+  },
+  "author": {
+    "canonical": "Ibn Hadhlam",
+    "ar": "ابن حذلم"
+  },
+  "aliases": [],
+  "author_death_hijri": 347,
+  "author_death_ce": 958,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0347IbnHazlam.Mashyakha.Shamela0029933-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0347IbnHazlam/0347IbnHazlam.Mashyakha/0347IbnHazlam.Mashyakha.Shamela0029933-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0347/0347IbnHazlam.Mashyakha.Shamela0029933-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0347IbnHazlam/0347IbnHazlam.Mashyakha/0347IbnHazlam.Mashyakha.Shamela0029933-ara1",
+      "size_bytes": 49458,
+      "checksum_sha256": "3e3a11a5c87f94e066111416fe85a4c966b841ee68b7772604174768d39a898c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مخطوط نشر في برنامج جوامع الكلم المجاني التابع لموقع الشبكة الإسلامية"
+    }
+  ]
+}

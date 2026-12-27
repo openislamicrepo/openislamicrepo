@@ -1,0 +1,71 @@
+{
+  "id": "oir-003519",
+  "slug": "0626-ibn-muhammad-khwarazmi-sakkaki-miftah-ulum",
+  "title": {
+    "canonical": "Miftah Ulum",
+    "ar": "مفتاح العلوم"
+  },
+  "author": {
+    "canonical": "Ibn Muhammad Khwarazmi Sakkaki",
+    "ar": "السكاكي"
+  },
+  "aliases": [],
+  "author_death_hijri": 626,
+  "author_death_ce": 1229,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0626IbnMuhammadKhwarazmiSakkaki.MiftahCulum.JK010081-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0626IbnMuhammadKhwarazmiSakkaki/0626IbnMuhammadKhwarazmiSakkaki.MiftahCulum/0626IbnMuhammadKhwarazmiSakkaki.MiftahCulum.JK010081-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0626/0626IbnMuhammadKhwarazmiSakkaki.MiftahCulum.JK010081-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0626IbnMuhammadKhwarazmiSakkaki/0626IbnMuhammadKhwarazmiSakkaki.MiftahCulum/0626IbnMuhammadKhwarazmiSakkaki.MiftahCulum.JK010081-ara1",
+      "size_bytes": 1320746,
+      "checksum_sha256": "b7bc1ebd49d7d5a41fcaa3a2d9b76678cdc0bc6ad9cbd1952c69d3d929f74adc",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0626IbnMuhammadKhwarazmiSakkaki.MiftahCulum.Shamela0026581-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0626IbnMuhammadKhwarazmiSakkaki/0626IbnMuhammadKhwarazmiSakkaki.MiftahCulum/0626IbnMuhammadKhwarazmiSakkaki.MiftahCulum.Shamela0026581-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0626/0626IbnMuhammadKhwarazmiSakkaki.MiftahCulum.Shamela0026581-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0626IbnMuhammadKhwarazmiSakkaki/0626IbnMuhammadKhwarazmiSakkaki.MiftahCulum/0626IbnMuhammadKhwarazmiSakkaki.MiftahCulum.Shamela0026581-ara1",
+      "size_bytes": 1325727,
+      "checksum_sha256": "18bd0df87f6519a07473e4c628f66e8b879b99ed124ad8b3f3d26d389fd48ffb",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دار الكتب العلمية، بيروت - لبنان"
+    }
+  ]
+}

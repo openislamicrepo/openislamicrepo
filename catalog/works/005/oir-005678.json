@@ -1,0 +1,49 @@
+{
+  "id": "oir-005678",
+  "slug": "0928-mujir-din-ulaymi-fath-rahman",
+  "title": {
+    "canonical": "Fath Rahman",
+    "ar": "فتح الرحمن في تفسير القرآن"
+  },
+  "author": {
+    "canonical": "Mujir Din Ulaymi",
+    "ar": "مجير الدين العليمي"
+  },
+  "aliases": [],
+  "author_death_hijri": 928,
+  "author_death_ce": 1522,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tafsir",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0928MujirDinCulaymi.FathRahman.Sham19Y0014404-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0928MujirDinCulaymi/0928MujirDinCulaymi.FathRahman/0928MujirDinCulaymi.FathRahman.Sham19Y0014404-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0928/0928MujirDinCulaymi.FathRahman.Sham19Y0014404-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0928MujirDinCulaymi/0928MujirDinCulaymi.FathRahman/0928MujirDinCulaymi.FathRahman.Sham19Y0014404-ara1",
+      "size_bytes": 5416860,
+      "checksum_sha256": "130d4f900a30ab1630977a239f6e94671f608a43ba38d9b71de1a7ae63bd8a4f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الأولى، 1430 ه - 2009 م | دار النوادر (إصدارات وزارة الأوقاف والشؤون الإسلامية - إدارة الشؤون الإسلامية)"
+    }
+  ]
+}

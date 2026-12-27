@@ -1,0 +1,74 @@
+{
+  "id": "oir-003538",
+  "slug": "0630-ibn-ali-shafii-qali-tahdhib-riyasa",
+  "title": {
+    "canonical": "Tahdhib Riyasa",
+    "ar": "تهذيب الرياسة(م)"
+  },
+  "author": {
+    "canonical": "Ibn Ali Shafii Qali",
+    "ar": "القلعي(م)"
+  },
+  "aliases": [
+    "تهذيب الرياسة وترتيب السياسة"
+  ],
+  "author_death_hijri": 630,
+  "author_death_ce": 1233,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0630IbnCaliShaficiQalci.TahdhibRiyasa.JK001310-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0630IbnCaliShaficiQalci/0630IbnCaliShaficiQalci.TahdhibRiyasa/0630IbnCaliShaficiQalci.TahdhibRiyasa.JK001310-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0630/0630IbnCaliShaficiQalci.TahdhibRiyasa.JK001310-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0630IbnCaliShaficiQalci/0630IbnCaliShaficiQalci.TahdhibRiyasa/0630IbnCaliShaficiQalci.TahdhibRiyasa.JK001310-ara1",
+      "size_bytes": 329961,
+      "checksum_sha256": "2ba201a96ce164a6625bf63973dbd0d4dd40c3a7417ac35df778d900c5eb6e1a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "إبراهيم يوسف مصطفى عجو | الأردن الزرقاء | مكتبة المنار"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0630IbnCaliShaficiQalci.TahdhibRiyasa.Shamela0007240-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0630IbnCaliShaficiQalci/0630IbnCaliShaficiQalci.TahdhibRiyasa/0630IbnCaliShaficiQalci.TahdhibRiyasa.Shamela0007240-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0630/0630IbnCaliShaficiQalci.TahdhibRiyasa.Shamela0007240-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0630IbnCaliShaficiQalci/0630IbnCaliShaficiQalci.TahdhibRiyasa/0630IbnCaliShaficiQalci.TahdhibRiyasa.Shamela0007240-ara1",
+      "size_bytes": 330317,
+      "checksum_sha256": "61f7d3b624cec7ff14aec1326b7bafe4a9da47c99b354453089542e1dc11df8a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "إبراهيم يوسف مصطفى عجو | مكتبة المنار - الأردن الزرقاء"
+    }
+  ]
+}

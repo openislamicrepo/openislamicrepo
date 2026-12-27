@@ -1,0 +1,48 @@
+{
+  "id": "oir-002835",
+  "slug": "0528-hakam-ibn-abi-salt-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "ar": "ديوان الحكم بن أبي الصلت"
+  },
+  "author": {
+    "canonical": "Hakam Ibn Abi Salt",
+    "ar": "أمية بن عبد العزيز الأندلسي أبو الصلت (1068 1134م)"
+  },
+  "aliases": [],
+  "author_death_hijri": 528,
+  "author_death_ce": 1134,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0528HakamIbnAbiSalt.Diwan.ShamAY0037851-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0528HakamIbnAbiSalt/0528HakamIbnAbiSalt.Diwan/0528HakamIbnAbiSalt.Diwan.ShamAY0037851-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0528/0528HakamIbnAbiSalt.Diwan.ShamAY0037851-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0528HakamIbnAbiSalt/0528HakamIbnAbiSalt.Diwan/0528HakamIbnAbiSalt.Diwan.ShamAY0037851-ara1",
+      "size_bytes": 129765,
+      "checksum_sha256": "21fc865a8137036cb2f099e90e371e1d601e9b8c359922e30087818cfa2e549a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

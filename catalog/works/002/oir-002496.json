@@ -1,0 +1,74 @@
+{
+  "id": "oir-002496",
+  "slug": "0466-abd-aziz-kattani-dhayl-tarikh-mawlid-ulama",
+  "title": {
+    "canonical": "Dhayl Tarikh Mawlid Ulama",
+    "ar": "ذيل مولد العلماء"
+  },
+  "author": {
+    "canonical": "Abd Aziz Kattani",
+    "ar": "عبد العزيز بن أحمد بن محمد بن علي التميمي، أبو محمد الكتاني الدمشقي"
+  },
+  "aliases": [
+    "ذيل تاريخ مولد العلماء ووفياتهم"
+  ],
+  "author_death_hijri": 466,
+  "author_death_ce": 1074,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0466CabdCazizKattani.DhaylTarikhMawlidCulama.JK000770-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0466CabdCazizKattani/0466CabdCazizKattani.DhaylTarikhMawlidCulama/0466CabdCazizKattani.DhaylTarikhMawlidCulama.JK000770-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0466/0466CabdCazizKattani.DhaylTarikhMawlidCulama.JK000770-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0466CabdCazizKattani/0466CabdCazizKattani.DhaylTarikhMawlidCulama/0466CabdCazizKattani.DhaylTarikhMawlidCulama.JK000770-ara1.completed",
+      "size_bytes": 174606,
+      "checksum_sha256": "a314a508ef555eab9357cbe49e51cd1dcc8a0a72b51fdcf7556977019391d14b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. عبد الله أحمد سليمان الحمد | الرياض | 1409 | دار العاصمة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0466CabdCazizKattani.DhaylTarikhMawlidCulama.Shamela0005790-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0466CabdCazizKattani/0466CabdCazizKattani.DhaylTarikhMawlidCulama/0466CabdCazizKattani.DhaylTarikhMawlidCulama.Shamela0005790-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0466/0466CabdCazizKattani.DhaylTarikhMawlidCulama.Shamela0005790-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0466CabdCazizKattani/0466CabdCazizKattani.DhaylTarikhMawlidCulama/0466CabdCazizKattani.DhaylTarikhMawlidCulama.Shamela0005790-ara1",
+      "size_bytes": 177776,
+      "checksum_sha256": "bc1e86b946e285d288e5429aa0c03cf8d8ec6c6b84d54da3ca672ee365c9da0b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. عبد الله أحمد سليمان الحمد | دار العاصمة - الرياض"
+    }
+  ]
+}

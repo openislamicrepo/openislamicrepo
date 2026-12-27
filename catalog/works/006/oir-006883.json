@@ -1,0 +1,74 @@
+{
+  "id": "oir-006883",
+  "slug": "1327-ahmad-ibrahim-isa-tawdih-maqasid",
+  "title": {
+    "canonical": "Tawdih Maqasid",
+    "ar": "شرح قصيدة ابن القيم"
+  },
+  "author": {
+    "canonical": "Ahmad Ibrahim Isa",
+    "ar": "أحمد بن إبراهيم بن حمد بن محمد بن حمد بن عبد الله بن عيسى"
+  },
+  "aliases": [
+    "توضيح المقاصد وتصحيح القواعد في شرح قصيدة الإمام ابن القيم"
+  ],
+  "author_death_hijri": 1327,
+  "author_death_ce": 1909,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1327AhmadIbrahimCisa.TawdihMaqasid.JK000098-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1327AhmadIbrahimCisa/1327AhmadIbrahimCisa.TawdihMaqasid/1327AhmadIbrahimCisa.TawdihMaqasid.JK000098-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1327/1327AhmadIbrahimCisa.TawdihMaqasid.JK000098-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1327AhmadIbrahimCisa/1327AhmadIbrahimCisa.TawdihMaqasid/1327AhmadIbrahimCisa.TawdihMaqasid.JK000098-ara1",
+      "size_bytes": 2266293,
+      "checksum_sha256": "8c8a10fa5edc77bc80bee2e94eb39f4658bbbcaed4cb007717c5968872d564a7",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "زهير الشاويش | بيروت | 1406 | المكتب الإسلامي"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1327AhmadIbrahimCisa.TawdihMaqasid.Shamela0006362-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1327AhmadIbrahimCisa/1327AhmadIbrahimCisa.TawdihMaqasid/1327AhmadIbrahimCisa.TawdihMaqasid.Shamela0006362-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1327/1327AhmadIbrahimCisa.TawdihMaqasid.Shamela0006362-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1327AhmadIbrahimCisa/1327AhmadIbrahimCisa.TawdihMaqasid/1327AhmadIbrahimCisa.TawdihMaqasid.Shamela0006362-ara1",
+      "size_bytes": 2260575,
+      "checksum_sha256": "876671b5c5f669df45b160a8161adfe78bb03d67af20c97de0ef153700824eee",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "زهير الشاويش | المكتب الإسلامي - بيروت"
+    }
+  ]
+}

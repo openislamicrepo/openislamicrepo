@@ -1,0 +1,72 @@
+{
+  "id": "oir-003909",
+  "slug": "0683-ibn-mansur-ibn-kammuna-jadid-fi-hikma",
+  "title": {
+    "canonical": "Jadid Fi Hikma",
+    "ar": "الجديد في الحكمة"
+  },
+  "author": {
+    "canonical": "Ibn Mansur Ibn Kammuna",
+    "ar": "سعيد بن منصور بن كمونة"
+  },
+  "aliases": [],
+  "author_death_hijri": 683,
+  "author_death_ce": 1284,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "philosophy",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0683IbnMansurIbnKammuna.JadidFiHikma.JK007008-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0683IbnMansurIbnKammuna/0683IbnMansurIbnKammuna.JadidFiHikma/0683IbnMansurIbnKammuna.JadidFiHikma.JK007008-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0683/0683IbnMansurIbnKammuna.JadidFiHikma.JK007008-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0683IbnMansurIbnKammuna/0683IbnMansurIbnKammuna.JadidFiHikma/0683IbnMansurIbnKammuna.JadidFiHikma.JK007008-ara1",
+      "size_bytes": 908554,
+      "checksum_sha256": "9897891ea8b354563c83d83eb1e5f1d25a288ee84e786c0999344448de5093cf",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "حميد مرعيد الكبيسي | بغداد | 1403م-1982م | مطبعة جامعة بغداد"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0683IbnMansurIbnKammuna.JadidFiHikma.ShamAY0033849-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0683IbnMansurIbnKammuna/0683IbnMansurIbnKammuna.JadidFiHikma/0683IbnMansurIbnKammuna.JadidFiHikma.ShamAY0033849-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0683/0683IbnMansurIbnKammuna.JadidFiHikma.ShamAY0033849-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0683IbnMansurIbnKammuna/0683IbnMansurIbnKammuna.JadidFiHikma/0683IbnMansurIbnKammuna.JadidFiHikma.ShamAY0033849-ara1",
+      "size_bytes": 899814,
+      "checksum_sha256": "5ab2970394309c679fd071145457977ae9d5a8b4170e038f63d0daf7a1678070",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "حميد مرعيد الكبيسي | بغداد | 1403 م-1982 م | مطبعة جامعة بغداد"
+    }
+  ]
+}

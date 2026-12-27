@@ -1,0 +1,49 @@
+{
+  "id": "oir-002086",
+  "slug": "0428-ibn-sina-shifa-madkhal",
+  "title": {
+    "canonical": "Shifa Madkhal"
+  },
+  "author": {
+    "canonical": "Abu Ali ibn Sina",
+    "ar": "أبو علي ابن سينا",
+    "tr": "İbn Sînâ"
+  },
+  "aliases": [],
+  "author_death_hijri": 428,
+  "author_death_ce": 1037,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0428IbnSina.ShifaMadkhal.ALCorpus00012-ara2",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0428IbnSina/0428IbnSina.ShifaMadkhal/0428IbnSina.ShifaMadkhal.ALCorpus00012-ara2",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0428/0428IbnSina.ShifaMadkhal.ALCorpus00012-ara2",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0428IbnSina/0428IbnSina.ShifaMadkhal/0428IbnSina.ShifaMadkhal.ALCorpus00012-ara2",
+      "size_bytes": 236711,
+      "checksum_sha256": "4a143181f02cb7792d9f2b5b87b980682ac901b053c7535ccb22a265edacd791",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/257923991"
+    }
+  ]
+}

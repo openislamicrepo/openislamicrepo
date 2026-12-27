@@ -1,0 +1,49 @@
+{
+  "id": "oir-003992",
+  "slug": "0695-ibn-abi-jamra-mukhtasar-sahih-bukhari",
+  "title": {
+    "canonical": "Mukhtasar Sahih Bukhari",
+    "ar": "مختصر صحيح البخاري"
+  },
+  "author": {
+    "canonical": "Ibn Abi Jamra",
+    "ar": "ابن أبي جمرة الأندلسي رحمه الله"
+  },
+  "aliases": [],
+  "author_death_hijri": 695,
+  "author_death_ce": 1296,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0695IbnAbiJamra.MukhtasarSahihBukhari.ShamAY0035250-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0695IbnAbiJamra/0695IbnAbiJamra.MukhtasarSahihBukhari/0695IbnAbiJamra.MukhtasarSahihBukhari.ShamAY0035250-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0695/0695IbnAbiJamra.MukhtasarSahihBukhari.ShamAY0035250-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0695IbnAbiJamra/0695IbnAbiJamra.MukhtasarSahihBukhari/0695IbnAbiJamra.MukhtasarSahihBukhari.ShamAY0035250-ara1",
+      "size_bytes": 207365,
+      "checksum_sha256": "06d93c6762593e51411296bc19773812ccbbdc05b7bef4594205a298ec85f753",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "علي بن نايف الشحود"
+    }
+  ]
+}

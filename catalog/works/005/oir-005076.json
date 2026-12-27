@@ -1,0 +1,72 @@
+{
+  "id": "oir-005076",
+  "slug": "0837-ibn-hijja-hamawi-thamarat-awraq",
+  "title": {
+    "canonical": "Thamarat Awraq",
+    "ar": "طيب المذاق من ثمرات الأوراق"
+  },
+  "author": {
+    "canonical": "Ibn Hijja al-Hamawi",
+    "ar": "ابن حجة الحموي"
+  },
+  "aliases": [],
+  "author_death_hijri": 837,
+  "author_death_ce": 1434,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0837IbnHijjaHamawi.ThamaratAwraq.Shamela0011056BK1-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0837IbnHijjaHamawi/0837IbnHijjaHamawi.ThamaratAwraq/0837IbnHijjaHamawi.ThamaratAwraq.Shamela0011056BK1-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0837/0837IbnHijjaHamawi.ThamaratAwraq.Shamela0011056BK1-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0837IbnHijjaHamawi/0837IbnHijjaHamawi.ThamaratAwraq/0837IbnHijjaHamawi.ThamaratAwraq.Shamela0011056BK1-ara1",
+      "size_bytes": 744588,
+      "checksum_sha256": "6559e303eb5be0a7005f8ea950873d61a1e533309f26bc2e093d06908372d4a6",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مكتبة الجمهورية العربية، مصر"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0837IbnHijjaHamawi.ThamaratAwraq.JK009204BK1-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0837IbnHijjaHamawi/0837IbnHijjaHamawi.ThamaratAwraq/0837IbnHijjaHamawi.ThamaratAwraq.JK009204BK1-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0837/0837IbnHijjaHamawi.ThamaratAwraq.JK009204BK1-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0837IbnHijjaHamawi/0837IbnHijjaHamawi.ThamaratAwraq/0837IbnHijjaHamawi.ThamaratAwraq.JK009204BK1-ara1",
+      "size_bytes": 642283,
+      "checksum_sha256": "f69624d1e7ffb239e554a5107710c68b7e7e1aa3f809e1bc0312ee45d2a27da8",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أبو عمار السخاوي | الشارقة | 1997م | دار الفتح"
+    }
+  ]
+}

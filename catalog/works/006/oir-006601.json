@@ -1,0 +1,74 @@
+{
+  "id": "oir-006601",
+  "slug": "1258-ibn-abd-salam-tusuli-bahja",
+  "title": {
+    "canonical": "Bahja",
+    "ar": "البهجة في شرح التحفة"
+  },
+  "author": {
+    "canonical": "Ibn Abd Salam Tusuli",
+    "ar": "علي بن عبد السلام بن علي، أبو الحسن التسولي المالكي"
+  },
+  "aliases": [
+    "البهجة في شرح التحفة ((شرح تحفة الحكام))"
+  ],
+  "author_death_hijri": 1258,
+  "author_death_ce": 1842,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1258IbnCabdSalamTusuli.Bahja.JK009261-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1258IbnCabdSalamTusuli/1258IbnCabdSalamTusuli.Bahja/1258IbnCabdSalamTusuli.Bahja.JK009261-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1258/1258IbnCabdSalamTusuli.Bahja.JK009261-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1258IbnCabdSalamTusuli/1258IbnCabdSalamTusuli.Bahja/1258IbnCabdSalamTusuli.Bahja.JK009261-ara1",
+      "size_bytes": 5012874,
+      "checksum_sha256": "cae3bb3085c52a37e93a6d636bc6b43a9522f13333ef3cacebf6d020a94889cb",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "ضبطه وصححه: محمد عبد القادر شاهين | لبنان / بيروت | 1418هـ - 1998م | دار الكتب العلمية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1258IbnCabdSalamTusuli.Bahja.Shamela0001544-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1258IbnCabdSalamTusuli/1258IbnCabdSalamTusuli.Bahja/1258IbnCabdSalamTusuli.Bahja.Shamela0001544-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1258/1258IbnCabdSalamTusuli.Bahja.Shamela0001544-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1258IbnCabdSalamTusuli/1258IbnCabdSalamTusuli.Bahja/1258IbnCabdSalamTusuli.Bahja.Shamela0001544-ara1",
+      "size_bytes": 4941189,
+      "checksum_sha256": "4864d2e81af725aab2ac397cce24830beb1ca183bd4eb738d0669c8ffae101e8",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "ضبطه وصححه: محمد عبد القادر شاهين | دار الكتب العلمية - لبنان / بيروت"
+    }
+  ]
+}

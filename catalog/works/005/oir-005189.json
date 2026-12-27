@@ -1,0 +1,50 @@
+{
+  "id": "oir-005189",
+  "slug": "0852-ibn-hajar-asqalani-intiqad-itirad",
+  "title": {
+    "canonical": "Intiqad Itirad",
+    "ar": "انتقاض الاعتراض في الرد على العيني في شرح البخاري"
+  },
+  "author": {
+    "canonical": "Ibn Hajar al-Asqalani",
+    "ar": "ابن حجر العسقلاني",
+    "tr": "İbn Hacer el-Askalânî"
+  },
+  "aliases": [],
+  "author_death_hijri": 852,
+  "author_death_ce": 1449,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "science",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0852IbnHajarCasqalani.IntiqadIctirad.Sham19Y0013771-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0852IbnHajarCasqalani/0852IbnHajarCasqalani.IntiqadIctirad/0852IbnHajarCasqalani.IntiqadIctirad.Sham19Y0013771-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0852/0852IbnHajarCasqalani.IntiqadIctirad.Sham19Y0013771-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0852IbnHajarCasqalani/0852IbnHajarCasqalani.IntiqadIctirad/0852IbnHajarCasqalani.IntiqadIctirad.Sham19Y0013771-ara1",
+      "size_bytes": 1514952,
+      "checksum_sha256": "27d989b28c231cf3bd0e48bd763db8a38a71e1fed3d7a8bf3aad65939104707d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "حمدي بن عبد المجيد السلفي - صبحي بن جاسم السامرائي | الأولى، 1413 ه - 1993 م | مكتبة الرشد، الرياض - المملكة العربية السعودية"
+    }
+  ]
+}

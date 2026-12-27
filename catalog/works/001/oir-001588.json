@@ -1,0 +1,73 @@
+{
+  "id": "oir-001588",
+  "slug": "0379-ibn-muzaffar-bazzaz-hadith",
+  "title": {
+    "canonical": "Hadith",
+    "ar": "الجزء الأول والثاني من حديث ابن المظفر"
+  },
+  "author": {
+    "canonical": "Ibn Muzaffar al-Bazzaz",
+    "ar": "ابن مظفر البزاز"
+  },
+  "aliases": [
+    "حديث أبي الحسين بن المظفر"
+  ],
+  "author_death_hijri": 379,
+  "author_death_ce": 989,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0379IbnMuzaffarBazzaz.Hadith.ShamAY0032751-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0379IbnMuzaffarBazzaz/0379IbnMuzaffarBazzaz.Hadith/0379IbnMuzaffarBazzaz.Hadith.ShamAY0032751-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0379/0379IbnMuzaffarBazzaz.Hadith.ShamAY0032751-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0379IbnMuzaffarBazzaz/0379IbnMuzaffarBazzaz.Hadith/0379IbnMuzaffarBazzaz.Hadith.ShamAY0032751-ara1",
+      "size_bytes": 82341,
+      "checksum_sha256": "d606570470f459355fdf28290ba18c93fef05830514a72e909119e27d412c7be",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0379IbnMuzaffarBazzaz.Hadith.Shamela0029739-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0379IbnMuzaffarBazzaz/0379IbnMuzaffarBazzaz.Hadith/0379IbnMuzaffarBazzaz.Hadith.Shamela0029739-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0379/0379IbnMuzaffarBazzaz.Hadith.Shamela0029739-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0379IbnMuzaffarBazzaz/0379IbnMuzaffarBazzaz.Hadith/0379IbnMuzaffarBazzaz.Hadith.Shamela0029739-ara1",
+      "size_bytes": 56881,
+      "checksum_sha256": "8a2ab9b1cf426958cf66eeec06229f9cd972c151464bfb9847949cf86f172fa5",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مخطوط نشر في برنامج جوامع الكلم المجاني التابع لموقع الشبكة الإسلامية"
+    }
+  ]
+}

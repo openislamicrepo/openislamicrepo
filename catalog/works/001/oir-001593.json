@@ -1,0 +1,72 @@
+{
+  "id": "oir-001593",
+  "slug": "0379-ibn-zabr-rabi-wasaya-ulama",
+  "title": {
+    "canonical": "Wasaya Ulama",
+    "ar": "وصايا العلماء عند حضور الموت"
+  },
+  "author": {
+    "canonical": "Ibn Zabr al-Rabi",
+    "ar": "ابن زبر الربعي"
+  },
+  "aliases": [],
+  "author_death_hijri": 379,
+  "author_death_ce": 989,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0379IbnZabrRabci.WasayaCulama.JK000830-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0379IbnZabrRabci/0379IbnZabrRabci.WasayaCulama/0379IbnZabrRabci.WasayaCulama.JK000830-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0379/0379IbnZabrRabci.WasayaCulama.JK000830-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0379IbnZabrRabci/0379IbnZabrRabci.WasayaCulama/0379IbnZabrRabci.WasayaCulama.JK000830-ara1",
+      "size_bytes": 82960,
+      "checksum_sha256": "82561f5e16030764ad408d9acd4a3d0cb7cc644cc2b9d27be5ec6efd746c8fb5",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "صلاح محمد الخيمي والشيخ عبد القادر الأرناؤوط | دمشق - بيروت | 1406 - 1986 | دار ابن كثير"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0379IbnZabrRabci.WasayaCulama.Shamela0013186-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0379IbnZabrRabci/0379IbnZabrRabci.WasayaCulama/0379IbnZabrRabci.WasayaCulama.Shamela0013186-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0379/0379IbnZabrRabci.WasayaCulama.Shamela0013186-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0379IbnZabrRabci/0379IbnZabrRabci.WasayaCulama/0379IbnZabrRabci.WasayaCulama.Shamela0013186-ara1",
+      "size_bytes": 87876,
+      "checksum_sha256": "da67fbc5461e0807d97a8b2791b269033205ca1f7b17ee6e52edba7ad92dc946",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "صلاح محمد الخيمي والشيخ عبد القادر الأرناؤوط | دار ابن كثير - دمشق - بيروت"
+    }
+  ]
+}

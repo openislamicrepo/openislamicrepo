@@ -1,0 +1,72 @@
+{
+  "id": "oir-002934",
+  "slug": "0548-ibn-hasan-tabarsi-makarim-akhlaq",
+  "title": {
+    "canonical": "Makarim Akhlaq",
+    "ar": "مكارم الأخلاق"
+  },
+  "author": {
+    "canonical": "Ibn Hasan Tabarsi",
+    "ar": "الشيخ الطبرسي"
+  },
+  "aliases": [],
+  "author_death_hijri": 548,
+  "author_death_ce": 1153,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tasawwuf",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0548IbnHasanTabarsi.MakarimAkhlaq.Shia001340-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0548IbnHasanTabarsi/0548IbnHasanTabarsi.MakarimAkhlaq/0548IbnHasanTabarsi.MakarimAkhlaq.Shia001340-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0548/0548IbnHasanTabarsi.MakarimAkhlaq.Shia001340-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0548IbnHasanTabarsi/0548IbnHasanTabarsi.MakarimAkhlaq/0548IbnHasanTabarsi.MakarimAkhlaq.Shia001340-ara1",
+      "size_bytes": 1208148,
+      "checksum_sha256": "752fe7aa7eab0504dc5e226584375b1d8833e2af7a6f61e0dab2a3cc7cbfae8b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "1392 - 1972 م"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0548IbnHasanTabarsi.MakarimAkhlaq.Masaha004687-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0548IbnHasanTabarsi/0548IbnHasanTabarsi.MakarimAkhlaq/0548IbnHasanTabarsi.MakarimAkhlaq.Masaha004687-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0548/0548IbnHasanTabarsi.MakarimAkhlaq.Masaha004687-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0548IbnHasanTabarsi/0548IbnHasanTabarsi.MakarimAkhlaq/0548IbnHasanTabarsi.MakarimAkhlaq.Masaha004687-ara1",
+      "size_bytes": 1236862,
+      "checksum_sha256": "fea6ecaacf39d86f76ab91ff9fe129e0f9f4eab049b0103b7d407dc5b6a7a319",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الشريف الرضي"
+    }
+  ]
+}

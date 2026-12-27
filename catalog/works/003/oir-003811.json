@@ -1,0 +1,48 @@
+{
+  "id": "oir-003811",
+  "slug": "0667-ariqi-aqaid-ahl-bayt",
+  "title": {
+    "canonical": "Aqaid Ahl Bayt",
+    "ar": "عقائد أهل البيت والرد على المطرفية"
+  },
+  "author": {
+    "canonical": "al-Ariqi",
+    "ar": "العريقي"
+  },
+  "aliases": [],
+  "author_death_hijri": 667,
+  "author_death_ce": 1269,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0667Cariqi.CaqaidAhlBayt.Zaydiyya0000356-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0667Cariqi/0667Cariqi.CaqaidAhlBayt/0667Cariqi.CaqaidAhlBayt.Zaydiyya0000356-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0667/0667Cariqi.CaqaidAhlBayt.Zaydiyya0000356-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0667Cariqi/0667Cariqi.CaqaidAhlBayt/0667Cariqi.CaqaidAhlBayt.Zaydiyya0000356-ara1",
+      "size_bytes": 162686,
+      "checksum_sha256": "ccf720e64cbe91f748d5f953dc79d1690b045c12834e14b9e38d24088179d775",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

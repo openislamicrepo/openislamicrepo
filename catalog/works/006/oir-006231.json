@@ -1,0 +1,49 @@
+{
+  "id": "oir-006231",
+  "slug": "1112-ibn-juma-huwayzi-tafsir-nur-thaqalayn",
+  "title": {
+    "canonical": "Tafsir Nur Thaqalayn",
+    "ar": "تفسير نور الثقلين"
+  },
+  "author": {
+    "canonical": "Ibn Juma Huwayzi",
+    "ar": "الشيخ الحويزي"
+  },
+  "aliases": [],
+  "author_death_hijri": 1112,
+  "author_death_ce": 1700,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tafsir",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1112IbnJumcaHuwayzi.TafsirNurThaqalayn.Shia002389Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1112IbnJumcaHuwayzi/1112IbnJumcaHuwayzi.TafsirNurThaqalayn/1112IbnJumcaHuwayzi.TafsirNurThaqalayn.Shia002389Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1112/1112IbnJumcaHuwayzi.TafsirNurThaqalayn.Shia002389Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1112IbnJumcaHuwayzi/1112IbnJumcaHuwayzi.TafsirNurThaqalayn/1112IbnJumcaHuwayzi.TafsirNurThaqalayn.Shia002389Vols-ara1",
+      "size_bytes": 9497366,
+      "checksum_sha256": "8151a696980a5fd1473ce30eb01cedcfa748bd8d64f4be900e87ef3a3097496a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "تصحيح وتعليق : السيد هاشم الرسولي المحلاتي | 1412 - 1370 ش"
+    }
+  ]
+}

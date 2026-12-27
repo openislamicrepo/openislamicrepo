@@ -1,0 +1,49 @@
+{
+  "id": "oir-005441",
+  "slug": "0908-jalal-din-dawwani-tarif-ilm-kalam",
+  "title": {
+    "canonical": "Tarif Ilm Kalam",
+    "ar": "تعريف علم الكلام"
+  },
+  "author": {
+    "canonical": "Jalal Din Dawwani",
+    "ar": "محمد بن أسعد الصديقي الدواني، جلال الدين"
+  },
+  "aliases": [],
+  "author_death_hijri": 908,
+  "author_death_ce": 1503,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0908JalalDinDawwani.TacrifCilmKalam.AOCP20251104113-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0908JalalDinDawwani/0908JalalDinDawwani.TacrifCilmKalam/0908JalalDinDawwani.TacrifCilmKalam.AOCP20251104113-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0908/0908JalalDinDawwani.TacrifCilmKalam.AOCP20251104113-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0908JalalDinDawwani/0908JalalDinDawwani.TacrifCilmKalam/0908JalalDinDawwani.TacrifCilmKalam.AOCP20251104113-ara1",
+      "size_bytes": 47065,
+      "checksum_sha256": "6757c7c4be14a519bd55eafdcb6634ef5b3876e04b896ffa7b8195ebaf595dfa",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "uncorrected_ocr": true
+    }
+  ]
+}

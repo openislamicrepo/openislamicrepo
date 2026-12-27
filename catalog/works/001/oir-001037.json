@@ -1,0 +1,49 @@
+{
+  "id": "oir-001037",
+  "slug": "0311-abu-bakr-khallal-ahkam-ahl-milal",
+  "title": {
+    "canonical": "Ahkam Ahl Milal",
+    "ar": "أحكام أهل الملل من الجامع لمسائل الإمام أحمد ابن حنبل"
+  },
+  "author": {
+    "canonical": "al-Khallal",
+    "ar": "الخلال"
+  },
+  "aliases": [],
+  "author_death_hijri": 311,
+  "author_death_ce": 923,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0311AbuBakrKhallal.AhkamAhlMilal.Shamela0009428-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0311AbuBakrKhallal/0311AbuBakrKhallal.AhkamAhlMilal/0311AbuBakrKhallal.AhkamAhlMilal.Shamela0009428-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0311/0311AbuBakrKhallal.AhkamAhlMilal.Shamela0009428-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0311AbuBakrKhallal/0311AbuBakrKhallal.AhkamAhlMilal/0311AbuBakrKhallal.AhkamAhlMilal.Shamela0009428-ara1.mARkdown",
+      "size_bytes": 768551,
+      "checksum_sha256": "40879c973031dd0366f57305a029ca9e8f2a007ad91dd0b4c7239f3c297d9661",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/31878438 | دار الكتب العلمية، بيروت، 1994"
+    }
+  ]
+}

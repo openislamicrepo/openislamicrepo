@@ -1,0 +1,48 @@
+{
+  "id": "oir-001349",
+  "slug": "0350-ismail-khutabi-hadith",
+  "title": {
+    "canonical": "Hadith",
+    "ar": "حديث أبي محمد إسماعيل بن علي بن إسماعيل الخطبي"
+  },
+  "author": {
+    "canonical": "Ismail Khutabi",
+    "ar": "أبو محمد إسماعيل بن علي بن إسماعيل الخطبي"
+  },
+  "aliases": [],
+  "author_death_hijri": 350,
+  "author_death_ce": 961,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0350IsmacilKhutabi.Hadith.ShamAY0032932-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0350IsmacilKhutabi/0350IsmacilKhutabi.Hadith/0350IsmacilKhutabi.Hadith.ShamAY0032932-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0350/0350IsmacilKhutabi.Hadith.ShamAY0032932-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0350IsmacilKhutabi/0350IsmacilKhutabi.Hadith/0350IsmacilKhutabi.Hadith.ShamAY0032932-ara1",
+      "size_bytes": 10047,
+      "checksum_sha256": "7ddab23f74ce11937b16296ef2ba107e00ef8cb3a63686bbc3fbb5bb0188d871",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

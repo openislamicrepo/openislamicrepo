@@ -1,0 +1,70 @@
+{
+  "id": "oir-006137",
+  "slug": "1087-ibn-matuq-shair-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "ar": "ديوان ابن معتوق"
+  },
+  "author": {
+    "canonical": "Ibn Matuq Shair",
+    "ar": "ابن معتوق"
+  },
+  "aliases": [],
+  "author_death_hijri": 1087,
+  "author_death_ce": 1676,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1087IbnMactuqShacir.Diwan.JK007634-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1087IbnMactuqShacir/1087IbnMactuqShacir.Diwan/1087IbnMactuqShacir.Diwan.JK007634-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1087/1087IbnMactuqShacir.Diwan.JK007634-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1087IbnMactuqShacir/1087IbnMactuqShacir.Diwan/1087IbnMactuqShacir.Diwan.JK007634-ara1",
+      "size_bytes": 376143,
+      "checksum_sha256": "a8bdf9f48aac68c50768e46f8c0d3958f02ae943cee6ba1359f3d2a8e42ed74b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1087IbnMactuqShacir.Diwan.ShamAY0037877-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1087IbnMactuqShacir/1087IbnMactuqShacir.Diwan/1087IbnMactuqShacir.Diwan.ShamAY0037877-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1087/1087IbnMactuqShacir.Diwan.ShamAY0037877-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1087IbnMactuqShacir/1087IbnMactuqShacir.Diwan/1087IbnMactuqShacir.Diwan.ShamAY0037877-ara1",
+      "size_bytes": 354278,
+      "checksum_sha256": "408f3af5bfe65b4568fdc11e97f1258b0c25074cab8341e7820af164a8a18467",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

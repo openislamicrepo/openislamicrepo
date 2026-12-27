@@ -1,0 +1,49 @@
+{
+  "id": "oir-006166",
+  "slug": "1095-anonymous-taqwim-tawarikh",
+  "title": {
+    "canonical": "Taqwim Tawarikh",
+    "fa": "تقويم التواريخ"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [],
+  "author_death_hijri": 1095,
+  "author_death_ce": 1684,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1095Anonymous.TaqwimTawarikh.AOCP20250214794-per1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1095Anonymous/1095Anonymous.TaqwimTawarikh/1095Anonymous.TaqwimTawarikh.AOCP20250214794-per1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1095/1095Anonymous.TaqwimTawarikh.AOCP20250214794-per1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1095Anonymous/1095Anonymous.TaqwimTawarikh/1095Anonymous.TaqwimTawarikh.AOCP20250214794-per1",
+      "size_bytes": 1260804,
+      "checksum_sha256": "31eb9bc1113e666c94d9674b2e17b1a046daeccfb70a8d7f4c7bb90a1bce3f85",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://search.worldcat.org/title/39255081",
+      "uncorrected_ocr": true
+    }
+  ]
+}

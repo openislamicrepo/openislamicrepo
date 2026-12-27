@@ -1,0 +1,49 @@
+{
+  "id": "oir-002829",
+  "slug": "0526-ibn-abi-yala-itiqad",
+  "title": {
+    "canonical": "Itiqad",
+    "ar": "الاعتقاد"
+  },
+  "author": {
+    "canonical": "Ibn Abi Yala",
+    "ar": "ابن أبي يعلى"
+  },
+  "aliases": [],
+  "author_death_hijri": 526,
+  "author_death_ce": 1132,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0526IbnAbiYacla.Ictiqad.Shamela0022852-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0526IbnAbiYacla/0526IbnAbiYacla.Ictiqad/0526IbnAbiYacla.Ictiqad.Shamela0022852-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0526/0526IbnAbiYacla.Ictiqad.Shamela0022852-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0526IbnAbiYacla/0526IbnAbiYacla.Ictiqad/0526IbnAbiYacla.Ictiqad.Shamela0022852-ara1",
+      "size_bytes": 30432,
+      "checksum_sha256": "8634d202099c28c713e680c937dd3cf05bbcdf0920a3c8df9f067e6fda212e1e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد بن عبد الرحمن الخميس | دار أطلس الخضراء"
+    }
+  ]
+}

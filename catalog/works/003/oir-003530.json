@@ -1,0 +1,72 @@
+{
+  "id": "oir-003530",
+  "slug": "0629-abd-latif-baghdadi-ifada-wa-itibar",
+  "title": {
+    "canonical": "Ifada Wa Itibar",
+    "ar": "الإفادة والاعتبار في الأمور المشاهدة والحوادث المعاينة بأرض مصر"
+  },
+  "author": {
+    "canonical": "Abd al-Latif al-Baghdadi",
+    "ar": "عبد اللطيف البغدادي"
+  },
+  "aliases": [],
+  "author_death_hijri": 629,
+  "author_death_ce": 1232,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "geography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0629CabdLatifBaghdadi.IfadaWaIctibar.LAL2021040601-ara2",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0629CabdLatifBaghdadi/0629CabdLatifBaghdadi.IfadaWaIctibar/0629CabdLatifBaghdadi.IfadaWaIctibar.LAL2021040601-ara2",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0629/0629CabdLatifBaghdadi.IfadaWaIctibar.LAL2021040601-ara2",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0629CabdLatifBaghdadi/0629CabdLatifBaghdadi.IfadaWaIctibar/0629CabdLatifBaghdadi.IfadaWaIctibar.LAL2021040601-ara2",
+      "size_bytes": 201872,
+      "checksum_sha256": "868567ee3f6b6409de57541458db743b971b3b222cadeab29480530c9a79bd87",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://www.worldcat.org/nl/title/8921828950 | تيم ماكنتوش-سميث | Tim Mackintosh-Smith | New York University Press"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0629CabdLatifBaghdadi.IfadaWaIctibar.Shamela0037031-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0629CabdLatifBaghdadi/0629CabdLatifBaghdadi.IfadaWaIctibar/0629CabdLatifBaghdadi.IfadaWaIctibar.Shamela0037031-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0629/0629CabdLatifBaghdadi.IfadaWaIctibar.Shamela0037031-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0629CabdLatifBaghdadi/0629CabdLatifBaghdadi.IfadaWaIctibar/0629CabdLatifBaghdadi.IfadaWaIctibar.Shamela0037031-ara1",
+      "size_bytes": 189738,
+      "checksum_sha256": "964beaa83594a83097dc3eff7f2240c06d43cc1ee998073a8d2513a0d4d4877b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مطبعة وادي النيل"
+    }
+  ]
+}

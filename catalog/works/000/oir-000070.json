@@ -1,0 +1,51 @@
+{
+  "id": "oir-000070",
+  "slug": "0505-abu-hamid-al-ghazali-tahafut-al-falasifa",
+  "title": {
+    "canonical": "Tahafut al-Falasifa",
+    "ar": "تهافت الفلاسفة",
+    "tr": "Tehâfütü'l-Felâsife",
+    "en": "The Incoherence of the Philosophers"
+  },
+  "author": {
+    "canonical": "Abu Hamid al-Ghazali",
+    "ar": "أبو حامد الغزالي",
+    "tr": "İmam Gazzâlî"
+  },
+  "aliases": [],
+  "author_death_hijri": 505,
+  "author_death_ce": 1111,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "philosophy",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0505Ghazali.Tahafut.Shamela0011055-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0505Ghazali/0505Ghazali.Tahafut/0505Ghazali.Tahafut.Shamela0011055-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0505/0505Ghazali.Tahafut.Shamela0011055-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0505Ghazali/0505Ghazali.Tahafut/0505Ghazali.Tahafut.Shamela0011055-ara1",
+      "size_bytes": 486814,
+      "checksum_sha256": "be27fab1fae7e4d7cb511cbd2ed546d7c86f6317c29e7d4e14383bd58de9dfe1",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الدكتور سليمان دنيا | دار المعارف، القاهرة - مصر"
+    }
+  ]
+}

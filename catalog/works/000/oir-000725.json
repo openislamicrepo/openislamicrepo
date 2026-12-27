@@ -1,0 +1,93 @@
+{
+  "id": "oir-000725",
+  "slug": "0280-ibn-tayfur-ballaghat-nisa",
+  "title": {
+    "canonical": "Ballaghat Nisa",
+    "ar": "بلاغات النساء"
+  },
+  "author": {
+    "canonical": "Ibn Tayfur",
+    "ar": "ابن طيفور"
+  },
+  "aliases": [],
+  "author_death_hijri": 280,
+  "author_death_ce": 893,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0280IbnTayfur.BallaghatNisa.JK010566-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0280IbnTayfur/0280IbnTayfur.BallaghatNisa/0280IbnTayfur.BallaghatNisa.JK010566-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0280/0280IbnTayfur.BallaghatNisa.JK010566-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0280IbnTayfur/0280IbnTayfur.BallaghatNisa/0280IbnTayfur.BallaghatNisa.JK010566-ara1",
+      "size_bytes": 506935,
+      "checksum_sha256": "ab3cac7a1b23473ef00cf6a2e051ab05abe209085a273d54e50d66c300bc825a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0280IbnTayfur.BallaghatNisa.Shamela0012848-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0280IbnTayfur/0280IbnTayfur.BallaghatNisa/0280IbnTayfur.BallaghatNisa.Shamela0012848-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0280/0280IbnTayfur.BallaghatNisa.Shamela0012848-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0280IbnTayfur/0280IbnTayfur.BallaghatNisa/0280IbnTayfur.BallaghatNisa.Shamela0012848-ara1",
+      "size_bytes": 509316,
+      "checksum_sha256": "be18a3fdae718efe5c4c0c91b8c06110603cbcd7a98f513ed55e9973a36f5185",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "1326 هـ - 1908 م | مطبعة مدرسة والدة عباس الأول، القاهرة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0280IbnTayfur.BallaghatNisa.Shia003485-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0280IbnTayfur/0280IbnTayfur.BallaghatNisa/0280IbnTayfur.BallaghatNisa.Shia003485-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0280/0280IbnTayfur.BallaghatNisa.Shia003485-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0280IbnTayfur/0280IbnTayfur.BallaghatNisa/0280IbnTayfur.BallaghatNisa.Shia003485-ara1",
+      "size_bytes": 492268,
+      "checksum_sha256": "699ca6074e7bcb620bf4556dcacc84d73952fd29f79be3d2b4daeb273c7e5d67",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

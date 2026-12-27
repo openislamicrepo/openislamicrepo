@@ -1,0 +1,73 @@
+{
+  "id": "oir-002394",
+  "slug": "0458-bayhaqi-qada-wa-qadar",
+  "title": {
+    "canonical": "Qada Wa Qadar",
+    "ar": "القضاء والقدر"
+  },
+  "author": {
+    "canonical": "Ahmad ibn al-Husayn al-Bayhaqi",
+    "ar": "أحمد بن الحسين البيهقي",
+    "tr": "İmam Beyhakî"
+  },
+  "aliases": [],
+  "author_death_hijri": 458,
+  "author_death_ce": 1066,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0458Bayhaqi.QadaWaQadar.JK009179-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0458Bayhaqi/0458Bayhaqi.QadaWaQadar/0458Bayhaqi.QadaWaQadar.JK009179-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0458/0458Bayhaqi.QadaWaQadar.JK009179-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0458Bayhaqi/0458Bayhaqi.QadaWaQadar/0458Bayhaqi.QadaWaQadar.JK009179-ara1.completed",
+      "size_bytes": 585405,
+      "checksum_sha256": "c9d4e7d232072eba376356fccd11b9431c73cd03b5b294390c1ad90649f7e2bf",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/45149620 | محمد بن عبد الله آل عامر | الرياض / السعودية | 1421هـ - 2000م | مكتبة العبيكان"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0458Bayhaqi.QadaWaQadar.Shamela0013053-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0458Bayhaqi/0458Bayhaqi.QadaWaQadar/0458Bayhaqi.QadaWaQadar.Shamela0013053-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0458/0458Bayhaqi.QadaWaQadar.Shamela0013053-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0458Bayhaqi/0458Bayhaqi.QadaWaQadar/0458Bayhaqi.QadaWaQadar.Shamela0013053-ara1",
+      "size_bytes": 592775,
+      "checksum_sha256": "655c2123cf22d298df17a51e48c95728cff8f167762219db730fce308919d6f8",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد بن عبد الله آل عامر | مكتبة العبيكان - الرياض / السعودية"
+    }
+  ]
+}

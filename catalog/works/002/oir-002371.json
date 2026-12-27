@@ -1,0 +1,74 @@
+{
+  "id": "oir-002371",
+  "slug": "0458-abu-yala-ibn-farra-rusul-muluk",
+  "title": {
+    "canonical": "Rusul Muluk",
+    "ar": "رسل الملوك(م)"
+  },
+  "author": {
+    "canonical": "Ibn al-Farra",
+    "ar": "ابن الفراء"
+  },
+  "aliases": [
+    "رسل الملوك ومن يصلح للرسالة والسفارة"
+  ],
+  "author_death_hijri": 458,
+  "author_death_ce": 1066,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0458AbuYaclaIbnFarra.RusulMuluk.JK001316-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0458AbuYaclaIbnFarra/0458AbuYaclaIbnFarra.RusulMuluk/0458AbuYaclaIbnFarra.RusulMuluk.JK001316-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0458/0458AbuYaclaIbnFarra.RusulMuluk.JK001316-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0458AbuYaclaIbnFarra/0458AbuYaclaIbnFarra.RusulMuluk/0458AbuYaclaIbnFarra.RusulMuluk.JK001316-ara1",
+      "size_bytes": 85339,
+      "checksum_sha256": "12a6347181abc918211e1ef43092c8045881d0620cecacf740a54bd347b9986a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د.صلاح الدين المنجد | بيروت | دار الكتاب الجديد"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0458AbuYaclaIbnFarra.RusulMuluk.Shamela0007243-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0458AbuYaclaIbnFarra/0458AbuYaclaIbnFarra.RusulMuluk/0458AbuYaclaIbnFarra.RusulMuluk.Shamela0007243-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0458/0458AbuYaclaIbnFarra.RusulMuluk.Shamela0007243-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0458AbuYaclaIbnFarra/0458AbuYaclaIbnFarra.RusulMuluk/0458AbuYaclaIbnFarra.RusulMuluk.Shamela0007243-ara1",
+      "size_bytes": 85427,
+      "checksum_sha256": "2a5b040455b9038ee336f30961d8c725b5618a06a13fb869a6105f6e01f165f8",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. صلاح الدين المنجد | دار الكتاب الجديد - بيروت"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "oir-002597",
+  "slug": "0484-abu-bakr-surabadi-tafsir",
+  "title": {
+    "canonical": "Tafsir"
+  },
+  "author": {
+    "canonical": "Abu Bakr Surabadi"
+  },
+  "aliases": [],
+  "author_death_hijri": 484,
+  "author_death_ce": 1091,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tafsir",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0484AbuBakrSurabadi.Tafsir.AOCP202502141169Vols-per1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0484AbuBakrSurabadi/0484AbuBakrSurabadi.Tafsir/0484AbuBakrSurabadi.Tafsir.AOCP202502141169Vols-per1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0484/0484AbuBakrSurabadi.Tafsir.AOCP202502141169Vols-per1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0484AbuBakrSurabadi/0484AbuBakrSurabadi.Tafsir/0484AbuBakrSurabadi.Tafsir.AOCP202502141169Vols-per1",
+      "size_bytes": 7402192,
+      "checksum_sha256": "4dbe3b6f968949554252ed718ee68f48c38e6143e829becc3c8cce1f0d0665a0",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://search.worldcat.org/title/52143929",
+      "uncorrected_ocr": true
+    }
+  ]
+}

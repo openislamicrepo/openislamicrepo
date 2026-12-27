@@ -1,0 +1,73 @@
+{
+  "id": "oir-002473",
+  "slug": "0463-khatib-baghdadi-muntakhab-min-zuhd-wa-raqaiq",
+  "title": {
+    "canonical": "Muntakhab Min Zuhd Wa Raqaiq",
+    "ar": "المنتخب من كتاب الزهد والرقائق"
+  },
+  "author": {
+    "canonical": "al-Khatib al-Baghdadi",
+    "ar": "الخطيب البغدادي",
+    "tr": "Hatîb el-Bağdâdî"
+  },
+  "aliases": [],
+  "author_death_hijri": 463,
+  "author_death_ce": 1071,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tasawwuf",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0463KhatibBaghdadi.MuntakhabMinZuhdWaRaqaiq.JK009186-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0463KhatibBaghdadi/0463KhatibBaghdadi.MuntakhabMinZuhdWaRaqaiq/0463KhatibBaghdadi.MuntakhabMinZuhdWaRaqaiq.JK009186-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0463/0463KhatibBaghdadi.MuntakhabMinZuhdWaRaqaiq.JK009186-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0463KhatibBaghdadi/0463KhatibBaghdadi.MuntakhabMinZuhdWaRaqaiq/0463KhatibBaghdadi.MuntakhabMinZuhdWaRaqaiq.JK009186-ara1",
+      "size_bytes": 109711,
+      "checksum_sha256": "31446771d6e139c24b822dc07305a187a0a9c4a31ca91f0b5c2257695aced396",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. عامر حسن صبري | بيروت / لبنان | 1420هـ - 2000م | دار البشائر الإسلامية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0463KhatibBaghdadi.MuntakhabMinZuhdWaRaqaiq.Shamela0022551-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0463KhatibBaghdadi/0463KhatibBaghdadi.MuntakhabMinZuhdWaRaqaiq/0463KhatibBaghdadi.MuntakhabMinZuhdWaRaqaiq.Shamela0022551-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0463/0463KhatibBaghdadi.MuntakhabMinZuhdWaRaqaiq.Shamela0022551-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0463KhatibBaghdadi/0463KhatibBaghdadi.MuntakhabMinZuhdWaRaqaiq/0463KhatibBaghdadi.MuntakhabMinZuhdWaRaqaiq.Shamela0022551-ara1",
+      "size_bytes": 107072,
+      "checksum_sha256": "bd4edc6294b78f04a9a357dc0425c137e1ca020202749dc8f04eb7b33cf884ba",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. عامر حسن صبري | دار البشائر الإسلامية - بيروت / لبنان"
+    }
+  ]
+}

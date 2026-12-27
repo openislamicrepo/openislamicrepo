@@ -1,0 +1,74 @@
+{
+  "id": "oir-002575",
+  "slug": "0478-mutawalli-naysaburi-ghunya-fi-usul-din",
+  "title": {
+    "canonical": "Ghunya Fi Usul Din",
+    "ar": "الغنية في أصول الدين"
+  },
+  "author": {
+    "canonical": "Mutawalli Naysaburi",
+    "ar": "أبو سعيد عبد الرحمن النيسابوري المتولي"
+  },
+  "aliases": [
+    "المغني للإمام المتولي"
+  ],
+  "author_death_hijri": 478,
+  "author_death_ce": 1085,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0478MutawalliNaysaburi.GhunyaFiUsulDin.JK001094-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0478MutawalliNaysaburi/0478MutawalliNaysaburi.GhunyaFiUsulDin/0478MutawalliNaysaburi.GhunyaFiUsulDin.JK001094-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0478/0478MutawalliNaysaburi.GhunyaFiUsulDin.JK001094-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0478MutawalliNaysaburi/0478MutawalliNaysaburi.GhunyaFiUsulDin/0478MutawalliNaysaburi.GhunyaFiUsulDin.JK001094-ara1",
+      "size_bytes": 230261,
+      "checksum_sha256": "d22c7e3d32c1091c9cea13439e12f4eb6748e446b4fba0fc862c96a118f2a43c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عماد الدين أحمد حيدر | لبنان | 1406هـ - 1987م | مؤسسة الكتب الثقافية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0478MutawalliNaysaburi.GhunyaFiUsulDin.ShamAY0033882-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0478MutawalliNaysaburi/0478MutawalliNaysaburi.GhunyaFiUsulDin/0478MutawalliNaysaburi.GhunyaFiUsulDin.ShamAY0033882-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0478/0478MutawalliNaysaburi.GhunyaFiUsulDin.ShamAY0033882-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0478MutawalliNaysaburi/0478MutawalliNaysaburi.GhunyaFiUsulDin/0478MutawalliNaysaburi.GhunyaFiUsulDin.ShamAY0033882-ara1",
+      "size_bytes": 222122,
+      "checksum_sha256": "d09c0acaef63b23d0611d2a0eaf0cc993f8286d138e561a92cf00cbd623c7bc2",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "غير معروف"
+    }
+  ]
+}

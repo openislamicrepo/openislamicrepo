@@ -1,0 +1,50 @@
+{
+  "id": "oir-005203",
+  "slug": "0852-ibn-hajar-asqalani-majma-muassis",
+  "title": {
+    "canonical": "Majma Muassis",
+    "ar": "المجمع المؤسس للمعجم المفهرس"
+  },
+  "author": {
+    "canonical": "Ibn Hajar al-Asqalani",
+    "ar": "ابن حجر العسقلاني",
+    "tr": "İbn Hacer el-Askalânî"
+  },
+  "aliases": [],
+  "author_death_hijri": 852,
+  "author_death_ce": 1449,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0852IbnHajarCasqalani.MajmacMuassis.Sham19Y0020861-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0852IbnHajarCasqalani/0852IbnHajarCasqalani.MajmacMuassis/0852IbnHajarCasqalani.MajmacMuassis.Sham19Y0020861-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0852/0852IbnHajarCasqalani.MajmacMuassis.Sham19Y0020861-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0852IbnHajarCasqalani/0852IbnHajarCasqalani.MajmacMuassis/0852IbnHajarCasqalani.MajmacMuassis.Sham19Y0020861-ara1.completed",
+      "size_bytes": 1753443,
+      "checksum_sha256": "20238ad6e5db4d5197f8eb85e33de7d6e5036f25b1ec4218701b4e8f818a6011",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://worldcat.org/en/title/236036009 | الدكتور يوسف عبد الرحمن المرعشلي | الأولى | دار المعرفة - بيروت"
+    }
+  ]
+}

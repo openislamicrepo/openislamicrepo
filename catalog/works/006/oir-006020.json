@@ -1,0 +1,48 @@
+{
+  "id": "oir-006020",
+  "slug": "1035-abu-bakr-ahdal-faraid-bahiyya",
+  "title": {
+    "canonical": "Faraid Bahiyya",
+    "ar": "الفرائد البهية في نظم القواعد الفقهية"
+  },
+  "author": {
+    "canonical": "Abu Bakr Ahdal",
+    "ar": "العلامة أبو بكر بن أبي القاسم الأهدل ( ت : 1035 )"
+  },
+  "aliases": [],
+  "author_death_hijri": 1035,
+  "author_death_ce": 1626,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1035AbuBakrAhdal.FaraidBahiyya.ShamAY0037469-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1035AbuBakrAhdal/1035AbuBakrAhdal.FaraidBahiyya/1035AbuBakrAhdal.FaraidBahiyya.ShamAY0037469-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1035/1035AbuBakrAhdal.FaraidBahiyya.ShamAY0037469-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1035AbuBakrAhdal/1035AbuBakrAhdal.FaraidBahiyya/1035AbuBakrAhdal.FaraidBahiyya.ShamAY0037469-ara1",
+      "size_bytes": 55613,
+      "checksum_sha256": "5157a1ed21da03eb75217ca51fdcdfc377225ebaf114dc38a0b387f9d33428e4",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

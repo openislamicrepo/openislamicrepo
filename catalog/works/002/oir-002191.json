@@ -1,0 +1,72 @@
+{
+  "id": "oir-002191",
+  "slug": "0437-makki-ibn-hammush-qaysi-mushkil-irab-quran",
+  "title": {
+    "canonical": "Mushkil Irab Quran",
+    "ar": "مشكل إعراب القرآن"
+  },
+  "author": {
+    "canonical": "Makki ibn Hammush al-Qaysi",
+    "ar": "مكي بن حموش القيسي"
+  },
+  "aliases": [],
+  "author_death_hijri": 437,
+  "author_death_ce": 1046,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "ulum-al-quran",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0437MakkiIbnHammushQaysi.MushkilIcrabQuran.JK000445-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0437MakkiIbnHammushQaysi/0437MakkiIbnHammushQaysi.MushkilIcrabQuran/0437MakkiIbnHammushQaysi.MushkilIcrabQuran.JK000445-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0437/0437MakkiIbnHammushQaysi.MushkilIcrabQuran.JK000445-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0437MakkiIbnHammushQaysi/0437MakkiIbnHammushQaysi.MushkilIcrabQuran/0437MakkiIbnHammushQaysi.MushkilIcrabQuran.JK000445-ara1",
+      "size_bytes": 1120137,
+      "checksum_sha256": "484242dee2e2c374b69bc5a54f5e167a1856b0c53ebcb72063f85a48df9bd807",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. حاتم صالح الضامن | بيروت | 1405 | مؤسسة الرسالة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0437MakkiIbnHammushQaysi.MushkilIcrabQuran.Shamela0005538-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0437MakkiIbnHammushQaysi/0437MakkiIbnHammushQaysi.MushkilIcrabQuran/0437MakkiIbnHammushQaysi.MushkilIcrabQuran.Shamela0005538-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0437/0437MakkiIbnHammushQaysi.MushkilIcrabQuran.Shamela0005538-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0437MakkiIbnHammushQaysi/0437MakkiIbnHammushQaysi.MushkilIcrabQuran/0437MakkiIbnHammushQaysi.MushkilIcrabQuran.Shamela0005538-ara1",
+      "size_bytes": 1103335,
+      "checksum_sha256": "23a4cb2a1475bc51ad40781551e3fd55ca80793cd6f04a4259e288e0fa7987cd",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. حاتم صالح الضامن | مؤسسة الرسالة - بيروت"
+    }
+  ]
+}

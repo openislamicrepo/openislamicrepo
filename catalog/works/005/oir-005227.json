@@ -1,0 +1,73 @@
+{
+  "id": "oir-005227",
+  "slug": "0852-ibn-hajar-asqalani-tabsir-muntabih",
+  "title": {
+    "canonical": "Tabsir Muntabih",
+    "ar": "تبصير المنتبه بتحرير المشتبه"
+  },
+  "author": {
+    "canonical": "Ibn Hajar al-Asqalani",
+    "ar": "ابن حجر العسقلاني",
+    "tr": "İbn Hacer el-Askalânî"
+  },
+  "aliases": [],
+  "author_death_hijri": 852,
+  "author_death_ce": 1449,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0852IbnHajarCasqalani.TabsirMuntabih.JK009358-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0852IbnHajarCasqalani/0852IbnHajarCasqalani.TabsirMuntabih/0852IbnHajarCasqalani.TabsirMuntabih.JK009358-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0852/0852IbnHajarCasqalani.TabsirMuntabih.JK009358-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0852IbnHajarCasqalani/0852IbnHajarCasqalani.TabsirMuntabih/0852IbnHajarCasqalani.TabsirMuntabih.JK009358-ara1",
+      "size_bytes": 2150138,
+      "checksum_sha256": "4481c80991ba79db81a6a297c1e358ab7d3e111b7f78d3211cc0260b8f9c8c24",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "علي محمد البجاوي ، محمد علي النجار | بيروت / لبنان | لا يوجد | المكتبة العلمية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0852IbnHajarCasqalani.TabsirMuntabih.Shamela0004092-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0852IbnHajarCasqalani/0852IbnHajarCasqalani.TabsirMuntabih/0852IbnHajarCasqalani.TabsirMuntabih.Shamela0004092-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0852/0852IbnHajarCasqalani.TabsirMuntabih.Shamela0004092-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0852IbnHajarCasqalani/0852IbnHajarCasqalani.TabsirMuntabih/0852IbnHajarCasqalani.TabsirMuntabih.Shamela0004092-ara1",
+      "size_bytes": 2078273,
+      "checksum_sha256": "f3554cb0e96e67b8a4a29cf9ffc940ea62672b2e822dcb9c204c2279eb64e6ef",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/863495449 | محمد علي النجار | المكتبة العلمية، بيروت - لبنان"
+    }
+  ]
+}

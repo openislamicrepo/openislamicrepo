@@ -1,0 +1,49 @@
+{
+  "id": "oir-007021",
+  "slug": "1338-muhammad-farid-bey-bahja",
+  "title": {
+    "canonical": "Bahja",
+    "ar": "البهجة التوفيقية في تاريخ مؤسس العائلة الخديوية"
+  },
+  "author": {
+    "canonical": "Muhammad Farid Bey",
+    "ar": "محمد فريد بك"
+  },
+  "aliases": [],
+  "author_death_hijri": 1338,
+  "author_death_ce": 1920,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1338MuhammadFaridBey.Bahja.JK009384-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1338MuhammadFaridBey/1338MuhammadFaridBey.Bahja/1338MuhammadFaridBey.Bahja.JK009384-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1338/1338MuhammadFaridBey.Bahja.JK009384-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1338MuhammadFaridBey/1338MuhammadFaridBey.Bahja/1338MuhammadFaridBey.Bahja.JK009384-ara1.completed",
+      "size_bytes": 624729,
+      "checksum_sha256": "cb0ddea9b7ec9c20067d27aff8800b98223bc594490b26420a78a9d5b7246015",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/1202070964 | د .أحمد زكريا الشلق | القاهرة / مصر | 1426هـ /2005 م | دارالكتب والوثائق القومية"
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "id": "oir-003986",
+  "slug": "0694-muhibb-din-tabari-dhakhair",
+  "title": {
+    "canonical": "Dhakhair",
+    "ar": "ذخائر العقبى في مناقب ذوى القربى"
+  },
+  "author": {
+    "canonical": "Muhibb al-Din al-Tabari",
+    "ar": "محب الدين الطبري"
+  },
+  "aliases": [
+    "ذخائر العقبى"
+  ],
+  "author_death_hijri": 694,
+  "author_death_ce": 1295,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "sira",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0694MuhibbDinTabari.Dhakhair.Shamela0001001-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0694MuhibbDinTabari/0694MuhibbDinTabari.Dhakhair/0694MuhibbDinTabari.Dhakhair.Shamela0001001-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0694/0694MuhibbDinTabari.Dhakhair.Shamela0001001-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0694MuhibbDinTabari/0694MuhibbDinTabari.Dhakhair/0694MuhibbDinTabari.Dhakhair.Shamela0001001-ara1.completed",
+      "size_bytes": 731358,
+      "checksum_sha256": "d21d4c3080279daedecb94f56f376e9ec26de3c9ede55c3e611d3861cc0b30ed",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/4771293947 | 1356 هـ"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0694MuhibbDinTabari.Dhakhair.JK001015-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0694MuhibbDinTabari/0694MuhibbDinTabari.Dhakhair/0694MuhibbDinTabari.Dhakhair.JK001015-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0694/0694MuhibbDinTabari.Dhakhair.JK001015-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0694MuhibbDinTabari/0694MuhibbDinTabari.Dhakhair/0694MuhibbDinTabari.Dhakhair.JK001015-ara1",
+      "size_bytes": 729169,
+      "checksum_sha256": "d3926cb077eaf41176b1fdb3696ecd590e305be2af830625bf326435a48e865b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مصر | دار الكتب المصرية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0694MuhibbDinTabari.Dhakhair.Shia001381-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0694MuhibbDinTabari/0694MuhibbDinTabari.Dhakhair/0694MuhibbDinTabari.Dhakhair.Shia001381-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0694/0694MuhibbDinTabari.Dhakhair.Shia001381-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0694MuhibbDinTabari/0694MuhibbDinTabari.Dhakhair/0694MuhibbDinTabari.Dhakhair.Shia001381-ara1",
+      "size_bytes": 740924,
+      "checksum_sha256": "421f873892c9d081cfb5fa1dc8102c074e5b38ee6f5740f61bb09060d7a02b00",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "1356"
+    }
+  ]
+}

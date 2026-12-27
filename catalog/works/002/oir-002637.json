@@ -1,0 +1,49 @@
+{
+  "id": "oir-002637",
+  "slug": "0491-ibn-muhammad-zaynabi-juz",
+  "title": {
+    "canonical": "Juz",
+    "ar": "جزء طراد بن محمد الزينبي"
+  },
+  "author": {
+    "canonical": "Ibn Muhammad Zaynabi",
+    "ar": "طراد بن محمد بن علي الهاشمي العباسي الزينبي، أبو الفوارس"
+  },
+  "aliases": [],
+  "author_death_hijri": 491,
+  "author_death_ce": 1098,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0491IbnMuhammadZaynabi.Juz.Shamela0030045-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0491IbnMuhammadZaynabi/0491IbnMuhammadZaynabi.Juz/0491IbnMuhammadZaynabi.Juz.Shamela0030045-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0491/0491IbnMuhammadZaynabi.Juz.Shamela0030045-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0491IbnMuhammadZaynabi/0491IbnMuhammadZaynabi.Juz/0491IbnMuhammadZaynabi.Juz.Shamela0030045-ara1",
+      "size_bytes": 8064,
+      "checksum_sha256": "5a5f4ca9d17cb84a9a81e434102815808d25aa71fa00b4aeec9f1ac71d711bb6",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مخطوط نشر في برنامج جوامع الكلم المجاني التابع لموقع الشبكة الإسلامية"
+    }
+  ]
+}

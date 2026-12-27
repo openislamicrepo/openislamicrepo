@@ -1,0 +1,48 @@
+{
+  "id": "oir-007564",
+  "slug": "1374-ahmad-zaki-abu-shadi-atyaf-rabi",
+  "title": {
+    "canonical": "Atyaf Rabi",
+    "ar": "أطياف الربيع"
+  },
+  "author": {
+    "canonical": "Ahmad Zaki Abu Shadi",
+    "ar": "أحمد زكي أبو شادي"
+  },
+  "aliases": [],
+  "author_death_hijri": 1374,
+  "author_death_ce": 1955,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1374AhmadZakiAbuShadi.AtyafRabic.Hindawi040696038-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1374AhmadZakiAbuShadi/1374AhmadZakiAbuShadi.AtyafRabic/1374AhmadZakiAbuShadi.AtyafRabic.Hindawi040696038-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1374/1374AhmadZakiAbuShadi.AtyafRabic.Hindawi040696038-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1374AhmadZakiAbuShadi/1374AhmadZakiAbuShadi.AtyafRabic/1374AhmadZakiAbuShadi.AtyafRabic.Hindawi040696038-ara1",
+      "size_bytes": 247461,
+      "checksum_sha256": "26d70a29185d8ae7b936976607e1272c4de290279485596db99ec55e81eed58d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

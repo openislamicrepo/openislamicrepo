@@ -1,0 +1,73 @@
+{
+  "id": "oir-002648",
+  "slug": "0494-hakim-jushami-tanbih-ghafilin",
+  "title": {
+    "canonical": "Tanbih Ghafilin",
+    "ar": "تنبيه الغافلين عن فضائل الطالبين"
+  },
+  "author": {
+    "canonical": "al-Hakim al-Jushami",
+    "ar": "الحاكم الجشمي"
+  },
+  "aliases": [
+    "تنبيه الغافلين عن فضائل الطالبيين"
+  ],
+  "author_death_hijri": 494,
+  "author_death_ce": 1101,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "sira",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0494HakimJushami.TanbihGhafilin.Shia003691-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0494HakimJushami/0494HakimJushami.TanbihGhafilin/0494HakimJushami.TanbihGhafilin.Shia003691-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0494/0494HakimJushami.TanbihGhafilin.Shia003691-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0494HakimJushami/0494HakimJushami.TanbihGhafilin/0494HakimJushami.TanbihGhafilin.Shia003691-ara1",
+      "size_bytes": 239619,
+      "checksum_sha256": "38e31bf9f3891c77ac6337f196d4cae3f80a98613fd06f3d297dce64dc684d8b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "السيد تحسين آل شبيب الموسوي | 1420 - 2000 م"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0494HakimJushami.TanbihGhafilin.Zaydiyya0000137-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0494HakimJushami/0494HakimJushami.TanbihGhafilin/0494HakimJushami.TanbihGhafilin.Zaydiyya0000137-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0494/0494HakimJushami.TanbihGhafilin.Zaydiyya0000137-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0494HakimJushami/0494HakimJushami.TanbihGhafilin/0494HakimJushami.TanbihGhafilin.Zaydiyya0000137-ara1",
+      "size_bytes": 512810,
+      "checksum_sha256": "89a39145db564b292b71f17c33b18a434900bb3b10f2af319128ad9731e7c491",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

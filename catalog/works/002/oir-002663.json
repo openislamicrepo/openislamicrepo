@@ -1,0 +1,49 @@
+{
+  "id": "oir-002663",
+  "slug": "0499-ibn-bassal-filaha",
+  "title": {
+    "canonical": "Filaha",
+    "ar": "الفلاحة"
+  },
+  "author": {
+    "canonical": "Ibn Bassal",
+    "ar": "ابن بصال"
+  },
+  "aliases": [],
+  "author_death_hijri": 499,
+  "author_death_ce": 1106,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "science",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0499IbnBassal.Filaha.Filaha001-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0499IbnBassal/0499IbnBassal.Filaha/0499IbnBassal.Filaha.Filaha001-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0499/0499IbnBassal.Filaha.Filaha001-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0499IbnBassal/0499IbnBassal.Filaha/0499IbnBassal.Filaha.Filaha001-ara1.mARkdown",
+      "size_bytes": 334636,
+      "checksum_sha256": "7e302f380680ed156bb0cd60d3f73aca1966090715eaf2102d9f8219efdfd090",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "Digital transcription at http://www.filaha.org/index_arabic.html"
+    }
+  ]
+}

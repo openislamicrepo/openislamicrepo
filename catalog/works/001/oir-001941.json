@@ -1,0 +1,95 @@
+{
+  "id": "oir-001941",
+  "slug": "0413-shaykh-mufid-irshad",
+  "title": {
+    "canonical": "Irshad",
+    "ar": "الإرشاد في معرفة حجج الله على العباد"
+  },
+  "author": {
+    "canonical": "Shaykh Mufid",
+    "ar": "الشيخ المفيد"
+  },
+  "aliases": [
+    "الإرشاد"
+  ],
+  "author_death_hijri": 413,
+  "author_death_ce": 1022,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0413ShaykhMufid.Irshad.Masaha001842Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0413ShaykhMufid/0413ShaykhMufid.Irshad/0413ShaykhMufid.Irshad.Masaha001842Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0413/0413ShaykhMufid.Irshad.Masaha001842Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0413ShaykhMufid/0413ShaykhMufid.Irshad/0413ShaykhMufid.Irshad.Masaha001842Vols-ara1",
+      "size_bytes": 1090353,
+      "checksum_sha256": "eef5a3b5f7c84ef3903f0d440795c40b2e9a04989ea75ef7b0282efc6faf208c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0413ShaykhMufid.Irshad.Shia001294Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0413ShaykhMufid/0413ShaykhMufid.Irshad/0413ShaykhMufid.Irshad.Shia001294Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0413/0413ShaykhMufid.Irshad.Shia001294Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0413ShaykhMufid/0413ShaykhMufid.Irshad/0413ShaykhMufid.Irshad.Shia001294Vols-ara1",
+      "size_bytes": 1615639,
+      "checksum_sha256": "8d54fefec481d38e3b0937360a6b31a91e23b5605285faec31bfd233dbdcfd70",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مؤسسة آل البيت عليهم السلام لتحقيق التراث | 1414 - 1993 م"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0413ShaykhMufid.Irshad.Zaydiyya0000306-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0413ShaykhMufid/0413ShaykhMufid.Irshad/0413ShaykhMufid.Irshad.Zaydiyya0000306-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0413/0413ShaykhMufid.Irshad.Zaydiyya0000306-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0413ShaykhMufid/0413ShaykhMufid.Irshad/0413ShaykhMufid.Irshad.Zaydiyya0000306-ara1",
+      "size_bytes": 1513378,
+      "checksum_sha256": "54bb45f23428d57e5deaeb3019a4c183050170a5ea271d029ed1d45108b96f1d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

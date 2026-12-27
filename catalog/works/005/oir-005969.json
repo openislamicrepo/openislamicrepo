@@ -1,0 +1,49 @@
+{
+  "id": "oir-005969",
+  "slug": "1029-bik-zada-mihnat-fikr-tibbi",
+  "title": {
+    "canonical": "Mihnat Fikr Tibbi",
+    "ar": "محنة الفكر الطبي"
+  },
+  "author": {
+    "canonical": "Muhammad ibn Ibrahim Bik Zadah",
+    "ar": "محمد بن ابراهيم بك زاده"
+  },
+  "aliases": [],
+  "author_death_hijri": 1029,
+  "author_death_ce": 1620,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "science",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1029BikZada.MihnatFikrTibbi.AOCP20251104130-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1029BikZada/1029BikZada.MihnatFikrTibbi/1029BikZada.MihnatFikrTibbi.AOCP20251104130-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1029/1029BikZada.MihnatFikrTibbi.AOCP20251104130-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1029BikZada/1029BikZada.MihnatFikrTibbi/1029BikZada.MihnatFikrTibbi.AOCP20251104130-ara1",
+      "size_bytes": 269496,
+      "checksum_sha256": "e4091447823a355d0c4513b8bdecd97a5a0d295106e1df5b2b916376cef01e4d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "uncorrected_ocr": true
+    }
+  ]
+}

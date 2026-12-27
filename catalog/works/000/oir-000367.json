@@ -1,0 +1,72 @@
+{
+  "id": "oir-000367",
+  "slug": "0225-pseudo-ibn-muqaffa-adab-saghir",
+  "title": {
+    "canonical": "Adab Saghir",
+    "ar": "الأدب الصغير"
+  },
+  "author": {
+    "canonical": "Pseudo Ibn Muqaffa",
+    "ar": "عبد الله بن المقفع"
+  },
+  "aliases": [],
+  "author_death_hijri": 225,
+  "author_death_ce": 840,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0225PseudoIbnMuqaffac.AdabSaghir.Shamela0037540-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0225PseudoIbnMuqaffac/0225PseudoIbnMuqaffac.AdabSaghir/0225PseudoIbnMuqaffac.AdabSaghir.Shamela0037540-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0225/0225PseudoIbnMuqaffac.AdabSaghir.Shamela0037540-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0225PseudoIbnMuqaffac/0225PseudoIbnMuqaffac.AdabSaghir/0225PseudoIbnMuqaffac.AdabSaghir.Shamela0037540-ara1.mARkdown",
+      "size_bytes": 60722,
+      "checksum_sha256": "6e74a5867efec7168b65c87a9da3a7ff0f9a9e5a8ddb08392ca4edae20384e56",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دار ابن القيم بالإسكندرية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0225PseudoIbnMuqaffac.AdabSaghir.Shamela0007528BK1-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0225PseudoIbnMuqaffac/0225PseudoIbnMuqaffac.AdabSaghir/0225PseudoIbnMuqaffac.AdabSaghir.Shamela0007528BK1-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0225/0225PseudoIbnMuqaffac.AdabSaghir.Shamela0007528BK1-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0225PseudoIbnMuqaffac/0225PseudoIbnMuqaffac.AdabSaghir/0225PseudoIbnMuqaffac.AdabSaghir.Shamela0007528BK1-ara1",
+      "size_bytes": 63745,
+      "checksum_sha256": "a563708343ba2c780fd2c394eefd2b35d823d92b5886339ceca4fa0c280fd557",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دار صادر - بيروت"
+    }
+  ]
+}

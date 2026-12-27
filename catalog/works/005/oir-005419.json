@@ -1,0 +1,49 @@
+{
+  "id": "oir-005419",
+  "slug": "0902-sakhawi-mutakallimun-fi-rijal",
+  "title": {
+    "canonical": "Mutakallimun Fi Rijal",
+    "ar": "المتكلمون في الرجال"
+  },
+  "author": {
+    "canonical": "al-Sakhawi",
+    "ar": "السخاوي"
+  },
+  "aliases": [],
+  "author_death_hijri": 902,
+  "author_death_ce": 1497,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "rijal",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0902Sakhawi.MutakallimunFiRijal.Shamela0026111-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0902Sakhawi/0902Sakhawi.MutakallimunFiRijal/0902Sakhawi.MutakallimunFiRijal.Shamela0026111-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0902/0902Sakhawi.MutakallimunFiRijal.Shamela0026111-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0902Sakhawi/0902Sakhawi.MutakallimunFiRijal/0902Sakhawi.MutakallimunFiRijal.Shamela0026111-ara1",
+      "size_bytes": 20882,
+      "checksum_sha256": "33e3a907ed15ca0f57a2b6354bda99ecc1562b87f8ec38498caef7d835049fa8",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الفتاح أبو غدة | دار البشائر - بيروت"
+    }
+  ]
+}

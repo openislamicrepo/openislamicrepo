@@ -1,0 +1,49 @@
+{
+  "id": "oir-006104",
+  "slug": "1070-muhammad-kibrit-siraj-munir",
+  "title": {
+    "canonical": "Siraj Munir",
+    "ar": "السراج المنير شرح الجامع الصغير في حديث البشير النذير"
+  },
+  "author": {
+    "canonical": "Muhammad Kibrit",
+    "ar": "محمّد كبريت الحسيني المدني"
+  },
+  "aliases": [],
+  "author_death_hijri": 1070,
+  "author_death_ce": 1660,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith-commentary",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1070MuhammadKibrit.SirajMunir.Sham19Y0018272-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1070MuhammadKibrit/1070MuhammadKibrit.SirajMunir/1070MuhammadKibrit.SirajMunir.Sham19Y0018272-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1070/1070MuhammadKibrit.SirajMunir.Sham19Y0018272-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1070MuhammadKibrit/1070MuhammadKibrit.SirajMunir/1070MuhammadKibrit.SirajMunir.Sham19Y0018272-ara1",
+      "size_bytes": 6574868,
+      "checksum_sha256": "7c7f9683851072844fdc33107c0c40c5f8810e9d68e5d241517f920e1749d241",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "بدون"
+    }
+  ]
+}

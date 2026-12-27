@@ -1,0 +1,48 @@
+{
+  "id": "oir-006909",
+  "slug": "1331-ibn-amin-shinqiti-muallaqat-ashar",
+  "title": {
+    "canonical": "Muallaqat Ashar",
+    "ar": "المعلقات العشر وأخبار شعرائها"
+  },
+  "author": {
+    "canonical": "Ibn Amin Shinqiti",
+    "ar": "أحمد بن الأمين الشنقيطي"
+  },
+  "aliases": [],
+  "author_death_hijri": 1331,
+  "author_death_ce": 1913,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1331IbnAminShinqiti.MucallaqatCashar.Hindawi039141640-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1331IbnAminShinqiti/1331IbnAminShinqiti.MucallaqatCashar/1331IbnAminShinqiti.MucallaqatCashar.Hindawi039141640-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1331/1331IbnAminShinqiti.MucallaqatCashar.Hindawi039141640-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1331IbnAminShinqiti/1331IbnAminShinqiti.MucallaqatCashar/1331IbnAminShinqiti.MucallaqatCashar.Hindawi039141640-ara1",
+      "size_bytes": 212628,
+      "checksum_sha256": "c15f059a2b48dbfe52ccf7b9d3114d3f9d2a41c10db76657c1891d8f46fa876b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "oir-003752",
+  "slug": "0660-ibn-adim-insaf",
+  "title": {
+    "canonical": "Insaf",
+    "ar": "الإنصاف والتحري في دفع الظلم والتجري، عن أبي العلاء المعري"
+  },
+  "author": {
+    "canonical": "Ibn al-Adim",
+    "ar": "ابن العديم"
+  },
+  "aliases": [],
+  "author_death_hijri": 660,
+  "author_death_ce": 1262,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "science",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0660IbnCadim.Insaf.ShamAY0035833-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0660IbnCadim/0660IbnCadim.Insaf/0660IbnCadim.Insaf.ShamAY0035833-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0660/0660IbnCadim.Insaf.ShamAY0035833-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0660IbnCadim/0660IbnCadim.Insaf/0660IbnCadim.Insaf.ShamAY0035833-ara1",
+      "size_bytes": 196674,
+      "checksum_sha256": "36a467ca32fcd47a8c3783744fcc5f0c708e960729d10621ebc26f6a35e8d677",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

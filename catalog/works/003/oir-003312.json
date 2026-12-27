@@ -1,0 +1,74 @@
+{
+  "id": "oir-003312",
+  "slug": "0600-abu-baqa-hilli-manaqib-mazyadiyya",
+  "title": {
+    "canonical": "Manaqib Mazyadiyya",
+    "ar": "المناقب المزيدية"
+  },
+  "author": {
+    "canonical": "Abu Baqa Hilli",
+    "ar": "أبو البقاء الحلي"
+  },
+  "aliases": [
+    "المناقب المزيدية في أخبار الملوك الأسدية"
+  ],
+  "author_death_hijri": 600,
+  "author_death_ce": 1204,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0600AbuBaqaHilli.ManaqibMazyadiyya.JK009228-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0600AbuBaqaHilli/0600AbuBaqaHilli.ManaqibMazyadiyya/0600AbuBaqaHilli.ManaqibMazyadiyya.JK009228-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0600/0600AbuBaqaHilli.ManaqibMazyadiyya.JK009228-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0600AbuBaqaHilli/0600AbuBaqaHilli.ManaqibMazyadiyya/0600AbuBaqaHilli.ManaqibMazyadiyya.JK009228-ara1",
+      "size_bytes": 847570,
+      "checksum_sha256": "e84f82989f710e752351ad6204a26217bf6c90805e338cfd20a1ff19cbc47125",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. صالح درادكة و د.محمد عبد القادر خريسات | عمان / الأردن | 1984م | مكتبة الرسالة الحديثة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0600AbuBaqaHilli.ManaqibMazyadiyya.Shamela0030797-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0600AbuBaqaHilli/0600AbuBaqaHilli.ManaqibMazyadiyya/0600AbuBaqaHilli.ManaqibMazyadiyya.Shamela0030797-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0600/0600AbuBaqaHilli.ManaqibMazyadiyya.Shamela0030797-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0600AbuBaqaHilli/0600AbuBaqaHilli.ManaqibMazyadiyya/0600AbuBaqaHilli.ManaqibMazyadiyya.Shamela0030797-ara1",
+      "size_bytes": 828714,
+      "checksum_sha256": "4a96d04ffca73c2fa5c61bb56e57ec30f67c025f1e5a0b2fbf75295cd4f54bef",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "(محمد عبد القادر خريسات، صالح موسى درادكة) (كلية الآداب - الجامعة الأردنية) | مكتبة الرسالة الحديثة، عمان"
+    }
+  ]
+}

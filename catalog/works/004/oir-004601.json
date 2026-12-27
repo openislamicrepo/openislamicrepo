@@ -1,0 +1,72 @@
+{
+  "id": "oir-004601",
+  "slug": "0758-maryam-sitt-qudat-hanbaliyya-musnad",
+  "title": {
+    "canonical": "Musnad",
+    "ar": "مسند أمة الله مريم بنت عبد الرحمن الحنبلية"
+  },
+  "author": {
+    "canonical": "Maryam Sitt Qudat Hanbaliyya",
+    "ar": "مريم الحنبلية"
+  },
+  "aliases": [],
+  "author_death_hijri": 758,
+  "author_death_ce": 1357,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0758MaryamSittQudatHanbaliyya.Musnad.JK000571-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0758MaryamSittQudatHanbaliyya/0758MaryamSittQudatHanbaliyya.Musnad/0758MaryamSittQudatHanbaliyya.Musnad.JK000571-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0758/0758MaryamSittQudatHanbaliyya.Musnad.JK000571-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0758MaryamSittQudatHanbaliyya/0758MaryamSittQudatHanbaliyya.Musnad/0758MaryamSittQudatHanbaliyya.Musnad.JK000571-ara1",
+      "size_bytes": 14972,
+      "checksum_sha256": "16c26027e5a866c15f37bd56d7260657b80d523263e81200f76cab0ad0f7ac30",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مجدي السيد إبراهيم | القاهرة | مكتبة القرآن"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0758MaryamSittQudatHanbaliyya.Musnad.Shamela0005680-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0758MaryamSittQudatHanbaliyya/0758MaryamSittQudatHanbaliyya.Musnad/0758MaryamSittQudatHanbaliyya.Musnad.Shamela0005680-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0758/0758MaryamSittQudatHanbaliyya.Musnad.Shamela0005680-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0758MaryamSittQudatHanbaliyya/0758MaryamSittQudatHanbaliyya.Musnad/0758MaryamSittQudatHanbaliyya.Musnad.Shamela0005680-ara1",
+      "size_bytes": 15134,
+      "checksum_sha256": "527abcc673ec2d3da47cdab4f1dd951fafc81b6383eed368e48541b2f681ef0d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مجدي السيد إبراهيم | مكتبة القرآن - القاهرة"
+    }
+  ]
+}

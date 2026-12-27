@@ -1,0 +1,49 @@
+{
+  "id": "oir-000651",
+  "slug": "0271-ibn-sinan-qazzaz-juz-min-hadith",
+  "title": {
+    "canonical": "Juz Min Hadith",
+    "ar": "جزء من أحاديث القزاز عن شيوخه"
+  },
+  "author": {
+    "canonical": "Ibn Sinan Qazzaz",
+    "ar": "محمد بن سنان بن يزيد، أبو الحسن القزاز البصري"
+  },
+  "aliases": [],
+  "author_death_hijri": 271,
+  "author_death_ce": 884,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0271IbnSinanQazzaz.JuzMinHadith.Shamela0009399-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0271IbnSinanQazzaz/0271IbnSinanQazzaz.JuzMinHadith/0271IbnSinanQazzaz.JuzMinHadith.Shamela0009399-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0271/0271IbnSinanQazzaz.JuzMinHadith.Shamela0009399-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0271IbnSinanQazzaz/0271IbnSinanQazzaz.JuzMinHadith/0271IbnSinanQazzaz.JuzMinHadith.Shamela0009399-ara1",
+      "size_bytes": 17860,
+      "checksum_sha256": "55f3aad4dd64bd66aeadf5333a38a0feadd988997dd0bb807a6c03da84ade72b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "خلاف محمود عبد السميع | دار الكتب العلمية، بيروت - لبنان"
+    }
+  ]
+}

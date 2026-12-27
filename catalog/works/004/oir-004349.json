@@ -1,0 +1,72 @@
+{
+  "id": "oir-004349",
+  "slug": "0734-ibn-qaddah-hawari-masail-fiqhiyya",
+  "title": {
+    "canonical": "Masail Fiqhiyya",
+    "ar": "المسائل الفقهية"
+  },
+  "author": {
+    "canonical": "Ibn Qaddah Hawari",
+    "ar": "أبو علي عمر بن قداح الهواري"
+  },
+  "aliases": [],
+  "author_death_hijri": 734,
+  "author_death_ce": 1334,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0734IbnQaddahHawari.MasailFiqhiyya.JK006902-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0734IbnQaddahHawari/0734IbnQaddahHawari.MasailFiqhiyya/0734IbnQaddahHawari.MasailFiqhiyya.JK006902-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0734/0734IbnQaddahHawari.MasailFiqhiyya.JK006902-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0734IbnQaddahHawari/0734IbnQaddahHawari.MasailFiqhiyya/0734IbnQaddahHawari.MasailFiqhiyya.JK006902-ara1",
+      "size_bytes": 89503,
+      "checksum_sha256": "adeeccaa187a4b8a5e993f2def45dc06f7267b35fc7a2c29e0d2c603b303293d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد بن الهادي أبو الأجفان | مالطا | 1996م | مركز المصطفى للدراسات الإسلامية ( منشورات ELGA)"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0734IbnQaddahHawari.MasailFiqhiyya.Shamela0006255-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0734IbnQaddahHawari/0734IbnQaddahHawari.MasailFiqhiyya/0734IbnQaddahHawari.MasailFiqhiyya.Shamela0006255-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0734/0734IbnQaddahHawari.MasailFiqhiyya.Shamela0006255-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0734IbnQaddahHawari/0734IbnQaddahHawari.MasailFiqhiyya/0734IbnQaddahHawari.MasailFiqhiyya.Shamela0006255-ara1",
+      "size_bytes": 92371,
+      "checksum_sha256": "4900e9d4357e0cfa12284d4cfdf9b8e77b916a1bfb4193aebb6e0f017c76cdb7",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد بن الهادي أبو الأجفان | مركز المصطفى للدراسات الإسلامية (منشورات ELGA) - مالطا"
+    }
+  ]
+}

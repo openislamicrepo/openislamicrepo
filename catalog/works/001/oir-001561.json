@@ -1,0 +1,48 @@
+{
+  "id": "oir-001561",
+  "slug": "0376-sawirus-ibn-muqaffa-majami-m",
+  "title": {
+    "canonical": "Majami M",
+    "ar": "كتاب المجامع (جزء في المعهد القبطي في القاهر)"
+  },
+  "author": {
+    "canonical": "Sawirus Ibn Muqaffa",
+    "ar": "سويروس بن المقفع"
+  },
+  "aliases": [],
+  "author_death_hijri": 376,
+  "author_death_ce": 986,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0376SawirusIbnMuqaffac.MajamicCM.Tertullian001-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0376SawirusIbnMuqaffac/0376SawirusIbnMuqaffac.MajamicCM/0376SawirusIbnMuqaffac.MajamicCM.Tertullian001-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0376/0376SawirusIbnMuqaffac.MajamicCM.Tertullian001-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0376SawirusIbnMuqaffac/0376SawirusIbnMuqaffac.MajamicCM/0376SawirusIbnMuqaffac.MajamicCM.Tertullian001-ara1",
+      "size_bytes": 13065,
+      "checksum_sha256": "2e5a6f6ce4e7a3bc565b379e8277b08d6e5f05f0e6a0466c9a6bffa6de8c4b78",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

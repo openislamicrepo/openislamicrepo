@@ -1,0 +1,75 @@
+{
+  "id": "oir-000431",
+  "slug": "0241-ibn-hanbal-radd-ala-zanadiqa",
+  "title": {
+    "canonical": "Radd Ala Zanadiqa",
+    "ar": "الرد على الجهمية والزنادقة"
+  },
+  "author": {
+    "canonical": "Ahmad ibn Hanbal",
+    "ar": "أحمد بن حنبل",
+    "tr": "İmam Ahmed b. Hanbel"
+  },
+  "aliases": [
+    "الرد على الزنادقة والجهمية"
+  ],
+  "author_death_hijri": 241,
+  "author_death_ce": 855,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0241IbnHanbal.RaddCalaZanadiqa.Shamela0007623-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0241IbnHanbal/0241IbnHanbal.RaddCalaZanadiqa/0241IbnHanbal.RaddCalaZanadiqa.Shamela0007623-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0241/0241IbnHanbal.RaddCalaZanadiqa.Shamela0007623-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0241IbnHanbal/0241IbnHanbal.RaddCalaZanadiqa/0241IbnHanbal.RaddCalaZanadiqa.Shamela0007623-ara1.completed",
+      "size_bytes": 98644,
+      "checksum_sha256": "795f4043b583678ded53422b7314cfed663834022cc597913be1ece8530c7556",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "صبري بن سلامة شاهين | Riyadh | 1424 | دار الثبات للنشر والتوزيع"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0241IbnHanbal.RaddCalaZanadiqa.JK000341-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0241IbnHanbal/0241IbnHanbal.RaddCalaZanadiqa/0241IbnHanbal.RaddCalaZanadiqa.JK000341-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0241/0241IbnHanbal.RaddCalaZanadiqa.JK000341-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0241IbnHanbal/0241IbnHanbal.RaddCalaZanadiqa/0241IbnHanbal.RaddCalaZanadiqa.JK000341-ara1",
+      "size_bytes": 87810,
+      "checksum_sha256": "890faaff34f63f239d211ffe9a46348398d3100d5a79de2f4411675335e06d38",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد حسن راشد | القاهرة | 1393 | المطبعة السلفية"
+    }
+  ]
+}

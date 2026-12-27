@@ -1,0 +1,96 @@
+{
+  "id": "oir-001389",
+  "slug": "0357-ibn-muhammad-kinani-juz-bitaqa",
+  "title": {
+    "canonical": "Juz Bitaqa",
+    "ar": "جزء البطاقة"
+  },
+  "author": {
+    "canonical": "Ibn Muhammad Kinani",
+    "ar": "حمزة بن محمد بن علي بن العباس، أبو القاسم الكناني المصري"
+  },
+  "aliases": [
+    "جزء البطاقة للحافظ أبي القاسم الكناني"
+  ],
+  "author_death_hijri": 357,
+  "author_death_ce": 968,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0357IbnMuhammadKinani.JuzBitaqa.JK000491-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0357IbnMuhammadKinani/0357IbnMuhammadKinani.JuzBitaqa/0357IbnMuhammadKinani.JuzBitaqa.JK000491-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0357/0357IbnMuhammadKinani.JuzBitaqa.JK000491-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0357IbnMuhammadKinani/0357IbnMuhammadKinani.JuzBitaqa/0357IbnMuhammadKinani.JuzBitaqa.JK000491-ara1",
+      "size_bytes": 16045,
+      "checksum_sha256": "699eb503dd46b7559d464ab9baa6d3a5e264d1795e4b54b0c6ed44f34ff78eb8",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الرزاق بن عبد المحسن العباد البدر | الرياض | 1412 - 1992 | مكتبة دار السلام"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0357IbnMuhammadKinani.JuzBitaqa.ShamAY0033620-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0357IbnMuhammadKinani/0357IbnMuhammadKinani.JuzBitaqa/0357IbnMuhammadKinani.JuzBitaqa.ShamAY0033620-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0357/0357IbnMuhammadKinani.JuzBitaqa.ShamAY0033620-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0357IbnMuhammadKinani/0357IbnMuhammadKinani.JuzBitaqa/0357IbnMuhammadKinani.JuzBitaqa.ShamAY0033620-ara1",
+      "size_bytes": 52722,
+      "checksum_sha256": "47d89f8f6c540ee190782bb32111edddadd1aad8cfbc388c83774e8777aaadd3",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0357IbnMuhammadKinani.JuzBitaqa.Shamela0013100-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0357IbnMuhammadKinani/0357IbnMuhammadKinani.JuzBitaqa/0357IbnMuhammadKinani.JuzBitaqa.Shamela0013100-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0357/0357IbnMuhammadKinani.JuzBitaqa.Shamela0013100-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0357IbnMuhammadKinani/0357IbnMuhammadKinani.JuzBitaqa/0357IbnMuhammadKinani.JuzBitaqa.Shamela0013100-ara1",
+      "size_bytes": 15573,
+      "checksum_sha256": "771cb46477e7feaba4fae9c8210fcf73b452182d5887fbc2c0ecd96ea87e7975",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الرزاق بن عبد المحسن العباد البدر | مكتبة دار السلام - الرياض"
+    }
+  ]
+}

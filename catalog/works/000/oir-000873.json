@@ -1,0 +1,71 @@
+{
+  "id": "oir-000873",
+  "slug": "0296-muhammad-ibn-jarrah-man-ismuh-amr",
+  "title": {
+    "canonical": "Man Ismuh Amr",
+    "ar": "من اسمه عمرو من الشعراء"
+  },
+  "author": {
+    "canonical": "Muhammad Ibn Jarrah",
+    "ar": "أبو عبد الله محمد بن داود بن الجراح"
+  },
+  "aliases": [],
+  "author_death_hijri": 296,
+  "author_death_ce": 909,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0296MuhammadIbnJarrah.ManIsmuhCamr.JK009209-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0296MuhammadIbnJarrah/0296MuhammadIbnJarrah.ManIsmuhCamr/0296MuhammadIbnJarrah.ManIsmuhCamr.JK009209-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0296/0296MuhammadIbnJarrah.ManIsmuhCamr.JK009209-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0296MuhammadIbnJarrah/0296MuhammadIbnJarrah.ManIsmuhCamr/0296MuhammadIbnJarrah.ManIsmuhCamr.JK009209-ara1",
+      "size_bytes": 175502,
+      "checksum_sha256": "1b622d34173e0192d41ddd308adea9cbd2cd5ab497f3b78eccd05c4471345ead",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد العزيز بن ناصر المانع | القاهرة | 1991م | مكتبة الخانجي"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0296MuhammadIbnJarrah.ManIsmuhCamr.Shamela0000677-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0296MuhammadIbnJarrah/0296MuhammadIbnJarrah.ManIsmuhCamr/0296MuhammadIbnJarrah.ManIsmuhCamr.Shamela0000677-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0296/0296MuhammadIbnJarrah.ManIsmuhCamr.Shamela0000677-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0296MuhammadIbnJarrah/0296MuhammadIbnJarrah.ManIsmuhCamr/0296MuhammadIbnJarrah.ManIsmuhCamr.Shamela0000677-ara1",
+      "size_bytes": 173316,
+      "checksum_sha256": "876d00b59abf6a41aa688098e82881eadac0d71a71d74bc6b5601d04e52edad6",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

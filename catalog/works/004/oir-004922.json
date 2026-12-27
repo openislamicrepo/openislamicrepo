@@ -1,0 +1,71 @@
+{
+  "id": "oir-004922",
+  "slug": "0805-bahram-damiri-shamil-fi-fiqh-malik",
+  "title": {
+    "canonical": "Shamil Fi Fiqh Malik",
+    "ar": "الشامل في فقه الإمام مالك"
+  },
+  "author": {
+    "canonical": "Bahram Damiri",
+    "ar": "الدميري، بهرام"
+  },
+  "aliases": [],
+  "author_death_hijri": 805,
+  "author_death_ce": 1403,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0805BahramDamiri.ShamilFiFiqhMalik.Sham19Y0013234-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0805BahramDamiri/0805BahramDamiri.ShamilFiFiqhMalik/0805BahramDamiri.ShamilFiFiqhMalik.Sham19Y0013234-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0805/0805BahramDamiri.ShamilFiFiqhMalik.Sham19Y0013234-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0805BahramDamiri/0805BahramDamiri.ShamilFiFiqhMalik/0805BahramDamiri.ShamilFiFiqhMalik.Sham19Y0013234-ara1",
+      "size_bytes": 1954102,
+      "checksum_sha256": "585965e02b2694270a1600a5144922d0fba39f20c1aea9bac6604928da8c575b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الأولى، 1429ه - 2008م | مركز نجيبويه للمخطوطات وخدمة التراث"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0805BahramDamiri.ShamilFiFiqhMalik.ShamAY0034233-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0805BahramDamiri/0805BahramDamiri.ShamilFiFiqhMalik/0805BahramDamiri.ShamilFiFiqhMalik.ShamAY0034233-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0805/0805BahramDamiri.ShamilFiFiqhMalik.ShamAY0034233-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0805BahramDamiri/0805BahramDamiri.ShamilFiFiqhMalik/0805BahramDamiri.ShamilFiFiqhMalik.ShamAY0034233-ara1",
+      "size_bytes": 2220375,
+      "checksum_sha256": "567273b4c491ec8c106ab9c4ab46e5af12eac0d153d12469d0ec1a140cb38fab",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

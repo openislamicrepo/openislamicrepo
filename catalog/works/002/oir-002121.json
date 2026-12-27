@@ -1,0 +1,48 @@
+{
+  "id": "oir-002121",
+  "slug": "0430-abu-nuaym-isbahani-ahadith-musnada",
+  "title": {
+    "canonical": "Ahadith Musnada",
+    "ar": "أحاديث مسندة في أبواب القضاء"
+  },
+  "author": {
+    "canonical": "al-Isbahani",
+    "ar": "الاصبهاني"
+  },
+  "aliases": [],
+  "author_death_hijri": 430,
+  "author_death_ce": 1039,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0430AbuNucaymIsbahani.AhadithMusnada.Shamela0009853-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0430AbuNucaymIsbahani/0430AbuNucaymIsbahani.AhadithMusnada/0430AbuNucaymIsbahani.AhadithMusnada.Shamela0009853-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0430/0430AbuNucaymIsbahani.AhadithMusnada.Shamela0009853-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0430AbuNucaymIsbahani/0430AbuNucaymIsbahani.AhadithMusnada/0430AbuNucaymIsbahani.AhadithMusnada.Shamela0009853-ara1",
+      "size_bytes": 44611,
+      "checksum_sha256": "6673782a35906f131db0482d660064bf760a4f35501f3ce3e705bf861f480fab",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

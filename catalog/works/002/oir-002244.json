@@ -1,0 +1,72 @@
+{
+  "id": "oir-002244",
+  "slug": "0444-abu-amr-dani-sunan-warida",
+  "title": {
+    "canonical": "Sunan Warida",
+    "ar": "السنن الواردة في الفتن وغوائلها والساعة وأشراطها"
+  },
+  "author": {
+    "canonical": "Abu Amr Dani",
+    "ar": "عثمان بن سعيد بن عثمان بن عمر أبو عمرو الداني"
+  },
+  "aliases": [],
+  "author_death_hijri": 444,
+  "author_death_ce": 1052,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0444AbuCamrDani.SunanWarida.JK000020-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0444AbuCamrDani/0444AbuCamrDani.SunanWarida/0444AbuCamrDani.SunanWarida.JK000020-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0444/0444AbuCamrDani.SunanWarida.JK000020-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0444AbuCamrDani/0444AbuCamrDani.SunanWarida/0444AbuCamrDani.SunanWarida.JK000020-ara1",
+      "size_bytes": 528074,
+      "checksum_sha256": "4f898da25593f53f572e300bcc290d9764aae5c7fa09a66a520388ec6a8be397",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. ضاء الله بن محمد إدريس المباركفوري | الرياض | 1416 | دار العاصمة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0444AbuCamrDani.SunanWarida.Shamela0013034-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0444AbuCamrDani/0444AbuCamrDani.SunanWarida/0444AbuCamrDani.SunanWarida.Shamela0013034-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0444/0444AbuCamrDani.SunanWarida.Shamela0013034-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0444AbuCamrDani/0444AbuCamrDani.SunanWarida/0444AbuCamrDani.SunanWarida.Shamela0013034-ara1",
+      "size_bytes": 559958,
+      "checksum_sha256": "df98300042c58fc9b6267e243a6432579b715353e38d5eb9a416399e9cf0f7a9",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. رضاء الله بن محمد إدريس المباركفوري | دار العاصمة - الرياض"
+    }
+  ]
+}

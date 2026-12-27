@@ -1,0 +1,50 @@
+{
+  "id": "oir-004218",
+  "slug": "0728-ibn-taymiyya-intisar",
+  "title": {
+    "canonical": "Intisar",
+    "ar": "الانتصار لأهل الأثر (المطبوع باسم: نقض المنطق)"
+  },
+  "author": {
+    "canonical": "Taqi al-Din ibn Taymiyya",
+    "ar": "تقي الدين ابن تيمية",
+    "tr": "Takıyyüddin İbn Teymiyye"
+  },
+  "aliases": [],
+  "author_death_hijri": 728,
+  "author_death_ce": 1328,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "philosophy",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0728IbnTaymiyya.Intisar.ShamAY0038316-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0728IbnTaymiyya/0728IbnTaymiyya.Intisar/0728IbnTaymiyya.Intisar.ShamAY0038316-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0728/0728IbnTaymiyya.Intisar.ShamAY0038316-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0728IbnTaymiyya/0728IbnTaymiyya.Intisar/0728IbnTaymiyya.Intisar.ShamAY0038316-ara1",
+      "size_bytes": 511424,
+      "checksum_sha256": "e8810bb219bac5b46cfba417cf7575f3283d4c5e0117e55586e561d85951726e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الرحمن بن حسن قائد | الأولى، 1435 ه | دار عالم الفوائد - مكة المكرمة"
+    }
+  ]
+}

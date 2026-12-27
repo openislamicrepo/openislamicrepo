@@ -1,0 +1,48 @@
+{
+  "id": "oir-001993",
+  "slug": "0415-qadi-abd-jabbar-sharh-usul-khamsa",
+  "title": {
+    "canonical": "Sharh Usul Khamsa"
+  },
+  "author": {
+    "canonical": "al-QadiAbd al-Jabbar",
+    "ar": "القاضيعبد الجبار"
+  },
+  "aliases": [],
+  "author_death_hijri": 415,
+  "author_death_ce": 1024,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0415QadiCabdJabbar.SharhUsulKhamsa.Rafed0003424-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0415QadiCabdJabbar/0415QadiCabdJabbar.SharhUsulKhamsa/0415QadiCabdJabbar.SharhUsulKhamsa.Rafed0003424-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0415/0415QadiCabdJabbar.SharhUsulKhamsa.Rafed0003424-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0415QadiCabdJabbar/0415QadiCabdJabbar.SharhUsulKhamsa/0415QadiCabdJabbar.SharhUsulKhamsa.Rafed0003424-ara1",
+      "size_bytes": 1606026,
+      "checksum_sha256": "67f3af518c40c35605ad1581be96646610065c2acfa2816dfb819354355f79be",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "1 | دار إحياء التراث العربي للطباعة والنشر والتوزيع"
+    }
+  ]
+}

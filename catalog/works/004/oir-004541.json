@@ -1,0 +1,75 @@
+{
+  "id": "oir-004541",
+  "slug": "0751-ibn-qayyim-jawziyya-asma-muallafat-ibn-taymiya",
+  "title": {
+    "canonical": "Asma Muallafat Ibn Taymiya",
+    "ar": "مؤلفات ابن تيمية"
+  },
+  "author": {
+    "canonical": "Ibn Qayyim al-Jawziyya",
+    "ar": "ابن قيم الجوزية",
+    "tr": "İbn Kayyim el-Cevziyye"
+  },
+  "aliases": [
+    "أسماء مؤلفات شيخ الإسلام ابن تيمية"
+  ],
+  "author_death_hijri": 751,
+  "author_death_ce": 1350,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "bibliography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0751IbnQayyimJawziyya.AsmaMuallafatIbnTaymiya.JK000093-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0751IbnQayyimJawziyya/0751IbnQayyimJawziyya.AsmaMuallafatIbnTaymiya/0751IbnQayyimJawziyya.AsmaMuallafatIbnTaymiya.JK000093-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0751/0751IbnQayyimJawziyya.AsmaMuallafatIbnTaymiya.JK000093-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0751IbnQayyimJawziyya/0751IbnQayyimJawziyya.AsmaMuallafatIbnTaymiya/0751IbnQayyimJawziyya.AsmaMuallafatIbnTaymiya.JK000093-ara1",
+      "size_bytes": 33614,
+      "checksum_sha256": "a38b21df030ee717170e66af70880327c8c8b89a6d5ff85a6b6756d3a70dbf54",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. صلاح الدين المنجد | بيروت | 1403 - 1983 | دار الكتاب الجديد"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0751IbnQayyimJawziyya.AsmaMuallafatIbnTaymiya.Shamela0010713-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0751IbnQayyimJawziyya/0751IbnQayyimJawziyya.AsmaMuallafatIbnTaymiya/0751IbnQayyimJawziyya.AsmaMuallafatIbnTaymiya.Shamela0010713-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0751/0751IbnQayyimJawziyya.AsmaMuallafatIbnTaymiya.Shamela0010713-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0751IbnQayyimJawziyya/0751IbnQayyimJawziyya.AsmaMuallafatIbnTaymiya/0751IbnQayyimJawziyya.AsmaMuallafatIbnTaymiya.Shamela0010713-ara1",
+      "size_bytes": 35938,
+      "checksum_sha256": "f6a63de90114d8e62c73faf0ce0f1628232fc2bf2ae720ef2a39c30c60fdf9f5",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. صلاح الدين المنجد | دار الكتاب الجديد - بيروت"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "oir-007088",
+  "slug": "1344-salim-sarkis-gharaib-maktubji",
+  "title": {
+    "canonical": "Gharaib Maktubji",
+    "ar": "غرائب المكتوبجي"
+  },
+  "author": {
+    "canonical": "Salim Sarkis",
+    "ar": "سليم سركيس"
+  },
+  "aliases": [],
+  "author_death_hijri": 1344,
+  "author_death_ce": 1926,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1344SalimSarkis.GharaibMaktubji.Hindawi025194053-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1344SalimSarkis/1344SalimSarkis.GharaibMaktubji/1344SalimSarkis.GharaibMaktubji.Hindawi025194053-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1344/1344SalimSarkis.GharaibMaktubji.Hindawi025194053-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1344SalimSarkis/1344SalimSarkis.GharaibMaktubji/1344SalimSarkis.GharaibMaktubji.Hindawi025194053-ara1",
+      "size_bytes": 133779,
+      "checksum_sha256": "f68b181f8553a68af769af9bb8ad5587e02662170193f8b34a508046e5121d25",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "oir-005445",
+  "slug": "0909-ibn-mabrid-bahr-damm",
+  "title": {
+    "canonical": "Bahr Damm",
+    "ar": "بحر الدم فيمن تكلم فيه الإمام أحمد بمدح أو ذم"
+  },
+  "author": {
+    "canonical": "Ibn al-Mabrid",
+    "ar": "ابن المبرد، ابن عبد الهادي"
+  },
+  "aliases": [
+    "بحر الدم (في من مدحه أحمد أو ذمه)"
+  ],
+  "author_death_hijri": 909,
+  "author_death_ce": 1504,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "rijal",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0909IbnMabrid.BahrDamm.Shamela0002994-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0909IbnMabrid/0909IbnMabrid.BahrDamm/0909IbnMabrid.BahrDamm.Shamela0002994-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0909/0909IbnMabrid.BahrDamm.Shamela0002994-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0909IbnMabrid/0909IbnMabrid.BahrDamm/0909IbnMabrid.BahrDamm.Shamela0002994-ara1",
+      "size_bytes": 325252,
+      "checksum_sha256": "3b123e219647563ad5e7bd535058947420b34c6942716b64273e8b8e19a456be",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الدكتورة روحية عبد الرحمن السويفي | دار الكتب العلمية، بيروت - لبنان"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0909IbnMabrid.BahrDamm.Shia003349-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0909IbnMabrid/0909IbnMabrid.BahrDamm/0909IbnMabrid.BahrDamm.Shia003349-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0909/0909IbnMabrid.BahrDamm.Shia003349-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0909IbnMabrid/0909IbnMabrid.BahrDamm/0909IbnMabrid.BahrDamm.Shia003349-ara1",
+      "size_bytes": 499306,
+      "checksum_sha256": "c60524ab697fd20f46a7eb69719ed3169bf489e1a6c5327a6eca2ecc4db9ad8f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "تحقيق وتعليق : الدكتورة روحية عبد الرحمن السويفي | 1413 - 1992 م"
+    }
+  ]
+}

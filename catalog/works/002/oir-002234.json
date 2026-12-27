@@ -1,0 +1,74 @@
+{
+  "id": "oir-002234",
+  "slug": "0444-abu-amr-dani-ahruf-saba",
+  "title": {
+    "canonical": "Ahruf Saba",
+    "ar": "الأحرف السبعة"
+  },
+  "author": {
+    "canonical": "Abu Amr Dani",
+    "ar": "عثمان بن سعيد بن عثمان بن عمر أبو عمرو الداني"
+  },
+  "aliases": [
+    "الأحرف السبعة للقرآن"
+  ],
+  "author_death_hijri": 444,
+  "author_death_ce": 1052,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "ulum-al-quran",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0444AbuCamrDani.AhrufSabca.JK000453-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0444AbuCamrDani/0444AbuCamrDani.AhrufSabca/0444AbuCamrDani.AhrufSabca.JK000453-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0444/0444AbuCamrDani.AhrufSabca.JK000453-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0444AbuCamrDani/0444AbuCamrDani.AhrufSabca/0444AbuCamrDani.AhrufSabca.JK000453-ara1",
+      "size_bytes": 56254,
+      "checksum_sha256": "19c43922e724f5a341de77c17c37099353e240dc01883f6197fd78bb7ea33f31",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. عبد المهيمن طحان | مكة المكرمة | 1408 | مكتبة المنارة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0444AbuCamrDani.AhrufSabca.Shamela0005526-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0444AbuCamrDani/0444AbuCamrDani.AhrufSabca/0444AbuCamrDani.AhrufSabca.Shamela0005526-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0444/0444AbuCamrDani.AhrufSabca.Shamela0005526-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0444AbuCamrDani/0444AbuCamrDani.AhrufSabca/0444AbuCamrDani.AhrufSabca.Shamela0005526-ara1",
+      "size_bytes": 55589,
+      "checksum_sha256": "d0fa369687511b4b70c67541478f50a098678f5d8a9dd8146c7754e573e63bb6",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. عبد المهيمن طحان | مكتبة المنارة - مكة المكرمة"
+    }
+  ]
+}

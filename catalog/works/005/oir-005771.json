@@ -1,0 +1,47 @@
+{
+  "id": "oir-005771",
+  "slug": "0962-ibn-abd-latif-qazwini-lubb-tawarikh",
+  "title": {
+    "canonical": "Lubb Tawarikh"
+  },
+  "author": {
+    "canonical": "Ibn Abd Latif Qazwini"
+  },
+  "aliases": [],
+  "author_death_hijri": 962,
+  "author_death_ce": 1555,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0962IbnCabdLatifQazwini.LubbTawarikh.AOCP20250214692-per1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0962IbnCabdLatifQazwini/0962IbnCabdLatifQazwini.LubbTawarikh/0962IbnCabdLatifQazwini.LubbTawarikh.AOCP20250214692-per1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0962/0962IbnCabdLatifQazwini.LubbTawarikh.AOCP20250214692-per1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0962IbnCabdLatifQazwini/0962IbnCabdLatifQazwini.LubbTawarikh/0962IbnCabdLatifQazwini.LubbTawarikh.AOCP20250214692-per1",
+      "size_bytes": 649200,
+      "checksum_sha256": "9dd47d1e45fe49107563186af098132e1de4944e42d5a2b36875b6e655ebafb6",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "uncorrected_ocr": true
+    }
+  ]
+}

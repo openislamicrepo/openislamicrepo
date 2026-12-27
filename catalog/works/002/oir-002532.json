@@ -1,0 +1,74 @@
+{
+  "id": "oir-002532",
+  "slug": "0471-abd-qahir-jurjani-darj-durar",
+  "title": {
+    "canonical": "Darj Durar",
+    "ar": "درج الدرر في تفسير الآي والسور ط الحكمة"
+  },
+  "author": {
+    "canonical": "Abd Qahir Jurjani",
+    "ar": "أبو بكر عبد القاهر بن عبد الرحمن بن محمد الفارسي الأصل، الجرجاني الدار"
+  },
+  "aliases": [
+    "درج الدرر في تفسير الآي والسور ط الفكر"
+  ],
+  "author_death_hijri": 471,
+  "author_death_ce": 1079,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tafsir",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0471CabdQahirJurjani.DarjDurar.Sham19Y0122173-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0471CabdQahirJurjani/0471CabdQahirJurjani.DarjDurar/0471CabdQahirJurjani.DarjDurar.Sham19Y0122173-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0471/0471CabdQahirJurjani.DarjDurar.Sham19Y0122173-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0471CabdQahirJurjani/0471CabdQahirJurjani.DarjDurar/0471CabdQahirJurjani.DarjDurar.Sham19Y0122173-ara1",
+      "size_bytes": 2610728,
+      "checksum_sha256": "ab59b8edea1b8fcd4cd955f201c88b00e8de473ad99e309a4f7913a560f4e93b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "(الفاتحة والبقرة) وليد بن أحمد بن صالح الحسين، (وشاركه في بقية الأجزاء): إياد عبد اللطيف القيسي | الأولى، 1429 ه - 2008 م | مجلة الحكمة، بريطانيا"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0471CabdQahirJurjani.DarjDurar.Sham19Y0122187-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0471CabdQahirJurjani/0471CabdQahirJurjani.DarjDurar/0471CabdQahirJurjani.DarjDurar.Sham19Y0122187-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0471/0471CabdQahirJurjani.DarjDurar.Sham19Y0122187-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0471CabdQahirJurjani/0471CabdQahirJurjani.DarjDurar/0471CabdQahirJurjani.DarjDurar.Sham19Y0122187-ara1",
+      "size_bytes": 5034554,
+      "checksum_sha256": "1c95a5449e233333ce6e8b47b7cc073d23937d33309cf6003ec656c48d76b229",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الأولى، 1430 ه - 2009 م | دار الفكر - عمان، الأردن"
+    }
+  ]
+}

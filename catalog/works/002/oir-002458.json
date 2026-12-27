@@ -1,0 +1,75 @@
+{
+  "id": "oir-002458",
+  "slug": "0463-khatib-baghdadi-asma-mubhama",
+  "title": {
+    "canonical": "Asma Mubhama",
+    "ar": "كتاب الأسماء المبهمة"
+  },
+  "author": {
+    "canonical": "al-Khatib al-Baghdadi",
+    "ar": "الخطيب البغدادي",
+    "tr": "Hatîb el-Bağdâdî"
+  },
+  "aliases": [
+    "الأسماء المبهمة في الأنباء المحكمة"
+  ],
+  "author_death_hijri": 463,
+  "author_death_ce": 1071,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0463KhatibBaghdadi.AsmaMubhama.JK009142-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0463KhatibBaghdadi/0463KhatibBaghdadi.AsmaMubhama/0463KhatibBaghdadi.AsmaMubhama.JK009142-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0463/0463KhatibBaghdadi.AsmaMubhama.JK009142-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0463KhatibBaghdadi/0463KhatibBaghdadi.AsmaMubhama/0463KhatibBaghdadi.AsmaMubhama.JK009142-ara1",
+      "size_bytes": 761815,
+      "checksum_sha256": "67c7fa6021989f82e9bddab7df31b196f33411370967bb05c439a4462c252006",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. عز الدين علي السيد | القاهرة / مصر | 1417 هـ - 1997م | مكتبة الخانجي"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0463KhatibBaghdadi.AsmaMubhama.Shamela0005815-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0463KhatibBaghdadi/0463KhatibBaghdadi.AsmaMubhama/0463KhatibBaghdadi.AsmaMubhama.Shamela0005815-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0463/0463KhatibBaghdadi.AsmaMubhama.Shamela0005815-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0463KhatibBaghdadi/0463KhatibBaghdadi.AsmaMubhama/0463KhatibBaghdadi.AsmaMubhama.Shamela0005815-ara1",
+      "size_bytes": 773020,
+      "checksum_sha256": "5f80c3489d29a3e108f6f2b60e802552e32e24d0b6f3920310c9b56a33acb515",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. عز الدين علي السيد | مكتبة الخانجي - القاهرة / مصر"
+    }
+  ]
+}

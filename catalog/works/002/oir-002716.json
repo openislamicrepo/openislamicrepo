@@ -1,0 +1,75 @@
+{
+  "id": "oir-002716",
+  "slug": "0505-ghazali-mishkat-anwar",
+  "title": {
+    "canonical": "Mishkat Anwar",
+    "ar": "مشكاة الأنوار ومصفاة الأسرار"
+  },
+  "author": {
+    "canonical": "Abu Hamid al-Ghazali",
+    "ar": "أبو حامد الغزالي",
+    "tr": "İmam Gazzâlî"
+  },
+  "aliases": [
+    "مشكاة الأنوار"
+  ],
+  "author_death_hijri": 505,
+  "author_death_ce": 1111,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tasawwuf",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0505Ghazali.MishkatAnwar.JK009401-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0505Ghazali/0505Ghazali.MishkatAnwar/0505Ghazali.MishkatAnwar.JK009401-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0505/0505Ghazali.MishkatAnwar.JK009401-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0505Ghazali/0505Ghazali.MishkatAnwar/0505Ghazali.MishkatAnwar.JK009401-ara1",
+      "size_bytes": 107510,
+      "checksum_sha256": "8d9ae6ec0d24a62b8e0cc4db9cc5ec9f59a84fa814742d63b9ba91fc1ab518fc",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الشيخ عبد العزيز عز الدين السيروان | بيروت / لبنان | 1407هـ - 1986م | عالم الكتب"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0505Ghazali.MishkatAnwar.Shamela0012421-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0505Ghazali/0505Ghazali.MishkatAnwar/0505Ghazali.MishkatAnwar.Shamela0012421-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0505/0505Ghazali.MishkatAnwar.Shamela0012421-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0505Ghazali/0505Ghazali.MishkatAnwar/0505Ghazali.MishkatAnwar.Shamela0012421-ara1",
+      "size_bytes": 187966,
+      "checksum_sha256": "af3410bc2eb1dbe5fb448b53a617a602ba8077289d9cb3ab058486b9db3d3250",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الدكتور أبو العلا عفيفي | الدار القومية للطباعة والنشر، القاهرة"
+    }
+  ]
+}

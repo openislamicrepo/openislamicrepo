@@ -1,0 +1,48 @@
+{
+  "id": "oir-003414",
+  "slug": "0614-mansur-abd-allah-sharh-risala-nasiha",
+  "title": {
+    "canonical": "Sharh Risala Nasiha",
+    "ar": "شرح الرسالة الناصحة بالأدلة الواضحة"
+  },
+  "author": {
+    "canonical": "al-Mansur Abd Allah",
+    "ar": "المنصور عبد الله"
+  },
+  "aliases": [],
+  "author_death_hijri": 614,
+  "author_death_ce": 1217,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0614MansurCabdAllah.SharhRisalaNasiha.Zaydiyya0000144-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0614MansurCabdAllah/0614MansurCabdAllah.SharhRisalaNasiha/0614MansurCabdAllah.SharhRisalaNasiha.Zaydiyya0000144-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0614/0614MansurCabdAllah.SharhRisalaNasiha.Zaydiyya0000144-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0614MansurCabdAllah/0614MansurCabdAllah.SharhRisalaNasiha/0614MansurCabdAllah.SharhRisalaNasiha.Zaydiyya0000144-ara1",
+      "size_bytes": 1109284,
+      "checksum_sha256": "b7514ed0dda9ec116d1701a16cdfe8e987b87f2c8fa5a4834fa762804050676f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

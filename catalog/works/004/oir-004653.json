@@ -1,0 +1,49 @@
+{
+  "id": "oir-004653",
+  "slug": "0763-khaju-kirmani-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "fa": "ديوان"
+  },
+  "author": {
+    "canonical": "Khwaju Kirmani",
+    "fa": "كهواجو كرماني"
+  },
+  "aliases": [],
+  "author_death_hijri": 763,
+  "author_death_ce": 1362,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0763KhajuKirmani.Diwan.PDL00065-per1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0763KhajuKirmani/0763KhajuKirmani.Diwan/0763KhajuKirmani.Diwan.PDL00065-per1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0763/0763KhajuKirmani.Diwan.PDL00065-per1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0763KhajuKirmani/0763KhajuKirmani.Diwan/0763KhajuKirmani.Diwan.PDL00065-per1",
+      "size_bytes": 1097160,
+      "checksum_sha256": "d8df2ade2c8b4b9a08df1b6c8710f08ad99a875cf3edf98908b78bc4b7535252",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://ganjoor.net/khajoo/divan/"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "oir-003743",
+  "slug": "0658-ibn-abbar-tuhfat-qadim",
+  "title": {
+    "canonical": "Tuhfat Qadim",
+    "ar": "تحفة القادم"
+  },
+  "author": {
+    "canonical": "Ibn al-Abbar",
+    "ar": "ابن الأبار"
+  },
+  "aliases": [],
+  "author_death_hijri": 658,
+  "author_death_ce": 1260,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0658IbnAbbar.TuhfatQadim.Shamela0026108-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0658IbnAbbar/0658IbnAbbar.TuhfatQadim/0658IbnAbbar.TuhfatQadim.Shamela0026108-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0658/0658IbnAbbar.TuhfatQadim.Shamela0026108-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0658IbnAbbar/0658IbnAbbar.TuhfatQadim/0658IbnAbbar.TuhfatQadim.Shamela0026108-ara1.mARkdown",
+      "size_bytes": 285796,
+      "checksum_sha256": "6777e14547ac94d272c71941b90e30739433d1c54d39779454cbd94684fa8665",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/4771366802 | دار الغرب الإسلامي"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0658IbnAbbar.TuhfatQadim.JK010739-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0658IbnAbbar/0658IbnAbbar.TuhfatQadim/0658IbnAbbar.TuhfatQadim.JK010739-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0658/0658IbnAbbar.TuhfatQadim.JK010739-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0658IbnAbbar/0658IbnAbbar.TuhfatQadim/0658IbnAbbar.TuhfatQadim.JK010739-ara1",
+      "size_bytes": 281871,
+      "checksum_sha256": "8f8ee070bba5b031b46a8178edf57acdd39c31085da6a1b7e1ffdcd798402800",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

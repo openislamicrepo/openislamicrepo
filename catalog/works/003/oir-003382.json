@@ -1,0 +1,71 @@
+{
+  "id": "oir-003382",
+  "slug": "0606-ruzbihan-baqli-arais-bayan",
+  "title": {
+    "canonical": "Arais Bayan",
+    "ar": "عرائس البيان في حقائق القرآن"
+  },
+  "author": {
+    "canonical": "Ruzbihan Baqli",
+    "ar": "أبي محمّد صدر الدين روزبهان بن أبي نصر البقلي"
+  },
+  "aliases": [],
+  "author_death_hijri": 606,
+  "author_death_ce": 1210,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "ulum-al-quran",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0606RuzbihanBaqli.CaraisBayan.Rafed0003943Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0606RuzbihanBaqli/0606RuzbihanBaqli.CaraisBayan/0606RuzbihanBaqli.CaraisBayan.Rafed0003943Vols-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0606/0606RuzbihanBaqli.CaraisBayan.Rafed0003943Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0606RuzbihanBaqli/0606RuzbihanBaqli.CaraisBayan/0606RuzbihanBaqli.CaraisBayan.Rafed0003943Vols-ara1.completed",
+      "size_bytes": 5302576,
+      "checksum_sha256": "822763259da49e83a73b209fe9e52f9a85657e2fe2a37e3a16bc2f0229cca778",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/1164373320 | الشيخ أحمد فريد المزيدي | 1 | دار الكتب العلميّة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0606RuzbihanBaqli.CaraisBayan.Tafsir03032-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0606RuzbihanBaqli/0606RuzbihanBaqli.CaraisBayan/0606RuzbihanBaqli.CaraisBayan.Tafsir03032-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0606/0606RuzbihanBaqli.CaraisBayan.Tafsir03032-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0606RuzbihanBaqli/0606RuzbihanBaqli.CaraisBayan/0606RuzbihanBaqli.CaraisBayan.Tafsir03032-ara1",
+      "size_bytes": 4162528,
+      "checksum_sha256": "5da67b4aaa32b6475bd174193f941a30825a9a29a1125c46a136db7200a09aac",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

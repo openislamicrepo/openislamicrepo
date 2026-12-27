@@ -1,0 +1,49 @@
+{
+  "id": "oir-003548",
+  "slug": "0632-abu-hafs-suhrawardi-awarif-maarif",
+  "title": {
+    "canonical": "Awarif Maarif"
+  },
+  "author": {
+    "canonical": "Abu Hafs al-Suhrawardi",
+    "ar": "أبو حفص السهراوردي"
+  },
+  "aliases": [],
+  "author_death_hijri": 632,
+  "author_death_ce": 1235,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0632AbuHafsSuhrawardi.CawarifMacarif.Kraken220204081839-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0632AbuHafsSuhrawardi/0632AbuHafsSuhrawardi.CawarifMacarif/0632AbuHafsSuhrawardi.CawarifMacarif.Kraken220204081839-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0632/0632AbuHafsSuhrawardi.CawarifMacarif.Kraken220204081839-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0632AbuHafsSuhrawardi/0632AbuHafsSuhrawardi.CawarifMacarif/0632AbuHafsSuhrawardi.CawarifMacarif.Kraken220204081839-ara1",
+      "size_bytes": 960173,
+      "checksum_sha256": "9aadf4b4a50820476215341aa0965e35ede884f287b0f14d543624569b56e7ec",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/1229994908",
+      "uncorrected_ocr": true
+    }
+  ]
+}

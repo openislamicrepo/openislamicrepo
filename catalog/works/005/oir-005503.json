@@ -1,0 +1,73 @@
+{
+  "id": "oir-005503",
+  "slug": "0911-suyuti-bast-kaff",
+  "title": {
+    "canonical": "Bast Kaff",
+    "ar": "بسط الكف في إتمام الصف"
+  },
+  "author": {
+    "canonical": "Jalal al-Din al-Suyuti",
+    "ar": "جلال الدين السيوطي",
+    "tr": "Celâleddin es-Süyûtî"
+  },
+  "aliases": [],
+  "author_death_hijri": 911,
+  "author_death_ce": 1505,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0911Suyuti.BastKaff.JK001114-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0911Suyuti/0911Suyuti.BastKaff/0911Suyuti.BastKaff.JK001114-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0911/0911Suyuti.BastKaff.JK001114-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0911Suyuti/0911Suyuti.BastKaff/0911Suyuti.BastKaff.JK001114-ara1",
+      "size_bytes": 18660,
+      "checksum_sha256": "66f6e6c49571246f6a95701504545161b00034ae3a5546db7fe1b44472b90374",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "خالد عبد الكريم جمعة ـ عبد القادر أحمد عبد القادر. | الكويت | 1407هـ - 1978م. | مكتبة دار العروبة للنشر والتوزيع."
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0911Suyuti.BastKaff.Shamela0006257-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0911Suyuti/0911Suyuti.BastKaff/0911Suyuti.BastKaff.Shamela0006257-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0911/0911Suyuti.BastKaff.Shamela0006257-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0911Suyuti/0911Suyuti.BastKaff/0911Suyuti.BastKaff.Shamela0006257-ara1",
+      "size_bytes": 18581,
+      "checksum_sha256": "59a2bb4f9bcd8590790b9a89a81d159bb9e7676c622e5a2170eb7f57795d3ca0",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "خالد عبد الكريم جمعة ـ عبد القادر أحمد عبد القادر. | مكتبة دار العروبة للنشر والتوزيع. - الكويت"
+    }
+  ]
+}

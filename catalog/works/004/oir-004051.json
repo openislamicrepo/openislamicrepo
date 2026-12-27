@@ -1,0 +1,48 @@
+{
+  "id": "oir-004051",
+  "slug": "0705-sharaf-din-dimyati-arbauna-abdal",
+  "title": {
+    "canonical": "Arbauna Abdal",
+    "ar": "الأربعون الأبدال التساعيات للبخاري ومسلم أو أحدهما"
+  },
+  "author": {
+    "canonical": "Sharaf al-Din al-Dimyati",
+    "ar": "شرف الدين الدمياطي"
+  },
+  "aliases": [],
+  "author_death_hijri": 705,
+  "author_death_ce": 1306,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0705SharafDinDimyati.ArbacunaAbdal.Shamela0010447-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0705SharafDinDimyati/0705SharafDinDimyati.ArbacunaAbdal/0705SharafDinDimyati.ArbacunaAbdal.Shamela0010447-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0705/0705SharafDinDimyati.ArbacunaAbdal.Shamela0010447-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0705SharafDinDimyati/0705SharafDinDimyati.ArbacunaAbdal/0705SharafDinDimyati.ArbacunaAbdal.Shamela0010447-ara1",
+      "size_bytes": 148839,
+      "checksum_sha256": "8be75bb9fe654881970cbb67607e09b5e1253eef11e0970c9caa050b3236f02f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

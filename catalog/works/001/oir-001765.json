@@ -1,0 +1,72 @@
+{
+  "id": "oir-001765",
+  "slug": "0395-abu-hilal-askari-diwan-maani",
+  "title": {
+    "canonical": "Diwan Maani",
+    "ar": "ديوان المعاني"
+  },
+  "author": {
+    "canonical": "Abu Hilal Askari",
+    "ar": "أبو هلال الحسن بن عبد الله بن سهل بن سعيد بن يحيى بن مهران العسكري"
+  },
+  "aliases": [],
+  "author_death_hijri": 395,
+  "author_death_ce": 1005,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0395AbuHilalCaskari.DiwanMacani.Shamela0006909-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0395AbuHilalCaskari/0395AbuHilalCaskari.DiwanMacani/0395AbuHilalCaskari.DiwanMacani.Shamela0006909-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0395/0395AbuHilalCaskari.DiwanMacani.Shamela0006909-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0395AbuHilalCaskari/0395AbuHilalCaskari.DiwanMacani/0395AbuHilalCaskari.DiwanMacani.Shamela0006909-ara1.completed",
+      "size_bytes": 1261021,
+      "checksum_sha256": "b85a1b64204c95210b560fe5ec22ab8b0ea87f345c27135692577435b9485293",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/222208375 | دار الجيل - بيروت"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0395AbuHilalCaskari.DiwanMacani.JK006921-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0395AbuHilalCaskari/0395AbuHilalCaskari.DiwanMacani/0395AbuHilalCaskari.DiwanMacani.JK006921-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0395/0395AbuHilalCaskari.DiwanMacani.JK006921-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0395AbuHilalCaskari/0395AbuHilalCaskari.DiwanMacani/0395AbuHilalCaskari.DiwanMacani.JK006921-ara1",
+      "size_bytes": 1280237,
+      "checksum_sha256": "5619f10b25bd8ffed8b4d34450e594f8450a77131e257c769768265651f2458d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "بيروت | دار الجيل"
+    }
+  ]
+}

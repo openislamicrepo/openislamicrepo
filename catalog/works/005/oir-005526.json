@@ -1,0 +1,75 @@
+{
+  "id": "oir-005526",
+  "slug": "0911-suyuti-fath-kabir",
+  "title": {
+    "canonical": "Fath Kabir",
+    "ar": "الفتح الكبير"
+  },
+  "author": {
+    "canonical": "Jalal al-Din al-Suyuti",
+    "ar": "جلال الدين السيوطي",
+    "tr": "Celâleddin es-Süyûtî"
+  },
+  "aliases": [
+    "الفتح الكبير في ضم الزيادة إلى الجامع الصغير"
+  ],
+  "author_death_hijri": 911,
+  "author_death_ce": 1505,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0911Suyuti.FathKabir.JK009274-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0911Suyuti/0911Suyuti.FathKabir/0911Suyuti.FathKabir.JK009274-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0911/0911Suyuti.FathKabir.JK009274-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0911Suyuti/0911Suyuti.FathKabir/0911Suyuti.FathKabir.JK009274-ara1",
+      "size_bytes": 3245999,
+      "checksum_sha256": "a6ba5bc73ecbd9caa612797827cd07573f9e9b73d114bc551f93e00810854a9e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "يوسف النبهاني | بيروت / لبنان | 1423هـ - 2003م | دار الفكر"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0911Suyuti.FathKabir.Shamela0001975-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0911Suyuti/0911Suyuti.FathKabir/0911Suyuti.FathKabir.Shamela0001975-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0911/0911Suyuti.FathKabir.Shamela0001975-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0911Suyuti/0911Suyuti.FathKabir/0911Suyuti.FathKabir.Shamela0001975-ara1",
+      "size_bytes": 3114614,
+      "checksum_sha256": "61bec9b56025455d7c2edf881238e4523815b0f5e4021ec3122e35a6aff27ad0",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "يوسف النبهاني | دار الفكر - بيروت / لبنان"
+    }
+  ]
+}

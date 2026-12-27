@@ -1,0 +1,49 @@
+{
+  "id": "oir-000643",
+  "slug": "0265-sadan-ibn-nasr-juz-sadan",
+  "title": {
+    "canonical": "Juz Sadan",
+    "ar": "جزء سعدان"
+  },
+  "author": {
+    "canonical": "Sadan Ibn Nasr",
+    "ar": "أبو عثمان سعدان بن نصر بن منصور المخرمي"
+  },
+  "aliases": [],
+  "author_death_hijri": 265,
+  "author_death_ce": 879,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0265SacdanIbnNasr.JuzSacdan.Shamela0026816-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0265SacdanIbnNasr/0265SacdanIbnNasr.JuzSacdan/0265SacdanIbnNasr.JuzSacdan.Shamela0026816-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0265/0265SacdanIbnNasr.JuzSacdan.Shamela0026816-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0265SacdanIbnNasr/0265SacdanIbnNasr.JuzSacdan/0265SacdanIbnNasr.JuzSacdan.Shamela0026816-ara1",
+      "size_bytes": 78493,
+      "checksum_sha256": "c16e1a8dd668a2bd8418fcb5fa0f704bcfd7e064acb704ab3a588c4a223c24b2",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد المنعم إبراهيم | مكتبة نزار مصطفى الباز. مكة المكرمة - الرياض"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "oir-001237",
+  "slug": "0333-ibn-uqdah-kufi-wilaya",
+  "title": {
+    "canonical": "Wilaya",
+    "ar": "كتاب الولاية"
+  },
+  "author": {
+    "canonical": "Ibn Uqdah Kufi",
+    "ar": "ابن عقدة الكوفي"
+  },
+  "aliases": [],
+  "author_death_hijri": 333,
+  "author_death_ce": 945,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0333IbnCuqdahKufi.Wilaya.Shia003991-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0333IbnCuqdahKufi/0333IbnCuqdahKufi.Wilaya/0333IbnCuqdahKufi.Wilaya.Shia003991-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0333/0333IbnCuqdahKufi.Wilaya.Shia003991-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0333IbnCuqdahKufi/0333IbnCuqdahKufi.Wilaya/0333IbnCuqdahKufi.Wilaya.Shia003991-ara1",
+      "size_bytes": 356468,
+      "checksum_sha256": "a5b82b768b215913211a87e16589f31874091b1045f06b7a10eb27c9490af7b3",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

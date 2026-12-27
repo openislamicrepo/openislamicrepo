@@ -1,0 +1,50 @@
+{
+  "id": "oir-005186",
+  "slug": "0852-ibn-hajar-asqalani-gharas-asas",
+  "title": {
+    "canonical": "Gharas Asas"
+  },
+  "author": {
+    "canonical": "Ibn Hajar al-Asqalani",
+    "ar": "ابن حجر العسقلاني",
+    "tr": "İbn Hacer el-Askalânî"
+  },
+  "aliases": [],
+  "author_death_hijri": 852,
+  "author_death_ce": 1449,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0852IbnHajarCasqalani.GharasAsas.Kraken220413030857-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0852IbnHajarCasqalani/0852IbnHajarCasqalani.GharasAsas/0852IbnHajarCasqalani.GharasAsas.Kraken220413030857-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0852/0852IbnHajarCasqalani.GharasAsas.Kraken220413030857-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0852IbnHajarCasqalani/0852IbnHajarCasqalani.GharasAsas/0852IbnHajarCasqalani.GharasAsas.Kraken220413030857-ara1",
+      "size_bytes": 914545,
+      "checksum_sha256": "c5882b932f053ca9d28ecb087b43a4011047d97aeb8f5fee0e097322b8d6d746",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/713908662",
+      "uncorrected_ocr": true
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "id": "oir-002717",
+  "slug": "0505-ghazali-mizan-amal",
+  "title": {
+    "canonical": "Mizan Amal",
+    "ar": "ميزان العمل"
+  },
+  "author": {
+    "canonical": "Abu Hamid al-Ghazali",
+    "ar": "أبو حامد الغزالي",
+    "tr": "İmam Gazzâlî"
+  },
+  "aliases": [],
+  "author_death_hijri": 505,
+  "author_death_ce": 1111,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tasawwuf",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0505Ghazali.MizanCamal.JK009289-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0505Ghazali/0505Ghazali.MizanCamal/0505Ghazali.MizanCamal.JK009289-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0505/0505Ghazali.MizanCamal.JK009289-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0505Ghazali/0505Ghazali.MizanCamal/0505Ghazali.MizanCamal.JK009289-ara1",
+      "size_bytes": 348298,
+      "checksum_sha256": "44e6aedc4b447bddbda761ac227189fe2e4cf54bb29ddbaaa86cfc457a009220",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "لا يوجد | بيروت/ لبنان | 1403هـ-1983م | دار الكتاب العربي"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0505Ghazali.MizanCamal.Shamela0009264-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0505Ghazali/0505Ghazali.MizanCamal/0505Ghazali.MizanCamal.Shamela0009264-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0505/0505Ghazali.MizanCamal.Shamela0009264-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0505Ghazali/0505Ghazali.MizanCamal/0505Ghazali.MizanCamal.Shamela0009264-ara1",
+      "size_bytes": 344288,
+      "checksum_sha256": "dd234466595603ddf423a93d8e96b334201aaed7aad6013e9c1f1e14092d324c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الدكتور سليمان دنيا | دار المعارف، مصر"
+    }
+  ]
+}

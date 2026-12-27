@@ -1,0 +1,97 @@
+{
+  "id": "oir-000821",
+  "slug": "0285-ibrahim-harbi-gharib-hadith",
+  "title": {
+    "canonical": "Gharib Hadith",
+    "ar": "غريب الحديث للحربي"
+  },
+  "author": {
+    "canonical": "Ibrahim Harbi",
+    "ar": "إبراهيم بن إسحاق الحربي أبو إسحاق"
+  },
+  "aliases": [
+    "غريب الحديث"
+  ],
+  "author_death_hijri": 285,
+  "author_death_ce": 898,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "lexicography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0285IbrahimHarbi.GharibHadith.JK000758-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0285IbrahimHarbi/0285IbrahimHarbi.GharibHadith/0285IbrahimHarbi.GharibHadith.JK000758-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0285/0285IbrahimHarbi.GharibHadith.JK000758-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0285IbrahimHarbi/0285IbrahimHarbi.GharibHadith/0285IbrahimHarbi.GharibHadith.JK000758-ara1",
+      "size_bytes": 1037951,
+      "checksum_sha256": "eecbc922da60283e408af4719922655900b39b32b7a9fabf8d8e98213b13551e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. سليمان إبراهيم محمد العايد | مكة المكرمة | 1405 | جامعة أم القرى"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0285IbrahimHarbi.GharibHadith.Shamela0013133-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0285IbrahimHarbi/0285IbrahimHarbi.GharibHadith/0285IbrahimHarbi.GharibHadith.Shamela0013133-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0285/0285IbrahimHarbi.GharibHadith.Shamela0013133-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0285IbrahimHarbi/0285IbrahimHarbi.GharibHadith/0285IbrahimHarbi.GharibHadith.Shamela0013133-ara1",
+      "size_bytes": 1097923,
+      "checksum_sha256": "a07ee3da56ee3b7ee0e48f25a98ff789bf11aab75c32fc1e037923ecc6b5c81a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. سليمان إبراهيم محمد العايد | جامعة أم القرى - مكة المكرمة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0285IbrahimHarbi.GharibHadith.Shia003903Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0285IbrahimHarbi/0285IbrahimHarbi.GharibHadith/0285IbrahimHarbi.GharibHadith.Shia003903Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0285/0285IbrahimHarbi.GharibHadith.Shia003903Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0285IbrahimHarbi/0285IbrahimHarbi.GharibHadith/0285IbrahimHarbi.GharibHadith.Shia003903Vols-ara1",
+      "size_bytes": 1023918,
+      "checksum_sha256": "c407937f3eaca04c08f0aa146ff6fdbb2cf6170bdf710802928c007c3a8515c2",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دكتور سليمان بن إبراهيم بن محمد العاير | 1405"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "oir-007215",
+  "slug": "1354-rashid-rida-majmu-rasail-ibn-taymiyya",
+  "title": {
+    "canonical": "Majmu Rasail Ibn Taymiyya"
+  },
+  "author": {
+    "canonical": "Rashid Rida",
+    "ar": "محمد رشيد بن علي رضا بن محمد شمس الدين بن محمد بهاء الدين بن منلا علي خليفة القلموني الحسيني"
+  },
+  "aliases": [],
+  "author_death_hijri": 1354,
+  "author_death_ce": 1935,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1354RashidRida.MajmucRasailIbnTaymiyya.Kraken220413194135-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1354RashidRida/1354RashidRida.MajmucRasailIbnTaymiyya/1354RashidRida.MajmucRasailIbnTaymiyya.Kraken220413194135-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1354/1354RashidRida.MajmucRasailIbnTaymiyya.Kraken220413194135-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1354RashidRida/1354RashidRida.MajmucRasailIbnTaymiyya/1354RashidRida.MajmucRasailIbnTaymiyya.Kraken220413194135-ara1",
+      "size_bytes": 861228,
+      "checksum_sha256": "2e83b511a44e8b472eb17b2d5e8081d6acb1e29255470850ef8114da927bdee7",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/52916046",
+      "uncorrected_ocr": true
+    }
+  ]
+}

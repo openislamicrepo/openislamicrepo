@@ -1,0 +1,72 @@
+{
+  "id": "oir-003689",
+  "slug": "0650-ibn-muhammad-radi-din-saghani-ubab-zakhir",
+  "title": {
+    "canonical": "Ubab Zakhir",
+    "ar": "العباب الزاخر"
+  },
+  "author": {
+    "canonical": "Ibn Muhammad Radi Din Saghani",
+    "ar": "رضي الدين الحسن بن محمد بن الحسن بن حيدر العدوي العمري القرشي الصغاني الحنفي"
+  },
+  "aliases": [
+    "العباب الزاخر واللباب الفاخر"
+  ],
+  "author_death_hijri": 650,
+  "author_death_ce": 1252,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0650IbnMuhammadRadiDinSaghani.CubabZakhir.JK010761-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0650IbnMuhammadRadiDinSaghani/0650IbnMuhammadRadiDinSaghani.CubabZakhir/0650IbnMuhammadRadiDinSaghani.CubabZakhir.JK010761-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0650/0650IbnMuhammadRadiDinSaghani.CubabZakhir.JK010761-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0650IbnMuhammadRadiDinSaghani/0650IbnMuhammadRadiDinSaghani.CubabZakhir/0650IbnMuhammadRadiDinSaghani.CubabZakhir.JK010761-ara1",
+      "size_bytes": 2699885,
+      "checksum_sha256": "ccd0f16b2f5768462df66caab6bd0daf92a729e8628e3ccfe3175d34239914b6",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0650IbnMuhammadRadiDinSaghani.CubabZakhir.Shamela0000761-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0650IbnMuhammadRadiDinSaghani/0650IbnMuhammadRadiDinSaghani.CubabZakhir/0650IbnMuhammadRadiDinSaghani.CubabZakhir.Shamela0000761-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0650/0650IbnMuhammadRadiDinSaghani.CubabZakhir.Shamela0000761-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0650IbnMuhammadRadiDinSaghani/0650IbnMuhammadRadiDinSaghani.CubabZakhir/0650IbnMuhammadRadiDinSaghani.CubabZakhir.Shamela0000761-ara1",
+      "size_bytes": 2705048,
+      "checksum_sha256": "31e47b4a6aebfca7b02ddf22725ea7a1630b490b0850846cad2a66a05dff9a43",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

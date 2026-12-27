@@ -1,0 +1,49 @@
+{
+  "id": "oir-004025",
+  "slug": "0700-anonymous-manaqib-awhad-din-kirmani",
+  "title": {
+    "canonical": "Manaqib Awhad Din Kirmani"
+  },
+  "author": {
+    "canonical": "Muallif majhul",
+    "ar": "مؤلف مجهول"
+  },
+  "aliases": [],
+  "author_death_hijri": 700,
+  "author_death_ce": 1301,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0700Anonymous.ManaqibAwhadDinKirmani.AOCP20250214592-per1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0700Anonymous/0700Anonymous.ManaqibAwhadDinKirmani/0700Anonymous.ManaqibAwhadDinKirmani.AOCP20250214592-per1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0700/0700Anonymous.ManaqibAwhadDinKirmani.AOCP20250214592-per1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0700Anonymous/0700Anonymous.ManaqibAwhadDinKirmani/0700Anonymous.ManaqibAwhadDinKirmani.AOCP20250214592-per1",
+      "size_bytes": 612498,
+      "checksum_sha256": "ce0530c46863b00239f5f52be486d09b176c7f73debbcb588007653ee14d3631",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://search.worldcat.org/title/16731211",
+      "uncorrected_ocr": true
+    }
+  ]
+}

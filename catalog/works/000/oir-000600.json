@@ -1,0 +1,49 @@
+{
+  "id": "oir-000600",
+  "slug": "0259-hunayn-ibn-ishaq-abuqrat-fi-tadbir-asihha",
+  "title": {
+    "canonical": "Abuqrat Fi Tadbir Asihha",
+    "ar": "كتاب أبقراط في تدبير الأصحاء"
+  },
+  "author": {
+    "canonical": "Hunayn ibn Ishaq",
+    "ar": "هنين بن اسحاق"
+  },
+  "aliases": [],
+  "author_death_hijri": 259,
+  "author_death_ce": 873,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "science",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0259HunaynIbnIshaq.AbuqratFiTadbirAsihha.GRAR000096-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0259HunaynIbnIshaq/0259HunaynIbnIshaq.AbuqratFiTadbirAsihha/0259HunaynIbnIshaq.AbuqratFiTadbirAsihha.GRAR000096-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0259/0259HunaynIbnIshaq.AbuqratFiTadbirAsihha.GRAR000096-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0259HunaynIbnIshaq/0259HunaynIbnIshaq.AbuqratFiTadbirAsihha/0259HunaynIbnIshaq.AbuqratFiTadbirAsihha.GRAR000096-ara1",
+      "size_bytes": 14397,
+      "checksum_sha256": "479a1f72f91f905788f188ec1a194f3d51db035ca4d5ae4065625ef9c59e13f1",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/29189245 | https://www.graeco-arabic-studies.org/single-text/text/mattock-112.html"
+    }
+  ]
+}

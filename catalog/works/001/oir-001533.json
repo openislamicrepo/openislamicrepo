@@ -1,0 +1,48 @@
+{
+  "id": "oir-001533",
+  "slug": "0372-abu-bakr-daqqaq-hadith",
+  "title": {
+    "canonical": "Hadith",
+    "ar": "الجزء الثاني من حديث أبي بكر محمد بن عبد الله الدقاق"
+  },
+  "author": {
+    "canonical": "Abu Bakr Daqqaq",
+    "ar": "محمد بن عبد الله الدقاق"
+  },
+  "aliases": [],
+  "author_death_hijri": 372,
+  "author_death_ce": 982,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0372AbuBakrDaqqaq.Hadith.ShamAY0032754-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0372AbuBakrDaqqaq/0372AbuBakrDaqqaq.Hadith/0372AbuBakrDaqqaq.Hadith.ShamAY0032754-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0372/0372AbuBakrDaqqaq.Hadith.ShamAY0032754-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0372AbuBakrDaqqaq/0372AbuBakrDaqqaq.Hadith/0372AbuBakrDaqqaq.Hadith.ShamAY0032754-ara1",
+      "size_bytes": 34975,
+      "checksum_sha256": "dc447de0f9bde9e6a7f90f3685fec37223715df4578aae22da51d58413be830d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

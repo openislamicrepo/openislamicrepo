@@ -1,0 +1,74 @@
+{
+  "id": "oir-004919",
+  "slug": "0804-ibn-mulaqqin-tadhkirat-muhtaj",
+  "title": {
+    "canonical": "Tadhkirat Muhtaj",
+    "ar": "تذكرة المحتاج إلى أحاديث المنهاج"
+  },
+  "author": {
+    "canonical": "Ibn Mulaqqin",
+    "ar": "ابن الملقن سراج الدين أبو حفص عمر بن علي بن أحمد الشافعي المصري"
+  },
+  "aliases": [
+    "تذكرة المحتاج إلى أحاديث المنهاج (تخريج منهاج الأصول للبيضاوي)"
+  ],
+  "author_death_hijri": 804,
+  "author_death_ce": 1402,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0804IbnMulaqqin.TadhkiratMuhtaj.JK006802-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0804IbnMulaqqin/0804IbnMulaqqin.TadhkiratMuhtaj/0804IbnMulaqqin.TadhkiratMuhtaj.JK006802-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0804/0804IbnMulaqqin.TadhkiratMuhtaj.JK006802-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0804IbnMulaqqin/0804IbnMulaqqin.TadhkiratMuhtaj/0804IbnMulaqqin.TadhkiratMuhtaj.JK006802-ara1",
+      "size_bytes": 89737,
+      "checksum_sha256": "9c890e58e7b92114f830fed7001a3fb99ddd24cf9c0d01bd7ba31968d6f5b8fa",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "حمدي عبد المجيد السلفي | بيروت | 1994 | المكتب الإسلامي"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0804IbnMulaqqin.TadhkiratMuhtaj.Shamela0009569-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0804IbnMulaqqin/0804IbnMulaqqin.TadhkiratMuhtaj/0804IbnMulaqqin.TadhkiratMuhtaj.Shamela0009569-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0804/0804IbnMulaqqin.TadhkiratMuhtaj.Shamela0009569-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0804IbnMulaqqin/0804IbnMulaqqin.TadhkiratMuhtaj/0804IbnMulaqqin.TadhkiratMuhtaj.Shamela0009569-ara1",
+      "size_bytes": 173749,
+      "checksum_sha256": "982f7bbecd26b2650871d094f5798c404a7f5bba43cb96503c2b9a0b354f3d53",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "حمدي عبد المجيد السلفي | المكتب الإسلامي - بيروت"
+    }
+  ]
+}

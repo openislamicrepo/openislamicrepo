@@ -1,0 +1,95 @@
+{
+  "id": "oir-006501",
+  "slug": "1224-ibn-ajiba-bahr-madid",
+  "title": {
+    "canonical": "Bahr Madid",
+    "ar": "البحر المديد في تفسير القرآن المجيد"
+  },
+  "author": {
+    "canonical": "Ibn Ajiba",
+    "ar": "ابن عجيبة"
+  },
+  "aliases": [
+    "البحر المديد (العلمية)"
+  ],
+  "author_death_hijri": 1224,
+  "author_death_ce": 1809,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tafsir",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1224IbnCajiba.BahrMadid.Shamela0010273-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1224IbnCajiba/1224IbnCajiba.BahrMadid/1224IbnCajiba.BahrMadid.Shamela0010273-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1224/1224IbnCajiba.BahrMadid.Shamela0010273-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1224IbnCajiba/1224IbnCajiba.BahrMadid/1224IbnCajiba.BahrMadid.Shamela0010273-ara1",
+      "size_bytes": 11350958,
+      "checksum_sha256": "af7001359e31f35528c37c180b79c9249395a2556a1ddb3e37981f8a4b28bd29",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أحمد عبد الله القرشي رسلان | الدكتور حسن عباس زكي - القاهرة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1224IbnCajiba.BahrMadid.ShamAY0034062-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1224IbnCajiba/1224IbnCajiba.BahrMadid/1224IbnCajiba.BahrMadid.ShamAY0034062-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1224/1224IbnCajiba.BahrMadid.ShamAY0034062-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1224IbnCajiba/1224IbnCajiba.BahrMadid/1224IbnCajiba.BahrMadid.ShamAY0034062-ara1",
+      "size_bytes": 10816634,
+      "checksum_sha256": "73aa9232d3224c3976ab6c13a7cd7bc34fcfb2b9ea6e4dcf4fc115a71c3a1fdf",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1224IbnCajiba.BahrMadid.Tafsir03037-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1224IbnCajiba/1224IbnCajiba.BahrMadid/1224IbnCajiba.BahrMadid.Tafsir03037-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1224/1224IbnCajiba.BahrMadid.Tafsir03037-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1224IbnCajiba/1224IbnCajiba.BahrMadid/1224IbnCajiba.BahrMadid.Tafsir03037-ara1",
+      "size_bytes": 10656859,
+      "checksum_sha256": "ce5c7b90438e5c6ff5c8f51550a6b47f75abfd60a55efeb22f2de82908bbb1a3",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

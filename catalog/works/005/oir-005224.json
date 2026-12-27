@@ -1,0 +1,73 @@
+{
+  "id": "oir-005224",
+  "slug": "0852-ibn-hajar-asqalani-raf-isr",
+  "title": {
+    "canonical": "Raf Isr",
+    "ar": "رفع الاصر عن قضاة مصر"
+  },
+  "author": {
+    "canonical": "Ibn Hajar al-Asqalani",
+    "ar": "ابن حجر العسقلاني",
+    "tr": "İbn Hacer el-Askalânî"
+  },
+  "aliases": [],
+  "author_death_hijri": 852,
+  "author_death_ce": 1449,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0852IbnHajarCasqalani.RafcIsr.Shamela0012724-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0852IbnHajarCasqalani/0852IbnHajarCasqalani.RafcIsr/0852IbnHajarCasqalani.RafcIsr.Shamela0012724-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0852/0852IbnHajarCasqalani.RafcIsr.Shamela0012724-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0852IbnHajarCasqalani/0852IbnHajarCasqalani.RafcIsr/0852IbnHajarCasqalani.RafcIsr.Shamela0012724-ara1.mARkdown",
+      "size_bytes": 1189844,
+      "checksum_sha256": "649686f867aa8b557e8dce5c9a655e6650b49e4a5b957223b3cef6659ddcc165",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/949486002 | الدكتور علي محمد عمر | مكتبة الخانجي، القاهرة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0852IbnHajarCasqalani.RafcIsr.JK009280-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0852IbnHajarCasqalani/0852IbnHajarCasqalani.RafcIsr/0852IbnHajarCasqalani.RafcIsr.JK009280-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0852/0852IbnHajarCasqalani.RafcIsr.JK009280-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0852IbnHajarCasqalani/0852IbnHajarCasqalani.RafcIsr/0852IbnHajarCasqalani.RafcIsr.JK009280-ara1",
+      "size_bytes": 1209669,
+      "checksum_sha256": "b160c0ce6a63db529d70aaf036071d015f6461a139d330889e6f43090b3c24fc",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د.علي محمد عمر | القاهرة /مصر | 1418هـ-1998م | مكتبة الخانجي"
+    }
+  ]
+}

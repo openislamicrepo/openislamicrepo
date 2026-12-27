@@ -1,0 +1,98 @@
+{
+  "id": "oir-000228",
+  "slug": "0170-khalil-farahidi-jumal-fi-nahw",
+  "title": {
+    "canonical": "Jumal Fi Nahw",
+    "ar": "الجمل في النحو"
+  },
+  "author": {
+    "canonical": "al-Khalil ibn Ahmad al-Farahidi",
+    "ar": "الخليل بن أحمد الفراهيدي",
+    "tr": "Halîl b. Ahmed el-Ferâhîdî"
+  },
+  "aliases": [
+    "الجمل في النحو للخليل بن أحمد"
+  ],
+  "author_death_hijri": 170,
+  "author_death_ce": 786,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "grammar",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0170KhalilFarahidi.JumalFiNahw.JK001109-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0170KhalilFarahidi/0170KhalilFarahidi.JumalFiNahw/0170KhalilFarahidi.JumalFiNahw.JK001109-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0170/0170KhalilFarahidi.JumalFiNahw.JK001109-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0170KhalilFarahidi/0170KhalilFarahidi.JumalFiNahw/0170KhalilFarahidi.JumalFiNahw.JK001109-ara1",
+      "size_bytes": 245130,
+      "checksum_sha256": "a3fc0d696993b35b47f9b2ef1b7f816cfc6c39478eddb0c29b01449b71115ce2",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د . فخر الدين قباوة | 1416هـ 1995م"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0170KhalilFarahidi.JumalFiNahw.ShamAY0034704-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0170KhalilFarahidi/0170KhalilFarahidi.JumalFiNahw/0170KhalilFarahidi.JumalFiNahw.ShamAY0034704-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0170/0170KhalilFarahidi.JumalFiNahw.ShamAY0034704-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0170KhalilFarahidi/0170KhalilFarahidi.JumalFiNahw/0170KhalilFarahidi.JumalFiNahw.ShamAY0034704-ara1",
+      "size_bytes": 246954,
+      "checksum_sha256": "39f88a7268bf53f5d186eec1322f6e7aa5b7d87f953da33a0830635c38257a62",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "فخر الدين قبادة | بيروت | الأولى | 1405ه، 1985م | مؤسسة الرسالة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0170KhalilFarahidi.JumalFiNahw.Shamela0006961-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0170KhalilFarahidi/0170KhalilFarahidi.JumalFiNahw/0170KhalilFarahidi.JumalFiNahw.Shamela0006961-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0170/0170KhalilFarahidi.JumalFiNahw.Shamela0006961-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0170KhalilFarahidi/0170KhalilFarahidi.JumalFiNahw/0170KhalilFarahidi.JumalFiNahw.Shamela0006961-ara1",
+      "size_bytes": 243946,
+      "checksum_sha256": "65e9235afbd3407654e815bef7f356b0fa74e2d9a6fb78007d8e6c946a7abf89",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. فخر الدين قباوة"
+    }
+  ]
+}

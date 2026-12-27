@@ -1,0 +1,98 @@
+{
+  "id": "oir-004204",
+  "slug": "0728-ibn-taymiyya-fatawa-kubra",
+  "title": {
+    "canonical": "Fatawa Kubra",
+    "ar": "الفتاوى الكبرى"
+  },
+  "author": {
+    "canonical": "Taqi al-Din ibn Taymiyya",
+    "ar": "تقي الدين ابن تيمية",
+    "tr": "Takıyyüddin İbn Teymiyye"
+  },
+  "aliases": [
+    "الفتاوى الكبرى لابن تيمية"
+  ],
+  "author_death_hijri": 728,
+  "author_death_ce": 1328,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0728IbnTaymiyya.FatawaKubra.JK001414-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0728IbnTaymiyya/0728IbnTaymiyya.FatawaKubra/0728IbnTaymiyya.FatawaKubra.JK001414-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0728/0728IbnTaymiyya.FatawaKubra.JK001414-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0728IbnTaymiyya/0728IbnTaymiyya.FatawaKubra/0728IbnTaymiyya.FatawaKubra.JK001414-ara1",
+      "size_bytes": 8118947,
+      "checksum_sha256": "5c9edfee5d9219358886c6b5445729f3781f6987be296a259bc78a71feb18199",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "قدم له حسنين محمد مخلوف | بيروت | دار المعرفة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0728IbnTaymiyya.FatawaKubra.ShamAY0034363-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0728IbnTaymiyya/0728IbnTaymiyya.FatawaKubra/0728IbnTaymiyya.FatawaKubra.ShamAY0034363-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0728/0728IbnTaymiyya.FatawaKubra.ShamAY0034363-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0728IbnTaymiyya/0728IbnTaymiyya.FatawaKubra/0728IbnTaymiyya.FatawaKubra.ShamAY0034363-ara1",
+      "size_bytes": 8530302,
+      "checksum_sha256": "2af8de1d32a5d4cbcd0b52fad7a3f65fbcef98894e1de710b42a67a63bf4fd36",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "حسنين محمد مخلوف | دار المعرفة - بيروت"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0728IbnTaymiyya.FatawaKubra.Shamela0009690-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0728IbnTaymiyya/0728IbnTaymiyya.FatawaKubra/0728IbnTaymiyya.FatawaKubra.Shamela0009690-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0728/0728IbnTaymiyya.FatawaKubra.Shamela0009690-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0728IbnTaymiyya/0728IbnTaymiyya.FatawaKubra/0728IbnTaymiyya.FatawaKubra.Shamela0009690-ara1",
+      "size_bytes": 8875074,
+      "checksum_sha256": "d4a13f45462a0c05bc68de577b9b7d4d5e54320e6d11358f30b641a14919b014",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دار الكتب العلمية"
+    }
+  ]
+}

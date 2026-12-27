@@ -1,0 +1,72 @@
+{
+  "id": "oir-005913",
+  "slug": "1008-dawud-antaki-tadhkirat-uli-albab",
+  "title": {
+    "canonical": "Tadhkirat Uli Albab",
+    "ar": "تذكرة أولى الألباب"
+  },
+  "author": {
+    "canonical": "Daud ibn Umar al-Antaki",
+    "ar": "داءود بن عمر الأنطاكي"
+  },
+  "aliases": [
+    "متمم التذكرة"
+  ],
+  "author_death_hijri": 1008,
+  "author_death_ce": 1600,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "science",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1008DawudAntaki.TadhkiratUliAlbab.Shia004673Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1008DawudAntaki/1008DawudAntaki.TadhkiratUliAlbab/1008DawudAntaki.TadhkiratUliAlbab.Shia004673Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1008/1008DawudAntaki.TadhkiratUliAlbab.Shia004673Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1008DawudAntaki/1008DawudAntaki.TadhkiratUliAlbab/1008DawudAntaki.TadhkiratUliAlbab.Shia004673Vols-ara1",
+      "size_bytes": 3753188,
+      "checksum_sha256": "c0f6353a740e3ab4d13313652bfb2ffb016913712d54d4612d1caeff49b10175",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1008DawudAntaki.TadhkiratUliAlbab.Zaydiyya0000262-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1008DawudAntaki/1008DawudAntaki.TadhkiratUliAlbab/1008DawudAntaki.TadhkiratUliAlbab.Zaydiyya0000262-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1008/1008DawudAntaki.TadhkiratUliAlbab.Zaydiyya0000262-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1008DawudAntaki/1008DawudAntaki.TadhkiratUliAlbab/1008DawudAntaki.TadhkiratUliAlbab.Zaydiyya0000262-ara1",
+      "size_bytes": 3782473,
+      "checksum_sha256": "112b45f4e6e501a165feea790c1cabff0d21ee31abd9a034f3f1127585e01b96",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

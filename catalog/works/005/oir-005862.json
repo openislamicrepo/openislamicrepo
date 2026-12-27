@@ -1,0 +1,73 @@
+{
+  "id": "oir-005862",
+  "slug": "0984-husayn-bin-abd-samad-amili-iqd-husayni",
+  "title": {
+    "canonical": "Iqd Husayni",
+    "ar": "العقد الحسيني"
+  },
+  "author": {
+    "canonical": "Husayn Bin Abd Samad Amili",
+    "ar": "والد البهائي العاملي"
+  },
+  "aliases": [
+    "العقد الحسيني - الرسالة الوسواسية"
+  ],
+  "author_death_hijri": 984,
+  "author_death_ce": 1576,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0984HusaynBinCabdSamadCamili.CiqdHusayni.Shia000178-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0984HusaynBinCabdSamadCamili/0984HusaynBinCabdSamadCamili.CiqdHusayni/0984HusaynBinCabdSamadCamili.CiqdHusayni.Shia000178-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0984/0984HusaynBinCabdSamadCamili.CiqdHusayni.Shia000178-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0984HusaynBinCabdSamadCamili/0984HusaynBinCabdSamadCamili.CiqdHusayni/0984HusaynBinCabdSamadCamili.CiqdHusayni.Shia000178-ara1",
+      "size_bytes": 80997,
+      "checksum_sha256": "cf259fbf23abd5b5a47aeeaf52fd54a39835b53c05a982e3fb18b4b4aa9e403d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "تصحيح : السيد جواد المدرسي اليزدي"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0984HusaynBinCabdSamadCamili.CiqdHusayni.Masaha001145-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0984HusaynBinCabdSamadCamili/0984HusaynBinCabdSamadCamili.CiqdHusayni/0984HusaynBinCabdSamadCamili.CiqdHusayni.Masaha001145-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0984/0984HusaynBinCabdSamadCamili.CiqdHusayni.Masaha001145-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0984HusaynBinCabdSamadCamili/0984HusaynBinCabdSamadCamili.CiqdHusayni/0984HusaynBinCabdSamadCamili.CiqdHusayni.Masaha001145-ara1",
+      "size_bytes": 98958,
+      "checksum_sha256": "bacc2f796ec2cc0f542ad806466684c50faf62c683796d2ffb4e8c2d30803372",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

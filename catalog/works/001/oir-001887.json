@@ -1,0 +1,49 @@
+{
+  "id": "oir-001887",
+  "slug": "0410-abu-tahir-ibn-mahmish-ziyadi-hadith",
+  "title": {
+    "canonical": "Hadith",
+    "ar": "جزء فيه ثلاثة مجالس من أمالي أبي طاهر محمد بن محمد بن محمش الزيادي"
+  },
+  "author": {
+    "canonical": "Abu Tahir Ibn Mahmish Ziyadi",
+    "ar": "أبو طاهر محمد بن محمد بن محمش الزيادي النيسابوري (410 ه)"
+  },
+  "aliases": [],
+  "author_death_hijri": 410,
+  "author_death_ce": 1019,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0410AbuTahirIbnMahmishZiyadi.Hadith.ShamAY0033637-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0410AbuTahirIbnMahmishZiyadi/0410AbuTahirIbnMahmishZiyadi.Hadith/0410AbuTahirIbnMahmishZiyadi.Hadith.ShamAY0033637-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0410/0410AbuTahirIbnMahmishZiyadi.Hadith.ShamAY0033637-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0410AbuTahirIbnMahmishZiyadi/0410AbuTahirIbnMahmishZiyadi.Hadith/0410AbuTahirIbnMahmishZiyadi.Hadith.ShamAY0033637-ara1",
+      "size_bytes": 21853,
+      "checksum_sha256": "246902e841efda3ef889136a927a0bc042ea4f5cde0c264897e091238b998391",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "نبيل سعد الدين جرار | الأولى 1432 ه - 2011 م | دار البشائر الإسلامية [ضمن سلسلة الأجزاء المنسوخة (4 - 8)]"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "id": "oir-003879",
+  "slug": "0676-nawawi-masail-manthura",
+  "title": {
+    "canonical": "&quot; &quot"
+  },
+  "author": {
+    "canonical": "Yahya ibn Sharaf al-Nawawi",
+    "ar": "يحيى بن شرف النووي",
+    "tr": "İmam Nevevî"
+  },
+  "aliases": [
+    "Masail Manthura"
+  ],
+  "author_death_hijri": 676,
+  "author_death_ce": 1277,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0676Nawawi.MasailManthura.Shamela0000497-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0676Nawawi/0676Nawawi.MasailManthura/0676Nawawi.MasailManthura.Shamela0000497-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0676/0676Nawawi.MasailManthura.Shamela0000497-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0676Nawawi/0676Nawawi.MasailManthura/0676Nawawi.MasailManthura.Shamela0000497-ara1",
+      "size_bytes": 274171,
+      "checksum_sha256": "eb707ffea5f5dffebf179a1e062749ad3f69c59fe8b0e3b353734454c080c72f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دار البشائر الإسلامية للطباعة والنشر والتوزيع، بيروت - لبنان"
+    }
+  ]
+}

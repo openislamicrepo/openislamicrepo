@@ -1,0 +1,98 @@
+{
+  "id": "oir-000690",
+  "slug": "0276-ibn-qutayba-dinawari-adab-katib",
+  "title": {
+    "canonical": "Adab Katib",
+    "ar": "أدب الكاتب (أو) أدب الكتاب"
+  },
+  "author": {
+    "canonical": "Ibn Qutayba al-Dinawari",
+    "ar": "ابن قتيبة الدينوري",
+    "tr": "İbn Kuteybe ed-Dîneverî"
+  },
+  "aliases": [
+    "أدب الكاتب"
+  ],
+  "author_death_hijri": 276,
+  "author_death_ce": 889,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0276IbnQutaybaDinawari.AdabKatib.Shamela0026349-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0276IbnQutaybaDinawari/0276IbnQutaybaDinawari.AdabKatib/0276IbnQutaybaDinawari.AdabKatib.Shamela0026349-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0276/0276IbnQutaybaDinawari.AdabKatib.Shamela0026349-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0276IbnQutaybaDinawari/0276IbnQutaybaDinawari.AdabKatib/0276IbnQutaybaDinawari.AdabKatib.Shamela0026349-ara1.mARkdown",
+      "size_bytes": 708838,
+      "checksum_sha256": "b068d59c6798c14cf54b5b81b78c0ad7eca8b0a8cd6a24229468714392187900",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد الدالي | مؤسسة الرسالة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0276IbnQutaybaDinawari.AdabKatib.JK000973-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0276IbnQutaybaDinawari/0276IbnQutaybaDinawari.AdabKatib/0276IbnQutaybaDinawari.AdabKatib.JK000973-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0276/0276IbnQutaybaDinawari.AdabKatib.JK000973-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0276IbnQutaybaDinawari/0276IbnQutaybaDinawari.AdabKatib/0276IbnQutaybaDinawari.AdabKatib.JK000973-ara1",
+      "size_bytes": 685042,
+      "checksum_sha256": "fde0bc802a416f9fb141331d737e6ab2ab8e93ee337e4a5045fb2cf5c0d969ed",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد محي الدين عبد الحميد | مصر | 1963 | مكتبة السعادة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0276IbnQutaybaDinawari.AdabKatib.ShamAY0033771-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0276IbnQutaybaDinawari/0276IbnQutaybaDinawari.AdabKatib/0276IbnQutaybaDinawari.AdabKatib.ShamAY0033771-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0276/0276IbnQutaybaDinawari.AdabKatib.ShamAY0033771-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0276IbnQutaybaDinawari/0276IbnQutaybaDinawari.AdabKatib/0276IbnQutaybaDinawari.AdabKatib.ShamAY0033771-ara1",
+      "size_bytes": 699120,
+      "checksum_sha256": "92512c3b440fa35289355955d132917945966e406160a93af5e17b6941a5d1df",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد محيى الدين عبدالحميد | المكتبة التجارية - مصر"
+    }
+  ]
+}

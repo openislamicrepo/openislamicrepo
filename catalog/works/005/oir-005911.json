@@ -1,0 +1,49 @@
+{
+  "id": "oir-005911",
+  "slug": "1008-dawud-antaki-bughyat-muhtaj",
+  "title": {
+    "canonical": "Bughyat Muhtaj",
+    "ar": "بغية المحتاج"
+  },
+  "author": {
+    "canonical": "Daud ibn Umar al-Antaki",
+    "ar": "داءود بن عمر الأنطاكي"
+  },
+  "aliases": [],
+  "author_death_hijri": 1008,
+  "author_death_ce": 1600,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1008DawudAntaki.BughyatMuhtaj.AOCP20251104128-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1008DawudAntaki/1008DawudAntaki.BughyatMuhtaj/1008DawudAntaki.BughyatMuhtaj.AOCP20251104128-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1008/1008DawudAntaki.BughyatMuhtaj.AOCP20251104128-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1008DawudAntaki/1008DawudAntaki.BughyatMuhtaj/1008DawudAntaki.BughyatMuhtaj.AOCP20251104128-ara1",
+      "size_bytes": 1130964,
+      "checksum_sha256": "8f0cc76176da7de99a62520b96a892dd7f89f948fa4446b668bd5286e6f43927",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "uncorrected_ocr": true
+    }
+  ]
+}

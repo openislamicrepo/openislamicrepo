@@ -1,0 +1,50 @@
+{
+  "id": "oir-004284",
+  "slug": "0728-ibn-taymiyya-risala-fi-usul-din",
+  "title": {
+    "canonical": "Risala Fi Usul Din",
+    "ar": "رسالة في أصول الدين"
+  },
+  "author": {
+    "canonical": "Taqi al-Din ibn Taymiyya",
+    "ar": "تقي الدين ابن تيمية",
+    "tr": "Takıyyüddin İbn Teymiyye"
+  },
+  "aliases": [],
+  "author_death_hijri": 728,
+  "author_death_ce": 1328,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0728IbnTaymiyya.RisalaFiUsulDin.Shamela0011216-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0728IbnTaymiyya/0728IbnTaymiyya.RisalaFiUsulDin/0728IbnTaymiyya.RisalaFiUsulDin.Shamela0011216-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0728/0728IbnTaymiyya.RisalaFiUsulDin.Shamela0011216-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0728IbnTaymiyya/0728IbnTaymiyya.RisalaFiUsulDin/0728IbnTaymiyya.RisalaFiUsulDin.Shamela0011216-ara1",
+      "size_bytes": 72334,
+      "checksum_sha256": "0815ed9d9a612152de7c70b13571d2e059c0814ec9ffc59adb4b1700219b070c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "- | -"
+    }
+  ]
+}

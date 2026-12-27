@@ -1,0 +1,47 @@
+{
+  "id": "oir-005725",
+  "slug": "0950-ali-akbar-khitai-khitay-nameh",
+  "title": {
+    "canonical": "Khitay Nameh"
+  },
+  "author": {
+    "canonical": "Ali Akbar Khitai"
+  },
+  "aliases": [],
+  "author_death_hijri": 950,
+  "author_death_ce": 1543,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0950CaliAkbarKhitai.KhitayNameh.Kraken220808173352-per1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0950CaliAkbarKhitai/0950CaliAkbarKhitai.KhitayNameh/0950CaliAkbarKhitai.KhitayNameh.Kraken220808173352-per1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0950/0950CaliAkbarKhitai.KhitayNameh.Kraken220808173352-per1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0950CaliAkbarKhitai/0950CaliAkbarKhitai.KhitayNameh/0950CaliAkbarKhitai.KhitayNameh.Kraken220808173352-per1",
+      "size_bytes": 1345610,
+      "checksum_sha256": "306771c9ab062716c9053ddc728d82cd322539e0ebad3a4fd385d4964a00f311",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "uncorrected_ocr": true
+    }
+  ]
+}

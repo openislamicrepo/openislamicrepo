@@ -1,0 +1,73 @@
+{
+  "id": "oir-003702",
+  "slug": "0652-ibn-talha-kamal-din-nasibi-matalib-saul",
+  "title": {
+    "canonical": "Matalib Saul",
+    "ar": "مطالب السؤول في مناقب آل الرسول (ع)"
+  },
+  "author": {
+    "canonical": "Ibn Talha Kamal Din Nasibi",
+    "ar": "محمد بن طلحة الشافعي"
+  },
+  "aliases": [
+    "مطالب السؤول في مناقب آل الرسول"
+  ],
+  "author_death_hijri": 652,
+  "author_death_ce": 1254,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0652IbnTalhaKamalDinNasibi.MatalibSaul.Shia003702-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0652IbnTalhaKamalDinNasibi/0652IbnTalhaKamalDinNasibi.MatalibSaul/0652IbnTalhaKamalDinNasibi.MatalibSaul.Shia003702-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0652/0652IbnTalhaKamalDinNasibi.MatalibSaul.Shia003702-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0652IbnTalhaKamalDinNasibi/0652IbnTalhaKamalDinNasibi.MatalibSaul/0652IbnTalhaKamalDinNasibi.MatalibSaul.Shia003702-ara1",
+      "size_bytes": 726647,
+      "checksum_sha256": "63cda2d1ff3f5887a339c3428c6d0dc150b93940c8c55a8b75f19097dd079425",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "ماجد ابن أحمد العطية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0652IbnTalhaKamalDinNasibi.MatalibSaul.Masaha002488-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0652IbnTalhaKamalDinNasibi/0652IbnTalhaKamalDinNasibi.MatalibSaul/0652IbnTalhaKamalDinNasibi.MatalibSaul.Masaha002488-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0652/0652IbnTalhaKamalDinNasibi.MatalibSaul.Masaha002488-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0652IbnTalhaKamalDinNasibi/0652IbnTalhaKamalDinNasibi.MatalibSaul/0652IbnTalhaKamalDinNasibi.MatalibSaul.Masaha002488-ara1",
+      "size_bytes": 777536,
+      "checksum_sha256": "ccb8f047a98921ad48c283cf04b3a75979d73f067d54691c61e85cf8157b63f2",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

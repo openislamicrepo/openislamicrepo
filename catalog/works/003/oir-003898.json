@@ -1,0 +1,71 @@
+{
+  "id": "oir-003898",
+  "slug": "0680-ibn-sabuni-takmilat-ikmal-ikmal",
+  "title": {
+    "canonical": "Takmilat Ikmal Ikmal",
+    "ar": "تكملة اكمال الاكمال في الأنساب والأسماء والألقاب"
+  },
+  "author": {
+    "canonical": "al-Sabuni",
+    "ar": "الصابوني"
+  },
+  "aliases": [],
+  "author_death_hijri": 680,
+  "author_death_ce": 1281,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0680IbnSabuni.TakmilatIkmalIkmal.Shamela0021107-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0680IbnSabuni/0680IbnSabuni.TakmilatIkmalIkmal/0680IbnSabuni.TakmilatIkmalIkmal.Shamela0021107-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0680/0680IbnSabuni.TakmilatIkmalIkmal.Shamela0021107-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0680IbnSabuni/0680IbnSabuni.TakmilatIkmalIkmal/0680IbnSabuni.TakmilatIkmalIkmal.Shamela0021107-ara1.mARkdown",
+      "size_bytes": 419180,
+      "checksum_sha256": "dbead442c6d06664131c1477364bd45fb3c1eb88c265c175dcc582a3dbd1a391",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/1181282171 | دار الكتب العلمية -بيروت-لبنان"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0680IbnSabuni.TakmilatIkmalIkmal.JK000884-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0680IbnSabuni/0680IbnSabuni.TakmilatIkmalIkmal/0680IbnSabuni.TakmilatIkmalIkmal.JK000884-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0680/0680IbnSabuni.TakmilatIkmalIkmal.JK000884-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0680IbnSabuni/0680IbnSabuni.TakmilatIkmalIkmal/0680IbnSabuni.TakmilatIkmalIkmal.JK000884-ara1",
+      "size_bytes": 402539,
+      "checksum_sha256": "e65ddf13ed27e2e202b9312c62ec14fe24cea9dff821c8a01dec3c98dde22c59",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

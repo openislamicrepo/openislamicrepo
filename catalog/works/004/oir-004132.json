@@ -1,0 +1,49 @@
+{
+  "id": "oir-004132",
+  "slug": "0723-ibn-fuwati-majma-adab",
+  "title": {
+    "canonical": "Majma Adab",
+    "ar": "مجمع الآداب في معجم الألقاب"
+  },
+  "author": {
+    "canonical": "Ibn al-Fuwati",
+    "ar": "ابن الفوطي"
+  },
+  "aliases": [],
+  "author_death_hijri": 723,
+  "author_death_ce": 1323,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0723IbnFuwati.MajmacAdab.Sham19Y0014075-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0723IbnFuwati/0723IbnFuwati.MajmacAdab/0723IbnFuwati.MajmacAdab.Sham19Y0014075-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0723/0723IbnFuwati.MajmacAdab.Sham19Y0014075-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0723IbnFuwati/0723IbnFuwati.MajmacAdab/0723IbnFuwati.MajmacAdab.Sham19Y0014075-ara1.mARkdown",
+      "size_bytes": 3870106,
+      "checksum_sha256": "323351c3a3a2d14eb678e970b854d8874e7fb9e679f70c9a77aade2376c5fc0c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/36892166 | محمد الكاظم | الأولى، 1416 ه | مؤسسة الطباعة والنشر- وزارة الثقافة والإرشاد الإسلامي، إيران"
+    }
+  ]
+}

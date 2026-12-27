@@ -1,0 +1,73 @@
+{
+  "id": "oir-001382",
+  "slug": "0356-abu-ali-qali-dhayl-amali",
+  "title": {
+    "canonical": "Dhayl Amali",
+    "ar": "ذيل الأمالي"
+  },
+  "author": {
+    "canonical": "Abu Ali al-Qali",
+    "ar": "أبو علي القالي"
+  },
+  "aliases": [],
+  "author_death_hijri": 356,
+  "author_death_ce": 967,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0356AbuCaliQali.DhaylAmali.JK000919BK2-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0356AbuCaliQali/0356AbuCaliQali.DhaylAmali/0356AbuCaliQali.DhaylAmali.JK000919BK2-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0356/0356AbuCaliQali.DhaylAmali.JK000919BK2-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0356AbuCaliQali/0356AbuCaliQali.DhaylAmali/0356AbuCaliQali.DhaylAmali.JK000919BK2-ara1",
+      "size_bytes": 361222,
+      "checksum_sha256": "41ca2b0edc5fa20e9a441c4075de7192040a184f8b3d584fed6283fd9d3fda52",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "بيروت | 1398هـ 1978م | دار الكتب العلمية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0356AbuCaliQali.DhaylAmali.Kraken22021606120800BK2-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0356AbuCaliQali/0356AbuCaliQali.DhaylAmali/0356AbuCaliQali.DhaylAmali.Kraken22021606120800BK2-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0356/0356AbuCaliQali.DhaylAmali.Kraken22021606120800BK2-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0356AbuCaliQali/0356AbuCaliQali.DhaylAmali/0356AbuCaliQali.DhaylAmali.Kraken22021606120800BK2-ara1",
+      "size_bytes": 428986,
+      "checksum_sha256": "c94c14602f7881dd75f89307d0c096671dec593b5001a4c0026d3ba40894f320",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/1148790590",
+      "uncorrected_ocr": true
+    }
+  ]
+}

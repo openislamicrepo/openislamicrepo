@@ -1,0 +1,48 @@
+{
+  "id": "oir-002071",
+  "slug": "0428-ibn-abi-ali-isfahani-fawaid",
+  "title": {
+    "canonical": "Fawaid",
+    "ar": "منتقى من الجزء الثاني من الفوائد والنوادر"
+  },
+  "author": {
+    "canonical": "Ibn Abi Ali Isfahani",
+    "ar": "أبو الحسين محمد بن الحسن بن أحمد الأهوازي المعروف بابن أبي علي الأصفهاني"
+  },
+  "aliases": [],
+  "author_death_hijri": 428,
+  "author_death_ce": 1037,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0428IbnAbiCaliIsfahani.Fawaid.ShamAY0038127-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0428IbnAbiCaliIsfahani/0428IbnAbiCaliIsfahani.Fawaid/0428IbnAbiCaliIsfahani.Fawaid.ShamAY0038127-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0428/0428IbnAbiCaliIsfahani.Fawaid.ShamAY0038127-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0428IbnAbiCaliIsfahani/0428IbnAbiCaliIsfahani.Fawaid/0428IbnAbiCaliIsfahani.Fawaid.ShamAY0038127-ara1",
+      "size_bytes": 41458,
+      "checksum_sha256": "428de12d592f4b461cb8376f8f978533265cc9be7d2c2e2050e569937cf2778b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

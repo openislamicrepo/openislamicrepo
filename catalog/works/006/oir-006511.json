@@ -1,0 +1,49 @@
+{
+  "id": "oir-006511",
+  "slug": "1225-thana-allah-panipati-tafsir-mazhari",
+  "title": {
+    "canonical": "Tafsir Mazhari",
+    "ar": "التفسير المظهري"
+  },
+  "author": {
+    "canonical": "Thana Allah Panipati",
+    "ar": "المظهري، محمد ثناء الله"
+  },
+  "aliases": [],
+  "author_death_hijri": 1225,
+  "author_death_ce": 1810,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tafsir",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1225ThanaAllahPanipati.TafsirMazhari.Shamela0021766-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1225ThanaAllahPanipati/1225ThanaAllahPanipati.TafsirMazhari/1225ThanaAllahPanipati.TafsirMazhari.Shamela0021766-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1225/1225ThanaAllahPanipati.TafsirMazhari.Shamela0021766-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1225ThanaAllahPanipati/1225ThanaAllahPanipati.TafsirMazhari/1225ThanaAllahPanipati.TafsirMazhari.Shamela0021766-ara1",
+      "size_bytes": 14534101,
+      "checksum_sha256": "4c391135398835f504ee20c37a55ff8b679c9128d3beb0c6c681558c433087fb",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "غلام نبي التونسي | مكتبة الرشدية - الباكستان"
+    }
+  ]
+}

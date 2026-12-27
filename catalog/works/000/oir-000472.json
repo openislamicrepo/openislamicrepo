@@ -1,0 +1,71 @@
+{
+  "id": "oir-000472",
+  "slug": "0246-qasim-rassi-dalil-kabir",
+  "title": {
+    "canonical": "Dalil Kabir",
+    "ar": "الدليل الكبير"
+  },
+  "author": {
+    "canonical": "al-Qasim al-Rassi",
+    "ar": "القاسم الرسي"
+  },
+  "aliases": [],
+  "author_death_hijri": 246,
+  "author_death_ce": 860,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0246QasimRassi.DalilKabir.Zaydiyya0000075BK1-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0246QasimRassi/0246QasimRassi.DalilKabir/0246QasimRassi.DalilKabir.Zaydiyya0000075BK1-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0246/0246QasimRassi.DalilKabir.Zaydiyya0000075BK1-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0246QasimRassi/0246QasimRassi.DalilKabir/0246QasimRassi.DalilKabir.Zaydiyya0000075BK1-ara1",
+      "size_bytes": 134368,
+      "checksum_sha256": "c2cfea171a9825d4f85baf3a61851d2f72b2627730be5943a3289db17fbb871e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0246QasimRassi.DalilKabir.Rafed0003477VolsBK1-ara2",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0246QasimRassi/0246QasimRassi.DalilKabir/0246QasimRassi.DalilKabir.Rafed0003477VolsBK1-ara2",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0246/0246QasimRassi.DalilKabir.Rafed0003477VolsBK1-ara2",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0246QasimRassi/0246QasimRassi.DalilKabir/0246QasimRassi.DalilKabir.Rafed0003477VolsBK1-ara2",
+      "size_bytes": 160580,
+      "checksum_sha256": "26125969c883114bb229f460ade1e22442efa4602d426a30c9b9965b6f361d93",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبدالكريم أحمد جدبان | 1 | دار الحكمة اليمانية للتجارة والتوكيلات العامة"
+    }
+  ]
+}

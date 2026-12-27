@@ -1,0 +1,49 @@
+{
+  "id": "oir-001083",
+  "slug": "0317-abu-qasim-baghawi-ahadith-talut",
+  "title": {
+    "canonical": "Ahadith Talut",
+    "ar": "نسخة طالوت وهي في أحاديث طالوت بن عباد البصري الصيرفي"
+  },
+  "author": {
+    "canonical": "Abu Qasim Baghawi",
+    "ar": "أبو القاسم عبد الله بن محمد بن عبد العزيز بن المرزبان بن سابور بن شاهنشاه البغوي"
+  },
+  "aliases": [],
+  "author_death_hijri": 317,
+  "author_death_ce": 929,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0317AbuQasimBaghawi.AhadithTalut.Shamela0026341-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0317AbuQasimBaghawi/0317AbuQasimBaghawi.AhadithTalut/0317AbuQasimBaghawi.AhadithTalut.Shamela0026341-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0317/0317AbuQasimBaghawi.AhadithTalut.Shamela0026341-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0317AbuQasimBaghawi/0317AbuQasimBaghawi.AhadithTalut/0317AbuQasimBaghawi.AhadithTalut.Shamela0026341-ara1",
+      "size_bytes": 34884,
+      "checksum_sha256": "bd4a67a8ef3078f29c2def8176e316d1ff36bcbaeb808536f95f1e0084e47f72",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "حمدي السلفي | 2006م"
+    }
+  ]
+}

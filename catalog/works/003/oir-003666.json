@@ -1,0 +1,49 @@
+{
+  "id": "oir-003666",
+  "slug": "0646-ibn-baytar-andalusi-tafsir-kitab-disquridus",
+  "title": {
+    "canonical": "Tafsir Kitab Disquridus",
+    "ar": "تفسير كتاب ديسقوريدوس"
+  },
+  "author": {
+    "canonical": "Abd Allah ibn Ahmad Ibn al-Baytar",
+    "ar": "عبد الله بن أحمد ابن البيطار"
+  },
+  "aliases": [],
+  "author_death_hijri": 646,
+  "author_death_ce": 1248,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tafsir",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0646IbnBaytarAndalusi.TafsirKitabDisquridus.AOCP20251104069-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0646IbnBaytarAndalusi/0646IbnBaytarAndalusi.TafsirKitabDisquridus/0646IbnBaytarAndalusi.TafsirKitabDisquridus.AOCP20251104069-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0646/0646IbnBaytarAndalusi.TafsirKitabDisquridus.AOCP20251104069-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0646IbnBaytarAndalusi/0646IbnBaytarAndalusi.TafsirKitabDisquridus/0646IbnBaytarAndalusi.TafsirKitabDisquridus.AOCP20251104069-ara1",
+      "size_bytes": 200000,
+      "checksum_sha256": "ab93c4a528e9e66294785d01fe9c07791ebed5d9405cbcc00322c9ef79142859",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "uncorrected_ocr": true
+    }
+  ]
+}

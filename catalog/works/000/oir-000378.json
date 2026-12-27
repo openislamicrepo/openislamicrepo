@@ -1,0 +1,49 @@
+{
+  "id": "oir-000378",
+  "slug": "0231-abu-nasr-bahili-sharh-diwan-dhi-rumma",
+  "title": {
+    "canonical": "Sharh Diwan Dhi Rumma",
+    "ar": "ديوان ذي الرمة شرح الباهلي"
+  },
+  "author": {
+    "canonical": "Abu Nasr Bahili",
+    "ar": "أبو نصر الباهلي"
+  },
+  "aliases": [],
+  "author_death_hijri": 231,
+  "author_death_ce": 846,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0231AbuNasrBahili.SharhDiwanDhiRumma.Sham19Y0016545-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0231AbuNasrBahili/0231AbuNasrBahili.SharhDiwanDhiRumma/0231AbuNasrBahili.SharhDiwanDhiRumma.Sham19Y0016545-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0231/0231AbuNasrBahili.SharhDiwanDhiRumma.Sham19Y0016545-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0231AbuNasrBahili/0231AbuNasrBahili.SharhDiwanDhiRumma/0231AbuNasrBahili.SharhDiwanDhiRumma.Sham19Y0016545-ara1",
+      "size_bytes": 1232317,
+      "checksum_sha256": "e133ab01a152526a3de79397568dd3b8717d37ff92fd50238fc5394ecaa35143",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد القدوس أبو صالح | الأولى، 1982 م - 1402 ه | مؤسسة الإيمان جدة"
+    }
+  ]
+}

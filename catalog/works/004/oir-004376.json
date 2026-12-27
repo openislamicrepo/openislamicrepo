@@ -1,0 +1,48 @@
+{
+  "id": "oir-004376",
+  "slug": "0739-jalal-din-qazwini-talkhis-miftah",
+  "title": {
+    "canonical": "Talkhis Miftah"
+  },
+  "author": {
+    "canonical": "Jalal al-Din al-Qazwini",
+    "ar": "جلال الدين القزويني"
+  },
+  "aliases": [],
+  "author_death_hijri": 739,
+  "author_death_ce": 1339,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0739JalalDinQazwini.TalkhisMiftah.Kraken220201000819-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0739JalalDinQazwini/0739JalalDinQazwini.TalkhisMiftah/0739JalalDinQazwini.TalkhisMiftah.Kraken220201000819-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0739/0739JalalDinQazwini.TalkhisMiftah.Kraken220201000819-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0739JalalDinQazwini/0739JalalDinQazwini.TalkhisMiftah/0739JalalDinQazwini.TalkhisMiftah.Kraken220201000819-ara1",
+      "size_bytes": 482485,
+      "checksum_sha256": "b6b4e83798524c431c7c140d14648d6da450cac3858117300303e95c54f56fd8",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "uncorrected_ocr": true
+    }
+  ]
+}

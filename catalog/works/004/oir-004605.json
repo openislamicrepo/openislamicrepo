@@ -1,0 +1,74 @@
+{
+  "id": "oir-004605",
+  "slug": "0759-abu-abd-allah-maqqari-qawaid",
+  "title": {
+    "canonical": "Qawaid",
+    "ar": "القواعد"
+  },
+  "author": {
+    "canonical": "al-Maqqari",
+    "ar": "المققري"
+  },
+  "aliases": [],
+  "author_death_hijri": 759,
+  "author_death_ce": 1358,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0759AbuCabdAllahMaqqari.Qawacid.Kraken210316165200-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0759AbuCabdAllahMaqqari/0759AbuCabdAllahMaqqari.Qawacid/0759AbuCabdAllahMaqqari.Qawacid.Kraken210316165200-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0759/0759AbuCabdAllahMaqqari.Qawacid.Kraken210316165200-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0759AbuCabdAllahMaqqari/0759AbuCabdAllahMaqqari.Qawacid/0759AbuCabdAllahMaqqari.Qawacid.Kraken210316165200-ara1.completed",
+      "size_bytes": 281205,
+      "checksum_sha256": "24a01d55ae4a3a8d211f6c960d09e3a493decc3468705952aec055b67427400a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/1107066288 | جامعة أم القرى",
+      "uncorrected_ocr": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0759AbuCabdAllahMaqqari.Qawacid.Kraken220413030809-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0759AbuCabdAllahMaqqari/0759AbuCabdAllahMaqqari.Qawacid/0759AbuCabdAllahMaqqari.Qawacid.Kraken220413030809-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0759/0759AbuCabdAllahMaqqari.Qawacid.Kraken220413030809-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0759AbuCabdAllahMaqqari/0759AbuCabdAllahMaqqari.Qawacid/0759AbuCabdAllahMaqqari.Qawacid.Kraken220413030809-ara1",
+      "size_bytes": 1121108,
+      "checksum_sha256": "286b00cccd45fe40125809ca0b47c0d1885545d76b2bd7980f81d41de14d7fda",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/1107066288",
+      "uncorrected_ocr": true
+    }
+  ]
+}

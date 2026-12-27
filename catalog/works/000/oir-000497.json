@@ -1,0 +1,71 @@
+{
+  "id": "oir-000497",
+  "slug": "0246-qasim-rassi-siyasat-nafs",
+  "title": {
+    "canonical": "Siyasat Nafs",
+    "ar": "سياست النفس"
+  },
+  "author": {
+    "canonical": "al-Qasim al-Rassi",
+    "ar": "القاسم الرسي"
+  },
+  "aliases": [],
+  "author_death_hijri": 246,
+  "author_death_ce": 860,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "philosophy",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0246QasimRassi.SiyasatNafs.Zaydiyya0000075BK25-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0246QasimRassi/0246QasimRassi.SiyasatNafs/0246QasimRassi.SiyasatNafs.Zaydiyya0000075BK25-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0246/0246QasimRassi.SiyasatNafs.Zaydiyya0000075BK25-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0246QasimRassi/0246QasimRassi.SiyasatNafs/0246QasimRassi.SiyasatNafs.Zaydiyya0000075BK25-ara1",
+      "size_bytes": 64591,
+      "checksum_sha256": "080a8e7678c5162b734bda52f6151b299b8e50652708741299ae450b5d93a6a0",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0246QasimRassi.SiyasatNafs.Rafed0003477VolsBK26-ara2",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0246QasimRassi/0246QasimRassi.SiyasatNafs/0246QasimRassi.SiyasatNafs.Rafed0003477VolsBK26-ara2",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0246/0246QasimRassi.SiyasatNafs.Rafed0003477VolsBK26-ara2",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0246QasimRassi/0246QasimRassi.SiyasatNafs/0246QasimRassi.SiyasatNafs.Rafed0003477VolsBK26-ara2",
+      "size_bytes": 65669,
+      "checksum_sha256": "ff5378eb863409c5675b80b8672989577397b79e56ef0eb83c29e6194bf0f714",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبدالكريم أحمد جدبان | 1 | دار الحكمة اليمانية للتجارة والتوكيلات العامة"
+    }
+  ]
+}

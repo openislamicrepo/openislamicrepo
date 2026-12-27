@@ -1,0 +1,71 @@
+{
+  "id": "oir-004916",
+  "slug": "0804-ibn-mulaqqin-tabaqat-awliya",
+  "title": {
+    "canonical": "Tabaqat Awliya",
+    "ar": "طبقات الأولياء"
+  },
+  "author": {
+    "canonical": "Ibn Mulaqqin",
+    "ar": "ابن الملقن سراج الدين أبو حفص عمر بن علي بن أحمد الشافعي المصري"
+  },
+  "aliases": [],
+  "author_death_hijri": 804,
+  "author_death_ce": 1402,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0804IbnMulaqqin.TabaqatAwliya.Shamela0001347-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0804IbnMulaqqin/0804IbnMulaqqin.TabaqatAwliya/0804IbnMulaqqin.TabaqatAwliya.Shamela0001347-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0804/0804IbnMulaqqin.TabaqatAwliya.Shamela0001347-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0804IbnMulaqqin/0804IbnMulaqqin.TabaqatAwliya/0804IbnMulaqqin.TabaqatAwliya.Shamela0001347-ara1.completed",
+      "size_bytes": 549766,
+      "checksum_sha256": "910a023d8885d319e49c4414f86b1572afa12cacc6be9e702a6b1e2d84a6388e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/4770493393 | نور الدين شريبه من علماء الأزهر | مكتبة الخانجي، بالقاهرة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0804IbnMulaqqin.TabaqatAwliya.JK010755-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0804IbnMulaqqin/0804IbnMulaqqin.TabaqatAwliya/0804IbnMulaqqin.TabaqatAwliya.JK010755-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0804/0804IbnMulaqqin.TabaqatAwliya.JK010755-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0804IbnMulaqqin/0804IbnMulaqqin.TabaqatAwliya/0804IbnMulaqqin.TabaqatAwliya.JK010755-ara1",
+      "size_bytes": 542895,
+      "checksum_sha256": "ba4a5c36d5bcd9e4ceb8f1353c7889c034acd8e11d2b9d7be6144ae479c0bf38",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

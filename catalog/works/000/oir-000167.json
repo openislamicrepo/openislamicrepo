@@ -1,0 +1,70 @@
+{
+  "id": "oir-000167",
+  "slug": "0068-qays-majnun-layla-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "ar": "ديوان مجنون ليلى"
+  },
+  "author": {
+    "canonical": "Qays Majnun Layla",
+    "ar": "مجنون ليلى"
+  },
+  "aliases": [],
+  "author_death_hijri": 68,
+  "author_death_ce": 688,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0068QaysMajnunLayla.Diwan.JK007560-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0068QaysMajnunLayla/0068QaysMajnunLayla.Diwan/0068QaysMajnunLayla.Diwan.JK007560-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0068/0068QaysMajnunLayla.Diwan.JK007560-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0068QaysMajnunLayla/0068QaysMajnunLayla.Diwan/0068QaysMajnunLayla.Diwan.JK007560-ara1",
+      "size_bytes": 85618,
+      "checksum_sha256": "a5012069395a6057696907811f6e3c791cb986f2ee818da8d228e21bdc24c5e3",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0068QaysMajnunLayla.Diwan.ShamAY0037853-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0068QaysMajnunLayla/0068QaysMajnunLayla.Diwan/0068QaysMajnunLayla.Diwan.ShamAY0037853-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0068/0068QaysMajnunLayla.Diwan.ShamAY0037853-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0068QaysMajnunLayla/0068QaysMajnunLayla.Diwan/0068QaysMajnunLayla.Diwan.ShamAY0037853-ara1",
+      "size_bytes": 82101,
+      "checksum_sha256": "979463578771507eb4e8d9b3cd656301ad7db7f183cbf611c6e51154e2d5f694",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

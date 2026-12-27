@@ -1,0 +1,74 @@
+{
+  "id": "oir-003677",
+  "slug": "0647-abd-wahid-marrakushi-mujib",
+  "title": {
+    "canonical": "Mujib",
+    "ar": "المعجب"
+  },
+  "author": {
+    "canonical": "Abd Wahid Marrakushi",
+    "ar": "المراكشي"
+  },
+  "aliases": [
+    "المعجب في تلخيص أخبار المغرب من لدن فتح الأندلس إلى آخر عصر الموحدين"
+  ],
+  "author_death_hijri": 647,
+  "author_death_ce": 1249,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0647CabdWahidMarrakushi.Mucjib.JK000410-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0647CabdWahidMarrakushi/0647CabdWahidMarrakushi.Mucjib/0647CabdWahidMarrakushi.Mucjib.JK000410-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0647/0647CabdWahidMarrakushi.Mucjib.JK000410-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0647CabdWahidMarrakushi/0647CabdWahidMarrakushi.Mucjib/0647CabdWahidMarrakushi.Mucjib.JK000410-ara1.completed",
+      "size_bytes": 620196,
+      "checksum_sha256": "945e133bb2980e97e0be115e955aab401fcbe9c9b48a9d38b987bf2722ab18e8",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/949498124 | محمد سعيد العريان , محمد العربي العلمي | القاهرة | 1368 | مطبعة الاستقامة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0647CabdWahidMarrakushi.Mucjib.Shamela0008559-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0647CabdWahidMarrakushi/0647CabdWahidMarrakushi.Mucjib/0647CabdWahidMarrakushi.Mucjib.Shamela0008559-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0647/0647CabdWahidMarrakushi.Mucjib.Shamela0008559-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0647CabdWahidMarrakushi/0647CabdWahidMarrakushi.Mucjib/0647CabdWahidMarrakushi.Mucjib.Shamela0008559-ara1",
+      "size_bytes": 712842,
+      "checksum_sha256": "1af47496fb5e15827c89fb7abdace2df35f4a73b1be7bfe6a0d5caf3ebd21f98",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الدكتور صلاح الدين الهواري | المكتبة العصرية، صيدا-بيروت"
+    }
+  ]
+}

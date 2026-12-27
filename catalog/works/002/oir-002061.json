@@ -1,0 +1,49 @@
+{
+  "id": "oir-002061",
+  "slug": "0427-abu-nasr-utbi-yamini",
+  "title": {
+    "canonical": "Yamini",
+    "ar": "اليميني = تاريخ العتبي"
+  },
+  "author": {
+    "canonical": "Abu Nasr Utbi",
+    "ar": "أبو نصر محمد بن عبد الجبار العتبي"
+  },
+  "aliases": [],
+  "author_death_hijri": 427,
+  "author_death_ce": 1036,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0427AbuNasrCutbi.Yamini.ShamAY0033832-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0427AbuNasrCutbi/0427AbuNasrCutbi.Yamini/0427AbuNasrCutbi.Yamini.ShamAY0033832-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0427/0427AbuNasrCutbi.Yamini.ShamAY0033832-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0427AbuNasrCutbi/0427AbuNasrCutbi.Yamini/0427AbuNasrCutbi.Yamini.ShamAY0033832-ara1.completed",
+      "size_bytes": 873906,
+      "checksum_sha256": "7795c23f5235101873408588b8fac3a627e6d596110aeddad3c7e1498a914c2a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://search.worldcat.org/en/title/741198773 | د. إحسان ذنون عبد اللطيف الثامري | الأولى، 1424 ه / 2004 م | دار الطليعة - بيروت"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "oir-005058",
+  "slug": "0833-ibn-jazari-nashr",
+  "title": {
+    "canonical": "Nashr",
+    "ar": "النشر في القراءات العشر"
+  },
+  "author": {
+    "canonical": "Ibn Jazari",
+    "ar": "شمس الدين أبو الخير ابن الجزري، محمد بن محمد بن يوسف"
+  },
+  "aliases": [],
+  "author_death_hijri": 833,
+  "author_death_ce": 1430,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "ulum-al-quran",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0833IbnJazari.Nashr.Shamela0022642-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0833IbnJazari/0833IbnJazari.Nashr/0833IbnJazari.Nashr.Shamela0022642-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0833/0833IbnJazari.Nashr.Shamela0022642-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0833IbnJazari/0833IbnJazari.Nashr/0833IbnJazari.Nashr.Shamela0022642-ara1",
+      "size_bytes": 2746160,
+      "checksum_sha256": "d2856b9f29badc5f066dc8abd13b2d91fc81cf23b6c2898392746467f1ebbf52",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "علي محمد الضباع (المتوفى 1380 هـ) | المطبعة التجارية الكبرى [تصوير دار الكتاب العلمية]"
+    }
+  ]
+}

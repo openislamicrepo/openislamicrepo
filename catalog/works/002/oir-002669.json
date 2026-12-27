@@ -1,0 +1,72 @@
+{
+  "id": "oir-002669",
+  "slug": "0500-anonymous-awtan-wa-buldan",
+  "title": {
+    "canonical": "Awtan Wa Buldan",
+    "ar": "كتاب الأوطان والبلدان"
+  },
+  "author": {
+    "canonical": "Muallif majhul",
+    "ar": "مؤلف مجهول"
+  },
+  "aliases": [],
+  "author_death_hijri": 500,
+  "author_death_ce": 1107,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "geography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0500Anonymous.AwtanWaBuldan.Shamela0010428BK36-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0500Anonymous/0500Anonymous.AwtanWaBuldan/0500Anonymous.AwtanWaBuldan.Shamela0010428BK36-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0500/0500Anonymous.AwtanWaBuldan.Shamela0010428BK36-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0500Anonymous/0500Anonymous.AwtanWaBuldan/0500Anonymous.AwtanWaBuldan.Shamela0010428BK36-ara1.mARkdown",
+      "size_bytes": 56435,
+      "checksum_sha256": "4c55a8f74c22830e2724e2d0d005bb24e30969fe846d37159ad14b63f28793d9",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/14187964 | عبد السلام محمد هارون | 1384 ه - 1964 م | مكتبة الخانجي، القاهرة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0500Anonymous.AwtanWaBuldan.Shamela0010709BK2-ara2",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0500Anonymous/0500Anonymous.AwtanWaBuldan/0500Anonymous.AwtanWaBuldan.Shamela0010709BK2-ara2.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0500/0500Anonymous.AwtanWaBuldan.Shamela0010709BK2-ara2",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0500Anonymous/0500Anonymous.AwtanWaBuldan/0500Anonymous.AwtanWaBuldan.Shamela0010709BK2-ara2.mARkdown",
+      "size_bytes": 56089,
+      "checksum_sha256": "41309d910f0bc0220963a7a7abd7c7e154c1a7eae6ca5eb22fac07e0a0c195b3",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/241398908 | دار ومكتبة الهلال، بيروت"
+    }
+  ]
+}

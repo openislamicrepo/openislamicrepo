@@ -1,0 +1,48 @@
+{
+  "id": "oir-002685",
+  "slug": "0500-lahiq-ibn-muhammad-hadith",
+  "title": {
+    "canonical": "Hadith",
+    "ar": "شيوخ لاحق بن محمد بن أحمد الإسكاف"
+  },
+  "author": {
+    "canonical": "Lahiq Ibn Muhammad",
+    "ar": "أبو القاسم لاحق بن محمد بن أحمد الإسكاف"
+  },
+  "aliases": [],
+  "author_death_hijri": 500,
+  "author_death_ce": 1107,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0500LahiqIbnMuhammad.Hadith.ShamAY0032858-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0500LahiqIbnMuhammad/0500LahiqIbnMuhammad.Hadith/0500LahiqIbnMuhammad.Hadith.ShamAY0032858-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0500/0500LahiqIbnMuhammad.Hadith.ShamAY0032858-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0500LahiqIbnMuhammad/0500LahiqIbnMuhammad.Hadith/0500LahiqIbnMuhammad.Hadith.ShamAY0032858-ara1",
+      "size_bytes": 27466,
+      "checksum_sha256": "2e2ad055ee817f719b675758433585c3db1f5775a8f9495c0cad8570ed3165fd",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

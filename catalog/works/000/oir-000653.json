@@ -1,0 +1,74 @@
+{
+  "id": "oir-000653",
+  "slug": "0272-ibn-assam-isbahani-juz-ibn-assam",
+  "title": {
+    "canonical": "Juz Ibn Assam",
+    "ar": "جزء أحمد بن عاصم"
+  },
+  "author": {
+    "canonical": "Ibn Assam Isbahani",
+    "ar": "أحمد بن عاصم"
+  },
+  "aliases": [
+    "جزء أحمد بن عصام"
+  ],
+  "author_death_hijri": 272,
+  "author_death_ce": 885,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0272IbnCassamIsbahani.JuzIbnCassam.JK000828-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0272IbnCassamIsbahani/0272IbnCassamIsbahani.JuzIbnCassam/0272IbnCassamIsbahani.JuzIbnCassam.JK000828-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0272/0272IbnCassamIsbahani.JuzIbnCassam.JK000828-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0272IbnCassamIsbahani/0272IbnCassamIsbahani.JuzIbnCassam/0272IbnCassamIsbahani.JuzIbnCassam.JK000828-ara1",
+      "size_bytes": 6270,
+      "checksum_sha256": "a1a97b97ff35bafac4e7b91e1b64ef1e930535682883aed50f042194292af312",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مفيد خالد عيد | الرياض | 1409 | دار العاصمة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0272IbnCassamIsbahani.JuzIbnCassam.Shamela0009051-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0272IbnCassamIsbahani/0272IbnCassamIsbahani.JuzIbnCassam/0272IbnCassamIsbahani.JuzIbnCassam.Shamela0009051-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0272/0272IbnCassamIsbahani.JuzIbnCassam.Shamela0009051-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0272IbnCassamIsbahani/0272IbnCassamIsbahani.JuzIbnCassam/0272IbnCassamIsbahani.JuzIbnCassam.Shamela0009051-ara1",
+      "size_bytes": 6074,
+      "checksum_sha256": "d32b6fef51a4b4680ac2a8b4dd0629d8136cff8e985088ffc40414c70f0e70e3",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مفيد خالد عيد | دار العاصمة، الرياض - السعودية"
+    }
+  ]
+}

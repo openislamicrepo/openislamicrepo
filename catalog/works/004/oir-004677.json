@@ -1,0 +1,70 @@
+{
+  "id": "oir-004677",
+  "slug": "0767-ibn-isa-balawi-taj-mafriq",
+  "title": {
+    "canonical": "Taj Mafriq",
+    "ar": "تاج المفرق في تحلية علماء المشرق"
+  },
+  "author": {
+    "canonical": "Ibn Isa Balawi",
+    "ar": "أبو يزيد خالد بن عيسى بن أحمد خالد بن عيسى البلوي"
+  },
+  "aliases": [],
+  "author_death_hijri": 767,
+  "author_death_ce": 1366,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "geography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0767IbnCisaBalawi.TajMafriq.JK010478-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0767IbnCisaBalawi/0767IbnCisaBalawi.TajMafriq/0767IbnCisaBalawi.TajMafriq.JK010478-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0767/0767IbnCisaBalawi.TajMafriq.JK010478-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0767IbnCisaBalawi/0767IbnCisaBalawi.TajMafriq/0767IbnCisaBalawi.TajMafriq.JK010478-ara1",
+      "size_bytes": 758988,
+      "checksum_sha256": "4b1dfc368b4e6c9d98fb0942be86b7950a36f7ca6335af229ad67794dff1fdc4",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0767IbnCisaBalawi.TajMafriq.Shamela0000478-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0767IbnCisaBalawi/0767IbnCisaBalawi.TajMafriq/0767IbnCisaBalawi.TajMafriq.Shamela0000478-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0767/0767IbnCisaBalawi.TajMafriq.Shamela0000478-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0767IbnCisaBalawi/0767IbnCisaBalawi.TajMafriq/0767IbnCisaBalawi.TajMafriq.Shamela0000478-ara1",
+      "size_bytes": 759526,
+      "checksum_sha256": "7436ade390e4d4184ee9d7af43bb714aaed0fbad88e0d1c4c9b979781ec9ba16",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

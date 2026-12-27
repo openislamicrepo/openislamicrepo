@@ -1,0 +1,48 @@
+{
+  "id": "oir-003024",
+  "slug": "0570-abu-yaqub-warjalani-asma",
+  "title": {
+    "canonical": "Asma",
+    "ar": "كتاب الأسماء لأبي يعقوب الوارجلاني"
+  },
+  "author": {
+    "canonical": "Abu Yaqub al-Warjalani",
+    "ar": "أبو يعقوب الورجلاني"
+  },
+  "aliases": [],
+  "author_death_hijri": 570,
+  "author_death_ce": 1175,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0570AbuYacqubWarjalani.Asma.ShamIbadiyya0000636-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0570AbuYacqubWarjalani/0570AbuYacqubWarjalani.Asma/0570AbuYacqubWarjalani.Asma.ShamIbadiyya0000636-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0570/0570AbuYacqubWarjalani.Asma.ShamIbadiyya0000636-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0570AbuYacqubWarjalani/0570AbuYacqubWarjalani.Asma/0570AbuYacqubWarjalani.Asma.ShamIbadiyya0000636-ara1",
+      "size_bytes": 33274,
+      "checksum_sha256": "b1e1b1e5a9a404d574c6e3b2805814eac1b239dd2d0fc92b7fbc5d34109c0270",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "oir-007345",
+  "slug": "1364-ibn-hamd-mughiri-muntakhab-qabail",
+  "title": {
+    "canonical": "Muntakhab Qabail",
+    "ar": "المنتخب في ذكر نسب قبائل العرب"
+  },
+  "author": {
+    "canonical": "Ibn Hamd Mughiri",
+    "ar": "المغيري"
+  },
+  "aliases": [],
+  "author_death_hijri": 1364,
+  "author_death_ce": 1945,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1364IbnHamdMughiri.MuntakhabQabail.JK010494-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1364IbnHamdMughiri/1364IbnHamdMughiri.MuntakhabQabail/1364IbnHamdMughiri.MuntakhabQabail.JK010494-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1364/1364IbnHamdMughiri.MuntakhabQabail.JK010494-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1364IbnHamdMughiri/1364IbnHamdMughiri.MuntakhabQabail/1364IbnHamdMughiri.MuntakhabQabail.JK010494-ara1",
+      "size_bytes": 406155,
+      "checksum_sha256": "03a44ee3bf3d0aa5f7a59f3ab2591ef9d07a93a378fe8383fc3daf8f14413142",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1364IbnHamdMughiri.MuntakhabQabail.Shamela0000494-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1364IbnHamdMughiri/1364IbnHamdMughiri.MuntakhabQabail/1364IbnHamdMughiri.MuntakhabQabail.Shamela0000494-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1364/1364IbnHamdMughiri.MuntakhabQabail.Shamela0000494-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1364IbnHamdMughiri/1364IbnHamdMughiri.MuntakhabQabail/1364IbnHamdMughiri.MuntakhabQabail.Shamela0000494-ara1",
+      "size_bytes": 406832,
+      "checksum_sha256": "a3d9fb1f2c5cfb8186b1bdcb90533b882633a8acbec65381be2e8f2d93ef4f06",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

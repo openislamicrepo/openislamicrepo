@@ -1,0 +1,72 @@
+{
+  "id": "oir-000227",
+  "slug": "0170-abu-zayd-qurashi-jamharat-ashar-arab",
+  "title": {
+    "canonical": "Jamharat Ashar Arab",
+    "ar": "جمهرة أشعار العرب"
+  },
+  "author": {
+    "canonical": "Abu Zayd Qurashi",
+    "ar": "أبو زيد القرشي"
+  },
+  "aliases": [],
+  "author_death_hijri": 170,
+  "author_death_ce": 787,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0170AbuZaydQurashi.JamharatAshcarCarab.JK006912-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0170AbuZaydQurashi/0170AbuZaydQurashi.JamharatAshcarCarab/0170AbuZaydQurashi.JamharatAshcarCarab.JK006912-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0170/0170AbuZaydQurashi.JamharatAshcarCarab.JK006912-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0170AbuZaydQurashi/0170AbuZaydQurashi.JamharatAshcarCarab/0170AbuZaydQurashi.JamharatAshcarCarab.JK006912-ara1",
+      "size_bytes": 406876,
+      "checksum_sha256": "4ccc459aec0b03a1e1c94d0696f66007aa86a21f3ce7c294428a27cad52ec9bf",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عمر فاروق الطباع | بيروت | دار الأرقم"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0170AbuZaydQurashi.JamharatAshcarCarab.Shamela0001487-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0170AbuZaydQurashi/0170AbuZaydQurashi.JamharatAshcarCarab/0170AbuZaydQurashi.JamharatAshcarCarab.Shamela0001487-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0170/0170AbuZaydQurashi.JamharatAshcarCarab.Shamela0001487-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0170AbuZaydQurashi/0170AbuZaydQurashi.JamharatAshcarCarab/0170AbuZaydQurashi.JamharatAshcarCarab.Shamela0001487-ara1",
+      "size_bytes": 401695,
+      "checksum_sha256": "1ffe03d88cf4d68d9f664c8e4e03645bc0fd5271265c91b2815b6c809aaae43d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "علي محمد البجادي | نهضة مصر للطباعة والنشر والتوزيع"
+    }
+  ]
+}

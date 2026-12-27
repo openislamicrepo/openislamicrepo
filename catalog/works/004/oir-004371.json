@@ -1,0 +1,49 @@
+{
+  "id": "oir-004371",
+  "slug": "0739-birzali-juz",
+  "title": {
+    "canonical": "Juz",
+    "ar": "جزء فيه من عوالي الشيخات الست"
+  },
+  "author": {
+    "canonical": "Birzali",
+    "ar": "القاسم بن محمد البرزالي الدمشقي"
+  },
+  "aliases": [],
+  "author_death_hijri": 739,
+  "author_death_ce": 1339,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0739Birzali.Juz.ShamAY0033673-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0739Birzali/0739Birzali.Juz/0739Birzali.Juz.ShamAY0033673-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0739/0739Birzali.Juz.ShamAY0033673-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0739Birzali/0739Birzali.Juz/0739Birzali.Juz.ShamAY0033673-ara1",
+      "size_bytes": 47798,
+      "checksum_sha256": "838fd8edb0431d769d867ba27ae26a806db8223374effe6925da07533f6e89e7",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد بن ناصر العجمي | الأولى، 1432 ه - 2011 م | دار البشائر الإسلامية - بيروت"
+    }
+  ]
+}

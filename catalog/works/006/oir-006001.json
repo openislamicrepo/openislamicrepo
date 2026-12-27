@@ -1,0 +1,74 @@
+{
+  "id": "oir-006001",
+  "slug": "1033-mari-karmi-dalil-talib-ala-madhhab-ibn-hanbal",
+  "title": {
+    "canonical": "Dalil Talib Ala Madhhab Ibn Hanbal",
+    "ar": "دليل الطالب على مذهب الإمام المبجل أحمد بن حنبل"
+  },
+  "author": {
+    "canonical": "Mari Karmi",
+    "ar": "مرعي بن يوسف بن أبى بكر بن أحمد الكرمى المقدسي الحنبلى"
+  },
+  "aliases": [
+    "دليل الطالب - المكتب الإسلامي"
+  ],
+  "author_death_hijri": 1033,
+  "author_death_ce": 1624,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1033MarciKarmi.DalilTalibCalaMadhhabIbnHanbal.JK000115-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1033MarciKarmi/1033MarciKarmi.DalilTalibCalaMadhhabIbnHanbal/1033MarciKarmi.DalilTalibCalaMadhhabIbnHanbal.JK000115-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1033/1033MarciKarmi.DalilTalibCalaMadhhabIbnHanbal.JK000115-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1033MarciKarmi/1033MarciKarmi.DalilTalibCalaMadhhabIbnHanbal/1033MarciKarmi.DalilTalibCalaMadhhabIbnHanbal.JK000115-ara1",
+      "size_bytes": 354209,
+      "checksum_sha256": "195748bd0921fb3a7fb17a3844cc71ea39cd01788e60f4d52845044ab2afb145",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "بيروت | 1389 | المكتب الإسلامي"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1033MarciKarmi.DalilTalibCalaMadhhabIbnHanbal.ShamAY0034260-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1033MarciKarmi/1033MarciKarmi.DalilTalibCalaMadhhabIbnHanbal/1033MarciKarmi.DalilTalibCalaMadhhabIbnHanbal.ShamAY0034260-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1033/1033MarciKarmi.DalilTalibCalaMadhhabIbnHanbal.ShamAY0034260-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1033MarciKarmi/1033MarciKarmi.DalilTalibCalaMadhhabIbnHanbal/1033MarciKarmi.DalilTalibCalaMadhhabIbnHanbal.ShamAY0034260-ara1",
+      "size_bytes": 362242,
+      "checksum_sha256": "63482a89b77c011db6c97d61dcc7b05b720fde3527487972d8cba6d05ea9a9e6",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "المكتب الإسلامي"
+    }
+  ]
+}

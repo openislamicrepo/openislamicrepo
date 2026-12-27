@@ -1,0 +1,49 @@
+{
+  "id": "oir-005893",
+  "slug": "0993-muhaqqiq-ardabili-zubdat-bayan",
+  "title": {
+    "canonical": "Zubdat Bayan",
+    "ar": "زبدة البيان"
+  },
+  "author": {
+    "canonical": "Muhaqqiq Ardabili",
+    "ar": "المحقق الأردبيلي"
+  },
+  "aliases": [],
+  "author_death_hijri": 993,
+  "author_death_ce": 1585,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0993MuhaqqiqArdabili.ZubdatBayan.Shia000181-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0993MuhaqqiqArdabili/0993MuhaqqiqArdabili.ZubdatBayan/0993MuhaqqiqArdabili.ZubdatBayan.Shia000181-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0993/0993MuhaqqiqArdabili.ZubdatBayan.Shia000181-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0993MuhaqqiqArdabili/0993MuhaqqiqArdabili.ZubdatBayan/0993MuhaqqiqArdabili.ZubdatBayan.Shia000181-ara1",
+      "size_bytes": 1865762,
+      "checksum_sha256": "d2118f4e978febb8058e77f97758dec9c664bf4f424db780c8fa070419cd0e3b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "تحقيق وتعليق : محمد الباقر البهبودي"
+    }
+  ]
+}

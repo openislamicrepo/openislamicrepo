@@ -1,0 +1,71 @@
+{
+  "id": "oir-000162",
+  "slug": "0060-muawiya-ibn-abi-sufyan-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "ar": "ديوان معاوية بن أبي سفيان"
+  },
+  "author": {
+    "canonical": "Muawiya Ibn Abi Sufyan",
+    "ar": "معاوية بن أبي سفيان"
+  },
+  "aliases": [],
+  "author_death_hijri": 60,
+  "author_death_ce": 680,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0060MucawiyaIbnAbiSufyan.Diwan.JK007541-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0060MucawiyaIbnAbiSufyan/0060MucawiyaIbnAbiSufyan.Diwan/0060MucawiyaIbnAbiSufyan.Diwan.JK007541-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0060/0060MucawiyaIbnAbiSufyan.Diwan.JK007541-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0060MucawiyaIbnAbiSufyan/0060MucawiyaIbnAbiSufyan.Diwan/0060MucawiyaIbnAbiSufyan.Diwan.JK007541-ara1",
+      "size_bytes": 26522,
+      "checksum_sha256": "fb062ef692cea69f1b502d16b2fcebea89631bd04bdaf8a531842a8ab95db073",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0060MucawiyaIbnAbiSufyan.Diwan.Sham19Y0149482-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0060MucawiyaIbnAbiSufyan/0060MucawiyaIbnAbiSufyan.Diwan/0060MucawiyaIbnAbiSufyan.Diwan.Sham19Y0149482-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0060/0060MucawiyaIbnAbiSufyan.Diwan.Sham19Y0149482-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0060MucawiyaIbnAbiSufyan/0060MucawiyaIbnAbiSufyan.Diwan/0060MucawiyaIbnAbiSufyan.Diwan.Sham19Y0149482-ara1",
+      "size_bytes": 32714,
+      "checksum_sha256": "d3ccc73aad0e8197d355bea36bc1e34e616462475f47cb864f632e074fc7a7a2",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الأولى، 1996 م | دار صادر - بيروت"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "oir-005307",
+  "slug": "0879-ala-din-qushji-sharh-tajrid-aqaid",
+  "title": {
+    "canonical": "Sharh Tajrid Aqaid",
+    "ar": "شرح تجريد العقائد"
+  },
+  "author": {
+    "canonical": "Alaal-Din Ali ibn Muhammad al-Qushji",
+    "ar": "علاءلدين علي بن محمد القوشجي"
+  },
+  "aliases": [],
+  "author_death_hijri": 879,
+  "author_death_ce": 1474,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0879CalaDinQushji.SharhTajridCaqaid.AOCP20251104109-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0879CalaDinQushji/0879CalaDinQushji.SharhTajridCaqaid/0879CalaDinQushji.SharhTajridCaqaid.AOCP20251104109-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0879/0879CalaDinQushji.SharhTajridCaqaid.AOCP20251104109-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0879CalaDinQushji/0879CalaDinQushji.SharhTajridCaqaid/0879CalaDinQushji.SharhTajridCaqaid.AOCP20251104109-ara1",
+      "size_bytes": 1175026,
+      "checksum_sha256": "aaaccff8c69ae58815eff535a804670498b58eb2936ba702a9f3915c5de4f39a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "uncorrected_ocr": true
+    }
+  ]
+}

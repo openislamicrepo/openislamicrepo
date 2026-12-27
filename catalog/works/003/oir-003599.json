@@ -1,0 +1,72 @@
+{
+  "id": "oir-003599",
+  "slug": "0643-ali-sakhawi-jamal-qurra",
+  "title": {
+    "canonical": "Jamal Qurra",
+    "ar": "جمال القراء وكمال الإقراء"
+  },
+  "author": {
+    "canonical": "Ali al-Sakhawi",
+    "ar": "علي السخاوي"
+  },
+  "aliases": [],
+  "author_death_hijri": 643,
+  "author_death_ce": 1245,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "ulum-al-quran",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0643CaliSakhawi.JamalQurra.Shamela0010460-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0643CaliSakhawi/0643CaliSakhawi.JamalQurra/0643CaliSakhawi.JamalQurra.Shamela0010460-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0643/0643CaliSakhawi.JamalQurra.Shamela0010460-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0643CaliSakhawi/0643CaliSakhawi.JamalQurra/0643CaliSakhawi.JamalQurra.Shamela0010460-ara1",
+      "size_bytes": 1192502,
+      "checksum_sha256": "e49e38bd77e3b7fc167987e5bf2f54ee5a11e9479c9c38bcd0976a2bc372e6da",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. مروان العطية - د. محسن خرابة | دار المأمون للتراث - دمشق - بيروت"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0643CaliSakhawi.JamalQurra.Shamela0037653-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0643CaliSakhawi/0643CaliSakhawi.JamalQurra/0643CaliSakhawi.JamalQurra.Shamela0037653-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0643/0643CaliSakhawi.JamalQurra.Shamela0037653-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0643CaliSakhawi/0643CaliSakhawi.JamalQurra/0643CaliSakhawi.JamalQurra.Shamela0037653-ara1",
+      "size_bytes": 969873,
+      "checksum_sha256": "dd15dbc740c88ccd9a5b553d1e2b77bb897f7b191f149f3627fa676b3773227d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الحق عبد الدايم سيف القاضي | مؤسسة الكتب الثقافية - بيروت"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "oir-002676",
+  "slug": "0500-abd-wahid-tamimi-amidi-ghurar-hikam",
+  "title": {
+    "canonical": "Ghurar Hikam",
+    "ar": "غرر الحكم ودرر الكلم"
+  },
+  "author": {
+    "canonical": "Abd al-Wahid al-Tamimi al-Amidi",
+    "ar": "عبد الواحد التميمي الآمدي"
+  },
+  "aliases": [
+    "تصنيف غرر الحكم ودرر الكلم"
+  ],
+  "author_death_hijri": 500,
+  "author_death_ce": 1107,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0500CabdWahidTamimiAmidi.GhurarHikam.Masaha004580-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0500CabdWahidTamimiAmidi/0500CabdWahidTamimiAmidi.GhurarHikam/0500CabdWahidTamimiAmidi.GhurarHikam.Masaha004580-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0500/0500CabdWahidTamimiAmidi.GhurarHikam.Masaha004580-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0500CabdWahidTamimiAmidi/0500CabdWahidTamimiAmidi.GhurarHikam/0500CabdWahidTamimiAmidi.GhurarHikam.Masaha004580-ara1",
+      "size_bytes": 1047773,
+      "checksum_sha256": "f910474b66a80f9d9f7492a6950258c8e2236ce72d2f288d4ce4906f9f16f37f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "السيد مهدي الرجائي | دار الكتاب الإسلامي"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0500CabdWahidTamimiAmidi.GhurarHikam.Masaha004559-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0500CabdWahidTamimiAmidi/0500CabdWahidTamimiAmidi.GhurarHikam/0500CabdWahidTamimiAmidi.GhurarHikam.Masaha004559-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0500/0500CabdWahidTamimiAmidi.GhurarHikam.Masaha004559-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0500CabdWahidTamimiAmidi/0500CabdWahidTamimiAmidi.GhurarHikam/0500CabdWahidTamimiAmidi.GhurarHikam.Masaha004559-ara1",
+      "size_bytes": 1354514,
+      "checksum_sha256": "c3618c51ab3f6f8e0a4544eaac001ba11894adeb65b6ebe2166aed67cfec70b9",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مصطفى درايتي | مكتب الإعلام الإسلامي"
+    }
+  ]
+}

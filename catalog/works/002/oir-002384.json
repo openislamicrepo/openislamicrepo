@@ -1,0 +1,50 @@
+{
+  "id": "oir-002384",
+  "slug": "0458-bayhaqi-hadith-juwaybari",
+  "title": {
+    "canonical": "Hadith Juwaybari",
+    "ar": "حديث أحمد بن عبد الله بن خالد الجويباري في مسائل عبد الله بن سلام"
+  },
+  "author": {
+    "canonical": "Ahmad ibn al-Husayn al-Bayhaqi",
+    "ar": "أحمد بن الحسين البيهقي",
+    "tr": "İmam Beyhakî"
+  },
+  "aliases": [],
+  "author_death_hijri": 458,
+  "author_death_ce": 1066,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0458Bayhaqi.HadithJuwaybari.Shamela0007531-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0458Bayhaqi/0458Bayhaqi.HadithJuwaybari/0458Bayhaqi.HadithJuwaybari.Shamela0007531-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0458/0458Bayhaqi.HadithJuwaybari.Shamela0007531-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0458Bayhaqi/0458Bayhaqi.HadithJuwaybari/0458Bayhaqi.HadithJuwaybari.Shamela0007531-ara1.completed",
+      "size_bytes": 23588,
+      "checksum_sha256": "e4d4e4ef212fca9948ac30c757563a1c7028ff0ae9f813cc9e24539c3b409b12",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/47781037 | مشهور بن حسن آل سلمان | دار ابن حزم - بيروت [طبع ضمن مجموعة أجزاء حديثية]"
+    }
+  ]
+}

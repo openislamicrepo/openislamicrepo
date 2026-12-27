@@ -1,0 +1,72 @@
+{
+  "id": "oir-001516",
+  "slug": "0370-abu-mansur-azhari-tahdhib-lugha",
+  "title": {
+    "canonical": "Tahdhib Lugha",
+    "ar": "تهذيب اللغة"
+  },
+  "author": {
+    "canonical": "Abu Mansur al-Azhari",
+    "ar": "أبو منصور الأزهري"
+  },
+  "aliases": [],
+  "author_death_hijri": 370,
+  "author_death_ce": 981,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "lexicography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0370AbuMansurAzhari.TahdhibLugha.JK007040-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0370AbuMansurAzhari/0370AbuMansurAzhari.TahdhibLugha/0370AbuMansurAzhari.TahdhibLugha.JK007040-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0370/0370AbuMansurAzhari.TahdhibLugha.JK007040-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0370AbuMansurAzhari/0370AbuMansurAzhari.TahdhibLugha/0370AbuMansurAzhari.TahdhibLugha.JK007040-ara1",
+      "size_bytes": 13972854,
+      "checksum_sha256": "8172f2d30fd3716d148e4705d53af98b0855454cc510280daa0b59a79139769d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد عوض مرعب | بيروت | 2001م | دار إحياء التراث العربي"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0370AbuMansurAzhari.TahdhibLugha.Shamela0007031-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0370AbuMansurAzhari/0370AbuMansurAzhari.TahdhibLugha/0370AbuMansurAzhari.TahdhibLugha.Shamela0007031-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0370/0370AbuMansurAzhari.TahdhibLugha.Shamela0007031-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0370AbuMansurAzhari/0370AbuMansurAzhari.TahdhibLugha/0370AbuMansurAzhari.TahdhibLugha.Shamela0007031-ara1",
+      "size_bytes": 13565877,
+      "checksum_sha256": "3b754bdd860e02d4da321a68c2fdfcabdabcb0e529111cd01ac1d2cccb615a95",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد عوض مرعب | دار إحياء التراث العربي - بيروت"
+    }
+  ]
+}

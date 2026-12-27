@@ -1,0 +1,75 @@
+{
+  "id": "oir-004467",
+  "slug": "0748-dhahabi-muntaqa-min-minhaj-itidal",
+  "title": {
+    "canonical": "Muntaqa Min Minhaj Itidal",
+    "ar": "المنتقى من منهاج الاعتدال"
+  },
+  "author": {
+    "canonical": "Shams al-Din al-Dhahabi",
+    "ar": "شمس الدين الذهبي",
+    "tr": "Şemseddin ez-Zehebî"
+  },
+  "aliases": [
+    "المنتقى من منهاج الاعتدال في نقض كلام أهل الرفض والاعتزال"
+  ],
+  "author_death_hijri": 748,
+  "author_death_ce": 1348,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0748Dhahabi.MuntaqaMinMinhajIctidal.JK001173-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0748Dhahabi/0748Dhahabi.MuntaqaMinMinhajIctidal/0748Dhahabi.MuntaqaMinMinhajIctidal.JK001173-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0748/0748Dhahabi.MuntaqaMinMinhajIctidal.JK001173-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0748Dhahabi/0748Dhahabi.MuntaqaMinMinhajIctidal/0748Dhahabi.MuntaqaMinMinhajIctidal.JK001173-ara1",
+      "size_bytes": 1152335,
+      "checksum_sha256": "0741288da98d821ea22fb16ff24cd462bbf040196fdfb832823450fc51972f95",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محب الدين الخطيب"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0748Dhahabi.MuntaqaMinMinhajIctidal.Shamela0006531-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0748Dhahabi/0748Dhahabi.MuntaqaMinMinhajIctidal/0748Dhahabi.MuntaqaMinMinhajIctidal.Shamela0006531-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0748/0748Dhahabi.MuntaqaMinMinhajIctidal.Shamela0006531-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0748Dhahabi/0748Dhahabi.MuntaqaMinMinhajIctidal/0748Dhahabi.MuntaqaMinMinhajIctidal.Shamela0006531-ara1",
+      "size_bytes": 1151891,
+      "checksum_sha256": "a0e60d857e85aa99ae519e2c07ee6bf06bfdac9008b20c48cd2190e489b5d3a2",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محب الدين الخطيب"
+    }
+  ]
+}

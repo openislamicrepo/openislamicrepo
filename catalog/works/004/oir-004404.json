@@ -1,0 +1,49 @@
+{
+  "id": "oir-004404",
+  "slug": "0743-sharaf-din-tibi-khulasa",
+  "title": {
+    "canonical": "Khulasa",
+    "ar": "الخلاصة في معرفة الحديث"
+  },
+  "author": {
+    "canonical": "Sharaf Din Tibi",
+    "ar": "الطيبي"
+  },
+  "aliases": [],
+  "author_death_hijri": 743,
+  "author_death_ce": 1342,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0743SharafDinTibi.Khulasa.Sham19Y0017807-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0743SharafDinTibi/0743SharafDinTibi.Khulasa/0743SharafDinTibi.Khulasa.Sham19Y0017807-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0743/0743SharafDinTibi.Khulasa.Sham19Y0017807-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0743SharafDinTibi/0743SharafDinTibi.Khulasa/0743SharafDinTibi.Khulasa.Sham19Y0017807-ara1",
+      "size_bytes": 216325,
+      "checksum_sha256": "7bb6e44bdaab2abd6b0af700a5718c34bb4748af7991a671da0dc96ca05268fd",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أبو عاصم الشوامي الأثري | الأولى، 1430 ه - 2009 م | المكتبة الإسلامية للنشر والتوزيع - الرواد للإعلام والنشر"
+    }
+  ]
+}

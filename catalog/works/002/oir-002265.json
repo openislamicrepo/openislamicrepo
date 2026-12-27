@@ -1,0 +1,49 @@
+{
+  "id": "oir-002265",
+  "slug": "0447-ibn-ayyub-razi-awali-malik",
+  "title": {
+    "canonical": "Awali Malik",
+    "ar": "عوالي مالك رواية سليم الرازي"
+  },
+  "author": {
+    "canonical": "Ibn Ayyub Razi",
+    "ar": "أبو الفتح، سليم بن أيوب بن سليم الرازي"
+  },
+  "aliases": [],
+  "author_death_hijri": 447,
+  "author_death_ce": 1055,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0447IbnAyyubRazi.CawaliMalik.Shamela0026655-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0447IbnAyyubRazi/0447IbnAyyubRazi.CawaliMalik/0447IbnAyyubRazi.CawaliMalik.Shamela0026655-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0447/0447IbnAyyubRazi.CawaliMalik.Shamela0026655-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0447IbnAyyubRazi/0447IbnAyyubRazi.CawaliMalik/0447IbnAyyubRazi.CawaliMalik.Shamela0026655-ara1",
+      "size_bytes": 24740,
+      "checksum_sha256": "675396da606d39ba90bd866a82e781bf915ad3dd0745eae3be419ec670772c76",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد الحاج الناصر | دار الغرب الإسلامي [طبع مع مجموعة من عوالي الإمام مالك]"
+    }
+  ]
+}

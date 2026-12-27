@@ -1,0 +1,49 @@
+{
+  "id": "oir-002838",
+  "slug": "0529-abd-ghafir-farisi-amali",
+  "title": {
+    "canonical": "Amali",
+    "ar": "جزء فيه أمالي من إملاء الإمام أبي الحسن عبد الغافر بن إسماعيل الفارسي"
+  },
+  "author": {
+    "canonical": "Abd Ghafir Farisi",
+    "ar": "عبد الغافر بن إسماعيل بن عبد الغافر ابن محمد الفارسي"
+  },
+  "aliases": [],
+  "author_death_hijri": 529,
+  "author_death_ce": 1135,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0529CabdGhafirFarisi.Amali.Shamela0026558-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0529CabdGhafirFarisi/0529CabdGhafirFarisi.Amali/0529CabdGhafirFarisi.Amali.Shamela0026558-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0529/0529CabdGhafirFarisi.Amali.Shamela0026558-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0529CabdGhafirFarisi/0529CabdGhafirFarisi.Amali/0529CabdGhafirFarisi.Amali.Shamela0026558-ara1",
+      "size_bytes": 24736,
+      "checksum_sha256": "58df86fe19d349ec4661b94095cfde4d809914dbede9544668c5fbe0c800e20f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أبي عبد الله حمزة الجزائري | الدار الأثرية [ضمن مجموع كتاب سلوك طريق السلف وستة أجزاء أخرى]"
+    }
+  ]
+}

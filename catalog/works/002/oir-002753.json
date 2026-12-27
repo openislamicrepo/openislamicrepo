@@ -1,0 +1,48 @@
+{
+  "id": "oir-002753",
+  "slug": "0510-abu-bakr-shirazi-maali-sihah",
+  "title": {
+    "canonical": "Maali Sihah",
+    "ar": "الجزء الأول والثاني من العوالي الصحاح والغرائب الحسان"
+  },
+  "author": {
+    "canonical": "Abu Bakr Shirazi",
+    "ar": "أبو بكر عبد الغفار بن محمد بن الحسين بن علي الشيروي"
+  },
+  "aliases": [],
+  "author_death_hijri": 510,
+  "author_death_ce": 1116,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "lexicography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0510AbuBakrShirazi.MacaliSihah.ShamAY0032842-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0510AbuBakrShirazi/0510AbuBakrShirazi.MacaliSihah/0510AbuBakrShirazi.MacaliSihah.ShamAY0032842-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0510/0510AbuBakrShirazi.MacaliSihah.ShamAY0032842-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0510AbuBakrShirazi/0510AbuBakrShirazi.MacaliSihah/0510AbuBakrShirazi.MacaliSihah.ShamAY0032842-ara1",
+      "size_bytes": 63123,
+      "checksum_sha256": "94ee0bf069fa017e6618af5799921cf95b5765d19fea7e318d53f329ca0e00d1",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

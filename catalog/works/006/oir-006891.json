@@ -1,0 +1,48 @@
+{
+  "id": "oir-006891",
+  "slug": "1328-shahin-makarius-tarikh-israiliyyin",
+  "title": {
+    "canonical": "Tarikh Israiliyyin",
+    "ar": "تاريخ الإسرائيليين"
+  },
+  "author": {
+    "canonical": "Shahin Makarius",
+    "ar": "شاهين مكاريوس"
+  },
+  "aliases": [],
+  "author_death_hijri": 1328,
+  "author_death_ce": 1910,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1328ShahinMakarius.TarikhIsrailiyyin.Hindawi093717253-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1328ShahinMakarius/1328ShahinMakarius.TarikhIsrailiyyin/1328ShahinMakarius.TarikhIsrailiyyin.Hindawi093717253-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1328/1328ShahinMakarius.TarikhIsrailiyyin.Hindawi093717253-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1328ShahinMakarius/1328ShahinMakarius.TarikhIsrailiyyin/1328ShahinMakarius.TarikhIsrailiyyin.Hindawi093717253-ara1",
+      "size_bytes": 529569,
+      "checksum_sha256": "27920a8e3fdc904cc69c3403502ebc4e7db57289b2aefae1a495c6130ce37f78",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

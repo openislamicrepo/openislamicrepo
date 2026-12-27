@@ -1,0 +1,72 @@
+{
+  "id": "oir-005884",
+  "slug": "0992-ali-ibn-bali-manq-khayr-kalam",
+  "title": {
+    "canonical": "Khayr Kalam",
+    "ar": "خير الكلام في التقصي عن أغلاط العوام"
+  },
+  "author": {
+    "canonical": "Ali ibn Bali Manq",
+    "ar": "علي بن بالي منق"
+  },
+  "aliases": [],
+  "author_death_hijri": 992,
+  "author_death_ce": 1584,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "lexicography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0992CaliIbnBaliManq.KhayrKalam.Shamela0000310-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0992CaliIbnBaliManq/0992CaliIbnBaliManq.KhayrKalam/0992CaliIbnBaliManq.KhayrKalam.Shamela0000310-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0992/0992CaliIbnBaliManq.KhayrKalam.Shamela0000310-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0992CaliIbnBaliManq/0992CaliIbnBaliManq.KhayrKalam/0992CaliIbnBaliManq.KhayrKalam.Shamela0000310-ara1",
+      "size_bytes": 62482,
+      "checksum_sha256": "8c399f2d5ef0d91fe8a65e7696cb75a94cf307139611ddd531278a295714a12a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الدكتور حاتم صالح الضامن | عالم الكتب - بيروت"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0992CaliIbnBaliManq.KhayrKalam.JK006913-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0992CaliIbnBaliManq/0992CaliIbnBaliManq.KhayrKalam/0992CaliIbnBaliManq.KhayrKalam.JK006913-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0992/0992CaliIbnBaliManq.KhayrKalam.JK006913-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0992CaliIbnBaliManq/0992CaliIbnBaliManq.KhayrKalam/0992CaliIbnBaliManq.KhayrKalam.JK006913-ara1",
+      "size_bytes": 107936,
+      "checksum_sha256": "699b33f63ce0b5d2677d1a9a76af036c1073e18a4417dff82e271e7a93f2e532",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الدكتور حاتم صالح الضامن | بيروت | 1407هـ / 1987م | عالم الكتب"
+    }
+  ]
+}

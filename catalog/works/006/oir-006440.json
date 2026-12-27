@@ -1,0 +1,74 @@
+{
+  "id": "oir-006440",
+  "slug": "1206-ibn-abd-wahhab-hadith",
+  "title": {
+    "canonical": "Hadith",
+    "ar": "مجموعة الحديث"
+  },
+  "author": {
+    "canonical": "Ibn Abd Wahhab",
+    "ar": "محمد بن عبد الوهاب بن سليمان التميمي النجدي"
+  },
+  "aliases": [
+    "مجموعة الحديث على أبواب الفقه"
+  ],
+  "author_death_hijri": 1206,
+  "author_death_ce": 1792,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1206IbnCabdWahhab.Hadith.JK006897-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1206IbnCabdWahhab/1206IbnCabdWahhab.Hadith/1206IbnCabdWahhab.Hadith.JK006897-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1206/1206IbnCabdWahhab.Hadith.JK006897-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1206IbnCabdWahhab/1206IbnCabdWahhab.Hadith/1206IbnCabdWahhab.Hadith.JK006897-ara1",
+      "size_bytes": 1508010,
+      "checksum_sha256": "31a6700be5b3576c1806618ac830b6d238fec06e285819c7703fc3443d4063d6",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد العزيز بن زيد الرومي ، د . محمد بلتاجي ، د . سيد حجاب | الرياض | مطابع الرياض"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1206IbnCabdWahhab.Hadith.Shamela0012061-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1206IbnCabdWahhab/1206IbnCabdWahhab.Hadith/1206IbnCabdWahhab.Hadith.Shamela0012061-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1206/1206IbnCabdWahhab.Hadith.Shamela0012061-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1206IbnCabdWahhab/1206IbnCabdWahhab.Hadith/1206IbnCabdWahhab.Hadith.Shamela0012061-ara1",
+      "size_bytes": 1483775,
+      "checksum_sha256": "4de94d89c510d6980ade6e553228918b5ba1b4f3c9b69b19c3549d44cd741928",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "خليل إبراهيم ملا خاطر | جامعة الإمام محمد بن سعود، الرياض، المملكة العربية السعودية"
+    }
+  ]
+}

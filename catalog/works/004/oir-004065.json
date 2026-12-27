@@ -1,0 +1,48 @@
+{
+  "id": "oir-004065",
+  "slug": "0709-ibn-ata-allah-sikandari-lataif-minan",
+  "title": {
+    "canonical": "Lataif Minan"
+  },
+  "author": {
+    "canonical": "Ibn Ata Allah al-Sikandari",
+    "ar": "ابن عطاء الله السكندري"
+  },
+  "aliases": [],
+  "author_death_hijri": 709,
+  "author_death_ce": 1309,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0709IbnCataAllahSikandari.LataifMinan.Kraken220414225447-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0709IbnCataAllahSikandari/0709IbnCataAllahSikandari.LataifMinan/0709IbnCataAllahSikandari.LataifMinan.Kraken220414225447-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0709/0709IbnCataAllahSikandari.LataifMinan.Kraken220414225447-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0709IbnCataAllahSikandari/0709IbnCataAllahSikandari.LataifMinan/0709IbnCataAllahSikandari.LataifMinan.Kraken220414225447-ara1",
+      "size_bytes": 539581,
+      "checksum_sha256": "592c0eeaa9df6f4c2210ca3a12343e9e7388edade99f5e55c84b7a542342099e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "uncorrected_ocr": true
+    }
+  ]
+}

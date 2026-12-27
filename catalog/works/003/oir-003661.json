@@ -1,0 +1,72 @@
+{
+  "id": "oir-003661",
+  "slug": "0645-ibn-nima-hilli-muthir-ahzan",
+  "title": {
+    "canonical": "Muthir Ahzan",
+    "ar": "مثير الأحزان"
+  },
+  "author": {
+    "canonical": "Ibn Nima Hilli",
+    "ar": "ابن نما الحلي"
+  },
+  "aliases": [],
+  "author_death_hijri": 645,
+  "author_death_ce": 1247,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0645IbnNimaHilli.MuthirAhzan.Shia001359-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0645IbnNimaHilli/0645IbnNimaHilli.MuthirAhzan/0645IbnNimaHilli.MuthirAhzan.Shia001359-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0645/0645IbnNimaHilli.MuthirAhzan.Shia001359-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0645IbnNimaHilli/0645IbnNimaHilli.MuthirAhzan/0645IbnNimaHilli.MuthirAhzan.Shia001359-ara1",
+      "size_bytes": 195275,
+      "checksum_sha256": "95f0d31beb0bac2da8b09d79d270e58f5535934fa55f253e56e8297c4ec05eef",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "1369 - 1950 م"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0645IbnNimaHilli.MuthirAhzan.Masaha002853-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0645IbnNimaHilli/0645IbnNimaHilli.MuthirAhzan/0645IbnNimaHilli.MuthirAhzan.Masaha002853-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0645/0645IbnNimaHilli.MuthirAhzan.Masaha002853-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0645IbnNimaHilli/0645IbnNimaHilli.MuthirAhzan/0645IbnNimaHilli.MuthirAhzan.Masaha002853-ara1",
+      "size_bytes": 211688,
+      "checksum_sha256": "03781171d40e1cce2f380d0e0c2deaa8912f5a796fcc456cee7d596ab21b069b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مدرسة الإمام المهدي عجّل الله تعالي فرجه الشريف"
+    }
+  ]
+}

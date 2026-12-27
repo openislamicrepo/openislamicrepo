@@ -1,0 +1,49 @@
+{
+  "id": "oir-000480",
+  "slug": "0246-qasim-rassi-kitab-fihi-masail",
+  "title": {
+    "canonical": "Kitab Fihi Masail",
+    "ar": "كتاب فيه مسائل عن القاسم بن إبراهيم(ع)"
+  },
+  "author": {
+    "canonical": "al-Qasim al-Rassi",
+    "ar": "القاسم الرسي"
+  },
+  "aliases": [],
+  "author_death_hijri": 246,
+  "author_death_ce": 860,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0246QasimRassi.KitabFihiMasail.Zaydiyya0000408-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0246QasimRassi/0246QasimRassi.KitabFihiMasail/0246QasimRassi.KitabFihiMasail.Zaydiyya0000408-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0246/0246QasimRassi.KitabFihiMasail.Zaydiyya0000408-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0246QasimRassi/0246QasimRassi.KitabFihiMasail/0246QasimRassi.KitabFihiMasail.Zaydiyya0000408-ara1",
+      "size_bytes": 1217046,
+      "checksum_sha256": "195b40a047f11a6ab168d3407fdb51681f1c050d8acde035af16ba2f75d6432f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "(مؤسسة الإمام زيد بن علي(ع) الثقافية)"
+    }
+  ]
+}

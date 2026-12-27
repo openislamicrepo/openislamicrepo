@@ -1,0 +1,49 @@
+{
+  "id": "oir-003605",
+  "slug": "0643-diya-din-maqdisi-ahwal",
+  "title": {
+    "canonical": "Ahwal",
+    "ar": "أحوال الإمام الزاهد أبي عمر محمد بن أحمد بن محمد بن قدامة بن نصر المقدسي رحمه الله تعالى"
+  },
+  "author": {
+    "canonical": "Diya al-Din al-Maqdisi",
+    "ar": "ضياء الدين المقدسي"
+  },
+  "aliases": [],
+  "author_death_hijri": 643,
+  "author_death_ce": 1245,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0643DiyaDinMaqdisi.Ahwal.ShamAY0034572-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0643DiyaDinMaqdisi/0643DiyaDinMaqdisi.Ahwal/0643DiyaDinMaqdisi.Ahwal.ShamAY0034572-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0643/0643DiyaDinMaqdisi.Ahwal.ShamAY0034572-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0643DiyaDinMaqdisi/0643DiyaDinMaqdisi.Ahwal/0643DiyaDinMaqdisi.Ahwal.ShamAY0034572-ara1",
+      "size_bytes": 63061,
+      "checksum_sha256": "5893e271b0b6a708b6b9f8d443c042831207f0909dd6cfe64f7e75c0d245aaed",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عمرو بن عبد المنعم سليم | الأولى 1424 ه - 2003 م | دار الضياء - طنطا [مطبوع ضمن: مجموعة رسائل الحافظ ضياء الدين المقدسي]"
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "id": "oir-001725",
+  "slug": "0388-ibn-bukayr-sayrafi-fadail-tasmiyya",
+  "title": {
+    "canonical": "Fadail Tasmiyya",
+    "ar": "فضائل التسمية"
+  },
+  "author": {
+    "canonical": "Ibn Bukayr Sayrafi",
+    "ar": "ابن بكير"
+  },
+  "aliases": [
+    "فضائل التسمية بأحمد ومحمد"
+  ],
+  "author_death_hijri": 388,
+  "author_death_ce": 998,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0388IbnBukayrSayrafi.FadailTasmiyya.JK000569-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0388IbnBukayrSayrafi/0388IbnBukayrSayrafi.FadailTasmiyya/0388IbnBukayrSayrafi.FadailTasmiyya.JK000569-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0388/0388IbnBukayrSayrafi.FadailTasmiyya.JK000569-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0388IbnBukayrSayrafi/0388IbnBukayrSayrafi.FadailTasmiyya/0388IbnBukayrSayrafi.FadailTasmiyya.JK000569-ara1",
+      "size_bytes": 21062,
+      "checksum_sha256": "7088a95f0c0af01d9f9e7df9e30caf8abee7e4b2fe23776e769173426ae85785",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0388IbnBukayrSayrafi.FadailTasmiyya.Shamela0013135-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0388IbnBukayrSayrafi/0388IbnBukayrSayrafi.FadailTasmiyya/0388IbnBukayrSayrafi.FadailTasmiyya.Shamela0013135-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0388/0388IbnBukayrSayrafi.FadailTasmiyya.Shamela0013135-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0388IbnBukayrSayrafi/0388IbnBukayrSayrafi.FadailTasmiyya/0388IbnBukayrSayrafi.FadailTasmiyya.Shamela0013135-ara1",
+      "size_bytes": 21958,
+      "checksum_sha256": "863344fd6741ac47e915329bfff6f9203f1cbf2630c19c9335cbfea7d4599efb",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أبو مريم مجدي فتحي السيد | الصحابة للتراث - طنطا"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0388IbnBukayrSayrafi.FadailTasmiyya.Shia002090-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0388IbnBukayrSayrafi/0388IbnBukayrSayrafi.FadailTasmiyya/0388IbnBukayrSayrafi.FadailTasmiyya.Shia002090-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0388/0388IbnBukayrSayrafi.FadailTasmiyya.Shia002090-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0388IbnBukayrSayrafi/0388IbnBukayrSayrafi.FadailTasmiyya/0388IbnBukayrSayrafi.FadailTasmiyya.Shia002090-ara1",
+      "size_bytes": 20418,
+      "checksum_sha256": "dd06d2a5db59f1a617a5ed43e28865e8400208f92ea4569ec2a6c89a70043b0c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

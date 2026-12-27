@@ -1,0 +1,72 @@
+{
+  "id": "oir-003517",
+  "slug": "0625-safi-din-halabi-uns-masjun",
+  "title": {
+    "canonical": "Uns Masjun",
+    "ar": "أنس المسجون وراحة المحزون"
+  },
+  "author": {
+    "canonical": "Safi Din Halabi",
+    "ar": "صفيّ الدين، أبو الفتح عيسى بن البحتري الحلبي"
+  },
+  "aliases": [],
+  "author_death_hijri": 625,
+  "author_death_ce": 1228,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0625SafiDinHalabi.UnsMasjun.Sham19Y0120146-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0625SafiDinHalabi/0625SafiDinHalabi.UnsMasjun/0625SafiDinHalabi.UnsMasjun.Sham19Y0120146-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0625/0625SafiDinHalabi.UnsMasjun.Sham19Y0120146-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0625SafiDinHalabi/0625SafiDinHalabi.UnsMasjun/0625SafiDinHalabi.UnsMasjun.Sham19Y0120146-ara1",
+      "size_bytes": 314800,
+      "checksum_sha256": "f36ae06b96bbe937c709a2a74bee87ba721d2d63a429e3fa310c404c7cb50c71",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد أديب الجادر | الأولى، 1997 م | دار صادر، بيروت"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0625SafiDinHalabi.UnsMasjun.ShamAY0031707-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0625SafiDinHalabi/0625SafiDinHalabi.UnsMasjun/0625SafiDinHalabi.UnsMasjun.ShamAY0031707-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0625/0625SafiDinHalabi.UnsMasjun.ShamAY0031707-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0625SafiDinHalabi/0625SafiDinHalabi.UnsMasjun/0625SafiDinHalabi.UnsMasjun.ShamAY0031707-ara1",
+      "size_bytes": 563416,
+      "checksum_sha256": "84d42cf288e673a4f3e03ffbd1fb86dc1b212f363f82e2a80c5689512e042a9f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد أديب الجادر | الأولى، 1997 م | دار صادر، بيروت"
+    }
+  ]
+}

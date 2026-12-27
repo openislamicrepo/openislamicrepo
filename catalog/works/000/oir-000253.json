@@ -1,0 +1,73 @@
+{
+  "id": "oir-000253",
+  "slug": "0189-muhammad-shaybani-hujja-ala-ahl-madina",
+  "title": {
+    "canonical": "Hujja Ala Ahl Madina",
+    "ar": "الحجة على أهل المدينة"
+  },
+  "author": {
+    "canonical": "Muhammad ibn al-Hasan al-Shaybani",
+    "ar": "محمد بن الحسن الشيباني",
+    "tr": "İmam Muhammed b. Hasan eş-Şeybânî"
+  },
+  "aliases": [],
+  "author_death_hijri": 189,
+  "author_death_ce": 805,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0189MuhammadShaybani.HujjaCalaAhlMadina.Shamela0006161-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0189MuhammadShaybani/0189MuhammadShaybani.HujjaCalaAhlMadina/0189MuhammadShaybani.HujjaCalaAhlMadina.Shamela0006161-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0189/0189MuhammadShaybani.HujjaCalaAhlMadina.Shamela0006161-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0189MuhammadShaybani/0189MuhammadShaybani.HujjaCalaAhlMadina/0189MuhammadShaybani.HujjaCalaAhlMadina.Shamela0006161-ara1.mARkdown",
+      "size_bytes": 1160806,
+      "checksum_sha256": "3ab3504545eb8f90023ba3aed37ca7eb378d6992e0b4a6abaf065b2d8872a2f4",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/4770871303"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0189MuhammadShaybani.HujjaCalaAhlMadina.JK000798-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0189MuhammadShaybani/0189MuhammadShaybani.HujjaCalaAhlMadina/0189MuhammadShaybani.HujjaCalaAhlMadina.JK000798-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0189/0189MuhammadShaybani.HujjaCalaAhlMadina.JK000798-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0189MuhammadShaybani/0189MuhammadShaybani.HujjaCalaAhlMadina/0189MuhammadShaybani.HujjaCalaAhlMadina.JK000798-ara1",
+      "size_bytes": 1164393,
+      "checksum_sha256": "c369b17ecafe2035651898da9fd70e61ecf6e8d9aefcd8a1662cbeab0198e82e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مهدي حسن الكيلاني القادري | بيروت | 1403 | عالم الكتب"
+    }
+  ]
+}

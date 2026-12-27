@@ -1,0 +1,72 @@
+{
+  "id": "oir-006325",
+  "slug": "1167-ibn-hamid-mashtuli-salwat-ahzan",
+  "title": {
+    "canonical": "Salwat Ahzan",
+    "ar": "سلوة الأحزان"
+  },
+  "author": {
+    "canonical": "Ibn Hamid Mashtuli",
+    "ar": "المشتولي"
+  },
+  "aliases": [
+    "سلوة الأحزان للاجتناب عن مجالسة الأحداث والنسوان"
+  ],
+  "author_death_hijri": 1167,
+  "author_death_ce": 1754,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tasawwuf",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1167IbnHamidMashtuli.SalwatAhzan.JK010655-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1167IbnHamidMashtuli/1167IbnHamidMashtuli.SalwatAhzan/1167IbnHamidMashtuli.SalwatAhzan.JK010655-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1167/1167IbnHamidMashtuli.SalwatAhzan.JK010655-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1167IbnHamidMashtuli/1167IbnHamidMashtuli.SalwatAhzan/1167IbnHamidMashtuli.SalwatAhzan.JK010655-ara1",
+      "size_bytes": 349968,
+      "checksum_sha256": "1936e0052d77e7ccedc362741fd4fa5b3252f665e8f846a5046d3ed1c3d1d04e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1167IbnHamidMashtuli.SalwatAhzan.Shamela0000655-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1167IbnHamidMashtuli/1167IbnHamidMashtuli.SalwatAhzan/1167IbnHamidMashtuli.SalwatAhzan.Shamela0000655-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1167/1167IbnHamidMashtuli.SalwatAhzan.Shamela0000655-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1167IbnHamidMashtuli/1167IbnHamidMashtuli.SalwatAhzan/1167IbnHamidMashtuli.SalwatAhzan.Shamela0000655-ara1",
+      "size_bytes": 351554,
+      "checksum_sha256": "3dbd658b71852bbb62ab83a8c394f04571e824d02a763b033ae99cc8733ab0bc",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

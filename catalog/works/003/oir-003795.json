@@ -1,0 +1,74 @@
+{
+  "id": "oir-003795",
+  "slug": "0664-ibn-tawus-yaqin",
+  "title": {
+    "canonical": "Yaqin",
+    "ar": "اليقين"
+  },
+  "author": {
+    "canonical": "Ibn Tawus",
+    "ar": "السيد ابن طاووس"
+  },
+  "aliases": [
+    "اليقين في اختصاص مولانا علي(ع) بإمرة المؤمنين"
+  ],
+  "author_death_hijri": 664,
+  "author_death_ce": 1266,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0664IbnTawus.Yaqin.Shia001371-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0664IbnTawus/0664IbnTawus.Yaqin/0664IbnTawus.Yaqin.Shia001371-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0664/0664IbnTawus.Yaqin.Shia001371-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0664IbnTawus/0664IbnTawus.Yaqin/0664IbnTawus.Yaqin.Shia001371-ara1",
+      "size_bytes": 692329,
+      "checksum_sha256": "0916a04991e596b48d24af653b40ab2e8f0949a74ca4e6a905cb9c1d1f1b51ab",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الأنصاري | ربيع الثاني 1413"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0664IbnTawus.Yaqin.Masaha002866-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0664IbnTawus/0664IbnTawus.Yaqin/0664IbnTawus.Yaqin.Masaha002866-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0664/0664IbnTawus.Yaqin.Masaha002866-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0664IbnTawus/0664IbnTawus.Yaqin/0664IbnTawus.Yaqin.Masaha002866-ara1",
+      "size_bytes": 649549,
+      "checksum_sha256": "dfc85b1e8f0c995245c27d0f1c18c90904c8b1bfa33b7a8991032ffbcc25d68a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دار الكتاب"
+    }
+  ]
+}

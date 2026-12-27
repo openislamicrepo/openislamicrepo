@@ -1,0 +1,73 @@
+{
+  "id": "oir-002723",
+  "slug": "0505-ghazali-wasit",
+  "title": {
+    "canonical": "Wasit",
+    "ar": "الوسيط في المذهب"
+  },
+  "author": {
+    "canonical": "Abu Hamid al-Ghazali",
+    "ar": "أبو حامد الغزالي",
+    "tr": "İmam Gazzâlî"
+  },
+  "aliases": [],
+  "author_death_hijri": 505,
+  "author_death_ce": 1111,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0505Ghazali.Wasit.JK000309-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0505Ghazali/0505Ghazali.Wasit/0505Ghazali.Wasit.JK000309-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0505/0505Ghazali.Wasit.JK000309-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0505Ghazali/0505Ghazali.Wasit/0505Ghazali.Wasit.JK000309-ara1",
+      "size_bytes": 3897721,
+      "checksum_sha256": "4ecb362f59420461e72c5c96076a44e90f50a6c844388adb21668f8f00948b5c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أحمد محمود إبراهيم , محمد محمد تامر | القاهرة | 1417 | دار السلام"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0505Ghazali.Wasit.Shamela0006128-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0505Ghazali/0505Ghazali.Wasit/0505Ghazali.Wasit.Shamela0006128-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0505/0505Ghazali.Wasit.Shamela0006128-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0505Ghazali/0505Ghazali.Wasit/0505Ghazali.Wasit.Shamela0006128-ara1",
+      "size_bytes": 3918154,
+      "checksum_sha256": "ff924f9e5f9d455b125b584a24537c0a6e2bd60138ec694b3462e7e38344fe6d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أحمد محمود إبراهيم , محمد محمد تامر | دار السلام - القاهرة"
+    }
+  ]
+}

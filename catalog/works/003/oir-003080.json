@@ -1,0 +1,49 @@
+{
+  "id": "oir-003080",
+  "slug": "0575-anonymous-tafsir-muza-britaniyya",
+  "title": {
+    "canonical": "Tafsir Muza Britaniyya"
+  },
+  "author": {
+    "canonical": "Muallif majhul",
+    "ar": "مؤلف مجهول"
+  },
+  "aliases": [],
+  "author_death_hijri": 575,
+  "author_death_ce": 1179,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tafsir",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0575Anonymous.TafsirMuzaBritaniyya.AOCP202502141216-per1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0575Anonymous/0575Anonymous.TafsirMuzaBritaniyya/0575Anonymous.TafsirMuzaBritaniyya.AOCP202502141216-per1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0575/0575Anonymous.TafsirMuzaBritaniyya.AOCP202502141216-per1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0575Anonymous/0575Anonymous.TafsirMuzaBritaniyya/0575Anonymous.TafsirMuzaBritaniyya.AOCP202502141216-per1",
+      "size_bytes": 887573,
+      "checksum_sha256": "bf3bf837cf04405bf85582fcb6ea2f0229279141dab027a0067950535bec6143",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://search.worldcat.org/title/25398154",
+      "uncorrected_ocr": true
+    }
+  ]
+}

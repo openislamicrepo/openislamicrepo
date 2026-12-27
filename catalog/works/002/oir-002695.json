@@ -1,0 +1,75 @@
+{
+  "id": "oir-002695",
+  "slug": "0502-raghib-isbahani-muhadarat-udaba",
+  "title": {
+    "canonical": "Muhadarat Udaba",
+    "ar": "محاضرات الأدباء"
+  },
+  "author": {
+    "canonical": "al-Raghib al-Isfahani",
+    "ar": "الراغب الأصفهاني",
+    "tr": "Râgıb el-İsfahânî"
+  },
+  "aliases": [
+    "محاضرات الأدباء ومحاورات الشعراء والبلغاء"
+  ],
+  "author_death_hijri": 502,
+  "author_death_ce": 1108,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0502RaghibIsbahani.MuhadaratUdaba.JK006919-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0502RaghibIsbahani/0502RaghibIsbahani.MuhadaratUdaba/0502RaghibIsbahani.MuhadaratUdaba.JK006919-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0502/0502RaghibIsbahani.MuhadaratUdaba.JK006919-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0502RaghibIsbahani/0502RaghibIsbahani.MuhadaratUdaba/0502RaghibIsbahani.MuhadaratUdaba.JK006919-ara1",
+      "size_bytes": 3601299,
+      "checksum_sha256": "9bf222e9d79420d643e58304efc87b1581767d2623536c14777270525cef55cb",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عمر الطباع | بيروت | 1420هـ- 1999م | دار القلم"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0502RaghibIsbahani.MuhadaratUdaba.Shamela0009078-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0502RaghibIsbahani/0502RaghibIsbahani.MuhadaratUdaba/0502RaghibIsbahani.MuhadaratUdaba.Shamela0009078-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0502/0502RaghibIsbahani.MuhadaratUdaba.Shamela0009078-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0502RaghibIsbahani/0502RaghibIsbahani.MuhadaratUdaba/0502RaghibIsbahani.MuhadaratUdaba.Shamela0009078-ara1",
+      "size_bytes": 3518740,
+      "checksum_sha256": "d0d26b75d05a5ac9dea54de92ef715e147994a7fa0658e31ae926d68dc3350b8",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "شركة دار الأرقم بن أبي الأرقم - بيروت"
+    }
+  ]
+}

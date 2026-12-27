@@ -1,0 +1,70 @@
+{
+  "id": "oir-001459",
+  "slug": "0362-sari-raffa-muhibb-wa-mahbub",
+  "title": {
+    "canonical": "Muhibb Wa Mahbub",
+    "ar": "المحب والمحبوب و المشموم و المشروب"
+  },
+  "author": {
+    "canonical": "Sari Raffa",
+    "ar": "السري الرفاء"
+  },
+  "aliases": [],
+  "author_death_hijri": 362,
+  "author_death_ce": 973,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0362SariRaffa.MuhibbWaMahbub.JK010731-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0362SariRaffa/0362SariRaffa.MuhibbWaMahbub/0362SariRaffa.MuhibbWaMahbub.JK010731-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0362/0362SariRaffa.MuhibbWaMahbub.JK010731-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0362SariRaffa/0362SariRaffa.MuhibbWaMahbub/0362SariRaffa.MuhibbWaMahbub.JK010731-ara1",
+      "size_bytes": 747682,
+      "checksum_sha256": "5b3816ad01424eed7f60ef96884641d26ec7e30afde0bb4900d1b685bd1a4ac6",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0362SariRaffa.MuhibbWaMahbub.Shamela0000731-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0362SariRaffa/0362SariRaffa.MuhibbWaMahbub/0362SariRaffa.MuhibbWaMahbub.Shamela0000731-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0362/0362SariRaffa.MuhibbWaMahbub.Shamela0000731-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0362SariRaffa/0362SariRaffa.MuhibbWaMahbub/0362SariRaffa.MuhibbWaMahbub.Shamela0000731-ara1",
+      "size_bytes": 749697,
+      "checksum_sha256": "cbb819f18267adb67fba09afd095750290228b6a65ed51ca3fbcd0e3569039e8",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

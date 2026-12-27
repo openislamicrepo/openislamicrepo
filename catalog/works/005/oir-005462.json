@@ -1,0 +1,49 @@
+{
+  "id": "oir-005462",
+  "slug": "0909-ibn-mabrid-jawhar",
+  "title": {
+    "canonical": "Jawhar",
+    "ar": "الجوهر المنضد في طبقات متأخري أصحاب أحمد"
+  },
+  "author": {
+    "canonical": "Ibn al-Mabrid",
+    "ar": "ابن المبرد، ابن عبد الهادي"
+  },
+  "aliases": [],
+  "author_death_hijri": 909,
+  "author_death_ce": 1504,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0909IbnMabrid.Jawhar.Sham19Y0017657-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0909IbnMabrid/0909IbnMabrid.Jawhar/0909IbnMabrid.Jawhar.Sham19Y0017657-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0909/0909IbnMabrid.Jawhar.Sham19Y0017657-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0909IbnMabrid/0909IbnMabrid.Jawhar/0909IbnMabrid.Jawhar.Sham19Y0017657-ara1.completed",
+      "size_bytes": 234994,
+      "checksum_sha256": "069ec299559d4efde78cfa15489eb7c786c3dc8e772bb303109485d81c4b5edd",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://worldcat.org/en/title/875752100 | الأولى، 1421 ه - 2000 م | مكتبة العبيكان، الرياض - المملكة العربية السعودية"
+    }
+  ]
+}

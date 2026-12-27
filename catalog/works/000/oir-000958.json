@@ -1,0 +1,98 @@
+{
+  "id": "oir-000958",
+  "slug": "0300-ibn-sulayman-kufi-manaqib-imam",
+  "title": {
+    "canonical": "Manaqib Imam",
+    "ar": "مناقب الإمام أمير المؤمنين علي بن أبي طالب(ع) للكوفي"
+  },
+  "author": {
+    "canonical": "Ibn Sulayman Kufi",
+    "ar": "محمد بن سليمان الكوفي"
+  },
+  "aliases": [
+    "مناقب الإمام أمير المؤمنين (ع)",
+    "مناقب أمير المؤمنين (ع)"
+  ],
+  "author_death_hijri": 300,
+  "author_death_ce": 913,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0300IbnSulaymanKufi.ManaqibImam.Masaha003296Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0300IbnSulaymanKufi/0300IbnSulaymanKufi.ManaqibImam/0300IbnSulaymanKufi.ManaqibImam.Masaha003296Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0300/0300IbnSulaymanKufi.ManaqibImam.Masaha003296Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0300IbnSulaymanKufi/0300IbnSulaymanKufi.ManaqibImam/0300IbnSulaymanKufi.ManaqibImam.Masaha003296Vols-ara1",
+      "size_bytes": 1073607,
+      "checksum_sha256": "aeb44629577971d098540bc4dd0bc476b47093a2afa82664655cb579ef39eb4d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مجمع إحياء الثقافة الإسلامية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0300IbnSulaymanKufi.ManaqibImam.Shia001273Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0300IbnSulaymanKufi/0300IbnSulaymanKufi.ManaqibImam/0300IbnSulaymanKufi.ManaqibImam.Shia001273Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0300/0300IbnSulaymanKufi.ManaqibImam.Shia001273Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0300IbnSulaymanKufi/0300IbnSulaymanKufi.ManaqibImam/0300IbnSulaymanKufi.ManaqibImam.Shia001273Vols-ara1",
+      "size_bytes": 2147131,
+      "checksum_sha256": "7b01659a4471e3eb4c761ba64d9c648249234d0829d819f79bdbca1ca267994e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الشيخ محمد باقر المحمودي | محرم الحرام 1412"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0300IbnSulaymanKufi.ManaqibImam.Zaydiyya0000150-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0300IbnSulaymanKufi/0300IbnSulaymanKufi.ManaqibImam/0300IbnSulaymanKufi.ManaqibImam.Zaydiyya0000150-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0300/0300IbnSulaymanKufi.ManaqibImam.Zaydiyya0000150-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0300IbnSulaymanKufi/0300IbnSulaymanKufi.ManaqibImam/0300IbnSulaymanKufi.ManaqibImam.Zaydiyya0000150-ara1",
+      "size_bytes": 2100136,
+      "checksum_sha256": "44cac37d5b2abc44bb0283ca4e9bf36b9214904ddf1898a2c123cfe31901972d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد باقر المحمودي | الطبعة الاولى محرم الحرام 1412 ايران - قم | مجمع احياء الثقافة الاسلامية"
+    }
+  ]
+}

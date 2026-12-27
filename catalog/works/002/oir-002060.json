@@ -1,0 +1,49 @@
+{
+  "id": "oir-002060",
+  "slug": "0427-abu-ishaq-thalabi-qatla-quran",
+  "title": {
+    "canonical": "Qatla Quran",
+    "ar": "قتلى القرآن"
+  },
+  "author": {
+    "canonical": "Abu Ishaq al-Thalabi",
+    "ar": "أبو اسحاق الثعلبي"
+  },
+  "aliases": [],
+  "author_death_hijri": 427,
+  "author_death_ce": 1036,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "ulum-al-quran",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0427AbuIshaqThaclabi.QatlaQuran.ShamAY0033631-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0427AbuIshaqThaclabi/0427AbuIshaqThaclabi.QatlaQuran/0427AbuIshaqThaclabi.QatlaQuran.ShamAY0033631-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0427/0427AbuIshaqThaclabi.QatlaQuran.ShamAY0033631-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0427AbuIshaqThaclabi/0427AbuIshaqThaclabi.QatlaQuran/0427AbuIshaqThaclabi.QatlaQuran.ShamAY0033631-ara1",
+      "size_bytes": 47705,
+      "checksum_sha256": "2505121badc7be52939abffc8d4fc3bed12de0e3e026f846e1c4fc20081361f8",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. ناصر بن محمد بن عثمان المنيع | الأولى 1429 ه - 2008 م | العبيكان"
+    }
+  ]
+}

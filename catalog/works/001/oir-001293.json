@@ -1,0 +1,49 @@
+{
+  "id": "oir-001293",
+  "slug": "0339-ibn-ashnani-ajza",
+  "title": {
+    "canonical": "Ajza",
+    "ar": "مجموعة أجزاء حديثية - جزء القاضي الأشناني"
+  },
+  "author": {
+    "canonical": "Ibn Ashnani",
+    "ar": "عمر بن الحسن بن علي بن مالك بن أشرس بن عبد الله بن منجاب، أبو الحسين الشيباني"
+  },
+  "aliases": [],
+  "author_death_hijri": 339,
+  "author_death_ce": 950,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0339IbnAshnani.Ajza.Shamela0009106-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0339IbnAshnani/0339IbnAshnani.Ajza/0339IbnAshnani.Ajza.Shamela0009106-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0339/0339IbnAshnani.Ajza.Shamela0009106-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0339IbnAshnani/0339IbnAshnani.Ajza/0339IbnAshnani.Ajza.Shamela0009106-ara1",
+      "size_bytes": 5381,
+      "checksum_sha256": "98791260fdac9f95ef719e68d1ca06fe7958b85359cf80069e1af84e9dc2a48a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دار الخراز، السعودية، دار ابن حزم، بيروت - لبنان"
+    }
+  ]
+}

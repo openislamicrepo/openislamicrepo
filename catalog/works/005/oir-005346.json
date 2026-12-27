@@ -1,0 +1,74 @@
+{
+  "id": "oir-005346",
+  "slug": "0885-ibn-fahd-durr-kamin",
+  "title": {
+    "canonical": "Al-Durr al-Kamin bi-Dhayl al-Iqd al-Thamin fi Tarikh al-Balad al-Amin",
+    "ar": "الدر الكمين بذيل العقد الثمين في تاريخ البلد الأمين"
+  },
+  "author": {
+    "canonical": "Ibn Fahd",
+    "ar": "عمر بن فهد الهاشمي المكي"
+  },
+  "aliases": [
+    "Durr Kamin"
+  ],
+  "author_death_hijri": 885,
+  "author_death_ce": 1480,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0885IbnFahd.DurrKamin.Masaha004231Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0885IbnFahd/0885IbnFahd.DurrKamin/0885IbnFahd.DurrKamin.Masaha004231Vols-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0885/0885IbnFahd.DurrKamin.Masaha004231Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0885IbnFahd/0885IbnFahd.DurrKamin/0885IbnFahd.DurrKamin.Masaha004231Vols-ara1.completed",
+      "size_bytes": 2880130,
+      "checksum_sha256": "be303d64632d50ebf9af5597e55e046ace572fd018f79ffd9552852527116bb5",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://worldcat.org/en/title/4770214513 | دار خضر"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0885IbnFahd.DurrKamin.MMS00032-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0885IbnFahd/0885IbnFahd.DurrKamin/0885IbnFahd.DurrKamin.MMS00032-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0885/0885IbnFahd.DurrKamin.MMS00032-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0885IbnFahd/0885IbnFahd.DurrKamin/0885IbnFahd.DurrKamin.MMS00032-ara1",
+      "size_bytes": 2917916,
+      "checksum_sha256": "3a563da5e0fe06ec72360bbc6b4087aaa446a57339f2a5f5aaa03e3bf367d458",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "ʿAbd al-Malik b. ʿAbd Allah b. Duhaysh | Dār Khuḍr li-l-ṭibāʿa wa-l-nashr"
+    }
+  ]
+}

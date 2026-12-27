@@ -1,0 +1,49 @@
+{
+  "id": "oir-002993",
+  "slug": "0562-samani-muntakhab",
+  "title": {
+    "canonical": "Muntakhab",
+    "ar": "المنتخب من معجم شيوخ السمعاني"
+  },
+  "author": {
+    "canonical": "al-Samani",
+    "ar": "السمعاني"
+  },
+  "aliases": [],
+  "author_death_hijri": 562,
+  "author_death_ce": 1167,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0562Samcani.Muntakhab.Shamela0021556-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0562Samcani/0562Samcani.Muntakhab/0562Samcani.Muntakhab.Shamela0021556-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0562/0562Samcani.Muntakhab.Shamela0021556-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0562Samcani/0562Samcani.Muntakhab/0562Samcani.Muntakhab.Shamela0021556-ara1.completed",
+      "size_bytes": 1871449,
+      "checksum_sha256": "be9d890b69f4687bb9684c3b6a266a73e6cd69be8e6d0fa19d5f72175830cc6f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/4770744017 | موفق بن عبد الله بن عبد القادر | دار عالم الكتب، الرياض"
+    }
+  ]
+}

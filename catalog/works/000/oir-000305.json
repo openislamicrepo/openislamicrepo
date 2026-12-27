@@ -1,0 +1,73 @@
+{
+  "id": "oir-000305",
+  "slug": "0206-abu-muhammad-qutrub-azmina",
+  "title": {
+    "canonical": "Azmina",
+    "ar": "الأزمنة وتلبية الجاهلية"
+  },
+  "author": {
+    "canonical": "Abu Muhammad Qutrub",
+    "ar": "قطرب"
+  },
+  "aliases": [
+    "الأزمنة"
+  ],
+  "author_death_hijri": 206,
+  "author_death_ce": 821,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0206AbuMuhammadQutrub.Azmina.Shamela0007048-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0206AbuMuhammadQutrub/0206AbuMuhammadQutrub.Azmina/0206AbuMuhammadQutrub.Azmina.Shamela0007048-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0206/0206AbuMuhammadQutrub.Azmina.Shamela0007048-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0206AbuMuhammadQutrub/0206AbuMuhammadQutrub.Azmina/0206AbuMuhammadQutrub.Azmina.Shamela0007048-ara1",
+      "size_bytes": 90166,
+      "checksum_sha256": "f5f9168d90f5a54091036ac27924e09677606c5ce818b41439cebc5e7fd712a3",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د حاتم صالح الضامن | مؤسسة الرسالة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0206AbuMuhammadQutrub.Azmina.JK006956-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0206AbuMuhammadQutrub/0206AbuMuhammadQutrub.Azmina/0206AbuMuhammadQutrub.Azmina.JK006956-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0206/0206AbuMuhammadQutrub.Azmina.JK006956-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0206AbuMuhammadQutrub/0206AbuMuhammadQutrub.Azmina/0206AbuMuhammadQutrub.Azmina.JK006956-ara1",
+      "size_bytes": 123183,
+      "checksum_sha256": "dad21b5c313029cb5477048a3713fce114848d61e5afde6a0b4f54685cbad369",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

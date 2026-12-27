@@ -1,0 +1,48 @@
+{
+  "id": "oir-007122",
+  "slug": "1348-ahmad-taymur-basha-alam-fikr-islami",
+  "title": {
+    "canonical": "Alam Fikr Islami",
+    "ar": "أعلام الفكر الإسلامي في العصر الحديث"
+  },
+  "author": {
+    "canonical": "Ahmad Taymur Basha",
+    "ar": "أحمد تيمور باشا"
+  },
+  "aliases": [],
+  "author_death_hijri": 1348,
+  "author_death_ce": 1929,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1348AhmadTaymurBasha.AclamFikrIslami.Hindawi060585083-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1348AhmadTaymurBasha/1348AhmadTaymurBasha.AclamFikrIslami/1348AhmadTaymurBasha.AclamFikrIslami.Hindawi060585083-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1348/1348AhmadTaymurBasha.AclamFikrIslami.Hindawi060585083-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1348AhmadTaymurBasha/1348AhmadTaymurBasha.AclamFikrIslami/1348AhmadTaymurBasha.AclamFikrIslami.Hindawi060585083-ara1",
+      "size_bytes": 594642,
+      "checksum_sha256": "cadb85b9b36458281f56a459c1ab90f9df60eb714dee7ff99e8258d076fc4794",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

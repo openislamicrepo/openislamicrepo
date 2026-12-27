@@ -1,0 +1,75 @@
+{
+  "id": "oir-005599",
+  "slug": "0911-suyuti-tabaqat-mufassirin",
+  "title": {
+    "canonical": "Tabaqat Mufassirin",
+    "ar": "طبقات المفسرين العشرين"
+  },
+  "author": {
+    "canonical": "Jalal al-Din al-Suyuti",
+    "ar": "جلال الدين السيوطي",
+    "tr": "Celâleddin es-Süyûtî"
+  },
+  "aliases": [
+    "طبقات المفسرين"
+  ],
+  "author_death_hijri": 911,
+  "author_death_ce": 1505,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0911Suyuti.TabaqatMufassirin.Shamela0006234-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0911Suyuti/0911Suyuti.TabaqatMufassirin/0911Suyuti.TabaqatMufassirin.Shamela0006234-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0911/0911Suyuti.TabaqatMufassirin.Shamela0006234-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0911Suyuti/0911Suyuti.TabaqatMufassirin/0911Suyuti.TabaqatMufassirin.Shamela0006234-ara1.completed",
+      "size_bytes": 121992,
+      "checksum_sha256": "697f5f2936d36f4220b824e975d3b78061f3ba04a03e8c7f5d2ce7854582f5e8",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/929732321 | علي محمد عمر | مكتبة وهبة - القاهرة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0911Suyuti.TabaqatMufassirin.JK000442-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0911Suyuti/0911Suyuti.TabaqatMufassirin/0911Suyuti.TabaqatMufassirin.JK000442-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0911/0911Suyuti.TabaqatMufassirin.JK000442-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0911Suyuti/0911Suyuti.TabaqatMufassirin/0911Suyuti.TabaqatMufassirin.JK000442-ara1",
+      "size_bytes": 118563,
+      "checksum_sha256": "a0a63b47512f60950c25b314c0c511479d7018e4e0abfcea49c9e9b1c68667b4",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "علي محمد عمر | القاهرة | 1396 | مكتبة وهبة"
+    }
+  ]
+}

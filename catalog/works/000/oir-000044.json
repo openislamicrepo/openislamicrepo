@@ -1,0 +1,74 @@
+{
+  "id": "oir-000044",
+  "slug": "0333-abu-mansur-al-maturidi-kitab-al-tawhid",
+  "title": {
+    "canonical": "Kitab al-Tawhid",
+    "ar": "كتاب التوحيد",
+    "tr": "Kitâbü't-Tevhîd",
+    "en": "The Book of Divine Unity"
+  },
+  "author": {
+    "canonical": "Abu Mansur al-Maturidi",
+    "ar": "أبو منصور الماتريدي",
+    "tr": "İmam Ebû Mansûr el-Mâtürîdî"
+  },
+  "aliases": [],
+  "author_death_hijri": 333,
+  "author_death_ce": 944,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0333AbuMansurMaturidi.Tawhid.JK000339-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0333AbuMansurMaturidi/0333AbuMansurMaturidi.Tawhid/0333AbuMansurMaturidi.Tawhid.JK000339-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0333/0333AbuMansurMaturidi.Tawhid.JK000339-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0333AbuMansurMaturidi/0333AbuMansurMaturidi.Tawhid/0333AbuMansurMaturidi.Tawhid.JK000339-ara1",
+      "size_bytes": 942681,
+      "checksum_sha256": "d5dfa1af54e0251f8846f18b8a8a700687793ebeb03642767260c2fdf920f57c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. فتح الله خليف | الإسكندرية | دار الجامعات المصرية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0333AbuMansurMaturidi.Tawhid.Shamela0006365-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0333AbuMansurMaturidi/0333AbuMansurMaturidi.Tawhid/0333AbuMansurMaturidi.Tawhid.Shamela0006365-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0333/0333AbuMansurMaturidi.Tawhid.Shamela0006365-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0333AbuMansurMaturidi/0333AbuMansurMaturidi.Tawhid/0333AbuMansurMaturidi.Tawhid.Shamela0006365-ara1",
+      "size_bytes": 939077,
+      "checksum_sha256": "81146574da64db783e993fa7f7fe3fe636033078ac81510a9ff8bc1326803ba1",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. فتح الله خليف | دار الجامعات المصرية - الإسكندرية"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "oir-000334",
+  "slug": "0216-ibn-qurayb-asmai-asmaiyyat",
+  "title": {
+    "canonical": "Asmaiyyat",
+    "ar": "الأصمعيات"
+  },
+  "author": {
+    "canonical": "al-Asmai",
+    "ar": "الأصمعي"
+  },
+  "aliases": [],
+  "author_death_hijri": 216,
+  "author_death_ce": 831,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0216IbnQuraybAsmaci.Asmaciyyat.Shamela0006905-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0216IbnQuraybAsmaci/0216IbnQuraybAsmaci.Asmaciyyat/0216IbnQuraybAsmaci.Asmaciyyat.Shamela0006905-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0216/0216IbnQuraybAsmaci.Asmaciyyat.Shamela0006905-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0216IbnQuraybAsmaci/0216IbnQuraybAsmaci.Asmaciyyat/0216IbnQuraybAsmaci.Asmaciyyat.Shamela0006905-ara1.mARkdown",
+      "size_bytes": 167453,
+      "checksum_sha256": "d3d2e5f3365cd638ee9416355703beeb05d0c1ef0030934d5eedd6d483bb7306",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/4770494795 | احمد محمد شاكر - عبد السلام محمد هارون | دار المعارف - مصر"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0216IbnQuraybAsmaci.Asmaciyyat.JK009199-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0216IbnQuraybAsmaci/0216IbnQuraybAsmaci.Asmaciyyat/0216IbnQuraybAsmaci.Asmaciyyat.JK009199-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0216/0216IbnQuraybAsmaci.Asmaciyyat.JK009199-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0216IbnQuraybAsmaci/0216IbnQuraybAsmaci.Asmaciyyat/0216IbnQuraybAsmaci.Asmaciyyat.JK009199-ara1",
+      "size_bytes": 165903,
+      "checksum_sha256": "40d3a161c3bb8288b9bb1ca3089c7de0657f9f9b7bf335ba02f6d57659e0da3c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "احمد محمد شاكر - عبد السلام محمد هارون | مصر | 1993م | دار المعارف"
+    }
+  ]
+}

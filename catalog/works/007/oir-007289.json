@@ -1,0 +1,48 @@
+{
+  "id": "oir-007289",
+  "slug": "1360-abu-abd-allah-zanjani-tarikh-quran",
+  "title": {
+    "canonical": "Tarikh Quran",
+    "ar": "تاريخ القرآن"
+  },
+  "author": {
+    "canonical": "Abu Abd Allah Zanjani",
+    "ar": "أبو عبد الله الزنجاني"
+  },
+  "aliases": [],
+  "author_death_hijri": 1360,
+  "author_death_ce": 1941,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1360AbuCabdAllahZanjani.TarikhQuran.Hindawi091931968-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1360AbuCabdAllahZanjani/1360AbuCabdAllahZanjani.TarikhQuran/1360AbuCabdAllahZanjani.TarikhQuran.Hindawi091931968-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1360/1360AbuCabdAllahZanjani.TarikhQuran.Hindawi091931968-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1360AbuCabdAllahZanjani/1360AbuCabdAllahZanjani.TarikhQuran/1360AbuCabdAllahZanjani.TarikhQuran.Hindawi091931968-ara1",
+      "size_bytes": 174151,
+      "checksum_sha256": "99c4b828dddbba54771ceb4828e16c9e9bc750a9556c14ceb30a630d872b5a94",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "oir-004595",
+  "slug": "0756-taqi-din-subki-qada-arab",
+  "title": {
+    "canonical": "Qada Arab",
+    "ar": "قضاء الأرب في أسئلة حلب"
+  },
+  "author": {
+    "canonical": "Taqi al-Din al-Subki",
+    "ar": "تقي الدين السبكي"
+  },
+  "aliases": [],
+  "author_death_hijri": 756,
+  "author_death_ce": 1355,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0756TaqiDinSubki.QadaArab.Sham19Y0018610-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0756TaqiDinSubki/0756TaqiDinSubki.QadaArab/0756TaqiDinSubki.QadaArab.Sham19Y0018610-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0756/0756TaqiDinSubki.QadaArab.Sham19Y0018610-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0756TaqiDinSubki/0756TaqiDinSubki.QadaArab/0756TaqiDinSubki.QadaArab.Sham19Y0018610-ara1",
+      "size_bytes": 442738,
+      "checksum_sha256": "d2f58547563a31ded3e82f29820c13963a39f460149c3125075442b27a319c32",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد عالم عبد المجيد الأفغاني (ماجستير) | بدون | 1413 ه | المكتبة التجارية مكة المكرمة - مصطفى أحمد الباز"
+    }
+  ]
+}

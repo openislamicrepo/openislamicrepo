@@ -1,0 +1,73 @@
+{
+  "id": "oir-000425",
+  "slug": "0241-ibn-hanbal-fadail-sahaba",
+  "title": {
+    "canonical": "Fadail Sahaba",
+    "ar": "فضائل السحبة"
+  },
+  "author": {
+    "canonical": "Ahmad ibn Hanbal",
+    "ar": "أحمد بن حنبل",
+    "tr": "İmam Ahmed b. Hanbel"
+  },
+  "aliases": [],
+  "author_death_hijri": 241,
+  "author_death_ce": 855,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "sira",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0241IbnHanbal.FadailSahaba.JK000482-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0241IbnHanbal/0241IbnHanbal.FadailSahaba/0241IbnHanbal.FadailSahaba.JK000482-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0241/0241IbnHanbal.FadailSahaba.JK000482-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0241IbnHanbal/0241IbnHanbal.FadailSahaba/0241IbnHanbal.FadailSahaba.JK000482-ara1.mARkdown",
+      "size_bytes": 1135407,
+      "checksum_sha256": "d3d5f24cb12bd181620230f1c8fe77191ece6b0e3c4f684706ce211a44146bc7",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/213541759 | د. وصي الله محمد عباس | بيروت | 1403 - 1983 | مؤسسة الرسالة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0241IbnHanbal.FadailSahaba.Shamela0013136-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0241IbnHanbal/0241IbnHanbal.FadailSahaba/0241IbnHanbal.FadailSahaba.Shamela0013136-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0241/0241IbnHanbal.FadailSahaba.Shamela0013136-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0241IbnHanbal/0241IbnHanbal.FadailSahaba/0241IbnHanbal.FadailSahaba.Shamela0013136-ara1",
+      "size_bytes": 1226370,
+      "checksum_sha256": "79edd41d2e8629b4db5c26b7b123393f38def6e2156c0a5dca1a138e4682887f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. وصي الله محمد عباس | مؤسسة الرسالة - بيروت"
+    }
+  ]
+}

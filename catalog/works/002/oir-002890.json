@@ -1,0 +1,73 @@
+{
+  "id": "oir-002890",
+  "slug": "0538-jar-allah-zamakhshari-mustaqsa-fi-amthal",
+  "title": {
+    "canonical": "Mustaqsa Fi Amthal",
+    "ar": "المستقصى في أمثال العرب"
+  },
+  "author": {
+    "canonical": "Mahmud ibn Umar al-Zamakhshari",
+    "ar": "محمود بن عمر الزمخشري",
+    "tr": "Zemahşerî"
+  },
+  "aliases": [],
+  "author_death_hijri": 538,
+  "author_death_ce": 1144,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0538JarAllahZamakhshari.MustaqsaFiAmthal.JK000975-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0538JarAllahZamakhshari/0538JarAllahZamakhshari.MustaqsaFiAmthal/0538JarAllahZamakhshari.MustaqsaFiAmthal.JK000975-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0538/0538JarAllahZamakhshari.MustaqsaFiAmthal.JK000975-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0538JarAllahZamakhshari/0538JarAllahZamakhshari.MustaqsaFiAmthal/0538JarAllahZamakhshari.MustaqsaFiAmthal.JK000975-ara1",
+      "size_bytes": 926012,
+      "checksum_sha256": "9b8a1172979d14cb48e5495d2b14448e9be7e078a283c5f241b296032c3bd850",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "بيروت | 1987م | دار الكتب العلمية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0538JarAllahZamakhshari.MustaqsaFiAmthal.Shamela0006895-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0538JarAllahZamakhshari/0538JarAllahZamakhshari.MustaqsaFiAmthal/0538JarAllahZamakhshari.MustaqsaFiAmthal.Shamela0006895-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0538/0538JarAllahZamakhshari.MustaqsaFiAmthal.Shamela0006895-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0538JarAllahZamakhshari/0538JarAllahZamakhshari.MustaqsaFiAmthal/0538JarAllahZamakhshari.MustaqsaFiAmthal.Shamela0006895-ara1",
+      "size_bytes": 946699,
+      "checksum_sha256": "1c208d77a47d3d139853bb8faaa278bed4f27f024284072042e510e7ca574850",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دار الكتب العلمية - بيروت"
+    }
+  ]
+}

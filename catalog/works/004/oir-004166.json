@@ -1,0 +1,49 @@
+{
+  "id": "oir-004166",
+  "slug": "0726-allama-hilli-mukhtalaf-shia",
+  "title": {
+    "canonical": "Mukhtalaf Shia",
+    "ar": "مختلف الشيعة"
+  },
+  "author": {
+    "canonical": "al-Allama al-Hilli",
+    "ar": "العلامة الحلي"
+  },
+  "aliases": [],
+  "author_death_hijri": 726,
+  "author_death_ce": 1326,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0726CallamaHilli.MukhtalafShica.Shia000094Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0726CallamaHilli/0726CallamaHilli.MukhtalafShica/0726CallamaHilli.MukhtalafShica.Shia000094Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0726/0726CallamaHilli.MukhtalafShica.Shia000094Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0726CallamaHilli/0726CallamaHilli.MukhtalafShica/0726CallamaHilli.MukhtalafShica.Shia000094Vols-ara1",
+      "size_bytes": 7213973,
+      "checksum_sha256": "173e0bbe3acf2e0563d7a2ee6c1b0081db7097b46b4dc95293885cf80ec22b40",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مؤسسة النشر الإسلامي | ذى القعدة 1413"
+    }
+  ]
+}

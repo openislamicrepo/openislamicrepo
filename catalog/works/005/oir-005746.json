@@ -1,0 +1,49 @@
+{
+  "id": "oir-005746",
+  "slug": "0953-ibn-tulun-tibb-nabawi",
+  "title": {
+    "canonical": "Tibb Nabawi",
+    "ar": "المنهل الروي في الطب النبوي"
+  },
+  "author": {
+    "canonical": "Ibn Tulun",
+    "ar": "ابن طولون"
+  },
+  "aliases": [],
+  "author_death_hijri": 953,
+  "author_death_ce": 1546,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "science",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0953IbnTulun.TibbNabawi.ShamAY0033561-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0953IbnTulun/0953IbnTulun.TibbNabawi/0953IbnTulun.TibbNabawi.ShamAY0033561-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0953/0953IbnTulun.TibbNabawi.ShamAY0033561-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0953IbnTulun/0953IbnTulun.TibbNabawi/0953IbnTulun.TibbNabawi.ShamAY0033561-ara1",
+      "size_bytes": 628806,
+      "checksum_sha256": "5fe6faa7b32d65422ee38319489931c91b00500fc20a566cbcd86709396da413",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الحافظ عزيز بيك | الأولى 1416 ه - 1995 م | دار عالم الكتب - الرياض"
+    }
+  ]
+}

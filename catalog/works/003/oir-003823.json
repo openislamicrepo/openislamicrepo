@@ -1,0 +1,50 @@
+{
+  "id": "oir-003823",
+  "slug": "0671-abu-abd-allah-qurtubi-asna",
+  "title": {
+    "canonical": "Asna"
+  },
+  "author": {
+    "canonical": "Abu Abd Allah al-Qurtubi",
+    "ar": "أبو عبد الله القرطبي",
+    "tr": "İmam Kurtubî"
+  },
+  "aliases": [],
+  "author_death_hijri": 671,
+  "author_death_ce": 1273,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0671AbuCabdAllahQurtubi.Asna.AOCP2025021445-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0671AbuCabdAllahQurtubi/0671AbuCabdAllahQurtubi.Asna/0671AbuCabdAllahQurtubi.Asna.AOCP2025021445-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0671/0671AbuCabdAllahQurtubi.Asna.AOCP2025021445-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0671AbuCabdAllahQurtubi/0671AbuCabdAllahQurtubi.Asna/0671AbuCabdAllahQurtubi.Asna.AOCP2025021445-ara1",
+      "size_bytes": 1086623,
+      "checksum_sha256": "6bb77eececfa087efde81e51568639203e3355ee3b5f1602ae0e9ebc840816d5",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://www.worldcat.org/title/741203515",
+      "uncorrected_ocr": true
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "oir-002620",
+  "slug": "0488-ibn-wahhab-hanbali-masmuat",
+  "title": {
+    "canonical": "Masmuat",
+    "ar": "مسموعات أبي محمد رزق الله التميمي"
+  },
+  "author": {
+    "canonical": "Ibn Wahhab Hanbali",
+    "ar": "رزق الله بن عبد الوهاب بن عبد العزيز، أبو محمد التميمي الحنبلي"
+  },
+  "aliases": [],
+  "author_death_hijri": 488,
+  "author_death_ce": 1095,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0488IbnWahhabHanbali.Masmucat.Shamela0029773-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0488IbnWahhabHanbali/0488IbnWahhabHanbali.Masmucat/0488IbnWahhabHanbali.Masmucat.Shamela0029773-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0488/0488IbnWahhabHanbali.Masmucat.Shamela0029773-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0488IbnWahhabHanbali/0488IbnWahhabHanbali.Masmucat/0488IbnWahhabHanbali.Masmucat.Shamela0029773-ara1",
+      "size_bytes": 19609,
+      "checksum_sha256": "e7872ee70515923cd98beda819fc77f097af0d332e839d9dee54f3e454d44c7e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مخطوط نشر في برنامج جوامع الكلم المجاني التابع لموقع الشبكة الإسلامية"
+    }
+  ]
+}

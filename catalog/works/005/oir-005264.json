@@ -1,0 +1,49 @@
+{
+  "id": "oir-005264",
+  "slug": "0855-ibn-tayy-faqaani-masail",
+  "title": {
+    "canonical": "Masail",
+    "ar": "مسائل ابن طي - المسائل الفقهية"
+  },
+  "author": {
+    "canonical": "Ibn Tayy Faqaani",
+    "ar": "علي بن علي بن محمد الفقعاني"
+  },
+  "aliases": [],
+  "author_death_hijri": 855,
+  "author_death_ce": 1451,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0855IbnTayyFaqacani.Masail.Masaha001126-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0855IbnTayyFaqacani/0855IbnTayyFaqacani.Masail/0855IbnTayyFaqacani.Masail.Masaha001126-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0855/0855IbnTayyFaqacani.Masail.Masaha001126-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0855IbnTayyFaqacani/0855IbnTayyFaqacani.Masail/0855IbnTayyFaqacani.Masail.Masaha001126-ara1",
+      "size_bytes": 651600,
+      "checksum_sha256": "e4086e4b398cea97729f4e1b225af225140f11e65db686008dab1fe7835d0d76",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مؤسسة فقه الشيعة"
+    }
+  ]
+}

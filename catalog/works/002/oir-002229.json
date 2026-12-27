@@ -1,0 +1,71 @@
+{
+  "id": "oir-002229",
+  "slug": "0442-tanukhi-tarikh-ulama-nahwiyyin",
+  "title": {
+    "canonical": "Tarikh Ulama Nahwiyyin",
+    "ar": "تاريخ العلماء النحويين من البصريين و الكوفيين و غيرهم"
+  },
+  "author": {
+    "canonical": "al-Tanukhi",
+    "ar": "التنوخي"
+  },
+  "aliases": [],
+  "author_death_hijri": 442,
+  "author_death_ce": 1050,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0442Tanukhi.TarikhCulamaNahwiyyin.Shamela0001386-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0442Tanukhi/0442Tanukhi.TarikhCulamaNahwiyyin/0442Tanukhi.TarikhCulamaNahwiyyin.Shamela0001386-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0442/0442Tanukhi.TarikhCulamaNahwiyyin.Shamela0001386-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0442Tanukhi/0442Tanukhi.TarikhCulamaNahwiyyin/0442Tanukhi.TarikhCulamaNahwiyyin.Shamela0001386-ara1.mARkdown",
+      "size_bytes": 107723,
+      "checksum_sha256": "fe004c8ab74b982c28684f10fcd79b96b716bee42b74307cd02c128b52abf8c9",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/4771207773 | الدكتور عبد الفتاح محمد الحلو. | هجر للطباعة والنشر والتوزيع والإعلان، القاهرة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0442Tanukhi.TarikhCulamaNahwiyyin.JK010105-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0442Tanukhi/0442Tanukhi.TarikhCulamaNahwiyyin/0442Tanukhi.TarikhCulamaNahwiyyin.JK010105-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0442/0442Tanukhi.TarikhCulamaNahwiyyin.JK010105-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0442Tanukhi/0442Tanukhi.TarikhCulamaNahwiyyin/0442Tanukhi.TarikhCulamaNahwiyyin.JK010105-ara1",
+      "size_bytes": 104302,
+      "checksum_sha256": "1287da1903012203bd968fcc3178dcb3082752410baf10593c346cc4737c849b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "oir-002105",
+  "slug": "0429-abu-mansur-thaalibi-muntahal",
+  "title": {
+    "canonical": "Muntahal",
+    "ar": "المنتحل"
+  },
+  "author": {
+    "canonical": "al-Thaalibi",
+    "ar": "الثعالبي"
+  },
+  "aliases": [],
+  "author_death_hijri": 429,
+  "author_death_ce": 1038,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0429AbuMansurThacalibi.Muntahal.Shamela0021105-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0429AbuMansurThacalibi/0429AbuMansurThacalibi.Muntahal/0429AbuMansurThacalibi.Muntahal.Shamela0021105-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0429/0429AbuMansurThacalibi.Muntahal.Shamela0021105-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0429AbuMansurThacalibi/0429AbuMansurThacalibi.Muntahal/0429AbuMansurThacalibi.Muntahal.Shamela0021105-ara1.mARkdown",
+      "size_bytes": 386618,
+      "checksum_sha256": "df2294e8ee2566f1e0add8e84d5cf880bf9cd1f1c70b5504c880cc5f02daba14",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/11244688 | الشيخ أحمد أبو علي (المتوفى:1936م) | المطبعة التجارية - عرزوزي وجاويش - الإسكندرية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0429AbuMansurThacalibi.Muntahal.JK010736-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0429AbuMansurThacalibi/0429AbuMansurThacalibi.Muntahal/0429AbuMansurThacalibi.Muntahal.JK010736-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0429/0429AbuMansurThacalibi.Muntahal.JK010736-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0429AbuMansurThacalibi/0429AbuMansurThacalibi.Muntahal/0429AbuMansurThacalibi.Muntahal.JK010736-ara1",
+      "size_bytes": 384050,
+      "checksum_sha256": "dd9a758f9214c946c2647ea6e194f0b0e5626201b3ccb24dfce66cca0986f6a6",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

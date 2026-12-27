@@ -1,0 +1,72 @@
+{
+  "id": "oir-002153",
+  "slug": "0430-aswad-ghundijani-farhat-adib",
+  "title": {
+    "canonical": "Farhat Adib",
+    "ar": "فرحة الأديب"
+  },
+  "author": {
+    "canonical": "Aswad Ghundijani",
+    "ar": "أبو محمد الحسن بن أحمد الأعرابي الملقب بالأسود الغندجاني"
+  },
+  "aliases": [
+    "فرحة الأديب في الرد على ابن السيرافي شرح أبيات سيبويه (يتعقب المؤلف على ابن السيرافي , في شرحه لبعض أبيات كتاب سيبويه )"
+  ],
+  "author_death_hijri": 430,
+  "author_death_ce": 1039,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0430AswadGhundijani.FarhatAdib.JK010640-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0430AswadGhundijani/0430AswadGhundijani.FarhatAdib/0430AswadGhundijani.FarhatAdib.JK010640-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0430/0430AswadGhundijani.FarhatAdib.JK010640-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0430AswadGhundijani/0430AswadGhundijani.FarhatAdib/0430AswadGhundijani.FarhatAdib.JK010640-ara1",
+      "size_bytes": 273058,
+      "checksum_sha256": "948f4a8486563355057ccef4e6694bb476823e6a08ef685908bb6a23d601aec2",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0430AswadGhundijani.FarhatAdib.Shamela0000640-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0430AswadGhundijani/0430AswadGhundijani.FarhatAdib/0430AswadGhundijani.FarhatAdib.Shamela0000640-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0430/0430AswadGhundijani.FarhatAdib.Shamela0000640-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0430AswadGhundijani/0430AswadGhundijani.FarhatAdib/0430AswadGhundijani.FarhatAdib.Shamela0000640-ara1",
+      "size_bytes": 273988,
+      "checksum_sha256": "91ae59c9394a2a937f666038ea5f606342b23872e98f5d2f6b9eee4f965b907b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

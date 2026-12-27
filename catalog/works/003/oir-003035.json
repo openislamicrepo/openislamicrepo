@@ -1,0 +1,72 @@
+{
+  "id": "oir-003035",
+  "slug": "0571-ibn-asakir-arbauna-fi-hathth",
+  "title": {
+    "canonical": "Arbauna Fi Hathth",
+    "ar": "الأربعون في الحث على الجهاد"
+  },
+  "author": {
+    "canonical": "Ibn Asakir",
+    "ar": "ابن عساكر"
+  },
+  "aliases": [],
+  "author_death_hijri": 571,
+  "author_death_ce": 1176,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0571IbnCasakir.ArbacunaFiHathth.Shamela0005716-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0571IbnCasakir/0571IbnCasakir.ArbacunaFiHathth/0571IbnCasakir.ArbacunaFiHathth.Shamela0005716-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0571/0571IbnCasakir.ArbacunaFiHathth.Shamela0005716-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0571IbnCasakir/0571IbnCasakir.ArbacunaFiHathth/0571IbnCasakir.ArbacunaFiHathth.Shamela0005716-ara1.completed",
+      "size_bytes": 55928,
+      "checksum_sha256": "7ac6895ea1b824f9224935a8fb07a26847240ad1471ea00bafd204d26a15f72d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/4771204951 | دار الخلفاء للكتاب الإسلامي - الكويت"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0571IbnCasakir.ArbacunaFiHathth.JK000616-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0571IbnCasakir/0571IbnCasakir.ArbacunaFiHathth/0571IbnCasakir.ArbacunaFiHathth.JK000616-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0571/0571IbnCasakir.ArbacunaFiHathth.JK000616-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0571IbnCasakir/0571IbnCasakir.ArbacunaFiHathth/0571IbnCasakir.ArbacunaFiHathth.JK000616-ara1",
+      "size_bytes": 56012,
+      "checksum_sha256": "5a769ec4cda1d2f3c5f72738ebf10c22a1460d91b5e6fbcad917de6b6ea88beb",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الكويت | دار الخلفاء للكتاب الاسلامي"
+    }
+  ]
+}

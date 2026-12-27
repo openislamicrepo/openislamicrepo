@@ -1,0 +1,73 @@
+{
+  "id": "oir-004718",
+  "slug": "0774-ibn-kathir-adab-dukhul-hammam",
+  "title": {
+    "canonical": "Adab Dukhul Hammam",
+    "ar": "الآداب والأحكام المتعلقة بدخول الحمام"
+  },
+  "author": {
+    "canonical": "Ismail ibn Umar ibn Kathir",
+    "ar": "إسماعيل بن عمر ابن كثير",
+    "tr": "İbn Kesîr"
+  },
+  "aliases": [],
+  "author_death_hijri": 774,
+  "author_death_ce": 1373,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0774IbnKathir.AdabDukhulHammam.JK001100-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0774IbnKathir/0774IbnKathir.AdabDukhulHammam/0774IbnKathir.AdabDukhulHammam.JK001100-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0774/0774IbnKathir.AdabDukhulHammam.JK001100-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0774IbnKathir/0774IbnKathir.AdabDukhulHammam/0774IbnKathir.AdabDukhulHammam.JK001100-ara1",
+      "size_bytes": 90158,
+      "checksum_sha256": "8f7d4288bb518d86e10e2ec8cb43f032761695180979611eb786a7a0f81e8b65",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "سامي بن محمد بن جادالله | الرياض | 1418هـ -1997م | دار الوطن للنشر"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0774IbnKathir.AdabDukhulHammam.Shamela0006244-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0774IbnKathir/0774IbnKathir.AdabDukhulHammam/0774IbnKathir.AdabDukhulHammam.Shamela0006244-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0774/0774IbnKathir.AdabDukhulHammam.Shamela0006244-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0774IbnKathir/0774IbnKathir.AdabDukhulHammam/0774IbnKathir.AdabDukhulHammam.Shamela0006244-ara1",
+      "size_bytes": 89184,
+      "checksum_sha256": "644c8bd781e95cf5cbab358113d5bc3f94227a0b92dc77a64850b23d3c8d33f6",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "سامي بن محمد بن جاد الله | دار الوطن للنشر - الرياض"
+    }
+  ]
+}

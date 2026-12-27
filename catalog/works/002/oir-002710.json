@@ -1,0 +1,99 @@
+{
+  "id": "oir-002710",
+  "slug": "0505-ghazali-mankhul",
+  "title": {
+    "canonical": "Mankhul",
+    "ar": "المنخول في تعليقات الأصول"
+  },
+  "author": {
+    "canonical": "Abu Hamid al-Ghazali",
+    "ar": "أبو حامد الغزالي",
+    "tr": "İmam Gazzâlî"
+  },
+  "aliases": [
+    "المنخول من تعليقات الأصول",
+    "المنخول"
+  ],
+  "author_death_hijri": 505,
+  "author_death_ce": 1111,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0505Ghazali.Mankhul.JK000155-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0505Ghazali/0505Ghazali.Mankhul/0505Ghazali.Mankhul.JK000155-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0505/0505Ghazali.Mankhul.JK000155-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0505Ghazali/0505Ghazali.Mankhul/0505Ghazali.Mankhul.JK000155-ara1",
+      "size_bytes": 529948,
+      "checksum_sha256": "93c52c9948ac41aeec3dce9c11b30b2c0f57a699c1592cbbf215672c20ad0eff",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. محمد حسن هيتو | دمشق | 1400 | دار الفكر"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0505Ghazali.Mankhul.Shamela0003960-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0505Ghazali/0505Ghazali.Mankhul/0505Ghazali.Mankhul.Shamela0003960-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0505/0505Ghazali.Mankhul.Shamela0003960-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0505Ghazali/0505Ghazali.Mankhul/0505Ghazali.Mankhul.Shamela0003960-ara1",
+      "size_bytes": 530606,
+      "checksum_sha256": "d9c2e0c87d9b440b19906b9a8b6b0edefa02e0d7c24c1d163d43c95ffd594671",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الدكتور محمد حسن هيتو | دار الفكر المعاصر- بيروت لبنان، دار الفكر دمشق - سورية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0505Ghazali.Mankhul.Shia002917-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0505Ghazali/0505Ghazali.Mankhul/0505Ghazali.Mankhul.Shia002917-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0505/0505Ghazali.Mankhul.Shia002917-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0505Ghazali/0505Ghazali.Mankhul/0505Ghazali.Mankhul.Shia002917-ara1",
+      "size_bytes": 527091,
+      "checksum_sha256": "30166d9ebc3785c471f2480e0e75aad3ab40d84b508d3c23251e2da51b693541",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دكتور محمد حسن هيتو | 1419"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "oir-001494",
+  "slug": "0368-abu-ghalib-zurari-tarikh-al-zurara",
+  "title": {
+    "canonical": "Tarikh Al Zurara",
+    "ar": "تاريخ آل زرارة"
+  },
+  "author": {
+    "canonical": "Abu Ghalib Zurari",
+    "ar": "احمد بن سليمان الشيباني الكوفي"
+  },
+  "aliases": [],
+  "author_death_hijri": 368,
+  "author_death_ce": 979,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0368AbuGhalibZurari.TarikhAlZurara.Zaydiyya0000180-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0368AbuGhalibZurari/0368AbuGhalibZurari.TarikhAlZurara/0368AbuGhalibZurari.TarikhAlZurara.Zaydiyya0000180-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0368/0368AbuGhalibZurari.TarikhAlZurara.Zaydiyya0000180-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0368AbuGhalibZurari/0368AbuGhalibZurari.TarikhAlZurara/0368AbuGhalibZurari.TarikhAlZurara.Zaydiyya0000180-ara1",
+      "size_bytes": 218149,
+      "checksum_sha256": "96dd09b33772a4a5ac6012b6c30c3ca08f4318d7638d86f7a2f5824299988ed4",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

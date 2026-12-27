@@ -1,0 +1,48 @@
+{
+  "id": "oir-006147",
+  "slug": "1090-khamis-shiqsi-minhaj-talibin",
+  "title": {
+    "canonical": "Minhaj Talibin",
+    "ar": "منهج الطالبين لخميس الرستاقي"
+  },
+  "author": {
+    "canonical": "Khamis Shiqsi",
+    "ar": "خميس شقصي"
+  },
+  "aliases": [],
+  "author_death_hijri": 1090,
+  "author_death_ce": 1679,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1090KhamisShiqsi.MinhajTalibin.ShamIbadiyya0000185-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1090KhamisShiqsi/1090KhamisShiqsi.MinhajTalibin/1090KhamisShiqsi.MinhajTalibin.ShamIbadiyya0000185-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1090/1090KhamisShiqsi.MinhajTalibin.ShamIbadiyya0000185-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1090KhamisShiqsi/1090KhamisShiqsi.MinhajTalibin/1090KhamisShiqsi.MinhajTalibin.ShamIbadiyya0000185-ara1",
+      "size_bytes": 13039168,
+      "checksum_sha256": "8ccbb0d28c43fdbd58ee07f8594f0c5939e97499bc041f377cf26e68d4c2a8a1",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

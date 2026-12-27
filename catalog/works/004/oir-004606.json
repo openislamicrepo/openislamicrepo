@@ -1,0 +1,73 @@
+{
+  "id": "oir-004606",
+  "slug": "0759-mufaddal-ibn-abi-fadail-nahj-sadid",
+  "title": {
+    "canonical": "Nahj Sadid"
+  },
+  "author": {
+    "canonical": "al-Mufaddal Ibn abi al-Fadail",
+    "ar": "المفضل ابن أبي الفضائل"
+  },
+  "aliases": [],
+  "author_death_hijri": 759,
+  "author_death_ce": 1358,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0759MufaddalIbnAbiFadail.NahjSadid.Kraken220413030924-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0759MufaddalIbnAbiFadail/0759MufaddalIbnAbiFadail.NahjSadid/0759MufaddalIbnAbiFadail.NahjSadid.Kraken220413030924-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0759/0759MufaddalIbnAbiFadail.NahjSadid.Kraken220413030924-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0759MufaddalIbnAbiFadail/0759MufaddalIbnAbiFadail.NahjSadid/0759MufaddalIbnAbiFadail.NahjSadid.Kraken220413030924-ara1",
+      "size_bytes": 1328397,
+      "checksum_sha256": "2d53617e7ad817f43d6de440c6ef116311b3c55f67132383f02de8e4a4e88166",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/1043566979",
+      "uncorrected_ocr": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0759MufaddalIbnAbiFadail.NahjSadid.Kraken22032302241801-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0759MufaddalIbnAbiFadail/0759MufaddalIbnAbiFadail.NahjSadid/0759MufaddalIbnAbiFadail.NahjSadid.Kraken22032302241801-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0759/0759MufaddalIbnAbiFadail.NahjSadid.Kraken22032302241801-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0759MufaddalIbnAbiFadail/0759MufaddalIbnAbiFadail.NahjSadid/0759MufaddalIbnAbiFadail.NahjSadid.Kraken22032302241801-ara1",
+      "size_bytes": 1328397,
+      "checksum_sha256": "7c5e07a63bafe62cfd0674baafa76db56f30456ecaf954532086578e2fd2b652",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/1043566979",
+      "uncorrected_ocr": true
+    }
+  ]
+}

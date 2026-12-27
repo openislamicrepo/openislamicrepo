@@ -1,0 +1,72 @@
+{
+  "id": "oir-000261",
+  "slug": "0195-muarrij-sadusi-amthal",
+  "title": {
+    "canonical": "Amthal",
+    "ar": "الأمثال للسدوسي"
+  },
+  "author": {
+    "canonical": "Muarrij Sadusi",
+    "ar": "أبو فيد مؤرج بن عمرو السدوسي"
+  },
+  "aliases": [
+    "الأمثال"
+  ],
+  "author_death_hijri": 195,
+  "author_death_ce": 811,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0195MuarrijSadusi.Amthal.JK010673-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0195MuarrijSadusi/0195MuarrijSadusi.Amthal/0195MuarrijSadusi.Amthal.JK010673-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0195/0195MuarrijSadusi.Amthal.JK010673-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0195MuarrijSadusi/0195MuarrijSadusi.Amthal/0195MuarrijSadusi.Amthal.JK010673-ara1",
+      "size_bytes": 47987,
+      "checksum_sha256": "9b4656c121f38de37600fe90d3a4b7017d02ded9c79660b6909afa3e853f9a51",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0195MuarrijSadusi.Amthal.Shamela0000673-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0195MuarrijSadusi/0195MuarrijSadusi.Amthal/0195MuarrijSadusi.Amthal.Shamela0000673-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0195/0195MuarrijSadusi.Amthal.Shamela0000673-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0195MuarrijSadusi/0195MuarrijSadusi.Amthal/0195MuarrijSadusi.Amthal.Shamela0000673-ara1",
+      "size_bytes": 48641,
+      "checksum_sha256": "917d45f7e07dc1e9815013e615fdf3e49036158b49720003f30ebd318281869d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

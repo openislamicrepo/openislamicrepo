@@ -1,0 +1,70 @@
+{
+  "id": "oir-006680",
+  "slug": "1290-abd-ghaffar-akhras-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "ar": "ديوان عبد الغفار الأخرس"
+  },
+  "author": {
+    "canonical": "Abd Ghaffar Akhras",
+    "ar": "عبد الغفار الأخرس"
+  },
+  "aliases": [],
+  "author_death_hijri": 1290,
+  "author_death_ce": 1873,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1290CabdGhaffarAkhras.Diwan.JK007640-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1290CabdGhaffarAkhras/1290CabdGhaffarAkhras.Diwan/1290CabdGhaffarAkhras.Diwan.JK007640-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1290/1290CabdGhaffarAkhras.Diwan.JK007640-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1290CabdGhaffarAkhras/1290CabdGhaffarAkhras.Diwan/1290CabdGhaffarAkhras.Diwan.JK007640-ara1",
+      "size_bytes": 1196310,
+      "checksum_sha256": "dc6a6a3ee0509b76678d35eb46bcc1ca9c0a039a5daae62509d1c864da4e903a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1290CabdGhaffarAkhras.Diwan.ShamAY0037954-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1290CabdGhaffarAkhras/1290CabdGhaffarAkhras.Diwan/1290CabdGhaffarAkhras.Diwan.ShamAY0037954-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1290/1290CabdGhaffarAkhras.Diwan.ShamAY0037954-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1290CabdGhaffarAkhras/1290CabdGhaffarAkhras.Diwan/1290CabdGhaffarAkhras.Diwan.ShamAY0037954-ara1",
+      "size_bytes": 1105862,
+      "checksum_sha256": "e42a5e077452c314a856a0c065d4182a3a9f41d3582a2e034bc47da68653c1ac",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

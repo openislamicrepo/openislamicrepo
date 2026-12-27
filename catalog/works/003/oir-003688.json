@@ -1,0 +1,49 @@
+{
+  "id": "oir-003688",
+  "slug": "0650-anonymous-sirat-amir-hamza",
+  "title": {
+    "canonical": "Sirat Amir Hamza"
+  },
+  "author": {
+    "canonical": "Muallif majhul",
+    "ar": "مؤلف مجهول"
+  },
+  "aliases": [],
+  "author_death_hijri": 650,
+  "author_death_ce": 1252,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0650Anonymous.SiratAmirHamza.Tess21012418-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0650Anonymous/0650Anonymous.SiratAmirHamza/0650Anonymous.SiratAmirHamza.Tess21012418-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0650/0650Anonymous.SiratAmirHamza.Tess21012418-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0650Anonymous/0650Anonymous.SiratAmirHamza/0650Anonymous.SiratAmirHamza.Tess21012418-ara1",
+      "size_bytes": 4252654,
+      "checksum_sha256": "0b1643b5b37b8bbf18f2c3a315a1f9656c3b6d079c24de61eea1717d29d49ddc",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/4771458327",
+      "uncorrected_ocr": true
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "oir-001919",
+  "slug": "0413-abu-ishaq-husri-jam-jawahir",
+  "title": {
+    "canonical": "Jam Jawahir",
+    "ar": "جمع الجواهر في الملح والنوادر"
+  },
+  "author": {
+    "canonical": "Abu Ishaq Husri",
+    "ar": "إبراهيم بن علي بن تميم الأنصاري، أبو إسحاق الحصري"
+  },
+  "aliases": [],
+  "author_death_hijri": 413,
+  "author_death_ce": 1022,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0413AbuIshaqHusri.JamcJawahir.JK010621-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0413AbuIshaqHusri/0413AbuIshaqHusri.JamcJawahir/0413AbuIshaqHusri.JamcJawahir.JK010621-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0413/0413AbuIshaqHusri.JamcJawahir.JK010621-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0413AbuIshaqHusri/0413AbuIshaqHusri.JamcJawahir/0413AbuIshaqHusri.JamcJawahir.JK010621-ara1",
+      "size_bytes": 745382,
+      "checksum_sha256": "e42aa46f29e470358fa4c020f041ade19f465164e81942c2c8314d9e755d59a1",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0413AbuIshaqHusri.JamcJawahir.Shamela0000621-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0413AbuIshaqHusri/0413AbuIshaqHusri.JamcJawahir/0413AbuIshaqHusri.JamcJawahir.Shamela0000621-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0413/0413AbuIshaqHusri.JamcJawahir.Shamela0000621-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0413AbuIshaqHusri/0413AbuIshaqHusri.JamcJawahir/0413AbuIshaqHusri.JamcJawahir.Shamela0000621-ara1",
+      "size_bytes": 745937,
+      "checksum_sha256": "0b470e81225225c77edc2f8f13ab61e2ccd7b3458e2d8e03b3857a31259cc9e0",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

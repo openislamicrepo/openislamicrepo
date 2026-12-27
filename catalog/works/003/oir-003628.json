@@ -1,0 +1,48 @@
+{
+  "id": "oir-003628",
+  "slug": "0643-diya-din-maqdisi-min-hadith-shirazi-wa-ibn-jafar",
+  "title": {
+    "canonical": "Min Hadith Shirazi Wa Ibn Jafar",
+    "ar": "من حديث الشيرازي وإسماعيل بن جعفر"
+  },
+  "author": {
+    "canonical": "Diya al-Din al-Maqdisi",
+    "ar": "ضياء الدين المقدسي"
+  },
+  "aliases": [],
+  "author_death_hijri": 643,
+  "author_death_ce": 1245,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0643DiyaDinMaqdisi.MinHadithShiraziWaIbnJacfar.ShamAY0032893-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0643DiyaDinMaqdisi/0643DiyaDinMaqdisi.MinHadithShiraziWaIbnJacfar/0643DiyaDinMaqdisi.MinHadithShiraziWaIbnJacfar.ShamAY0032893-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0643/0643DiyaDinMaqdisi.MinHadithShiraziWaIbnJacfar.ShamAY0032893-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0643DiyaDinMaqdisi/0643DiyaDinMaqdisi.MinHadithShiraziWaIbnJacfar/0643DiyaDinMaqdisi.MinHadithShiraziWaIbnJacfar.ShamAY0032893-ara1",
+      "size_bytes": 10308,
+      "checksum_sha256": "219df2c900c5e7ad835de4a2c5fbc052e8eadb12553842bf9f6e3a34ddd3642b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

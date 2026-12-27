@@ -1,0 +1,48 @@
+{
+  "id": "oir-003899",
+  "slug": "0681-ibn-dahhan-mashyakha",
+  "title": {
+    "canonical": "Mashyakha",
+    "ar": "مشيخة ابن الدهان"
+  },
+  "author": {
+    "canonical": "Ibn Dahhan",
+    "ar": "أبو عبد الله محمد بن عبد الرحمن بن أحمد بن عمران بن كليب السعدي ابن الدهان"
+  },
+  "aliases": [],
+  "author_death_hijri": 681,
+  "author_death_ce": 1282,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0681IbnDahhan.Mashyakha.ShamAY0032920-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0681IbnDahhan/0681IbnDahhan.Mashyakha/0681IbnDahhan.Mashyakha.ShamAY0032920-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0681/0681IbnDahhan.Mashyakha.ShamAY0032920-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0681IbnDahhan/0681IbnDahhan.Mashyakha/0681IbnDahhan.Mashyakha.ShamAY0032920-ara1",
+      "size_bytes": 38651,
+      "checksum_sha256": "cf1ce2730f39854f7c1cb2e27f3e71526d97857df72431970fbf35a124881699",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

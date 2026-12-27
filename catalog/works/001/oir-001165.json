@@ -1,0 +1,72 @@
+{
+  "id": "oir-001165",
+  "slug": "0324-ibn-mujahid-saba-fi-qiraat",
+  "title": {
+    "canonical": "Saba Fi Qiraat",
+    "ar": "كتاب السبعة في القراءات"
+  },
+  "author": {
+    "canonical": "Ibn Mujahid",
+    "ar": "أبو بكر أحمد بن موسى بن العباس بن مجاهد البغدادي"
+  },
+  "aliases": [],
+  "author_death_hijri": 324,
+  "author_death_ce": 936,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "ulum-al-quran",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0324IbnMujahid.SabcaFiQiraat.JK000912-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0324IbnMujahid/0324IbnMujahid.SabcaFiQiraat/0324IbnMujahid.SabcaFiQiraat.JK000912-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0324/0324IbnMujahid.SabcaFiQiraat.JK000912-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0324IbnMujahid/0324IbnMujahid.SabcaFiQiraat/0324IbnMujahid.SabcaFiQiraat.JK000912-ara1",
+      "size_bytes": 863680,
+      "checksum_sha256": "2588f4f57a0ba8c4d72f55204861bff3e1df9cc89c1410971364096e683b279e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "شوقي ضيف | مصر | 1400هـ | دار المعارف"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0324IbnMujahid.SabcaFiQiraat.Shamela0005530-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0324IbnMujahid/0324IbnMujahid.SabcaFiQiraat/0324IbnMujahid.SabcaFiQiraat.Shamela0005530-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0324/0324IbnMujahid.SabcaFiQiraat.Shamela0005530-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0324IbnMujahid/0324IbnMujahid.SabcaFiQiraat/0324IbnMujahid.SabcaFiQiraat.Shamela0005530-ara1",
+      "size_bytes": 821934,
+      "checksum_sha256": "7cbe25b667f87bdf8a8bd4fa8dfa4a3ff9e4b85715c089b240aefc07f29ab45f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "شوقي ضيف | دار المعارف - مصر"
+    }
+  ]
+}

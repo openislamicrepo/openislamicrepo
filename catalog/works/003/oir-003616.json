@@ -1,0 +1,74 @@
+{
+  "id": "oir-003616",
+  "slug": "0643-diya-din-maqdisi-ikhtisas-quran",
+  "title": {
+    "canonical": "Ikhtisas Quran",
+    "ar": "اختصاص القرآن بعوده إلى الرحمن الرحيم"
+  },
+  "author": {
+    "canonical": "Diya al-Din al-Maqdisi",
+    "ar": "ضياء الدين المقدسي"
+  },
+  "aliases": [
+    "اختصاص القرآن بعوده إلى الرحيم الرحمن"
+  ],
+  "author_death_hijri": 643,
+  "author_death_ce": 1245,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0643DiyaDinMaqdisi.IkhtisasQuran.JK001028-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0643DiyaDinMaqdisi/0643DiyaDinMaqdisi.IkhtisasQuran/0643DiyaDinMaqdisi.IkhtisasQuran.JK001028-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0643/0643DiyaDinMaqdisi.IkhtisasQuran.JK001028-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0643DiyaDinMaqdisi/0643DiyaDinMaqdisi.IkhtisasQuran/0643DiyaDinMaqdisi.IkhtisasQuran.JK001028-ara1",
+      "size_bytes": 17657,
+      "checksum_sha256": "49adb2f4a76705757dc80f1608f994d952c0b7803f08bd7c50c3bf5e3accc858",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الله بن يوسف الجديع | الرياض - السعودية | 1409هـ 1989م | مكتبة الرشد"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0643DiyaDinMaqdisi.IkhtisasQuran.Shamela0006404-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0643DiyaDinMaqdisi/0643DiyaDinMaqdisi.IkhtisasQuran/0643DiyaDinMaqdisi.IkhtisasQuran.Shamela0006404-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0643/0643DiyaDinMaqdisi.IkhtisasQuran.Shamela0006404-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0643DiyaDinMaqdisi/0643DiyaDinMaqdisi.IkhtisasQuran/0643DiyaDinMaqdisi.IkhtisasQuran.Shamela0006404-ara1",
+      "size_bytes": 17622,
+      "checksum_sha256": "b9217bafe834f98bfe3c5ce8c8ac9675cbffab593226b48787a6cad9b62a5bf9",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الله بن يوسف الجديع | مكتبة الرشد - الرياض - السعودية"
+    }
+  ]
+}

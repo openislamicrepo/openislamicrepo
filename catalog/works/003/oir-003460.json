@@ -1,0 +1,48 @@
+{
+  "id": "oir-003460",
+  "slug": "0618-najm-din-ahmad-ibn-umar-tawilat",
+  "title": {
+    "canonical": "Tawilat",
+    "ar": "التأويلات النجمية في التفسير الإشاري الصوفي"
+  },
+  "author": {
+    "canonical": "Najm Din Ahmad Ibn Umar",
+    "ar": "الإمام أحمد بن عمر"
+  },
+  "aliases": [],
+  "author_death_hijri": 618,
+  "author_death_ce": 1221,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tafsir",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0618NajmDinAhmadIbnCumar.Tawilat.Tafsir03097-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0618NajmDinAhmadIbnCumar/0618NajmDinAhmadIbnCumar.Tawilat/0618NajmDinAhmadIbnCumar.Tawilat.Tafsir03097-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0618/0618NajmDinAhmadIbnCumar.Tawilat.Tafsir03097-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0618NajmDinAhmadIbnCumar/0618NajmDinAhmadIbnCumar.Tawilat/0618NajmDinAhmadIbnCumar.Tawilat.Tafsir03097-ara1",
+      "size_bytes": 5784256,
+      "checksum_sha256": "fc6f08320a6f5562689d527a64b14375e800edb82cd95a8390a613303aee8332",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "oir-005767",
+  "slug": "0961-sulayman-mahri-minhaj-fakhir",
+  "title": {
+    "canonical": "Minhaj Fakhir",
+    "ar": "المنهاج الفاخر في تمهيد الأصول"
+  },
+  "author": {
+    "canonical": "Sulayman al-Mahri",
+    "ar": "سليمان المهري"
+  },
+  "aliases": [],
+  "author_death_hijri": 961,
+  "author_death_ce": 1554,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0961SulaymanMahri.MinhajFakhir.AOCP2023071331-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0961SulaymanMahri/0961SulaymanMahri.MinhajFakhir/0961SulaymanMahri.MinhajFakhir.AOCP2023071331-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0961/0961SulaymanMahri.MinhajFakhir.AOCP2023071331-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0961SulaymanMahri/0961SulaymanMahri.MinhajFakhir/0961SulaymanMahri.MinhajFakhir.AOCP2023071331-ara1",
+      "size_bytes": 130978,
+      "checksum_sha256": "bf4f687c03e6cd09881df906dda5b2769a78cfa8e820973d4f69b0f7d7bbecd7",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://www.worldcat.org/title/18854508",
+      "uncorrected_ocr": true
+    }
+  ]
+}

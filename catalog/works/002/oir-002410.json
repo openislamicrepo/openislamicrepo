@@ -1,0 +1,48 @@
+{
+  "id": "oir-002410",
+  "slug": "0460-abu-ishaq-ilbiri-qasidat-tawba",
+  "title": {
+    "canonical": "Qasidat Tawba",
+    "ar": "التوبة"
+  },
+  "author": {
+    "canonical": "Abu Ishaq al-Ilbiri",
+    "ar": "أبو اسحاق الالبيري"
+  },
+  "aliases": [],
+  "author_death_hijri": 460,
+  "author_death_ce": 1068,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0460AbuIshaqIlbiri.QasidatTawba.ShamAY0035009-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0460AbuIshaqIlbiri/0460AbuIshaqIlbiri.QasidatTawba/0460AbuIshaqIlbiri.QasidatTawba.ShamAY0035009-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0460/0460AbuIshaqIlbiri.QasidatTawba.ShamAY0035009-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0460AbuIshaqIlbiri/0460AbuIshaqIlbiri.QasidatTawba/0460AbuIshaqIlbiri.QasidatTawba.ShamAY0035009-ara1",
+      "size_bytes": 17805,
+      "checksum_sha256": "04cde3063e467cf6982fd26f2073f64b4293e51e4c4ccaa50aac9b9181294399",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

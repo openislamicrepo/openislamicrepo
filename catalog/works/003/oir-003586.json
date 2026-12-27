@@ -1,0 +1,74 @@
+{
+  "id": "oir-003586",
+  "slug": "0638-ibn-arabi-tafsir",
+  "title": {
+    "canonical": "Tafsir",
+    "ar": "تفسير القرآن"
+  },
+  "author": {
+    "canonical": "Muhyi al-Din ibn Arabi",
+    "ar": "محيي الدين ابن عربي",
+    "tr": "Muhyiddin İbnü'l-Arabî"
+  },
+  "aliases": [
+    "تفسير ابن عربي"
+  ],
+  "author_death_hijri": 638,
+  "author_death_ce": 1240,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tafsir",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0638IbnCarabi.Tafsir.Tafsir03033-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0638IbnCarabi/0638IbnCarabi.Tafsir/0638IbnCarabi.Tafsir.Tafsir03033-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0638/0638IbnCarabi.Tafsir.Tafsir03033-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0638IbnCarabi/0638IbnCarabi.Tafsir/0638IbnCarabi.Tafsir.Tafsir03033-ara1",
+      "size_bytes": 2283936,
+      "checksum_sha256": "44cda3a396361601a53cdb8f6a39fd0ba0b7e6c78768fe7f2b5707cc3c05558a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0638IbnCarabi.Tafsir.Shia002611Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0638IbnCarabi/0638IbnCarabi.Tafsir/0638IbnCarabi.Tafsir.Shia002611Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0638/0638IbnCarabi.Tafsir.Shia002611Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0638IbnCarabi/0638IbnCarabi.Tafsir/0638IbnCarabi.Tafsir.Shia002611Vols-ara1",
+      "size_bytes": 2350301,
+      "checksum_sha256": "8b58b38df30a0790a51538f4dc299229496142c3b515a91b7596ec04cfa8fae4",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "ضبطه وصححه وقدم له الشيخ عبد الوارث محمد علي | 1422 - 2001م"
+    }
+  ]
+}

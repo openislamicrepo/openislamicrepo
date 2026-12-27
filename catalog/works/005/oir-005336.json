@@ -1,0 +1,50 @@
+{
+  "id": "oir-005336",
+  "slug": "0885-burhan-din-biqai-unwan-zaman",
+  "title": {
+    "canonical": "Unwan al-Zaman fi Tarajim al-Shuyukh wa-l-Aqran"
+  },
+  "author": {
+    "canonical": "Burhan al-Din al-Biqai",
+    "ar": "برهان الدين البقاعي"
+  },
+  "aliases": [
+    "Unwan Zaman"
+  ],
+  "author_death_hijri": 885,
+  "author_death_ce": 1480,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0885BurhanDinBiqaci.CunwanZaman.MMS00030-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0885BurhanDinBiqaci/0885BurhanDinBiqaci.CunwanZaman/0885BurhanDinBiqaci.CunwanZaman.MMS00030-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0885/0885BurhanDinBiqaci.CunwanZaman.MMS00030-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0885BurhanDinBiqaci/0885BurhanDinBiqaci.CunwanZaman/0885BurhanDinBiqaci.CunwanZaman.MMS00030-ara1",
+      "size_bytes": 2102878,
+      "checksum_sha256": "26be407a3b7a0bb04a8b09006abdccb2c57805e1150e85307ac5fa32c56a6b1b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "Ḥasan Ḥabashī | Cairo | Dār al-Kutub wa-l-Wathāʾiq al-Qawmīya"
+    }
+  ]
+}

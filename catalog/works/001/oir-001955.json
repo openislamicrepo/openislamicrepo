@@ -1,0 +1,73 @@
+{
+  "id": "oir-001955",
+  "slug": "0413-shaykh-mufid-mash-ala-rijlayn",
+  "title": {
+    "canonical": "Mash Ala Rijlayn",
+    "ar": "المسح على الرجلين"
+  },
+  "author": {
+    "canonical": "Shaykh Mufid",
+    "ar": "الشيخ المفيد"
+  },
+  "aliases": [
+    "المسح على الرجلين (للشيخ المفيد)"
+  ],
+  "author_death_hijri": 413,
+  "author_death_ce": 1022,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0413ShaykhMufid.MashCalaRijlayn.Shia000010-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0413ShaykhMufid/0413ShaykhMufid.MashCalaRijlayn/0413ShaykhMufid.MashCalaRijlayn.Shia000010-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0413/0413ShaykhMufid.MashCalaRijlayn.Shia000010-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0413ShaykhMufid/0413ShaykhMufid.MashCalaRijlayn/0413ShaykhMufid.MashCalaRijlayn.Shia000010-ara1",
+      "size_bytes": 25703,
+      "checksum_sha256": "a0402973221bcabf7fa5b5f3d0ee593cde4bf3c4ed8d149845991b48926eff85",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الشيخ مهدي نجف | 1414 - 1993 م"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0413ShaykhMufid.MashCalaRijlayn.Masaha000988-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0413ShaykhMufid/0413ShaykhMufid.MashCalaRijlayn/0413ShaykhMufid.MashCalaRijlayn.Masaha000988-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0413/0413ShaykhMufid.MashCalaRijlayn.Masaha000988-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0413ShaykhMufid/0413ShaykhMufid.MashCalaRijlayn/0413ShaykhMufid.MashCalaRijlayn.Masaha000988-ara1",
+      "size_bytes": 24030,
+      "checksum_sha256": "7c6be05bcebf3df18c3994f971b5c53d460107c2be557a23cd3ab70929956cda",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

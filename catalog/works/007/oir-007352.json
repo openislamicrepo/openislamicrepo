@@ -1,0 +1,48 @@
+{
+  "id": "oir-007352",
+  "slug": "1365-ahmad-isa-tarikh-nabat-inda-arab",
+  "title": {
+    "canonical": "Tarikh Nabat Inda Arab",
+    "ar": "تاريخ النبات عند العرب"
+  },
+  "author": {
+    "canonical": "Ahmad Isa",
+    "ar": "أحمد عيسى"
+  },
+  "aliases": [],
+  "author_death_hijri": 1365,
+  "author_death_ce": 1946,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1365AhmadCisa.TarikhNabatCindaCarab.Hindawi019507951-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1365AhmadCisa/1365AhmadCisa.TarikhNabatCindaCarab/1365AhmadCisa.TarikhNabatCindaCarab.Hindawi019507951-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1365/1365AhmadCisa.TarikhNabatCindaCarab.Hindawi019507951-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1365AhmadCisa/1365AhmadCisa.TarikhNabatCindaCarab/1365AhmadCisa.TarikhNabatCindaCarab.Hindawi019507951-ara1",
+      "size_bytes": 327829,
+      "checksum_sha256": "c6b140f0c66a80590f5657c5c8996cb579f517f9cd7e10f67023fc279ba36b63",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

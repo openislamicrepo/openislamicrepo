@@ -1,0 +1,72 @@
+{
+  "id": "oir-000188",
+  "slug": "0122-zayd-ibn-ali-mansik-hajj",
+  "title": {
+    "canonical": "Mansik Hajj",
+    "ar": "منسك الحج والعمرة للإمام زيد (ع)"
+  },
+  "author": {
+    "canonical": "Zayd Ibn Ali",
+    "ar": "زيد بن علي بن الحسين بن علي بن أبي طالب"
+  },
+  "aliases": [
+    "منسك الحج والعمرة"
+  ],
+  "author_death_hijri": 122,
+  "author_death_ce": 740,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0122ZaydIbnCali.MansikHajj.Zaydiyya0000065-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0122ZaydIbnCali/0122ZaydIbnCali.MansikHajj/0122ZaydIbnCali.MansikHajj.Zaydiyya0000065-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0122/0122ZaydIbnCali.MansikHajj.Zaydiyya0000065-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0122ZaydIbnCali/0122ZaydIbnCali.MansikHajj/0122ZaydIbnCali.MansikHajj.Zaydiyya0000065-ara1",
+      "size_bytes": 113073,
+      "checksum_sha256": "4adb33c663629a36b0fb9966bcd18d4bdc9d29e7dc9ed5945996a1925e58b8d8",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0122ZaydIbnCali.MansikHajj.Zaydiyya0000269-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0122ZaydIbnCali/0122ZaydIbnCali.MansikHajj/0122ZaydIbnCali.MansikHajj.Zaydiyya0000269-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0122/0122ZaydIbnCali.MansikHajj.Zaydiyya0000269-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0122ZaydIbnCali/0122ZaydIbnCali.MansikHajj/0122ZaydIbnCali.MansikHajj.Zaydiyya0000269-ara1",
+      "size_bytes": 118066,
+      "checksum_sha256": "66279035c5b2f451233e44d5a4ec119e7b8b4e3c43c9a59f34c9f056f8fcd584",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

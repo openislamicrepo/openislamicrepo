@@ -1,0 +1,99 @@
+{
+  "id": "oir-000579",
+  "slug": "0256-bukhari-tarikh-saghir",
+  "title": {
+    "canonical": "Tarikh Saghir",
+    "ar": "التاريخ الصغير"
+  },
+  "author": {
+    "canonical": "Muhammad ibn Ismail al-Bukhari",
+    "ar": "محمد بن إسماعيل البخاري",
+    "tr": "İmam Buhârî"
+  },
+  "aliases": [
+    "التاريخ الصغير (الأوسط)",
+    "التاريخ الأوسط"
+  ],
+  "author_death_hijri": 256,
+  "author_death_ce": 870,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0256Bukhari.TarikhSaghir.Shia003060Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0256Bukhari/0256Bukhari.TarikhSaghir/0256Bukhari.TarikhSaghir.Shia003060Vols-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0256/0256Bukhari.TarikhSaghir.Shia003060Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0256Bukhari/0256Bukhari.TarikhSaghir/0256Bukhari.TarikhSaghir.Shia003060Vols-ara1.completed",
+      "size_bytes": 770936,
+      "checksum_sha256": "b2a255477e9d1b240aca4d04eb1fd64a0995a45b8645a550f1c452fe67c9928c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/4771112123 | محمود إبراهيم زايد | 1406"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0256Bukhari.TarikhSaghir.JK000531-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0256Bukhari/0256Bukhari.TarikhSaghir/0256Bukhari.TarikhSaghir.JK000531-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0256/0256Bukhari.TarikhSaghir.JK000531-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0256Bukhari/0256Bukhari.TarikhSaghir/0256Bukhari.TarikhSaghir.JK000531-ara1",
+      "size_bytes": 741778,
+      "checksum_sha256": "2f739f592a9b4c53167d2a3f7bdd9e41f16ba1f79d44e8a46b5345a6799356c8",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمود إبراهيم زايد | حلب , القاهرة | 1397 - 1977 | دار الوعي , مكتبة دار التراث"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0256Bukhari.TarikhSaghir.Shamela0005782-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0256Bukhari/0256Bukhari.TarikhSaghir/0256Bukhari.TarikhSaghir.Shamela0005782-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0256/0256Bukhari.TarikhSaghir.Shamela0005782-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0256Bukhari/0256Bukhari.TarikhSaghir/0256Bukhari.TarikhSaghir.Shamela0005782-ara1",
+      "size_bytes": 769317,
+      "checksum_sha256": "30677ca877e0950225fa97f936ce16c92181b3ab59f9ffc86adf1f5eda8a12c2",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمود إبراهيم زايد | دار الوعي , مكتبة دار التراث - حلب , القاهرة"
+    }
+  ]
+}

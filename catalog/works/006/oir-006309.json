@@ -1,0 +1,72 @@
+{
+  "id": "oir-006309",
+  "slug": "1153-ibn-kannan-yawmiyyat-shamiyya",
+  "title": {
+    "canonical": "Yawmiyyat Shamiyya",
+    "ar": "يوميات شامية"
+  },
+  "author": {
+    "canonical": "Ibn Kannan",
+    "ar": "ابن كنان"
+  },
+  "aliases": [
+    "يوميات شامية = الحوادث اليومية من تاريخ أحد عشر وألف ومية"
+  ],
+  "author_death_hijri": 1153,
+  "author_death_ce": 1740,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1153IbnKannan.YawmiyyatShamiyya.JK010397-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1153IbnKannan/1153IbnKannan.YawmiyyatShamiyya/1153IbnKannan.YawmiyyatShamiyya.JK010397-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1153/1153IbnKannan.YawmiyyatShamiyya.JK010397-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1153IbnKannan/1153IbnKannan.YawmiyyatShamiyya/1153IbnKannan.YawmiyyatShamiyya.JK010397-ara1",
+      "size_bytes": 836759,
+      "checksum_sha256": "0c765f16f6861f143989626d1274670b60205ba79d1c2c226dfed56bdf024c27",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1153IbnKannan.YawmiyyatShamiyya.Shamela0000397-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1153IbnKannan/1153IbnKannan.YawmiyyatShamiyya/1153IbnKannan.YawmiyyatShamiyya.Shamela0000397-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1153/1153IbnKannan.YawmiyyatShamiyya.Shamela0000397-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1153IbnKannan/1153IbnKannan.YawmiyyatShamiyya/1153IbnKannan.YawmiyyatShamiyya.Shamela0000397-ara1",
+      "size_bytes": 843176,
+      "checksum_sha256": "c26749129e20fac64acd2c3b151ac643ec2faa22c830dd0a61d93cdd4eaa3162",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

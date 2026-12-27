@@ -1,0 +1,75 @@
+{
+  "id": "oir-001159",
+  "slug": "0324-ashari-ibana",
+  "title": {
+    "canonical": "Ibana",
+    "ar": "الإبانة"
+  },
+  "author": {
+    "canonical": "Abu al-Hasan al-Ashari",
+    "ar": "أبو الحسن الأشعري",
+    "tr": "İmam Ebü'l-Hasan el-Eş'arî"
+  },
+  "aliases": [
+    "الإبانة عن أصول الديانة"
+  ],
+  "author_death_hijri": 324,
+  "author_death_ce": 936,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0324Ashcari.Ibana.JK000342-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0324Ashcari/0324Ashcari.Ibana/0324Ashcari.Ibana.JK000342-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0324/0324Ashcari.Ibana.JK000342-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0324Ashcari/0324Ashcari.Ibana/0324Ashcari.Ibana.JK000342-ara1",
+      "size_bytes": 236263,
+      "checksum_sha256": "b2f3dd954f20820207037cce870d4ed9ee40da22c1031391cbd54f6d86ffdcfa",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. فوقية حسين محمود | القاهرة | 1397 | دار الأنصار"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0324Ashcari.Ibana.Shamela0008178-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0324Ashcari/0324Ashcari.Ibana/0324Ashcari.Ibana.Shamela0008178-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0324/0324Ashcari.Ibana.Shamela0008178-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0324Ashcari/0324Ashcari.Ibana/0324Ashcari.Ibana.Shamela0008178-ara1",
+      "size_bytes": 241617,
+      "checksum_sha256": "dbcebfc0405aabdcb60e45708c75def723faf6d7a69a8c162550260060e2a9fe",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. فوقية حسين محمود | دار الأنصار - القاهرة"
+    }
+  ]
+}

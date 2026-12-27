@@ -1,0 +1,74 @@
+{
+  "id": "oir-006031",
+  "slug": "1038-abd-qadir-aydarus-tarikh-nur-safir",
+  "title": {
+    "canonical": "Tarikh Nur Safir",
+    "ar": "تاريخ النور السافر عن أخبار القرن العاشر"
+  },
+  "author": {
+    "canonical": "Abd Qadir Aydarus",
+    "ar": "عبد القادر بن شيخ بن عبد الله العيدروسي"
+  },
+  "aliases": [
+    "النور السافر عن أخبار القرن العاشر"
+  ],
+  "author_death_hijri": 1038,
+  "author_death_ce": 1629,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1038CabdQadirCaydarus.TarikhNurSafir.JK000418-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1038CabdQadirCaydarus/1038CabdQadirCaydarus.TarikhNurSafir/1038CabdQadirCaydarus.TarikhNurSafir.JK000418-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1038/1038CabdQadirCaydarus.TarikhNurSafir.JK000418-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1038CabdQadirCaydarus/1038CabdQadirCaydarus.TarikhNurSafir/1038CabdQadirCaydarus.TarikhNurSafir.JK000418-ara1",
+      "size_bytes": 1131524,
+      "checksum_sha256": "dabaf5620a89b76386373293b8d4cffb8b32439615c520ece3b1eb96646a0a52",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "بيروت | 1405 | دار الكتب العلمية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1038CabdQadirCaydarus.TarikhNurSafir.Shamela0006676-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1038CabdQadirCaydarus/1038CabdQadirCaydarus.TarikhNurSafir/1038CabdQadirCaydarus.TarikhNurSafir.Shamela0006676-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1038/1038CabdQadirCaydarus.TarikhNurSafir.Shamela0006676-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1038CabdQadirCaydarus/1038CabdQadirCaydarus.TarikhNurSafir/1038CabdQadirCaydarus.TarikhNurSafir.Shamela0006676-ara1.completed",
+      "size_bytes": 1133085,
+      "checksum_sha256": "aa37fa1e55dad2fe12041aad850df690a3b833cebd9dd038cb71d37d00cc0ba2",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://worldcat.org/en/title/4770366601 | دار الكتب العلمية - بيروت"
+    }
+  ]
+}

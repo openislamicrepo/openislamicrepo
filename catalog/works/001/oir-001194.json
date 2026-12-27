@@ -1,0 +1,49 @@
+{
+  "id": "oir-001194",
+  "slug": "0328-abu-bakr-ibn-anbari-sharh-qasaid-sab",
+  "title": {
+    "canonical": "Sharh Qasaid Sab",
+    "ar": "شرح القصائد السبع الطوال الجاهليات"
+  },
+  "author": {
+    "canonical": "Abu Bakr Ibn Anbari",
+    "ar": "ابن الأنباري"
+  },
+  "aliases": [],
+  "author_death_hijri": 328,
+  "author_death_ce": 940,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0328AbuBakrIbnAnbari.SharhQasaidSabc.Sham19Y0124335-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0328AbuBakrIbnAnbari/0328AbuBakrIbnAnbari.SharhQasaidSabc/0328AbuBakrIbnAnbari.SharhQasaidSabc.Sham19Y0124335-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0328/0328AbuBakrIbnAnbari.SharhQasaidSabc.Sham19Y0124335-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0328AbuBakrIbnAnbari/0328AbuBakrIbnAnbari.SharhQasaidSabc/0328AbuBakrIbnAnbari.SharhQasaidSabc.Sham19Y0124335-ara1",
+      "size_bytes": 1121437,
+      "checksum_sha256": "2cecd4794cf43e6c43d06b24b52c35105c310a361608db06e269797d13356839",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد السلام محمد هارون | الخامسة | دار المعارف [سلسلة ذخائر العرب (35)]"
+    }
+  ]
+}

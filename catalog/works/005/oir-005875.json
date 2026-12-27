@@ -1,0 +1,72 @@
+{
+  "id": "oir-005875",
+  "slug": "0990-qutb-din-nahrawani-ilam-bi-alam",
+  "title": {
+    "canonical": "Ilam Bi Alam",
+    "ar": "كتاب الإعلام بأعلام بيت الله الحرام"
+  },
+  "author": {
+    "canonical": "Qutb Din Nahrawani",
+    "ar": "محمد بن أحمد النهرواني"
+  },
+  "aliases": [],
+  "author_death_hijri": 990,
+  "author_death_ce": 1582,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0990QutbDinNahrawani.IclamBiAclam.Masaha004217-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0990QutbDinNahrawani/0990QutbDinNahrawani.IclamBiAclam/0990QutbDinNahrawani.IclamBiAclam.Masaha004217-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0990/0990QutbDinNahrawani.IclamBiAclam.Masaha004217-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0990QutbDinNahrawani/0990QutbDinNahrawani.IclamBiAclam/0990QutbDinNahrawani.IclamBiAclam.Masaha004217-ara1.completed",
+      "size_bytes": 950275,
+      "checksum_sha256": "d1222897799c313b8b535113e231a182269a00b5a07b228f15e7af578b044482",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://worldcat.org/en/title/41650743 | المكتبة التجارية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0990QutbDinNahrawani.IclamBiAclam.Rafed0002400-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0990QutbDinNahrawani/0990QutbDinNahrawani.IclamBiAclam/0990QutbDinNahrawani.IclamBiAclam.Rafed0002400-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0990/0990QutbDinNahrawani.IclamBiAclam.Rafed0002400-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0990QutbDinNahrawani/0990QutbDinNahrawani.IclamBiAclam/0990QutbDinNahrawani.IclamBiAclam.Rafed0002400-ara1",
+      "size_bytes": 1061872,
+      "checksum_sha256": "8cbe8a580527d23145356e928108424bfb5c407c9ac5bfce0f08a81570c2cc9f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "هشام عبدالعزيز عطا | 1 | المكتبة التجاريّة"
+    }
+  ]
+}

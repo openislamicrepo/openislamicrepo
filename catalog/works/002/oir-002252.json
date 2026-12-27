@@ -1,0 +1,95 @@
+{
+  "id": "oir-002252",
+  "slug": "0445-abu-abd-allah-alawi-jami-kafi",
+  "title": {
+    "canonical": "Jami Kafi",
+    "ar": "الجامع الكافي في فقه الزيدية"
+  },
+  "author": {
+    "canonical": "Abu Abd Allah al-Alawi",
+    "ar": "أبو عبد الله العلوي"
+  },
+  "aliases": [
+    "الجامع الكافي (الأول والثاني)",
+    "الجامع الكافي - الأول"
+  ],
+  "author_death_hijri": 445,
+  "author_death_ce": 1053,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0445AbuCabdAllahCalawi.JamicKafi.Zaydiyya0000055-ara2",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0445AbuCabdAllahCalawi/0445AbuCabdAllahCalawi.JamicKafi/0445AbuCabdAllahCalawi.JamicKafi.Zaydiyya0000055-ara2",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0445/0445AbuCabdAllahCalawi.JamicKafi.Zaydiyya0000055-ara2",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0445AbuCabdAllahCalawi/0445AbuCabdAllahCalawi.JamicKafi/0445AbuCabdAllahCalawi.JamicKafi.Zaydiyya0000055-ara2",
+      "size_bytes": 1320990,
+      "checksum_sha256": "aaa6eb12e0782b46543e37e63cef75d117b51ab801702895d74c983717875dc4",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0445AbuCabdAllahCalawi.JamicKafi.Zaydiyya0000364Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0445AbuCabdAllahCalawi/0445AbuCabdAllahCalawi.JamicKafi/0445AbuCabdAllahCalawi.JamicKafi.Zaydiyya0000364Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0445/0445AbuCabdAllahCalawi.JamicKafi.Zaydiyya0000364Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0445AbuCabdAllahCalawi/0445AbuCabdAllahCalawi.JamicKafi/0445AbuCabdAllahCalawi.JamicKafi.Zaydiyya0000364Vols-ara1",
+      "size_bytes": 3666631,
+      "checksum_sha256": "157fe19840960542a927895765cb1a351073ebd5fc162fc18b8bc831cd0d0ed4",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0445AbuCabdAllahCalawi.JamicKafi.Zaydiyya0000412Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0445AbuCabdAllahCalawi/0445AbuCabdAllahCalawi.JamicKafi/0445AbuCabdAllahCalawi.JamicKafi.Zaydiyya0000412Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0445/0445AbuCabdAllahCalawi.JamicKafi.Zaydiyya0000412Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0445AbuCabdAllahCalawi/0445AbuCabdAllahCalawi.JamicKafi/0445AbuCabdAllahCalawi.JamicKafi.Zaydiyya0000412Vols-ara1",
+      "size_bytes": 3670996,
+      "checksum_sha256": "85d0dc36e1aa30b1cdea97e68889de38f9cbb3230b9d12659fe2d79f8b5aaee6",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

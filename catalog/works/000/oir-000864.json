@@ -1,0 +1,74 @@
+{
+  "id": "oir-000864",
+  "slug": "0294-ibn-nasr-marwazi-ikhtilaf-ulama",
+  "title": {
+    "canonical": "Ikhtilaf Ulama",
+    "ar": "اختلاف العلماء"
+  },
+  "author": {
+    "canonical": "Ibn Nasr Marwazi",
+    "ar": "أبو عبد الله محمد بن نصر بن الحجاج المروزي"
+  },
+  "aliases": [
+    "اختلاف الفقهاء"
+  ],
+  "author_death_hijri": 294,
+  "author_death_ce": 907,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0294IbnNasrMarwazi.IkhtilafCulama.JK000696-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0294IbnNasrMarwazi/0294IbnNasrMarwazi.IkhtilafCulama/0294IbnNasrMarwazi.IkhtilafCulama.JK000696-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0294/0294IbnNasrMarwazi.IkhtilafCulama.JK000696-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0294IbnNasrMarwazi/0294IbnNasrMarwazi.IkhtilafCulama/0294IbnNasrMarwazi.IkhtilafCulama.JK000696-ara1",
+      "size_bytes": 325726,
+      "checksum_sha256": "8a17a41a8a039fb9600f63b35d66276fad98781d72dee333fb16acb5559578d9",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "صبحي السامرائي | بيروت | 1406 | عالم الكتب"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0294IbnNasrMarwazi.IkhtilafCulama.Shamela0002919-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0294IbnNasrMarwazi/0294IbnNasrMarwazi.IkhtilafCulama/0294IbnNasrMarwazi.IkhtilafCulama.Shamela0002919-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0294/0294IbnNasrMarwazi.IkhtilafCulama.Shamela0002919-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0294IbnNasrMarwazi/0294IbnNasrMarwazi.IkhtilafCulama/0294IbnNasrMarwazi.IkhtilafCulama.Shamela0002919-ara1",
+      "size_bytes": 372638,
+      "checksum_sha256": "e2355b1d6c05ed817a22f1178b33655f9b82f41f2da3218dc3a22e2e6b6a45b7",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الدكتور محمد طاهر حكيم، الأستاذ المساعد بجامعة الإمام محمد بن سعود الإسلامية | أضواء السلف- الرياض"
+    }
+  ]
+}

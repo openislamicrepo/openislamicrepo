@@ -1,0 +1,48 @@
+{
+  "id": "oir-005079",
+  "slug": "0837-muin-din-natanzi-muntakhab-tawarikh",
+  "title": {
+    "canonical": "Muntakhab Tawarikh"
+  },
+  "author": {
+    "canonical": "Muin Din Natanzi"
+  },
+  "aliases": [],
+  "author_death_hijri": 837,
+  "author_death_ce": 1434,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0837MucinDinNatanzi.MuntakhabTawarikh.AOCP20250214642-per1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0837MucinDinNatanzi/0837MucinDinNatanzi.MuntakhabTawarikh/0837MucinDinNatanzi.MuntakhabTawarikh.AOCP20250214642-per1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0837/0837MucinDinNatanzi.MuntakhabTawarikh.AOCP20250214642-per1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0837MucinDinNatanzi/0837MucinDinNatanzi.MuntakhabTawarikh/0837MucinDinNatanzi.MuntakhabTawarikh.AOCP20250214642-per1",
+      "size_bytes": 938557,
+      "checksum_sha256": "0ad395ad7367d2dad55b386defae22bfdafa121211060424b99b437f81dd4fdf",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://search.worldcat.org/title/56952088",
+      "uncorrected_ocr": true
+    }
+  ]
+}

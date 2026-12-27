@@ -1,0 +1,93 @@
+{
+  "id": "oir-005917",
+  "slug": "1010-taqi-din-ghazzi-tabaqat-saniyya",
+  "title": {
+    "canonical": "Tabaqat Saniyya",
+    "ar": "الطبقات السنية في تراجم الحنفية"
+  },
+  "author": {
+    "canonical": "Taqi Din Ghazzi",
+    "ar": "تقي الدين بن عبد القادر التميمي الداري الغزي"
+  },
+  "aliases": [],
+  "author_death_hijri": 1010,
+  "author_death_ce": 1601,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1010TaqiDinGhazzi.TabaqatSaniyya.JK010322-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1010TaqiDinGhazzi/1010TaqiDinGhazzi.TabaqatSaniyya/1010TaqiDinGhazzi.TabaqatSaniyya.JK010322-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1010/1010TaqiDinGhazzi.TabaqatSaniyya.JK010322-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1010TaqiDinGhazzi/1010TaqiDinGhazzi.TabaqatSaniyya/1010TaqiDinGhazzi.TabaqatSaniyya.JK010322-ara1",
+      "size_bytes": 1636241,
+      "checksum_sha256": "1cb54b1e32b99071b9d930db679ee21e7b32fb2eb3ec6ad59b5ced539c2098b2",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1010TaqiDinGhazzi.TabaqatSaniyya.ShamAY0034662-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1010TaqiDinGhazzi/1010TaqiDinGhazzi.TabaqatSaniyya/1010TaqiDinGhazzi.TabaqatSaniyya.ShamAY0034662-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1010/1010TaqiDinGhazzi.TabaqatSaniyya.ShamAY0034662-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1010TaqiDinGhazzi/1010TaqiDinGhazzi.TabaqatSaniyya/1010TaqiDinGhazzi.TabaqatSaniyya.ShamAY0034662-ara1",
+      "size_bytes": 3406255,
+      "checksum_sha256": "9563c2d69bd240eea18e6aefccc4acbc3eb6db7d3257be069cad70c4fd0f4abf",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. عبد الفتاح محمد الحلو | دار الرفاعي"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1010TaqiDinGhazzi.TabaqatSaniyya.Shamela0000322-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1010TaqiDinGhazzi/1010TaqiDinGhazzi.TabaqatSaniyya/1010TaqiDinGhazzi.TabaqatSaniyya.Shamela0000322-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1010/1010TaqiDinGhazzi.TabaqatSaniyya.Shamela0000322-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1010TaqiDinGhazzi/1010TaqiDinGhazzi.TabaqatSaniyya/1010TaqiDinGhazzi.TabaqatSaniyya.Shamela0000322-ara1",
+      "size_bytes": 1637252,
+      "checksum_sha256": "4e0cc03ba3b88ba2f5531c61ed286a4277aa699e418c0348705a233217b997af",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "oir-002139",
+  "slug": "0430-abu-nuaym-isbahani-musnad-mustakhraj-ala-sahih-muslim",
+  "title": {
+    "canonical": "Musnad Mustakhraj Ala Sahih Muslim",
+    "ar": "المسند المستخرج على صحيح الإمام مسلم"
+  },
+  "author": {
+    "canonical": "al-Isbahani",
+    "ar": "الاصبهاني"
+  },
+  "aliases": [],
+  "author_death_hijri": 430,
+  "author_death_ce": 1039,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0430AbuNucaymIsbahani.MusnadMustakhrajCalaSahihMuslim.JK000977-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0430AbuNucaymIsbahani/0430AbuNucaymIsbahani.MusnadMustakhrajCalaSahihMuslim/0430AbuNucaymIsbahani.MusnadMustakhrajCalaSahihMuslim.JK000977-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0430/0430AbuNucaymIsbahani.MusnadMustakhrajCalaSahihMuslim.JK000977-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0430AbuNucaymIsbahani/0430AbuNucaymIsbahani.MusnadMustakhrajCalaSahihMuslim/0430AbuNucaymIsbahani.MusnadMustakhrajCalaSahihMuslim.JK000977-ara1",
+      "size_bytes": 3626434,
+      "checksum_sha256": "e76fcfbb368c046231a1dfcc3acbd485110fd7db79f6a42f0d7547953d7ce022",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد حسن محمد حسن إسماعيل الشافعي | بيروت - لبنان | 1417هـ - 1996م | دار الكتب العلمية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0430AbuNucaymIsbahani.MusnadMustakhrajCalaSahihMuslim.Shamela0005562-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0430AbuNucaymIsbahani/0430AbuNucaymIsbahani.MusnadMustakhrajCalaSahihMuslim/0430AbuNucaymIsbahani.MusnadMustakhrajCalaSahihMuslim.Shamela0005562-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0430/0430AbuNucaymIsbahani.MusnadMustakhrajCalaSahihMuslim.Shamela0005562-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0430AbuNucaymIsbahani/0430AbuNucaymIsbahani.MusnadMustakhrajCalaSahihMuslim/0430AbuNucaymIsbahani.MusnadMustakhrajCalaSahihMuslim.Shamela0005562-ara1",
+      "size_bytes": 3652602,
+      "checksum_sha256": "6881acbb8e824c36062ab3434801e4b798bf5edf53a2b31f769fec63f749b1f2",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد حسن محمد حسن إسماعيل الشافعي | دار الكتب العلمية - بيروت - لبنان"
+    }
+  ]
+}

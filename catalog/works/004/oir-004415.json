@@ -1,0 +1,72 @@
+{
+  "id": "oir-004415",
+  "slug": "0744-ibn-abd-hadi-sarim-munki",
+  "title": {
+    "canonical": "Sarim Munki",
+    "ar": "الصارم المنكي في الرد على السبكي"
+  },
+  "author": {
+    "canonical": "Ibn Abd al-Hadi",
+    "ar": "ابن عبد الهادي"
+  },
+  "aliases": [],
+  "author_death_hijri": 744,
+  "author_death_ce": 1343,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0744IbnCabdHadi.SarimMunki.JK001226-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0744IbnCabdHadi/0744IbnCabdHadi.SarimMunki/0744IbnCabdHadi.SarimMunki.JK001226-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0744/0744IbnCabdHadi.SarimMunki.JK001226-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0744IbnCabdHadi/0744IbnCabdHadi.SarimMunki/0744IbnCabdHadi.SarimMunki.JK001226-ara1",
+      "size_bytes": 950097,
+      "checksum_sha256": "da681c1c14435f452e0298ae151fba8bfc3d91e2db4b683081922e07ba1ff5e4",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "إسماعيل بن محمد الأنصاري | مكتبة التوعية الإسلامية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0744IbnCabdHadi.SarimMunki.Shamela0008622-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0744IbnCabdHadi/0744IbnCabdHadi.SarimMunki/0744IbnCabdHadi.SarimMunki.Shamela0008622-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0744/0744IbnCabdHadi.SarimMunki.Shamela0008622-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0744IbnCabdHadi/0744IbnCabdHadi.SarimMunki/0744IbnCabdHadi.SarimMunki.Shamela0008622-ara1",
+      "size_bytes": 976164,
+      "checksum_sha256": "387836bf75732db76d6a89e3824403cd8dd0dd53d241fa45556f6d47bf9f7a16",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عقيل بن محمد بن زيد المقطري اليماني | مؤسسة الريان، بيروت - لبنان."
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "oir-003404",
+  "slug": "0613-abu-yumn-kindi-khabar-shir",
+  "title": {
+    "canonical": "Khabar Shir",
+    "ar": "خبر شعر ووفادة النابغة الجعدي"
+  },
+  "author": {
+    "canonical": "Abu Yumn Kindi",
+    "ar": "زيد بن الحسن بن زيد بن سعيد الحميري، من ذي رعين، أبو اليمن، تاج الدين الكندي"
+  },
+  "aliases": [],
+  "author_death_hijri": 613,
+  "author_death_ce": 1216,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0613AbuYumnKindi.KhabarShicr.Shamela0030750-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0613AbuYumnKindi/0613AbuYumnKindi.KhabarShicr/0613AbuYumnKindi.KhabarShicr.Shamela0030750-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0613/0613AbuYumnKindi.KhabarShicr.Shamela0030750-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0613AbuYumnKindi/0613AbuYumnKindi.KhabarShicr/0613AbuYumnKindi.KhabarShicr.Shamela0030750-ara1",
+      "size_bytes": 15480,
+      "checksum_sha256": "8c5edc8b7ffcc4ee52f5822179c2846b97dadd10802443fc59a66c5030775ba4",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

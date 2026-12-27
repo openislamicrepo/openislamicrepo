@@ -1,0 +1,70 @@
+{
+  "id": "oir-002782",
+  "slug": "0515-umar-khayyam-rubaiyyat",
+  "title": {
+    "canonical": "Rubaiyyat",
+    "ar": "رباعيات الخيام"
+  },
+  "author": {
+    "canonical": "Umar Khayyam",
+    "ar": "غياث الدين أبو الفتح عمر بن إبراهيم الخيام"
+  },
+  "aliases": [],
+  "author_death_hijri": 515,
+  "author_death_ce": 1121,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0515CumarKhayyam.Rubaciyyat.JK010581-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0515CumarKhayyam/0515CumarKhayyam.Rubaciyyat/0515CumarKhayyam.Rubaciyyat.JK010581-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0515/0515CumarKhayyam.Rubaciyyat.JK010581-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0515CumarKhayyam/0515CumarKhayyam.Rubaciyyat/0515CumarKhayyam.Rubaciyyat.JK010581-ara1",
+      "size_bytes": 70450,
+      "checksum_sha256": "d8f5ce2fa831f657eccec81308ee525b69067ee9c6c4cf2f6835d6d793abdec6",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0515CumarKhayyam.Rubaciyyat.Shamela0012857-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0515CumarKhayyam/0515CumarKhayyam.Rubaciyyat/0515CumarKhayyam.Rubaciyyat.Shamela0012857-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0515/0515CumarKhayyam.Rubaciyyat.Shamela0012857-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0515CumarKhayyam/0515CumarKhayyam.Rubaciyyat/0515CumarKhayyam.Rubaciyyat.Shamela0012857-ara1",
+      "size_bytes": 73713,
+      "checksum_sha256": "374c1ab4e45e7dab461c18422465f6b3d1c97509eb62b24b33d57e8fa80f3eb2",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

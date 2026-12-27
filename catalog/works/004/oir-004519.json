@@ -1,0 +1,72 @@
+{
+  "id": "oir-004519",
+  "slug": "0749-zayn-din-ibn-wardi-tarikh",
+  "title": {
+    "canonical": "Tarikh",
+    "ar": "تاريخ ابن الوردي"
+  },
+  "author": {
+    "canonical": "Zayn al-Din Ibn al-Wardi",
+    "ar": "زين الدين ابن الوردي"
+  },
+  "aliases": [],
+  "author_death_hijri": 749,
+  "author_death_ce": 1348,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0749ZaynDinIbnWardi.Tarikh.Shamela0006624-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0749ZaynDinIbnWardi/0749ZaynDinIbnWardi.Tarikh/0749ZaynDinIbnWardi.Tarikh.Shamela0006624-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0749/0749ZaynDinIbnWardi.Tarikh.Shamela0006624-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0749ZaynDinIbnWardi/0749ZaynDinIbnWardi.Tarikh/0749ZaynDinIbnWardi.Tarikh.Shamela0006624-ara1.mARkdown",
+      "size_bytes": 2552500,
+      "checksum_sha256": "a41b6ca8ead4d6937507aa9ac4b725f9121873afe5637ab4d90797be469b7201",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://worldcat.org/en/title/4770058462 | دار الكتب العلمية - لبنان / بيروت"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0749ZaynDinIbnWardi.Tarikh.JK009147-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0749ZaynDinIbnWardi/0749ZaynDinIbnWardi.Tarikh/0749ZaynDinIbnWardi.Tarikh.JK009147-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0749/0749ZaynDinIbnWardi.Tarikh.JK009147-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0749ZaynDinIbnWardi/0749ZaynDinIbnWardi.Tarikh/0749ZaynDinIbnWardi.Tarikh.JK009147-ara1",
+      "size_bytes": 2587699,
+      "checksum_sha256": "812ecf412370bf259ae89c8ba1cb6058d52c3dec0a3f32e3e005bd6a1754101e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "لبنان / بيروت | 1417هـ - 1996م | دار الكتب العلمية"
+    }
+  ]
+}

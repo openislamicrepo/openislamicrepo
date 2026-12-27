@@ -1,0 +1,72 @@
+{
+  "id": "oir-000831",
+  "slug": "0287-ibn-abi-asim-jihad",
+  "title": {
+    "canonical": "Jihad",
+    "ar": "الجهاد لابن أبي عاصم"
+  },
+  "author": {
+    "canonical": "Ibn Abi Asim",
+    "ar": "ابن أبي عاصم"
+  },
+  "aliases": [],
+  "author_death_hijri": 287,
+  "author_death_ce": 900,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0287IbnAbiCasim.Jihad.JK000562-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0287IbnAbiCasim/0287IbnAbiCasim.Jihad/0287IbnAbiCasim.Jihad.JK000562-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0287/0287IbnAbiCasim.Jihad.JK000562-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0287IbnAbiCasim/0287IbnAbiCasim.Jihad/0287IbnAbiCasim.Jihad.JK000562-ara1",
+      "size_bytes": 185769,
+      "checksum_sha256": "a286f65c6454d838f9ff4af93758da17af2bbe2a5bc84dc281a1eb344ec89bc3",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مساعد بن سليمان الراشد الجميد | المدينة المنورة | 1409 | مكتبة العلوم والحكم"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0287IbnAbiCasim.Jihad.Shamela0013013-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0287IbnAbiCasim/0287IbnAbiCasim.Jihad/0287IbnAbiCasim.Jihad.Shamela0013013-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0287/0287IbnAbiCasim.Jihad.Shamela0013013-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0287IbnAbiCasim/0287IbnAbiCasim.Jihad/0287IbnAbiCasim.Jihad.Shamela0013013-ara1",
+      "size_bytes": 185940,
+      "checksum_sha256": "3c9261d716850a3998c36ddfdbee3714a6065d6058c8ae6c01d169d4d6c29de0",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مساعد بن سليمان الراشد الجميد | مكتبة العلوم والحكم - المدينة المنورة"
+    }
+  ]
+}

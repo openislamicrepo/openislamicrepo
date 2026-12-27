@@ -1,0 +1,92 @@
+{
+  "id": "oir-001129",
+  "slug": "0321-ibn-durayd-azdi-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "ar": "ديوان ابن دريد"
+  },
+  "author": {
+    "canonical": "Ibn Durayd al-Azdi",
+    "ar": "ابن دريد الأزدي"
+  },
+  "aliases": [],
+  "author_death_hijri": 321,
+  "author_death_ce": 933,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0321IbnDuraydAzdi.Diwan.JK007595-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0321IbnDuraydAzdi/0321IbnDuraydAzdi.Diwan/0321IbnDuraydAzdi.Diwan.JK007595-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0321/0321IbnDuraydAzdi.Diwan.JK007595-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0321IbnDuraydAzdi/0321IbnDuraydAzdi.Diwan/0321IbnDuraydAzdi.Diwan.JK007595-ara1",
+      "size_bytes": 93205,
+      "checksum_sha256": "e3e921ebb307f0f96690b03d386f19694919b3b3913ad5a841565c443308e83f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0321IbnDuraydAzdi.Diwan.ShamAY0037867-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0321IbnDuraydAzdi/0321IbnDuraydAzdi.Diwan/0321IbnDuraydAzdi.Diwan.ShamAY0037867-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0321/0321IbnDuraydAzdi.Diwan.ShamAY0037867-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0321IbnDuraydAzdi/0321IbnDuraydAzdi.Diwan/0321IbnDuraydAzdi.Diwan.ShamAY0037867-ara1",
+      "size_bytes": 91613,
+      "checksum_sha256": "a810688bae494b0a9b2fa797b3dabd773d483dc38a9bce380ce3973438582df9",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0321IbnDuraydAzdi.Diwan.ShamIbadiyya0000652-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0321IbnDuraydAzdi/0321IbnDuraydAzdi.Diwan/0321IbnDuraydAzdi.Diwan.ShamIbadiyya0000652-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0321/0321IbnDuraydAzdi.Diwan.ShamIbadiyya0000652-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0321IbnDuraydAzdi/0321IbnDuraydAzdi.Diwan/0321IbnDuraydAzdi.Diwan.ShamIbadiyya0000652-ara1",
+      "size_bytes": 93525,
+      "checksum_sha256": "7d9e3ed1f17a232e48c18bcd725990e2eca5a1f8f92d1a2c48eca1227974108b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

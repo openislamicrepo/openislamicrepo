@@ -1,0 +1,49 @@
+{
+  "id": "oir-003581",
+  "slug": "0638-ibn-ahmad-andalusi-harali-turath-fi-tafsir",
+  "title": {
+    "canonical": "Turath Fi Tafsir",
+    "ar": "تراث أبي الحسن الحرالي المراكشي في التفسير"
+  },
+  "author": {
+    "canonical": "Ibn Ahmad Andalusi Harali",
+    "ar": "الحرالي أبو الحسن علي بن أحمد بن حسن التجيبي الأندلسي"
+  },
+  "aliases": [],
+  "author_death_hijri": 638,
+  "author_death_ce": 1241,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tafsir",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0638IbnAhmadAndalusiHarali.TurathFiTafsir.Shamela0026539-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0638IbnAhmadAndalusiHarali/0638IbnAhmadAndalusiHarali.TurathFiTafsir/0638IbnAhmadAndalusiHarali.TurathFiTafsir.Shamela0026539-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0638/0638IbnAhmadAndalusiHarali.TurathFiTafsir.Shamela0026539-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0638IbnAhmadAndalusiHarali/0638IbnAhmadAndalusiHarali.TurathFiTafsir/0638IbnAhmadAndalusiHarali.TurathFiTafsir.Shamela0026539-ara1",
+      "size_bytes": 901304,
+      "checksum_sha256": "76786b377a9fda5f659f31421307c42290549d80e24bab94362832a51ee6402e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمادي بن عبد السلام الخياطي، أستاذ بكلية أصول الدين تطوان | منشورات المركز الجامعي للبحث العلمي - الرباط"
+    }
+  ]
+}

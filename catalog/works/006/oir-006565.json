@@ -1,0 +1,49 @@
+{
+  "id": "oir-006565",
+  "slug": "1250-ibn-muhammad-attar-shafii-rahat-abdan",
+  "title": {
+    "canonical": "Rahat Abdan",
+    "ar": "رحلة الأبدان في نزهة الأذهان"
+  },
+  "author": {
+    "canonical": "al-Hasan ibn Muhammad al-Attar",
+    "ar": "الحسن بن محمد العطار"
+  },
+  "aliases": [],
+  "author_death_hijri": 1250,
+  "author_death_ce": 1834,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "geography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1250IbnMuhammadCattarShafici.RahatAbdan.AOCP20251104158-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1250IbnMuhammadCattarShafici/1250IbnMuhammadCattarShafici.RahatAbdan/1250IbnMuhammadCattarShafici.RahatAbdan.AOCP20251104158-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1250/1250IbnMuhammadCattarShafici.RahatAbdan.AOCP20251104158-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1250IbnMuhammadCattarShafici/1250IbnMuhammadCattarShafici.RahatAbdan/1250IbnMuhammadCattarShafici.RahatAbdan.AOCP20251104158-ara1",
+      "size_bytes": 1248376,
+      "checksum_sha256": "ece807dd0c2b5f49aef322093670fc007e26c147dd58b46583f723448362d5db",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "uncorrected_ocr": true
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "oir-001483",
+  "slug": "0365-ibn-mufassir-hadith-ubayd-allah-ibn-umar",
+  "title": {
+    "canonical": "Hadith Ubayd Allah Ibn Umar",
+    "ar": "من حديث عبيد الله بن عمر لابن المفسر"
+  },
+  "author": {
+    "canonical": "Ibn Mufassir",
+    "ar": "عبد الله بن محمد بن ناصح المعروف بابن المفسر"
+  },
+  "aliases": [],
+  "author_death_hijri": 365,
+  "author_death_ce": 976,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0365IbnMufassir.HadithCubaydAllahIbnCumar.ShamAY0032819-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0365IbnMufassir/0365IbnMufassir.HadithCubaydAllahIbnCumar/0365IbnMufassir.HadithCubaydAllahIbnCumar.ShamAY0032819-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0365/0365IbnMufassir.HadithCubaydAllahIbnCumar.ShamAY0032819-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0365IbnMufassir/0365IbnMufassir.HadithCubaydAllahIbnCumar/0365IbnMufassir.HadithCubaydAllahIbnCumar.ShamAY0032819-ara1",
+      "size_bytes": 51183,
+      "checksum_sha256": "da1cdf481bc999a598f14c76f7b414f2d01590a8e1fbc69908857ac62dc8a160",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

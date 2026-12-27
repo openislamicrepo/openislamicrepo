@@ -1,0 +1,72 @@
+{
+  "id": "oir-006444",
+  "slug": "1206-ibn-abd-wahhab-khutab-minbariyya",
+  "title": {
+    "canonical": "Khutab Minbariyya",
+    "ar": "الخطب المنبرية"
+  },
+  "author": {
+    "canonical": "Ibn Abd Wahhab",
+    "ar": "محمد بن عبد الوهاب بن سليمان التميمي النجدي"
+  },
+  "aliases": [],
+  "author_death_hijri": 1206,
+  "author_death_ce": 1792,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "science",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1206IbnCabdWahhab.KhutabMinbariyya.JK006896-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1206IbnCabdWahhab/1206IbnCabdWahhab.KhutabMinbariyya/1206IbnCabdWahhab.KhutabMinbariyya.JK006896-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1206/1206IbnCabdWahhab.KhutabMinbariyya.JK006896-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1206IbnCabdWahhab/1206IbnCabdWahhab.KhutabMinbariyya/1206IbnCabdWahhab.KhutabMinbariyya.JK006896-ara1",
+      "size_bytes": 132268,
+      "checksum_sha256": "6606fac35d94fbf5f2c4f7b4eb11e074ca8c6220a3dbfaef911e606216e93aa1",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "صالح بن عبد الرحمن الأطرم ومحمد بن عبد الرزاق الدويش | الرياض | مطابع الرياض"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1206IbnCabdWahhab.KhutabMinbariyya.Shamela0007612-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1206IbnCabdWahhab/1206IbnCabdWahhab.KhutabMinbariyya/1206IbnCabdWahhab.KhutabMinbariyya.Shamela0007612-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1206/1206IbnCabdWahhab.KhutabMinbariyya.Shamela0007612-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1206IbnCabdWahhab/1206IbnCabdWahhab.KhutabMinbariyya/1206IbnCabdWahhab.KhutabMinbariyya.Shamela0007612-ara1",
+      "size_bytes": 132405,
+      "checksum_sha256": "589496831c1d70cdc379f4810948f1eb30fc02adf74f1b2352b8790d9069fa65",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "صالح بن عبد الرحمن الأطرم، محمد بن عبد الرزاق الدويش | جامعة الإمام محمد بن سعود، الرياض، المملكة العربية السعودية"
+    }
+  ]
+}

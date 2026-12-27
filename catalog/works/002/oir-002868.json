@@ -1,0 +1,49 @@
+{
+  "id": "oir-002868",
+  "slug": "0536-ibn-ahmad-abu-qasim-samarqandi-ma-qaruba-sanaduhu",
+  "title": {
+    "canonical": "Ma Qaruba Sanaduhu",
+    "ar": "ما قرب سنده من حديث للإمام أبي القاسم إسماعيل بن أحمد السمرقندي"
+  },
+  "author": {
+    "canonical": "Abu al-Qasim al-Samarqandi",
+    "ar": "أبو القاسم السمرقندي"
+  },
+  "aliases": [],
+  "author_death_hijri": 536,
+  "author_death_ce": 1142,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0536IbnAhmadAbuQasimSamarqandi.MaQarubaSanaduhu.Shamela0026481-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0536IbnAhmadAbuQasimSamarqandi/0536IbnAhmadAbuQasimSamarqandi.MaQarubaSanaduhu/0536IbnAhmadAbuQasimSamarqandi.MaQarubaSanaduhu.Shamela0026481-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0536/0536IbnAhmadAbuQasimSamarqandi.MaQarubaSanaduhu.Shamela0026481-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0536IbnAhmadAbuQasimSamarqandi/0536IbnAhmadAbuQasimSamarqandi.MaQarubaSanaduhu/0536IbnAhmadAbuQasimSamarqandi.MaQarubaSanaduhu.Shamela0026481-ara1",
+      "size_bytes": 36297,
+      "checksum_sha256": "d194672a2a80a974a70bc86eb982b47fd2988bd20b2b68ba743e9d27b58fddb7",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عطاء الله بن عبد الغفار بن فيض أبو مطيع السندي | مكتبة السنة"
+    }
+  ]
+}

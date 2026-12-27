@@ -1,0 +1,73 @@
+{
+  "id": "oir-001703",
+  "slug": "0386-ibn-umar-harbi-fawaid",
+  "title": {
+    "canonical": "Fawaid",
+    "ar": "الجزء الثالث من الحربيات لعلي بن عمر الحربي"
+  },
+  "author": {
+    "canonical": "Ibn Umar al-Harbi",
+    "ar": "ابن عمر الحربي"
+  },
+  "aliases": [
+    "الثالث من الفوائد المنتقاة للحربي"
+  ],
+  "author_death_hijri": 386,
+  "author_death_ce": 996,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0386IbnCumarHarbi.Fawaid.ShamAY0032911-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0386IbnCumarHarbi/0386IbnCumarHarbi.Fawaid/0386IbnCumarHarbi.Fawaid.ShamAY0032911-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0386/0386IbnCumarHarbi.Fawaid.ShamAY0032911-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0386IbnCumarHarbi/0386IbnCumarHarbi.Fawaid/0386IbnCumarHarbi.Fawaid.ShamAY0032911-ara1",
+      "size_bytes": 45363,
+      "checksum_sha256": "41c5d17da3f85869084d2bd307f9a19e29cd8056e8f53cb4eccba9c9987d16c5",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0386IbnCumarHarbi.Fawaid.Shamela0029979-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0386IbnCumarHarbi/0386IbnCumarHarbi.Fawaid/0386IbnCumarHarbi.Fawaid.Shamela0029979-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0386/0386IbnCumarHarbi.Fawaid.Shamela0029979-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0386IbnCumarHarbi/0386IbnCumarHarbi.Fawaid/0386IbnCumarHarbi.Fawaid.Shamela0029979-ara1",
+      "size_bytes": 43342,
+      "checksum_sha256": "5fc8ca909105e9f48d3e924896efe7da75315476535b06592c7da84f1d086af9",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مخطوط نشر في برنامج جوامع الكلم المجاني التابع لموقع الشبكة الإسلامية"
+    }
+  ]
+}

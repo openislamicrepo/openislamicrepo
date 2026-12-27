@@ -1,0 +1,49 @@
+{
+  "id": "oir-004409",
+  "slug": "0744-ibn-abd-hadi-ikhtiyarat",
+  "title": {
+    "canonical": "Ikhtiyarat",
+    "ar": "اختيارات شيخ الإسلام ابن تيمية"
+  },
+  "author": {
+    "canonical": "Ibn Abd al-Hadi",
+    "ar": "ابن عبد الهادي"
+  },
+  "aliases": [],
+  "author_death_hijri": 744,
+  "author_death_ce": 1343,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0744IbnCabdHadi.Ikhtiyarat.Sham19Y0147673-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0744IbnCabdHadi/0744IbnCabdHadi.Ikhtiyarat/0744IbnCabdHadi.Ikhtiyarat.Sham19Y0147673-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0744/0744IbnCabdHadi.Ikhtiyarat.Sham19Y0147673-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0744IbnCabdHadi/0744IbnCabdHadi.Ikhtiyarat/0744IbnCabdHadi.Ikhtiyarat.Sham19Y0147673-ara1",
+      "size_bytes": 101054,
+      "checksum_sha256": "c836f1d9cf7e4cd3867da9ca8986fddb04a199931e6250916c7ec24fb98689e9",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "سامي بن محمد بن جاد الله | الأولى، 1424 ه | دار عالم الفوائد للنشر والتوزيع، مكة المكرمة - المملكة العربية السعودية"
+    }
+  ]
+}

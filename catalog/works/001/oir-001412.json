@@ -1,0 +1,49 @@
+{
+  "id": "oir-001412",
+  "slug": "0360-hamza-isfahani-tanbih",
+  "title": {
+    "canonical": "Tanbih",
+    "ar": "التنبيه على حدوث التصحيف"
+  },
+  "author": {
+    "canonical": "Hamza al-Isfahani",
+    "ar": "همزة الاصفهاني"
+  },
+  "aliases": [],
+  "author_death_hijri": 360,
+  "author_death_ce": 971,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0360HamzaIsfahani.Tanbih.Sham19Y0018257-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0360HamzaIsfahani/0360HamzaIsfahani.Tanbih/0360HamzaIsfahani.Tanbih.Sham19Y0018257-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0360/0360HamzaIsfahani.Tanbih.Sham19Y0018257-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0360HamzaIsfahani/0360HamzaIsfahani.Tanbih/0360HamzaIsfahani.Tanbih.Sham19Y0018257-ara1",
+      "size_bytes": 222889,
+      "checksum_sha256": "de46f7831c73a487acfb3126ab1f8859a050ab7192d7fc737acfe1eb23c63a84",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد أسعد طلس | الثانية، 1412 ه - 1992 م | دار صادر - بيروت (بإذن من المجمع العلمي العربي بدمشق)"
+    }
+  ]
+}

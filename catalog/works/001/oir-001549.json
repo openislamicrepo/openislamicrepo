@@ -1,0 +1,50 @@
+{
+  "id": "oir-001549",
+  "slug": "0375-anonymous-translator-tarikh-alam-urusiyus",
+  "title": {
+    "canonical": "Tarikh Alam Urusiyus",
+    "ar": "تأريخ العالم"
+  },
+  "author": {
+    "canonical": "Mutarjim majhul",
+    "ar": "مترجم مجهول"
+  },
+  "aliases": [],
+  "author_death_hijri": 375,
+  "author_death_ce": 985,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0375AnonymousTranslator.TarikhCalamUrusiyus.Kraken220810162528-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0375AnonymousTranslator/0375AnonymousTranslator.TarikhCalamUrusiyus/0375AnonymousTranslator.TarikhCalamUrusiyus.Kraken220810162528-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0375/0375AnonymousTranslator.TarikhCalamUrusiyus.Kraken220810162528-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0375AnonymousTranslator/0375AnonymousTranslator.TarikhCalamUrusiyus/0375AnonymousTranslator.TarikhCalamUrusiyus.Kraken220810162528-ara1",
+      "size_bytes": 1262471,
+      "checksum_sha256": "8f46c247c8c6a636c2ef0671caf8e443fafb7c69e51de64cbdfccdd2b4e33cfa",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/165721210",
+      "uncorrected_ocr": true
+    }
+  ]
+}

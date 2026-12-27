@@ -1,0 +1,70 @@
+{
+  "id": "oir-003960",
+  "slug": "0688-shab-zarif-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "ar": "ديوان الشاب الظريف"
+  },
+  "author": {
+    "canonical": "Shab Zarif",
+    "ar": "الشاب الظريف"
+  },
+  "aliases": [],
+  "author_death_hijri": 688,
+  "author_death_ce": 1289,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0688ShabZarif.Diwan.JK007607-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0688ShabZarif/0688ShabZarif.Diwan/0688ShabZarif.Diwan.JK007607-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0688/0688ShabZarif.Diwan.JK007607-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0688ShabZarif/0688ShabZarif.Diwan/0688ShabZarif.Diwan.JK007607-ara1",
+      "size_bytes": 258369,
+      "checksum_sha256": "96032d0e54aec5e5211d2d2474a7f9e9d10e284fceea113ee0a2ee9c47b93c35",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0688ShabZarif.Diwan.ShamAY0037889-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0688ShabZarif/0688ShabZarif.Diwan/0688ShabZarif.Diwan.ShamAY0037889-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0688/0688ShabZarif.Diwan.ShamAY0037889-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0688ShabZarif/0688ShabZarif.Diwan/0688ShabZarif.Diwan.ShamAY0037889-ara1",
+      "size_bytes": 246809,
+      "checksum_sha256": "cd66ed3a68fb4c2d7c731f77fe0d66fe500dd1d313ab1fffecd6fb4b91fa076a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

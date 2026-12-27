@@ -1,0 +1,49 @@
+{
+  "id": "oir-002901",
+  "slug": "0540-ibn-badhish-iqna-fi-qiraat",
+  "title": {
+    "canonical": "Iqna Fi Qiraat",
+    "ar": "الإقناع في القراءات السبع"
+  },
+  "author": {
+    "canonical": "Ibn Badhish",
+    "ar": "أحمد بن علي بن أحمد بن خلف الأنصاري الغرناطي، أبو جعفر"
+  },
+  "aliases": [],
+  "author_death_hijri": 540,
+  "author_death_ce": 1145,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "ulum-al-quran",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0540IbnBadhish.IqnacFiQiraat.Shamela0010017-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0540IbnBadhish/0540IbnBadhish.IqnacFiQiraat/0540IbnBadhish.IqnacFiQiraat.Shamela0010017-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0540/0540IbnBadhish.IqnacFiQiraat.Shamela0010017-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0540IbnBadhish/0540IbnBadhish.IqnacFiQiraat/0540IbnBadhish.IqnacFiQiraat.Shamela0010017-ara1",
+      "size_bytes": 808131,
+      "checksum_sha256": "d9c358d1c098248ad812646da0e8e00781a1f5128ca1628089791606165e4eef",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دار الصحابة للتراث"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "oir-004510",
+  "slug": "0749-ibn-jabir-wadi-ashi-barnamaj",
+  "title": {
+    "canonical": "Barnamaj",
+    "ar": "برنامج"
+  },
+  "author": {
+    "canonical": "Ibn Jabir al-Wadi Ashi",
+    "ar": "ابن جابر الوادي آشي"
+  },
+  "aliases": [],
+  "author_death_hijri": 749,
+  "author_death_ce": 1348,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "bibliography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0749IbnJabirWadiAshi.Barnamaj.Shamela0010740-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0749IbnJabirWadiAshi/0749IbnJabirWadiAshi.Barnamaj/0749IbnJabirWadiAshi.Barnamaj.Shamela0010740-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0749/0749IbnJabirWadiAshi.Barnamaj.Shamela0010740-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0749IbnJabirWadiAshi/0749IbnJabirWadiAshi.Barnamaj/0749IbnJabirWadiAshi.Barnamaj.Shamela0010740-ara1.mARkdown",
+      "size_bytes": 401719,
+      "checksum_sha256": "402cca486b8fb6cbae3e4e90ab1d8ef46fc12217dee567b94eeb8b089a2173ec",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/1107067850 | محمد محفوظ | دار المغرب الاسلامي - أثينا- بيروت"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0749IbnJabirWadiAshi.Barnamaj.JK001279-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0749IbnJabirWadiAshi/0749IbnJabirWadiAshi.Barnamaj/0749IbnJabirWadiAshi.Barnamaj.JK001279-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0749/0749IbnJabirWadiAshi.Barnamaj.JK001279-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0749IbnJabirWadiAshi/0749IbnJabirWadiAshi.Barnamaj/0749IbnJabirWadiAshi.Barnamaj.JK001279-ara1",
+      "size_bytes": 435294,
+      "checksum_sha256": "c3b24bb2e2014ebca11263a887768a7fded6ba075ce3b6b317a58a5d8478296f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد محفوظ | أثينا- بيروت | 1400-1980 | دار المغرب الاسلامي"
+    }
+  ]
+}

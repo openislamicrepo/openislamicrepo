@@ -1,0 +1,98 @@
+{
+  "id": "oir-005554",
+  "slug": "0911-suyuti-luma-fi-asbab-hadith",
+  "title": {
+    "canonical": "Luma Fi Asbab Hadith",
+    "ar": "اسباب ورود الحديث"
+  },
+  "author": {
+    "canonical": "Jalal al-Din al-Suyuti",
+    "ar": "جلال الدين السيوطي",
+    "tr": "Celâleddin es-Süyûtî"
+  },
+  "aliases": [
+    "أسباب ورود الحديث - العلمية",
+    "اللمع في أسباب ورود الحديث"
+  ],
+  "author_death_hijri": 911,
+  "author_death_ce": 1505,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith-commentary",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0911Suyuti.LumacFiAsbabHadith.JK000423-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0911Suyuti/0911Suyuti.LumacFiAsbabHadith/0911Suyuti.LumacFiAsbabHadith.JK000423-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0911/0911Suyuti.LumacFiAsbabHadith.JK000423-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0911Suyuti/0911Suyuti.LumacFiAsbabHadith/0911Suyuti.LumacFiAsbabHadith.JK000423-ara1",
+      "size_bytes": 144709,
+      "checksum_sha256": "6e1668edbbfb5286eb379b3f4a1d1417a828414538e5499970d771e9ec167cbd",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "يحيى إسماعيل أحمد | بيروت | 1404هـ - 1984م | دار المكتبة العلمية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0911Suyuti.LumacFiAsbabHadith.ShamAY0033525-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0911Suyuti/0911Suyuti.LumacFiAsbabHadith/0911Suyuti.LumacFiAsbabHadith.ShamAY0033525-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0911/0911Suyuti.LumacFiAsbabHadith.ShamAY0033525-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0911Suyuti/0911Suyuti.LumacFiAsbabHadith/0911Suyuti.LumacFiAsbabHadith.ShamAY0033525-ara1",
+      "size_bytes": 150371,
+      "checksum_sha256": "90265e8547da0b0de614b860689fddd6d08ab1211ed6bc187e843ede4d0ac5e0",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "يحيى إسماعيل أحمد | دار المكتبة العلمية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0911Suyuti.LumacFiAsbabHadith.Shamela0000976-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0911Suyuti/0911Suyuti.LumacFiAsbabHadith/0911Suyuti.LumacFiAsbabHadith.Shamela0000976-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0911/0911Suyuti.LumacFiAsbabHadith.Shamela0000976-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0911Suyuti/0911Suyuti.LumacFiAsbabHadith/0911Suyuti.LumacFiAsbabHadith.Shamela0000976-ara1",
+      "size_bytes": 179091,
+      "checksum_sha256": "6110ba6118054706483961dcb5d3c759d0ff55b489207f2cf6fcf733f156e67d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

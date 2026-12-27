@@ -1,0 +1,49 @@
+{
+  "id": "oir-001591",
+  "slug": "0379-ibn-zabr-rabi-juz",
+  "title": {
+    "canonical": "Juz",
+    "ar": "الجزء فيه من أخبار ابن أبي ذئب"
+  },
+  "author": {
+    "canonical": "Ibn Zabr al-Rabi",
+    "ar": "ابن زبر الربعي"
+  },
+  "aliases": [],
+  "author_death_hijri": 379,
+  "author_death_ce": 989,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0379IbnZabrRabci.Juz.Shamela0026343-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0379IbnZabrRabci/0379IbnZabrRabci.Juz/0379IbnZabrRabci.Juz.Shamela0026343-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0379/0379IbnZabrRabci.Juz.Shamela0026343-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0379IbnZabrRabci/0379IbnZabrRabci.Juz/0379IbnZabrRabci.Juz.Shamela0026343-ara1",
+      "size_bytes": 14744,
+      "checksum_sha256": "92d7c37063ac61be2d425cc5e5e8fc9e13293a97fe00eaa5b3b8215081017933",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أبو هاشم إبراهيم بن منصور الهاشمي الأمير | مؤسسة الريان"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "oir-003022",
+  "slug": "0569-ibn-ahmad-attar-hamadhani-futya",
+  "title": {
+    "canonical": "Futya",
+    "ar": "فتيا وجوابها في ذكر الاعتقاد وذم الاختلاف"
+  },
+  "author": {
+    "canonical": "Ibn Ahmad Attar Hamadhani",
+    "ar": "أبو العلاء الهمذاني"
+  },
+  "aliases": [],
+  "author_death_hijri": 569,
+  "author_death_ce": 1174,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0569IbnAhmadCattarHamadhani.Futya.JK001050-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0569IbnAhmadCattarHamadhani/0569IbnAhmadCattarHamadhani.Futya/0569IbnAhmadCattarHamadhani.Futya.JK001050-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0569/0569IbnAhmadCattarHamadhani.Futya.JK001050-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0569IbnAhmadCattarHamadhani/0569IbnAhmadCattarHamadhani.Futya/0569IbnAhmadCattarHamadhani.Futya.JK001050-ara1",
+      "size_bytes": 40839,
+      "checksum_sha256": "3877aa53f46d8fdae79625829602266309424d74fbe5c3bf2887d4fb5817a8b6",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الله بن يوسف الجديع | السعودية | 1409هـ | دار العاصمة - الرياض"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0569IbnAhmadCattarHamadhani.Futya.Shamela0006429-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0569IbnAhmadCattarHamadhani/0569IbnAhmadCattarHamadhani.Futya/0569IbnAhmadCattarHamadhani.Futya.Shamela0006429-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0569/0569IbnAhmadCattarHamadhani.Futya.Shamela0006429-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0569IbnAhmadCattarHamadhani/0569IbnAhmadCattarHamadhani.Futya/0569IbnAhmadCattarHamadhani.Futya.Shamela0006429-ara1",
+      "size_bytes": 40860,
+      "checksum_sha256": "0857a458bcf17068ac51487363b410af67d3af192334ff423744931768ca62ec",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الله بن يوسف الجديع | دار العاصمة - الرياض - السعودية"
+    }
+  ]
+}

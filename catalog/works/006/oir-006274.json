@@ -1,0 +1,49 @@
+{
+  "id": "oir-006274",
+  "slug": "1134-ibn-salim-basri-khatm-jami-tirmidhi",
+  "title": {
+    "canonical": "Khatm Jami Tirmidhi",
+    "ar": "ختم جامع الترمذي"
+  },
+  "author": {
+    "canonical": "Ibn Salim Basri",
+    "ar": "المحدث العلامة الشيخ عبد الله بن سالم البصري (1134 ه)"
+  },
+  "aliases": [],
+  "author_death_hijri": 1134,
+  "author_death_ce": 1722,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1134IbnSalimBasri.KhatmJamicTirmidhi.ShamAY0033645-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1134IbnSalimBasri/1134IbnSalimBasri.KhatmJamicTirmidhi/1134IbnSalimBasri.KhatmJamicTirmidhi.ShamAY0033645-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1134/1134IbnSalimBasri.KhatmJamicTirmidhi.ShamAY0033645-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1134IbnSalimBasri/1134IbnSalimBasri.KhatmJamicTirmidhi/1134IbnSalimBasri.KhatmJamicTirmidhi.ShamAY0033645-ara1",
+      "size_bytes": 50921,
+      "checksum_sha256": "9c096b8d8d2a4c846867fe6c5df974ac0c58aadc263227d90b177288d288c802",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "العربي الدائز الفرياطي | الأولى 1431 ه - 2010 م | دار البشائر الإسلامية [طبع ضمن سلسلة لقاء العشر الأواخر بالمسجد الحرام (46)]"
+    }
+  ]
+}

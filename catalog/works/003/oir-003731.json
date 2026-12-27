@@ -1,0 +1,70 @@
+{
+  "id": "oir-003731",
+  "slug": "0656-ibn-fadl-muzaffar-iraqi-nagrat-ighrid",
+  "title": {
+    "canonical": "Nagrat Ighrid",
+    "ar": "نضرة الاغريض في نصرة القريض"
+  },
+  "author": {
+    "canonical": "Ibn Fadl Muzaffar Iraqi",
+    "ar": "المظفر بن الفضل"
+  },
+  "aliases": [],
+  "author_death_hijri": 656,
+  "author_death_ce": 1258,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0656IbnFadlMuzaffarCiraqi.NagratIghrid.JK010629-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0656IbnFadlMuzaffarCiraqi/0656IbnFadlMuzaffarCiraqi.NagratIghrid/0656IbnFadlMuzaffarCiraqi.NagratIghrid.JK010629-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0656/0656IbnFadlMuzaffarCiraqi.NagratIghrid.JK010629-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0656IbnFadlMuzaffarCiraqi/0656IbnFadlMuzaffarCiraqi.NagratIghrid/0656IbnFadlMuzaffarCiraqi.NagratIghrid.JK010629-ara1",
+      "size_bytes": 434868,
+      "checksum_sha256": "8acedae6d90a6ba1abdd68ccee4da8efb8a24bf1df8739fc7f75310fc7846dfb",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0656IbnFadlMuzaffarCiraqi.NagratIghrid.Shamela0000629-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0656IbnFadlMuzaffarCiraqi/0656IbnFadlMuzaffarCiraqi.NagratIghrid/0656IbnFadlMuzaffarCiraqi.NagratIghrid.Shamela0000629-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0656/0656IbnFadlMuzaffarCiraqi.NagratIghrid.Shamela0000629-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0656IbnFadlMuzaffarCiraqi/0656IbnFadlMuzaffarCiraqi.NagratIghrid/0656IbnFadlMuzaffarCiraqi.NagratIghrid.Shamela0000629-ara1",
+      "size_bytes": 435512,
+      "checksum_sha256": "5604043a06677c8e34705c3e5b7148f729108d7a5452d0fe003403d3d872bde4",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

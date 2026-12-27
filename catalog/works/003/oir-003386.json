@@ -1,0 +1,49 @@
+{
+  "id": "oir-003386",
+  "slug": "0607-ibn-tabarzad-juz-shurut",
+  "title": {
+    "canonical": "Juz Shurut",
+    "ar": "جزء فيه شروط أمير المؤمنين عمر بنلخطاب وفيه حديث واصل الدمشقي ومناظراته لهم روايت أبي عمر وعثمان بن أحمد السماك"
+  },
+  "author": {
+    "canonical": "Ibn Tabarzad",
+    "ar": "ابن طبرزد"
+  },
+  "aliases": [],
+  "author_death_hijri": 607,
+  "author_death_ce": 1210,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0607IbnTabarzad.JuzShurut.Shamela0027092-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0607IbnTabarzad/0607IbnTabarzad.JuzShurut/0607IbnTabarzad.JuzShurut.Shamela0027092-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0607/0607IbnTabarzad.JuzShurut.Shamela0027092-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0607IbnTabarzad/0607IbnTabarzad.JuzShurut/0607IbnTabarzad.JuzShurut.Shamela0027092-ara1.mARkdown",
+      "size_bytes": 21755,
+      "checksum_sha256": "865415a66aa6f6206430381674d7d6a4dab160ae35b58450362b3f5c459aec08",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "نظام محمد صالح يعقوبي | دار البشائر الإسلامية [ضمن سلسلة لقاء العشر الأواخر (23)]"
+    }
+  ]
+}

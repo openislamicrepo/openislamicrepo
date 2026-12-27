@@ -1,0 +1,49 @@
+{
+  "id": "oir-005399",
+  "slug": "0900-ibn-sulayman-hilli-mukhtasar-basair",
+  "title": {
+    "canonical": "Mukhtasar Basair",
+    "ar": "مختصر بصائر الدرجات"
+  },
+  "author": {
+    "canonical": "Ibn Sulayman Hilli",
+    "ar": "الحسن بن سليمان الحلي"
+  },
+  "aliases": [],
+  "author_death_hijri": 900,
+  "author_death_ce": 1495,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "science",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0900IbnSulaymanHilli.MukhtasarBasair.Shia001172-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0900IbnSulaymanHilli/0900IbnSulaymanHilli.MukhtasarBasair/0900IbnSulaymanHilli.MukhtasarBasair.Shia001172-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0900/0900IbnSulaymanHilli.MukhtasarBasair.Shia001172-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0900IbnSulaymanHilli/0900IbnSulaymanHilli.MukhtasarBasair/0900IbnSulaymanHilli.MukhtasarBasair.Shia001172-ara1",
+      "size_bytes": 650230,
+      "checksum_sha256": "92c1f25e16269a598ef53c46bcea9d1d674c0c88fc492eaa8785a5ec1eec1535",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "1370 - 1950 م"
+    }
+  ]
+}

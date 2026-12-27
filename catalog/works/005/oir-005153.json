@@ -1,0 +1,73 @@
+{
+  "id": "oir-005153",
+  "slug": "0845-maqrizi-mukhtasar-qiyam-ramadan",
+  "title": {
+    "canonical": "Mukhtasar Qiyam Ramadan",
+    "ar": "مختصر [قيام الليل وقيام رمضان وكتاب الوتر]"
+  },
+  "author": {
+    "canonical": "al-Maqrizi",
+    "ar": "المقريزي"
+  },
+  "aliases": [
+    "قيام رمضان لمحمد بن نصر"
+  ],
+  "author_death_hijri": 845,
+  "author_death_ce": 1441,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0845Maqrizi.MukhtasarQiyamRamadan.Shamela0012872-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0845Maqrizi/0845Maqrizi.MukhtasarQiyamRamadan/0845Maqrizi.MukhtasarQiyamRamadan.Shamela0012872-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0845/0845Maqrizi.MukhtasarQiyamRamadan.Shamela0012872-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0845Maqrizi/0845Maqrizi.MukhtasarQiyamRamadan/0845Maqrizi.MukhtasarQiyamRamadan.Shamela0012872-ara1",
+      "size_bytes": 744019,
+      "checksum_sha256": "b4ea396c6ba4d38b0a1ba59e65e68924bf54acf7539d08675392033517d50c9a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "حديث أكادمي، فيصل اباد - باكستان"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0845Maqrizi.MukhtasarQiyamRamadan.JK011588-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0845Maqrizi/0845Maqrizi.MukhtasarQiyamRamadan/0845Maqrizi.MukhtasarQiyamRamadan.JK011588-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0845/0845Maqrizi.MukhtasarQiyamRamadan.JK011588-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0845Maqrizi/0845Maqrizi.MukhtasarQiyamRamadan/0845Maqrizi.MukhtasarQiyamRamadan.JK011588-ara1",
+      "size_bytes": 122160,
+      "checksum_sha256": "7fd24f6d9aa91c3ec9e60d3a03ad4376c25dcfbbf78ea06bb209dee211bc0760",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

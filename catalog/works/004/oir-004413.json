@@ -1,0 +1,72 @@
+{
+  "id": "oir-004413",
+  "slug": "0744-ibn-abd-hadi-muharrir-fi-hadith",
+  "title": {
+    "canonical": "Muharrir Fi Hadith",
+    "ar": "المحرر في الحديث"
+  },
+  "author": {
+    "canonical": "Ibn Abd al-Hadi",
+    "ar": "ابن عبد الهادي"
+  },
+  "aliases": [],
+  "author_death_hijri": 744,
+  "author_death_ce": 1343,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0744IbnCabdHadi.MuharrirFiHadith.JK007083-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0744IbnCabdHadi/0744IbnCabdHadi.MuharrirFiHadith/0744IbnCabdHadi.MuharrirFiHadith.JK007083-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0744/0744IbnCabdHadi.MuharrirFiHadith.JK007083-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0744IbnCabdHadi/0744IbnCabdHadi.MuharrirFiHadith/0744IbnCabdHadi.MuharrirFiHadith.JK007083-ara1",
+      "size_bytes": 694401,
+      "checksum_sha256": "1fa1c2282e3f37a7eb3e34c544ad25298799053f8121392a5960403b827eb6fa",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. يوسف عبد الرحمن المرعشلي، محمد سليم إبراهيم سمارة، جمال حمدي الذهبي | لبنان / بيروت | 1421هـ - 2000م | دار المعرفة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0744IbnCabdHadi.MuharrirFiHadith.Shamela0005918-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0744IbnCabdHadi/0744IbnCabdHadi.MuharrirFiHadith/0744IbnCabdHadi.MuharrirFiHadith.Shamela0005918-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0744/0744IbnCabdHadi.MuharrirFiHadith.Shamela0005918-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0744IbnCabdHadi/0744IbnCabdHadi.MuharrirFiHadith/0744IbnCabdHadi.MuharrirFiHadith.Shamela0005918-ara1",
+      "size_bytes": 687084,
+      "checksum_sha256": "fed365319fa9fd429d12cbabacb9f76774f5476061f7973d2836c527fc1fc704",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. يوسف عبد الرحمن المرعشلي، محمد سليم إبراهيم سمارة، جمال حمدي الذهبي | دار المعرفة - لبنان / بيروت"
+    }
+  ]
+}

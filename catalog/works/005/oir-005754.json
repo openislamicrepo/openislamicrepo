@@ -1,0 +1,72 @@
+{
+  "id": "oir-005754",
+  "slug": "0956-ibn-muhammad-halabi-hanafi-nimat-dharia",
+  "title": {
+    "canonical": "Nimat Dharia",
+    "ar": "نعمة الذريعة في نصرة الشريعة"
+  },
+  "author": {
+    "canonical": "Ibn Muhammad Halabi Hanafi",
+    "ar": "إبراهيم بن محمد بن إبراهيم الحلبي الحنفي"
+  },
+  "aliases": [],
+  "author_death_hijri": 956,
+  "author_death_ce": 1549,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0956IbnMuhammadHalabiHanafi.NicmatDharica.JK001017-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0956IbnMuhammadHalabiHanafi/0956IbnMuhammadHalabiHanafi.NicmatDharica/0956IbnMuhammadHalabiHanafi.NicmatDharica.JK001017-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0956/0956IbnMuhammadHalabiHanafi.NicmatDharica.JK001017-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0956IbnMuhammadHalabiHanafi/0956IbnMuhammadHalabiHanafi.NicmatDharica/0956IbnMuhammadHalabiHanafi.NicmatDharica.JK001017-ara1",
+      "size_bytes": 316431,
+      "checksum_sha256": "287488235c496afccc6adc52188faca1b4ad54ddb87fc9c9411c4e8f801e124b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "علي رضا بن عبد الله بن علي رضا | الرياض | 1419هـ - 1998م | دار المسير"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0956IbnMuhammadHalabiHanafi.NicmatDharica.Shamela0006558-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0956IbnMuhammadHalabiHanafi/0956IbnMuhammadHalabiHanafi.NicmatDharica/0956IbnMuhammadHalabiHanafi.NicmatDharica.Shamela0006558-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0956/0956IbnMuhammadHalabiHanafi.NicmatDharica.Shamela0006558-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0956IbnMuhammadHalabiHanafi/0956IbnMuhammadHalabiHanafi.NicmatDharica/0956IbnMuhammadHalabiHanafi.NicmatDharica.Shamela0006558-ara1",
+      "size_bytes": 314369,
+      "checksum_sha256": "1bc0d240ba62440740a6f38ba9ed5d0fed1e9b2f6686c83e2ae13b5e72790513",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "علي رضا بن عبد الله بن علي رضا | دار المسير - الرياض"
+    }
+  ]
+}

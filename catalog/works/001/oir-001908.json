@@ -1,0 +1,72 @@
+{
+  "id": "oir-001908",
+  "slug": "0412-sulami-adab-suhba",
+  "title": {
+    "canonical": "Adab Suhba",
+    "ar": "آداب الصحبة"
+  },
+  "author": {
+    "canonical": "al-Sulami",
+    "ar": "السلمي"
+  },
+  "aliases": [],
+  "author_death_hijri": 412,
+  "author_death_ce": 1021,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0412Sulami.AdabSuhba.JK000838-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0412Sulami/0412Sulami.AdabSuhba/0412Sulami.AdabSuhba.JK000838-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0412/0412Sulami.AdabSuhba.JK000838-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0412Sulami/0412Sulami.AdabSuhba/0412Sulami.AdabSuhba.JK000838-ara1",
+      "size_bytes": 106878,
+      "checksum_sha256": "0061044d2695624b1df630af17fb7969b484ed9737d4ebbe6d7c64051818af48",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مجدي فتحي السيد | طنطا - مصر | 1410 - 1990 | دار الصحابة للتراث"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0412Sulami.AdabSuhba.Shamela0012982-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0412Sulami/0412Sulami.AdabSuhba/0412Sulami.AdabSuhba.Shamela0012982-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0412/0412Sulami.AdabSuhba.Shamela0012982-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0412Sulami/0412Sulami.AdabSuhba/0412Sulami.AdabSuhba.Shamela0012982-ara1",
+      "size_bytes": 115610,
+      "checksum_sha256": "a5a20288864b2f860939ff8f12feb849c98e7a885aa69138943ab168b3382b91",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مجدي فتحي السيد | دار الصحابة للتراث - طنطا - مصر"
+    }
+  ]
+}

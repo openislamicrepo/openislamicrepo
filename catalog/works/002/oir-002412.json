@@ -1,0 +1,49 @@
+{
+  "id": "oir-002412",
+  "slug": "0460-ibn-bakhtishu-tashrih-ayn",
+  "title": {
+    "canonical": "Tashrih Ayn",
+    "ar": "تشريح العين وأشكالها ومداوات أعلالها"
+  },
+  "author": {
+    "canonical": "Ali ibn Ibrahim al-Kafr Tabbi",
+    "ar": "علي بن ابراهيم الكفر طابي"
+  },
+  "aliases": [],
+  "author_death_hijri": 460,
+  "author_death_ce": 1068,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "science",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0460IbnBakhtishu.TashrihCayn.AOCP20251104028-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0460IbnBakhtishu/0460IbnBakhtishu.TashrihCayn/0460IbnBakhtishu.TashrihCayn.AOCP20251104028-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0460/0460IbnBakhtishu.TashrihCayn.AOCP20251104028-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0460IbnBakhtishu/0460IbnBakhtishu.TashrihCayn/0460IbnBakhtishu.TashrihCayn.AOCP20251104028-ara1",
+      "size_bytes": 191667,
+      "checksum_sha256": "1bf835670f9b7d83d3967880fae86a484a78da677ca65f0427b725ad220837c5",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "uncorrected_ocr": true
+    }
+  ]
+}

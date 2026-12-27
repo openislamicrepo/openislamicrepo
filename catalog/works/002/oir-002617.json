@@ -1,0 +1,74 @@
+{
+  "id": "oir-002617",
+  "slug": "0488-ibn-futuh-humaydi-jam-bayna-sahihayn",
+  "title": {
+    "canonical": "Jam Bayna Sahihayn",
+    "ar": "الجمع بين الصحيحين"
+  },
+  "author": {
+    "canonical": "Ibn Futuh Humaydi",
+    "ar": "محمد بن فتوح بن عبد الله بن فتوح بن حميد الأزدي الميورقي الحميدي أبو عبد الله بن أبي نصر"
+  },
+  "aliases": [
+    "الجمع بين الصحيحين البخاري ومسلم"
+  ],
+  "author_death_hijri": 488,
+  "author_death_ce": 1095,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0488IbnFutuhHumaydi.JamcBaynaSahihayn.JK007065-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0488IbnFutuhHumaydi/0488IbnFutuhHumaydi.JamcBaynaSahihayn/0488IbnFutuhHumaydi.JamcBaynaSahihayn.JK007065-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0488/0488IbnFutuhHumaydi.JamcBaynaSahihayn.JK007065-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0488IbnFutuhHumaydi/0488IbnFutuhHumaydi.JamcBaynaSahihayn/0488IbnFutuhHumaydi.JamcBaynaSahihayn.JK007065-ara1",
+      "size_bytes": 4474217,
+      "checksum_sha256": "34242bc17e52d2c39ed88f2d1955a759bce904e2de467cc810463ca314d193be",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. علي حسين البواب | لبنان/ بيروت | 1423هـ - 2002م | دار ابن حزم"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0488IbnFutuhHumaydi.JamcBaynaSahihayn.Shamela0005567-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0488IbnFutuhHumaydi/0488IbnFutuhHumaydi.JamcBaynaSahihayn/0488IbnFutuhHumaydi.JamcBaynaSahihayn.Shamela0005567-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0488/0488IbnFutuhHumaydi.JamcBaynaSahihayn.Shamela0005567-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0488IbnFutuhHumaydi/0488IbnFutuhHumaydi.JamcBaynaSahihayn/0488IbnFutuhHumaydi.JamcBaynaSahihayn.Shamela0005567-ara1",
+      "size_bytes": 4341436,
+      "checksum_sha256": "0af39e5b85e5f783967445440c184618f8aaedc85f06ff322ef5ff45c7300c7b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. علي حسين البواب | دار ابن حزم - لبنان/ بيروت"
+    }
+  ]
+}

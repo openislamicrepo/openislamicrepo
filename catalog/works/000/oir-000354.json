@@ -1,0 +1,73 @@
+{
+  "id": "oir-000354",
+  "slug": "0224-qasim-ibn-sallam-amthal",
+  "title": {
+    "canonical": "Amthal",
+    "ar": "الأمثال"
+  },
+  "author": {
+    "canonical": "al-Qasim ibn Sallam",
+    "ar": "القاسم بن سلام"
+  },
+  "aliases": [
+    "الأمثال لابن سلام"
+  ],
+  "author_death_hijri": 224,
+  "author_death_ce": 839,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0224QasimIbnSallam.Amthal.Shamela0000135-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0224QasimIbnSallam/0224QasimIbnSallam.Amthal/0224QasimIbnSallam.Amthal.Shamela0000135-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0224/0224QasimIbnSallam.Amthal.Shamela0000135-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0224QasimIbnSallam/0224QasimIbnSallam.Amthal/0224QasimIbnSallam.Amthal.Shamela0000135-ara1",
+      "size_bytes": 419869,
+      "checksum_sha256": "f413feb4750ab50982381f3ef3830443d4c73347ea8a73364b8f43b0895b0dd8",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الدكتور عبد المجيد قطامش | دار المأمون للتراث"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0224QasimIbnSallam.Amthal.JK010765-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0224QasimIbnSallam/0224QasimIbnSallam.Amthal/0224QasimIbnSallam.Amthal.JK010765-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0224/0224QasimIbnSallam.Amthal.JK010765-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0224QasimIbnSallam/0224QasimIbnSallam.Amthal/0224QasimIbnSallam.Amthal.JK010765-ara1",
+      "size_bytes": 422001,
+      "checksum_sha256": "a7a342988d4e4d955344d54b31f85d1aa75e0d86e15e5d9824aed3e7e9472d92",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

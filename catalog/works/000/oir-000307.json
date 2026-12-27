@@ -1,0 +1,49 @@
+{
+  "id": "oir-000307",
+  "slug": "0207-ibn-bakkar-qaysi-juz",
+  "title": {
+    "canonical": "Juz",
+    "ar": "جزء بكر بن بكار - مطبوع ضمن جمهرة الأجزاء الحديثية"
+  },
+  "author": {
+    "canonical": "Ibn Bakkar Qaysi",
+    "ar": "بكر بن بكار أبو عمرو القيسي البصري"
+  },
+  "aliases": [],
+  "author_death_hijri": 207,
+  "author_death_ce": 822,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0207IbnBakkarQaysi.Juz.Shamela0011475-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0207IbnBakkarQaysi/0207IbnBakkarQaysi.Juz/0207IbnBakkarQaysi.Juz.Shamela0011475-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0207/0207IbnBakkarQaysi.Juz.Shamela0011475-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0207IbnBakkarQaysi/0207IbnBakkarQaysi.Juz/0207IbnBakkarQaysi.Juz.Shamela0011475-ara1",
+      "size_bytes": 16146,
+      "checksum_sha256": "3605aea7942c84de25a624ce4e9a7e387d7f14386f64926873592c89996f98f9",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد زياد عمر تكلة | مكتبة العبيكان، الرياض"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "oir-004494",
+  "slug": "0749-abu-bakr-rahbi-itiqad-ahl-sunna",
+  "title": {
+    "canonical": "Itiqad Ahl Sunna",
+    "ar": "إعتقاد أهل السنة"
+  },
+  "author": {
+    "canonical": "Abu Bakr Rahbi",
+    "ar": "أبو بكر بن قاسم بن أبي بكر بن عبد الرحمن الرحبي ت 749 ه"
+  },
+  "aliases": [],
+  "author_death_hijri": 749,
+  "author_death_ce": 1348,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0749AbuBakrRahbi.IctiqadAhlSunna.ShamAY0035900-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0749AbuBakrRahbi/0749AbuBakrRahbi.IctiqadAhlSunna/0749AbuBakrRahbi.IctiqadAhlSunna.ShamAY0035900-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0749/0749AbuBakrRahbi.IctiqadAhlSunna.ShamAY0035900-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0749AbuBakrRahbi/0749AbuBakrRahbi.IctiqadAhlSunna/0749AbuBakrRahbi.IctiqadAhlSunna.ShamAY0035900-ara1",
+      "size_bytes": 110456,
+      "checksum_sha256": "62a4f4995e40756d7709129bfacbc7f2ca2d576dc591d47628cf32b468be4d46",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "موسى بن محمد بن هجاد الزهراني"
+    }
+  ]
+}

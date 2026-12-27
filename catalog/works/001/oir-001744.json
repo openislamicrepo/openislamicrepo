@@ -1,0 +1,49 @@
+{
+  "id": "oir-001744",
+  "slug": "0392-ibn-ismail-misri-dhamm-riya",
+  "title": {
+    "canonical": "Dhamm Riya",
+    "ar": "ذم الرياء"
+  },
+  "author": {
+    "canonical": "Ibn Ismail al-Misri",
+    "ar": "ابن اسماعيل المصري"
+  },
+  "aliases": [],
+  "author_death_hijri": 392,
+  "author_death_ce": 1002,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0392IbnIsmacilMisri.DhammRiya.ShamAY0033642-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0392IbnIsmacilMisri/0392IbnIsmacilMisri.DhammRiya/0392IbnIsmacilMisri.DhammRiya.ShamAY0033642-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0392/0392IbnIsmacilMisri.DhammRiya.ShamAY0033642-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0392IbnIsmacilMisri/0392IbnIsmacilMisri.DhammRiya/0392IbnIsmacilMisri.DhammRiya.ShamAY0033642-ara1",
+      "size_bytes": 96703,
+      "checksum_sha256": "7dea983cb9b29cdb2cc733fa35d668fc13fed181d8c7b31102ffa6f402a86ef4",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. محمد با كريم محمد با عبد الله | الأولى 1416ه | دار البخاري للنشر والتوزيع، المدينة النبوية - بريدة"
+    }
+  ]
+}

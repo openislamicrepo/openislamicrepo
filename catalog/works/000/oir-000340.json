@@ -1,0 +1,72 @@
+{
+  "id": "oir-000340",
+  "slug": "0218-abd-ala-ghassani-nuskha",
+  "title": {
+    "canonical": "Nuskha",
+    "ar": "نسخة أبي مسهر"
+  },
+  "author": {
+    "canonical": "Abd Ala Ghassani",
+    "ar": "أبو مسهر"
+  },
+  "aliases": [],
+  "author_death_hijri": 218,
+  "author_death_ce": 833,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0218CabdAclaGhassani.Nuskha.JK000601-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0218CabdAclaGhassani/0218CabdAclaGhassani.Nuskha/0218CabdAclaGhassani.Nuskha.JK000601-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0218/0218CabdAclaGhassani.Nuskha.JK000601-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0218CabdAclaGhassani/0218CabdAclaGhassani.Nuskha/0218CabdAclaGhassani.Nuskha.JK000601-ara1",
+      "size_bytes": 45645,
+      "checksum_sha256": "ccbf424e672a568b7559d29975b4509e35baaf6528b5fa9bf9de2c63f032dad4",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مجدي فتحي السيد | طنطا | 1410 | دار الصحابة للتراث"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0218CabdAclaGhassani.Nuskha.Shamela0013185-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0218CabdAclaGhassani/0218CabdAclaGhassani.Nuskha/0218CabdAclaGhassani.Nuskha.Shamela0013185-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0218/0218CabdAclaGhassani.Nuskha.Shamela0013185-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0218CabdAclaGhassani/0218CabdAclaGhassani.Nuskha/0218CabdAclaGhassani.Nuskha.Shamela0013185-ara1",
+      "size_bytes": 48603,
+      "checksum_sha256": "d0da5993114a8a0da77225789e869593ce9cb210bcccc5ae0ba0ded780203e7b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مجدي فتحي السيد | دار الصحابة للتراث - طنطا"
+    }
+  ]
+}

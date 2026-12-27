@@ -1,0 +1,49 @@
+{
+  "id": "oir-000238",
+  "slug": "0181-ibn-mubarak-arbaun-hadithan",
+  "title": {
+    "canonical": "Arbaun Hadithan",
+    "ar": "الأربعون حديثا"
+  },
+  "author": {
+    "canonical": "Ibn Mubarak",
+    "ar": "ابن مبارك"
+  },
+  "aliases": [],
+  "author_death_hijri": 181,
+  "author_death_ce": 797,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0181IbnMubarak.ArbacunHadithan.ShamAY0033652-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0181IbnMubarak/0181IbnMubarak.ArbacunHadithan/0181IbnMubarak.ArbacunHadithan.ShamAY0033652-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0181/0181IbnMubarak.ArbacunHadithan.ShamAY0033652-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0181IbnMubarak/0181IbnMubarak.ArbacunHadithan/0181IbnMubarak.ArbacunHadithan.ShamAY0033652-ara1",
+      "size_bytes": 13890,
+      "checksum_sha256": "b8149c558f2e47c84fbdffa2c14365f25183083a317be49e7eeb62463cfb5f54",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد سعيد بن محمد حسن أحمد بخاري | الأولى، 2003 م | مكتبة الرشد - الرياض"
+    }
+  ]
+}

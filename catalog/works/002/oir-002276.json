@@ -1,0 +1,97 @@
+{
+  "id": "oir-002276",
+  "slug": "0449-abu-ala-maarri-risalat-malaika",
+  "title": {
+    "canonical": "Risalat Malaika",
+    "ar": "رسالة الملائكة"
+  },
+  "author": {
+    "canonical": "Abu al-Ala al-Maarri",
+    "ar": "أبو العلاء المعري"
+  },
+  "aliases": [
+    "رسالة الملائكة - نشرها الميمني كملحق في آخر كتابه (أبو العلاء وما إليه)"
+  ],
+  "author_death_hijri": 449,
+  "author_death_ce": 1057,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "grammar",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0449AbuCalaMacarri.RisalatMalaika.JK009294-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0449AbuCalaMacarri/0449AbuCalaMacarri.RisalatMalaika/0449AbuCalaMacarri.RisalatMalaika.JK009294-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0449/0449AbuCalaMacarri.RisalatMalaika.JK009294-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0449AbuCalaMacarri/0449AbuCalaMacarri.RisalatMalaika/0449AbuCalaMacarri.RisalatMalaika.JK009294-ara1",
+      "size_bytes": 36201,
+      "checksum_sha256": "b3b8b5aac695dd83d6f4b6ebf9a0aa492799d7902c203beec8bbbd1bed90a884",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد العزيز الميمني | بيروت / لبنان | 1424هـ-2003م | دار الكتب العلمية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0449AbuCalaMacarri.RisalatMalaika.Sham19Y0018276-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0449AbuCalaMacarri/0449AbuCalaMacarri.RisalatMalaika/0449AbuCalaMacarri.RisalatMalaika.Sham19Y0018276-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0449/0449AbuCalaMacarri.RisalatMalaika.Sham19Y0018276-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0449AbuCalaMacarri/0449AbuCalaMacarri.RisalatMalaika/0449AbuCalaMacarri.RisalatMalaika.Sham19Y0018276-ara1",
+      "size_bytes": 817131,
+      "checksum_sha256": "d214318784d173bedf70f5f7bda551b2fa5c8d169da1ceb4b207f8ad5b1ccf9b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "1412 ه - 1992 م. | دار صادر - بيروت"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0449AbuCalaMacarri.RisalatMalaika.Shamela0012817-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0449AbuCalaMacarri/0449AbuCalaMacarri.RisalatMalaika/0449AbuCalaMacarri.RisalatMalaika.Shamela0012817-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0449/0449AbuCalaMacarri.RisalatMalaika.Shamela0012817-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0449AbuCalaMacarri/0449AbuCalaMacarri.RisalatMalaika/0449AbuCalaMacarri.RisalatMalaika.Shamela0012817-ara1",
+      "size_bytes": 262791,
+      "checksum_sha256": "06b19fd825773d8c136ba9cea8ab4a368cf3f18a8236ac41089811433a75f5ae",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد العزيز الميمني | دار الكتب العلمية - بيروت / لبنان"
+    }
+  ]
+}

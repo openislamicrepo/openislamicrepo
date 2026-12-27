@@ -1,0 +1,75 @@
+{
+  "id": "oir-004190",
+  "slug": "0728-ibn-taymiyya-amrad-qulub",
+  "title": {
+    "canonical": "Amrad Qulub",
+    "ar": "أمراض القلوب وشفاؤها"
+  },
+  "author": {
+    "canonical": "Taqi al-Din ibn Taymiyya",
+    "ar": "تقي الدين ابن تيمية",
+    "tr": "Takıyyüddin İbn Teymiyye"
+  },
+  "aliases": [
+    "أمراض القلب وشفاؤها"
+  ],
+  "author_death_hijri": 728,
+  "author_death_ce": 1328,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tasawwuf",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0728IbnTaymiyya.AmradQulub.JK000079-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0728IbnTaymiyya/0728IbnTaymiyya.AmradQulub/0728IbnTaymiyya.AmradQulub.JK000079-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0728/0728IbnTaymiyya.AmradQulub.JK000079-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0728IbnTaymiyya/0728IbnTaymiyya.AmradQulub/0728IbnTaymiyya.AmradQulub.JK000079-ara1",
+      "size_bytes": 259916,
+      "checksum_sha256": "ae3b9088e4154c003baf07667e909ba3bfe88a8affffd7635c285f7aff8face1",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "القاهرة | 1399هـ | المطبعة السلفية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0728IbnTaymiyya.AmradQulub.Shamela0001512-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0728IbnTaymiyya/0728IbnTaymiyya.AmradQulub/0728IbnTaymiyya.AmradQulub.Shamela0001512-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0728/0728IbnTaymiyya.AmradQulub.Shamela0001512-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0728IbnTaymiyya/0728IbnTaymiyya.AmradQulub/0728IbnTaymiyya.AmradQulub.Shamela0001512-ara1",
+      "size_bytes": 260503,
+      "checksum_sha256": "ccfe8cf00036088ead4a03e35de23d53ad5622fada8c7a77d873001bc6c48fc3",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "المطبعة السلفية - القاهرة"
+    }
+  ]
+}

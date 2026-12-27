@@ -1,0 +1,74 @@
+{
+  "id": "oir-006706",
+  "slug": "1299-muhammad-ulaysh-maliki-minah-jalil",
+  "title": {
+    "canonical": "Minah Jalil",
+    "ar": "منح الجليل شرح على مختصر سيد خليل"
+  },
+  "author": {
+    "canonical": "Muhammad Ulaysh Maliki",
+    "ar": "محمد بن أحمد بن محمد عليش، أبو عبد الله المالكي"
+  },
+  "aliases": [
+    "منح الجليل شرح مختصر خليل"
+  ],
+  "author_death_hijri": 1299,
+  "author_death_ce": 1882,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1299MuhammadCulayshMaliki.MinahJalil.JK007132-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1299MuhammadCulayshMaliki/1299MuhammadCulayshMaliki.MinahJalil/1299MuhammadCulayshMaliki.MinahJalil.JK007132-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1299/1299MuhammadCulayshMaliki.MinahJalil.JK007132-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1299MuhammadCulayshMaliki/1299MuhammadCulayshMaliki.MinahJalil/1299MuhammadCulayshMaliki.MinahJalil.JK007132-ara1",
+      "size_bytes": 13141693,
+      "checksum_sha256": "4da14e92729854d2039cb98690e360af9328116ae4eec436e9e8e2b553a33a66",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "بيروت | 1409هـ - 1989م. | دار الفكر"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1299MuhammadCulayshMaliki.MinahJalil.Shamela0021614-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1299MuhammadCulayshMaliki/1299MuhammadCulayshMaliki.MinahJalil/1299MuhammadCulayshMaliki.MinahJalil.Shamela0021614-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1299/1299MuhammadCulayshMaliki.MinahJalil.Shamela0021614-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1299MuhammadCulayshMaliki/1299MuhammadCulayshMaliki.MinahJalil/1299MuhammadCulayshMaliki.MinahJalil.Shamela0021614-ara1",
+      "size_bytes": 14465258,
+      "checksum_sha256": "62bcf1e0811414cac1a408713b73da0950000c671586be70e59120a0f29e5222",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "1409هـ/1989م | دار الفكر - بيروت"
+    }
+  ]
+}

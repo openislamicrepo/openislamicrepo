@@ -1,0 +1,48 @@
+{
+  "id": "oir-002408",
+  "slug": "0460-abu-hasan-hanifi-zahid-hadith",
+  "title": {
+    "canonical": "Hadith",
+    "ar": "من حديث أبي الحسن مشرق بن عبد الله الحنيفي"
+  },
+  "author": {
+    "canonical": "Abu Hasan Hanifi Zahid",
+    "ar": "أبو الحسن مشرق بن عبد الله الفقيه الحنيفي الزاهد"
+  },
+  "aliases": [],
+  "author_death_hijri": 460,
+  "author_death_ce": 1068,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0460AbuHasanHanifiZahid.Hadith.ShamAY0032869-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0460AbuHasanHanifiZahid/0460AbuHasanHanifiZahid.Hadith/0460AbuHasanHanifiZahid.Hadith.ShamAY0032869-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0460/0460AbuHasanHanifiZahid.Hadith.ShamAY0032869-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0460AbuHasanHanifiZahid/0460AbuHasanHanifiZahid.Hadith/0460AbuHasanHanifiZahid.Hadith.ShamAY0032869-ara1",
+      "size_bytes": 52211,
+      "checksum_sha256": "91a93ce17c6b01ced56b143448339c61978c69859ba4bb266c5e6c0023cf3d40",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

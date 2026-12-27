@@ -1,0 +1,48 @@
+{
+  "id": "oir-007025",
+  "slug": "1338-tahir-jazairi-kafi-fi-lugha",
+  "title": {
+    "canonical": "Kafi Fi Lugha",
+    "ar": "الكافي في اللغة"
+  },
+  "author": {
+    "canonical": "Tahir Jazairi",
+    "ar": "طاهر الجزائري"
+  },
+  "aliases": [],
+  "author_death_hijri": 1338,
+  "author_death_ce": 1920,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "lexicography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1338TahirJazairi.KafiFiLugha.Hindawi069259172-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1338TahirJazairi/1338TahirJazairi.KafiFiLugha/1338TahirJazairi.KafiFiLugha.Hindawi069259172-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1338/1338TahirJazairi.KafiFiLugha.Hindawi069259172-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1338TahirJazairi/1338TahirJazairi.KafiFiLugha/1338TahirJazairi.KafiFiLugha.Hindawi069259172-ara1",
+      "size_bytes": 128815,
+      "checksum_sha256": "39a2b5780e2d90da38b5019683339c039694c78f7520fdac3a8e77dfb011cfa7",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

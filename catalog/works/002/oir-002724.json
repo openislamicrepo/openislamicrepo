@@ -1,0 +1,50 @@
+{
+  "id": "oir-002724",
+  "slug": "0505-ghazali-zad-akhirat",
+  "title": {
+    "canonical": "Zad Akhirat"
+  },
+  "author": {
+    "canonical": "Abu Hamid al-Ghazali",
+    "ar": "أبو حامد الغزالي",
+    "tr": "İmam Gazzâlî"
+  },
+  "aliases": [],
+  "author_death_hijri": 505,
+  "author_death_ce": 1111,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0505Ghazali.ZadAkhirat.AOCP202502141176-per1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0505Ghazali/0505Ghazali.ZadAkhirat/0505Ghazali.ZadAkhirat.AOCP202502141176-per1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0505/0505Ghazali.ZadAkhirat.AOCP202502141176-per1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0505Ghazali/0505Ghazali.ZadAkhirat/0505Ghazali.ZadAkhirat.AOCP202502141176-per1",
+      "size_bytes": 305305,
+      "checksum_sha256": "08b74ef203176617b357fab733ecf60ce30a797fab580385e33ff5975b2e80f6",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://search.worldcat.org/title/1235569381",
+      "uncorrected_ocr": true
+    }
+  ]
+}

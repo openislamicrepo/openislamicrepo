@@ -1,0 +1,72 @@
+{
+  "id": "oir-000294",
+  "slug": "0204-ibn-kalbi-jamharat-ansab",
+  "title": {
+    "canonical": "Jamharat Ansab",
+    "ar": "جمهرة أنساب العرب لابن الكلبي"
+  },
+  "author": {
+    "canonical": "Ibn al-Kalbi",
+    "ar": "ابن الكلبي"
+  },
+  "aliases": [
+    "جمهرة أنساب العرب"
+  ],
+  "author_death_hijri": 204,
+  "author_death_ce": 819,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0204IbnKalbi.JamharatAnsab.JK010504-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0204IbnKalbi/0204IbnKalbi.JamharatAnsab/0204IbnKalbi.JamharatAnsab.JK010504-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0204/0204IbnKalbi.JamharatAnsab.JK010504-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0204IbnKalbi/0204IbnKalbi.JamharatAnsab/0204IbnKalbi.JamharatAnsab.JK010504-ara1",
+      "size_bytes": 189952,
+      "checksum_sha256": "393fa02befb1af747b01335171ca87848755f3527f9ed265c6a572e118b421d4",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0204IbnKalbi.JamharatAnsab.Shamela0000504-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0204IbnKalbi/0204IbnKalbi.JamharatAnsab/0204IbnKalbi.JamharatAnsab.Shamela0000504-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0204/0204IbnKalbi.JamharatAnsab.Shamela0000504-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0204IbnKalbi/0204IbnKalbi.JamharatAnsab/0204IbnKalbi.JamharatAnsab.Shamela0000504-ara1",
+      "size_bytes": 190147,
+      "checksum_sha256": "d405191a0c1a9fb1e431d603bcb7fb0995506ff4a9ed7953bd08c1ac2690435b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

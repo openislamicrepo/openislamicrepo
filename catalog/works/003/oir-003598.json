@@ -1,0 +1,49 @@
+{
+  "id": "oir-003598",
+  "slug": "0643-ali-sakhawi-hidayat-murtab",
+  "title": {
+    "canonical": "Hidayat Murtab",
+    "ar": "هداية المرتاب وغاية الحفاظ والطلاب في تبيين متشابه الكتاب"
+  },
+  "author": {
+    "canonical": "Ali al-Sakhawi",
+    "ar": "علي السخاوي"
+  },
+  "aliases": [],
+  "author_death_hijri": 643,
+  "author_death_ce": 1245,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "ulum-al-quran",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0643CaliSakhawi.HidayatMurtab.Shamela0009831-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0643CaliSakhawi/0643CaliSakhawi.HidayatMurtab/0643CaliSakhawi.HidayatMurtab.Shamela0009831-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0643/0643CaliSakhawi.HidayatMurtab.Shamela0009831-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0643CaliSakhawi/0643CaliSakhawi.HidayatMurtab/0643CaliSakhawi.HidayatMurtab.Shamela0009831-ara1",
+      "size_bytes": 52759,
+      "checksum_sha256": "804a531ad43855ea58cfe12437cf21f2c16485f99f2ea6d9c7d5297c83a44272",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دار الغوثاني للدراسات القرآنية، دار الفكر"
+    }
+  ]
+}

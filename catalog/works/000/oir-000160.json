@@ -1,0 +1,70 @@
+{
+  "id": "oir-000160",
+  "slug": "0050-khirniq-bint-badr-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "ar": "ديوان الخرنق بنت بدر"
+  },
+  "author": {
+    "canonical": "Khirniq Bint Badr",
+    "ar": "الخرنق بنت بدر"
+  },
+  "aliases": [],
+  "author_death_hijri": 50,
+  "author_death_ce": 670,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0050KhirniqBintBadr.Diwan.JK007506-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0050KhirniqBintBadr/0050KhirniqBintBadr.Diwan/0050KhirniqBintBadr.Diwan.JK007506-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0050/0050KhirniqBintBadr.Diwan.JK007506-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0050KhirniqBintBadr/0050KhirniqBintBadr.Diwan/0050KhirniqBintBadr.Diwan.JK007506-ara1",
+      "size_bytes": 7328,
+      "checksum_sha256": "2d62edc7368323bd481ffb93f27323c94b3487d9d0d14467fa864667c0118562",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0050KhirniqBintBadr.Diwan.ShamAY0037827-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0050KhirniqBintBadr/0050KhirniqBintBadr.Diwan/0050KhirniqBintBadr.Diwan.ShamAY0037827-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0050/0050KhirniqBintBadr.Diwan.ShamAY0037827-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0050KhirniqBintBadr/0050KhirniqBintBadr.Diwan/0050KhirniqBintBadr.Diwan.ShamAY0037827-ara1",
+      "size_bytes": 7424,
+      "checksum_sha256": "429a2f0cc34ed4c029135014ceeaa02d29dbd166aa0b6a97a21aaac53b390440",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

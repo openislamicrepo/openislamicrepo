@@ -1,0 +1,49 @@
+{
+  "id": "oir-003384",
+  "slug": "0607-ibn-tabarzad-ahadith",
+  "title": {
+    "canonical": "Ahadith",
+    "ar": "أحاديث عن 19 من أصحاب ابن طبرزد"
+  },
+  "author": {
+    "canonical": "Ibn Tabarzad",
+    "ar": "ابن طبرزد"
+  },
+  "aliases": [],
+  "author_death_hijri": 607,
+  "author_death_ce": 1210,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0607IbnTabarzad.Ahadith.Shamela0009354-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0607IbnTabarzad/0607IbnTabarzad.Ahadith/0607IbnTabarzad.Ahadith.Shamela0009354-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0607/0607IbnTabarzad.Ahadith.Shamela0009354-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0607IbnTabarzad/0607IbnTabarzad.Ahadith/0607IbnTabarzad.Ahadith.Shamela0009354-ara1",
+      "size_bytes": 8005,
+      "checksum_sha256": "ee74464a260966385a1e7ef6f25178ea236727771b5055f9ac160c41fa60254a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مكتبة العبيكان، السعودية"
+    }
+  ]
+}

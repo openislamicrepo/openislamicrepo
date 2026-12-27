@@ -1,0 +1,48 @@
+{
+  "id": "oir-007006",
+  "slug": "1335-shibli-shumayyil-sharkh-bukhnir-ala-madhhab-darwin",
+  "title": {
+    "canonical": "Sharkh Bukhnir Ala Madhhab Darwin",
+    "ar": "شرح بخنر على مذهب داروِن"
+  },
+  "author": {
+    "canonical": "Shibli Shumayyil",
+    "ar": "شبلي شميل"
+  },
+  "aliases": [],
+  "author_death_hijri": 1335,
+  "author_death_ce": 1917,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1335ShibliShumayyil.SharkhBukhnirCalaMadhhabDarwin.Hindawi019395750-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1335ShibliShumayyil/1335ShibliShumayyil.SharkhBukhnirCalaMadhhabDarwin/1335ShibliShumayyil.SharkhBukhnirCalaMadhhabDarwin.Hindawi019395750-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1335/1335ShibliShumayyil.SharkhBukhnirCalaMadhhabDarwin.Hindawi019395750-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1335ShibliShumayyil/1335ShibliShumayyil.SharkhBukhnirCalaMadhhabDarwin/1335ShibliShumayyil.SharkhBukhnirCalaMadhhabDarwin.Hindawi019395750-ara1",
+      "size_bytes": 425168,
+      "checksum_sha256": "ec6f12bb8f7eca4ffdc121ceb765c35ae016584d9f637da34c7500704b76e72d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

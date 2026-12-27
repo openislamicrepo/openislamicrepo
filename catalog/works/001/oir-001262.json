@@ -1,0 +1,50 @@
+{
+  "id": "oir-001262",
+  "slug": "0335-suli-qita-nadira",
+  "title": {
+    "canonical": "Qita Nadira",
+    "ar": "قطعة نادرة من كتاب الأوراق"
+  },
+  "author": {
+    "canonical": "al-Suli",
+    "ar": "الصولي"
+  },
+  "aliases": [],
+  "author_death_hijri": 335,
+  "author_death_ce": 947,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0335Suli.QitcaNadira.Kraken220410202734-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0335Suli/0335Suli.QitcaNadira/0335Suli.QitcaNadira.Kraken220410202734-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0335/0335Suli.QitcaNadira.Kraken220410202734-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0335Suli/0335Suli.QitcaNadira/0335Suli.QitcaNadira.Kraken220410202734-ara1",
+      "size_bytes": 118010,
+      "checksum_sha256": "a456ac009263c7c411790d2961ed16d6060c5f2e2bc2a688cfc29f682712d8ad",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/1145628352",
+      "uncorrected_ocr": true
+    }
+  ]
+}

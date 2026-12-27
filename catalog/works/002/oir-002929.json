@@ -1,0 +1,74 @@
+{
+  "id": "oir-002929",
+  "slug": "0544-qadi-iyad-mashariq-anwar",
+  "title": {
+    "canonical": "Mashariq Anwar",
+    "ar": "مشارق الأنوار على صحاح الآثار"
+  },
+  "author": {
+    "canonical": "al-Qadi Iyad",
+    "ar": "القاضي عياض"
+  },
+  "aliases": [
+    "مشارق الأنوار"
+  ],
+  "author_death_hijri": 544,
+  "author_death_ce": 1149,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0544QadiCiyad.MashariqAnwar.Shamela0010527-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0544QadiCiyad/0544QadiCiyad.MashariqAnwar/0544QadiCiyad.MashariqAnwar.Shamela0010527-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0544/0544QadiCiyad.MashariqAnwar.Shamela0010527-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0544QadiCiyad/0544QadiCiyad.MashariqAnwar/0544QadiCiyad.MashariqAnwar.Shamela0010527-ara1.completed",
+      "size_bytes": 3961947,
+      "checksum_sha256": "9c04688dab414a8398d8a6665fd9996cd264cd1de14a6cf0bbb8166c0d26c7bb",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/1103838159 | المكتبة العتيقة ودار التراث"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0544QadiCiyad.MashariqAnwar.JK000953-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0544QadiCiyad/0544QadiCiyad.MashariqAnwar/0544QadiCiyad.MashariqAnwar.JK000953-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0544/0544QadiCiyad.MashariqAnwar.JK000953-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0544QadiCiyad/0544QadiCiyad.MashariqAnwar/0544QadiCiyad.MashariqAnwar.JK000953-ara1",
+      "size_bytes": 3939160,
+      "checksum_sha256": "3eddf6e88f3ba2accb4d0dea8d1b898578cbc60f286f78fe04666b6a971cb9da",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "المكتبة العتيقة ودار التراث"
+    }
+  ]
+}

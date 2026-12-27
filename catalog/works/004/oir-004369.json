@@ -1,0 +1,72 @@
+{
+  "id": "oir-004369",
+  "slug": "0738-ibn-abd-rahim-sharaf-din-hamawi-nasikh-quran",
+  "title": {
+    "canonical": "Nasikh Quran",
+    "ar": "!ناسخ القرآن العزيز ومنسوخه"
+  },
+  "author": {
+    "canonical": "Ibn Abd Rahim Sharaf Din Hamawi",
+    "ar": "ابن البارزي"
+  },
+  "aliases": [],
+  "author_death_hijri": 738,
+  "author_death_ce": 1338,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "ulum-al-quran",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0738IbnCabdRahimSharafDinHamawi.NasikhQuran.JK000454-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0738IbnCabdRahimSharafDinHamawi/0738IbnCabdRahimSharafDinHamawi.NasikhQuran/0738IbnCabdRahimSharafDinHamawi.NasikhQuran.JK000454-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0738/0738IbnCabdRahimSharafDinHamawi.NasikhQuran.JK000454-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0738IbnCabdRahimSharafDinHamawi/0738IbnCabdRahimSharafDinHamawi.NasikhQuran/0738IbnCabdRahimSharafDinHamawi.NasikhQuran.JK000454-ara1",
+      "size_bytes": 46909,
+      "checksum_sha256": "45eeee5decb855adee9bddd9cdf239664552111faa0a8e988dc3c8e49f70f860",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. حاتم صالح الضامن | بيروت | 1405 | مؤسسة الرسالة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0738IbnCabdRahimSharafDinHamawi.NasikhQuran.Shamela0002209-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0738IbnCabdRahimSharafDinHamawi/0738IbnCabdRahimSharafDinHamawi.NasikhQuran/0738IbnCabdRahimSharafDinHamawi.NasikhQuran.Shamela0002209-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0738/0738IbnCabdRahimSharafDinHamawi.NasikhQuran.Shamela0002209-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0738IbnCabdRahimSharafDinHamawi/0738IbnCabdRahimSharafDinHamawi.NasikhQuran/0738IbnCabdRahimSharafDinHamawi.NasikhQuran.Shamela0002209-ara1",
+      "size_bytes": 42684,
+      "checksum_sha256": "60564ff544c6fffb7ad830982a20a28dafe6167754a0d0a330f0a60afd3c2a86",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "حاتم صالح الضامن | مؤسسة الرسالة"
+    }
+  ]
+}

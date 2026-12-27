@@ -1,0 +1,72 @@
+{
+  "id": "oir-002019",
+  "slug": "0421-abu-sad-abi-nathr-durr",
+  "title": {
+    "canonical": "Nathr Durr",
+    "ar": "نثر الدر"
+  },
+  "author": {
+    "canonical": "Abu Sad al-Abi",
+    "ar": "أبو سعد الآبي"
+  },
+  "aliases": [],
+  "author_death_hijri": 421,
+  "author_death_ce": 1030,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0421AbuSacdAbi.NathrDurr.Shamela0007853-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0421AbuSacdAbi/0421AbuSacdAbi.NathrDurr/0421AbuSacdAbi.NathrDurr.Shamela0007853-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0421/0421AbuSacdAbi.NathrDurr.Shamela0007853-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0421AbuSacdAbi/0421AbuSacdAbi.NathrDurr/0421AbuSacdAbi.NathrDurr.Shamela0007853-ara1.completed",
+      "size_bytes": 3633402,
+      "checksum_sha256": "5d930373883feda2ef84eb528aaa3f58371fb91f4cd521e3ee5bf79a9021d55f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/63665453 | خالد عبد الغني محفوط | دار الكتب العلمية - بيروت /لبنان"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0421AbuSacdAbi.NathrDurr.JK009302-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0421AbuSacdAbi/0421AbuSacdAbi.NathrDurr/0421AbuSacdAbi.NathrDurr.JK009302-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0421/0421AbuSacdAbi.NathrDurr.JK009302-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0421AbuSacdAbi/0421AbuSacdAbi.NathrDurr/0421AbuSacdAbi.NathrDurr.JK009302-ara1",
+      "size_bytes": 3709567,
+      "checksum_sha256": "2f090e250df4bd08a3781c11ad074eaa8558d22cafd3eba9aa3e07d4ab02c8c4",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "خالد عبد الغني محفوط | بيروت /لبنان | 1424هـ - 2004م | دار الكتب العلمية"
+    }
+  ]
+}

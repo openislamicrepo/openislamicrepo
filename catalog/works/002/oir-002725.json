@@ -1,0 +1,74 @@
+{
+  "id": "oir-002725",
+  "slug": "0505-ibn-hamza-taj-qurra-kirmani-asrar-tikrar",
+  "title": {
+    "canonical": "Asrar Tikrar",
+    "ar": "أسرار التكرار في القرآن المسمى البرهان في توجيه متشابه القرآن لما فيه من الحجة والبيان"
+  },
+  "author": {
+    "canonical": "Ibn Hamza Taj Qurra Kirmani",
+    "ar": "محمود بن حمزة بن نصر، أبو القاسم برهان الدين الكرماني"
+  },
+  "aliases": [
+    "أسرار التكرار في القرآن"
+  ],
+  "author_death_hijri": 505,
+  "author_death_ce": 1112,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "ulum-al-quran",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0505IbnHamzaTajQurraKirmani.AsrarTikrar.Shamela0003580-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0505IbnHamzaTajQurraKirmani/0505IbnHamzaTajQurraKirmani.AsrarTikrar/0505IbnHamzaTajQurraKirmani.AsrarTikrar.Shamela0003580-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0505/0505IbnHamzaTajQurraKirmani.AsrarTikrar.Shamela0003580-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0505IbnHamzaTajQurraKirmani/0505IbnHamzaTajQurraKirmani.AsrarTikrar/0505IbnHamzaTajQurraKirmani.AsrarTikrar.Shamela0003580-ara1",
+      "size_bytes": 332360,
+      "checksum_sha256": "dfab41b44e8d602a42884d466123d57fe71b2843ed0ee9875a525561d0c9a312",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد القادر أحمد عطا | دار الفضيلة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0505IbnHamzaTajQurraKirmani.AsrarTikrar.JK000463-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0505IbnHamzaTajQurraKirmani/0505IbnHamzaTajQurraKirmani.AsrarTikrar/0505IbnHamzaTajQurraKirmani.AsrarTikrar.JK000463-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0505/0505IbnHamzaTajQurraKirmani.AsrarTikrar.JK000463-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0505IbnHamzaTajQurraKirmani/0505IbnHamzaTajQurraKirmani.AsrarTikrar/0505IbnHamzaTajQurraKirmani.AsrarTikrar.JK000463-ara1",
+      "size_bytes": 351016,
+      "checksum_sha256": "601f41639980814566bb99dfe366eae54df07e8677039616d47fe26674294986",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد القادر احمد عطا | القاهرة | 1396 | دار الاعتصام"
+    }
+  ]
+}

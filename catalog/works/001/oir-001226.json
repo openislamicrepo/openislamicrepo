@@ -1,0 +1,71 @@
+{
+  "id": "oir-001226",
+  "slug": "0331-ibn-mukhallad-attar-fawaid",
+  "title": {
+    "canonical": "Fawaid",
+    "ar": "فوائد محمد بن مخلد"
+  },
+  "author": {
+    "canonical": "Ibn Mukhallad Attar",
+    "ar": "أبو عبد الله محمد بن مخلد بن حفص العطار الدوري البغدادي"
+  },
+  "aliases": [],
+  "author_death_hijri": 331,
+  "author_death_ce": 943,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0331IbnMukhalladCattar.Fawaid.JK011584-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0331IbnMukhalladCattar/0331IbnMukhalladCattar.Fawaid/0331IbnMukhalladCattar.Fawaid.JK011584-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0331/0331IbnMukhalladCattar.Fawaid.JK011584-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0331IbnMukhalladCattar/0331IbnMukhalladCattar.Fawaid/0331IbnMukhalladCattar.Fawaid.JK011584-ara1",
+      "size_bytes": 23727,
+      "checksum_sha256": "8a282eff7f6387740f0c7625f3630841b1718c096d9aa94eeb6da2b65d2f5e4b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0331IbnMukhalladCattar.Fawaid.Shamela0001305-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0331IbnMukhalladCattar/0331IbnMukhalladCattar.Fawaid/0331IbnMukhalladCattar.Fawaid.Shamela0001305-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0331/0331IbnMukhalladCattar.Fawaid.Shamela0001305-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0331IbnMukhalladCattar/0331IbnMukhalladCattar.Fawaid/0331IbnMukhalladCattar.Fawaid.Shamela0001305-ara1",
+      "size_bytes": 24819,
+      "checksum_sha256": "9977732c359578a5fb2bf13b8ca3991f0cef0ba26f85cae353509bad49601d8a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "صلاح عايض الشلاحي | مطبعة الفتح - مصر"
+    }
+  ]
+}

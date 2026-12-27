@@ -1,0 +1,70 @@
+{
+  "id": "oir-001118",
+  "slug": "0320-hakim-tirmidhi-aql-wa-hawa",
+  "title": {
+    "canonical": "Aql Wa Hawa",
+    "ar": "العقل والهوى"
+  },
+  "author": {
+    "canonical": "al-Hakim al-Tirmidhi",
+    "ar": "الحكيم الترمذي"
+  },
+  "aliases": [],
+  "author_death_hijri": 320,
+  "author_death_ce": 932,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "philosophy",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0320HakimTirmidhi.CaqlWaHawa.JK010652-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0320HakimTirmidhi/0320HakimTirmidhi.CaqlWaHawa/0320HakimTirmidhi.CaqlWaHawa.JK010652-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0320/0320HakimTirmidhi.CaqlWaHawa.JK010652-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0320HakimTirmidhi/0320HakimTirmidhi.CaqlWaHawa/0320HakimTirmidhi.CaqlWaHawa.JK010652-ara1",
+      "size_bytes": 40428,
+      "checksum_sha256": "1bef9b4b30657775efb5379dfca4f3491df22e88d7c732106f5b19fe45194a1f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0320HakimTirmidhi.CaqlWaHawa.Shamela0000652-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0320HakimTirmidhi/0320HakimTirmidhi.CaqlWaHawa/0320HakimTirmidhi.CaqlWaHawa.Shamela0000652-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0320/0320HakimTirmidhi.CaqlWaHawa.Shamela0000652-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0320HakimTirmidhi/0320HakimTirmidhi.CaqlWaHawa/0320HakimTirmidhi.CaqlWaHawa.Shamela0000652-ara1",
+      "size_bytes": 40803,
+      "checksum_sha256": "a871fb12f088ef7ed60f303d4111a00bb3b0cf5694ae2c36f5239d27e1740984",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

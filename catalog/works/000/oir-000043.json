@@ -1,0 +1,73 @@
+{
+  "id": "oir-000043",
+  "slug": "0333-abu-mansur-al-maturidi-tawilat-ahl-al-sunna",
+  "title": {
+    "canonical": "Tawilat Ahl al-Sunna",
+    "ar": "تأويلات أهل السنة",
+    "tr": "Te'vîlâtü Ehli's-Sünne",
+    "en": "The Tafsir of al-Maturidi"
+  },
+  "author": {
+    "canonical": "Abu Mansur al-Maturidi",
+    "ar": "أبو منصور الماتريدي",
+    "tr": "İmam Ebû Mansûr el-Mâtürîdî"
+  },
+  "aliases": [],
+  "author_death_hijri": 333,
+  "author_death_ce": 944,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tafsir",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0333AbuMansurMaturidi.Tafsir.Tafsir02094-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0333AbuMansurMaturidi/0333AbuMansurMaturidi.Tafsir/0333AbuMansurMaturidi.Tafsir.Tafsir02094-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0333/0333AbuMansurMaturidi.Tafsir.Tafsir02094-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0333AbuMansurMaturidi/0333AbuMansurMaturidi.Tafsir/0333AbuMansurMaturidi.Tafsir.Tafsir02094-ara1",
+      "size_bytes": 13907136,
+      "checksum_sha256": "2c2e96e1f53f8d51c0e9fee981f61dd68bdb8d88ba35c92d9a1a49237ce3ab54",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0333AbuMansurMaturidi.Tafsir.Shamela0095590-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0333AbuMansurMaturidi/0333AbuMansurMaturidi.Tafsir/0333AbuMansurMaturidi.Tafsir.Shamela0095590-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0333/0333AbuMansurMaturidi.Tafsir.Shamela0095590-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0333AbuMansurMaturidi/0333AbuMansurMaturidi.Tafsir/0333AbuMansurMaturidi.Tafsir.Shamela0095590-ara1",
+      "size_bytes": 15486479,
+      "checksum_sha256": "a3a2c089655fabae9e5b0e8414c989999b7199cfeca29495f3a6771f9e76f9ed",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. مجدي باسلوم | دار الكتب العلمية - بيروت، لبنان"
+    }
+  ]
+}

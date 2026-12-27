@@ -1,0 +1,73 @@
+{
+  "id": "oir-005595",
+  "slug": "0911-suyuti-sharh-sudur",
+  "title": {
+    "canonical": "Sharh Sudur",
+    "ar": "شرح الصدور بشرح حال الموتى والقبور"
+  },
+  "author": {
+    "canonical": "Jalal al-Din al-Suyuti",
+    "ar": "جلال الدين السيوطي",
+    "tr": "Celâleddin es-Süyûtî"
+  },
+  "aliases": [],
+  "author_death_hijri": 911,
+  "author_death_ce": 1505,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0911Suyuti.SharhSudur.JK001227-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0911Suyuti/0911Suyuti.SharhSudur/0911Suyuti.SharhSudur.JK001227-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0911/0911Suyuti.SharhSudur.JK001227-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0911Suyuti/0911Suyuti.SharhSudur/0911Suyuti.SharhSudur.JK001227-ara1",
+      "size_bytes": 825645,
+      "checksum_sha256": "f80d6f639c2bcb82f5b6068b2f172c40d9132bbef1a26d7f9b496f992bc5bbb3",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد المجيد طعمة حلبي | لبنان | 1417هـ - 1996م | دار المعرفة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0911Suyuti.SharhSudur.Shamela0006485-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0911Suyuti/0911Suyuti.SharhSudur/0911Suyuti.SharhSudur.Shamela0006485-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0911/0911Suyuti.SharhSudur.Shamela0006485-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0911Suyuti/0911Suyuti.SharhSudur/0911Suyuti.SharhSudur.Shamela0006485-ara1",
+      "size_bytes": 837019,
+      "checksum_sha256": "2ac3d8c559f63511f239dca6240dfb88ed86845a14fa0498bed4ca170db29fc8",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد المجيد طعمة حلبي | دار المعرفة - لبنان"
+    }
+  ]
+}

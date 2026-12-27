@@ -1,0 +1,97 @@
+{
+  "id": "oir-004381",
+  "slug": "0740-ibn-dawud-hilli-rijal",
+  "title": {
+    "canonical": "Rijal",
+    "ar": "الرجال لابن داود"
+  },
+  "author": {
+    "canonical": "Ibn Dawud Hilli",
+    "ar": "ابن داوود الحلي"
+  },
+  "aliases": [
+    "رجال ابن داود"
+  ],
+  "author_death_hijri": 740,
+  "author_death_ce": 1340,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "rijal",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0740IbnDawudHilli.Rijal.Masaha004647-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0740IbnDawudHilli/0740IbnDawudHilli.Rijal/0740IbnDawudHilli.Rijal.Masaha004647-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0740/0740IbnDawudHilli.Rijal.Masaha004647-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0740IbnDawudHilli/0740IbnDawudHilli.Rijal/0740IbnDawudHilli.Rijal.Masaha004647-ara1.completed",
+      "size_bytes": 551909,
+      "checksum_sha256": "b1c1ef82344dddc311e213ab9b6295663d9add345fac940505b24ef3dd5ed084",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://worldcat.org/en/title/235973300 | جامعة طهران"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0740IbnDawudHilli.Rijal.Shia002941-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0740IbnDawudHilli/0740IbnDawudHilli.Rijal/0740IbnDawudHilli.Rijal.Shia002941-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0740/0740IbnDawudHilli.Rijal.Shia002941-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0740IbnDawudHilli/0740IbnDawudHilli.Rijal/0740IbnDawudHilli.Rijal.Shia002941-ara1",
+      "size_bytes": 535317,
+      "checksum_sha256": "ddebb74430019563ebc00a2d8a0ef0f2008f5762240b659f0bca14d5d6cb885b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "تحقيق وتقديم : السيد محمد صادق آل بحر العلوم | 1392 - 1972 م"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0740IbnDawudHilli.Rijal.Zaydiyya0000187-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0740IbnDawudHilli/0740IbnDawudHilli.Rijal/0740IbnDawudHilli.Rijal.Zaydiyya0000187-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0740/0740IbnDawudHilli.Rijal.Zaydiyya0000187-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0740IbnDawudHilli/0740IbnDawudHilli.Rijal/0740IbnDawudHilli.Rijal.Zaydiyya0000187-ara1",
+      "size_bytes": 628063,
+      "checksum_sha256": "6f994c9626044bdaa1fca8ada20ad4ac870c4509b6c74a3adbba23b1c8a2ac8f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "منشورات المطبعة الحيدرية - النجف"
+    }
+  ]
+}

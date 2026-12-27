@@ -1,0 +1,49 @@
+{
+  "id": "oir-001357",
+  "slug": "0351-abu-tayyib-lughawi-ittiba",
+  "title": {
+    "canonical": "Ittiba",
+    "ar": "الإتباع"
+  },
+  "author": {
+    "canonical": "Abu al-Tayyib al-Lughawi",
+    "ar": "أبو الطيب اللغوي"
+  },
+  "aliases": [],
+  "author_death_hijri": 351,
+  "author_death_ce": 962,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "lexicography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0351AbuTayyibLughawi.Ittibac.Shamela0037469-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0351AbuTayyibLughawi/0351AbuTayyibLughawi.Ittibac/0351AbuTayyibLughawi.Ittibac.Shamela0037469-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0351/0351AbuTayyibLughawi.Ittibac.Shamela0037469-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0351AbuTayyibLughawi/0351AbuTayyibLughawi.Ittibac/0351AbuTayyibLughawi.Ittibac.Shamela0037469-ara1",
+      "size_bytes": 49741,
+      "checksum_sha256": "99bd07615dd828b4fa7900ec33c7a150514d13e7f7d6f601b9e7b588b2732d5e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عز الدين التنوخي | 1380 هـ - 1961 م | مجمع اللغة العربية، دمشق"
+    }
+  ]
+}

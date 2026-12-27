@@ -1,0 +1,49 @@
+{
+  "id": "oir-004924",
+  "slug": "0805-abd-karim-jili-kamalat-ilahiyya",
+  "title": {
+    "canonical": "Kamalat Ilahiyya",
+    "ar": "الكمالات الالاهية في الصفات المحمدية"
+  },
+  "author": {
+    "canonical": "Abd al-Karim ibn Ibrahim al-Jili",
+    "ar": "عبد الكريم بن ابراهيم الجيلي"
+  },
+  "aliases": [],
+  "author_death_hijri": 805,
+  "author_death_ce": 1403,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0805CabdKarimJili.KamalatIlahiyya.AOCP20251104099-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0805CabdKarimJili/0805CabdKarimJili.KamalatIlahiyya/0805CabdKarimJili.KamalatIlahiyya.AOCP20251104099-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0805/0805CabdKarimJili.KamalatIlahiyya.AOCP20251104099-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0805CabdKarimJili/0805CabdKarimJili.KamalatIlahiyya/0805CabdKarimJili.KamalatIlahiyya.AOCP20251104099-ara1",
+      "size_bytes": 398490,
+      "checksum_sha256": "ff43ebcec1044bcffd68e1c3d8c2202f5d8db4b69692c0c14a9ed262f586e71f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "uncorrected_ocr": true
+    }
+  ]
+}

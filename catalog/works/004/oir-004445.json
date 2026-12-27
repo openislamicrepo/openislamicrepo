@@ -1,0 +1,50 @@
+{
+  "id": "oir-004445",
+  "slug": "0748-dhahabi-dhikr-fi-jarh",
+  "title": {
+    "canonical": "Dhikr Fi Jarh",
+    "ar": "ذكر من يعتمد قوله في الجرح والتعديل"
+  },
+  "author": {
+    "canonical": "Shams al-Din al-Dhahabi",
+    "ar": "شمس الدين الذهبي",
+    "tr": "Şemseddin ez-Zehebî"
+  },
+  "aliases": [],
+  "author_death_hijri": 748,
+  "author_death_ce": 1348,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "rijal",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0748Dhahabi.DhikrFiJarh.Shamela0026112-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0748Dhahabi/0748Dhahabi.DhikrFiJarh/0748Dhahabi.DhikrFiJarh.Shamela0026112-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0748/0748Dhahabi.DhikrFiJarh.Shamela0026112-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0748Dhahabi/0748Dhahabi.DhikrFiJarh/0748Dhahabi.DhikrFiJarh.Shamela0026112-ara1",
+      "size_bytes": 72841,
+      "checksum_sha256": "f8b0c2df2229d88bc1f0c20872abaf3b4b518c0e8fa35be3c31c6fb90feb730f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الفتاح أبو غدة | دار البشائر - بيروت"
+    }
+  ]
+}

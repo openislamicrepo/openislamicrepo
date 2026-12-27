@@ -1,0 +1,71 @@
+{
+  "id": "oir-003740",
+  "slug": "0658-ibn-abbar-itab-kitab",
+  "title": {
+    "canonical": "Itab Kitab",
+    "ar": "إعتاب الكتاب"
+  },
+  "author": {
+    "canonical": "Ibn al-Abbar",
+    "ar": "ابن الأبار"
+  },
+  "aliases": [],
+  "author_death_hijri": 658,
+  "author_death_ce": 1260,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0658IbnAbbar.IctabKitab.JK010583-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0658IbnAbbar/0658IbnAbbar.IctabKitab/0658IbnAbbar.IctabKitab.JK010583-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0658/0658IbnAbbar.IctabKitab.JK010583-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0658IbnAbbar/0658IbnAbbar.IctabKitab/0658IbnAbbar.IctabKitab.JK010583-ara1",
+      "size_bytes": 317745,
+      "checksum_sha256": "70a93475a4671edd4403d3c3e46cf12b73b34283cd448c3b910d5a57df134551",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0658IbnAbbar.IctabKitab.Shamela0008190-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0658IbnAbbar/0658IbnAbbar.IctabKitab/0658IbnAbbar.IctabKitab.Shamela0008190-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0658/0658IbnAbbar.IctabKitab.Shamela0008190-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0658IbnAbbar/0658IbnAbbar.IctabKitab/0658IbnAbbar.IctabKitab.Shamela0008190-ara1",
+      "size_bytes": 320257,
+      "checksum_sha256": "0e6484099fbcabc24af1c328a98938911c54e9cbb223aea1ee6cb1cd0c8a3417",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الدكتور صالح الأشتر | مطبوعات مجمع اللغة العربية بدمشق"
+    }
+  ]
+}

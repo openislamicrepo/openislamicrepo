@@ -1,0 +1,49 @@
+{
+  "id": "oir-000628",
+  "slug": "0261-khassaf-nafaqat",
+  "title": {
+    "canonical": "Nafaqat"
+  },
+  "author": {
+    "canonical": "al-Khassaf",
+    "ar": "الخصاف"
+  },
+  "aliases": [],
+  "author_death_hijri": 261,
+  "author_death_ce": 875,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0261Khassaf.Nafaqat.Kraken220410202732-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0261Khassaf/0261Khassaf.Nafaqat/0261Khassaf.Nafaqat.Kraken220410202732-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0261/0261Khassaf.Nafaqat.Kraken220410202732-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0261Khassaf/0261Khassaf.Nafaqat/0261Khassaf.Nafaqat.Kraken220410202732-ara1",
+      "size_bytes": 357380,
+      "checksum_sha256": "4582bd020f01f3d60496c10c057f63ead38d137651c367f8b865bcae5b66bfeb",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/4770034056",
+      "uncorrected_ocr": true
+    }
+  ]
+}

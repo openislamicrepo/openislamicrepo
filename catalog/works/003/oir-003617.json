@@ -1,0 +1,71 @@
+{
+  "id": "oir-003617",
+  "slug": "0643-diya-din-maqdisi-ittiba-sunan",
+  "title": {
+    "canonical": "Ittiba Sunan",
+    "ar": "اتباع السنن واجتناب البدع"
+  },
+  "author": {
+    "canonical": "Diya al-Din al-Maqdisi",
+    "ar": "ضياء الدين المقدسي"
+  },
+  "aliases": [],
+  "author_death_hijri": 643,
+  "author_death_ce": 1245,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0643DiyaDinMaqdisi.IttibacSunan.JK010136-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0643DiyaDinMaqdisi/0643DiyaDinMaqdisi.IttibacSunan/0643DiyaDinMaqdisi.IttibacSunan.JK010136-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0643/0643DiyaDinMaqdisi.IttibacSunan.JK010136-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0643DiyaDinMaqdisi/0643DiyaDinMaqdisi.IttibacSunan/0643DiyaDinMaqdisi.IttibacSunan.JK010136-ara1",
+      "size_bytes": 39615,
+      "checksum_sha256": "0bab656c779080afddc75992a447018f0290f5986ff6555119b16e3518a9fc7b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0643DiyaDinMaqdisi.IttibacSunan.Shamela0000178-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0643DiyaDinMaqdisi/0643DiyaDinMaqdisi.IttibacSunan/0643DiyaDinMaqdisi.IttibacSunan.Shamela0000178-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0643/0643DiyaDinMaqdisi.IttibacSunan.Shamela0000178-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0643DiyaDinMaqdisi/0643DiyaDinMaqdisi.IttibacSunan/0643DiyaDinMaqdisi.IttibacSunan.Shamela0000178-ara1",
+      "size_bytes": 40581,
+      "checksum_sha256": "0c394cca6f4d0a05240d5a2aa3ef3e876f4ac5f7b087a98978fcf96b45fbf45c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد بدر الدين القهوجي، محمد الأرناؤوط | دار ابن كثير، دمشق - بيروت"
+    }
+  ]
+}

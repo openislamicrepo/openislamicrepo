@@ -1,0 +1,50 @@
+{
+  "id": "oir-004451",
+  "slug": "0748-dhahabi-ithbat-shafaa",
+  "title": {
+    "canonical": "Ithbat Shafaa",
+    "ar": "إثبات الشفاعة"
+  },
+  "author": {
+    "canonical": "Shams al-Din al-Dhahabi",
+    "ar": "شمس الدين الذهبي",
+    "tr": "Şemseddin ez-Zehebî"
+  },
+  "aliases": [],
+  "author_death_hijri": 748,
+  "author_death_ce": 1348,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0748Dhahabi.IthbatShafaca.Shamela0026890-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0748Dhahabi/0748Dhahabi.IthbatShafaca/0748Dhahabi.IthbatShafaca.Shamela0026890-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0748/0748Dhahabi.IthbatShafaca.Shamela0026890-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0748Dhahabi/0748Dhahabi.IthbatShafaca/0748Dhahabi.IthbatShafaca.Shamela0026890-ara1",
+      "size_bytes": 70259,
+      "checksum_sha256": "8b1e2974ffbe6d935aacb4a20a94eacb805902f64ae4f2494e3901b450e7fd82",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "إبراهيم باجس عبد المجيد | أضواء السلف"
+    }
+  ]
+}

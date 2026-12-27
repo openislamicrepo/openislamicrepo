@@ -1,0 +1,71 @@
+{
+  "id": "oir-000356",
+  "slug": "0224-qasim-ibn-sallam-fadail-quran",
+  "title": {
+    "canonical": "Fadail Quran",
+    "ar": "فضائل القرآن للقاسم بن سلام"
+  },
+  "author": {
+    "canonical": "al-Qasim ibn Sallam",
+    "ar": "القاسم بن سلام"
+  },
+  "aliases": [],
+  "author_death_hijri": 224,
+  "author_death_ce": 839,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "ulum-al-quran",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0224QasimIbnSallam.FadailQuran.Shamela0012524-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0224QasimIbnSallam/0224QasimIbnSallam.FadailQuran/0224QasimIbnSallam.FadailQuran.Shamela0012524-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0224/0224QasimIbnSallam.FadailQuran.Shamela0012524-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0224QasimIbnSallam/0224QasimIbnSallam.FadailQuran/0224QasimIbnSallam.FadailQuran.Shamela0012524-ara1",
+      "size_bytes": 391743,
+      "checksum_sha256": "be9c7e3ae811bf0a82cc7119d451e8c4cfb25c73a760bd5d6b9748e9685db07a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مروان العطية، ومحسن خرابة، ووفاء تقي الدين | دار ابن كثير (دمشق - بيروت)"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0224QasimIbnSallam.FadailQuran.JK011565-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0224QasimIbnSallam/0224QasimIbnSallam.FadailQuran/0224QasimIbnSallam.FadailQuran.JK011565-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0224/0224QasimIbnSallam.FadailQuran.JK011565-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0224QasimIbnSallam/0224QasimIbnSallam.FadailQuran/0224QasimIbnSallam.FadailQuran.JK011565-ara1",
+      "size_bytes": 430187,
+      "checksum_sha256": "d6954d27a21db3c0d1643521dfceac5511c573f2bf02360d647f173458a36e65",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

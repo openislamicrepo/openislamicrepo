@@ -1,0 +1,73 @@
+{
+  "id": "oir-003866",
+  "slug": "0676-ibn-hasan-muhaqqiq-hilli-rasail-tisa",
+  "title": {
+    "canonical": "Rasail Tisa",
+    "ar": "الرسائل التسع"
+  },
+  "author": {
+    "canonical": "Ibn al-Hasan al-Muhaqqiq al-Hilli",
+    "ar": "ابن الحسن المحققق الحلي"
+  },
+  "aliases": [
+    "الرسائل التسع (للمحقق الحلي)"
+  ],
+  "author_death_hijri": 676,
+  "author_death_ce": 1277,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0676IbnHasanMuhaqqiqHilli.RasailTisac.Shia000053-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0676IbnHasanMuhaqqiqHilli/0676IbnHasanMuhaqqiqHilli.RasailTisac/0676IbnHasanMuhaqqiqHilli.RasailTisac.Shia000053-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0676/0676IbnHasanMuhaqqiqHilli.RasailTisac.Shia000053-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0676IbnHasanMuhaqqiqHilli/0676IbnHasanMuhaqqiqHilli.RasailTisac/0676IbnHasanMuhaqqiqHilli.RasailTisac.Shia000053-ara1",
+      "size_bytes": 544250,
+      "checksum_sha256": "a6fe7abc2ca032497d4e4e3ef91f3a19b940015f56edc923892d3b2795bb4726",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "رضا الأستادي | 1413 - 1371 ش"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0676IbnHasanMuhaqqiqHilli.RasailTisac.Masaha001022-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0676IbnHasanMuhaqqiqHilli/0676IbnHasanMuhaqqiqHilli.RasailTisac/0676IbnHasanMuhaqqiqHilli.RasailTisac.Masaha001022-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0676/0676IbnHasanMuhaqqiqHilli.RasailTisac.Masaha001022-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0676IbnHasanMuhaqqiqHilli/0676IbnHasanMuhaqqiqHilli.RasailTisac/0676IbnHasanMuhaqqiqHilli.RasailTisac.Masaha001022-ara1",
+      "size_bytes": 707225,
+      "checksum_sha256": "df629e37c00e6ea213c3c2027b5f71233b24a2404b77b020638e49eb29a95d56",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

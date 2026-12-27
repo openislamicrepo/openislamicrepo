@@ -1,0 +1,72 @@
+{
+  "id": "oir-003665",
+  "slug": "0646-ibn-baytar-andalusi-jami-li-mufradat",
+  "title": {
+    "canonical": "Jami Li Mufradat",
+    "ar": "الجامع لمفردات الأدوية والأغذية"
+  },
+  "author": {
+    "canonical": "Abd Allah ibn Ahmad Ibn al-Baytar",
+    "ar": "عبد الله بن أحمد ابن البيطار"
+  },
+  "aliases": [],
+  "author_death_hijri": 646,
+  "author_death_ce": 1248,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "science",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0646IbnBaytarAndalusi.JamicLiMufradat.JK009278-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0646IbnBaytarAndalusi/0646IbnBaytarAndalusi.JamicLiMufradat/0646IbnBaytarAndalusi.JamicLiMufradat.JK009278-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0646/0646IbnBaytarAndalusi.JamicLiMufradat.JK009278-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0646IbnBaytarAndalusi/0646IbnBaytarAndalusi.JamicLiMufradat/0646IbnBaytarAndalusi.JamicLiMufradat.JK009278-ara1",
+      "size_bytes": 3702592,
+      "checksum_sha256": "7cd5618a5ee2c8a195fa552a46d46da333803671fe21227585981323ef371862",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "لا يوجد | بيروت/لبنان | 1422هـ-2001م | دار الكتب العلمية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0646IbnBaytarAndalusi.JamicLiMufradat.ShamAY0034792-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0646IbnBaytarAndalusi/0646IbnBaytarAndalusi.JamicLiMufradat/0646IbnBaytarAndalusi.JamicLiMufradat.ShamAY0034792-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0646/0646IbnBaytarAndalusi.JamicLiMufradat.ShamAY0034792-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0646IbnBaytarAndalusi/0646IbnBaytarAndalusi.JamicLiMufradat/0646IbnBaytarAndalusi.JamicLiMufradat.ShamAY0034792-ara1",
+      "size_bytes": 3733713,
+      "checksum_sha256": "ae0ce0eb05cfdeca1d046e195836957d3f09bc9d27d5180805ded40ea3d21924",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "لا يوجد | لا يوجد | دار الكتب العلمية - بيروت / لبنان - 1422 ه-2001 م"
+    }
+  ]
+}

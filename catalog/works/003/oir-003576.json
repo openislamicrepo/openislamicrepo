@@ -1,0 +1,49 @@
+{
+  "id": "oir-003576",
+  "slug": "0637-ibn-athir-diya-din-munis-wahda",
+  "title": {
+    "canonical": "Munis Wahda",
+    "ar": "مؤنس الوحدة"
+  },
+  "author": {
+    "canonical": "Diya al-Din Ibn al-Athir",
+    "ar": "ضياء الدين ابن الأثير"
+  },
+  "aliases": [],
+  "author_death_hijri": 637,
+  "author_death_ce": 1240,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0637IbnAthirDiyaDin.MunisWahda.AOCP20251104066-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0637IbnAthirDiyaDin/0637IbnAthirDiyaDin.MunisWahda/0637IbnAthirDiyaDin.MunisWahda.AOCP20251104066-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0637/0637IbnAthirDiyaDin.MunisWahda.AOCP20251104066-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0637IbnAthirDiyaDin/0637IbnAthirDiyaDin.MunisWahda/0637IbnAthirDiyaDin.MunisWahda.AOCP20251104066-ara1",
+      "size_bytes": 136576,
+      "checksum_sha256": "61c85b86007fea63eaf7bcdd02337ed15819e0b7ccc9f8b71c32e715c2705383",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "uncorrected_ocr": true
+    }
+  ]
+}

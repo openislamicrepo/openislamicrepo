@@ -1,0 +1,72 @@
+{
+  "id": "oir-006201",
+  "slug": "1104-ibn-hasan-hurr-amili-amal-amil",
+  "title": {
+    "canonical": "Amal Amil",
+    "ar": "أمل الآمل"
+  },
+  "author": {
+    "canonical": "Ibn Hasan Hurr Amili",
+    "ar": "الحر العاملي"
+  },
+  "aliases": [],
+  "author_death_hijri": 1104,
+  "author_death_ce": 1693,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "rijal",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1104IbnHasanHurrCamili.AmalAmil.Shia002955Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1104IbnHasanHurrCamili/1104IbnHasanHurrCamili.AmalAmil/1104IbnHasanHurrCamili.AmalAmil.Shia002955Vols-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1104/1104IbnHasanHurrCamili.AmalAmil.Shia002955Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1104IbnHasanHurrCamili/1104IbnHasanHurrCamili.AmalAmil/1104IbnHasanHurrCamili.AmalAmil.Shia002955Vols-ara1.completed",
+      "size_bytes": 776117,
+      "checksum_sha256": "d6db22cf1daf9f4a910afce98f5bb4b4f64c306fef9a8ffe9626fab13e8681f8",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://worldcat.org/en/title/8351637 | السيد أحمد الحسيني"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1104IbnHasanHurrCamili.AmalAmil.Zaydiyya0000178-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1104IbnHasanHurrCamili/1104IbnHasanHurrCamili.AmalAmil/1104IbnHasanHurrCamili.AmalAmil.Zaydiyya0000178-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1104/1104IbnHasanHurrCamili.AmalAmil.Zaydiyya0000178-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1104IbnHasanHurrCamili/1104IbnHasanHurrCamili.AmalAmil/1104IbnHasanHurrCamili.AmalAmil.Zaydiyya0000178-ara1",
+      "size_bytes": 1082556,
+      "checksum_sha256": "bacbf1fa456bcaf9f43878f2d6f05d1897505fbec0f192d948918a1a9f7226f9",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "السيد احمد الحسيني | مطبعة الآداب - النجف الاشرف"
+    }
+  ]
+}

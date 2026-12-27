@@ -1,0 +1,72 @@
+{
+  "id": "oir-004610",
+  "slug": "0761-ibn-kaykaldi-alai-fusul-mufida",
+  "title": {
+    "canonical": "Fusul Mufida",
+    "ar": "الفصول المفيدة في الواو المزيدة"
+  },
+  "author": {
+    "canonical": "Ibn Kaykaldi Alai",
+    "ar": "صلاح الدين أبو سعيد خليل بن كيكلدي بن عبد الله الدمشقي العلائي"
+  },
+  "aliases": [],
+  "author_death_hijri": 761,
+  "author_death_ce": 1360,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "grammar",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0761IbnKaykaldiCalai.FusulMufida.JK000942-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0761IbnKaykaldiCalai/0761IbnKaykaldiCalai.FusulMufida/0761IbnKaykaldiCalai.FusulMufida.JK000942-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0761/0761IbnKaykaldiCalai.FusulMufida.JK000942-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0761IbnKaykaldiCalai/0761IbnKaykaldiCalai.FusulMufida/0761IbnKaykaldiCalai.FusulMufida.JK000942-ara1",
+      "size_bytes": 300901,
+      "checksum_sha256": "13e99e92e3ff83ed91b4dd6781904002edaeb948bd7aeae313efed619d95ad7b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "حسن موسى الشاعر | عمان | 1410هـ 1990م | دار البشير"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0761IbnKaykaldiCalai.FusulMufida.Shamela0006984-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0761IbnKaykaldiCalai/0761IbnKaykaldiCalai.FusulMufida/0761IbnKaykaldiCalai.FusulMufida.Shamela0006984-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0761/0761IbnKaykaldiCalai.FusulMufida.Shamela0006984-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0761IbnKaykaldiCalai/0761IbnKaykaldiCalai.FusulMufida/0761IbnKaykaldiCalai.FusulMufida.Shamela0006984-ara1",
+      "size_bytes": 299462,
+      "checksum_sha256": "512fb98442d8f9fce1d45b081dd2d6195880223aaa16bb9be6841b77a7b8b764",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "حسن موسى الشاعر | دار البشير - عمان"
+    }
+  ]
+}

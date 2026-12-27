@@ -1,0 +1,72 @@
+{
+  "id": "oir-002308",
+  "slug": "0450-jubbi-sharh-mudawwana",
+  "title": {
+    "canonical": "Sharh Mudawwana",
+    "ar": "شرح غريب ألفاظ المدونة"
+  },
+  "author": {
+    "canonical": "Jubbi",
+    "ar": "الجبي"
+  },
+  "aliases": [],
+  "author_death_hijri": 450,
+  "author_death_ce": 1058,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0450Jubbi.SharhMudawwana.Sham19Y0014607-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0450Jubbi/0450Jubbi.SharhMudawwana/0450Jubbi.SharhMudawwana.Sham19Y0014607-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0450/0450Jubbi.SharhMudawwana.Sham19Y0014607-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0450Jubbi/0450Jubbi.SharhMudawwana/0450Jubbi.SharhMudawwana.Sham19Y0014607-ara1",
+      "size_bytes": 120074,
+      "checksum_sha256": "faa111b6ff92e85c569e1ab42e0a5acb764e860164106fbacd02baf89342163e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد محفوظ | الثانية، 1425 ه - 2005 م | دار الغرب الإسلامي، بيروت - لبنان"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0450Jubbi.SharhMudawwana.ShamAY0032026-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0450Jubbi/0450Jubbi.SharhMudawwana/0450Jubbi.SharhMudawwana.ShamAY0032026-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0450/0450Jubbi.SharhMudawwana.ShamAY0032026-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0450Jubbi/0450Jubbi.SharhMudawwana/0450Jubbi.SharhMudawwana.ShamAY0032026-ara1",
+      "size_bytes": 120579,
+      "checksum_sha256": "304a46cb46bc0f60f09f1d0ba02bc4cf73abfbffdbf615fe3c7a86becfbce8e6",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد محفوظ | الثانية، 1425 ه - 2005 م | دار الغرب الإسلامي، بيروت - لبنان"
+    }
+  ]
+}

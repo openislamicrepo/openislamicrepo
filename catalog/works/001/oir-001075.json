@@ -1,0 +1,72 @@
+{
+  "id": "oir-001075",
+  "slug": "0316-ibn-abi-dawud-sijistani-masahif",
+  "title": {
+    "canonical": "Masahif",
+    "ar": "كتاب المصاحف"
+  },
+  "author": {
+    "canonical": "Ibn Abi Dawud al-Sijistani",
+    "ar": "ابن أبي داود السجستاني"
+  },
+  "aliases": [],
+  "author_death_hijri": 316,
+  "author_death_ce": 928,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "ulum-al-quran",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0316IbnAbiDawudSijistani.Masahif.Shamela0013067-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0316IbnAbiDawudSijistani/0316IbnAbiDawudSijistani.Masahif/0316IbnAbiDawudSijistani.Masahif.Shamela0013067-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0316/0316IbnAbiDawudSijistani.Masahif.Shamela0013067-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0316IbnAbiDawudSijistani/0316IbnAbiDawudSijistani.Masahif/0316IbnAbiDawudSijistani.Masahif.Shamela0013067-ara1",
+      "size_bytes": 432294,
+      "checksum_sha256": "29bcd4b1f36535c5af7c04dc48b8ffabe5ef7b7d63f5697400c522bc1cff305f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد بن عبده | الفاروق الحديثة - مصر / القاهرة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0316IbnAbiDawudSijistani.Masahif.JK009180-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0316IbnAbiDawudSijistani/0316IbnAbiDawudSijistani.Masahif/0316IbnAbiDawudSijistani.Masahif.JK009180-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0316/0316IbnAbiDawudSijistani.Masahif.JK009180-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0316IbnAbiDawudSijistani/0316IbnAbiDawudSijistani.Masahif/0316IbnAbiDawudSijistani.Masahif.JK009180-ara1",
+      "size_bytes": 439545,
+      "checksum_sha256": "0aa378c6b5c0a11e2cbd44d0036c878c4f2bbe8a7034c357985608fbf7ade48a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد بن عبده | مصر / القاهرة | 1423هـ - 2002م | الفاروق الحديثة"
+    }
+  ]
+}

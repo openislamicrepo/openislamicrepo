@@ -1,0 +1,96 @@
+{
+  "id": "oir-001078",
+  "slug": "0316-ibn-abi-dawud-sijistani-qasida",
+  "title": {
+    "canonical": "Qasida",
+    "ar": "قصيدة ابن أبي داود"
+  },
+  "author": {
+    "canonical": "Ibn Abi Dawud al-Sijistani",
+    "ar": "ابن أبي داود السجستاني"
+  },
+  "aliases": [
+    "قصيدة عبد الله الأشعث"
+  ],
+  "author_death_hijri": 316,
+  "author_death_ce": 928,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0316IbnAbiDawudSijistani.Qasida.JK000795-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0316IbnAbiDawudSijistani/0316IbnAbiDawudSijistani.Qasida/0316IbnAbiDawudSijistani.Qasida.JK000795-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0316/0316IbnAbiDawudSijistani.Qasida.JK000795-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0316IbnAbiDawudSijistani/0316IbnAbiDawudSijistani.Qasida/0316IbnAbiDawudSijistani.Qasida.JK000795-ara1",
+      "size_bytes": 70878,
+      "checksum_sha256": "0cfc0779e5858ae3fbb7c54d725567de7e4d72f61e33cc4b78c08270cd53fad3",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمود محمد الحداد | الرياض | 1408 | دار طيبة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0316IbnAbiDawudSijistani.Qasida.ShamAY0033878-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0316IbnAbiDawudSijistani/0316IbnAbiDawudSijistani.Qasida/0316IbnAbiDawudSijistani.Qasida.ShamAY0033878-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0316/0316IbnAbiDawudSijistani.Qasida.ShamAY0033878-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0316IbnAbiDawudSijistani/0316IbnAbiDawudSijistani.Qasida/0316IbnAbiDawudSijistani.Qasida.ShamAY0033878-ara1",
+      "size_bytes": 76295,
+      "checksum_sha256": "109cf7dbbb96dd914061a222a923e79d284910fbf5383d8090b3ae5bd35cba34",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمود محمد الحداد | دار طيبة - الرياض"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0316IbnAbiDawudSijistani.Qasida.Shia001998-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0316IbnAbiDawudSijistani/0316IbnAbiDawudSijistani.Qasida/0316IbnAbiDawudSijistani.Qasida.Shia001998-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0316/0316IbnAbiDawudSijistani.Qasida.Shia001998-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0316IbnAbiDawudSijistani/0316IbnAbiDawudSijistani.Qasida/0316IbnAbiDawudSijistani.Qasida.Shia001998-ara1",
+      "size_bytes": 68549,
+      "checksum_sha256": "0ac141c310f88d598bfb255e23ba5fde3941574eb6051e95ff9b4263c549c85a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

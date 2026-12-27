@@ -1,0 +1,50 @@
+{
+  "id": "oir-001291",
+  "slug": "0339-abu-nasr-farabi-risala-falsafiyya-sughra",
+  "title": {
+    "canonical": "Risala Falsafiyya Sughra",
+    "ar": "الرسائل الفلسفية الصغرى"
+  },
+  "author": {
+    "canonical": "Abu Nasr al-Farabi",
+    "ar": "أبو نصر الفارابي",
+    "tr": "Ebû Nasr el-Fârâbî"
+  },
+  "aliases": [],
+  "author_death_hijri": 339,
+  "author_death_ce": 950,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "philosophy",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0339AbuNasrFarabi.RisalaFalsafiyyaSughra.AOCP20251104015-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0339AbuNasrFarabi/0339AbuNasrFarabi.RisalaFalsafiyyaSughra/0339AbuNasrFarabi.RisalaFalsafiyyaSughra.AOCP20251104015-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0339/0339AbuNasrFarabi.RisalaFalsafiyyaSughra.AOCP20251104015-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0339AbuNasrFarabi/0339AbuNasrFarabi.RisalaFalsafiyyaSughra/0339AbuNasrFarabi.RisalaFalsafiyyaSughra.AOCP20251104015-ara1",
+      "size_bytes": 593879,
+      "checksum_sha256": "be675a149f1c54d8ea00dd011e4c4873e4ef0fa746263455a05c0bc2f018e3b9",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "uncorrected_ocr": true
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "oir-004536",
+  "slug": "0750-safi-din-hilli-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "ar": "ديوان صفي الدين الحلي"
+  },
+  "author": {
+    "canonical": "Safi Din Hilli",
+    "ar": "صفي الدين الحلي"
+  },
+  "aliases": [],
+  "author_death_hijri": 750,
+  "author_death_ce": 1349,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0750SafiDinHilli.Diwan.JK007639-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0750SafiDinHilli/0750SafiDinHilli.Diwan/0750SafiDinHilli.Diwan.JK007639-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0750/0750SafiDinHilli.Diwan.JK007639-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0750SafiDinHilli/0750SafiDinHilli.Diwan/0750SafiDinHilli.Diwan.JK007639-ara1",
+      "size_bytes": 917763,
+      "checksum_sha256": "2f95c0b7412d58c5e6aa50b57f639756f1fb64061e28ecfa6734caa910d07559",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0750SafiDinHilli.Diwan.ShamAY0037951-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0750SafiDinHilli/0750SafiDinHilli.Diwan/0750SafiDinHilli.Diwan.ShamAY0037951-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0750/0750SafiDinHilli.Diwan.ShamAY0037951-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0750SafiDinHilli/0750SafiDinHilli.Diwan/0750SafiDinHilli.Diwan.ShamAY0037951-ara1",
+      "size_bytes": 871952,
+      "checksum_sha256": "1d88f8172d02381e8ca1ca897615bea3c6bb3916c82ed0c5009d288dcda4c6a2",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

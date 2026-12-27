@@ -1,0 +1,97 @@
+{
+  "id": "oir-003142",
+  "slug": "0581-abu-musa-madini-khasais-musnad-ahmad",
+  "title": {
+    "canonical": "Khasais Musnad Ahmad",
+    "ar": "خصائص مسند أحمد"
+  },
+  "author": {
+    "canonical": "Abu Musa Madini",
+    "ar": "محمد بن عمر بن أحمد بن عمر بن محمد الأصبهاني المديني، أبو موسى"
+  },
+  "aliases": [
+    "خصائص مسند الإمام أحمد"
+  ],
+  "author_death_hijri": 581,
+  "author_death_ce": 1185,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0581AbuMusaMadini.KhasaisMusnadAhmad.JK000715-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0581AbuMusaMadini/0581AbuMusaMadini.KhasaisMusnadAhmad/0581AbuMusaMadini.KhasaisMusnadAhmad.JK000715-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0581/0581AbuMusaMadini.KhasaisMusnadAhmad.JK000715-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0581AbuMusaMadini/0581AbuMusaMadini.KhasaisMusnadAhmad/0581AbuMusaMadini.KhasaisMusnadAhmad.JK000715-ara1",
+      "size_bytes": 21061,
+      "checksum_sha256": "16df000f6c5b09d0b9d1bc83f495114f55df46d606999f7c8f39b9a4588f1f55",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الرياض | 1410 | مكتبة التوبة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0581AbuMusaMadini.KhasaisMusnadAhmad.Shamela0011174-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0581AbuMusaMadini/0581AbuMusaMadini.KhasaisMusnadAhmad/0581AbuMusaMadini.KhasaisMusnadAhmad.Shamela0011174-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0581/0581AbuMusaMadini.KhasaisMusnadAhmad.Shamela0011174-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0581AbuMusaMadini/0581AbuMusaMadini.KhasaisMusnadAhmad/0581AbuMusaMadini.KhasaisMusnadAhmad.Shamela0011174-ara1",
+      "size_bytes": 21247,
+      "checksum_sha256": "943052c6630909b73d61d89b34923940258ecbff0868c66cd9b433d51a175c29",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مكتبة التوبة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0581AbuMusaMadini.KhasaisMusnadAhmad.Shia002177-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0581AbuMusaMadini/0581AbuMusaMadini.KhasaisMusnadAhmad/0581AbuMusaMadini.KhasaisMusnadAhmad.Shia002177-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0581/0581AbuMusaMadini.KhasaisMusnadAhmad.Shia002177-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0581AbuMusaMadini/0581AbuMusaMadini.KhasaisMusnadAhmad/0581AbuMusaMadini.KhasaisMusnadAhmad.Shia002177-ara1",
+      "size_bytes": 26944,
+      "checksum_sha256": "6d925b0314488aa24d51389d30ce56f107512dcee84c0798a1b41761b378c95d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "1410"
+    }
+  ]
+}

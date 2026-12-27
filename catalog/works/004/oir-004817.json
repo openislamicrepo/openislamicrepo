@@ -1,0 +1,72 @@
+{
+  "id": "oir-004817",
+  "slug": "0792-sadr-din-ibn-abi-izz-adhrai-ittiba",
+  "title": {
+    "canonical": "Ittiba",
+    "ar": "الاتباع"
+  },
+  "author": {
+    "canonical": "Sadr Din Ibn Abi Izz Adhrai",
+    "ar": "صدر الدين محمد بن علاء الدين علي بن محمد ابن أبي العز الحنفي، الأذرعي الصالحي الدمشقي"
+  },
+  "aliases": [],
+  "author_death_hijri": 792,
+  "author_death_ce": 1390,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0792SadrDinIbnAbiCizzAdhraci.Ittibac.JK001042-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0792SadrDinIbnAbiCizzAdhraci/0792SadrDinIbnAbiCizzAdhraci.Ittibac/0792SadrDinIbnAbiCizzAdhraci.Ittibac.JK001042-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0792/0792SadrDinIbnAbiCizzAdhraci.Ittibac.JK001042-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0792SadrDinIbnAbiCizzAdhraci/0792SadrDinIbnAbiCizzAdhraci.Ittibac/0792SadrDinIbnAbiCizzAdhraci.Ittibac.JK001042-ara1",
+      "size_bytes": 139565,
+      "checksum_sha256": "417079f2cce4f1bc01a4f1ed1c4ccd00e08f171c150fb05d9219e1d797040399",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد عطا الله حنيف - عاصم بن عبد الله القريوتي | لبنان | 1405هـ | عالم الكتب"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0792SadrDinIbnAbiCizzAdhraci.Ittibac.Shamela0006248-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0792SadrDinIbnAbiCizzAdhraci/0792SadrDinIbnAbiCizzAdhraci.Ittibac/0792SadrDinIbnAbiCizzAdhraci.Ittibac.Shamela0006248-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0792/0792SadrDinIbnAbiCizzAdhraci.Ittibac.Shamela0006248-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0792SadrDinIbnAbiCizzAdhraci/0792SadrDinIbnAbiCizzAdhraci.Ittibac/0792SadrDinIbnAbiCizzAdhraci.Ittibac.Shamela0006248-ara1",
+      "size_bytes": 139468,
+      "checksum_sha256": "ff111148f80363ad6012f0434af5f734b7799f1078bb6ab833784dc44a7f6a88",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد عطا الله حنيف - عاصم بن عبد الله القريوتي | عالم الكتب - لبنان"
+    }
+  ]
+}

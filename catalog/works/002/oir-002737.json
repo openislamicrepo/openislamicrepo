@@ -1,0 +1,74 @@
+{
+  "id": "oir-002737",
+  "slug": "0507-ibn-qaysarani-marifat-tadhkira",
+  "title": {
+    "canonical": "Marifat Tadhkira",
+    "ar": "معرفة التذكرة"
+  },
+  "author": {
+    "canonical": "Ibn Qaysarani",
+    "ar": "أبو الفضل محمد بن طاهر بن علي بن أحمد المقدسي الشيباني"
+  },
+  "aliases": [
+    "معرفة التذكرة في الأحاديث الموضوعة"
+  ],
+  "author_death_hijri": 507,
+  "author_death_ce": 1113,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0507IbnQaysarani.MacrifatTadhkira.JK005019-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0507IbnQaysarani/0507IbnQaysarani.MacrifatTadhkira/0507IbnQaysarani.MacrifatTadhkira.JK005019-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0507/0507IbnQaysarani.MacrifatTadhkira.JK005019-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0507IbnQaysarani/0507IbnQaysarani.MacrifatTadhkira/0507IbnQaysarani.MacrifatTadhkira.JK005019-ara1",
+      "size_bytes": 212106,
+      "checksum_sha256": "e7fd182dac1c1954f5442703cce5aca9ea80ab06804d580cfc798edcb1ab2685",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الشيخ عماد الدين أحمد حيدر | بيروت | 1406 هـ - 1985م | مؤسسة الكتب الثقافية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0507IbnQaysarani.MacrifatTadhkira.Shamela0006080-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0507IbnQaysarani/0507IbnQaysarani.MacrifatTadhkira/0507IbnQaysarani.MacrifatTadhkira.Shamela0006080-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0507/0507IbnQaysarani.MacrifatTadhkira.Shamela0006080-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0507IbnQaysarani/0507IbnQaysarani.MacrifatTadhkira/0507IbnQaysarani.MacrifatTadhkira.Shamela0006080-ara1",
+      "size_bytes": 215614,
+      "checksum_sha256": "6b5ba43d50c2779ebbc4128cf11d42cafae463e3b8668b7cc430ea91b4d1ecc8",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الشيخ عماد الدين أحمد حيدر | مؤسسة الكتب الثقافية - بيروت"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "oir-004967",
+  "slug": "0809-ibn-qunfudh-wasilat-islam",
+  "title": {
+    "canonical": "Wasilat Islam",
+    "ar": "وسيلة الإسلام بالنبي عليه الصلاة والسلام"
+  },
+  "author": {
+    "canonical": "Ibn Qunfudh",
+    "ar": "أبي العباس أحمد بن حسن بن علي بن الخطيب"
+  },
+  "aliases": [],
+  "author_death_hijri": 809,
+  "author_death_ce": 1406,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "sira",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0809IbnQunfudh.WasilatIslam.JK001286-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0809IbnQunfudh/0809IbnQunfudh.WasilatIslam/0809IbnQunfudh.WasilatIslam.JK001286-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0809/0809IbnQunfudh.WasilatIslam.JK001286-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0809IbnQunfudh/0809IbnQunfudh.WasilatIslam/0809IbnQunfudh.WasilatIslam.JK001286-ara1",
+      "size_bytes": 206743,
+      "checksum_sha256": "8051007205fab1ecf76b6d1f089ad4f9da25b0622c20e4e2ba54a0f677bbbaab",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "سليمان العيد المحامي | بيروت - لبنان | 1404هـ - 1984م | دار الغرب الإسلامي"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0809IbnQunfudh.WasilatIslam.Shamela0006587-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0809IbnQunfudh/0809IbnQunfudh.WasilatIslam/0809IbnQunfudh.WasilatIslam.Shamela0006587-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0809/0809IbnQunfudh.WasilatIslam.Shamela0006587-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0809IbnQunfudh/0809IbnQunfudh.WasilatIslam/0809IbnQunfudh.WasilatIslam.Shamela0006587-ara1",
+      "size_bytes": 207490,
+      "checksum_sha256": "8d15b5f7638a3b89ddd68505d484485db260edc9a7688589edd314648b02d042",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "سليمان العيد المحامي | دار الغرب الإسلامي - بيروت - لبنان"
+    }
+  ]
+}

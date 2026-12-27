@@ -1,0 +1,95 @@
+{
+  "id": "oir-001135",
+  "slug": "0321-ibn-durayd-azdi-matar-wa-sahab",
+  "title": {
+    "canonical": "Matar Wa Sahab",
+    "ar": "المطر والسحاب"
+  },
+  "author": {
+    "canonical": "Ibn Durayd al-Azdi",
+    "ar": "ابن دريد الأزدي"
+  },
+  "aliases": [
+    "المطر والسحاب لابن دريد",
+    "وصف المطر والسحاب وما نعتته العرب الرواد من البقاع"
+  ],
+  "author_death_hijri": 321,
+  "author_death_ce": 933,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0321IbnDuraydAzdi.MatarWaSahab.JK010593-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0321IbnDuraydAzdi/0321IbnDuraydAzdi.MatarWaSahab/0321IbnDuraydAzdi.MatarWaSahab.JK010593-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0321/0321IbnDuraydAzdi.MatarWaSahab.JK010593-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0321IbnDuraydAzdi/0321IbnDuraydAzdi.MatarWaSahab/0321IbnDuraydAzdi.MatarWaSahab.JK010593-ara1",
+      "size_bytes": 56857,
+      "checksum_sha256": "24f9b20e7f718d3c2b3b47599f3fbc1ebfe4a54e6e167282e842e23c7e6db553",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0321IbnDuraydAzdi.MatarWaSahab.ShamIbadiyya0000647-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0321IbnDuraydAzdi/0321IbnDuraydAzdi.MatarWaSahab/0321IbnDuraydAzdi.MatarWaSahab.ShamIbadiyya0000647-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0321/0321IbnDuraydAzdi.MatarWaSahab.ShamIbadiyya0000647-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0321IbnDuraydAzdi/0321IbnDuraydAzdi.MatarWaSahab/0321IbnDuraydAzdi.MatarWaSahab.ShamIbadiyya0000647-ara1",
+      "size_bytes": 59637,
+      "checksum_sha256": "622c3105aa6385c5693d6ac16f8d6eba10c07e29fab43bf9509f45896a11eddb",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0321IbnDuraydAzdi.MatarWaSahab.Shamela0000593-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0321IbnDuraydAzdi/0321IbnDuraydAzdi.MatarWaSahab/0321IbnDuraydAzdi.MatarWaSahab.Shamela0000593-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0321/0321IbnDuraydAzdi.MatarWaSahab.Shamela0000593-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0321IbnDuraydAzdi/0321IbnDuraydAzdi.MatarWaSahab/0321IbnDuraydAzdi.MatarWaSahab.Shamela0000593-ara1",
+      "size_bytes": 56957,
+      "checksum_sha256": "e9f871617c6d2dc9d72092d422b0f0bb4a8280533c347920ee6bb07af87b24fb",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

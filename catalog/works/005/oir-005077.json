@@ -1,0 +1,49 @@
+{
+  "id": "oir-005077",
+  "slug": "0837-ibn-naji-tannukhi-sharh",
+  "title": {
+    "canonical": "Sharh",
+    "ar": "شرح ابن ناجي التنوخي على متن الرسالة لابن أبي زيد القيرواني"
+  },
+  "author": {
+    "canonical": "Ibn Naji Tannukhi",
+    "ar": "التنوخي، ابن ناجي"
+  },
+  "aliases": [],
+  "author_death_hijri": 837,
+  "author_death_ce": 1434,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0837IbnNajiTannukhi.Sharh.Sham19Y0014555-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0837IbnNajiTannukhi/0837IbnNajiTannukhi.Sharh/0837IbnNajiTannukhi.Sharh.Sham19Y0014555-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0837/0837IbnNajiTannukhi.Sharh.Sham19Y0014555-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0837IbnNajiTannukhi/0837IbnNajiTannukhi.Sharh/0837IbnNajiTannukhi.Sharh.Sham19Y0014555-ara1",
+      "size_bytes": 2659396,
+      "checksum_sha256": "4e48b65a204088bf42e1065bbcdf9d79ce44dfe0a1e4094f5fe799e2088160e7",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أحمد فريد المزيدي | الأولى، 1428 ه - 2007 م | دار الكتب العلمية، بيروت - لبنان"
+    }
+  ]
+}

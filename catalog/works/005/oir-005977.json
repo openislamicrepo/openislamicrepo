@@ -1,0 +1,97 @@
+{
+  "id": "oir-005977",
+  "slug": "1030-ibn-ghanim-baghdadi-hanafi-majma-damanat",
+  "title": {
+    "canonical": "Majma Damanat",
+    "ar": "مجمع الضمانات في مذهب الامام الأعظم أبي حنيفة النعمان"
+  },
+  "author": {
+    "canonical": "Ibn Ghanim Baghdadi Hanafi",
+    "ar": "أبو محمد غانم بن محمد البغدادي الحنفي"
+  },
+  "aliases": [
+    "مجمع الضمانات"
+  ],
+  "author_death_hijri": 1030,
+  "author_death_ce": 1621,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1030IbnGhanimBaghdadiHanafi.MajmacDamanat.JK007131-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1030IbnGhanimBaghdadiHanafi/1030IbnGhanimBaghdadiHanafi.MajmacDamanat/1030IbnGhanimBaghdadiHanafi.MajmacDamanat.JK007131-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1030/1030IbnGhanimBaghdadiHanafi.MajmacDamanat.JK007131-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1030IbnGhanimBaghdadiHanafi/1030IbnGhanimBaghdadiHanafi.MajmacDamanat/1030IbnGhanimBaghdadiHanafi.MajmacDamanat.JK007131-ara1",
+      "size_bytes": 2079101,
+      "checksum_sha256": "9bdd8f51a804db4867fd0017a8009d68951c881ce73cc3f41c239eba2cb31c01",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أ.د محمد أحمد سراح، أ.د علي جمعة محمد"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1030IbnGhanimBaghdadiHanafi.MajmacDamanat.ShamAY0034213-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1030IbnGhanimBaghdadiHanafi/1030IbnGhanimBaghdadiHanafi.MajmacDamanat/1030IbnGhanimBaghdadiHanafi.MajmacDamanat.ShamAY0034213-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1030/1030IbnGhanimBaghdadiHanafi.MajmacDamanat.ShamAY0034213-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1030IbnGhanimBaghdadiHanafi/1030IbnGhanimBaghdadiHanafi.MajmacDamanat/1030IbnGhanimBaghdadiHanafi.MajmacDamanat.ShamAY0034213-ara1",
+      "size_bytes": 2100731,
+      "checksum_sha256": "2b0c994016e60705874ef5a9ccb8f648a52535f6dc80695262f752805a8496b8",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أ. د محمد أحمد سراح و أ. د علي جمعة محمد | دار السلام"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1030IbnGhanimBaghdadiHanafi.MajmacDamanat.Shamela0021639-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1030IbnGhanimBaghdadiHanafi/1030IbnGhanimBaghdadiHanafi.MajmacDamanat/1030IbnGhanimBaghdadiHanafi.MajmacDamanat.Shamela0021639-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1030/1030IbnGhanimBaghdadiHanafi.MajmacDamanat.Shamela0021639-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1030IbnGhanimBaghdadiHanafi/1030IbnGhanimBaghdadiHanafi.MajmacDamanat/1030IbnGhanimBaghdadiHanafi.MajmacDamanat.Shamela0021639-ara1",
+      "size_bytes": 2104820,
+      "checksum_sha256": "64292eb3168be887ffeb706a1100a835a2ccf35104cb35832598fc51cbec3cec",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دار الكتاب الإسلامي"
+    }
+  ]
+}

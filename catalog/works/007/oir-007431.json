@@ -1,0 +1,48 @@
+{
+  "id": "oir-007431",
+  "slug": "1368-ibrahim-ramzi-hawari",
+  "title": {
+    "canonical": "Hawari",
+    "ar": "الهواري: رواية تلحينية عربية ذات فصل واحد"
+  },
+  "author": {
+    "canonical": "Ibrahim Ramzi",
+    "ar": "إبراهيم رمزي"
+  },
+  "aliases": [],
+  "author_death_hijri": 1368,
+  "author_death_ce": 1949,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1368IbrahimRamzi.Hawari.Hindawi086815080-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1368IbrahimRamzi/1368IbrahimRamzi.Hawari/1368IbrahimRamzi.Hawari.Hindawi086815080-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1368/1368IbrahimRamzi.Hawari.Hindawi086815080-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1368IbrahimRamzi/1368IbrahimRamzi.Hawari/1368IbrahimRamzi.Hawari.Hindawi086815080-ara1",
+      "size_bytes": 40262,
+      "checksum_sha256": "068f88fd34c4b9eecaa6b650109c9d8c1d4cc3c7621e29aa56846cbf39825268",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "id": "oir-005512",
+  "slug": "0911-suyuti-daf-tashni",
+  "title": {
+    "canonical": "Daf Tashni",
+    "ar": "دفع التشنيع"
+  },
+  "author": {
+    "canonical": "Jalal al-Din al-Suyuti",
+    "ar": "جلال الدين السيوطي",
+    "tr": "Celâleddin es-Süyûtî"
+  },
+  "aliases": [
+    "دفع التشنيع في مسألة التسميع"
+  ],
+  "author_death_hijri": 911,
+  "author_death_ce": 1505,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0911Suyuti.DafcTashnic.JK000188-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0911Suyuti/0911Suyuti.DafcTashnic/0911Suyuti.DafcTashnic.JK000188-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0911/0911Suyuti.DafcTashnic.JK000188-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0911Suyuti/0911Suyuti.DafcTashnic/0911Suyuti.DafcTashnic.JK000188-ara1",
+      "size_bytes": 10511,
+      "checksum_sha256": "0d9176f536724620b9b14b5c0de6329af781ce29113acd64b196ff3dda8ada3a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. خالد عبد الكريم جمعة , عبد القادر أحمد عبد القادر | الكويت | 1407 | مكتبة دار العروبة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0911Suyuti.DafcTashnic.Shamela0006260-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0911Suyuti/0911Suyuti.DafcTashnic/0911Suyuti.DafcTashnic.Shamela0006260-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0911/0911Suyuti.DafcTashnic.Shamela0006260-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0911Suyuti/0911Suyuti.DafcTashnic/0911Suyuti.DafcTashnic.Shamela0006260-ara1",
+      "size_bytes": 10511,
+      "checksum_sha256": "1b81c1f88449ceca6bc33eeb83b5449c3d6fff20232704fee6bef45f1c6ef37b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. خالد عبد الكريم جمعة , عبد القادر أحمد عبد القادر | مكتبة دار العروبة - الكويت"
+    }
+  ]
+}

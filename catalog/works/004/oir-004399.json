@@ -1,0 +1,50 @@
+{
+  "id": "oir-004399",
+  "slug": "0742-mizzi-tarjamat-maslama",
+  "title": {
+    "canonical": "Tarjamat Maslama",
+    "ar": "ترجمة مسلمة بن مخلد وبيان صحبته للنبي صلى الله عليه وسلم"
+  },
+  "author": {
+    "canonical": "Jamal al-Din Yusuf al-Mizzi",
+    "ar": "جمال الدين يوسف المزي",
+    "tr": "Cemâleddin el-Mizzî"
+  },
+  "aliases": [],
+  "author_death_hijri": 742,
+  "author_death_ce": 1341,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0742Mizzi.TarjamatMaslama.Shamela0026893-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0742Mizzi/0742Mizzi.TarjamatMaslama/0742Mizzi.TarjamatMaslama.Shamela0026893-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0742/0742Mizzi.TarjamatMaslama.Shamela0026893-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0742Mizzi/0742Mizzi.TarjamatMaslama/0742Mizzi.TarjamatMaslama.Shamela0026893-ara1",
+      "size_bytes": 6217,
+      "checksum_sha256": "6419a097809c2639a5080f1fcb1630be3950fb17b4e4a809879cb5a0e1c9e046",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "نظام محمد صالح يعقوبي | دار البشائر الإسلامية [طبع ضمن سلسلة لقاء العشر الأواخر (97)]"
+    }
+  ]
+}

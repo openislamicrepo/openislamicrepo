@@ -1,0 +1,72 @@
+{
+  "id": "oir-000479",
+  "slug": "0246-qasim-rassi-kamil-munir",
+  "title": {
+    "canonical": "Kamil Munir",
+    "ar": "الكامل المنير في إثبات ولاية أمير المؤمنين(ع)"
+  },
+  "author": {
+    "canonical": "al-Qasim al-Rassi",
+    "ar": "القاسم الرسي"
+  },
+  "aliases": [
+    "الكامل المنير"
+  ],
+  "author_death_hijri": 246,
+  "author_death_ce": 860,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0246QasimRassi.KamilMunir.Zaydiyya0000003-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0246QasimRassi/0246QasimRassi.KamilMunir/0246QasimRassi.KamilMunir.Zaydiyya0000003-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0246/0246QasimRassi.KamilMunir.Zaydiyya0000003-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0246QasimRassi/0246QasimRassi.KamilMunir/0246QasimRassi.KamilMunir.Zaydiyya0000003-ara1",
+      "size_bytes": 398396,
+      "checksum_sha256": "246f94e85468efa0e3198cd3dfca1c384fe543829d9034c944fbe4c89623b9ec",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0246QasimRassi.KamilMunir.Zaydiyya0000222-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0246QasimRassi/0246QasimRassi.KamilMunir/0246QasimRassi.KamilMunir.Zaydiyya0000222-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0246/0246QasimRassi.KamilMunir.Zaydiyya0000222-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0246QasimRassi/0246QasimRassi.KamilMunir/0246QasimRassi.KamilMunir.Zaydiyya0000222-ara1",
+      "size_bytes": 387397,
+      "checksum_sha256": "b0edd75aa6f4460ad0fcf4dcf8c3d20b46c2bbb335ec49cf4941bda531ed18c8",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

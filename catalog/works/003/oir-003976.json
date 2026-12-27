@@ -1,0 +1,70 @@
+{
+  "id": "oir-003976",
+  "slug": "0692-ibn-isa-baha-din-irbili-risalat-tayf",
+  "title": {
+    "canonical": "Risalat Tayf",
+    "ar": "رسالة الطيف"
+  },
+  "author": {
+    "canonical": "Ibn Isa Baha Din Irbili",
+    "ar": "الصاحب بهاء الدين علي بن عيسى بن أبي الفتح الإربلي"
+  },
+  "aliases": [],
+  "author_death_hijri": 692,
+  "author_death_ce": 1293,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0692IbnCisaBahaDinIrbili.RisalatTayf.JK010764-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0692IbnCisaBahaDinIrbili/0692IbnCisaBahaDinIrbili.RisalatTayf/0692IbnCisaBahaDinIrbili.RisalatTayf.JK010764-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0692/0692IbnCisaBahaDinIrbili.RisalatTayf.JK010764-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0692IbnCisaBahaDinIrbili/0692IbnCisaBahaDinIrbili.RisalatTayf/0692IbnCisaBahaDinIrbili.RisalatTayf.JK010764-ara1",
+      "size_bytes": 103600,
+      "checksum_sha256": "f553ad3e9bab834ecd42fcec9de916b1521bb8256910d9cdd77e0662689b1680",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0692IbnCisaBahaDinIrbili.RisalatTayf.Shamela0000764-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0692IbnCisaBahaDinIrbili/0692IbnCisaBahaDinIrbili.RisalatTayf/0692IbnCisaBahaDinIrbili.RisalatTayf.Shamela0000764-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0692/0692IbnCisaBahaDinIrbili.RisalatTayf.Shamela0000764-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0692IbnCisaBahaDinIrbili/0692IbnCisaBahaDinIrbili.RisalatTayf/0692IbnCisaBahaDinIrbili.RisalatTayf.Shamela0000764-ara1",
+      "size_bytes": 103723,
+      "checksum_sha256": "aaa358803c71ccba476d73bc712e808604949b81654dedf0c53582c293df2a49",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "oir-007344",
+  "slug": "1364-amir-ibn-k-hamis-maliki-ghayat-matlub",
+  "title": {
+    "canonical": "Ghayat Matlub",
+    "ar": "غاية المطلوب في الأثر المنسوب لعامر المالكي"
+  },
+  "author": {
+    "canonical": "Amir Ibn K Hamis Maliki",
+    "ar": "عامر بن خميس مسعود المالكي العماني الإباضي"
+  },
+  "aliases": [
+    "غاية المطلوب في الأثر المنسوب لعامر المالكي محققا"
+  ],
+  "author_death_hijri": 1364,
+  "author_death_ce": 1945,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1364CamirIbnKHamisMaliki.GhayatMatlub.ShamIbadiyya0000459-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1364CamirIbnKHamisMaliki/1364CamirIbnKHamisMaliki.GhayatMatlub/1364CamirIbnKHamisMaliki.GhayatMatlub.ShamIbadiyya0000459-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1364/1364CamirIbnKHamisMaliki.GhayatMatlub.ShamIbadiyya0000459-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1364CamirIbnKHamisMaliki/1364CamirIbnKHamisMaliki.GhayatMatlub/1364CamirIbnKHamisMaliki.GhayatMatlub.ShamIbadiyya0000459-ara1",
+      "size_bytes": 725624,
+      "checksum_sha256": "5a13a9163288dbc40b044d82131c66a1b44316445575bbca3250c25578ca1984",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1364CamirIbnKHamisMaliki.GhayatMatlub.ShamIbadiyya0000942-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1364CamirIbnKHamisMaliki/1364CamirIbnKHamisMaliki.GhayatMatlub/1364CamirIbnKHamisMaliki.GhayatMatlub.ShamIbadiyya0000942-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1364/1364CamirIbnKHamisMaliki.GhayatMatlub.ShamIbadiyya0000942-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1364CamirIbnKHamisMaliki/1364CamirIbnKHamisMaliki.GhayatMatlub/1364CamirIbnKHamisMaliki.GhayatMatlub.ShamIbadiyya0000942-ara1",
+      "size_bytes": 1971522,
+      "checksum_sha256": "c7bc62c3886ea7475aea522bc0f69c2a12b5146c9a37de8f6341f25c16a63032",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

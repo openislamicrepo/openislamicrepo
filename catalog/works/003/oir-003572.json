@@ -1,0 +1,49 @@
+{
+  "id": "oir-003572",
+  "slug": "0636-ibn-khalfun-azdi-mulim",
+  "title": {
+    "canonical": "Mulim",
+    "ar": "المعلم بشيوخ البخاري ومسلم"
+  },
+  "author": {
+    "canonical": "Ibn Khalfun Azdi",
+    "ar": "ابن خلفون"
+  },
+  "aliases": [],
+  "author_death_hijri": 636,
+  "author_death_ce": 1239,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0636IbnKhalfunAzdi.Muclim.Sham19Y0017842-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0636IbnKhalfunAzdi/0636IbnKhalfunAzdi.Muclim/0636IbnKhalfunAzdi.Muclim.Sham19Y0017842-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0636/0636IbnKhalfunAzdi.Muclim.Sham19Y0017842-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0636IbnKhalfunAzdi/0636IbnKhalfunAzdi.Muclim/0636IbnKhalfunAzdi.Muclim.Sham19Y0017842-ara1.completed",
+      "size_bytes": 1405260,
+      "checksum_sha256": "381dcc48fea94aa6bc07fa860b0714439cfd18b21a4af1a4dcc33301783f8124",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://worldcat.org/en/title/4770223860 | أبو عبد الرحمن عادل بن سعد | الأولى | دار الكتب العلمية - بيروت"
+    }
+  ]
+}

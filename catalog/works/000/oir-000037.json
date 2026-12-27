@@ -1,0 +1,74 @@
+{
+  "id": "oir-000037",
+  "slug": "0313-abu-bakr-al-razi-al-hawi-fi-al-tibb",
+  "title": {
+    "canonical": "al-Hawi fi al-Tibb",
+    "ar": "الحاوي في الطب",
+    "tr": "el-Hâvî fi't-Tıb",
+    "en": "The Comprehensive Book on Medicine"
+  },
+  "author": {
+    "canonical": "Abu Bakr Muhammad ibn Zakariyya al-Razi",
+    "ar": "أبو بكر محمد بن زكريا الرازي",
+    "tr": "Ebû Bekir er-Râzî"
+  },
+  "aliases": [],
+  "author_death_hijri": 313,
+  "author_death_ce": 925,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "science",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0313IbnZakariyyaRazi.HawiFiTibb.Shamela0010704-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0313IbnZakariyyaRazi/0313IbnZakariyyaRazi.HawiFiTibb/0313IbnZakariyyaRazi.HawiFiTibb.Shamela0010704-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0313/0313IbnZakariyyaRazi.HawiFiTibb.Shamela0010704-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0313IbnZakariyyaRazi/0313IbnZakariyyaRazi.HawiFiTibb/0313IbnZakariyyaRazi.HawiFiTibb.Shamela0010704-ara1.completed",
+      "size_bytes": 11032736,
+      "checksum_sha256": "b581fae82b050fa88acef2b4452f934149bbd399225d1913e9454c5cacd4d3bb",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/646354713 | اعتنى به: هيثم خليفة طعيمي | دار احياء التراث العربي - لبنان/ بيروت"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0313IbnZakariyyaRazi.HawiFiTibb.JK007067-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0313IbnZakariyyaRazi/0313IbnZakariyyaRazi.HawiFiTibb/0313IbnZakariyyaRazi.HawiFiTibb.JK007067-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0313/0313IbnZakariyyaRazi.HawiFiTibb.JK007067-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0313IbnZakariyyaRazi/0313IbnZakariyyaRazi.HawiFiTibb/0313IbnZakariyyaRazi.HawiFiTibb.JK007067-ara1",
+      "size_bytes": 11070402,
+      "checksum_sha256": "35e337a0bbe40b37c30867e205d4813a630ca7e05d7bb1d222ff82fc4092f878",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "اعتنى به: هيثم خليفة طعيمي | لبنان/ بيروت | 1422هـ - 2002م | دار احياء التراث العربي"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "oir-005563",
+  "slug": "0911-suyuti-mimma-rawahu-asatin",
+  "title": {
+    "canonical": "Mimma Rawahu Asatin",
+    "ar": "مما رواه الأساطين في عدم المجيء إلى السلاطين"
+  },
+  "author": {
+    "canonical": "Jalal al-Din al-Suyuti",
+    "ar": "جلال الدين السيوطي",
+    "tr": "Celâleddin es-Süyûtî"
+  },
+  "aliases": [
+    "ما رواه الأساطين في عدم المجيء إلى السلاطين"
+  ],
+  "author_death_hijri": 911,
+  "author_death_ce": 1505,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0911Suyuti.MimmaRawahuAsatin.JK010191-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0911Suyuti/0911Suyuti.MimmaRawahuAsatin/0911Suyuti.MimmaRawahuAsatin.JK010191-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0911/0911Suyuti.MimmaRawahuAsatin.JK010191-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0911Suyuti/0911Suyuti.MimmaRawahuAsatin/0911Suyuti.MimmaRawahuAsatin.JK010191-ara1",
+      "size_bytes": 70926,
+      "checksum_sha256": "e99663d2bf062372c68ef4881f5a4f0ae6cb2f38f505bd36f26b214d3485f6b5",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0911Suyuti.MimmaRawahuAsatin.Shamela0000191-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0911Suyuti/0911Suyuti.MimmaRawahuAsatin/0911Suyuti.MimmaRawahuAsatin.Shamela0000191-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0911/0911Suyuti.MimmaRawahuAsatin.Shamela0000191-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0911Suyuti/0911Suyuti.MimmaRawahuAsatin/0911Suyuti.MimmaRawahuAsatin.Shamela0000191-ara1",
+      "size_bytes": 100676,
+      "checksum_sha256": "7fa45bbaf6a6d6d52f8d779c6041f3e79f0abc24d85765b379d8994be5822a06",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مجدي فتحي السيد | دار الصحابة للتراث، مصر"
+    }
+  ]
+}

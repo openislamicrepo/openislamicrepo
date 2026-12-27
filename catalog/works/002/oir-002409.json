@@ -1,0 +1,96 @@
+{
+  "id": "oir-002409",
+  "slug": "0460-abu-ishaq-ilbiri-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "ar": "ديوان أبو إسحاق الألبيري"
+  },
+  "author": {
+    "canonical": "Abu Ishaq al-Ilbiri",
+    "ar": "أبو اسحاق الالبيري"
+  },
+  "aliases": [
+    "ديوان أبي إسحاق الإلبيري"
+  ],
+  "author_death_hijri": 460,
+  "author_death_ce": 1068,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0460AbuIshaqIlbiri.Diwan.JK007563-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0460AbuIshaqIlbiri/0460AbuIshaqIlbiri.Diwan/0460AbuIshaqIlbiri.Diwan.JK007563-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0460/0460AbuIshaqIlbiri.Diwan.JK007563-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0460AbuIshaqIlbiri/0460AbuIshaqIlbiri.Diwan/0460AbuIshaqIlbiri.Diwan.JK007563-ara1",
+      "size_bytes": 78677,
+      "checksum_sha256": "ad24183fb78d58dd7bc444326d55d93475cdd3d26abd2d53e98972fbf8456f7f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0460AbuIshaqIlbiri.Diwan.JK000032-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0460AbuIshaqIlbiri/0460AbuIshaqIlbiri.Diwan/0460AbuIshaqIlbiri.Diwan.JK000032-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0460/0460AbuIshaqIlbiri.Diwan.JK000032-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0460AbuIshaqIlbiri/0460AbuIshaqIlbiri.Diwan/0460AbuIshaqIlbiri.Diwan.JK000032-ara1",
+      "size_bytes": 74634,
+      "checksum_sha256": "4584d3ab3520c081a0938fc1a545e4c660d0411085f89195c12f81b2983ba2cd",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. محمد رضوان الداية | دمشق | 1401 - 1981 | دار قتيبة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0460AbuIshaqIlbiri.Diwan.Shamela0006869-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0460AbuIshaqIlbiri/0460AbuIshaqIlbiri.Diwan/0460AbuIshaqIlbiri.Diwan.Shamela0006869-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0460/0460AbuIshaqIlbiri.Diwan.Shamela0006869-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0460AbuIshaqIlbiri/0460AbuIshaqIlbiri.Diwan/0460AbuIshaqIlbiri.Diwan.Shamela0006869-ara1",
+      "size_bytes": 76278,
+      "checksum_sha256": "63e10a0ab5aaf2158132c22738eff9c2062eddd8228ff7fd3cb9828e21cfe344",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. محمد رضوان الداية | دار قتيبة - دمشق"
+    }
+  ]
+}

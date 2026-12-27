@@ -1,0 +1,71 @@
+{
+  "id": "oir-001869",
+  "slug": "0406-ibn-habib-naysaburi-uqala-majanin",
+  "title": {
+    "canonical": "Uqala Majanin",
+    "ar": "عقلاء المجانين"
+  },
+  "author": {
+    "canonical": "Ibn Habib Naysaburi",
+    "ar": "أبو القاسم الحسن بن محمد بن حبيب النيسابوري"
+  },
+  "aliases": [],
+  "author_death_hijri": 406,
+  "author_death_ce": 1015,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0406IbnHabibNaysaburi.CuqalaMajanin.JK010625-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0406IbnHabibNaysaburi/0406IbnHabibNaysaburi.CuqalaMajanin/0406IbnHabibNaysaburi.CuqalaMajanin.JK010625-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0406/0406IbnHabibNaysaburi.CuqalaMajanin.JK010625-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0406IbnHabibNaysaburi/0406IbnHabibNaysaburi.CuqalaMajanin/0406IbnHabibNaysaburi.CuqalaMajanin.JK010625-ara1",
+      "size_bytes": 323237,
+      "checksum_sha256": "a61416ae40f340ec7b90f3a05cfcbe87c4009378ea627cf87348d5e755ca1b82",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0406IbnHabibNaysaburi.CuqalaMajanin.Shamela0001593-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0406IbnHabibNaysaburi/0406IbnHabibNaysaburi.CuqalaMajanin/0406IbnHabibNaysaburi.CuqalaMajanin.Shamela0001593-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0406/0406IbnHabibNaysaburi.CuqalaMajanin.Shamela0001593-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0406IbnHabibNaysaburi/0406IbnHabibNaysaburi.CuqalaMajanin/0406IbnHabibNaysaburi.CuqalaMajanin.Shamela0001593-ara1",
+      "size_bytes": 325065,
+      "checksum_sha256": "6fe5c1d0b52bb7b203d81baef7df8756117b2f072f198272312b64cc86c9e843",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "خادم السنة المطهرة أبو هاجر محمد السعيد بن بسيوني زغلول | دار الكتب العلمية، بيروت - لبنان"
+    }
+  ]
+}

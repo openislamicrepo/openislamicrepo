@@ -1,0 +1,75 @@
+{
+  "id": "oir-000521",
+  "slug": "0255-jahiz-balagha-wa-ijaz",
+  "title": {
+    "canonical": "Balagha Wa Ijaz",
+    "ar": "رسائل الجاحظ"
+  },
+  "author": {
+    "canonical": "Amr ibn Bahr al-Jahiz",
+    "ar": "عمرو بن بحر الجاحظ",
+    "tr": "Câhiz"
+  },
+  "aliases": [
+    "الرسائل الأدبية"
+  ],
+  "author_death_hijri": 255,
+  "author_death_ce": 869,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0255Jahiz.BalaghaWaIjaz.Shamela0010428BK37-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0255Jahiz/0255Jahiz.BalaghaWaIjaz/0255Jahiz.BalaghaWaIjaz.Shamela0010428BK37-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0255/0255Jahiz.BalaghaWaIjaz.Shamela0010428BK37-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0255Jahiz/0255Jahiz.BalaghaWaIjaz/0255Jahiz.BalaghaWaIjaz.Shamela0010428BK37-ara1.mARkdown",
+      "size_bytes": 3741,
+      "checksum_sha256": "734fa7aecc0902056cf121ce1ad2219c8ddad2181ce5afd211f2c38058d0a7b1",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/14187964 | عبد السلام محمد هارون | 1384 ه - 1964 م | مكتبة الخانجي، القاهرة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0255Jahiz.BalaghaWaIjaz.Shamela0010670BK13-ara2",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0255Jahiz/0255Jahiz.BalaghaWaIjaz/0255Jahiz.BalaghaWaIjaz.Shamela0010670BK13-ara2.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0255/0255Jahiz.BalaghaWaIjaz.Shamela0010670BK13-ara2",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0255Jahiz/0255Jahiz.BalaghaWaIjaz/0255Jahiz.BalaghaWaIjaz.Shamela0010670BK13-ara2.mARkdown",
+      "size_bytes": 3656,
+      "checksum_sha256": "7aa02f43220d868eb47f88c6e782f69a8f4ec43f86c863e2377bef1102da0096",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/241363642 | دار ومكتبة الهلال، بيروت"
+    }
+  ]
+}

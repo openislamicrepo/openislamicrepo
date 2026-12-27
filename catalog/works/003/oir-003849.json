@@ -1,0 +1,74 @@
+{
+  "id": "oir-003849",
+  "slug": "0672-nasir-din-tusi-tafsir-isharat",
+  "title": {
+    "canonical": "Tafsir Isharat",
+    "ar": "الاشارات والتنبيهات"
+  },
+  "author": {
+    "canonical": "Nasir al-Din al-Tusi",
+    "ar": "نصير الدين الطوسي"
+  },
+  "aliases": [
+    "الإشارات والتنبيهات مع شرح نصير الدين الطوسي"
+  ],
+  "author_death_hijri": 672,
+  "author_death_ce": 1274,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0672NasirDinTusi.TafsirIsharat.Shamela0006534BK2-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0672NasirDinTusi/0672NasirDinTusi.TafsirIsharat/0672NasirDinTusi.TafsirIsharat.Shamela0006534BK2-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0672/0672NasirDinTusi.TafsirIsharat.Shamela0006534BK2-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0672NasirDinTusi/0672NasirDinTusi.TafsirIsharat/0672NasirDinTusi.TafsirIsharat.Shamela0006534BK2-ara1.mARkdown",
+      "size_bytes": 531240,
+      "checksum_sha256": "3cc654543b57693cfaf406c7b05863b0d158ede5b66beb927a87071fd5ca5f31",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/745179173 | سليمان دنيا | دار المعارف - مصر"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0672NasirDinTusi.TafsirIsharat.JK001037BK2-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0672NasirDinTusi/0672NasirDinTusi.TafsirIsharat/0672NasirDinTusi.TafsirIsharat.JK001037BK2-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0672/0672NasirDinTusi.TafsirIsharat.JK001037BK2-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0672NasirDinTusi/0672NasirDinTusi.TafsirIsharat/0672NasirDinTusi.TafsirIsharat.JK001037BK2-ara1",
+      "size_bytes": 522995,
+      "checksum_sha256": "c7c2debcbb2c85c2dd67b07cbc4a77c26c2041efd6af815036d1cd4606dde8d9",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/745179173 | سليمان دنيا | مصر | دار المعارف"
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "id": "oir-001688",
+  "slug": "0385-ibn-shahin-juz-hadith",
+  "title": {
+    "canonical": "Juz Hadith",
+    "ar": "حديث عمر بن أحمد"
+  },
+  "author": {
+    "canonical": "Ibn Shahin",
+    "ar": "ابن شاهين"
+  },
+  "aliases": [
+    "جزء من حديث أبي حفص عمر بن أحمد ابن شاهين عن شيوخه",
+    "جزء من حديث ابن شاهين جمع أبي الحسين بن المهتدي"
+  ],
+  "author_death_hijri": 385,
+  "author_death_ce": 995,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0385IbnShahin.JuzHadith.JK011503-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0385IbnShahin/0385IbnShahin.JuzHadith/0385IbnShahin.JuzHadith.JK011503-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0385/0385IbnShahin.JuzHadith.JK011503-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0385IbnShahin/0385IbnShahin.JuzHadith/0385IbnShahin.JuzHadith.JK011503-ara1",
+      "size_bytes": 36984,
+      "checksum_sha256": "93b4b78c16ab6c5fbbe757443b9a464650878bfc73bf76550f0d4c06049a6c27",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0385IbnShahin.JuzHadith.Shamela0008226-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0385IbnShahin/0385IbnShahin.JuzHadith/0385IbnShahin.JuzHadith.Shamela0008226-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0385/0385IbnShahin.JuzHadith.Shamela0008226-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0385IbnShahin/0385IbnShahin.JuzHadith/0385IbnShahin.JuzHadith.Shamela0008226-ara1",
+      "size_bytes": 38019,
+      "checksum_sha256": "5e31b4c0913bed1d6ba372124382f9b938ba88efc97ad5ed7208e9957ecc972b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أضواء السلف، الرياض"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0385IbnShahin.JuzHadith.Shamela0026517-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0385IbnShahin/0385IbnShahin.JuzHadith/0385IbnShahin.JuzHadith.Shamela0026517-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0385/0385IbnShahin.JuzHadith.Shamela0026517-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0385IbnShahin/0385IbnShahin.JuzHadith/0385IbnShahin.JuzHadith.Shamela0026517-ara1",
+      "size_bytes": 34960,
+      "checksum_sha256": "6e2d92d98ad37ce974f01ef22cdca1c01c12f9ed535563c4e8dad87d16d88455",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "بدر البدر | دار ابن الأثير - الكويت (ضمن مجموع فيه من مصنفات ابن شاهين)"
+    }
+  ]
+}

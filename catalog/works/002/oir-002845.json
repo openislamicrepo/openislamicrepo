@@ -1,0 +1,49 @@
+{
+  "id": "oir-002845",
+  "slug": "0532-ibn-umar-ghazi-isbahani-juz",
+  "title": {
+    "canonical": "Juz",
+    "ar": "جزء فيه مجلس من أمالي سراج السنة أبي نصر الغازي"
+  },
+  "author": {
+    "canonical": "Ibn Umar Ghazi Isbahani",
+    "ar": "أبو نصر أحمد بن عمر بن محمد بن عبد الله بن محمد الأصبهاني، الغازي"
+  },
+  "aliases": [],
+  "author_death_hijri": 532,
+  "author_death_ce": 1138,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0532IbnCumarGhaziIsbahani.Juz.Shamela0024229-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0532IbnCumarGhaziIsbahani/0532IbnCumarGhaziIsbahani.Juz/0532IbnCumarGhaziIsbahani.Juz.Shamela0024229-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0532/0532IbnCumarGhaziIsbahani.Juz.Shamela0024229-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0532IbnCumarGhaziIsbahani/0532IbnCumarGhaziIsbahani.Juz/0532IbnCumarGhaziIsbahani.Juz.Shamela0024229-ara1",
+      "size_bytes": 18360,
+      "checksum_sha256": "3240fc0e0497394996413ce3483f6c64fb2fb3e06d70c49a9b1a07bd7b6cfb0a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أبو عبد الأعلى خالد بن محمد بن عثمان | الفاروق الحديثة للطباعة والنشر [طبع ضمن مجموع فيه ستة أجزاء حديثية]"
+    }
+  ]
+}

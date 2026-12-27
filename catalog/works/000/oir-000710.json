@@ -1,0 +1,49 @@
+{
+  "id": "oir-000710",
+  "slug": "0277-muhammad-hunayni-musnad-anas-ibn-malik",
+  "title": {
+    "canonical": "Musnad Anas Ibn Malik",
+    "ar": "الجزء الأول والثاني من مسند أنس بن مالك"
+  },
+  "author": {
+    "canonical": "Muhammad Hunayni",
+    "ar": "أبو جعفر محمد بن الحسين بن موسى الحنيني"
+  },
+  "aliases": [],
+  "author_death_hijri": 277,
+  "author_death_ce": 890,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0277MuhammadHunayni.MusnadAnasIbnMalik.ShamAY0033698-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0277MuhammadHunayni/0277MuhammadHunayni.MusnadAnasIbnMalik/0277MuhammadHunayni.MusnadAnasIbnMalik.ShamAY0033698-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0277/0277MuhammadHunayni.MusnadAnasIbnMalik.ShamAY0033698-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0277MuhammadHunayni/0277MuhammadHunayni.MusnadAnasIbnMalik/0277MuhammadHunayni.MusnadAnasIbnMalik.ShamAY0033698-ara1",
+      "size_bytes": 58221,
+      "checksum_sha256": "618a7ef4082b715d5f442cf399331e203a1c4ff3d60cbb5fbd07e37bbd4c1fff",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "إيهاب بن إسماعيل بن محمد، وأبو محمد محمود بن إسماعيل | الأولى، 1434 ه - 2013 م | مكتبة العلوم والحكم - محافظة الشرقية - مصر"
+    }
+  ]
+}

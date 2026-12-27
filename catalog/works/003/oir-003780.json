@@ -1,0 +1,48 @@
+{
+  "id": "oir-003780",
+  "slug": "0664-ibn-tawus-falah-sail",
+  "title": {
+    "canonical": "Falah Sail",
+    "ar": "فلاح السائل"
+  },
+  "author": {
+    "canonical": "Ibn Tawus",
+    "ar": "السيد ابن طاووس"
+  },
+  "aliases": [],
+  "author_death_hijri": 664,
+  "author_death_ce": 1266,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "sira",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0664IbnTawus.FalahSail.Shia003706-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0664IbnTawus/0664IbnTawus.FalahSail/0664IbnTawus.FalahSail.Shia003706-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0664/0664IbnTawus.FalahSail.Shia003706-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0664IbnTawus/0664IbnTawus.FalahSail/0664IbnTawus.FalahSail.Shia003706-ara1",
+      "size_bytes": 674575,
+      "checksum_sha256": "54aef0e27dfcc8a1775124527b63993749a67e9668c0ff79095daeb43fe9220c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

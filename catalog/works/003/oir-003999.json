@@ -1,0 +1,72 @@
+{
+  "id": "oir-003999",
+  "slug": "0696-ibn-zahiri-mashyakha",
+  "title": {
+    "canonical": "Mashyakha",
+    "ar": "مشيخة ابن البخاري"
+  },
+  "author": {
+    "canonical": "Ibn Zahiri",
+    "ar": "جمال الدين أحمد بن محمد بن عبد الله الظاهري الحنفي"
+  },
+  "aliases": [],
+  "author_death_hijri": 696,
+  "author_death_ce": 1297,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0696IbnZahiri.Mashyakha.JK009154-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0696IbnZahiri/0696IbnZahiri.Mashyakha/0696IbnZahiri.Mashyakha.JK009154-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0696/0696IbnZahiri.Mashyakha.JK009154-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0696IbnZahiri/0696IbnZahiri.Mashyakha/0696IbnZahiri.Mashyakha.JK009154-ara1.completed",
+      "size_bytes": 1387645,
+      "checksum_sha256": "939f7bba31c23a684a25c1dbca1dcf56a3840d083c5990c40bbd4b83660658ac",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/42434115 | د. عوض عتقي سعد الحازمي | مكة / السعودية | 1419 هـ | دار عالم الفؤاد"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0696IbnZahiri.Mashyakha.Shamela0005740-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0696IbnZahiri/0696IbnZahiri.Mashyakha/0696IbnZahiri.Mashyakha.Shamela0005740-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0696/0696IbnZahiri.Mashyakha.Shamela0005740-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0696IbnZahiri/0696IbnZahiri.Mashyakha/0696IbnZahiri.Mashyakha.Shamela0005740-ara1",
+      "size_bytes": 1374292,
+      "checksum_sha256": "3253d46ac5f95c3db420ec3718624a358f912373ade6b2f0379755da92bda260",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. عوض عتقي سعد الحازمي | دار عالم الفؤاد - مكة / السعودية"
+    }
+  ]
+}

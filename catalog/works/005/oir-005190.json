@@ -1,0 +1,50 @@
+{
+  "id": "oir-005190",
+  "slug": "0852-ibn-hajar-asqalani-ithaf-mahara",
+  "title": {
+    "canonical": "Ithaf Mahara",
+    "ar": "إتحاف المهرة بالفوائد المبتكرة من أطراف العشرة"
+  },
+  "author": {
+    "canonical": "Ibn Hajar al-Asqalani",
+    "ar": "ابن حجر العسقلاني",
+    "tr": "İbn Hacer el-Askalânî"
+  },
+  "aliases": [],
+  "author_death_hijri": 852,
+  "author_death_ce": 1449,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "science",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0852IbnHajarCasqalani.IthafMahara.Shamela0026324-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0852IbnHajarCasqalani/0852IbnHajarCasqalani.IthafMahara/0852IbnHajarCasqalani.IthafMahara.Shamela0026324-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0852/0852IbnHajarCasqalani.IthafMahara.Shamela0026324-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0852IbnHajarCasqalani/0852IbnHajarCasqalani.IthafMahara/0852IbnHajarCasqalani.IthafMahara.Shamela0026324-ara1",
+      "size_bytes": 18010630,
+      "checksum_sha256": "803ad9e51fd5eea03f7abcf734ea7e980a2e21f6ea91fd8c845f2adf4edfcb23",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مركز خدمة السنة والسيرة، بإشراف د زهير بن ناصر الناصر (راجعه ووحد منهج التعليق والإخراج) | مجمع الملك فهد لطباعة المصحف الشريف (بالمدينة) - ومركز خدمة السنة والسيرة النبوية (بالمدينة)"
+    }
+  ]
+}

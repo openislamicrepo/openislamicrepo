@@ -1,0 +1,72 @@
+{
+  "id": "oir-001502",
+  "slug": "0369-abu-shaykh-isbahani-ahadith-abi-zubayr",
+  "title": {
+    "canonical": "Ahadith Abi Zubayr",
+    "ar": "أحاديث ابي الزبير"
+  },
+  "author": {
+    "canonical": "Abu al-Shaykh al-Hafiz al-Isbahani",
+    "ar": "أبو الشيخ الحافظ الاصبهاني"
+  },
+  "aliases": [],
+  "author_death_hijri": 369,
+  "author_death_ce": 980,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0369AbuShaykhIsbahani.AhadithAbiZubayr.JK001287-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0369AbuShaykhIsbahani/0369AbuShaykhIsbahani.AhadithAbiZubayr/0369AbuShaykhIsbahani.AhadithAbiZubayr.JK001287-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0369/0369AbuShaykhIsbahani.AhadithAbiZubayr.JK001287-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0369AbuShaykhIsbahani/0369AbuShaykhIsbahani.AhadithAbiZubayr/0369AbuShaykhIsbahani.AhadithAbiZubayr.JK001287-ara1",
+      "size_bytes": 83725,
+      "checksum_sha256": "450636831225d2c8e980a9fd4f5ad0f0ebd94f20019b6d45575f565376cd61f6",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "بدر بن عبدالله البدر | الرياض | مكتبة الرشيد"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0369AbuShaykhIsbahani.AhadithAbiZubayr.Shamela0013108-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0369AbuShaykhIsbahani/0369AbuShaykhIsbahani.AhadithAbiZubayr/0369AbuShaykhIsbahani.AhadithAbiZubayr.Shamela0013108-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0369/0369AbuShaykhIsbahani.AhadithAbiZubayr.Shamela0013108-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0369AbuShaykhIsbahani/0369AbuShaykhIsbahani.AhadithAbiZubayr/0369AbuShaykhIsbahani.AhadithAbiZubayr.Shamela0013108-ara1",
+      "size_bytes": 84728,
+      "checksum_sha256": "5fead00a0e47721683b5803c6a233f1b71e7adf035588e9998f42770178914b8",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "بدر بن عبد الله البدر | مكتبة الرشيد - الرياض"
+    }
+  ]
+}

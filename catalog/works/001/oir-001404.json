@@ -1,0 +1,97 @@
+{
+  "id": "oir-001404",
+  "slug": "0360-abu-bakr-ajurri-ghuraba",
+  "title": {
+    "canonical": "Ghuraba",
+    "ar": "الغرباء"
+  },
+  "author": {
+    "canonical": "Abu Bakr al-Ajurri",
+    "ar": "أبو بكر الآجري"
+  },
+  "aliases": [
+    "كتاب الغرباء"
+  ],
+  "author_death_hijri": 360,
+  "author_death_ce": 971,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0360AbuBakrAjurri.Ghuraba.JK000039-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0360AbuBakrAjurri/0360AbuBakrAjurri.Ghuraba/0360AbuBakrAjurri.Ghuraba.JK000039-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0360/0360AbuBakrAjurri.Ghuraba.JK000039-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0360AbuBakrAjurri/0360AbuBakrAjurri.Ghuraba/0360AbuBakrAjurri.Ghuraba.JK000039-ara1",
+      "size_bytes": 63127,
+      "checksum_sha256": "c5b03db12e8ef9d2e15aa89d9a8efd2b8e30f8e8b69020e225f91a70fcdde40e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "بدر البدر | الكويت | 1403 | دار الخلفاء للكتاب الإسلامي"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0360AbuBakrAjurri.Ghuraba.Shamela0013045-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0360AbuBakrAjurri/0360AbuBakrAjurri.Ghuraba/0360AbuBakrAjurri.Ghuraba.Shamela0013045-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0360/0360AbuBakrAjurri.Ghuraba.Shamela0013045-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0360AbuBakrAjurri/0360AbuBakrAjurri.Ghuraba/0360AbuBakrAjurri.Ghuraba.Shamela0013045-ara1",
+      "size_bytes": 66775,
+      "checksum_sha256": "2162a706c03065d806ae4544213c5a9dd00dd02090ee51e975c05a2983b13d4d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "بدر البدر | دار الخلفاء للكتاب الإسلامي - الكويت"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0360AbuBakrAjurri.Ghuraba.Shia002068-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0360AbuBakrAjurri/0360AbuBakrAjurri.Ghuraba/0360AbuBakrAjurri.Ghuraba.Shia002068-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0360/0360AbuBakrAjurri.Ghuraba.Shia002068-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0360AbuBakrAjurri/0360AbuBakrAjurri.Ghuraba/0360AbuBakrAjurri.Ghuraba.Shia002068-ara1",
+      "size_bytes": 114413,
+      "checksum_sha256": "c5b8697bf3335d78ecc202539f71e867f1054328ee98a8bb3525a415d7081dc6",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "بدر البدر | 1403"
+    }
+  ]
+}

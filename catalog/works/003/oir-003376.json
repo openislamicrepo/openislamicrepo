@@ -1,0 +1,49 @@
+{
+  "id": "oir-003376",
+  "slug": "0606-ibn-athir-majd-din-badi",
+  "title": {
+    "canonical": "Badi",
+    "ar": "البديع في علم العربية"
+  },
+  "author": {
+    "canonical": "Ibn Athir Majd Din",
+    "ar": "ابن الأثير، أبو السعادات"
+  },
+  "aliases": [],
+  "author_death_hijri": 606,
+  "author_death_ce": 1210,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "grammar",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0606IbnAthirMajdDin.Badic.Sham19Y0017905-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0606IbnAthirMajdDin/0606IbnAthirMajdDin.Badic/0606IbnAthirMajdDin.Badic.Sham19Y0017905-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0606/0606IbnAthirMajdDin.Badic.Sham19Y0017905-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0606IbnAthirMajdDin/0606IbnAthirMajdDin.Badic/0606IbnAthirMajdDin.Badic.Sham19Y0017905-ara1",
+      "size_bytes": 1803394,
+      "checksum_sha256": "385a7ae3ec92193b27140f0681e8a2a82d95c7f4bb61f4c06373b404882f143d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الأولى، 1420 ه | جامعة أم القرى، مكة المكرمة - المملكة العربية السعودية"
+    }
+  ]
+}

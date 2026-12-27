@@ -1,0 +1,49 @@
+{
+  "id": "oir-001145",
+  "slug": "0322-abu-bakr-zubayri-fawaid",
+  "title": {
+    "canonical": "Fawaid",
+    "ar": "فوائد أبي بكر الزبيري"
+  },
+  "author": {
+    "canonical": "Abu Bakr Zubayri",
+    "ar": "أبو بكر محمد بن بشر بن عبد الله الزبيري العسكري المعروف بالعكبري المصري"
+  },
+  "aliases": [],
+  "author_death_hijri": 322,
+  "author_death_ce": 934,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0322AbuBakrZubayri.Fawaid.Shamela0030384-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0322AbuBakrZubayri/0322AbuBakrZubayri.Fawaid/0322AbuBakrZubayri.Fawaid.Shamela0030384-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0322/0322AbuBakrZubayri.Fawaid.Shamela0030384-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0322AbuBakrZubayri/0322AbuBakrZubayri.Fawaid/0322AbuBakrZubayri.Fawaid.Shamela0030384-ara1",
+      "size_bytes": 66711,
+      "checksum_sha256": "8bcf35be4f14e97311b11f8653543bec0ff216ed6c0f2742e2b5e443852358af",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مخطوط نشر في برنامج جوامع الكلم المجاني التابع لموقع الشبكة الإسلامية"
+    }
+  ]
+}

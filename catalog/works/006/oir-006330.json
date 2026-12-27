@@ -1,0 +1,49 @@
+{
+  "id": "oir-006330",
+  "slug": "1171-uthman-kamakhi-muhayya",
+  "title": {
+    "canonical": "Muhayya",
+    "ar": "المهيأ في كشف أسرار الموطأ"
+  },
+  "author": {
+    "canonical": "Uthman Kamakhi",
+    "ar": "عثمان بن سعيد الكماخي"
+  },
+  "aliases": [],
+  "author_death_hijri": 1171,
+  "author_death_ce": 1758,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith-commentary",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1171CuthmanKamakhi.Muhayya.Sham19Y0127713-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1171CuthmanKamakhi/1171CuthmanKamakhi.Muhayya/1171CuthmanKamakhi.Muhayya.Sham19Y0127713-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1171/1171CuthmanKamakhi.Muhayya.Sham19Y0127713-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1171CuthmanKamakhi/1171CuthmanKamakhi.Muhayya/1171CuthmanKamakhi.Muhayya.Sham19Y0127713-ara1",
+      "size_bytes": 5022024,
+      "checksum_sha256": "4c5c41e2ac5aaeadb5b885dea7066855ef877d8877c03d1b3377138ce3458e21",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "1425 ه - 2005 م | دار الحديث، القاهرة - جمهورية مصر العربية"
+    }
+  ]
+}

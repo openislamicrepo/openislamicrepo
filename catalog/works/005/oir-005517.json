@@ -1,0 +1,98 @@
+{
+  "id": "oir-005517",
+  "slug": "0911-suyuti-dibaj-ala-muslim",
+  "title": {
+    "canonical": "Dibaj Ala Muslim",
+    "ar": "الديباج على مسلم"
+  },
+  "author": {
+    "canonical": "Jalal al-Din al-Suyuti",
+    "ar": "جلال الدين السيوطي",
+    "tr": "Celâleddin es-Süyûtî"
+  },
+  "aliases": [
+    "الديباج على صحيح مسلم بن الحجاج"
+  ],
+  "author_death_hijri": 911,
+  "author_death_ce": 1505,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith-commentary",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0911Suyuti.DibajCalaMuslim.JK000552-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0911Suyuti/0911Suyuti.DibajCalaMuslim/0911Suyuti.DibajCalaMuslim.JK000552-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0911/0911Suyuti.DibajCalaMuslim.JK000552-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0911Suyuti/0911Suyuti.DibajCalaMuslim/0911Suyuti.DibajCalaMuslim.JK000552-ara1",
+      "size_bytes": 1346830,
+      "checksum_sha256": "098442cc12dbcf3f637cb292d527c01381cb851fdffb306ee2cf04e8381be695",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أبو إسحاق الحويني الأثري | الخبر-السعودية | 1416 - 1996 | دار ابن عفان"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0911Suyuti.DibajCalaMuslim.Shamela0001712-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0911Suyuti/0911Suyuti.DibajCalaMuslim/0911Suyuti.DibajCalaMuslim.Shamela0001712-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0911/0911Suyuti.DibajCalaMuslim.Shamela0001712-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0911Suyuti/0911Suyuti.DibajCalaMuslim/0911Suyuti.DibajCalaMuslim.Shamela0001712-ara1",
+      "size_bytes": 1366177,
+      "checksum_sha256": "f2f505cc774dfc77b9db16c346f3cd1c66d6fb799fe7ffb33e10095a8d61279f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أبو اسحق الحويني الأثري | دار ابن عفان للنشر والتوزيع - المملكة العربية السعودية - الخبر"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0911Suyuti.DibajCalaMuslim.Shia001831Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0911Suyuti/0911Suyuti.DibajCalaMuslim/0911Suyuti.DibajCalaMuslim.Shia001831Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0911/0911Suyuti.DibajCalaMuslim.Shia001831Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0911Suyuti/0911Suyuti.DibajCalaMuslim/0911Suyuti.DibajCalaMuslim.Shia001831Vols-ara1",
+      "size_bytes": 1985856,
+      "checksum_sha256": "d7e171e404d22d730927f9c10cef42f997a1e7dd93f2c807bdeb47b3755c9654",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "1416 - 1996 م"
+    }
+  ]
+}

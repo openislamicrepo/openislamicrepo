@@ -1,0 +1,72 @@
+{
+  "id": "oir-001211",
+  "slug": "0329-ibn-muhammad-marwazi-hamid-muntaqa",
+  "title": {
+    "canonical": "Muntaqa",
+    "ar": "منتقى من الجزء الأول والثالث من حديث المروزي"
+  },
+  "author": {
+    "canonical": "Ibn Muhammad Marwazi Hamid",
+    "ar": "أبو القاسم عبد الله بن محمد بن إسحاق المروزي (الحامض)"
+  },
+  "aliases": [],
+  "author_death_hijri": 329,
+  "author_death_ce": 941,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0329IbnMuhammadMarwaziHamid.Muntaqa.JK009163-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0329IbnMuhammadMarwaziHamid/0329IbnMuhammadMarwaziHamid.Muntaqa/0329IbnMuhammadMarwaziHamid.Muntaqa.JK009163-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0329/0329IbnMuhammadMarwaziHamid.Muntaqa.JK009163-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0329IbnMuhammadMarwaziHamid/0329IbnMuhammadMarwaziHamid.Muntaqa/0329IbnMuhammadMarwaziHamid.Muntaqa.JK009163-ara1",
+      "size_bytes": 54070,
+      "checksum_sha256": "327c7c760cc8453300cd6fbeef558a8918d035ec6b60e421c68809f0edb925e3",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد زكي عبد الدايم | السعودية - الرياض | 1423 هـ - 2003م | مكتبة الرشد"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0329IbnMuhammadMarwaziHamid.Muntaqa.Shamela0005776-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0329IbnMuhammadMarwaziHamid/0329IbnMuhammadMarwaziHamid.Muntaqa/0329IbnMuhammadMarwaziHamid.Muntaqa.Shamela0005776-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0329/0329IbnMuhammadMarwaziHamid.Muntaqa.Shamela0005776-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0329IbnMuhammadMarwaziHamid/0329IbnMuhammadMarwaziHamid.Muntaqa/0329IbnMuhammadMarwaziHamid.Muntaqa.Shamela0005776-ara1",
+      "size_bytes": 56734,
+      "checksum_sha256": "808022048957f2e59d81cfbb2f83c9f90a5a7e17e89c89ab1fc135e17d10ebac",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد زكي عبد الدايم | مكتبة الرشد - السعودية - الرياض"
+    }
+  ]
+}

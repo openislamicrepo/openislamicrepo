@@ -1,0 +1,48 @@
+{
+  "id": "oir-006780",
+  "slug": "1307-bulus-butrus-masad-ibn-sina-faylusuf",
+  "title": {
+    "canonical": "Ibn Sina Faylusuf",
+    "ar": "ابن سينا الفيلسوف: بعد تسعمئة سنة على وفاته"
+  },
+  "author": {
+    "canonical": "Bulus Butrus Masad",
+    "ar": "بولس مسعد"
+  },
+  "aliases": [],
+  "author_death_hijri": 1307,
+  "author_death_ce": 1890,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1307BulusButrusMascad.IbnSinaFaylusuf.Hindawi086205862-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1307BulusButrusMascad/1307BulusButrusMascad.IbnSinaFaylusuf/1307BulusButrusMascad.IbnSinaFaylusuf.Hindawi086205862-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1307/1307BulusButrusMascad.IbnSinaFaylusuf.Hindawi086205862-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1307BulusButrusMascad/1307BulusButrusMascad.IbnSinaFaylusuf/1307BulusButrusMascad.IbnSinaFaylusuf.Hindawi086205862-ara1",
+      "size_bytes": 231000,
+      "checksum_sha256": "c9e10b95ae4547e228fd29240e2c81d73ae140a67554f32b608cddd4e65f5dc2",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

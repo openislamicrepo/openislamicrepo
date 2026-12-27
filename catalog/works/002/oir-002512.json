@@ -1,0 +1,71 @@
+{
+  "id": "oir-002512",
+  "slug": "0469-ibn-hayyan-qurtubi-muqtabas",
+  "title": {
+    "canonical": "Muqtabas",
+    "ar": "المقتبس من أنباء الأندلس"
+  },
+  "author": {
+    "canonical": "Ibn Hayyan Qurtubi",
+    "ar": "ابن حيان القرطبي ، حيان بن خلف"
+  },
+  "aliases": [],
+  "author_death_hijri": 469,
+  "author_death_ce": 1077,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0469IbnHayyanQurtubi.Muqtabas.Shamela0016439-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0469IbnHayyanQurtubi/0469IbnHayyanQurtubi.Muqtabas/0469IbnHayyanQurtubi.Muqtabas.Shamela0016439-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0469/0469IbnHayyanQurtubi.Muqtabas.Shamela0016439-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0469IbnHayyanQurtubi/0469IbnHayyanQurtubi.Muqtabas/0469IbnHayyanQurtubi.Muqtabas.Shamela0016439-ara1.completed",
+      "size_bytes": 168380,
+      "checksum_sha256": "930196748784e097d937faf4d7b5be997414d17428af1108a1ede8f79acff392",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/929495168 | الدكتور محمود علي مكي | 1390هـ | المجلس الأعلى للشؤون الإسلامية - القاهرة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0469IbnHayyanQurtubi.Muqtabas.JK010333-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0469IbnHayyanQurtubi/0469IbnHayyanQurtubi.Muqtabas/0469IbnHayyanQurtubi.Muqtabas.JK010333-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0469/0469IbnHayyanQurtubi.Muqtabas.JK010333-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0469IbnHayyanQurtubi/0469IbnHayyanQurtubi.Muqtabas/0469IbnHayyanQurtubi.Muqtabas.JK010333-ara1",
+      "size_bytes": 166939,
+      "checksum_sha256": "638d41711be2cae9bc75a0100b1604e2c89b87d3f806ed7c373942cb51c67e79",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "oir-005683",
+  "slug": "0930-ibn-umar-bahraq-hadrami-hadaiq-anwar",
+  "title": {
+    "canonical": "Hadaiq Anwar",
+    "ar": "حدائق الأنوار ومطالع الأسرار في سيرة النبي المختار"
+  },
+  "author": {
+    "canonical": "Ibn Umar Bahraq Hadrami",
+    "ar": "محمد بن عمر بن مبارك الحميري الحضرمي الشافعي، الشهير بـ «بحرق»"
+  },
+  "aliases": [],
+  "author_death_hijri": 930,
+  "author_death_ce": 1524,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "sira",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0930IbnCumarBahraqHadrami.HadaiqAnwar.JK007021-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0930IbnCumarBahraqHadrami/0930IbnCumarBahraqHadrami.HadaiqAnwar/0930IbnCumarBahraqHadrami.HadaiqAnwar.JK007021-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0930/0930IbnCumarBahraqHadrami.HadaiqAnwar.JK007021-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0930IbnCumarBahraqHadrami/0930IbnCumarBahraqHadrami.HadaiqAnwar/0930IbnCumarBahraqHadrami.HadaiqAnwar.JK007021-ara1",
+      "size_bytes": 813834,
+      "checksum_sha256": "fb2598220fa11809fe749241b0c34fe4df3daa191ced1a332dd5d44112be8dbd",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد غسان نصوح عزقول | بيروت | 1998م | دار الحاوي"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0930IbnCumarBahraqHadrami.HadaiqAnwar.Shamela0009795-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0930IbnCumarBahraqHadrami/0930IbnCumarBahraqHadrami.HadaiqAnwar/0930IbnCumarBahraqHadrami.HadaiqAnwar.Shamela0009795-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0930/0930IbnCumarBahraqHadrami.HadaiqAnwar.Shamela0009795-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0930IbnCumarBahraqHadrami/0930IbnCumarBahraqHadrami.HadaiqAnwar/0930IbnCumarBahraqHadrami.HadaiqAnwar.Shamela0009795-ara1",
+      "size_bytes": 922963,
+      "checksum_sha256": "7c463394db46b608d424ebcbf07c1ef827141a6f52845abf5bd035740e91f757",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد غسان نصوح عزقول | دار المنهاج - جدة"
+    }
+  ]
+}

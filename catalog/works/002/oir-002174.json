@@ -1,0 +1,74 @@
+{
+  "id": "oir-002174",
+  "slug": "0436-husayn-saymari-akhbar-abi-hanifa",
+  "title": {
+    "canonical": "Akhbar Abi Hanifa",
+    "ar": "أخبار أبي حنيفة وأصحابه"
+  },
+  "author": {
+    "canonical": "Husayn Saymari",
+    "ar": "القاضي حسين الصيمري"
+  },
+  "aliases": [
+    "أخبار أبي حنيفة"
+  ],
+  "author_death_hijri": 436,
+  "author_death_ce": 1045,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0436HusaynSaymari.AkhbarAbiHanifa.Shamela0006651-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0436HusaynSaymari/0436HusaynSaymari.AkhbarAbiHanifa/0436HusaynSaymari.AkhbarAbiHanifa.Shamela0006651-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0436/0436HusaynSaymari.AkhbarAbiHanifa.Shamela0006651-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0436HusaynSaymari/0436HusaynSaymari.AkhbarAbiHanifa/0436HusaynSaymari.AkhbarAbiHanifa.Shamela0006651-ara1.completed",
+      "size_bytes": 369329,
+      "checksum_sha256": "ace0caeb0d8bedd0f9125e1119cae75238f4e00972c7f88206cacd62a1660247",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/26106286 | عالم الكتب - بيروت"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0436HusaynSaymari.AkhbarAbiHanifa.JK000932-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0436HusaynSaymari/0436HusaynSaymari.AkhbarAbiHanifa/0436HusaynSaymari.AkhbarAbiHanifa.JK000932-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0436/0436HusaynSaymari.AkhbarAbiHanifa.JK000932-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0436HusaynSaymari/0436HusaynSaymari.AkhbarAbiHanifa/0436HusaynSaymari.AkhbarAbiHanifa.JK000932-ara1",
+      "size_bytes": 369026,
+      "checksum_sha256": "b1857c29d068cce189a83fafcb8d172ef03219cec01de61d4c1215c4ea2b2374",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "بيروت | 1405هـ - 1985م | عالم الكتب"
+    }
+  ]
+}

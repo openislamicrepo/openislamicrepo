@@ -1,0 +1,48 @@
+{
+  "id": "oir-007583",
+  "slug": "1374-salah-labaki-mawaid",
+  "title": {
+    "canonical": "Mawaid",
+    "ar": "مواعيد"
+  },
+  "author": {
+    "canonical": "Salah Labaki",
+    "ar": "صلاح لبكي"
+  },
+  "aliases": [],
+  "author_death_hijri": 1374,
+  "author_death_ce": 1955,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1374SalahLabaki.Mawacid.Hindawi092797513-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1374SalahLabaki/1374SalahLabaki.Mawacid/1374SalahLabaki.Mawacid.Hindawi092797513-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1374/1374SalahLabaki.Mawacid.Hindawi092797513-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1374SalahLabaki/1374SalahLabaki.Mawacid/1374SalahLabaki.Mawacid.Hindawi092797513-ara1",
+      "size_bytes": 26460,
+      "checksum_sha256": "1db4680c5f17c7c7095e4bebb9005f9732bfe9577fdc3ce829bbba57d64dd519",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

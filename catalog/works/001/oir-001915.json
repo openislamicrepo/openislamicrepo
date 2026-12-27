@@ -1,0 +1,49 @@
+{
+  "id": "oir-001915",
+  "slug": "0412-sulami-sualat-li-daruqutni",
+  "title": {
+    "canonical": "Sualat Li Daruqutni",
+    "ar": "سؤالات السلمي للدارقطني"
+  },
+  "author": {
+    "canonical": "al-Sulami",
+    "ar": "السلمي"
+  },
+  "aliases": [],
+  "author_death_hijri": 412,
+  "author_death_ce": 1021,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0412Sulami.SualatLiDaruqutni.Shamela0001680-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0412Sulami/0412Sulami.SualatLiDaruqutni/0412Sulami.SualatLiDaruqutni.Shamela0001680-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0412/0412Sulami.SualatLiDaruqutni.Shamela0001680-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0412Sulami/0412Sulami.SualatLiDaruqutni/0412Sulami.SualatLiDaruqutni.Shamela0001680-ara1",
+      "size_bytes": 114692,
+      "checksum_sha256": "e2556f2267bfc38c5a2ce8dded5b066d361ecfc7bbec18f09ce6437a51195139",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "فريق من الباحثين بإشراف وعناية د/ سعد بن عبد الله الحميد و د/ خالد بن عبد الرحمن الجريسي"
+    }
+  ]
+}

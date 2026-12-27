@@ -1,0 +1,49 @@
+{
+  "id": "oir-003161",
+  "slug": "0582-ibn-barri-hawashi-ala-durrat-ghawass",
+  "title": {
+    "canonical": "Hawashi Ala Durrat Ghawass",
+    "ar": "الحواشي على درة الغواص"
+  },
+  "author": {
+    "canonical": "Ibn al-Barri",
+    "ar": "ابن البري"
+  },
+  "aliases": [],
+  "author_death_hijri": 582,
+  "author_death_ce": 1186,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "lexicography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0582IbnBarri.HawashiCalaDurratGhawass.Sham19Y0029601-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0582IbnBarri/0582IbnBarri.HawashiCalaDurratGhawass/0582IbnBarri.HawashiCalaDurratGhawass.Sham19Y0029601-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0582/0582IbnBarri.HawashiCalaDurratGhawass.Sham19Y0029601-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0582IbnBarri/0582IbnBarri.HawashiCalaDurratGhawass/0582IbnBarri.HawashiCalaDurratGhawass.Sham19Y0029601-ara1",
+      "size_bytes": 175814,
+      "checksum_sha256": "3bc414f99f4721900a91391013497a7eb905957de6dd89c28511f36856b0193c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الحفيظ فرغلي علي قرني | الأولى، 1417 ه - 1996 م | دار الجيل، بيروت - لبنان"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "oir-002645",
+  "slug": "0493-baha-din-qazwini-siraj-uqul",
+  "title": {
+    "canonical": "Siraj Uqul",
+    "ar": "سراج العقول في منهاج الأصول"
+  },
+  "author": {
+    "canonical": "Baha al-Din al-Qazwini",
+    "ar": "بهاء الدين القزويني"
+  },
+  "aliases": [],
+  "author_death_hijri": 493,
+  "author_death_ce": 1100,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0493BahaDinQazwini.SirajCuqul.AOCP20251104034-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0493BahaDinQazwini/0493BahaDinQazwini.SirajCuqul/0493BahaDinQazwini.SirajCuqul.AOCP20251104034-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0493/0493BahaDinQazwini.SirajCuqul.AOCP20251104034-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0493BahaDinQazwini/0493BahaDinQazwini.SirajCuqul/0493BahaDinQazwini.SirajCuqul.AOCP20251104034-ara1",
+      "size_bytes": 759587,
+      "checksum_sha256": "dba14764904586161ac5ba4f48d8dbae6abf6f02151b9e1832a4bfa1bbfee366",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "uncorrected_ocr": true
+    }
+  ]
+}

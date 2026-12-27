@@ -1,0 +1,70 @@
+{
+  "id": "oir-000211",
+  "slug": "0150-ibn-jurayj-juz",
+  "title": {
+    "canonical": "Juz",
+    "ar": "جزء ابن جريج"
+  },
+  "author": {
+    "canonical": "Ibn Jurayj",
+    "ar": "أبو الوليد و أبو خالد عبد الملك بن عبد العزيز بن جريج القرشي الأموي المكي"
+  },
+  "aliases": [],
+  "author_death_hijri": 150,
+  "author_death_ce": 767,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0150IbnJurayj.Juz.JK011476-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0150IbnJurayj/0150IbnJurayj.Juz/0150IbnJurayj.Juz.JK011476-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0150/0150IbnJurayj.Juz.JK011476-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0150IbnJurayj/0150IbnJurayj.Juz/0150IbnJurayj.Juz.JK011476-ara1",
+      "size_bytes": 49581,
+      "checksum_sha256": "55c0ddf0d518b07e61a25f87ab235fd29a0264b791d2b3cfd050ae0046050e8c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0150IbnJurayj.Juz.ShamAY0033605-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0150IbnJurayj/0150IbnJurayj.Juz/0150IbnJurayj.Juz.ShamAY0033605-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0150/0150IbnJurayj.Juz.ShamAY0033605-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0150IbnJurayj/0150IbnJurayj.Juz/0150IbnJurayj.Juz.ShamAY0033605-ara1",
+      "size_bytes": 56466,
+      "checksum_sha256": "3b436e38ea264b0357d98e7b90a8baca3a6fa363355b6b9d7b8b1a683b994e05",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

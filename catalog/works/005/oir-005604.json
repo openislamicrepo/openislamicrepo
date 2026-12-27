@@ -1,0 +1,73 @@
+{
+  "id": "oir-005604",
+  "slug": "0911-suyuti-tahdhir-khawass",
+  "title": {
+    "canonical": "Tahdhir Khawass",
+    "ar": "تحذير الخواص من أكاذيب القصاص"
+  },
+  "author": {
+    "canonical": "Jalal al-Din al-Suyuti",
+    "ar": "جلال الدين السيوطي",
+    "tr": "Celâleddin es-Süyûtî"
+  },
+  "aliases": [],
+  "author_death_hijri": 911,
+  "author_death_ce": 1505,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0911Suyuti.TahdhirKhawass.JK001258-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0911Suyuti/0911Suyuti.TahdhirKhawass/0911Suyuti.TahdhirKhawass.JK001258-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0911/0911Suyuti.TahdhirKhawass.JK001258-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0911Suyuti/0911Suyuti.TahdhirKhawass/0911Suyuti.TahdhirKhawass.JK001258-ara1",
+      "size_bytes": 168300,
+      "checksum_sha256": "42dadf04b34dac5b2178667ea438e9ecf1a07c2f4a50f1fd916794c4f9f3b94d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد الصباغ | بيروت | 1394 هـ - 1974م | المكتب الإسلامي"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0911Suyuti.TahdhirKhawass.Shamela0006073-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0911Suyuti/0911Suyuti.TahdhirKhawass/0911Suyuti.TahdhirKhawass.Shamela0006073-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0911/0911Suyuti.TahdhirKhawass.Shamela0006073-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0911Suyuti/0911Suyuti.TahdhirKhawass/0911Suyuti.TahdhirKhawass.Shamela0006073-ara1",
+      "size_bytes": 170042,
+      "checksum_sha256": "93d56e88965ef7a88a15f6f61af35ffe378567d4fc777d4c20ae0e281038e52d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد الصباغ | المكتب الإسلامي - بيروت"
+    }
+  ]
+}

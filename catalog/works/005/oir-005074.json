@@ -1,0 +1,72 @@
+{
+  "id": "oir-005074",
+  "slug": "0837-ibn-hijja-hamawi-khizanat-adab",
+  "title": {
+    "canonical": "Khizanat Adab",
+    "ar": "خزانة الأدب وغاية الأرب"
+  },
+  "author": {
+    "canonical": "Ibn Hijja al-Hamawi",
+    "ar": "ابن حجة الحموي"
+  },
+  "aliases": [],
+  "author_death_hijri": 837,
+  "author_death_ce": 1434,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0837IbnHijjaHamawi.KhizanatAdab.JK001305-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0837IbnHijjaHamawi/0837IbnHijjaHamawi.KhizanatAdab/0837IbnHijjaHamawi.KhizanatAdab.JK001305-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0837/0837IbnHijjaHamawi.KhizanatAdab.JK001305-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0837IbnHijjaHamawi/0837IbnHijjaHamawi.KhizanatAdab/0837IbnHijjaHamawi.KhizanatAdab.JK001305-ara1",
+      "size_bytes": 1966272,
+      "checksum_sha256": "8c8baa1ce751ee8c4f0910d4c668cf9dbc899afbe5c934360fc75438b07ac25c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عصام شقيو | بيروت | 1987م | دار ومكتبة الهلال"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0837IbnHijjaHamawi.KhizanatAdab.Shamela0008675-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0837IbnHijjaHamawi/0837IbnHijjaHamawi.KhizanatAdab/0837IbnHijjaHamawi.KhizanatAdab.Shamela0008675-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0837/0837IbnHijjaHamawi.KhizanatAdab.Shamela0008675-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0837IbnHijjaHamawi/0837IbnHijjaHamawi.KhizanatAdab/0837IbnHijjaHamawi.KhizanatAdab.Shamela0008675-ara1",
+      "size_bytes": 2019343,
+      "checksum_sha256": "14454952f6b134e7e70520b233b4b2563bddba78d1b43216e4c79df7be116dd6",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عصام شقيو | دار ومكتبة الهلال-بيروت، دار البحار-بيروت"
+    }
+  ]
+}

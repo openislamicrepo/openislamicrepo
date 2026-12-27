@@ -1,0 +1,70 @@
+{
+  "id": "oir-005036",
+  "slug": "0830-burai-yamani-shair-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "ar": "ديوان البرعي"
+  },
+  "author": {
+    "canonical": "Burai Yamani Shair",
+    "ar": "البرعي"
+  },
+  "aliases": [],
+  "author_death_hijri": 830,
+  "author_death_ce": 1427,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0830BuraciYamaniShacir.Diwan.JK007602-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0830BuraciYamaniShacir/0830BuraciYamaniShacir.Diwan/0830BuraciYamaniShacir.Diwan.JK007602-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0830/0830BuraciYamaniShacir.Diwan.JK007602-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0830BuraciYamaniShacir/0830BuraciYamaniShacir.Diwan/0830BuraciYamaniShacir.Diwan.JK007602-ara1",
+      "size_bytes": 410403,
+      "checksum_sha256": "e89709ef98b14c5af9be255c53fe1a1b9a7de09ca19cf980c9d7b31fc4f0848e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0830BuraciYamaniShacir.Diwan.ShamAY0037845-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0830BuraciYamaniShacir/0830BuraciYamaniShacir.Diwan/0830BuraciYamaniShacir.Diwan.ShamAY0037845-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0830/0830BuraciYamaniShacir.Diwan.ShamAY0037845-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0830BuraciYamaniShacir/0830BuraciYamaniShacir.Diwan/0830BuraciYamaniShacir.Diwan.ShamAY0037845-ara1",
+      "size_bytes": 384578,
+      "checksum_sha256": "612dafa8c487842a120dcc14454175f4717bceca5c3579a44281e3cba448aadc",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

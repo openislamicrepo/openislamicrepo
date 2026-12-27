@@ -1,0 +1,70 @@
+{
+  "id": "oir-002539",
+  "slug": "0473-ibn-hayyus-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "ar": "ديوان ابن حيوس"
+  },
+  "author": {
+    "canonical": "Ibn Hayyus",
+    "ar": "ابن حيوس"
+  },
+  "aliases": [],
+  "author_death_hijri": 473,
+  "author_death_ce": 1080,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0473IbnHayyus.Diwan.JK007594-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0473IbnHayyus/0473IbnHayyus.Diwan/0473IbnHayyus.Diwan.JK007594-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0473/0473IbnHayyus.Diwan.JK007594-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0473IbnHayyus/0473IbnHayyus.Diwan/0473IbnHayyus.Diwan.JK007594-ara1",
+      "size_bytes": 737561,
+      "checksum_sha256": "fbd17bb59c84dc08d1ea55ac08c2b4f3a2dc74847a438c66961b2ef65498ebfb",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0473IbnHayyus.Diwan.ShamAY0037864-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0473IbnHayyus/0473IbnHayyus.Diwan/0473IbnHayyus.Diwan.ShamAY0037864-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0473/0473IbnHayyus.Diwan.ShamAY0037864-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0473IbnHayyus/0473IbnHayyus.Diwan/0473IbnHayyus.Diwan.ShamAY0037864-ara1",
+      "size_bytes": 693423,
+      "checksum_sha256": "7ae76f714fd7f94f39cbc22f5ec489a35ad3e514d5cab4e5dcfb361e6e9d220c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

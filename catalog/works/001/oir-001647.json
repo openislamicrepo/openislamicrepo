@@ -1,0 +1,49 @@
+{
+  "id": "oir-001647",
+  "slug": "0384-abu-hasan-rummani-manazil-huruf",
+  "title": {
+    "canonical": "Manazil Huruf",
+    "ar": "رسالة منازل الحروف"
+  },
+  "author": {
+    "canonical": "al-Rummani",
+    "ar": "الرماني"
+  },
+  "aliases": [],
+  "author_death_hijri": 384,
+  "author_death_ce": 994,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "grammar",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0384AbuHasanRummani.ManazilHuruf.ShamAY0006997-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0384AbuHasanRummani/0384AbuHasanRummani.ManazilHuruf/0384AbuHasanRummani.ManazilHuruf.ShamAY0006997-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0384/0384AbuHasanRummani.ManazilHuruf.ShamAY0006997-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0384AbuHasanRummani/0384AbuHasanRummani.ManazilHuruf/0384AbuHasanRummani.ManazilHuruf.ShamAY0006997-ara1",
+      "size_bytes": 79348,
+      "checksum_sha256": "eeb7914e5ea23ce9b8c2ce5fc322884a40299654ec89b46567debc2aa682f8d6",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "إبراهيم السامرائي | دار الفكر - عمان"
+    }
+  ]
+}

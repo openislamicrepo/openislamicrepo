@@ -1,0 +1,49 @@
+{
+  "id": "oir-006426",
+  "slug": "1205-wahid-bihbahani-fawaid-rijaliyya",
+  "title": {
+    "canonical": "Fawaid Rijaliyya",
+    "ar": "الفوائد الرجالية"
+  },
+  "author": {
+    "canonical": "Wahid Bihbahani",
+    "ar": "الوحيد البهبهاني"
+  },
+  "aliases": [],
+  "author_death_hijri": 1205,
+  "author_death_ce": 1791,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "rijal",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1205WahidBihbahani.FawaidRijaliyya.Shia002961-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1205WahidBihbahani/1205WahidBihbahani.FawaidRijaliyya/1205WahidBihbahani.FawaidRijaliyya.Shia002961-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1205/1205WahidBihbahani.FawaidRijaliyya.Shia002961-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1205WahidBihbahani/1205WahidBihbahani.FawaidRijaliyya/1205WahidBihbahani.FawaidRijaliyya.Shia002961-ara1.completed",
+      "size_bytes": 143728,
+      "checksum_sha256": "be7eb6a8b70ee8f9d619c7a6ad63962d889eb4f60c00d06ca52e4b18e10b1c70",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/122952954"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "oir-006503",
+  "slug": "1225-bahr-ulum-fawaid-rijaliyya",
+  "title": {
+    "canonical": "Fawaid Rijaliyya",
+    "ar": "الفوائد الرجالية"
+  },
+  "author": {
+    "canonical": "Bahr Ulum",
+    "ar": "السيد بحر العلوم"
+  },
+  "aliases": [],
+  "author_death_hijri": 1225,
+  "author_death_ce": 1810,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "rijal",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1225BahrCulum.FawaidRijaliyya.Shia002964Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1225BahrCulum/1225BahrCulum.FawaidRijaliyya/1225BahrCulum.FawaidRijaliyya.Shia002964Vols-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1225/1225BahrCulum.FawaidRijaliyya.Shia002964Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1225BahrCulum/1225BahrCulum.FawaidRijaliyya/1225BahrCulum.FawaidRijaliyya.Shia002964Vols-ara1.completed",
+      "size_bytes": 1017117,
+      "checksum_sha256": "1baf14562ccb446805a81a0f00d0944d724b8671ebd395205a89a6ea607e3d09",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/13828496 | تحقيق وتعليق : محمد صادق بحر العلوم ، حسين بحر العلوم | 1363 ش"
+    }
+  ]
+}

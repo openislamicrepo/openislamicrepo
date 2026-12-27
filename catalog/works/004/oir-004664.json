@@ -1,0 +1,49 @@
+{
+  "id": "oir-004664",
+  "slug": "0764-safadi-tashih-tashif",
+  "title": {
+    "canonical": "Tashih Tashif",
+    "ar": "تصحيح التصحيف وتحرير التحريف"
+  },
+  "author": {
+    "canonical": "al-Safadi",
+    "ar": "الصفدي"
+  },
+  "aliases": [],
+  "author_death_hijri": 764,
+  "author_death_ce": 1363,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0764Safadi.TashihTashif.Shamela0031370-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0764Safadi/0764Safadi.TashihTashif/0764Safadi.TashihTashif.Shamela0031370-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0764/0764Safadi.TashihTashif.Shamela0031370-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0764Safadi/0764Safadi.TashihTashif/0764Safadi.TashihTashif.Shamela0031370-ara1",
+      "size_bytes": 618031,
+      "checksum_sha256": "0bd37489f4cfd5bffa1058728799f0b8153cdbf709b9b66603750184ca9ea585",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "السيد الشرقاوي | مكتبة الخانجي - القاهرة"
+    }
+  ]
+}

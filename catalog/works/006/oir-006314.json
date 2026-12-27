@@ -1,0 +1,73 @@
+{
+  "id": "oir-006314",
+  "slug": "1156-mustafa-izmiri-tahrir-nashr",
+  "title": {
+    "canonical": "Tahrir Nashr",
+    "ar": "اتحاف البررة بما سكت عنه نشر العشرة المسمى ب «تحرير النشر»"
+  },
+  "author": {
+    "canonical": "Mustafa Izmiri",
+    "ar": "مصطفى الإزميري"
+  },
+  "aliases": [
+    "تحرير النشر"
+  ],
+  "author_death_hijri": 1156,
+  "author_death_ce": 1743,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "ulum-al-quran",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1156MustafaIzmiri.TahrirNashr.ShamAY0031692-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1156MustafaIzmiri/1156MustafaIzmiri.TahrirNashr/1156MustafaIzmiri.TahrirNashr.ShamAY0031692-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1156/1156MustafaIzmiri.TahrirNashr.ShamAY0031692-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1156MustafaIzmiri/1156MustafaIzmiri.TahrirNashr/1156MustafaIzmiri.TahrirNashr.ShamAY0031692-ara1",
+      "size_bytes": 197343,
+      "checksum_sha256": "eed736d0ab12889ef058db48d69598ad8ae512e2be379151cde99b5e1b60446d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "خالد حسن أبو الجود | الأولى، 1428 ه - 2007 م | دار أضواء السلف"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1156MustafaIzmiri.TahrirNashr.ShamAY0036800-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1156MustafaIzmiri/1156MustafaIzmiri.TahrirNashr/1156MustafaIzmiri.TahrirNashr.ShamAY0036800-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1156/1156MustafaIzmiri.TahrirNashr.ShamAY0036800-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1156MustafaIzmiri/1156MustafaIzmiri.TahrirNashr/1156MustafaIzmiri.TahrirNashr.ShamAY0036800-ara1",
+      "size_bytes": 106205,
+      "checksum_sha256": "965488fb8b5097150925771392c2df80a3dcab551b8309376ad68d39527785db",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

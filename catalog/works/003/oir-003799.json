@@ -1,0 +1,74 @@
+{
+  "id": "oir-003799",
+  "slug": "0665-abu-shama-khutbat-muammal",
+  "title": {
+    "canonical": "Khutbat Muammal",
+    "ar": "خطبة الكتاب المؤمل للرد إلى الأمر الأول"
+  },
+  "author": {
+    "canonical": "Abu Shama",
+    "ar": "أبو شامة"
+  },
+  "aliases": [
+    "خطبة الكتاب المؤمل"
+  ],
+  "author_death_hijri": 665,
+  "author_death_ce": 1267,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0665AbuShama.KhutbatMuammal.Sham19Y0014447-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0665AbuShama/0665AbuShama.KhutbatMuammal/0665AbuShama.KhutbatMuammal.Sham19Y0014447-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0665/0665AbuShama.KhutbatMuammal.Sham19Y0014447-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0665AbuShama/0665AbuShama.KhutbatMuammal/0665AbuShama.KhutbatMuammal.Sham19Y0014447-ara1",
+      "size_bytes": 199475,
+      "checksum_sha256": "df92b9061e6a938f6b6284dd0fc0f72210246e0b29315682f1dd17949959c39f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الأولى، 1424ه - 2003م | أضواء السلف"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0665AbuShama.KhutbatMuammal.JK009406-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0665AbuShama/0665AbuShama.KhutbatMuammal/0665AbuShama.KhutbatMuammal.JK009406-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0665/0665AbuShama.KhutbatMuammal.JK009406-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0665AbuShama/0665AbuShama.KhutbatMuammal/0665AbuShama.KhutbatMuammal.JK009406-ara1",
+      "size_bytes": 202507,
+      "checksum_sha256": "57c75e76018e11c95608cf2e38ae7ed35abae3ac81ebe61d1255c6bacd97e8e8",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "جمال عزون | الرياض / السعودية | 1424 هـ / 2003 م . | مكتبة أضواء السلف"
+    }
+  ]
+}

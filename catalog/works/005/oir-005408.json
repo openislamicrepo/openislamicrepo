@@ -1,0 +1,74 @@
+{
+  "id": "oir-005408",
+  "slug": "0902-sakhawi-fakhr-mutawali",
+  "title": {
+    "canonical": "Fakhr Mutawali",
+    "ar": "الفخر المتوالي فيمن انتسب للنبي من الخدم والموالي"
+  },
+  "author": {
+    "canonical": "al-Sakhawi",
+    "ar": "السخاوي"
+  },
+  "aliases": [
+    "الفخر المتوالي فيمن انتسب للنبي صلى الله عليه وسلم من الخدم والموالي"
+  ],
+  "author_death_hijri": 902,
+  "author_death_ce": 1497,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "sira",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0902Sakhawi.FakhrMutawali.JK001048-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0902Sakhawi/0902Sakhawi.FakhrMutawali/0902Sakhawi.FakhrMutawali.JK001048-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0902/0902Sakhawi.FakhrMutawali.JK001048-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0902Sakhawi/0902Sakhawi.FakhrMutawali/0902Sakhawi.FakhrMutawali.JK001048-ara1",
+      "size_bytes": 31937,
+      "checksum_sha256": "217790a0480e3ce94018b5d87f735e1b1fd22f08514f12de89c5a3ecff6c71e4",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مشهور حسن محمود سلمان | الأردن | 1407هـ - 1987م | مكتبة المنار"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0902Sakhawi.FakhrMutawali.Shamela0006585-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0902Sakhawi/0902Sakhawi.FakhrMutawali/0902Sakhawi.FakhrMutawali.Shamela0006585-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0902/0902Sakhawi.FakhrMutawali.Shamela0006585-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0902Sakhawi/0902Sakhawi.FakhrMutawali/0902Sakhawi.FakhrMutawali.Shamela0006585-ara1",
+      "size_bytes": 32065,
+      "checksum_sha256": "dd9145caa7cddb6b6e6b0dc170df8cc626d552c296321cb2eaa4ee69f23b2cf6",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مشهور حسن محمود سلمان | مكتبة المنار - الأردن"
+    }
+  ]
+}

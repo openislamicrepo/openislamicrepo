@@ -1,0 +1,48 @@
+{
+  "id": "oir-004891",
+  "slug": "0801-abd-latif-ibn-malak-mabariq-azhar",
+  "title": {
+    "canonical": "Mabariq Azhar",
+    "ar": "مبارق الأزهار في شرح مشارق الأنوار"
+  },
+  "author": {
+    "canonical": "Abd Latif Ibn Malak",
+    "ar": "عبد اللطيف بن ملك"
+  },
+  "aliases": [],
+  "author_death_hijri": 801,
+  "author_death_ce": 1399,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith-commentary",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0801CabdLatifIbnMalak.MabariqAzhar.ShamAY0035990-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0801CabdLatifIbnMalak/0801CabdLatifIbnMalak.MabariqAzhar/0801CabdLatifIbnMalak.MabariqAzhar.ShamAY0035990-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0801/0801CabdLatifIbnMalak.MabariqAzhar.ShamAY0035990-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0801CabdLatifIbnMalak/0801CabdLatifIbnMalak.MabariqAzhar/0801CabdLatifIbnMalak.MabariqAzhar.ShamAY0035990-ara1",
+      "size_bytes": 1128534,
+      "checksum_sha256": "963ee5aa6eccab97333218fd77f0e747bb9d90e0d5c610053dfc1e24520baab8",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

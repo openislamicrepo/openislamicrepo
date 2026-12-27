@@ -1,0 +1,74 @@
+{
+  "id": "oir-005328",
+  "slug": "0882-lisan-din-ibn-shihna-halabi-lisan-hukkam",
+  "title": {
+    "canonical": "Lisan Hukkam",
+    "ar": "لسان الحكام"
+  },
+  "author": {
+    "canonical": "Lisan Din Ibn Shihna Halabi",
+    "ar": "ابن الشحنة"
+  },
+  "aliases": [
+    "لسان الحكام في معرفة الأحكام"
+  ],
+  "author_death_hijri": 882,
+  "author_death_ce": 1477,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0882LisanDinIbnShihnaHalabi.LisanHukkam.JK000262-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0882LisanDinIbnShihnaHalabi/0882LisanDinIbnShihnaHalabi.LisanHukkam/0882LisanDinIbnShihnaHalabi.LisanHukkam.JK000262-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0882/0882LisanDinIbnShihnaHalabi.LisanHukkam.JK000262-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0882LisanDinIbnShihnaHalabi/0882LisanDinIbnShihnaHalabi.LisanHukkam/0882LisanDinIbnShihnaHalabi.LisanHukkam.JK000262-ara1",
+      "size_bytes": 1004282,
+      "checksum_sha256": "c3f4f09ced31a5098831e3a2f395e8e594df59346990a674b58524a830d4906f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "القاهرة | 1393 - 1973 | البابي الحلبي"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0882LisanDinIbnShihnaHalabi.LisanHukkam.Shamela0006179-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0882LisanDinIbnShihnaHalabi/0882LisanDinIbnShihnaHalabi.LisanHukkam/0882LisanDinIbnShihnaHalabi.LisanHukkam.Shamela0006179-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0882/0882LisanDinIbnShihnaHalabi.LisanHukkam.Shamela0006179-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0882LisanDinIbnShihnaHalabi/0882LisanDinIbnShihnaHalabi.LisanHukkam/0882LisanDinIbnShihnaHalabi.LisanHukkam.Shamela0006179-ara1",
+      "size_bytes": 1004754,
+      "checksum_sha256": "63f49fd649d5674131207106d454ac1b959b7d6a8ba535b1f5c2324c84064454",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "البابي الحلبي - القاهرة"
+    }
+  ]
+}

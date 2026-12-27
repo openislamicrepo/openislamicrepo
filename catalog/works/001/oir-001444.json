@@ -1,0 +1,49 @@
+{
+  "id": "oir-001444",
+  "slug": "0361-ibn-umar-darraj-juz",
+  "title": {
+    "canonical": "Juz",
+    "ar": "الجزء فيه من حديث أبي عمرو عثمان بن عمر الدراج"
+  },
+  "author": {
+    "canonical": "Ibn Umar Darraj",
+    "ar": "عثمان بن عمر بن خفيف أبو عمر المقرئ المعروف بالدراج"
+  },
+  "aliases": [],
+  "author_death_hijri": 361,
+  "author_death_ce": 972,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0361IbnCumarDarraj.Juz.Shamela0007911-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0361IbnCumarDarraj/0361IbnCumarDarraj.Juz/0361IbnCumarDarraj.Juz.Shamela0007911-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0361/0361IbnCumarDarraj.Juz.Shamela0007911-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0361IbnCumarDarraj/0361IbnCumarDarraj.Juz/0361IbnCumarDarraj.Juz.Shamela0007911-ara1",
+      "size_bytes": 11568,
+      "checksum_sha256": "f96c0a8e8384e9014a2e80ca4ff08e7e7b2f484dc1afa2fe7a4ff94e3a120449",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د/ عبد الله مرحول السوالمة | 2001م | مجلة الشريعة والدراسات الإسلامية بالكويت - العدد 47"
+    }
+  ]
+}

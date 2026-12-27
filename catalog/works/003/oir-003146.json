@@ -1,0 +1,72 @@
+{
+  "id": "oir-003146",
+  "slug": "0581-abu-musa-madini-nuzhat-huffaz",
+  "title": {
+    "canonical": "Nuzhat Huffaz",
+    "ar": "نزهة الحفاظ"
+  },
+  "author": {
+    "canonical": "Abu Musa Madini",
+    "ar": "محمد بن عمر بن أحمد بن عمر بن محمد الأصبهاني المديني، أبو موسى"
+  },
+  "aliases": [],
+  "author_death_hijri": 581,
+  "author_death_ce": 1185,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0581AbuMusaMadini.NuzhatHuffaz.JK000614-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0581AbuMusaMadini/0581AbuMusaMadini.NuzhatHuffaz/0581AbuMusaMadini.NuzhatHuffaz.JK000614-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0581/0581AbuMusaMadini.NuzhatHuffaz.JK000614-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0581AbuMusaMadini/0581AbuMusaMadini.NuzhatHuffaz/0581AbuMusaMadini.NuzhatHuffaz.JK000614-ara1",
+      "size_bytes": 62960,
+      "checksum_sha256": "53a1b659327e98ed6e09ab1058cf29f27805a021bbba44079a0f6ff5c1882d0e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الرضى محمد عبد المحسن | بيروت | 1406 | مؤسسة الكتب الثقافية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0581AbuMusaMadini.NuzhatHuffaz.Shamela0005995-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0581AbuMusaMadini/0581AbuMusaMadini.NuzhatHuffaz/0581AbuMusaMadini.NuzhatHuffaz.Shamela0005995-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0581/0581AbuMusaMadini.NuzhatHuffaz.Shamela0005995-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0581AbuMusaMadini/0581AbuMusaMadini.NuzhatHuffaz/0581AbuMusaMadini.NuzhatHuffaz.Shamela0005995-ara1",
+      "size_bytes": 63085,
+      "checksum_sha256": "6eaa7a81f84415711bbf411d8d1f40ed779e1d4014e87b242500c746f350c820",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الرضى محمد عبد المحسن | مؤسسة الكتب الثقافية - بيروت"
+    }
+  ]
+}

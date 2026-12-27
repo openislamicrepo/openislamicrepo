@@ -1,0 +1,49 @@
+{
+  "id": "oir-002921",
+  "slug": "0543-ibn-arabi-ishbili-qanun-tawil",
+  "title": {
+    "canonical": "Qanun Tawil",
+    "ar": "قانون التأويل"
+  },
+  "author": {
+    "canonical": "Ibn Arabi Ishbili",
+    "ar": "القاضي محمد بن عبد الله أبو بكر بن العربي المعافري الاشبيلي المالكي"
+  },
+  "aliases": [],
+  "author_death_hijri": 543,
+  "author_death_ce": 1148,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "ulum-al-quran",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0543IbnCarabiIshbili.QanunTawil.Shamela0097927-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0543IbnCarabiIshbili/0543IbnCarabiIshbili.QanunTawil/0543IbnCarabiIshbili.QanunTawil.Shamela0097927-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0543/0543IbnCarabiIshbili.QanunTawil.Shamela0097927-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0543IbnCarabiIshbili/0543IbnCarabiIshbili.QanunTawil/0543IbnCarabiIshbili.QanunTawil.Shamela0097927-ara1",
+      "size_bytes": 353204,
+      "checksum_sha256": "4859c14b65a3d14ec8fc78e8392a653984e5e09a6fca89ba56aaeb0c5d2c75d3",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد السليماني | دار القبلة للثقافة الإسلامية، جدة، مؤسسة علوم القرآن، بيروت"
+    }
+  ]
+}

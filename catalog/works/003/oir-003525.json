@@ -1,0 +1,72 @@
+{
+  "id": "oir-003525",
+  "slug": "0628-ibn-qattan-fasi-bayan-wahm",
+  "title": {
+    "canonical": "Bayan Wahm",
+    "ar": "بيان الوهم والإيهام في كتاب الأحكام"
+  },
+  "author": {
+    "canonical": "Ibn Qattan Fasi",
+    "ar": "علي بن محمد بن عبد الملك الكتامي الحميري الفاسي، أبو الحسن ابن القطان"
+  },
+  "aliases": [],
+  "author_death_hijri": 628,
+  "author_death_ce": 1231,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0628IbnQattanFasi.BayanWahm.JK009146-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0628IbnQattanFasi/0628IbnQattanFasi.BayanWahm/0628IbnQattanFasi.BayanWahm.JK009146-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0628/0628IbnQattanFasi.BayanWahm.JK009146-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0628IbnQattanFasi/0628IbnQattanFasi.BayanWahm/0628IbnQattanFasi.BayanWahm.JK009146-ara1",
+      "size_bytes": 3120373,
+      "checksum_sha256": "369de54214820733a05df7600a5661694067c1caf2d3f3d78aa3b93feb3719f2",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. الحسين آيت سعيد | الرياض | 1418هـ-1997م | دار طيبة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0628IbnQattanFasi.BayanWahm.Shamela0005923-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0628IbnQattanFasi/0628IbnQattanFasi.BayanWahm/0628IbnQattanFasi.BayanWahm.Shamela0005923-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0628/0628IbnQattanFasi.BayanWahm.Shamela0005923-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0628IbnQattanFasi/0628IbnQattanFasi.BayanWahm/0628IbnQattanFasi.BayanWahm.Shamela0005923-ara1",
+      "size_bytes": 3098175,
+      "checksum_sha256": "af51c4d3271c0dc53d48b05319b7a4b0c9236149d96b68db95d65553b1f3cb27",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. الحسين آيت سعيد | دار طيبة - الرياض"
+    }
+  ]
+}

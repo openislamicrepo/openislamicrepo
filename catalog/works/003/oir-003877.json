@@ -1,0 +1,75 @@
+{
+  "id": "oir-003877",
+  "slug": "0676-nawawi-khulasat-ahkam",
+  "title": {
+    "canonical": "Khulasat Ahkam",
+    "ar": "خلاصة الأحكام"
+  },
+  "author": {
+    "canonical": "Yahya ibn Sharaf al-Nawawi",
+    "ar": "يحيى بن شرف النووي",
+    "tr": "İmam Nevevî"
+  },
+  "aliases": [
+    "خلاصة الأحكام في مهمات السنن وقواعد الإسلام"
+  ],
+  "author_death_hijri": 676,
+  "author_death_ce": 1277,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0676Nawawi.KhulasatAhkam.JK007107-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0676Nawawi/0676Nawawi.KhulasatAhkam/0676Nawawi.KhulasatAhkam.JK007107-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0676/0676Nawawi.KhulasatAhkam.JK007107-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0676Nawawi/0676Nawawi.KhulasatAhkam/0676Nawawi.KhulasatAhkam.JK007107-ara1",
+      "size_bytes": 1118949,
+      "checksum_sha256": "477a4bad46a7b01bc4185f5affb013b232271cf31f1b0bcfbd0051906fc967dd",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "حققه وخرج أحاديثه: حسين إسماعيل الجمل | لبنان - بيروت | 1418هـ - 1997م | مؤسسة الرسالة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0676Nawawi.KhulasatAhkam.Shamela0005920-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0676Nawawi/0676Nawawi.KhulasatAhkam/0676Nawawi.KhulasatAhkam.Shamela0005920-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0676/0676Nawawi.KhulasatAhkam.Shamela0005920-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0676Nawawi/0676Nawawi.KhulasatAhkam/0676Nawawi.KhulasatAhkam.Shamela0005920-ara1",
+      "size_bytes": 1114793,
+      "checksum_sha256": "72d546177d52edaf51ab9ec4fb5906648500a9317ced15d474bd391ca9ed9b74",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "حققه وخرج أحاديثه: حسين إسماعيل الجمل | مؤسسة الرسالة - لبنان - بيروت"
+    }
+  ]
+}

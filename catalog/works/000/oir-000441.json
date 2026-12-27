@@ -1,0 +1,74 @@
+{
+  "id": "oir-000441",
+  "slug": "0243-harith-muhasibi-makasib",
+  "title": {
+    "canonical": "Makasib",
+    "ar": "المكاسب"
+  },
+  "author": {
+    "canonical": "al-Harith al-Muhasibi",
+    "ar": "الحارث المحاسبي"
+  },
+  "aliases": [
+    "المكاسب والورع والشبهة وبيان مباحها ومحظورها واختلاف الناس في طلبها والرد على الغالطين فيه"
+  ],
+  "author_death_hijri": 243,
+  "author_death_ce": 857,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0243HarithMuhasibi.Makasib.JK001158-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0243HarithMuhasibi/0243HarithMuhasibi.Makasib/0243HarithMuhasibi.Makasib.JK001158-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0243/0243HarithMuhasibi.Makasib.JK001158-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0243HarithMuhasibi/0243HarithMuhasibi.Makasib/0243HarithMuhasibi.Makasib.JK001158-ara1",
+      "size_bytes": 117169,
+      "checksum_sha256": "72013254dd49f924e60ef333eeff4f83691ace0be0280b39f9ea6e78b83ef425",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "نور سعيد | بيروت | 1992 | دار الفكر اللبناني"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0243HarithMuhasibi.Makasib.Shamela0006230-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0243HarithMuhasibi/0243HarithMuhasibi.Makasib/0243HarithMuhasibi.Makasib.Shamela0006230-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0243/0243HarithMuhasibi.Makasib.Shamela0006230-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0243HarithMuhasibi/0243HarithMuhasibi.Makasib/0243HarithMuhasibi.Makasib.Shamela0006230-ara1",
+      "size_bytes": 116805,
+      "checksum_sha256": "e824c4c9db152d1b9f25be3575276fc103867a478537eeae07b3538b9b541d11",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "نور سعيد | دار الفكر اللبناني - بيروت"
+    }
+  ]
+}

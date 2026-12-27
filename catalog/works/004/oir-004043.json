@@ -1,0 +1,72 @@
+{
+  "id": "oir-004043",
+  "slug": "0702-ibn-daqiq-id-qushayri-iqtirah",
+  "title": {
+    "canonical": "Iqtirah",
+    "ar": "الاقتراح في بيان الاصطلاح"
+  },
+  "author": {
+    "canonical": "Ibn Daqiq Id Qushayri",
+    "ar": "تقي الدين أبو الفتح محمد بن علي بن وهب بن مطيع القشيري"
+  },
+  "aliases": [],
+  "author_death_hijri": 702,
+  "author_death_ce": 1303,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0702IbnDaqiqCidQushayri.Iqtirah.JK000780-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0702IbnDaqiqCidQushayri/0702IbnDaqiqCidQushayri.Iqtirah/0702IbnDaqiqCidQushayri.Iqtirah.JK000780-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0702/0702IbnDaqiqCidQushayri.Iqtirah.JK000780-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0702IbnDaqiqCidQushayri/0702IbnDaqiqCidQushayri.Iqtirah/0702IbnDaqiqCidQushayri.Iqtirah.JK000780-ara1",
+      "size_bytes": 180424,
+      "checksum_sha256": "733c39b6d63af00d28bb3d84abc5cc984b46f1b1f7cd466d891daed58f9d2bd5",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "بيروت | 1406 - 1986 | دار الكتب العلمية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0702IbnDaqiqCidQushayri.Iqtirah.Shamela0005968-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0702IbnDaqiqCidQushayri/0702IbnDaqiqCidQushayri.Iqtirah/0702IbnDaqiqCidQushayri.Iqtirah.Shamela0005968-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0702/0702IbnDaqiqCidQushayri.Iqtirah.Shamela0005968-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0702IbnDaqiqCidQushayri/0702IbnDaqiqCidQushayri.Iqtirah/0702IbnDaqiqCidQushayri.Iqtirah.Shamela0005968-ara1",
+      "size_bytes": 185133,
+      "checksum_sha256": "e57db1fdd95baac1a2af4ec83e5d57db4cd12222fb444aea1a8cf77d23afd57c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دار الكتب العلمية - بيروت"
+    }
+  ]
+}

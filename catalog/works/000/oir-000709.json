@@ -1,0 +1,71 @@
+{
+  "id": "oir-000709",
+  "slug": "0277-ibn-sufyan-fasawi-mashyakha",
+  "title": {
+    "canonical": "Mashyakha",
+    "ar": "مشيخة"
+  },
+  "author": {
+    "canonical": "Ibn sufyan al-Fasawi",
+    "ar": "بن سفيان الفسوي"
+  },
+  "aliases": [],
+  "author_death_hijri": 277,
+  "author_death_ce": 890,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0277IbnSufyanFasawi.Mashyakha.Shamela0021670-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0277IbnSufyanFasawi/0277IbnSufyanFasawi.Mashyakha/0277IbnSufyanFasawi.Mashyakha.Shamela0021670-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0277/0277IbnSufyanFasawi.Mashyakha.Shamela0021670-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0277IbnSufyanFasawi/0277IbnSufyanFasawi.Mashyakha/0277IbnSufyanFasawi.Mashyakha.Shamela0021670-ara1.mARkdown",
+      "size_bytes": 152668,
+      "checksum_sha256": "50ef1d0772db3696a499b05b53e35c4d32023bad1a8cf9e59d5e929f25e3c3ff",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/733928812 | محمد بن عبد الله السريع | دار العاصمة - الرياض"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0277IbnSufyanFasawi.Mashyakha.ShamAY0038035-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0277IbnSufyanFasawi/0277IbnSufyanFasawi.Mashyakha/0277IbnSufyanFasawi.Mashyakha.ShamAY0038035-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0277/0277IbnSufyanFasawi.Mashyakha.ShamAY0038035-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0277IbnSufyanFasawi/0277IbnSufyanFasawi.Mashyakha/0277IbnSufyanFasawi.Mashyakha.ShamAY0038035-ara1",
+      "size_bytes": 188927,
+      "checksum_sha256": "ad2cee9bd00b9b2760f8f781e520b27d1732e52a5cd96aa727b37f19e86dd38c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

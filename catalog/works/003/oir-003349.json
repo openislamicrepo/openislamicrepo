@@ -1,0 +1,49 @@
+{
+  "id": "oir-003349",
+  "slug": "0600-ibn-shah-mardan-hadaiq-adab",
+  "title": {
+    "canonical": "Hadaiq Adab",
+    "ar": "كتاب حدائق الأدب"
+  },
+  "author": {
+    "canonical": "Ubayd Allah ibn Muhammad Ibn Shah Mardan",
+    "ar": "عبيد الله بن محمد ابن شاه مردان"
+  },
+  "aliases": [],
+  "author_death_hijri": 600,
+  "author_death_ce": 1204,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0600IbnShahMardan.HadaiqAdab.AOCP20251104054-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0600IbnShahMardan/0600IbnShahMardan.HadaiqAdab/0600IbnShahMardan.HadaiqAdab.AOCP20251104054-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0600/0600IbnShahMardan.HadaiqAdab.AOCP20251104054-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0600IbnShahMardan/0600IbnShahMardan.HadaiqAdab/0600IbnShahMardan.HadaiqAdab.AOCP20251104054-ara1",
+      "size_bytes": 487610,
+      "checksum_sha256": "208ce3c362763df169b45b1b7ca3d1a9310f3b508c5e330e18adbb595b60ce39",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "uncorrected_ocr": true
+    }
+  ]
+}

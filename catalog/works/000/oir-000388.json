@@ -1,0 +1,97 @@
+{
+  "id": "oir-000388",
+  "slug": "0233-yahya-ibn-main-hadith-yahya",
+  "title": {
+    "canonical": "Hadith Yahya",
+    "ar": "الجزء الثاني من حديث يحيى بن معين ( الفوائد )"
+  },
+  "author": {
+    "canonical": "Yahya Ibn Main",
+    "ar": "أبو زكريا يحيى بن معين بن عون بن زياد بن بسطام بن عبد الرحمن المري بالولاء، البغدادي"
+  },
+  "aliases": [
+    "جزء فيه أحاديث يحيى بن معين"
+  ],
+  "author_death_hijri": 233,
+  "author_death_ce": 848,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0233YahyaIbnMacin.HadithYahya.JK001484-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0233YahyaIbnMacin/0233YahyaIbnMacin.HadithYahya/0233YahyaIbnMacin.HadithYahya.JK001484-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0233/0233YahyaIbnMacin.HadithYahya.JK001484-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0233YahyaIbnMacin/0233YahyaIbnMacin.HadithYahya/0233YahyaIbnMacin.HadithYahya.JK001484-ara1",
+      "size_bytes": 74814,
+      "checksum_sha256": "b45a6e9bfc5d33b51f00a8a63f63506c1827b613575d051dda9003bd641dfe9e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "خالد بن عبد الله السبيت | الرياض | 1419هـ - 1998م | مكتبة الرشد"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0233YahyaIbnMacin.HadithYahya.Shamela0009294-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0233YahyaIbnMacin/0233YahyaIbnMacin.HadithYahya/0233YahyaIbnMacin.HadithYahya.Shamela0009294-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0233/0233YahyaIbnMacin.HadithYahya.Shamela0009294-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0233YahyaIbnMacin/0233YahyaIbnMacin.HadithYahya/0233YahyaIbnMacin.HadithYahya.Shamela0009294-ara1",
+      "size_bytes": 69924,
+      "checksum_sha256": "ca9a165a57a8d15bb8f68bae5c77d0ba3523cce0a967630da17f2be35156343b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "خالد بن عبد الله السيت | مكتبة الرشد - الرياض"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0233YahyaIbnMacin.HadithYahya.Shamela0011037-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0233YahyaIbnMacin/0233YahyaIbnMacin.HadithYahya/0233YahyaIbnMacin.HadithYahya.Shamela0011037-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0233/0233YahyaIbnMacin.HadithYahya.Shamela0011037-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0233YahyaIbnMacin/0233YahyaIbnMacin.HadithYahya/0233YahyaIbnMacin.HadithYahya.Shamela0011037-ara1",
+      "size_bytes": 19840,
+      "checksum_sha256": "c4915ff2d828e67d4bf4bee7783fdb887a32e701cc676993da9d25a3b84df582",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. عبد الله محمد حسن دمفو | دار المآثر - المدينة المنورة"
+    }
+  ]
+}

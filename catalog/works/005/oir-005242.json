@@ -1,0 +1,71 @@
+{
+  "id": "oir-005242",
+  "slug": "0854-ibn-arabshah-fakihat-khulafa",
+  "title": {
+    "canonical": "Fakihat Khulafa",
+    "ar": "فاكهة الخلفاء و مفاكهة الظرفاء"
+  },
+  "author": {
+    "canonical": "Ibn Arabshah",
+    "ar": "ابن عربشاه"
+  },
+  "aliases": [],
+  "author_death_hijri": 854,
+  "author_death_ce": 1450,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0854IbnCarabshah.FakihatKhulafa.JK010770-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0854IbnCarabshah/0854IbnCarabshah.FakihatKhulafa/0854IbnCarabshah.FakihatKhulafa.JK010770-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0854/0854IbnCarabshah.FakihatKhulafa.JK010770-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0854IbnCarabshah/0854IbnCarabshah.FakihatKhulafa/0854IbnCarabshah.FakihatKhulafa.JK010770-ara1",
+      "size_bytes": 1137574,
+      "checksum_sha256": "575880599c30f035eb9e217b1049756b6d9a31987d82a223b10a187e599b53bf",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0854IbnCarabshah.FakihatKhulafa.Shamela0012726-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0854IbnCarabshah/0854IbnCarabshah.FakihatKhulafa/0854IbnCarabshah.FakihatKhulafa.Shamela0012726-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0854/0854IbnCarabshah.FakihatKhulafa.Shamela0012726-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0854IbnCarabshah/0854IbnCarabshah.FakihatKhulafa/0854IbnCarabshah.FakihatKhulafa.Shamela0012726-ara1",
+      "size_bytes": 1069987,
+      "checksum_sha256": "23f475c9140635a6f71ff925c59670d0107af56a920584efa8e1c7239365d6f5",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أيمن عبد الجابر البحيري | دار الآفاق العربية"
+    }
+  ]
+}

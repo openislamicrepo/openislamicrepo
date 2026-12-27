@@ -1,0 +1,49 @@
+{
+  "id": "oir-004698",
+  "slug": "0771-taj-din-subki-ahadith-ihya-la-isnada-laha",
+  "title": {
+    "canonical": "Ahadith Ihya La Isnada Laha",
+    "ar": "الأحاديث التي في الإحياء ولم يجد لها السبكي إسنادا ( من كتاب طبقات الشافعية الكبرى )"
+  },
+  "author": {
+    "canonical": "al-Subki",
+    "ar": "السبكي"
+  },
+  "aliases": [],
+  "author_death_hijri": 771,
+  "author_death_ce": 1370,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0771TajDinSubki.AhadithIhyaLaIsnadaLaha.JK005022-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0771TajDinSubki/0771TajDinSubki.AhadithIhyaLaIsnadaLaha/0771TajDinSubki.AhadithIhyaLaIsnadaLaha.JK005022-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0771/0771TajDinSubki.AhadithIhyaLaIsnadaLaha.JK005022-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0771TajDinSubki/0771TajDinSubki.AhadithIhyaLaIsnadaLaha/0771TajDinSubki.AhadithIhyaLaIsnadaLaha.JK005022-ara1",
+      "size_bytes": 141474,
+      "checksum_sha256": "225539cb6d1ccaf37886e9ddc457f1fe9e5ea4a926ca2c21531e8e53b98c8651",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. محمود محمد الطناحي / د.عبد الفتاح محمد الحلو | 1413 هـ | هجر للطباعة والنشر والتوزيع"
+    }
+  ]
+}

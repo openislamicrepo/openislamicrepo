@@ -1,0 +1,73 @@
+{
+  "id": "oir-003469",
+  "slug": "0620-ibn-qudama-maqdisi-umdat-fiqh",
+  "title": {
+    "canonical": "Umdat Fiqh",
+    "ar": "عمدة الفقه"
+  },
+  "author": {
+    "canonical": "Muwaffaq al-Din ibn Qudama al-Maqdisi",
+    "ar": "موفق الدين ابن قدامة المقدسي",
+    "tr": "Muvaffakuddin İbn Kudâme"
+  },
+  "aliases": [],
+  "author_death_hijri": 620,
+  "author_death_ce": 1223,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0620IbnQudamaMaqdisi.CumdatFiqh.JK000287-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0620IbnQudamaMaqdisi/0620IbnQudamaMaqdisi.CumdatFiqh/0620IbnQudamaMaqdisi.CumdatFiqh.JK000287-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0620/0620IbnQudamaMaqdisi.CumdatFiqh.JK000287-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0620IbnQudamaMaqdisi/0620IbnQudamaMaqdisi.CumdatFiqh/0620IbnQudamaMaqdisi.CumdatFiqh.JK000287-ara1",
+      "size_bytes": 275862,
+      "checksum_sha256": "d5cc33fea961ea7e3aeccc23f09c5d7968649fc1e4f15d55287a791add8e9c36",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الله سفر العبدلي , محمد دغيليب العتيبي | الطائف | مكتبة الطرفين"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0620IbnQudamaMaqdisi.CumdatFiqh.Shamela0011315-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0620IbnQudamaMaqdisi/0620IbnQudamaMaqdisi.CumdatFiqh/0620IbnQudamaMaqdisi.CumdatFiqh.Shamela0011315-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0620/0620IbnQudamaMaqdisi.CumdatFiqh.Shamela0011315-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0620IbnQudamaMaqdisi/0620IbnQudamaMaqdisi.CumdatFiqh/0620IbnQudamaMaqdisi.CumdatFiqh.Shamela0011315-ara1",
+      "size_bytes": 277959,
+      "checksum_sha256": "46a47285cf2cf1796a675853df7c5d6d69de7084666064dba6b596cf4863cd84",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أحمد محمد عزوز | المكتبة العصرية"
+    }
+  ]
+}

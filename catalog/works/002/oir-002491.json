@@ -1,0 +1,98 @@
+{
+  "id": "oir-002491",
+  "slug": "0465-ibn-hawazin-qushayri-lataif-isharat",
+  "title": {
+    "canonical": "Lataif Isharat",
+    "ar": "تفسير القشيري المسمى لطائف الإشارات"
+  },
+  "author": {
+    "canonical": "Abd al-Karim ibn Hawazin al-Qushayri",
+    "ar": "عبد الكريم بن هوازن القشيري",
+    "tr": "Abdülkerîm el-Kuşeyrî"
+  },
+  "aliases": [
+    "لطائف الإشارات = تفسير القشيري",
+    "لطائف الإشارات"
+  ],
+  "author_death_hijri": 465,
+  "author_death_ce": 1072,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tafsir",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0465IbnHawazinQushayri.LataifIsharat.JK009257-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0465IbnHawazinQushayri/0465IbnHawazinQushayri.LataifIsharat/0465IbnHawazinQushayri.LataifIsharat.JK009257-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0465/0465IbnHawazinQushayri.LataifIsharat.JK009257-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0465IbnHawazinQushayri/0465IbnHawazinQushayri.LataifIsharat/0465IbnHawazinQushayri.LataifIsharat.JK009257-ara1",
+      "size_bytes": 3259316,
+      "checksum_sha256": "82b5dd32735c5c80c2ef40ac2f265698a8038667d4a23fdac53ffb51f26e86f1",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد اللطيف حسن عبد الرحمن | بيروت /لبنان | 1420هـ-2000م | دار الكتب العلمية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0465IbnHawazinQushayri.LataifIsharat.Shamela0023629-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0465IbnHawazinQushayri/0465IbnHawazinQushayri.LataifIsharat/0465IbnHawazinQushayri.LataifIsharat.Shamela0023629-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0465/0465IbnHawazinQushayri.LataifIsharat.Shamela0023629-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0465IbnHawazinQushayri/0465IbnHawazinQushayri.LataifIsharat/0465IbnHawazinQushayri.LataifIsharat.Shamela0023629-ara1",
+      "size_bytes": 4196972,
+      "checksum_sha256": "afbcaeb1209d6436504cb78b70d0b6b8a036b9be499bcc69543436feb264cd8a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "إبراهيم البسيوني | الهيئة المصرية العامة للكتاب - مصر"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0465IbnHawazinQushayri.LataifIsharat.Tafsir03031-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0465IbnHawazinQushayri/0465IbnHawazinQushayri.LataifIsharat/0465IbnHawazinQushayri.LataifIsharat.Tafsir03031-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0465/0465IbnHawazinQushayri.LataifIsharat.Tafsir03031-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0465IbnHawazinQushayri/0465IbnHawazinQushayri.LataifIsharat/0465IbnHawazinQushayri.LataifIsharat.Tafsir03031-ara1",
+      "size_bytes": 3134992,
+      "checksum_sha256": "3e94440b6f127539a3fa95410ab9fbdf542e8e938f1c0f114ee7582504abbb25",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

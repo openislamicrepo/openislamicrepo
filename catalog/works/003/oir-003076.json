@@ -1,0 +1,72 @@
+{
+  "id": "oir-003076",
+  "slug": "0574-shuhda-bint-ahmad-umda",
+  "title": {
+    "canonical": "Umda",
+    "ar": "العمدة من الفوائد والآثار الصحاح والغرائب في مشيخة شهدة"
+  },
+  "author": {
+    "canonical": "Shuhda Bint Ahmad",
+    "ar": "شهدة بنت أحمد بن الفرج الدينيوري الأبري"
+  },
+  "aliases": [],
+  "author_death_hijri": 574,
+  "author_death_ce": 1178,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "lexicography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0574ShuhdaBintAhmad.Cumda.JK001207-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0574ShuhdaBintAhmad/0574ShuhdaBintAhmad.Cumda/0574ShuhdaBintAhmad.Cumda.JK001207-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0574/0574ShuhdaBintAhmad.Cumda.JK001207-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0574ShuhdaBintAhmad/0574ShuhdaBintAhmad.Cumda/0574ShuhdaBintAhmad.Cumda.JK001207-ara1",
+      "size_bytes": 106614,
+      "checksum_sha256": "943acde13faac3d463a02488e721578f968c8c4ab8c9f35236871cceaaf14462",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د رفعت فوزي عبد المطلب | القاهرة | 1415هـ - 1994م | مكتبة الخانجي"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0574ShuhdaBintAhmad.Cumda.Shamela0007375-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0574ShuhdaBintAhmad/0574ShuhdaBintAhmad.Cumda/0574ShuhdaBintAhmad.Cumda.Shamela0007375-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0574/0574ShuhdaBintAhmad.Cumda.Shamela0007375-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0574ShuhdaBintAhmad/0574ShuhdaBintAhmad.Cumda/0574ShuhdaBintAhmad.Cumda.Shamela0007375-ara1",
+      "size_bytes": 163928,
+      "checksum_sha256": "16b1d9e5f5021ac75d4a1809f1d6dd86525d0f3bcc76c333010ba8e89a6b97c2",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "فوزي عبد المطلب | مكتبة الخانجي بالقاهرة"
+    }
+  ]
+}

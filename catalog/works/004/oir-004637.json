@@ -1,0 +1,49 @@
+{
+  "id": "oir-004637",
+  "slug": "0762-ibn-durayhim-manhaj-sawab",
+  "title": {
+    "canonical": "Manhaj Sawab"
+  },
+  "author": {
+    "canonical": "Ibn al-Durayhim",
+    "ar": "ابن الدريهم"
+  },
+  "aliases": [],
+  "author_death_hijri": 762,
+  "author_death_ce": 1361,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0762IbnDurayhim.ManhajSawab.Kraken2102182324111-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0762IbnDurayhim/0762IbnDurayhim.ManhajSawab/0762IbnDurayhim.ManhajSawab.Kraken2102182324111-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0762/0762IbnDurayhim.ManhajSawab.Kraken2102182324111-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0762IbnDurayhim/0762IbnDurayhim.ManhajSawab/0762IbnDurayhim.ManhajSawab.Kraken2102182324111-ara1",
+      "size_bytes": 919280,
+      "checksum_sha256": "f5583556a0e529b478fd9d261e8a58daaec833e50263f9330301e5cdf147cb14",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/777305353",
+      "uncorrected_ocr": true
+    }
+  ]
+}

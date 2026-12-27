@@ -1,0 +1,98 @@
+{
+  "id": "oir-004940",
+  "slug": "0806-ibn-husayn-zayn-din-iraqi-mughni",
+  "title": {
+    "canonical": "Mughni",
+    "ar": "المغني عن حمل الأسفار"
+  },
+  "author": {
+    "canonical": "Zayn al-Din al-Iraqi",
+    "ar": "زين الدين العراقي"
+  },
+  "aliases": [
+    "المغني عن حمل الأسفار - مكتبة طبرية",
+    "المغني عن حمل الأسفار في الأسفار، في تخريج ما في الإحياء من الأخبار"
+  ],
+  "author_death_hijri": 806,
+  "author_death_ce": 1404,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0806IbnHusaynZaynDinCiraqi.Mughni.JK005021-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0806IbnHusaynZaynDinCiraqi/0806IbnHusaynZaynDinCiraqi.Mughni/0806IbnHusaynZaynDinCiraqi.Mughni.JK005021-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0806/0806IbnHusaynZaynDinCiraqi.Mughni.JK005021-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0806IbnHusaynZaynDinCiraqi/0806IbnHusaynZaynDinCiraqi.Mughni/0806IbnHusaynZaynDinCiraqi.Mughni.JK005021-ara1",
+      "size_bytes": 1570762,
+      "checksum_sha256": "f22006f63326c8e283eabbf241be8c8e089878c8406125196a7627bf4f856501",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أشرف عبد المقصود | الرياض | 1415هـ - 1995م | مكتبة طبرية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0806IbnHusaynZaynDinCiraqi.Mughni.ShamAY0034126-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0806IbnHusaynZaynDinCiraqi/0806IbnHusaynZaynDinCiraqi.Mughni/0806IbnHusaynZaynDinCiraqi.Mughni.ShamAY0034126-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0806/0806IbnHusaynZaynDinCiraqi.Mughni.ShamAY0034126-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0806IbnHusaynZaynDinCiraqi/0806IbnHusaynZaynDinCiraqi.Mughni/0806IbnHusaynZaynDinCiraqi.Mughni.ShamAY0034126-ara1",
+      "size_bytes": 1598442,
+      "checksum_sha256": "c1fe8db6f818f5167d9b3763b9dbc2861e24c7d197c1ba86c05855cd116c1113",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أشرف عبد المقصود | مكتبة طبرية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0806IbnHusaynZaynDinCiraqi.Mughni.Shamela0021550-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0806IbnHusaynZaynDinCiraqi/0806IbnHusaynZaynDinCiraqi.Mughni/0806IbnHusaynZaynDinCiraqi.Mughni.Shamela0021550-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0806/0806IbnHusaynZaynDinCiraqi.Mughni.Shamela0021550-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0806IbnHusaynZaynDinCiraqi/0806IbnHusaynZaynDinCiraqi.Mughni/0806IbnHusaynZaynDinCiraqi.Mughni.Shamela0021550-ara1",
+      "size_bytes": 2043931,
+      "checksum_sha256": "c6d5d6ed99ebb8ecd4d49f1a73d331520239e01c4893e0f0b4e4e7097ce8bfd4",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دار ابن حزم، بيروت - لبنان"
+    }
+  ]
+}

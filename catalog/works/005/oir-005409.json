@@ -1,0 +1,74 @@
+{
+  "id": "oir-005409",
+  "slug": "0902-sakhawi-fath-mughith",
+  "title": {
+    "canonical": "Fath Mughith",
+    "ar": "فتح المغيث شرح ألفية الحديث"
+  },
+  "author": {
+    "canonical": "al-Sakhawi",
+    "ar": "السخاوي"
+  },
+  "aliases": [
+    "فتح المغيث بشرح الفية الحديث للعراقي"
+  ],
+  "author_death_hijri": 902,
+  "author_death_ce": 1497,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0902Sakhawi.FathMughith.JK006675-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0902Sakhawi/0902Sakhawi.FathMughith/0902Sakhawi.FathMughith.JK006675-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0902/0902Sakhawi.FathMughith.JK006675-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0902Sakhawi/0902Sakhawi.FathMughith/0902Sakhawi.FathMughith.JK006675-ara1",
+      "size_bytes": 2658745,
+      "checksum_sha256": "ef116d8ac0308fca47244ab130a56556ff940fcc234c4b8a9098cf328c92f448",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "لبنان | 1403هـ | دار الكتب العلمية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0902Sakhawi.FathMughith.Shamela0005963-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0902Sakhawi/0902Sakhawi.FathMughith/0902Sakhawi.FathMughith.Shamela0005963-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0902/0902Sakhawi.FathMughith.Shamela0005963-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0902Sakhawi/0902Sakhawi.FathMughith/0902Sakhawi.FathMughith.Shamela0005963-ara1",
+      "size_bytes": 2872590,
+      "checksum_sha256": "504743b932b348f75b985c974bac29ba9a55d66c508cf45e9010409469b708dc",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "علي حسين علي | مكتبة السنة - مصر"
+    }
+  ]
+}

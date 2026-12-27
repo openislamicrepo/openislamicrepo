@@ -1,0 +1,49 @@
+{
+  "id": "oir-000322",
+  "slug": "0212-ibn-musa-qurashi-zuhd",
+  "title": {
+    "canonical": "Zuhd",
+    "ar": "الزهد"
+  },
+  "author": {
+    "canonical": "Ibn Musa Qurashi",
+    "ar": "أبو سعيد أسد بن موسى بن إبراهيم بن الوليد بن عبد الملك بن مروان الأموي القرشي الملقب بأسد السنة"
+  },
+  "aliases": [],
+  "author_death_hijri": 212,
+  "author_death_ce": 827,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tasawwuf",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0212IbnMusaQurashi.Zuhd.Shamela0000263-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0212IbnMusaQurashi/0212IbnMusaQurashi.Zuhd/0212IbnMusaQurashi.Zuhd.Shamela0000263-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0212/0212IbnMusaQurashi.Zuhd.Shamela0000263-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0212IbnMusaQurashi/0212IbnMusaQurashi.Zuhd/0212IbnMusaQurashi.Zuhd.Shamela0000263-ara1",
+      "size_bytes": 64147,
+      "checksum_sha256": "7d46014a365e548973f465ecdfb0880cee6eadf73034e8020603e633801ff010",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أبو اسحق الحويني الأثري | مكتبة التوعية الإسلامية لإحياء التراث الإسلامي، مكتبة الوعي الإسلامي"
+    }
+  ]
+}

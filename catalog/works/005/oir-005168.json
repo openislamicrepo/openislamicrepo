@@ -1,0 +1,74 @@
+{
+  "id": "oir-005168",
+  "slug": "0852-ibn-hajar-asqalani-ahadith-ashara",
+  "title": {
+    "canonical": "Ahadith Ashara",
+    "ar": "الأحاديث العشرة الاختيارية العشارية الأسانيد"
+  },
+  "author": {
+    "canonical": "Ibn Hajar al-Asqalani",
+    "ar": "ابن حجر العسقلاني",
+    "tr": "İbn Hacer el-Askalânî"
+  },
+  "aliases": [
+    "الأحاديث العشرة العشارية الاختيارية لابن حجر"
+  ],
+  "author_death_hijri": 852,
+  "author_death_ce": 1449,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0852IbnHajarCasqalani.AhadithCashara.ShamAY0033613-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0852IbnHajarCasqalani/0852IbnHajarCasqalani.AhadithCashara/0852IbnHajarCasqalani.AhadithCashara.ShamAY0033613-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0852/0852IbnHajarCasqalani.AhadithCashara.ShamAY0033613-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0852IbnHajarCasqalani/0852IbnHajarCasqalani.AhadithCashara/0852IbnHajarCasqalani.AhadithCashara.ShamAY0033613-ara1",
+      "size_bytes": 39377,
+      "checksum_sha256": "e6f7ec1b5b9916f0879d08f1b1fdbc23a2a9c29b148f039fadfec86bc393382e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0852IbnHajarCasqalani.AhadithCashara.Shamela0021489-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0852IbnHajarCasqalani/0852IbnHajarCasqalani.AhadithCashara/0852IbnHajarCasqalani.AhadithCashara.Shamela0021489-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0852/0852IbnHajarCasqalani.AhadithCashara.Shamela0021489-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0852IbnHajarCasqalani/0852IbnHajarCasqalani.AhadithCashara/0852IbnHajarCasqalani.AhadithCashara.Shamela0021489-ara1",
+      "size_bytes": 34582,
+      "checksum_sha256": "8a7434c546072c9ca5fd6955cbb5fb423f12844be1b5c8e1991367bcfc07ca29",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دار البشائر الإسلامية، بيروت - لبنان"
+    }
+  ]
+}

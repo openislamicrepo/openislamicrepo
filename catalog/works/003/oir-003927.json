@@ -1,0 +1,71 @@
+{
+  "id": "oir-003927",
+  "slug": "0685-ibn-ibri-tarikh-mukhtasar-duwal",
+  "title": {
+    "canonical": "Tarikh Mukhtasar Duwal",
+    "ar": "تاريخ مختصر الدول"
+  },
+  "author": {
+    "canonical": "Ibn al-Ibri",
+    "ar": "ابن العبري"
+  },
+  "aliases": [],
+  "author_death_hijri": 685,
+  "author_death_ce": 1286,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0685IbnCibri.TarikhMukhtasarDuwal.Shamela0012348-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0685IbnCibri/0685IbnCibri.TarikhMukhtasarDuwal/0685IbnCibri.TarikhMukhtasarDuwal.Shamela0012348-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0685/0685IbnCibri.TarikhMukhtasarDuwal.Shamela0012348-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0685IbnCibri/0685IbnCibri.TarikhMukhtasarDuwal/0685IbnCibri.TarikhMukhtasarDuwal.Shamela0012348-ara1.mARkdown",
+      "size_bytes": 965130,
+      "checksum_sha256": "68b177f7af7a0d13200bea5a0a1c1739a96ac34b64e58761758c7bfada3e91bd",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/4770200623 | أنطون صالحاني اليسوعي | دار الشرق، بيروت"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0685IbnCibri.TarikhMukhtasarDuwal.JK010376-ara2",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0685IbnCibri/0685IbnCibri.TarikhMukhtasarDuwal/0685IbnCibri.TarikhMukhtasarDuwal.JK010376-ara2",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0685/0685IbnCibri.TarikhMukhtasarDuwal.JK010376-ara2",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0685IbnCibri/0685IbnCibri.TarikhMukhtasarDuwal/0685IbnCibri.TarikhMukhtasarDuwal.JK010376-ara2",
+      "size_bytes": 1025260,
+      "checksum_sha256": "4ee49015e0ed3aeb7b685f879e3595826d703d4254198cad1148bb73b952121a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

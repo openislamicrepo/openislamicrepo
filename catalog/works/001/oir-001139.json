@@ -1,0 +1,50 @@
+{
+  "id": "oir-001139",
+  "slug": "0321-tahawi-hadith-abi-jafar",
+  "title": {
+    "canonical": "Hadith Abi Jafar",
+    "ar": "حديث أبي جعفر الطحاوي"
+  },
+  "author": {
+    "canonical": "Abu Jafar al-Tahawi",
+    "ar": "أبو جعفر الطحاوي",
+    "tr": "İmam Tahâvî"
+  },
+  "aliases": [],
+  "author_death_hijri": 321,
+  "author_death_ce": 933,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0321Tahawi.HadithAbiJacfar.Shamela0030526-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0321Tahawi/0321Tahawi.HadithAbiJacfar/0321Tahawi.HadithAbiJacfar.Shamela0030526-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0321/0321Tahawi.HadithAbiJacfar.Shamela0030526-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0321Tahawi/0321Tahawi.HadithAbiJacfar/0321Tahawi.HadithAbiJacfar.Shamela0030526-ara1",
+      "size_bytes": 21844,
+      "checksum_sha256": "8854a5b7a90c4d1036e7851029e019d599ae6d9401d792f7480b98c544c7a13d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مخطوط نشر في برنامج جوامع الكلم المجاني التابع لموقع الشبكة الإسلامية"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "oir-004171",
+  "slug": "0726-allama-hilli-nihayat-ahkam",
+  "title": {
+    "canonical": "Nihayat Ahkam",
+    "ar": "نهاية الأحكام"
+  },
+  "author": {
+    "canonical": "al-Allama al-Hilli",
+    "ar": "العلامة الحلي"
+  },
+  "aliases": [],
+  "author_death_hijri": 726,
+  "author_death_ce": 1326,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0726CallamaHilli.NihayatAhkam.Zaydiyya0000245-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0726CallamaHilli/0726CallamaHilli.NihayatAhkam/0726CallamaHilli.NihayatAhkam.Zaydiyya0000245-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0726/0726CallamaHilli.NihayatAhkam.Zaydiyya0000245-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0726CallamaHilli/0726CallamaHilli.NihayatAhkam/0726CallamaHilli.NihayatAhkam.Zaydiyya0000245-ara1",
+      "size_bytes": 2208405,
+      "checksum_sha256": "22d8e18e7ee9c98c3b3e203dd2f0344185799b4efe7144aaa9d0e5170a3fded1",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "السيد مهدي الرجائي | الطبعة الثانية | الناشر مؤسسة اسماعيليان - قم"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0726CallamaHilli.NihayatAhkam.Shia000109Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0726CallamaHilli/0726CallamaHilli.NihayatAhkam/0726CallamaHilli.NihayatAhkam.Shia000109Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0726/0726CallamaHilli.NihayatAhkam.Shia000109Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0726CallamaHilli/0726CallamaHilli.NihayatAhkam/0726CallamaHilli.NihayatAhkam.Shia000109Vols-ara1",
+      "size_bytes": 2464099,
+      "checksum_sha256": "bd1f523a6789552ebae51702b5f5cd5f7280ef6bc5b23d7111f9e4e4ada0c057",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "السيد مهدي الرجائي | 1410"
+    }
+  ]
+}

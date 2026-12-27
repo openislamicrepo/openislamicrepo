@@ -1,0 +1,72 @@
+{
+  "id": "oir-004492",
+  "slug": "0748-dhahabi-zaghl-ilm",
+  "title": {
+    "canonical": "Zaghl Ilm",
+    "ar": "زغل العلم"
+  },
+  "author": {
+    "canonical": "Shams al-Din al-Dhahabi",
+    "ar": "شمس الدين الذهبي",
+    "tr": "Şemseddin ez-Zehebî"
+  },
+  "aliases": [],
+  "author_death_hijri": 748,
+  "author_death_ce": 1348,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tasawwuf",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0748Dhahabi.ZaghlCilm.JK006953-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0748Dhahabi/0748Dhahabi.ZaghlCilm/0748Dhahabi.ZaghlCilm.JK006953-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0748/0748Dhahabi.ZaghlCilm.JK006953-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0748Dhahabi/0748Dhahabi.ZaghlCilm/0748Dhahabi.ZaghlCilm.JK006953-ara1",
+      "size_bytes": 27695,
+      "checksum_sha256": "78887f98bb23af2875914d3330be54150ac3cf0b0b47486b1005a90952b8f22b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0748Dhahabi.ZaghlCilm.Shamela0006342-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0748Dhahabi/0748Dhahabi.ZaghlCilm/0748Dhahabi.ZaghlCilm.Shamela0006342-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0748/0748Dhahabi.ZaghlCilm.Shamela0006342-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0748Dhahabi/0748Dhahabi.ZaghlCilm/0748Dhahabi.ZaghlCilm.Shamela0006342-ara1",
+      "size_bytes": 50572,
+      "checksum_sha256": "3cb04c3e7c4c8e04f5d2407e8f15ff925ac3799aca1e47f7751fe6082377eb9d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد بن ناصر العجمي | مكتبة الصحوة الإسلامية"
+    }
+  ]
+}

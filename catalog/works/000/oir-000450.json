@@ -1,0 +1,95 @@
+{
+  "id": "oir-000450",
+  "slug": "0244-ibn-sikkit-kanz-lughawi",
+  "title": {
+    "canonical": "Kanz Lughawi",
+    "ar": "الكنز اللغوي"
+  },
+  "author": {
+    "canonical": "Ibn Sikkit",
+    "ar": "ابن السكيت"
+  },
+  "aliases": [
+    "الكنز اللغوي في اللسن العربي"
+  ],
+  "author_death_hijri": 244,
+  "author_death_ce": 858,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "grammar",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0244IbnSikkit.KanzLughawi.JK010885-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0244IbnSikkit/0244IbnSikkit.KanzLughawi/0244IbnSikkit.KanzLughawi.JK010885-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0244/0244IbnSikkit.KanzLughawi.JK010885-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0244IbnSikkit/0244IbnSikkit.KanzLughawi/0244IbnSikkit.KanzLughawi.JK010885-ara1",
+      "size_bytes": 415806,
+      "checksum_sha256": "5f6c466e54cdb8ce873f678521434e2cd273873bd3633fde2250be94e5e210d1",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0244IbnSikkit.KanzLughawi.Shamela0008533-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0244IbnSikkit/0244IbnSikkit.KanzLughawi/0244IbnSikkit.KanzLughawi.Shamela0008533-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0244/0244IbnSikkit.KanzLughawi.Shamela0008533-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0244IbnSikkit/0244IbnSikkit.KanzLughawi/0244IbnSikkit.KanzLughawi.Shamela0008533-ara1",
+      "size_bytes": 419965,
+      "checksum_sha256": "4b6ebdcc818ac34a1445dd9dd7f1052dec5d6ea943d1ef8eac72e8f9602d0f07",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أوغست هفنر | مكتبة المتنبي - القاهرة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0244IbnSikkit.KanzLughawi.Shia003899-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0244IbnSikkit/0244IbnSikkit.KanzLughawi/0244IbnSikkit.KanzLughawi.Shia003899-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0244/0244IbnSikkit.KanzLughawi.Shia003899-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0244IbnSikkit/0244IbnSikkit.KanzLughawi/0244IbnSikkit.KanzLughawi.Shia003899-ara1",
+      "size_bytes": 414423,
+      "checksum_sha256": "c1c1aa5d86a9a0b479b795db76b25e2e84040492061a49eca508c629a276bf9d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

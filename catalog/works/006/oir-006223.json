@@ -1,0 +1,74 @@
+{
+  "id": "oir-006223",
+  "slug": "1111-abd-malik-asimi-samt-nujum",
+  "title": {
+    "canonical": "Samt Nujum",
+    "ar": "سمط النجوم العوالي في أنباء الأوائل والتوالي"
+  },
+  "author": {
+    "canonical": "Abd Malik Asimi",
+    "ar": "العاصمي المكي"
+  },
+  "aliases": [
+    "سمط النجوم العوالي"
+  ],
+  "author_death_hijri": 1111,
+  "author_death_ce": 1699,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "science",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1111CabdMalikCasimi.SamtNujum.Shamela0006617-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1111CabdMalikCasimi/1111CabdMalikCasimi.SamtNujum/1111CabdMalikCasimi.SamtNujum.Shamela0006617-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1111/1111CabdMalikCasimi.SamtNujum.Shamela0006617-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1111CabdMalikCasimi/1111CabdMalikCasimi.SamtNujum/1111CabdMalikCasimi.SamtNujum.Shamela0006617-ara1.completed",
+      "size_bytes": 5710385,
+      "checksum_sha256": "3a54e9954a92dc0b6af94cb4f95f36321f056ad187a7755de4aa3d5b7d2aefc0",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/4770228338 | عادل أحمد عبد الموجود- علي محمد معوض | دار الكتب العلمية - بيروت"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1111CabdMalikCasimi.SamtNujum.JK003503-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1111CabdMalikCasimi/1111CabdMalikCasimi.SamtNujum/1111CabdMalikCasimi.SamtNujum.JK003503-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1111/1111CabdMalikCasimi.SamtNujum.JK003503-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1111CabdMalikCasimi/1111CabdMalikCasimi.SamtNujum/1111CabdMalikCasimi.SamtNujum.JK003503-ara1",
+      "size_bytes": 5750175,
+      "checksum_sha256": "0fb5c7f4f64a1645f785a436578ef3da3770f73713311690e92eca471ead0383",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عادل أحمد عبد الموجود- علي محمد معوض | بيروت | 1419هـ- 1998م | دار الكتب العلمية"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "oir-006360",
+  "slug": "1182-ibn-ismail-sanani-irshad-nuqqad",
+  "title": {
+    "canonical": "Irshad Nuqqad",
+    "ar": "إرشاد النقاد"
+  },
+  "author": {
+    "canonical": "Ibn Ismail Sanani",
+    "ar": "محمد بن إسماعيل بن صلاح بن محمد الحسني، الكحلاني ثم الصنعاني، أبو إبراهيم، عز الدين"
+  },
+  "aliases": [
+    "إرشاد النقاد إلى تيسير الاجتهاد"
+  ],
+  "author_death_hijri": 1182,
+  "author_death_ce": 1768,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1182IbnIsmacilSancani.IrshadNuqqad.JK000296-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1182IbnIsmacilSancani/1182IbnIsmacilSancani.IrshadNuqqad/1182IbnIsmacilSancani.IrshadNuqqad.JK000296-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1182/1182IbnIsmacilSancani.IrshadNuqqad.JK000296-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1182IbnIsmacilSancani/1182IbnIsmacilSancani.IrshadNuqqad/1182IbnIsmacilSancani.IrshadNuqqad.JK000296-ara1",
+      "size_bytes": 138541,
+      "checksum_sha256": "621dbbedf207bd4cf4860a0844597078c4ea72239894615aca67a64e33af17a8",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "صلاح الدين مقبول أحمد | الكويت | 1405 | الدار السلفية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1182IbnIsmacilSancani.IrshadNuqqad.Shamela0006348-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1182IbnIsmacilSancani/1182IbnIsmacilSancani.IrshadNuqqad/1182IbnIsmacilSancani.IrshadNuqqad.Shamela0006348-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1182/1182IbnIsmacilSancani.IrshadNuqqad.Shamela0006348-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1182IbnIsmacilSancani/1182IbnIsmacilSancani.IrshadNuqqad/1182IbnIsmacilSancani.IrshadNuqqad.Shamela0006348-ara1",
+      "size_bytes": 253739,
+      "checksum_sha256": "18f4c21a5ca18353a5f287857de4990d9cb5d72787d24e0c3446e8c20ecd0f52",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "صلاح الدين مقبول أحمد | الدار السلفية - الكويت"
+    }
+  ]
+}

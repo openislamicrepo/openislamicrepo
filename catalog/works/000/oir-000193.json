@@ -1,0 +1,70 @@
+{
+  "id": "oir-000193",
+  "slug": "0125-tirimmah-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "ar": "ديوان الطرماح"
+  },
+  "author": {
+    "canonical": "Tirimmah",
+    "ar": "الطرماح"
+  },
+  "aliases": [],
+  "author_death_hijri": 125,
+  "author_death_ce": 743,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0125Tirimmah.Diwan.JK007546-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0125Tirimmah/0125Tirimmah.Diwan/0125Tirimmah.Diwan.JK007546-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0125/0125Tirimmah.Diwan.JK007546-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0125Tirimmah/0125Tirimmah.Diwan/0125Tirimmah.Diwan.JK007546-ara1",
+      "size_bytes": 140189,
+      "checksum_sha256": "a53d404cec92eb67d7fe55cb43a22a1aee16ebd1ff49acc43a95c7a1e5dc7926",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0125Tirimmah.Diwan.ShamAY0037894-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0125Tirimmah/0125Tirimmah.Diwan/0125Tirimmah.Diwan.ShamAY0037894-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0125/0125Tirimmah.Diwan.ShamAY0037894-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0125Tirimmah/0125Tirimmah.Diwan/0125Tirimmah.Diwan.ShamAY0037894-ara1",
+      "size_bytes": 135565,
+      "checksum_sha256": "84017bd819e0ef8f49efe37e11ca7b7bf9c870f316dd4ca94f0e374e0a4dcabd",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "id": "oir-005557",
+  "slug": "0911-suyuti-madraj-ila-mudraj",
+  "title": {
+    "canonical": "Madraj Ila Mudraj",
+    "ar": "مجموعة رسائل في الحديث"
+  },
+  "author": {
+    "canonical": "Jalal al-Din al-Suyuti",
+    "ar": "جلال الدين السيوطي",
+    "tr": "Celâleddin es-Süyûtî"
+  },
+  "aliases": [
+    "مجموعة رسائل في علوم الحديث للنسائي",
+    "المدرج إلى المدرج"
+  ],
+  "author_death_hijri": 911,
+  "author_death_ce": 1505,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0911Suyuti.MadrajIlaMudraj.JK000836-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0911Suyuti/0911Suyuti.MadrajIlaMudraj/0911Suyuti.MadrajIlaMudraj.JK000836-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0911/0911Suyuti.MadrajIlaMudraj.JK000836-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0911Suyuti/0911Suyuti.MadrajIlaMudraj/0911Suyuti.MadrajIlaMudraj.JK000836-ara1",
+      "size_bytes": 49226,
+      "checksum_sha256": "4bc3032a9c23db19dc7e57508b9528edf5ac044ce3b70ea9f67c2b150f7831f0",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0911Suyuti.MadrajIlaMudraj.ShamAY0034019-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0911Suyuti/0911Suyuti.MadrajIlaMudraj/0911Suyuti.MadrajIlaMudraj.ShamAY0034019-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0911/0911Suyuti.MadrajIlaMudraj.ShamAY0034019-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0911Suyuti/0911Suyuti.MadrajIlaMudraj/0911Suyuti.MadrajIlaMudraj.ShamAY0034019-ara1",
+      "size_bytes": 22341,
+      "checksum_sha256": "e625c663961eaaad51ca56ffdf55da45370ef584d270f3d33d79dfe1ac927f30",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "جميل علي حسن | بيروت | 1985 | مؤسسة الكتب الثقافية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0911Suyuti.MadrajIlaMudraj.Shamela0005955-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0911Suyuti/0911Suyuti.MadrajIlaMudraj/0911Suyuti.MadrajIlaMudraj.Shamela0005955-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0911/0911Suyuti.MadrajIlaMudraj.Shamela0005955-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0911Suyuti/0911Suyuti.MadrajIlaMudraj/0911Suyuti.MadrajIlaMudraj.Shamela0005955-ara1",
+      "size_bytes": 49633,
+      "checksum_sha256": "ca9518a7961449f31d9fce97f3da03cfe4126aae5c4a533e24a74102458bfebe",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "صبحي البدري السامرائي | الدار السلفية - الكويت"
+    }
+  ]
+}

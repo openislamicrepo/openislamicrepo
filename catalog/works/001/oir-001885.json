@@ -1,0 +1,49 @@
+{
+  "id": "oir-001885",
+  "slug": "0409-abd-ghani-azdi-rubai",
+  "title": {
+    "canonical": "Rubai",
+    "ar": "الرباعي في الحديث"
+  },
+  "author": {
+    "canonical": "Abd al-Ghhani al-Azdi",
+    "ar": "عبد الغهني الأزدي"
+  },
+  "aliases": [],
+  "author_death_hijri": 409,
+  "author_death_ce": 1018,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0409CabdGhaniAzdi.Rubaci.Shamela0026844-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0409CabdGhaniAzdi/0409CabdGhaniAzdi.Rubaci/0409CabdGhaniAzdi.Rubaci.Shamela0026844-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0409/0409CabdGhaniAzdi.Rubaci.Shamela0026844-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0409CabdGhaniAzdi/0409CabdGhaniAzdi.Rubaci/0409CabdGhaniAzdi.Rubaci.Shamela0026844-ara1",
+      "size_bytes": 9553,
+      "checksum_sha256": "561ab22ae019823392161cd373c20dd02151fda36b77e31db83b6313eda63a2f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "علي حسن عبد الحميد | دار عمار"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "id": "oir-005529",
+  "slug": "0911-suyuti-habaik",
+  "title": {
+    "canonical": "Habaik",
+    "ar": "الحبائك في أخبار الملائك"
+  },
+  "author": {
+    "canonical": "Jalal al-Din al-Suyuti",
+    "ar": "جلال الدين السيوطي",
+    "tr": "Celâleddin es-Süyûtî"
+  },
+  "aliases": [],
+  "author_death_hijri": 911,
+  "author_death_ce": 1505,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0911Suyuti.Habaik.JK009379-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0911Suyuti/0911Suyuti.Habaik/0911Suyuti.Habaik.JK009379-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0911/0911Suyuti.Habaik.JK009379-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0911Suyuti/0911Suyuti.Habaik/0911Suyuti.Habaik.JK009379-ara1",
+      "size_bytes": 590071,
+      "checksum_sha256": "21ba87085425c7c2473ef8a7438342ef009e5d0fe912563871b73db70e876c6f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أبو هاجر محمد سعيد بن بسيوني زغلول | بيروت / لبنان | 1408 هـ - 1988 م | دار الكتب العلمية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0911Suyuti.Habaik.Shamela0021944-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0911Suyuti/0911Suyuti.Habaik/0911Suyuti.Habaik.Shamela0021944-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0911/0911Suyuti.Habaik.Shamela0021944-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0911Suyuti/0911Suyuti.Habaik/0911Suyuti.Habaik.Shamela0021944-ara1",
+      "size_bytes": 533385,
+      "checksum_sha256": "190dedacdea4760a79c90860651ee65500530225f4f755d5419a46393d64cbe0",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "خادم السنة المطهرة أبو هاجر محمد السعيد بن بسيوني زغلول | دار الكتب العلمية، بيروت - لبنان"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "oir-003389",
+  "slug": "0608-ibn-sana-mulk-dar-tiraz",
+  "title": {
+    "canonical": "Dar Tiraz",
+    "ar": "دار الطراز في عمل الموشحات"
+  },
+  "author": {
+    "canonical": "Ibn Sana al-Mulk",
+    "ar": "ابن سناء الملك"
+  },
+  "aliases": [],
+  "author_death_hijri": 608,
+  "author_death_ce": 1211,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0608IbnSanaMulk.DarTiraz.JK010570-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0608IbnSanaMulk/0608IbnSanaMulk.DarTiraz/0608IbnSanaMulk.DarTiraz.JK010570-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0608/0608IbnSanaMulk.DarTiraz.JK010570-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0608IbnSanaMulk/0608IbnSanaMulk.DarTiraz/0608IbnSanaMulk.DarTiraz.JK010570-ara1",
+      "size_bytes": 107443,
+      "checksum_sha256": "0dcd2bbc6b2bc86e58d3ee50cf5cc641986251717d347c261125433fdf029511",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0608IbnSanaMulk.DarTiraz.Shamela0023119-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0608IbnSanaMulk/0608IbnSanaMulk.DarTiraz/0608IbnSanaMulk.DarTiraz.Shamela0023119-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0608/0608IbnSanaMulk.DarTiraz.Shamela0023119-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0608IbnSanaMulk/0608IbnSanaMulk.DarTiraz/0608IbnSanaMulk.DarTiraz.Shamela0023119-ara1",
+      "size_bytes": 60883,
+      "checksum_sha256": "da0dc7808bc2aeae20a2431afcb69815534ad2327a8fede7833c1da9aac9e4da",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دار الفكر"
+    }
+  ]
+}

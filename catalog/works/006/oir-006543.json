@@ -1,0 +1,50 @@
+{
+  "id": "oir-006543",
+  "slug": "1240-ghulam-hamadani-mushafi-iqd-thurayya",
+  "title": {
+    "canonical": "Iqd Thurayya",
+    "fa": "عقدا ثريا"
+  },
+  "author": {
+    "canonical": "Ghulam Hamadani Mushafi",
+    "fa": "غلام همداني مصحفي"
+  },
+  "aliases": [],
+  "author_death_hijri": 1240,
+  "author_death_ce": 1825,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1240GhulamHamadaniMushafi.CiqdThurayya.AOCP20250214851-per1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1240GhulamHamadaniMushafi/1240GhulamHamadaniMushafi.CiqdThurayya/1240GhulamHamadaniMushafi.CiqdThurayya.AOCP20250214851-per1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1240/1240GhulamHamadaniMushafi.CiqdThurayya.AOCP20250214851-per1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1240GhulamHamadaniMushafi/1240GhulamHamadaniMushafi.CiqdThurayya/1240GhulamHamadaniMushafi.CiqdThurayya.AOCP20250214851-per1",
+      "size_bytes": 211378,
+      "checksum_sha256": "bfc2b46c781230f3d4a1dfc593769efb91778652ad9a27111d00cdb859044d6e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://search.worldcat.org/title/34192750",
+      "uncorrected_ocr": true
+    }
+  ]
+}

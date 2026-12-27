@@ -1,0 +1,49 @@
+{
+  "id": "oir-005068",
+  "slug": "0834-ibn-hamza-fanari-misbah-uns",
+  "title": {
+    "canonical": "Misbah Uns",
+    "ar": "مصباح الأنس بين المعقول والمشهود"
+  },
+  "author": {
+    "canonical": "Ibn Hamza Fanari",
+    "ar": "الفناري"
+  },
+  "aliases": [],
+  "author_death_hijri": 834,
+  "author_death_ce": 1431,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "philosophy",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0834IbnHamzaFanari.MisbahUns.Shia004692-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0834IbnHamzaFanari/0834IbnHamzaFanari.MisbahUns/0834IbnHamzaFanari.MisbahUns.Shia004692-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0834/0834IbnHamzaFanari.MisbahUns.Shia004692-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0834IbnHamzaFanari/0834IbnHamzaFanari.MisbahUns/0834IbnHamzaFanari.MisbahUns.Shia004692-ara1",
+      "size_bytes": 1784711,
+      "checksum_sha256": "9d376554124fecc8a8cee5de9a3b723934ae3ed4e048216cb8260e56fed57e7e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "تصحيح وتقديم : محمد خواجوي | 1416 - 1374 ش"
+    }
+  ]
+}

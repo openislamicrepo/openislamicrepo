@@ -1,0 +1,73 @@
+{
+  "id": "oir-001415",
+  "slug": "0360-khawlani-tarikh-daraya",
+  "title": {
+    "canonical": "Tarikh Daraya",
+    "ar": "تاريخ داريا لعبد الجبار الخولاني"
+  },
+  "author": {
+    "canonical": "Khawlani",
+    "ar": "أبو علي عبد الجبار بن عبد الله الخولاني المعروف بابن مهنا"
+  },
+  "aliases": [
+    "تاريخ داريا"
+  ],
+  "author_death_hijri": 360,
+  "author_death_ce": 971,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0360Khawlani.TarikhDaraya.Shamela0008249-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0360Khawlani/0360Khawlani.TarikhDaraya/0360Khawlani.TarikhDaraya.Shamela0008249-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0360/0360Khawlani.TarikhDaraya.Shamela0008249-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0360Khawlani/0360Khawlani.TarikhDaraya/0360Khawlani.TarikhDaraya.Shamela0008249-ara1.completed",
+      "size_bytes": 125383,
+      "checksum_sha256": "63e71a085d737a4ae32df0d9397a170ded5f24991ad90623e9eb1479073ad345",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/4770774611 | 1369 هـ - 1950 م | مطبعة البرقي بدمشق"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0360Khawlani.TarikhDaraya.JK011453-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0360Khawlani/0360Khawlani.TarikhDaraya/0360Khawlani.TarikhDaraya.JK011453-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0360/0360Khawlani.TarikhDaraya.JK011453-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0360Khawlani/0360Khawlani.TarikhDaraya/0360Khawlani.TarikhDaraya.JK011453-ara1",
+      "size_bytes": 131561,
+      "checksum_sha256": "4ad16120c2d7fd04d02d200336c6e4031ea46872324d64cea613eed7e1030197",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "oir-007450",
+  "slug": "1368-shakib-arslan-tarikh-ghazawat-arab",
+  "title": {
+    "canonical": "Tarikh Ghazawat Arab",
+    "ar": "تاريخ غزوات العرب في فرنسا وسويسرا وإيطاليا وجزائر البحر المتوسط"
+  },
+  "author": {
+    "canonical": "Shakib Arslan",
+    "ar": "شكيب أرسلان"
+  },
+  "aliases": [],
+  "author_death_hijri": 1368,
+  "author_death_ce": 1949,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1368ShakibArslan.TarikhGhazawatCarab.Hindawi059024715-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1368ShakibArslan/1368ShakibArslan.TarikhGhazawatCarab/1368ShakibArslan.TarikhGhazawatCarab.Hindawi059024715-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1368/1368ShakibArslan.TarikhGhazawatCarab.Hindawi059024715-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1368ShakibArslan/1368ShakibArslan.TarikhGhazawatCarab/1368ShakibArslan.TarikhGhazawatCarab.Hindawi059024715-ara1",
+      "size_bytes": 640331,
+      "checksum_sha256": "37b3737903c2d70be6724d64ca51d15bc89f8fc5b9b12419bffb89bec3011ab8",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

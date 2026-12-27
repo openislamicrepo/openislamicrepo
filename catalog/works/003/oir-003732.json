@@ -1,0 +1,49 @@
+{
+  "id": "oir-003732",
+  "slug": "0656-ibn-muhammad-sadr-din-naysaburi-arbauna-an-arbaina",
+  "title": {
+    "canonical": "Arbauna An Arbaina",
+    "ar": "كتاب الأربعين حديثا (الأربعين من أربعين عن أربعين)"
+  },
+  "author": {
+    "canonical": "Ibn Muhammad Sadr Din Naysaburi",
+    "ar": "الحسن بن محمد بن محمد ابن عمروك التيمي النيسابورى ثم الدمشقي، أبو علي، صدر الدين البكري"
+  },
+  "aliases": [],
+  "author_death_hijri": 656,
+  "author_death_ce": 1258,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0656IbnMuhammadSadrDinNaysaburi.ArbacunaCanArbacina.Shamela0026487-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0656IbnMuhammadSadrDinNaysaburi/0656IbnMuhammadSadrDinNaysaburi.ArbacunaCanArbacina/0656IbnMuhammadSadrDinNaysaburi.ArbacunaCanArbacina.Shamela0026487-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0656/0656IbnMuhammadSadrDinNaysaburi.ArbacunaCanArbacina.Shamela0026487-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0656IbnMuhammadSadrDinNaysaburi/0656IbnMuhammadSadrDinNaysaburi.ArbacunaCanArbacina/0656IbnMuhammadSadrDinNaysaburi.ArbacunaCanArbacina.Shamela0026487-ara1",
+      "size_bytes": 231056,
+      "checksum_sha256": "15dfb7a9f26d537eea82f018f178c4f31013fe4da97e3af531c97e6547cfc70e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد محفوظ | دار الغرب الإسلامي"
+    }
+  ]
+}

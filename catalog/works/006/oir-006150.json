@@ -1,0 +1,74 @@
+{
+  "id": "oir-006150",
+  "slug": "1090-nizam-din-balkhi-fatawa-hindiyya",
+  "title": {
+    "canonical": "Fatawa Hindiyya",
+    "ar": "الفتاوى الهندية في مذهب الإمام الأعظم أبي حنيفة النعمان"
+  },
+  "author": {
+    "canonical": "Nizam Din Balkhi",
+    "ar": "الشيخ نظام وجماعة من علماء الهند"
+  },
+  "aliases": [
+    "الفتاوى الهندية"
+  ],
+  "author_death_hijri": 1090,
+  "author_death_ce": 1679,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1090NizamDinBalkhi.FatawaHindiyya.JK007073-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1090NizamDinBalkhi/1090NizamDinBalkhi.FatawaHindiyya/1090NizamDinBalkhi.FatawaHindiyya.JK007073-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1090/1090NizamDinBalkhi.FatawaHindiyya.JK007073-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1090NizamDinBalkhi/1090NizamDinBalkhi.FatawaHindiyya/1090NizamDinBalkhi.FatawaHindiyya.JK007073-ara1",
+      "size_bytes": 16020972,
+      "checksum_sha256": "101aac2327138e947fb62cb589788090090dbe6b70ee902d100b811746799ef9",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "1411هـ - 1991م | دار الفكر"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1090NizamDinBalkhi.FatawaHindiyya.Shamela0021640-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1090NizamDinBalkhi/1090NizamDinBalkhi.FatawaHindiyya/1090NizamDinBalkhi.FatawaHindiyya.Shamela0021640-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1090/1090NizamDinBalkhi.FatawaHindiyya.Shamela0021640-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1090NizamDinBalkhi/1090NizamDinBalkhi.FatawaHindiyya/1090NizamDinBalkhi.FatawaHindiyya.Shamela0021640-ara1",
+      "size_bytes": 16337762,
+      "checksum_sha256": "9883201f36cf53f9716573c6f5df55e52657205142700c0935b1adec654f15ca",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دار الفكر"
+    }
+  ]
+}

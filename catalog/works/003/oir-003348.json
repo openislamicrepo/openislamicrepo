@@ -1,0 +1,49 @@
+{
+  "id": "oir-003348",
+  "slug": "0600-ibn-muhammad-laythi-wasiti-uyun-hikam",
+  "title": {
+    "canonical": "Uyun Hikam",
+    "ar": "عيون الحكم والمواعظ"
+  },
+  "author": {
+    "canonical": "Ibn Muhammad Laythi Wasiti",
+    "ar": "علي بن محمد الليثي الواسطي"
+  },
+  "aliases": [],
+  "author_death_hijri": 600,
+  "author_death_ce": 1204,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0600IbnMuhammadLaythiWasiti.CuyunHikam.Shia001355-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0600IbnMuhammadLaythiWasiti/0600IbnMuhammadLaythiWasiti.CuyunHikam/0600IbnMuhammadLaythiWasiti.CuyunHikam.Shia001355-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0600/0600IbnMuhammadLaythiWasiti.CuyunHikam.Shia001355-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0600IbnMuhammadLaythiWasiti/0600IbnMuhammadLaythiWasiti.CuyunHikam/0600IbnMuhammadLaythiWasiti.CuyunHikam.Shia001355-ara1",
+      "size_bytes": 799340,
+      "checksum_sha256": "7eee52a89fff9cd7aa800ee8827cfbf8d1d186ea547ac55406fd9d82a6e43d28",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الشيخ حسين الحسيني البيرجندي"
+    }
+  ]
+}

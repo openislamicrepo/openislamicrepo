@@ -1,0 +1,74 @@
+{
+  "id": "oir-003804",
+  "slug": "0665-abu-shama-sharh-hadith-muqtafa",
+  "title": {
+    "canonical": "Sharh Hadith Muqtafa",
+    "ar": "شرح الحديث المقتفى"
+  },
+  "author": {
+    "canonical": "Abu Shama",
+    "ar": "أبو شامة"
+  },
+  "aliases": [
+    "شرح الحديث المقتفى في مبعث النبي المصطفى"
+  ],
+  "author_death_hijri": 665,
+  "author_death_ce": 1267,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith-commentary",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0665AbuShama.SharhHadithMuqtafa.JK009395-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0665AbuShama/0665AbuShama.SharhHadithMuqtafa/0665AbuShama.SharhHadithMuqtafa.JK009395-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0665/0665AbuShama.SharhHadithMuqtafa.JK009395-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0665AbuShama/0665AbuShama.SharhHadithMuqtafa/0665AbuShama.SharhHadithMuqtafa.JK009395-ara1",
+      "size_bytes": 263722,
+      "checksum_sha256": "3f47a2e032121a150e4740b2768fd37a02afb0bdb588280ea765ab5ab7825f13",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "جمال عزون | الشارقة/ الإمارات | 1420هـ /1999 م | مكتبة العمرين العلمية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0665AbuShama.SharhHadithMuqtafa.Shamela0007808-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0665AbuShama/0665AbuShama.SharhHadithMuqtafa/0665AbuShama.SharhHadithMuqtafa.Shamela0007808-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0665/0665AbuShama.SharhHadithMuqtafa.Shamela0007808-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0665AbuShama/0665AbuShama.SharhHadithMuqtafa/0665AbuShama.SharhHadithMuqtafa.Shamela0007808-ara1",
+      "size_bytes": 261641,
+      "checksum_sha256": "65aa27e76523932ff0c2482441b3b38bef9cd9f74694b5cb62599213996cbf17",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "جمال عزون | مكتبة العمرين العلمية - الشارقة/ الإمارات"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "oir-001046",
+  "slug": "0311-ibn-khuzayma-naysaburi-fawaid",
+  "title": {
+    "canonical": "Fawaid",
+    "ar": "فوائد الفوائد"
+  },
+  "author": {
+    "canonical": "Ibn Khuzayma Naysaburi",
+    "ar": "ابن خزيمة"
+  },
+  "aliases": [],
+  "author_death_hijri": 311,
+  "author_death_ce": 923,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0311IbnKhuzaymaNaysaburi.Fawaid.Shamela0026680-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0311IbnKhuzaymaNaysaburi/0311IbnKhuzaymaNaysaburi.Fawaid/0311IbnKhuzaymaNaysaburi.Fawaid.Shamela0026680-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0311/0311IbnKhuzaymaNaysaburi.Fawaid.Shamela0026680-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0311IbnKhuzaymaNaysaburi/0311IbnKhuzaymaNaysaburi.Fawaid/0311IbnKhuzaymaNaysaburi.Fawaid.Shamela0026680-ara1",
+      "size_bytes": 13501,
+      "checksum_sha256": "027e62623ee9ba780669dccca4f1558b11f1308e2b4a4f87141e71f69c1cbe6a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "طلعت بن فؤاد الحلواني | دار ماجد عسيري"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "oir-000194",
+  "slug": "0126-kumayt-ibn-zayd-asadi-rawda",
+  "title": {
+    "canonical": "Rawda",
+    "ar": "الروضة المختارة (شرح القصائد الهاشميات)"
+  },
+  "author": {
+    "canonical": "Kumayt Ibn Zayd Asadi",
+    "ar": "كميت بن زيد الأسدي"
+  },
+  "aliases": [],
+  "author_death_hijri": 126,
+  "author_death_ce": 744,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "sira",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0126KumaytIbnZaydAsadi.Rawda.Shia003659-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0126KumaytIbnZaydAsadi/0126KumaytIbnZaydAsadi.Rawda/0126KumaytIbnZaydAsadi.Rawda.Shia003659-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0126/0126KumaytIbnZaydAsadi.Rawda.Shia003659-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0126KumaytIbnZaydAsadi/0126KumaytIbnZaydAsadi.Rawda/0126KumaytIbnZaydAsadi.Rawda.Shia003659-ara1",
+      "size_bytes": 52046,
+      "checksum_sha256": "b80571d7701eea7d84412083b2fda6814caf9506f823e8d961e114370f9bd9c0",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

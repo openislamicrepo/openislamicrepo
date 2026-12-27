@@ -1,0 +1,49 @@
+{
+  "id": "oir-004000",
+  "slug": "0696-ibrahim-dasuqi-jawhara-mudia",
+  "title": {
+    "canonical": "Jawhara Mudia"
+  },
+  "author": {
+    "canonical": "Ibrahim al-Dasuqi",
+    "ar": "ابراهيم الدسوقي"
+  },
+  "aliases": [],
+  "author_death_hijri": 696,
+  "author_death_ce": 1297,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0696IbrahimDasuqi.JawharaMudia.EScr20112522-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0696IbrahimDasuqi/0696IbrahimDasuqi.JawharaMudia/0696IbrahimDasuqi.JawharaMudia.EScr20112522-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0696/0696IbrahimDasuqi.JawharaMudia.EScr20112522-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0696IbrahimDasuqi/0696IbrahimDasuqi.JawharaMudia/0696IbrahimDasuqi.JawharaMudia.EScr20112522-ara1",
+      "size_bytes": 961745,
+      "checksum_sha256": "e0e5f5efc2b45ca762e6d754828e8102d3d8a548fe7de260ca008596257a84e8",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/4770538602",
+      "uncorrected_ocr": true
+    }
+  ]
+}

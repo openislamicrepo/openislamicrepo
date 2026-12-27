@@ -1,0 +1,97 @@
+{
+  "id": "oir-001057",
+  "slug": "0313-ibn-ishaq-sarraj-musnad",
+  "title": {
+    "canonical": "Musnad",
+    "ar": "حديث السراج"
+  },
+  "author": {
+    "canonical": "Ibn Ishaq Sarraj",
+    "ar": "أبو العباس محمد بن إسحاق بن إبراهيم بن مهران الخراساني النيسابوري المعروف بالسراج"
+  },
+  "aliases": [
+    "مسند السراج"
+  ],
+  "author_death_hijri": 313,
+  "author_death_ce": 925,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0313IbnIshaqSarraj.Musnad.Shamela0026668-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0313IbnIshaqSarraj/0313IbnIshaqSarraj.Musnad/0313IbnIshaqSarraj.Musnad.Shamela0026668-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0313/0313IbnIshaqSarraj.Musnad.Shamela0026668-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0313IbnIshaqSarraj/0313IbnIshaqSarraj.Musnad/0313IbnIshaqSarraj.Musnad.Shamela0026668-ara1",
+      "size_bytes": 1381340,
+      "checksum_sha256": "c5a5b0589488d2dfd50ff492d32f056950aca116a59f51b6276b74737e702744",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أبو عبد الله حسين بن عكاشة بن رمضان | الفاروق الحديثة للطباعة والنشر"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0313IbnIshaqSarraj.Musnad.JK009385-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0313IbnIshaqSarraj/0313IbnIshaqSarraj.Musnad/0313IbnIshaqSarraj.Musnad.JK009385-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0313/0313IbnIshaqSarraj.Musnad.JK009385-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0313IbnIshaqSarraj/0313IbnIshaqSarraj.Musnad/0313IbnIshaqSarraj.Musnad.JK009385-ara1",
+      "size_bytes": 1007260,
+      "checksum_sha256": "91cd6b1fa7686a1f6c0406478cc485fb36e9480332880bd415ec9bbc6040db1c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "إرشاد الحق الأثري | فيصل آباد / باكستان | 1423 هـ - 2002م | أدارة العلوم الأثرية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0313IbnIshaqSarraj.Musnad.Shamela0001383-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0313IbnIshaqSarraj/0313IbnIshaqSarraj.Musnad/0313IbnIshaqSarraj.Musnad.Shamela0001383-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0313/0313IbnIshaqSarraj.Musnad.Shamela0001383-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0313IbnIshaqSarraj/0313IbnIshaqSarraj.Musnad/0313IbnIshaqSarraj.Musnad.Shamela0001383-ara1",
+      "size_bytes": 863630,
+      "checksum_sha256": "1b5a7c41b8ca06babd9ed915d802d665f6c2ec4a39d64924e5434be5e0bba817",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الأستاذ إرشاد الحق الأثري | إدارة العلوم الأثرية، فيصل آباد - باكستان"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "oir-002220",
+  "slug": "0440-ibn-muhammad-himyari-badi",
+  "title": {
+    "canonical": "Badi",
+    "ar": "البديع في وصف الربيع"
+  },
+  "author": {
+    "canonical": "Ibn Muhammad Himyari",
+    "ar": "أبو الوليد الحميري"
+  },
+  "aliases": [],
+  "author_death_hijri": 440,
+  "author_death_ce": 1048,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0440IbnMuhammadHimyari.Badic.JK010723-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0440IbnMuhammadHimyari/0440IbnMuhammadHimyari.Badic/0440IbnMuhammadHimyari.Badic.JK010723-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0440/0440IbnMuhammadHimyari.Badic.JK010723-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0440IbnMuhammadHimyari/0440IbnMuhammadHimyari.Badic/0440IbnMuhammadHimyari.Badic.JK010723-ara1",
+      "size_bytes": 244945,
+      "checksum_sha256": "edd5c99ff2b42304965ecc7a18f8c6c18fb6ae43fc077eb6f882e907c39fded4",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0440IbnMuhammadHimyari.Badic.Shamela0001704-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0440IbnMuhammadHimyari/0440IbnMuhammadHimyari.Badic/0440IbnMuhammadHimyari.Badic.Shamela0001704-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0440/0440IbnMuhammadHimyari.Badic.Shamela0001704-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0440IbnMuhammadHimyari/0440IbnMuhammadHimyari.Badic/0440IbnMuhammadHimyari.Badic.Shamela0001704-ara1",
+      "size_bytes": 248218,
+      "checksum_sha256": "b5c71d686d71ca5c6ff6ccf4fdb3ba36896c6e6d33e38d71001df153eeb5150f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

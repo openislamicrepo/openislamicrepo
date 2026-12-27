@@ -1,0 +1,48 @@
+{
+  "id": "oir-000158",
+  "slug": "0041-labid-ibn-rabia-muallaqa",
+  "title": {
+    "canonical": "Muallaqa",
+    "ar": "معلقة لبيد بن ربيعة"
+  },
+  "author": {
+    "canonical": "Labid Ibn Rabia",
+    "ar": "لبيد بن ربيعة العامري"
+  },
+  "aliases": [],
+  "author_death_hijri": 41,
+  "author_death_ce": 661,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0041LabidIbnRabica.Mucallaqa.ShamAY0038523-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0041LabidIbnRabica/0041LabidIbnRabica.Mucallaqa/0041LabidIbnRabica.Mucallaqa.ShamAY0038523-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0041/0041LabidIbnRabica.Mucallaqa.ShamAY0038523-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0041LabidIbnRabica/0041LabidIbnRabica.Mucallaqa/0041LabidIbnRabica.Mucallaqa.ShamAY0038523-ara1",
+      "size_bytes": 10535,
+      "checksum_sha256": "f9070d4394ca537934ce63ecd8dd349f27aea69891fa5dbc7482ba07aed82aa4",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

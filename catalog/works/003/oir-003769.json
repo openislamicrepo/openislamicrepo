@@ -1,0 +1,49 @@
+{
+  "id": "oir-003769",
+  "slug": "0661-turibishti-muyassar",
+  "title": {
+    "canonical": "Muyassar",
+    "ar": "الميسر في شرح مصابيح السنة للتوربشتي"
+  },
+  "author": {
+    "canonical": "Turibishti",
+    "ar": "التوربشتي"
+  },
+  "aliases": [],
+  "author_death_hijri": 661,
+  "author_death_ce": 1263,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith-commentary",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0661Turibishti.Muyassar.Sham19Y0018569-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0661Turibishti/0661Turibishti.Muyassar/0661Turibishti.Muyassar.Sham19Y0018569-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0661/0661Turibishti.Muyassar.Sham19Y0018569-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0661Turibishti/0661Turibishti.Muyassar/0661Turibishti.Muyassar.Sham19Y0018569-ara1",
+      "size_bytes": 2914531,
+      "checksum_sha256": "dd0d8fcb86db3872dd056ccf90b9c1f98f54db42365a183ac9c8776afd6b5548",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. عبد الحميد هنداوي | الثانية، 1429 ه - 2008 ه | مكتبة نزار مصطفى الباز"
+    }
+  ]
+}

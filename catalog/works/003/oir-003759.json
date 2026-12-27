@@ -1,0 +1,73 @@
+{
+  "id": "oir-003759",
+  "slug": "0660-sultan-ulama-izz-din-dimashqi-bidayat-sul",
+  "title": {
+    "canonical": "Bidayat Sul",
+    "ar": "بداية السول"
+  },
+  "author": {
+    "canonical": "Sultan al-Ulama Izz al-Din al-Dimashqi",
+    "ar": "سلطان العلماء عز الدين الدمشقي"
+  },
+  "aliases": [
+    "بداية السول في تفضيل الرسول صلى الله عليه وسلم"
+  ],
+  "author_death_hijri": 660,
+  "author_death_ce": 1262,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0660SultanCulamaCizzDinDimashqi.BidayatSul.JK010348-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0660SultanCulamaCizzDinDimashqi/0660SultanCulamaCizzDinDimashqi.BidayatSul/0660SultanCulamaCizzDinDimashqi.BidayatSul.JK010348-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0660/0660SultanCulamaCizzDinDimashqi.BidayatSul.JK010348-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0660SultanCulamaCizzDinDimashqi/0660SultanCulamaCizzDinDimashqi.BidayatSul/0660SultanCulamaCizzDinDimashqi.BidayatSul.JK010348-ara1",
+      "size_bytes": 5463,
+      "checksum_sha256": "5bae71ce61e1c87830dcf424bbe26575e4a982f267b8b338bcaf92ca6d9659f2",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0660SultanCulamaCizzDinDimashqi.BidayatSul.Shamela0000348-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0660SultanCulamaCizzDinDimashqi/0660SultanCulamaCizzDinDimashqi.BidayatSul/0660SultanCulamaCizzDinDimashqi.BidayatSul.Shamela0000348-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0660/0660SultanCulamaCizzDinDimashqi.BidayatSul.Shamela0000348-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0660SultanCulamaCizzDinDimashqi/0660SultanCulamaCizzDinDimashqi.BidayatSul/0660SultanCulamaCizzDinDimashqi.BidayatSul.Shamela0000348-ara1",
+      "size_bytes": 6426,
+      "checksum_sha256": "0f6d5419f6a91b2aa11b406ecba7fc5d0316e943a781148707bfe0905ba307fe",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد ناصر الدين الألباني | المكتب الإسلامي - بيروت"
+    }
+  ]
+}

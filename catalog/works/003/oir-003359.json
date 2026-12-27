@@ -1,0 +1,48 @@
+{
+  "id": "oir-003359",
+  "slug": "0601-musa-ibn-maymun-sharh-fusul-abuqrat",
+  "title": {
+    "canonical": "Sharh Fusul Abuqrat",
+    "ar": "شرح فصول أبقراط"
+  },
+  "author": {
+    "canonical": "Musa ibn Maymun",
+    "ar": "موسى بن ميمون"
+  },
+  "aliases": [],
+  "author_death_hijri": 601,
+  "author_death_ce": 1205,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "science",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0601MusaIbnMaymun.SharhFusulAbuqrat.ArabCommAph053356462-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0601MusaIbnMaymun/0601MusaIbnMaymun.SharhFusulAbuqrat/0601MusaIbnMaymun.SharhFusulAbuqrat.ArabCommAph053356462-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0601/0601MusaIbnMaymun.SharhFusulAbuqrat.ArabCommAph053356462-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0601MusaIbnMaymun/0601MusaIbnMaymun.SharhFusulAbuqrat/0601MusaIbnMaymun.SharhFusulAbuqrat.ArabCommAph053356462-ara1.completed",
+      "size_bytes": 270531,
+      "checksum_sha256": "0d348e39f2106c94dcb9f41a6b9fc173b2d8099b7fc3102f689dca8f9e49aa02",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "oir-002262",
+  "slug": "0446-ibn-ali-ahwazi-wajiz",
+  "title": {
+    "canonical": "Wajiz",
+    "ar": "الوجيز في شرح قراءات القرأة الثمانية أئمة الأمصار الخمسة"
+  },
+  "author": {
+    "canonical": "Ibn Ali al-Ahwazi",
+    "ar": "ابن علي الأهوازي"
+  },
+  "aliases": [],
+  "author_death_hijri": 446,
+  "author_death_ce": 1054,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "ulum-al-quran",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0446IbnCaliAhwazi.Wajiz.Shamela0011523-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0446IbnCaliAhwazi/0446IbnCaliAhwazi.Wajiz/0446IbnCaliAhwazi.Wajiz.Shamela0011523-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0446/0446IbnCaliAhwazi.Wajiz.Shamela0011523-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0446IbnCaliAhwazi/0446IbnCaliAhwazi.Wajiz/0446IbnCaliAhwazi.Wajiz.Shamela0011523-ara1",
+      "size_bytes": 610475,
+      "checksum_sha256": "9994629ab0f716eb766cb307dea0fbc744e602499351e6026cf992b18ad7bf57",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دريد حسن أحمد | دار الغرب الإسلامى - بيروت"
+    }
+  ]
+}

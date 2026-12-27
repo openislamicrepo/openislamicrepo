@@ -1,0 +1,49 @@
+{
+  "id": "oir-003093",
+  "slug": "0576-abu-tahir-silafi-fawaid-hisan",
+  "title": {
+    "canonical": "Fawaid Hisan",
+    "ar": "فوائد حسان للسلفي بانتقاء الرهاوي"
+  },
+  "author": {
+    "canonical": "Abu Tahir al-Silafi",
+    "ar": "أبو طاهر السلفي"
+  },
+  "aliases": [],
+  "author_death_hijri": 576,
+  "author_death_ce": 1180,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0576AbuTahirSilafi.FawaidHisan.ShamAY0033583-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0576AbuTahirSilafi/0576AbuTahirSilafi.FawaidHisan/0576AbuTahirSilafi.FawaidHisan.ShamAY0033583-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0576/0576AbuTahirSilafi.FawaidHisan.ShamAY0033583-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0576AbuTahirSilafi/0576AbuTahirSilafi.FawaidHisan/0576AbuTahirSilafi.FawaidHisan.ShamAY0033583-ara1",
+      "size_bytes": 35171,
+      "checksum_sha256": "7732ea2a1da76396e4df241bd04db9338b8b1e1f2492fb43557c04a55a85aff1",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أبو عبيدة محمد بن فريد زريوح | الأولى 1429 ه -2008 م | دار التوحيد للنشر - الرياض [طبع مع شرط القراءة على الشيوخ للسلفي]"
+    }
+  ]
+}

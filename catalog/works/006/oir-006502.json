@@ -1,0 +1,48 @@
+{
+  "id": "oir-006502",
+  "slug": "1225-ansari-laknawi-fawatih-rahmut",
+  "title": {
+    "canonical": "Fawatih Rahmut",
+    "ar": "فواتح الرحموت بشرح مسلم الثبوت"
+  },
+  "author": {
+    "canonical": "Ansari Laknawi",
+    "ar": "عبد العلي بن نظام الدين"
+  },
+  "aliases": [],
+  "author_death_hijri": 1225,
+  "author_death_ce": 1810,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1225AnsariLaknawi.FawatihRahmut.ShamAY0037574-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1225AnsariLaknawi/1225AnsariLaknawi.FawatihRahmut/1225AnsariLaknawi.FawatihRahmut.ShamAY0037574-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1225/1225AnsariLaknawi.FawatihRahmut.ShamAY0037574-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1225AnsariLaknawi/1225AnsariLaknawi.FawatihRahmut/1225AnsariLaknawi.FawatihRahmut.ShamAY0037574-ara1",
+      "size_bytes": 4215001,
+      "checksum_sha256": "8f81f822e6af7dd81df3203623b0b12d8d0be4df320c763e4c3a544ec742372d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

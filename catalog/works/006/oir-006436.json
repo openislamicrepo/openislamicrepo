@@ -1,0 +1,72 @@
+{
+  "id": "oir-006436",
+  "slug": "1206-ibn-abd-wahhab-aqidat-firqa-najiya",
+  "title": {
+    "canonical": "Aqidat Firqa Najiya",
+    "ar": "عقيدة الفرقة الناجية"
+  },
+  "author": {
+    "canonical": "Ibn Abd Wahhab",
+    "ar": "محمد بن عبد الوهاب بن سليمان التميمي النجدي"
+  },
+  "aliases": [],
+  "author_death_hijri": 1206,
+  "author_death_ce": 1792,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1206IbnCabdWahhab.CaqidatFirqaNajiya.JK000353-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1206IbnCabdWahhab/1206IbnCabdWahhab.CaqidatFirqaNajiya/1206IbnCabdWahhab.CaqidatFirqaNajiya.JK000353-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1206/1206IbnCabdWahhab.CaqidatFirqaNajiya.JK000353-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1206IbnCabdWahhab/1206IbnCabdWahhab.CaqidatFirqaNajiya/1206IbnCabdWahhab.CaqidatFirqaNajiya.JK000353-ara1",
+      "size_bytes": 22380,
+      "checksum_sha256": "2028aa87ab5348cb4e5f92dd8fe213ac275e0660e81e7dc303ef557551b4c10a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "بيروت | 1397هـ | المكتب الإسلامي"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1206IbnCabdWahhab.CaqidatFirqaNajiya.ShamAY0033869-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1206IbnCabdWahhab/1206IbnCabdWahhab.CaqidatFirqaNajiya/1206IbnCabdWahhab.CaqidatFirqaNajiya.ShamAY0033869-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1206/1206IbnCabdWahhab.CaqidatFirqaNajiya.ShamAY0033869-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1206IbnCabdWahhab/1206IbnCabdWahhab.CaqidatFirqaNajiya/1206IbnCabdWahhab.CaqidatFirqaNajiya.ShamAY0033869-ara1",
+      "size_bytes": 26897,
+      "checksum_sha256": "03866eb5ce263fa5029fa18f031b45c1916c0e3191568b34ab876460baec4d0e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "المكتب الإسلامي - بيروت"
+    }
+  ]
+}

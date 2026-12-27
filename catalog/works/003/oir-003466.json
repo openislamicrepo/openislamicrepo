@@ -1,0 +1,74 @@
+{
+  "id": "oir-003466",
+  "slug": "0620-ibn-muhammad-ibn-asakir-arbauna-fi-manaqib-ummahat",
+  "title": {
+    "canonical": "Arbauna Fi Manaqib Ummahat",
+    "ar": "الأربعين في مناقب أمهات المؤمنين رحمة الله عليهن أجمعين"
+  },
+  "author": {
+    "canonical": "Ibn Muhammad Ibn Asakir",
+    "ar": "عبد الرحمن بن محمد"
+  },
+  "aliases": [
+    "كتاب الأربعين في مناقب أمهات المؤمنين رحمة الله عليهن أجمعين"
+  ],
+  "author_death_hijri": 620,
+  "author_death_ce": 1223,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0620IbnMuhammadIbnCasakir.ArbacunaFiManaqibUmmahat.JK000574-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0620IbnMuhammadIbnCasakir/0620IbnMuhammadIbnCasakir.ArbacunaFiManaqibUmmahat/0620IbnMuhammadIbnCasakir.ArbacunaFiManaqibUmmahat.JK000574-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0620/0620IbnMuhammadIbnCasakir.ArbacunaFiManaqibUmmahat.JK000574-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0620IbnMuhammadIbnCasakir/0620IbnMuhammadIbnCasakir.ArbacunaFiManaqibUmmahat/0620IbnMuhammadIbnCasakir.ArbacunaFiManaqibUmmahat.JK000574-ara1",
+      "size_bytes": 138001,
+      "checksum_sha256": "c0fa00ce69d181f9747eeb98dff9694913d7765d03eba9036a2d080783e12fd6",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد مطيع الحافظ , غزوة بدير | دمشق | 1406 | دار الفكر"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0620IbnMuhammadIbnCasakir.ArbacunaFiManaqibUmmahat.Shamela0006596-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0620IbnMuhammadIbnCasakir/0620IbnMuhammadIbnCasakir.ArbacunaFiManaqibUmmahat/0620IbnMuhammadIbnCasakir.ArbacunaFiManaqibUmmahat.Shamela0006596-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0620/0620IbnMuhammadIbnCasakir.ArbacunaFiManaqibUmmahat.Shamela0006596-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0620IbnMuhammadIbnCasakir/0620IbnMuhammadIbnCasakir.ArbacunaFiManaqibUmmahat/0620IbnMuhammadIbnCasakir.ArbacunaFiManaqibUmmahat.Shamela0006596-ara1",
+      "size_bytes": 137759,
+      "checksum_sha256": "ff3d27b1c3b0b52d224f75a16c14f0933e3a5b89a4b8d9797850957e0e1883dc",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد مطيع الحافظ , غزوة بدير | دار الفكر - دمشق"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "id": "oir-000996",
+  "slug": "0303-nasai-tasmiyat-mashayikh",
+  "title": {
+    "canonical": "Tasmiyat Mashayikh",
+    "ar": "تسمية مشايخ النسائي"
+  },
+  "author": {
+    "canonical": "Ahmad ibn Shuayb al-Nasai",
+    "ar": "أحمد بن شعيب النسائي",
+    "tr": "İmam Nesâî"
+  },
+  "aliases": [],
+  "author_death_hijri": 303,
+  "author_death_ce": 915,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0303Nasai.TasmiyatMashayikh.Shamela0025946-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0303Nasai/0303Nasai.TasmiyatMashayikh/0303Nasai.TasmiyatMashayikh.Shamela0025946-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0303/0303Nasai.TasmiyatMashayikh.Shamela0025946-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0303Nasai/0303Nasai.TasmiyatMashayikh/0303Nasai.TasmiyatMashayikh.Shamela0025946-ara1.mARkdown",
+      "size_bytes": 20232,
+      "checksum_sha256": "3c34308431d65e79fb1be7296396fe72a57672460390d17c5a1b5671504ff8fc",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/53341518 | الشريف حاتم بن عارف العوني | دار عالم الفوائد - مكة المكرمة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0303Nasai.TasmiyatMashayikh.JK009386-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0303Nasai/0303Nasai.TasmiyatMashayikh/0303Nasai.TasmiyatMashayikh.JK009386-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0303/0303Nasai.TasmiyatMashayikh.JK009386-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0303Nasai/0303Nasai.TasmiyatMashayikh/0303Nasai.TasmiyatMashayikh.JK009386-ara1",
+      "size_bytes": 19452,
+      "checksum_sha256": "43a36f72b1edf6ebd54e14003f406ca92ba6425f8d5aef166274a7f0aefaf51d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "قاسم علي سعد | بيروت / لبنان | 1424هـ /2003 م | دار البشائر الإسلامية"
+    }
+  ]
+}

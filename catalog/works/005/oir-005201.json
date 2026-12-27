@@ -1,0 +1,50 @@
+{
+  "id": "oir-005201",
+  "slug": "0852-ibn-hajar-asqalani-ladhdhat-aysh",
+  "title": {
+    "canonical": "Ladhdhat Aysh",
+    "ar": "لذة العيش في طرق حديث الأئمة من قريش لابن حجر العسقلاني"
+  },
+  "author": {
+    "canonical": "Ibn Hajar al-Asqalani",
+    "ar": "ابن حجر العسقلاني",
+    "tr": "İbn Hacer el-Askalânî"
+  },
+  "aliases": [],
+  "author_death_hijri": 852,
+  "author_death_ce": 1449,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0852IbnHajarCasqalani.LadhdhatCaysh.ShamAY0033678-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0852IbnHajarCasqalani/0852IbnHajarCasqalani.LadhdhatCaysh/0852IbnHajarCasqalani.LadhdhatCaysh.ShamAY0033678-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0852/0852IbnHajarCasqalani.LadhdhatCaysh.ShamAY0033678-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0852IbnHajarCasqalani/0852IbnHajarCasqalani.LadhdhatCaysh/0852IbnHajarCasqalani.LadhdhatCaysh.ShamAY0033678-ara1",
+      "size_bytes": 183112,
+      "checksum_sha256": "af445a0225ca891dfc7954df4e1ee4be580deb1ee05934419c05b4f9e0e41fa2",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد بن ناصر العجمي | الأولى، 1433 ه - 2012 م | دار البشائر الإسلامية - بيروت"
+    }
+  ]
+}

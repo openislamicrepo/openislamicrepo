@@ -1,0 +1,49 @@
+{
+  "id": "oir-000926",
+  "slug": "0298-ishaq-ibn-hunayn-maqalat-jalinus-fi-ajza-tibb",
+  "title": {
+    "canonical": "Maqalat Jalinus Fi Ajza Tibb",
+    "ar": "مقالة جالينوس في أجزاء الطب"
+  },
+  "author": {
+    "canonical": "Ishaq ibn Hunayn",
+    "ar": "اسحاق بن حنين"
+  },
+  "aliases": [],
+  "author_death_hijri": 298,
+  "author_death_ce": 911,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "science",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0298IshaqIbnHunayn.MaqalatJalinusFiAjzaTibb.GRAR000039-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0298IshaqIbnHunayn/0298IshaqIbnHunayn.MaqalatJalinusFiAjzaTibb/0298IshaqIbnHunayn.MaqalatJalinusFiAjzaTibb.GRAR000039-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0298/0298IshaqIbnHunayn.MaqalatJalinusFiAjzaTibb.GRAR000039-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0298IshaqIbnHunayn/0298IshaqIbnHunayn.MaqalatJalinusFiAjzaTibb/0298IshaqIbnHunayn.MaqalatJalinusFiAjzaTibb.GRAR000039-ara1",
+      "size_bytes": 42418,
+      "checksum_sha256": "5e5aca63d57de6f8935a3c0b2f2bc8f75414acb046b8da25b689709d8934e813",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://www.graeco-arabic-studies.org/single- text/text/lyons-23.html | http://www.worldcat.org/oclc/496247287"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "id": "oir-006946",
+  "slug": "1332-ibn-muhammad-jamal-din-qasimi-islah-masajid",
+  "title": {
+    "canonical": "Islah Masajid",
+    "ar": "إصلاح المساجد من البدع والعوائد"
+  },
+  "author": {
+    "canonical": "Ibn Muhammad Jamal Din Qasimi",
+    "ar": "محمد جمال الدين بن محمد سعيد بن قاسم الحلاق القاسمي"
+  },
+  "aliases": [
+    "إصلاح المساجد"
+  ],
+  "author_death_hijri": 1332,
+  "author_death_ce": 1914,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1332IbnMuhammadJamalDinQasimi.IslahMasajid.Shamela0010541-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1332IbnMuhammadJamalDinQasimi/1332IbnMuhammadJamalDinQasimi.IslahMasajid/1332IbnMuhammadJamalDinQasimi.IslahMasajid.Shamela0010541-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1332/1332IbnMuhammadJamalDinQasimi.IslahMasajid.Shamela0010541-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1332IbnMuhammadJamalDinQasimi/1332IbnMuhammadJamalDinQasimi.IslahMasajid/1332IbnMuhammadJamalDinQasimi.IslahMasajid.Shamela0010541-ara1",
+      "size_bytes": 610257,
+      "checksum_sha256": "f29d0decfdb5d34f4d55488caea35a3bc81032e24232283a6b0257057170efa4",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "المكتب الإسلامي"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1332IbnMuhammadJamalDinQasimi.IslahMasajid.JK010190-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1332IbnMuhammadJamalDinQasimi/1332IbnMuhammadJamalDinQasimi.IslahMasajid/1332IbnMuhammadJamalDinQasimi.IslahMasajid.JK010190-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1332/1332IbnMuhammadJamalDinQasimi.IslahMasajid.JK010190-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1332IbnMuhammadJamalDinQasimi/1332IbnMuhammadJamalDinQasimi.IslahMasajid/1332IbnMuhammadJamalDinQasimi.IslahMasajid.JK010190-ara1",
+      "size_bytes": 20853,
+      "checksum_sha256": "d67b5fbfef7098eda93c993bf6e52d3ccf8882ca9486b324a65490a7ed2588a8",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

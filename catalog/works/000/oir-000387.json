@@ -1,0 +1,48 @@
+{
+  "id": "oir-000387",
+  "slug": "0233-ibn-aidh-dimashqi-sawaif",
+  "title": {
+    "canonical": "Sawaif",
+    "ar": "الصوائف"
+  },
+  "author": {
+    "canonical": "Ibn Aidh al-Dimashqi",
+    "ar": "ابن عائذ الدمشقي"
+  },
+  "aliases": [],
+  "author_death_hijri": 233,
+  "author_death_ce": 848,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0233IbnCaidhDimashqi.Sawaif.ShamAY0037161-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0233IbnCaidhDimashqi/0233IbnCaidhDimashqi.Sawaif/0233IbnCaidhDimashqi.Sawaif.ShamAY0037161-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0233/0233IbnCaidhDimashqi.Sawaif.ShamAY0037161-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0233IbnCaidhDimashqi/0233IbnCaidhDimashqi.Sawaif/0233IbnCaidhDimashqi.Sawaif.ShamAY0037161-ara1",
+      "size_bytes": 181759,
+      "checksum_sha256": "03d678e5c43c1d90b697c1c436998a5dc546a0760327bc61d2e82c112a1147ae",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

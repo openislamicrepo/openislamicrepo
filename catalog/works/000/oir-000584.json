@@ -1,0 +1,47 @@
+{
+  "id": "oir-000584",
+  "slug": "0256-ibn-ishaq-kindi-quwa-adwiya-murakkaba",
+  "title": {
+    "canonical": "Quwa Adwiya Murakkaba"
+  },
+  "author": {
+    "canonical": "Ibn Ishaq al-Kindi",
+    "ar": "ابن اسحاق الكندي"
+  },
+  "aliases": [],
+  "author_death_hijri": 256,
+  "author_death_ce": 870,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "science",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0256IbnIshaqKindi.QuwaAdwiyaMurakkaba.ALCorpus00030-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0256IbnIshaqKindi/0256IbnIshaqKindi.QuwaAdwiyaMurakkaba/0256IbnIshaqKindi.QuwaAdwiyaMurakkaba.ALCorpus00030-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0256/0256IbnIshaqKindi.QuwaAdwiyaMurakkaba.ALCorpus00030-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0256IbnIshaqKindi/0256IbnIshaqKindi.QuwaAdwiyaMurakkaba/0256IbnIshaqKindi.QuwaAdwiyaMurakkaba.ALCorpus00030-ara1",
+      "size_bytes": 63722,
+      "checksum_sha256": "7150511362f5290504bfddef0079a1e432c2cf612391334a0d4e9ba4a6589c2c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

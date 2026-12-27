@@ -1,0 +1,73 @@
+{
+  "id": "oir-005530",
+  "slug": "0911-suyuti-ham-hawami",
+  "title": {
+    "canonical": "Ham Hawami",
+    "ar": "همع الهوامع في شرح جمع الجوامع"
+  },
+  "author": {
+    "canonical": "Jalal al-Din al-Suyuti",
+    "ar": "جلال الدين السيوطي",
+    "tr": "Celâleddin es-Süyûtî"
+  },
+  "aliases": [],
+  "author_death_hijri": 911,
+  "author_death_ce": 1505,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "grammar",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0911Suyuti.HamcHawamic.JK006705-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0911Suyuti/0911Suyuti.HamcHawamic/0911Suyuti.HamcHawamic.JK006705-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0911/0911Suyuti.HamcHawamic.JK006705-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0911Suyuti/0911Suyuti.HamcHawamic/0911Suyuti.HamcHawamic.JK006705-ara1",
+      "size_bytes": 2925882,
+      "checksum_sha256": "1496d250ae69ee8ced52f6e79a759dd370d73f47d4d24976d0bb0d622747f929",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الحميد هنداوي | مصر | المكتبة التوفيقية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0911Suyuti.HamcHawamic.Shamela0006975-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0911Suyuti/0911Suyuti.HamcHawamic/0911Suyuti.HamcHawamic.Shamela0006975-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0911/0911Suyuti.HamcHawamic.Shamela0006975-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0911Suyuti/0911Suyuti.HamcHawamic/0911Suyuti.HamcHawamic.Shamela0006975-ara1",
+      "size_bytes": 2863028,
+      "checksum_sha256": "fe3d49986d59c2f29d74761ccedfd5fbbd253e864ac7385d5e2e2058798134de",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الحميد هنداوي | المكتبة التوفيقية - مصر"
+    }
+  ]
+}

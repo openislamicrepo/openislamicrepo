@@ -1,0 +1,93 @@
+{
+  "id": "oir-004535",
+  "slug": "0750-pseudo-ibn-fuwati-hawadith",
+  "title": {
+    "canonical": "Hawadith",
+    "ar": "الحوادث الجامعة والتجارب النافعة في المائة السابعة"
+  },
+  "author": {
+    "canonical": "Ibn al-Fuwati al-Zaif",
+    "ar": "ابن الفوطي الزائف"
+  },
+  "aliases": [],
+  "author_death_hijri": 750,
+  "author_death_ce": 1349,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0750PseudoIbnFuwati.Hawadith.JK009307-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0750PseudoIbnFuwati/0750PseudoIbnFuwati.Hawadith/0750PseudoIbnFuwati.Hawadith.JK009307-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0750/0750PseudoIbnFuwati.Hawadith.JK009307-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0750PseudoIbnFuwati/0750PseudoIbnFuwati.Hawadith/0750PseudoIbnFuwati.Hawadith.JK009307-ara1.completed",
+      "size_bytes": 754834,
+      "checksum_sha256": "8394bc8c4f59ffceaf9d20cf682b7f3a39f31c4319bc09754ac7908a91143427",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/929602321 | مهدي النجم | بيروت/ لبنان | 1424هـ - 2003م | دار الكتب العلمية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0750PseudoIbnFuwati.Hawadith.ShamAY0037156-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0750PseudoIbnFuwati/0750PseudoIbnFuwati.Hawadith/0750PseudoIbnFuwati.Hawadith.ShamAY0037156-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0750/0750PseudoIbnFuwati.Hawadith.ShamAY0037156-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0750PseudoIbnFuwati/0750PseudoIbnFuwati.Hawadith/0750PseudoIbnFuwati.Hawadith.ShamAY0037156-ara1",
+      "size_bytes": 728032,
+      "checksum_sha256": "56d1a0104856b51dcce6be32dac0fd021e1a2aaedede7c8b6f40c0d23a591ac2",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0750PseudoIbnFuwati.Hawadith.Shamela0000400-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0750PseudoIbnFuwati/0750PseudoIbnFuwati.Hawadith/0750PseudoIbnFuwati.Hawadith.Shamela0000400-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0750/0750PseudoIbnFuwati.Hawadith.Shamela0000400-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0750PseudoIbnFuwati/0750PseudoIbnFuwati.Hawadith/0750PseudoIbnFuwati.Hawadith.Shamela0000400-ara1",
+      "size_bytes": 169839,
+      "checksum_sha256": "b4e1f61a419f8412bebefaccc9f848ad1bacc5b53acd655e8cb76cd6880a8454",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

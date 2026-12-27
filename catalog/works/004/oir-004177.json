@@ -1,0 +1,49 @@
+{
+  "id": "oir-004177",
+  "slug": "0726-allama-hilli-tabsirat-mutaallimin",
+  "title": {
+    "canonical": "Tabsirat Mutaallimin",
+    "ar": "تبصرة المتعلمين"
+  },
+  "author": {
+    "canonical": "al-Allama al-Hilli",
+    "ar": "العلامة الحلي"
+  },
+  "aliases": [],
+  "author_death_hijri": 726,
+  "author_death_ce": 1326,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0726CallamaHilli.TabsiratMutacallimin.Shia000069-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0726CallamaHilli/0726CallamaHilli.TabsiratMutacallimin/0726CallamaHilli.TabsiratMutacallimin.Shia000069-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0726/0726CallamaHilli.TabsiratMutacallimin.Shia000069-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0726CallamaHilli/0726CallamaHilli.TabsiratMutacallimin/0726CallamaHilli.TabsiratMutacallimin.Shia000069-ara1",
+      "size_bytes": 331483,
+      "checksum_sha256": "8a206be6a11b55b124dc177c991a6deb21bbb5cadea89388b4d23679df1e048a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "تقديم : الشيخ حسين الأعلمي / تحقيق : السيد أحمد الحسيني ، الشيخ هادي اليوسفي | 1368 ش"
+    }
+  ]
+}

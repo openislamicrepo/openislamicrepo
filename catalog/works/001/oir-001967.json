@@ -1,0 +1,49 @@
+{
+  "id": "oir-001967",
+  "slug": "0413-shaykh-mufid-tafdil-amir-muminin",
+  "title": {
+    "canonical": "Tafdil Amir Muminin",
+    "ar": "تفضيل أمير المؤمنين (ع)"
+  },
+  "author": {
+    "canonical": "Shaykh Mufid",
+    "ar": "الشيخ المفيد"
+  },
+  "aliases": [],
+  "author_death_hijri": 413,
+  "author_death_ce": 1022,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0413ShaykhMufid.TafdilAmirMuminin.Shia001311-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0413ShaykhMufid/0413ShaykhMufid.TafdilAmirMuminin/0413ShaykhMufid.TafdilAmirMuminin.Shia001311-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0413/0413ShaykhMufid.TafdilAmirMuminin.Shia001311-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0413ShaykhMufid/0413ShaykhMufid.TafdilAmirMuminin/0413ShaykhMufid.TafdilAmirMuminin.Shia001311-ara1",
+      "size_bytes": 19904,
+      "checksum_sha256": "56af74202cde937536c1de3409da96405e0c23e7cde23f9c24efc42ef42682ec",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "علي موسى الكعبي | 1414 - 1993 م"
+    }
+  ]
+}

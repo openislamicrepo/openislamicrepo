@@ -1,0 +1,49 @@
+{
+  "id": "oir-004982",
+  "slug": "0816-abu-bakr-maraghi-tahqiq-nusra",
+  "title": {
+    "canonical": "Tahqiq Nusra",
+    "ar": "تحقيق النصرة بتلخيص معالم دار الهجرة"
+  },
+  "author": {
+    "canonical": "Abu Bakr Maraghi",
+    "ar": "أبو بكر بن الحسين بن عمر، القرشي العبشمي الأموي العثماني، زين الدين، وكنيته أبو محمد ويقال اسمه (عبد الله) والمشهور (أبو بكر) المصري الشافعي المراغي"
+  },
+  "aliases": [],
+  "author_death_hijri": 816,
+  "author_death_ce": 1413,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0816AbuBakrMaraghi.TahqiqNusra.ShamAY0038413-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0816AbuBakrMaraghi/0816AbuBakrMaraghi.TahqiqNusra/0816AbuBakrMaraghi.TahqiqNusra.ShamAY0038413-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0816/0816AbuBakrMaraghi.TahqiqNusra.ShamAY0038413-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0816AbuBakrMaraghi/0816AbuBakrMaraghi.TahqiqNusra/0816AbuBakrMaraghi.TahqiqNusra.ShamAY0038413-ara1",
+      "size_bytes": 430662,
+      "checksum_sha256": "c582da700fff18fa4b7fe0d2c1b30a5e16979cacd96a801e703a7ed79805700b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الله بن عبد الرحيم عسيلان | 1 | 1422 - 2002"
+    }
+  ]
+}

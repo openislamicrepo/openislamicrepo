@@ -1,0 +1,74 @@
+{
+  "id": "oir-005296",
+  "slug": "0874-ibn-taghribirdi-manhal-safi",
+  "title": {
+    "canonical": "al-Manhal al-Safi wa-l-Mustawfa Bada l-Wafi",
+    "ar": "المنهل الصافي والمستوفى بعد الوافي"
+  },
+  "author": {
+    "canonical": "Ibn Taghri birdi",
+    "ar": "ابن تغري بردي،الأتابكي"
+  },
+  "aliases": [
+    "Manhal Safi"
+  ],
+  "author_death_hijri": 874,
+  "author_death_ce": 1470,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0874IbnTaghribirdi.ManhalSafi.Shamela0023156-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0874IbnTaghribirdi/0874IbnTaghribirdi.ManhalSafi/0874IbnTaghribirdi.ManhalSafi.Shamela0023156-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0874/0874IbnTaghribirdi.ManhalSafi.Shamela0023156-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0874IbnTaghribirdi/0874IbnTaghribirdi.ManhalSafi/0874IbnTaghribirdi.ManhalSafi.Shamela0023156-ara1.completed",
+      "size_bytes": 3796487,
+      "checksum_sha256": "b377b2d42ffb43022836660e5580832a462bf5fbce5159d8dac98a90685abf52",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/929499030 | دكتور محمد محمد أمين | الهيئة المصرية العامة للكتاب"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0874IbnTaghribirdi.ManhalSafi.MMS00027-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0874IbnTaghribirdi/0874IbnTaghribirdi.ManhalSafi/0874IbnTaghribirdi.ManhalSafi.MMS00027-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0874/0874IbnTaghribirdi.ManhalSafi.MMS00027-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0874IbnTaghribirdi/0874IbnTaghribirdi.ManhalSafi/0874IbnTaghribirdi.ManhalSafi.MMS00027-ara1",
+      "size_bytes": 6655891,
+      "checksum_sha256": "001638e44d7c58700705422a724d719d9c78c4f7de72da128d8911d62c2cda8d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "Amīn Muḥammad, ʿAbd al-ʿAzīz Nabīl, ʿAbd al-Fattāḥ ʿĀshūr | al-Hayʾa al-Miṣrīya al-ʿĀmma li-l-Kitāb"
+    }
+  ]
+}

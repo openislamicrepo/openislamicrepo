@@ -1,0 +1,73 @@
+{
+  "id": "oir-004093",
+  "slug": "0711-ibn-manzur-ifriqi-nithar-azhar",
+  "title": {
+    "canonical": "Nithar Azhar",
+    "ar": "نثار الأزهار في الليل والنهار"
+  },
+  "author": {
+    "canonical": "Muhammad ibn Mukarram ibn Manzur",
+    "ar": "محمد بن مكرم ابن منظور",
+    "tr": "İbn Manzûr"
+  },
+  "aliases": [],
+  "author_death_hijri": 711,
+  "author_death_ce": 1311,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0711IbnManzurIfriqi.NitharAzhar.Shamela0037632-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0711IbnManzurIfriqi/0711IbnManzurIfriqi.NitharAzhar/0711IbnManzurIfriqi.NitharAzhar.Shamela0037632-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0711/0711IbnManzurIfriqi.NitharAzhar.Shamela0037632-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0711IbnManzurIfriqi/0711IbnManzurIfriqi.NitharAzhar/0711IbnManzurIfriqi.NitharAzhar.Shamela0037632-ara1",
+      "size_bytes": 382699,
+      "checksum_sha256": "dc662786e9cbb94caea0f973f649f1fb32c4ecaf3997eb453aaf46be18b68622",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مطبعة الجوائب، قسطنطينية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0711IbnManzurIfriqi.NitharAzhar.ShamAY0002072-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0711IbnManzurIfriqi/0711IbnManzurIfriqi.NitharAzhar/0711IbnManzurIfriqi.NitharAzhar.ShamAY0002072-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0711/0711IbnManzurIfriqi.NitharAzhar.ShamAY0002072-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0711IbnManzurIfriqi/0711IbnManzurIfriqi.NitharAzhar/0711IbnManzurIfriqi.NitharAzhar.ShamAY0002072-ara1",
+      "size_bytes": 385286,
+      "checksum_sha256": "c8d9f7ae99977e50c0064a16f989e096aa6cb1482a88d5c6e0617afa3e111fdc",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الأولى، 1298 هـ | مطبعة الجوائب، قسطنطينية"
+    }
+  ]
+}

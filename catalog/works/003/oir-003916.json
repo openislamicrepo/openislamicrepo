@@ -1,0 +1,71 @@
+{
+  "id": "oir-003916",
+  "slug": "0684-ibn-shaddad-alaq-khatira",
+  "title": {
+    "canonical": "Alaq Khatira",
+    "ar": "الأعلاق الخطيرة في ذكر أمراء الشام و الجزيرة"
+  },
+  "author": {
+    "canonical": "Ibn Shaddad",
+    "ar": "ابن شداد"
+  },
+  "aliases": [],
+  "author_death_hijri": 684,
+  "author_death_ce": 1285,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "geography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0684IbnShaddad.AclaqKhatira.Shamela0000758-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0684IbnShaddad/0684IbnShaddad.AclaqKhatira/0684IbnShaddad.AclaqKhatira.Shamela0000758-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0684/0684IbnShaddad.AclaqKhatira.Shamela0000758-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0684IbnShaddad/0684IbnShaddad.AclaqKhatira/0684IbnShaddad.AclaqKhatira.Shamela0000758-ara1.completed",
+      "size_bytes": 1164894,
+      "checksum_sha256": "c27dd95cc525e1d5eae29769f34c103fc61a3390e82a7c7c394f5f9b8e3a1ffe",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/122773804 | http://www.worldcat.org/oclc/936186258 | http://www.worldcat.org/oclc/1005742357 | http://www.worldcat.org/oclc/122741396"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0684IbnShaddad.AclaqKhatira.JK010758-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0684IbnShaddad/0684IbnShaddad.AclaqKhatira/0684IbnShaddad.AclaqKhatira.JK010758-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0684/0684IbnShaddad.AclaqKhatira.JK010758-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0684IbnShaddad/0684IbnShaddad.AclaqKhatira/0684IbnShaddad.AclaqKhatira.JK010758-ara1",
+      "size_bytes": 1164947,
+      "checksum_sha256": "2701dcb7448fbaa129b3f1177d1d2312f5f3b9fa0215e6e5b97fc6fb58936c87",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

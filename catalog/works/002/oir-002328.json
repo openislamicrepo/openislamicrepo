@@ -1,0 +1,72 @@
+{
+  "id": "oir-002328",
+  "slug": "0455-ibn-khalaf-saraqusti-unwan-fi-qiraat-saba",
+  "title": {
+    "canonical": "Unwan Fi Qiraat Saba",
+    "ar": "العنوان في القراءات السبع"
+  },
+  "author": {
+    "canonical": "Ibn Khalaf Saraqusti",
+    "ar": "لا يوجد"
+  },
+  "aliases": [],
+  "author_death_hijri": 455,
+  "author_death_ce": 1063,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "ulum-al-quran",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0455IbnKhalafSaraqusti.CunwanFiQiraatSabca.Shamela0012228-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0455IbnKhalafSaraqusti/0455IbnKhalafSaraqusti.CunwanFiQiraatSabca/0455IbnKhalafSaraqusti.CunwanFiQiraatSabca.Shamela0012228-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0455/0455IbnKhalafSaraqusti.CunwanFiQiraatSabca.Shamela0012228-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0455IbnKhalafSaraqusti/0455IbnKhalafSaraqusti.CunwanFiQiraatSabca/0455IbnKhalafSaraqusti.CunwanFiQiraatSabca.Shamela0012228-ara1",
+      "size_bytes": 210507,
+      "checksum_sha256": "38b932bf43f4987f9346a5ec15a89933e661af3385d3a123e0d75d29a4b3d12f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "(الدكتور زهير زاهد - الدكتور خليل العطية) (كلية الآداب - جامعة البصرة) | 1405هـ | عالم الكتب، بيروت"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0455IbnKhalafSaraqusti.CunwanFiQiraatSabca.JK009227-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0455IbnKhalafSaraqusti/0455IbnKhalafSaraqusti.CunwanFiQiraatSabca/0455IbnKhalafSaraqusti.CunwanFiQiraatSabca.JK009227-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0455/0455IbnKhalafSaraqusti.CunwanFiQiraatSabca.JK009227-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0455IbnKhalafSaraqusti/0455IbnKhalafSaraqusti.CunwanFiQiraatSabca/0455IbnKhalafSaraqusti.CunwanFiQiraatSabca.JK009227-ara1",
+      "size_bytes": 218001,
+      "checksum_sha256": "1d339e08512b956cb65532a92c7644a302728aab0d784356282cfb05929ab589",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د.زهير زاهد و د.خليل عطية | بيروت / لبنان | 1406هـ / 1986م | عالم الكتب"
+    }
+  ]
+}

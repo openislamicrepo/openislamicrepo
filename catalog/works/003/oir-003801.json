@@ -1,0 +1,74 @@
+{
+  "id": "oir-003801",
+  "slug": "0665-abu-shama-mukhtasar-muammal",
+  "title": {
+    "canonical": "Mukhtasar Muammal",
+    "ar": "مختصر المؤمل"
+  },
+  "author": {
+    "canonical": "Abu Shama",
+    "ar": "أبو شامة"
+  },
+  "aliases": [
+    "مختصر المؤمل في الرد إلى الأمر الأول"
+  ],
+  "author_death_hijri": 665,
+  "author_death_ce": 1267,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0665AbuShama.MukhtasarMuammal.JK000206-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0665AbuShama/0665AbuShama.MukhtasarMuammal/0665AbuShama.MukhtasarMuammal.JK000206-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0665/0665AbuShama.MukhtasarMuammal.JK000206-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0665AbuShama/0665AbuShama.MukhtasarMuammal/0665AbuShama.MukhtasarMuammal.JK000206-ara1",
+      "size_bytes": 68050,
+      "checksum_sha256": "d3846fc24f8263cc98b7ff9ddf082b7d8ea44564ddcbf2fea1b8710f4ee14dfc",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "صلاح الدين مقبول أحمد | الكويت | 1403 | مكتبة الصحوة الإسلامية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0665AbuShama.MukhtasarMuammal.Shamela0006299-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0665AbuShama/0665AbuShama.MukhtasarMuammal/0665AbuShama.MukhtasarMuammal.Shamela0006299-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0665/0665AbuShama.MukhtasarMuammal.Shamela0006299-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0665AbuShama/0665AbuShama.MukhtasarMuammal/0665AbuShama.MukhtasarMuammal.Shamela0006299-ara1",
+      "size_bytes": 69627,
+      "checksum_sha256": "8e97c3f7d381e7bdaf93140e05fca62b597929d6879b8649a9df02c5f3c959a9",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "صلاح الدين مقبول أحمد | 1403 هـ | مكتبة الصحوة الإسلامية - الكويت"
+    }
+  ]
+}

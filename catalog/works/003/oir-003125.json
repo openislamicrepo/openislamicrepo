@@ -1,0 +1,73 @@
+{
+  "id": "oir-003125",
+  "slug": "0578-ibn-bashkuwal-ma-ruwiya-fi-hawd",
+  "title": {
+    "canonical": "Ma Ruwiya Fi Hawd",
+    "ar": "الذيل على جزء بقي بن مخلد من أحاديث الحوض"
+  },
+  "author": {
+    "canonical": "Ibn Bashkuwal",
+    "ar": "ابن بشكوال"
+  },
+  "aliases": [
+    "جزء بقي بن مخلد"
+  ],
+  "author_death_hijri": 578,
+  "author_death_ce": 1182,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0578IbnBashkuwal.MaRuwiyaFiHawd.Shamela0006753-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0578IbnBashkuwal/0578IbnBashkuwal.MaRuwiyaFiHawd/0578IbnBashkuwal.MaRuwiyaFiHawd.Shamela0006753-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0578/0578IbnBashkuwal.MaRuwiyaFiHawd.Shamela0006753-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0578IbnBashkuwal/0578IbnBashkuwal.MaRuwiyaFiHawd/0578IbnBashkuwal.MaRuwiyaFiHawd.Shamela0006753-ara1",
+      "size_bytes": 48579,
+      "checksum_sha256": "8ea07150987501d02be0f2e1c87ec5600ecdc6ab4c8b20a5ba757da2d9867dfd",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد القادر محمد عطا صوفي | مكتبة العلوم والحكم - المدينة المنورة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0578IbnBashkuwal.MaRuwiyaFiHawd.Shia002176-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0578IbnBashkuwal/0578IbnBashkuwal.MaRuwiyaFiHawd/0578IbnBashkuwal.MaRuwiyaFiHawd.Shia002176-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0578/0578IbnBashkuwal.MaRuwiyaFiHawd.Shia002176-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0578IbnBashkuwal/0578IbnBashkuwal.MaRuwiyaFiHawd/0578IbnBashkuwal.MaRuwiyaFiHawd.Shia002176-ara1",
+      "size_bytes": 47438,
+      "checksum_sha256": "24b77f740fd07b52e5ca86d4b447a56fefd50974ad1c17f0829e8c9ea920d11a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

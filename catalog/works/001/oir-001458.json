@@ -1,0 +1,70 @@
+{
+  "id": "oir-001458",
+  "slug": "0362-sari-raffa-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "ar": "ديوان السري الرفاء"
+  },
+  "author": {
+    "canonical": "Sari Raffa",
+    "ar": "السري الرفاء"
+  },
+  "aliases": [],
+  "author_death_hijri": 362,
+  "author_death_ce": 973,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0362SariRaffa.Diwan.JK007606-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0362SariRaffa/0362SariRaffa.Diwan/0362SariRaffa.Diwan.JK007606-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0362/0362SariRaffa.Diwan.JK007606-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0362SariRaffa/0362SariRaffa.Diwan/0362SariRaffa.Diwan.JK007606-ara1",
+      "size_bytes": 719504,
+      "checksum_sha256": "81a475e568b9ec6cffb578cce19e764fce0089e50d3690df11457f870e0a61ce",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0362SariRaffa.Diwan.ShamAY0037885-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0362SariRaffa/0362SariRaffa.Diwan/0362SariRaffa.Diwan.ShamAY0037885-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0362/0362SariRaffa.Diwan.ShamAY0037885-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0362SariRaffa/0362SariRaffa.Diwan/0362SariRaffa.Diwan.ShamAY0037885-ara1",
+      "size_bytes": 675623,
+      "checksum_sha256": "e2ebcab0555ef340d82a99166c7106060b6b8da83b2088e2f78ed8b94f53120a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

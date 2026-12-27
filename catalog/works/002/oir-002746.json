@@ -1,0 +1,74 @@
+{
+  "id": "oir-002746",
+  "slug": "0508-fattal-naysaburi-rawdat-waizin",
+  "title": {
+    "canonical": "Rawdat Waizin",
+    "ar": "روضة الواعظين"
+  },
+  "author": {
+    "canonical": "Fattal Naysaburi",
+    "ar": "فتال النيشابوري"
+  },
+  "aliases": [
+    "روضة الواعظين و بصيرة المتعظين"
+  ],
+  "author_death_hijri": 508,
+  "author_death_ce": 1114,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0508FattalNaysaburi.RawdatWacizin.Shia001171-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0508FattalNaysaburi/0508FattalNaysaburi.RawdatWacizin/0508FattalNaysaburi.RawdatWacizin.Shia001171-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0508/0508FattalNaysaburi.RawdatWacizin.Shia001171-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0508FattalNaysaburi/0508FattalNaysaburi.RawdatWacizin/0508FattalNaysaburi.RawdatWacizin.Shia001171-ara1.completed",
+      "size_bytes": 1600620,
+      "checksum_sha256": "65b22e5fd270c8758e069ebbd216cccd7f928b9d43f93d28bc241eef2209165d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/4770405543 | تقديم : السيد محمد مهدي السيد حسن الخرسان"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0508FattalNaysaburi.RawdatWacizin.Masaha002201Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0508FattalNaysaburi/0508FattalNaysaburi.RawdatWacizin/0508FattalNaysaburi.RawdatWacizin.Masaha002201Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0508/0508FattalNaysaburi.RawdatWacizin.Masaha002201Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0508FattalNaysaburi/0508FattalNaysaburi.RawdatWacizin/0508FattalNaysaburi.RawdatWacizin.Masaha002201Vols-ara1",
+      "size_bytes": 2597071,
+      "checksum_sha256": "e14443cdeae65acad653dbf6276bd9c99bf681c8909bfe3cbb10c5628acbe275",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دليلنا"
+    }
+  ]
+}

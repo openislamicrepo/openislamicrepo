@@ -1,0 +1,74 @@
+{
+  "id": "oir-003299",
+  "slug": "0597-ibn-jawzi-wafa-bi-ahwal-mustafa",
+  "title": {
+    "canonical": "Wafa Bi Ahwal Mustafa",
+    "ar": "الوفا بتعريف فضائل المصطفى"
+  },
+  "author": {
+    "canonical": "Ibn al-Jawzi",
+    "ar": "ابن الجوزي"
+  },
+  "aliases": [
+    "الوفا بأحوال المصطفى"
+  ],
+  "author_death_hijri": 597,
+  "author_death_ce": 1201,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "sira",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0597IbnJawzi.WafaBiAhwalMustafa.ShamAY0037387-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0597IbnJawzi/0597IbnJawzi.WafaBiAhwalMustafa/0597IbnJawzi.WafaBiAhwalMustafa.ShamAY0037387-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0597/0597IbnJawzi.WafaBiAhwalMustafa.ShamAY0037387-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0597IbnJawzi/0597IbnJawzi.WafaBiAhwalMustafa/0597IbnJawzi.WafaBiAhwalMustafa.ShamAY0037387-ara1",
+      "size_bytes": 1301522,
+      "checksum_sha256": "4c2e4d65e7bde965bdc45a98ae611647d2ad3d385b5d2c8619b8cf20e8b47c31",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دار المعرفة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0597IbnJawzi.WafaBiAhwalMustafa.JK009242-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0597IbnJawzi/0597IbnJawzi.WafaBiAhwalMustafa/0597IbnJawzi.WafaBiAhwalMustafa.JK009242-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0597/0597IbnJawzi.WafaBiAhwalMustafa.JK009242-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0597IbnJawzi/0597IbnJawzi.WafaBiAhwalMustafa/0597IbnJawzi.WafaBiAhwalMustafa.JK009242-ara1",
+      "size_bytes": 1376043,
+      "checksum_sha256": "994e97d4b5983b0cbb6713c1ea34684185138c292f3e5691dcd0dbe6cb2ad279",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مصطفى عبد القادر عطا | بيروت / لبنان | 1408هـ-1988م | دار الكتب العلمية"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "oir-001907",
+  "slug": "0412-ibn-rizqawayh-hadith",
+  "title": {
+    "canonical": "Hadith",
+    "ar": "حديث ابن رزقويه"
+  },
+  "author": {
+    "canonical": "Ibn Rizqawayh",
+    "ar": "ابن رزقويه أبو الحسن محمد بن أحمد بن محمد بن أحمد بن رزق بن عبد الله بن يزيد البغدادي، البزاز"
+  },
+  "aliases": [],
+  "author_death_hijri": 412,
+  "author_death_ce": 1021,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0412IbnRizqawayh.Hadith.Shamela0030429-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0412IbnRizqawayh/0412IbnRizqawayh.Hadith/0412IbnRizqawayh.Hadith.Shamela0030429-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0412/0412IbnRizqawayh.Hadith.Shamela0030429-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0412IbnRizqawayh/0412IbnRizqawayh.Hadith/0412IbnRizqawayh.Hadith.Shamela0030429-ara1",
+      "size_bytes": 11600,
+      "checksum_sha256": "b3978e49e2fe42b56b59ddec27ab44f160130365e936ac1a13d0ab0033da6362",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مخطوط نشر في برنامج جوامع الكلم المجاني التابع لموقع الشبكة الإسلامية"
+    }
+  ]
+}

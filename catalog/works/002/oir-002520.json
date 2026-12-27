@@ -1,0 +1,74 @@
+{
+  "id": "oir-002520",
+  "slug": "0470-ibn-ajdabi-kifayat-mutahaffiz",
+  "title": {
+    "canonical": "Kifayat Mutahaffiz",
+    "ar": "كفاية المتحفظ في اللغة"
+  },
+  "author": {
+    "canonical": "Ibn Ajdabi",
+    "ar": "إبراهيم بن إسماعيل ابن الأجدابي"
+  },
+  "aliases": [
+    "كفاية المتحفظ ونهاية المتلفظ في اللغة العربية"
+  ],
+  "author_death_hijri": 470,
+  "author_death_ce": 1078,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "lexicography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0470IbnAjdabi.KifayatMutahaffiz.JK001193-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0470IbnAjdabi/0470IbnAjdabi.KifayatMutahaffiz/0470IbnAjdabi.KifayatMutahaffiz.JK001193-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0470/0470IbnAjdabi.KifayatMutahaffiz.JK001193-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0470IbnAjdabi/0470IbnAjdabi.KifayatMutahaffiz/0470IbnAjdabi.KifayatMutahaffiz.JK001193-ara1",
+      "size_bytes": 108880,
+      "checksum_sha256": "f484986c1a99fecf1fcd67224f6f109a1bd0c91af10f43ccc5eaa1c00c5107b7",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "السائح علي حسين | طرابلس - الجماهيرية الليبية | دار اقرأ للطباعة والنشر والترجمة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0470IbnAjdabi.KifayatMutahaffiz.Shamela0007061-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0470IbnAjdabi/0470IbnAjdabi.KifayatMutahaffiz/0470IbnAjdabi.KifayatMutahaffiz.Shamela0007061-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0470/0470IbnAjdabi.KifayatMutahaffiz.Shamela0007061-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0470IbnAjdabi/0470IbnAjdabi.KifayatMutahaffiz/0470IbnAjdabi.KifayatMutahaffiz.Shamela0007061-ara1",
+      "size_bytes": 105553,
+      "checksum_sha256": "875022e0c7ec1fc5b1eb858213699ed4d69b8648480c3dbf03041ff8c45cd86d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "السائح علي حسين | دار اقرأ للطباعة والنشر والترجمة - طرابلس - الجماهيرية الليبية"
+    }
+  ]
+}

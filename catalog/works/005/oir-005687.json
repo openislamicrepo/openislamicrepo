@@ -1,0 +1,72 @@
+{
+  "id": "oir-005687",
+  "slug": "0930-ibn-iyas-nuzhat-umam",
+  "title": {
+    "canonical": "Nuzhat Umam",
+    "ar": "نزهة الأمم في العجائب والحكم"
+  },
+  "author": {
+    "canonical": "Ibn Iyas",
+    "ar": "ابن اياس"
+  },
+  "aliases": [],
+  "author_death_hijri": 930,
+  "author_death_ce": 1524,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0930IbnIyas.NuzhatUmam.Masaha004846-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0930IbnIyas/0930IbnIyas.NuzhatUmam/0930IbnIyas.NuzhatUmam.Masaha004846-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0930/0930IbnIyas.NuzhatUmam.Masaha004846-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0930IbnIyas/0930IbnIyas.NuzhatUmam/0930IbnIyas.NuzhatUmam.Masaha004846-ara1",
+      "size_bytes": 754532,
+      "checksum_sha256": "486c53177248c638f4a97153a7e7630dad0afece8c09302be526e9c9481b6f6f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عزب محمد زينهم محمد | مكتبة المدبولي"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0930IbnIyas.NuzhatUmam.Rafed0002538-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0930IbnIyas/0930IbnIyas.NuzhatUmam/0930IbnIyas.NuzhatUmam.Rafed0002538-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0930/0930IbnIyas.NuzhatUmam.Rafed0002538-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0930IbnIyas/0930IbnIyas.NuzhatUmam/0930IbnIyas.NuzhatUmam.Rafed0002538-ara1",
+      "size_bytes": 870180,
+      "checksum_sha256": "623c17b2b50c6716e8e6bd70d8fe5f0464775b52d45cf1c38767ff27f8806c9d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الدكتور محمّد زينهم محمّد عزب | 1 | مكتبة مدبولي"
+    }
+  ]
+}

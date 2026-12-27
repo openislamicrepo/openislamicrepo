@@ -1,0 +1,74 @@
+{
+  "id": "oir-001396",
+  "slug": "0360-abu-bakr-ajurri-akhbar-abi-hafs",
+  "title": {
+    "canonical": "Akhbar Abi Hafs",
+    "ar": "أخبار أبي حفص عمر بن عبد العزيز"
+  },
+  "author": {
+    "canonical": "Abu Bakr al-Ajurri",
+    "ar": "أبو بكر الآجري"
+  },
+  "aliases": [
+    "أخبار أبي حفص عمر بن عبد العزيز رحمه الله وسيرته"
+  ],
+  "author_death_hijri": 360,
+  "author_death_ce": 971,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0360AbuBakrAjurri.AkhbarAbiHafs.JK000933-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0360AbuBakrAjurri/0360AbuBakrAjurri.AkhbarAbiHafs/0360AbuBakrAjurri.AkhbarAbiHafs.JK000933-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0360/0360AbuBakrAjurri.AkhbarAbiHafs.JK000933-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0360AbuBakrAjurri/0360AbuBakrAjurri.AkhbarAbiHafs/0360AbuBakrAjurri.AkhbarAbiHafs.JK000933-ara1",
+      "size_bytes": 59607,
+      "checksum_sha256": "e47ad0ee7bf70e947f054f2bbfb1c47e25b86f7cdc1c8ca51fdb8028413ff283",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د عبد الله عبد الرحيم عيلان | بيروت / سورية | 1980م - 1400هـ | مؤسسة الرسالة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0360AbuBakrAjurri.AkhbarAbiHafs.Shamela0006650-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0360AbuBakrAjurri/0360AbuBakrAjurri.AkhbarAbiHafs/0360AbuBakrAjurri.AkhbarAbiHafs.Shamela0006650-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0360/0360AbuBakrAjurri.AkhbarAbiHafs.Shamela0006650-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0360AbuBakrAjurri/0360AbuBakrAjurri.AkhbarAbiHafs/0360AbuBakrAjurri.AkhbarAbiHafs.Shamela0006650-ara1",
+      "size_bytes": 59714,
+      "checksum_sha256": "d26dd181c903b8bc7fd1f8b2c3a88368f3d431f9cfc9938dc37d7257a58361a8",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د عبد الله عبد الرحيم عيلان | مؤسسة الرسالة - بيروت / سورية"
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "id": "oir-005170",
+  "slug": "0852-ibn-hajar-asqalani-amali-halabiyya",
+  "title": {
+    "canonical": "Amali Halabiyya",
+    "ar": "الأمالي الحلبية"
+  },
+  "author": {
+    "canonical": "Ibn Hajar al-Asqalani",
+    "ar": "ابن حجر العسقلاني",
+    "tr": "İbn Hacer el-Askalânî"
+  },
+  "aliases": [
+    "الأمالي السفرية الحلبية"
+  ],
+  "author_death_hijri": 852,
+  "author_death_ce": 1449,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0852IbnHajarCasqalani.AmaliHalabiyya.JK007058-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0852IbnHajarCasqalani/0852IbnHajarCasqalani.AmaliHalabiyya/0852IbnHajarCasqalani.AmaliHalabiyya.JK007058-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0852/0852IbnHajarCasqalani.AmaliHalabiyya.JK007058-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0852IbnHajarCasqalani/0852IbnHajarCasqalani.AmaliHalabiyya/0852IbnHajarCasqalani.AmaliHalabiyya.JK007058-ara1",
+      "size_bytes": 34208,
+      "checksum_sha256": "edac8caf8e527233e067457c9dafd7a0b3a72d31136f914c4ae84ff52e7d2443",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عواد خلف | بيروت | 1996م | مؤسسة الريان"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0852IbnHajarCasqalani.AmaliHalabiyya.Shamela0005729-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0852IbnHajarCasqalani/0852IbnHajarCasqalani.AmaliHalabiyya/0852IbnHajarCasqalani.AmaliHalabiyya.Shamela0005729-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0852/0852IbnHajarCasqalani.AmaliHalabiyya.Shamela0005729-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0852IbnHajarCasqalani/0852IbnHajarCasqalani.AmaliHalabiyya/0852IbnHajarCasqalani.AmaliHalabiyya.Shamela0005729-ara1",
+      "size_bytes": 34501,
+      "checksum_sha256": "bfe7e7df9f7dcea84141c1f3cb2e7563059ca59d3620ec4e9c72da1171fec611",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عواد خلف | مؤسسة الريان - بيروت"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0852IbnHajarCasqalani.AmaliHalabiyya.Shamela0009377-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0852IbnHajarCasqalani/0852IbnHajarCasqalani.AmaliHalabiyya/0852IbnHajarCasqalani.AmaliHalabiyya.Shamela0009377-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0852/0852IbnHajarCasqalani.AmaliHalabiyya.Shamela0009377-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0852IbnHajarCasqalani/0852IbnHajarCasqalani.AmaliHalabiyya/0852IbnHajarCasqalani.AmaliHalabiyya.Shamela0009377-ara1",
+      "size_bytes": 38191,
+      "checksum_sha256": "f09701ac35a7d7e090e450401e402932ecbd8629ab8d8cfd93bc70cfc15acd36",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "حمدي بن عبد المجيد بن إسماعيل السلفي | المكتب الإسلامي، بيروت"
+    }
+  ]
+}

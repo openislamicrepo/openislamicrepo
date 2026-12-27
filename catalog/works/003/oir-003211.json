@@ -1,0 +1,49 @@
+{
+  "id": "oir-003211",
+  "slug": "0595-ibn-rushd-hafid-sharh-ma-bad-tabia",
+  "title": {
+    "canonical": "Sharh Ma Bad Tabia",
+    "ar": "شرح ما بعد الطبيعة"
+  },
+  "author": {
+    "canonical": "Ibn Rushd al-Hafid (Averroes)",
+    "ar": "ابن رشد الحفيد",
+    "tr": "İbn Rüşd"
+  },
+  "aliases": [],
+  "author_death_hijri": 595,
+  "author_death_ce": 1198,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "science",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0595IbnRushdHafid.SharhMaBacdTabica.DARE00024-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0595IbnRushdHafid/0595IbnRushdHafid.SharhMaBacdTabica/0595IbnRushdHafid.SharhMaBacdTabica.DARE00024-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0595/0595IbnRushdHafid.SharhMaBacdTabica.DARE00024-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0595IbnRushdHafid/0595IbnRushdHafid.SharhMaBacdTabica/0595IbnRushdHafid.SharhMaBacdTabica.DARE00024-ara1",
+      "size_bytes": 2685991,
+      "checksum_sha256": "f7f5aca36564490014498d5fa37b613e0e911784df8fc3056b0ddd3d56ac53c1",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

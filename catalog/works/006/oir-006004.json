@@ -1,0 +1,72 @@
+{
+  "id": "oir-006004",
+  "slug": "1033-mari-karmi-fawaid-mawdua",
+  "title": {
+    "canonical": "Fawaid Mawdua",
+    "ar": "الفوائد الموضوعة في الأحاديث الموضوعة"
+  },
+  "author": {
+    "canonical": "Mari Karmi",
+    "ar": "مرعي بن يوسف بن أبى بكر بن أحمد الكرمى المقدسي الحنبلى"
+  },
+  "aliases": [],
+  "author_death_hijri": 1033,
+  "author_death_ce": 1624,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1033MarciKarmi.FawaidMawduca.JK005012-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1033MarciKarmi/1033MarciKarmi.FawaidMawduca/1033MarciKarmi.FawaidMawduca.JK005012-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1033/1033MarciKarmi.FawaidMawduca.JK005012-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1033MarciKarmi/1033MarciKarmi.FawaidMawduca/1033MarciKarmi.FawaidMawduca.JK005012-ara1",
+      "size_bytes": 54543,
+      "checksum_sha256": "dd7035c2c4058a4d8ad19f8a4845d7c3e38d633ef86bc6b24d704538f23f2174",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د . محمد بن لطفي الصباغ | الرياض | 1419 هـ - 1998م | دار الوراق"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1033MarciKarmi.FawaidMawduca.Shamela0006051-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1033MarciKarmi/1033MarciKarmi.FawaidMawduca/1033MarciKarmi.FawaidMawduca.Shamela0006051-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1033/1033MarciKarmi.FawaidMawduca.Shamela0006051-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1033MarciKarmi/1033MarciKarmi.FawaidMawduca/1033MarciKarmi.FawaidMawduca.Shamela0006051-ara1",
+      "size_bytes": 54466,
+      "checksum_sha256": "a83e7a7722a543d02a3d717b32298696ce0a316be95b036cf318a1ae4a775b75",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. محمد بن لطفي الصباغ | دار الوراق - الرياض"
+    }
+  ]
+}

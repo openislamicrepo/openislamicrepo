@@ -1,0 +1,48 @@
+{
+  "id": "oir-007361",
+  "slug": "1366-anastas-karmali-risala-fi-kitaba-arabiyya",
+  "title": {
+    "canonical": "Risala Fi Kitaba Arabiyya",
+    "ar": "رسالة في الكتابة العربية المنقحة"
+  },
+  "author": {
+    "canonical": "Anastas Karmali",
+    "ar": "أنستاس ماري الكرملي"
+  },
+  "aliases": [],
+  "author_death_hijri": 1366,
+  "author_death_ce": 1947,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1366AnastasKarmali.RisalaFiKitabaCarabiyya.Hindawi035096397-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1366AnastasKarmali/1366AnastasKarmali.RisalaFiKitabaCarabiyya/1366AnastasKarmali.RisalaFiKitabaCarabiyya.Hindawi035096397-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1366/1366AnastasKarmali.RisalaFiKitabaCarabiyya.Hindawi035096397-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1366AnastasKarmali/1366AnastasKarmali.RisalaFiKitabaCarabiyya/1366AnastasKarmali.RisalaFiKitabaCarabiyya.Hindawi035096397-ara1",
+      "size_bytes": 32849,
+      "checksum_sha256": "4599f7e3dce8410e2672113d8d4ee2b4d52ebb933c26a2e5dc551a7f958b3d00",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

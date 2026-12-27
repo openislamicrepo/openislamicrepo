@@ -1,0 +1,50 @@
+{
+  "id": "oir-002204",
+  "slug": "0440-abu-rayhan-biruni-istiab-asturlab",
+  "title": {
+    "canonical": "Istiab Asturlab"
+  },
+  "author": {
+    "canonical": "Abu Rayhan al-Biruni",
+    "ar": "أبو الريحان البيروني",
+    "tr": "Ebû Reyhân el-Bîrûnî"
+  },
+  "aliases": [],
+  "author_death_hijri": 440,
+  "author_death_ce": 1048,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "science",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0440AbuRayhanBiruni.IsticabAsturlab.Kraken22101805425501-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0440AbuRayhanBiruni/0440AbuRayhanBiruni.IsticabAsturlab/0440AbuRayhanBiruni.IsticabAsturlab.Kraken22101805425501-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0440/0440AbuRayhanBiruni.IsticabAsturlab.Kraken22101805425501-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0440AbuRayhanBiruni/0440AbuRayhanBiruni.IsticabAsturlab/0440AbuRayhanBiruni.IsticabAsturlab.Kraken22101805425501-ara1",
+      "size_bytes": 827971,
+      "checksum_sha256": "0a9b6c869ae4120ab4460d2f797da2882c576465002c5b17ca4630a545e06db9",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://worldcat.org/title/784546202",
+      "uncorrected_ocr": true
+    }
+  ]
+}

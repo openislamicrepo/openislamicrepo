@@ -1,0 +1,73 @@
+{
+  "id": "oir-000434",
+  "slug": "0241-ibn-hanbal-usul-sunna",
+  "title": {
+    "canonical": "Usul Sunna",
+    "ar": "أصول السنة"
+  },
+  "author": {
+    "canonical": "Ahmad ibn Hanbal",
+    "ar": "أحمد بن حنبل",
+    "tr": "İmam Ahmed b. Hanbel"
+  },
+  "aliases": [],
+  "author_death_hijri": 241,
+  "author_death_ce": 855,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0241IbnHanbal.UsulSunna.JK000354-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0241IbnHanbal/0241IbnHanbal.UsulSunna/0241IbnHanbal.UsulSunna.JK000354-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0241/0241IbnHanbal.UsulSunna.JK000354-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0241IbnHanbal/0241IbnHanbal.UsulSunna/0241IbnHanbal.UsulSunna.JK000354-ara1",
+      "size_bytes": 16965,
+      "checksum_sha256": "a227e45e2e3ce8098fee659fde5c30b3a0ea672dfd781f649fd9df32f9eb86cb",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الخرج - السعودية | 1411هـ | دار المنار"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0241IbnHanbal.UsulSunna.Shamela0006418-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0241IbnHanbal/0241IbnHanbal.UsulSunna/0241IbnHanbal.UsulSunna.Shamela0006418-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0241/0241IbnHanbal.UsulSunna.Shamela0006418-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0241IbnHanbal/0241IbnHanbal.UsulSunna/0241IbnHanbal.UsulSunna.Shamela0006418-ara1",
+      "size_bytes": 17229,
+      "checksum_sha256": "ca8e8c78a7f5f4577674503a464c2736b9b351914193b8db04f29826ea147ad9",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دار المنار - الخرج - السعودية"
+    }
+  ]
+}

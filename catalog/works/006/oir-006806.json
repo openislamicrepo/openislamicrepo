@@ -1,0 +1,72 @@
+{
+  "id": "oir-006806",
+  "slug": "1313-sayyid-ali-burujirdi-taraif",
+  "title": {
+    "canonical": "Taraif",
+    "ar": "طرائف المقال"
+  },
+  "author": {
+    "canonical": "Sayyid Ali Burujirdi",
+    "ar": "السيد علي البروجردي"
+  },
+  "aliases": [],
+  "author_death_hijri": 1313,
+  "author_death_ce": 1895,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "rijal",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1313SayyidCaliBurujirdi.Taraif.Shia002970Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1313SayyidCaliBurujirdi/1313SayyidCaliBurujirdi.Taraif/1313SayyidCaliBurujirdi.Taraif.Shia002970Vols-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1313/1313SayyidCaliBurujirdi.Taraif.Shia002970Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1313SayyidCaliBurujirdi/1313SayyidCaliBurujirdi.Taraif/1313SayyidCaliBurujirdi.Taraif.Shia002970Vols-ara1.completed",
+      "size_bytes": 3049030,
+      "checksum_sha256": "cc2c92afef9b31a8c365c3f6b708c85d762b677e60838ebb52b240fffebb988c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/27080532 | السيد مهدي الرجائي | 1410"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1313SayyidCaliBurujirdi.Taraif.Zaydiyya0000190-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1313SayyidCaliBurujirdi/1313SayyidCaliBurujirdi.Taraif/1313SayyidCaliBurujirdi.Taraif.Zaydiyya0000190-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1313/1313SayyidCaliBurujirdi.Taraif.Zaydiyya0000190-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1313SayyidCaliBurujirdi/1313SayyidCaliBurujirdi.Taraif/1313SayyidCaliBurujirdi.Taraif.Zaydiyya0000190-ara1",
+      "size_bytes": 3180534,
+      "checksum_sha256": "6884f4336cf32646e7638ee02d9ad1c415a509c5a08e1bacafeea3273b162c2e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "السيد مهدي الرجائي | الاولى 1410 ه ق | مكتبة آية الله العظمى المرعشي النجفي العامة - قم المقدسة"
+    }
+  ]
+}

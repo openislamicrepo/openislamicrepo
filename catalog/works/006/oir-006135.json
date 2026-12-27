@@ -1,0 +1,49 @@
+{
+  "id": "oir-006135",
+  "slug": "1085-ibn-abd-rida-basri-faiq-maqal",
+  "title": {
+    "canonical": "Faiq Maqal",
+    "ar": "فائق المقال في الحديث والرجال"
+  },
+  "author": {
+    "canonical": "Ibn Abd Rida Basri",
+    "ar": "أحمد بن عبد الرضا البصري"
+  },
+  "aliases": [],
+  "author_death_hijri": 1085,
+  "author_death_ce": 1674,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "rijal",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1085IbnCabdRidaBasri.FaiqMaqal.Shia004514-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1085IbnCabdRidaBasri/1085IbnCabdRidaBasri.FaiqMaqal/1085IbnCabdRidaBasri.FaiqMaqal.Shia004514-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1085/1085IbnCabdRidaBasri.FaiqMaqal.Shia004514-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1085IbnCabdRidaBasri/1085IbnCabdRidaBasri.FaiqMaqal/1085IbnCabdRidaBasri.FaiqMaqal.Shia004514-ara1",
+      "size_bytes": 696003,
+      "checksum_sha256": "2204a50cb410aa8ac005d90f4cd5a6ae931318d5467ecebc7bf31aafbb720154",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "غلامحسين قيصريه ها | 1422 - 1380ش"
+    }
+  ]
+}

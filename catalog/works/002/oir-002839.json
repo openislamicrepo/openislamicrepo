@@ -1,0 +1,49 @@
+{
+  "id": "oir-002839",
+  "slug": "0529-fath-ibn-khaqan-qalaid-iqyan",
+  "title": {
+    "canonical": "Qalaid Iqyan",
+    "ar": "قلائد العقيان"
+  },
+  "author": {
+    "canonical": "Fath Ibn Khaqan",
+    "ar": "الفتح بن خاقان بن أحمد بن غرطوج، أبو محمد"
+  },
+  "aliases": [],
+  "author_death_hijri": 529,
+  "author_death_ce": 1135,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0529FathIbnKhaqan.QalaidCiqyan.Shamela0021510-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0529FathIbnKhaqan/0529FathIbnKhaqan.QalaidCiqyan/0529FathIbnKhaqan.QalaidCiqyan.Shamela0021510-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0529/0529FathIbnKhaqan.QalaidCiqyan.Shamela0021510-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0529FathIbnKhaqan/0529FathIbnKhaqan.QalaidCiqyan/0529FathIbnKhaqan.QalaidCiqyan.Shamela0021510-ara1",
+      "size_bytes": 856312,
+      "checksum_sha256": "31c7b268b0d68ec526ebd1b650f7307efe015b0bf195d9bb2dfa8e8336ddda1e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "1284هـ - 1866م"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "oir-002323",
+  "slug": "0454-ibn-badis-sanhaji-umdat-kuttab",
+  "title": {
+    "canonical": "Umdat Kuttab",
+    "ar": "عمدة الكتاب وعدة ذوي الألباب (فيه صفة الخط والأقلام والمداد والليق والحبر والأصباغ وآلة التجليد)"
+  },
+  "author": {
+    "canonical": "Ibn Badis Sanhaji",
+    "ar": "المعز بن باديس بن المنصور التميمي الصنهاجي"
+  },
+  "aliases": [],
+  "author_death_hijri": 454,
+  "author_death_ce": 1062,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0454IbnBadisSanhaji.CumdatKuttab.Shamela0036086-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0454IbnBadisSanhaji/0454IbnBadisSanhaji.CumdatKuttab/0454IbnBadisSanhaji.CumdatKuttab.Shamela0036086-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0454/0454IbnBadisSanhaji.CumdatKuttab.Shamela0036086-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0454IbnBadisSanhaji/0454IbnBadisSanhaji.CumdatKuttab/0454IbnBadisSanhaji.CumdatKuttab.Shamela0036086-ara1",
+      "size_bytes": 146771,
+      "checksum_sha256": "a73360b90355085846d978ec0d1a00ff11641752bb95f490b7b1e17802d841d2",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مجمع البحوث الإسلامية، إيران"
+    }
+  ]
+}

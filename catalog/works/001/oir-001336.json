@@ -1,0 +1,72 @@
+{
+  "id": "oir-001336",
+  "slug": "0349-ibn-umar-muqri-akhbar-nahwiyyin",
+  "title": {
+    "canonical": "Akhbar Nahwiyyin",
+    "ar": "أخبار النحويين"
+  },
+  "author": {
+    "canonical": "Ibn Umar al-Muqri",
+    "ar": "ابن عمر المقرئ"
+  },
+  "aliases": [],
+  "author_death_hijri": 349,
+  "author_death_ce": 960,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0349IbnCumarMuqri.AkhbarNahwiyyin.Shamela0000295-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0349IbnCumarMuqri/0349IbnCumarMuqri.AkhbarNahwiyyin/0349IbnCumarMuqri.AkhbarNahwiyyin.Shamela0000295-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0349/0349IbnCumarMuqri.AkhbarNahwiyyin.Shamela0000295-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0349IbnCumarMuqri/0349IbnCumarMuqri.AkhbarNahwiyyin/0349IbnCumarMuqri.AkhbarNahwiyyin.Shamela0000295-ara1.completed",
+      "size_bytes": 14624,
+      "checksum_sha256": "575fd793323b94e2c34b67111f4527a35c8d457e8b96483cef614d06f03f51be",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/236043997 | مجدي فتحي السيد | دار الصحابة للتراث - طنطا"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0349IbnCumarMuqri.AkhbarNahwiyyin.JK000694-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0349IbnCumarMuqri/0349IbnCumarMuqri.AkhbarNahwiyyin/0349IbnCumarMuqri.AkhbarNahwiyyin.JK000694-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0349/0349IbnCumarMuqri.AkhbarNahwiyyin.JK000694-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0349IbnCumarMuqri/0349IbnCumarMuqri.AkhbarNahwiyyin/0349IbnCumarMuqri.AkhbarNahwiyyin.JK000694-ara1",
+      "size_bytes": 15840,
+      "checksum_sha256": "0a091e3a897e646db6a9750cfaf22d2e9514cdfc3de91c9a9d10c448b09a962e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مجدي فتحي السيد | طنطا | 1410 | دار الصحابة للتراث"
+    }
+  ]
+}

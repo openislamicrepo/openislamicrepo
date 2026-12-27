@@ -1,0 +1,49 @@
+{
+  "id": "oir-001205",
+  "slug": "0329-ibn-ahmad-rabai-muntaqa-min-akhbar-asmai",
+  "title": {
+    "canonical": "Muntaqa Min Akhbar Asmai",
+    "ar": "منتقى من أخبار الأصمعي"
+  },
+  "author": {
+    "canonical": "Ibn Ahmad Rabai",
+    "ar": "عبد الله بن أحمد بن ربيعة بن زبر الربعي، أبو محمد"
+  },
+  "aliases": [],
+  "author_death_hijri": 329,
+  "author_death_ce": 941,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0329IbnAhmadRabaci.MuntaqaMinAkhbarAsmaci.Shamela0026875-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0329IbnAhmadRabaci/0329IbnAhmadRabaci.MuntaqaMinAkhbarAsmaci/0329IbnAhmadRabaci.MuntaqaMinAkhbarAsmaci.Shamela0026875-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0329/0329IbnAhmadRabaci.MuntaqaMinAkhbarAsmaci.Shamela0026875-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0329IbnAhmadRabaci/0329IbnAhmadRabaci.MuntaqaMinAkhbarAsmaci/0329IbnAhmadRabaci.MuntaqaMinAkhbarAsmaci.Shamela0026875-ara1",
+      "size_bytes": 74302,
+      "checksum_sha256": "025c248d27fa39fb66b73e0270b3e9fa7b5b69524dd49139e61a636cc62cb38f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد مطيع الحافظ | دار طلاس"
+    }
+  ]
+}

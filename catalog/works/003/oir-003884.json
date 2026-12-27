@@ -1,0 +1,74 @@
+{
+  "id": "oir-003884",
+  "slug": "0676-nawawi-taqrib",
+  "title": {
+    "canonical": "Taqrib",
+    "ar": "التقريب"
+  },
+  "author": {
+    "canonical": "Yahya ibn Sharaf al-Nawawi",
+    "ar": "يحيى بن شرف النووي",
+    "tr": "İmam Nevevî"
+  },
+  "aliases": [
+    "التقريب والتيسير لمعرفة سنن البشير النذير في أصول الحديث"
+  ],
+  "author_death_hijri": 676,
+  "author_death_ce": 1277,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0676Nawawi.Taqrib.JK010178-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0676Nawawi/0676Nawawi.Taqrib/0676Nawawi.Taqrib.JK010178-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0676/0676Nawawi.Taqrib.JK010178-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0676Nawawi/0676Nawawi.Taqrib/0676Nawawi.Taqrib.JK010178-ara1",
+      "size_bytes": 177049,
+      "checksum_sha256": "23ee3953191cef87672e256f4dcba5b4b0c27f4ab54de52f6f14b5d3fdb853b6",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0676Nawawi.Taqrib.Shamela0005586-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0676Nawawi/0676Nawawi.Taqrib/0676Nawawi.Taqrib.Shamela0005586-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0676/0676Nawawi.Taqrib.Shamela0005586-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0676Nawawi/0676Nawawi.Taqrib/0676Nawawi.Taqrib.Shamela0005586-ara1",
+      "size_bytes": 178701,
+      "checksum_sha256": "2b578815399c3361fdd9857a7f465e1ce97f849eaba1336071ac9da33c245eb0",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد عثمان الخشت | دار الكتاب العربي، بيروت"
+    }
+  ]
+}

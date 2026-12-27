@@ -1,0 +1,47 @@
+{
+  "id": "oir-003896",
+  "slug": "0680-ibn-asad-dahistani-faraj-bad-shiddat",
+  "title": {
+    "canonical": "Faraj Bad Shiddat"
+  },
+  "author": {
+    "canonical": "Ibn Asad Dahistani"
+  },
+  "aliases": [],
+  "author_death_hijri": 680,
+  "author_death_ce": 1281,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0680IbnAsadDahistani.FarajBacdShiddat.AOCP20250214584Vols-per1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0680IbnAsadDahistani/0680IbnAsadDahistani.FarajBacdShiddat/0680IbnAsadDahistani.FarajBacdShiddat.AOCP20250214584Vols-per1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0680/0680IbnAsadDahistani.FarajBacdShiddat.AOCP20250214584Vols-per1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0680IbnAsadDahistani/0680IbnAsadDahistani.FarajBacdShiddat/0680IbnAsadDahistani.FarajBacdShiddat.AOCP20250214584Vols-per1",
+      "size_bytes": 2576059,
+      "checksum_sha256": "66cfcb6c63c7ef41e2598baaa6c58956553184d7dba76bee6c31d060dc599649",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "uncorrected_ocr": true
+    }
+  ]
+}

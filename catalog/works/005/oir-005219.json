@@ -1,0 +1,73 @@
+{
+  "id": "oir-005219",
+  "slug": "0852-ibn-hajar-asqalani-nuzhat-albab",
+  "title": {
+    "canonical": "Nuzhat Albab",
+    "ar": "نزهة الألباب في الألقاب"
+  },
+  "author": {
+    "canonical": "Ibn Hajar al-Asqalani",
+    "ar": "ابن حجر العسقلاني",
+    "tr": "İbn Hacer el-Askalânî"
+  },
+  "aliases": [],
+  "author_death_hijri": 852,
+  "author_death_ce": 1449,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0852IbnHajarCasqalani.NuzhatAlbab.Shamela0005809-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0852IbnHajarCasqalani/0852IbnHajarCasqalani.NuzhatAlbab/0852IbnHajarCasqalani.NuzhatAlbab.Shamela0005809-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0852/0852IbnHajarCasqalani.NuzhatAlbab.Shamela0005809-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0852IbnHajarCasqalani/0852IbnHajarCasqalani.NuzhatAlbab/0852IbnHajarCasqalani.NuzhatAlbab.Shamela0005809-ara1.mARkdown",
+      "size_bytes": 428788,
+      "checksum_sha256": "794a4c12cfafb8bd21c8d0139f8ac6bae9e16119868178120767ff69269f4ed4",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/957295042 | عبد العزيز محمد بن صالح السديري | مكتبة الرشد - الرياض"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0852IbnHajarCasqalani.NuzhatAlbab.JK000936-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0852IbnHajarCasqalani/0852IbnHajarCasqalani.NuzhatAlbab/0852IbnHajarCasqalani.NuzhatAlbab.JK000936-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0852/0852IbnHajarCasqalani.NuzhatAlbab.JK000936-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0852IbnHajarCasqalani/0852IbnHajarCasqalani.NuzhatAlbab/0852IbnHajarCasqalani.NuzhatAlbab.JK000936-ara1",
+      "size_bytes": 401345,
+      "checksum_sha256": "360be26130224b2c4f97d57d6337e195ebf91bcf540244b853f3c2d003a9e79f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد العزيز محمد بن صالح السديري | الرياض | 1409هـ-1989م | مكتبة الرشد"
+    }
+  ]
+}

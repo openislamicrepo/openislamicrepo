@@ -1,0 +1,97 @@
+{
+  "id": "oir-005248",
+  "slug": "0854-ibn-diya-makki-tarikh-makka",
+  "title": {
+    "canonical": "Tarikh Makka",
+    "ar": "تاريخ مكة المشرفة والمسجد الحرام والمدينة الشريفة والقبر الشريف"
+  },
+  "author": {
+    "canonical": "Ibn Diya Makki",
+    "ar": "محمد بن أحمد بن الضياء محمد القرشي العمري المكي الحنفي، بهاء الدين أبو البقاء"
+  },
+  "aliases": [
+    "تاريخ مكة المشرفة والمسجد الحرام والمدينة الشريقة والقبر الشريف"
+  ],
+  "author_death_hijri": 854,
+  "author_death_ce": 1450,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0854IbnDiyaMakki.TarikhMakka.Shamela0005539-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0854IbnDiyaMakki/0854IbnDiyaMakki.TarikhMakka/0854IbnDiyaMakki.TarikhMakka.Shamela0005539-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0854/0854IbnDiyaMakki.TarikhMakka.Shamela0005539-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0854IbnDiyaMakki/0854IbnDiyaMakki.TarikhMakka/0854IbnDiyaMakki.TarikhMakka.Shamela0005539-ara1.completed",
+      "size_bytes": 926852,
+      "checksum_sha256": "c53a92691415f3cc87af2a9948f5a1acc9c3fe2b65a90fc63cd2bc392c017317",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/4771073184 | علاء إبراهيم، أيمن نصر | دار الكتب العلمية - بيروت / لبنان"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0854IbnDiyaMakki.TarikhMakka.JK009303-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0854IbnDiyaMakki/0854IbnDiyaMakki.TarikhMakka/0854IbnDiyaMakki.TarikhMakka.JK009303-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0854/0854IbnDiyaMakki.TarikhMakka.JK009303-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0854IbnDiyaMakki/0854IbnDiyaMakki.TarikhMakka/0854IbnDiyaMakki.TarikhMakka.JK009303-ara1",
+      "size_bytes": 936755,
+      "checksum_sha256": "2bca5de5bec8290fae2bce67522c2e1b4367b35fddb925e8695893c13629a1c9",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "علاء إبراهيم ، أيمن نصر | بيروت / لبنان | 1424هـ - 2004م | دار الكتب العلمية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0854IbnDiyaMakki.TarikhMakka.Masaha004140Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0854IbnDiyaMakki/0854IbnDiyaMakki.TarikhMakka/0854IbnDiyaMakki.TarikhMakka.Masaha004140Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0854/0854IbnDiyaMakki.TarikhMakka.Masaha004140Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0854IbnDiyaMakki/0854IbnDiyaMakki.TarikhMakka/0854IbnDiyaMakki.TarikhMakka.Masaha004140Vols-ara1",
+      "size_bytes": 1977349,
+      "checksum_sha256": "d27b8c139aef0a7c7783da28831ecdc1f7930a3a7bf1403a39d304d3ef371757",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "المكتبة التجارية مصطفى أحمد الباز"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "oir-002188",
+  "slug": "0437-ibn-jami-hadith",
+  "title": {
+    "canonical": "Hadith",
+    "ar": "حديث السكن بن جميع"
+  },
+  "author": {
+    "canonical": "Ibn Jami",
+    "ar": "السكن ابن جميع، أبو محمد الحسين بن محمد بن أحمد بن جميع"
+  },
+  "aliases": [],
+  "author_death_hijri": 437,
+  "author_death_ce": 1046,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0437IbnJamic.Hadith.Shamela0027086-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0437IbnJamic/0437IbnJamic.Hadith/0437IbnJamic.Hadith.Shamela0027086-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0437/0437IbnJamic.Hadith.Shamela0027086-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0437IbnJamic/0437IbnJamic.Hadith/0437IbnJamic.Hadith.Shamela0027086-ara1",
+      "size_bytes": 8335,
+      "checksum_sha256": "a59f168e22d1b51cd571170ae801f6994953280ce00878eb6380056a885e5240",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دكتور عمر عبد السلام تدمري | مؤسسة الرسالة - دار الإيمان [طبع في آخر معجم الشيوخ لوالده محمد بن أحمد بن جميع الصيداوي]"
+    }
+  ]
+}

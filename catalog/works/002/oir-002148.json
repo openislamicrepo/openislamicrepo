@@ -1,0 +1,49 @@
+{
+  "id": "oir-002148",
+  "slug": "0430-abu-nuaym-isbahani-tibb-nabawi",
+  "title": {
+    "canonical": "Tibb Nabawi",
+    "ar": "الطب النبوي"
+  },
+  "author": {
+    "canonical": "al-Isbahani",
+    "ar": "الاصبهاني"
+  },
+  "aliases": [],
+  "author_death_hijri": 430,
+  "author_death_ce": 1039,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "science",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0430AbuNucaymIsbahani.TibbNabawi.Shamela0026429-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0430AbuNucaymIsbahani/0430AbuNucaymIsbahani.TibbNabawi/0430AbuNucaymIsbahani.TibbNabawi.Shamela0026429-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0430/0430AbuNucaymIsbahani.TibbNabawi.Shamela0026429-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0430AbuNucaymIsbahani/0430AbuNucaymIsbahani.TibbNabawi/0430AbuNucaymIsbahani.TibbNabawi.Shamela0026429-ara1",
+      "size_bytes": 547594,
+      "checksum_sha256": "80eb34b735a6e32d5854145783c6484208e7f7646fc2103608aa13d07e18136b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مصطفى خضر دونمز التركي | دار ابن حزم"
+    }
+  ]
+}

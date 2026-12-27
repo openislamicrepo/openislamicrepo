@@ -1,0 +1,72 @@
+{
+  "id": "oir-005121",
+  "slug": "0842-ibn-nasir-din-dimashqi-radd-wafir",
+  "title": {
+    "canonical": "Radd Wafir",
+    "ar": "الرد الوافر على من زعم بأن من سمى ابن تيمية شيخ الاسلام كافر"
+  },
+  "author": {
+    "canonical": "Ibn Nasir al-Din",
+    "ar": "ابن ناصر الدين"
+  },
+  "aliases": [],
+  "author_death_hijri": 842,
+  "author_death_ce": 1438,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0842IbnNasirDinDimashqi.RaddWafir.JK000366-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0842IbnNasirDinDimashqi/0842IbnNasirDinDimashqi.RaddWafir/0842IbnNasirDinDimashqi.RaddWafir.JK000366-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0842/0842IbnNasirDinDimashqi.RaddWafir.JK000366-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0842IbnNasirDinDimashqi/0842IbnNasirDinDimashqi.RaddWafir/0842IbnNasirDinDimashqi.RaddWafir.JK000366-ara1.mARkdown",
+      "size_bytes": 261432,
+      "checksum_sha256": "9c15a8ef5795cd0dd3b2343c2b23ab2015ed3ab3a2b9f4288823b4fc9b8c6868",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/4771213466 | زهير الشاويش | بيروت | 1393 | المكتب الإسلامي"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0842IbnNasirDinDimashqi.RaddWafir.Shamela0006660-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0842IbnNasirDinDimashqi/0842IbnNasirDinDimashqi.RaddWafir/0842IbnNasirDinDimashqi.RaddWafir.Shamela0006660-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0842/0842IbnNasirDinDimashqi.RaddWafir.Shamela0006660-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0842IbnNasirDinDimashqi/0842IbnNasirDinDimashqi.RaddWafir/0842IbnNasirDinDimashqi.RaddWafir.Shamela0006660-ara1",
+      "size_bytes": 260377,
+      "checksum_sha256": "b44e58f30758191bc6d8589c85561a9bd2259e6904bd71a01ab58f60e23c0050",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "زهير الشاويش | المكتب الإسلامي - بيروت"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "oir-004636",
+  "slug": "0761-shams-din-aflaki-manaqib-arifin",
+  "title": {
+    "canonical": "Manaqib Arifin"
+  },
+  "author": {
+    "canonical": "Shams Din Aflaki"
+  },
+  "aliases": [],
+  "author_death_hijri": 761,
+  "author_death_ce": 1360,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tasawwuf",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0761ShamsDinAflaki.ManaqibCarifin.AOCP20250214604Vols-per1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0761ShamsDinAflaki/0761ShamsDinAflaki.ManaqibCarifin/0761ShamsDinAflaki.ManaqibCarifin.AOCP20250214604Vols-per1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0761/0761ShamsDinAflaki.ManaqibCarifin.AOCP20250214604Vols-per1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0761ShamsDinAflaki/0761ShamsDinAflaki.ManaqibCarifin/0761ShamsDinAflaki.ManaqibCarifin.AOCP20250214604Vols-per1",
+      "size_bytes": 1810352,
+      "checksum_sha256": "9287a750e616c9dae6ad70d7d32ae5b527e94d872f411bb90f13784b4074ad59",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://search.worldcat.org/title/123341001",
+      "uncorrected_ocr": true
+    }
+  ]
+}

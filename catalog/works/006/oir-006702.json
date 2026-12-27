@@ -1,0 +1,48 @@
+{
+  "id": "oir-006702",
+  "slug": "1298-salih-majdi-maqalat-adabiyya",
+  "title": {
+    "canonical": "Maqalat Adabiyya",
+    "ar": "المقالات الأدبية"
+  },
+  "author": {
+    "canonical": "Salih Majdi",
+    "ar": "صالح مجدي"
+  },
+  "aliases": [],
+  "author_death_hijri": 1298,
+  "author_death_ce": 1881,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1298SalihMajdi.MaqalatAdabiyya.Hindawi094050268-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1298SalihMajdi/1298SalihMajdi.MaqalatAdabiyya/1298SalihMajdi.MaqalatAdabiyya.Hindawi094050268-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1298/1298SalihMajdi.MaqalatAdabiyya.Hindawi094050268-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1298SalihMajdi/1298SalihMajdi.MaqalatAdabiyya/1298SalihMajdi.MaqalatAdabiyya.Hindawi094050268-ara1",
+      "size_bytes": 228300,
+      "checksum_sha256": "7a1950249b05385715aba90b81cfa4da65aab6488bf6c0090f59b4c56562a4db",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

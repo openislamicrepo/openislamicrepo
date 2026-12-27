@@ -1,0 +1,73 @@
+{
+  "id": "oir-003783",
+  "slug": "0664-ibn-tawus-iqbal-amal",
+  "title": {
+    "canonical": "Iqbal Amal",
+    "ar": "إقبال الأعمال"
+  },
+  "author": {
+    "canonical": "Ibn Tawus",
+    "ar": "السيد ابن طاووس"
+  },
+  "aliases": [
+    "الإقبال بالأعمال الحسنة"
+  ],
+  "author_death_hijri": 664,
+  "author_death_ce": 1266,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0664IbnTawus.IqbalAcmal.Shia001362Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0664IbnTawus/0664IbnTawus.IqbalAcmal/0664IbnTawus.IqbalAcmal.Shia001362Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0664/0664IbnTawus.IqbalAcmal.Shia001362Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0664IbnTawus/0664IbnTawus.IqbalAcmal/0664IbnTawus.IqbalAcmal.Shia001362Vols-ara1",
+      "size_bytes": 2550342,
+      "checksum_sha256": "b940a116716f9734091b5f570abd4921003647434497c38e9c23a386c1276108",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "جواد القيومي الاصفهاني | رجب 1414"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0664IbnTawus.IqbalAcmal.Masaha001012Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0664IbnTawus/0664IbnTawus.IqbalAcmal/0664IbnTawus.IqbalAcmal.Masaha001012Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0664/0664IbnTawus.IqbalAcmal.Masaha001012Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0664IbnTawus/0664IbnTawus.IqbalAcmal/0664IbnTawus.IqbalAcmal.Masaha001012Vols-ara1",
+      "size_bytes": 2989149,
+      "checksum_sha256": "3baf5ab40d1396be01bd74f32132a58c1fde76256d54cbef46441aea01533367",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

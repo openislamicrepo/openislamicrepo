@@ -1,0 +1,74 @@
+{
+  "id": "oir-000263",
+  "slug": "0197-ibn-wahb-qurashi-jami-fi-hadith",
+  "title": {
+    "canonical": "Jami Fi Hadith",
+    "ar": "الجامع في الحديث"
+  },
+  "author": {
+    "canonical": "Ibn Wahb Qurashi",
+    "ar": "أبو محمد عبد الله بن وهب بن مسلم المصري القرشي"
+  },
+  "aliases": [
+    "الجامع في الحديث لابن وهب"
+  ],
+  "author_death_hijri": 197,
+  "author_death_ce": 813,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0197IbnWahbQurashi.JamicFiHadith.JK007007-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0197IbnWahbQurashi/0197IbnWahbQurashi.JamicFiHadith/0197IbnWahbQurashi.JamicFiHadith.JK007007-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0197/0197IbnWahbQurashi.JamicFiHadith.JK007007-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0197IbnWahbQurashi/0197IbnWahbQurashi.JamicFiHadith/0197IbnWahbQurashi.JamicFiHadith.JK007007-ara1",
+      "size_bytes": 304215,
+      "checksum_sha256": "25c4ca5b22158bf67f7c7eabe46427215132025f95e0c58ac413ff08eb283212",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د . مصطفى حسن حسين أبو الخير | السعودية | 1996م | دار ابن الجوزي"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0197IbnWahbQurashi.JamicFiHadith.Shamela0001380-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0197IbnWahbQurashi/0197IbnWahbQurashi.JamicFiHadith/0197IbnWahbQurashi.JamicFiHadith.Shamela0001380-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0197/0197IbnWahbQurashi.JamicFiHadith.Shamela0001380-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0197IbnWahbQurashi/0197IbnWahbQurashi.JamicFiHadith/0197IbnWahbQurashi.JamicFiHadith.Shamela0001380-ara1",
+      "size_bytes": 307977,
+      "checksum_sha256": "295762370b8009ae4aabdd432178f6144f2967233cc53ad08d92c89b085845a1",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د مصطفى حسن حسين محمد أبو الخير، أستاذ الحديث وعلومه المساعد - كلية أصول الدين - القاهرة | دار ابن الجوزي - الرياض"
+    }
+  ]
+}

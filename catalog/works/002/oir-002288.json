@@ -1,0 +1,73 @@
+{
+  "id": "oir-002288",
+  "slug": "0450-abu-hasan-mawardi-alam-nubuwwa",
+  "title": {
+    "canonical": "Alam Nubuwwa",
+    "ar": "أعلام النبوة"
+  },
+  "author": {
+    "canonical": "Abu al-Hasan al-Mawardi",
+    "ar": "أبو الحسن الماوردي",
+    "tr": "İmam Mâverdî"
+  },
+  "aliases": [],
+  "author_death_hijri": 450,
+  "author_death_ce": 1058,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "sira",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0450AbuHasanMawardi.AclamNubuwwa.JK000545-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0450AbuHasanMawardi/0450AbuHasanMawardi.AclamNubuwwa/0450AbuHasanMawardi.AclamNubuwwa.JK000545-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0450/0450AbuHasanMawardi.AclamNubuwwa.JK000545-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0450AbuHasanMawardi/0450AbuHasanMawardi.AclamNubuwwa/0450AbuHasanMawardi.AclamNubuwwa.JK000545-ara1",
+      "size_bytes": 514093,
+      "checksum_sha256": "f1231ec325b0c316a33c9b0326c78a0db86bfb4b39ed761044570ed1dbb4b2ed",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد المعتصم بالله البغدادي | بيروت - لبنان | 1407هـ 1987م | دار الكتاب العربي"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0450AbuHasanMawardi.AclamNubuwwa.Shamela0009768-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0450AbuHasanMawardi/0450AbuHasanMawardi.AclamNubuwwa/0450AbuHasanMawardi.AclamNubuwwa.Shamela0009768-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0450/0450AbuHasanMawardi.AclamNubuwwa.Shamela0009768-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0450AbuHasanMawardi/0450AbuHasanMawardi.AclamNubuwwa/0450AbuHasanMawardi.AclamNubuwwa.Shamela0009768-ara1",
+      "size_bytes": 548254,
+      "checksum_sha256": "587093c2e32f355a9021dbc0b7ca8dba1e9d01c6ccae7b195be897664a7ab149",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دار ومكتبة الهلال - بيروت"
+    }
+  ]
+}

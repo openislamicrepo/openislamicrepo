@@ -1,0 +1,96 @@
+{
+  "id": "oir-004833",
+  "slug": "0794-badr-din-zarkashi-tadhkira-fi-ahadith-mashhura",
+  "title": {
+    "canonical": "Tadhkira Fi Ahadith Mashhura",
+    "ar": "اللآلئ المنثورة في الأحاديث المشهورة المعروف بـ ( التذكرة في الأحاديث المشتهرة )"
+  },
+  "author": {
+    "canonical": "Badr al-Din al-Zarkashi",
+    "ar": "بدر الدين الزركشي"
+  },
+  "aliases": [
+    "اللآلي المنثورة في الأحاديث المشهورة للزركشي"
+  ],
+  "author_death_hijri": 794,
+  "author_death_ce": 1392,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0794BadrDinZarkashi.TadhkiraFiAhadithMashhura.JK001271-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0794BadrDinZarkashi/0794BadrDinZarkashi.TadhkiraFiAhadithMashhura/0794BadrDinZarkashi.TadhkiraFiAhadithMashhura.JK001271-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0794/0794BadrDinZarkashi.TadhkiraFiAhadithMashhura.JK001271-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0794BadrDinZarkashi/0794BadrDinZarkashi.TadhkiraFiAhadithMashhura/0794BadrDinZarkashi.TadhkiraFiAhadithMashhura.JK001271-ara1",
+      "size_bytes": 182180,
+      "checksum_sha256": "ae3890306e1b3246f964809dc34850ddb428aff1e5b1e9492c80cc63fb6e0432",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مصطفى عبد القادر عطا | بيروت | 1406 هـ - 1986م | دار الكتب العلمية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0794BadrDinZarkashi.TadhkiraFiAhadithMashhura.ShamAY0033924-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0794BadrDinZarkashi/0794BadrDinZarkashi.TadhkiraFiAhadithMashhura/0794BadrDinZarkashi.TadhkiraFiAhadithMashhura.ShamAY0033924-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0794/0794BadrDinZarkashi.TadhkiraFiAhadithMashhura.ShamAY0033924-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0794BadrDinZarkashi/0794BadrDinZarkashi.TadhkiraFiAhadithMashhura/0794BadrDinZarkashi.TadhkiraFiAhadithMashhura.ShamAY0033924-ara1",
+      "size_bytes": 180954,
+      "checksum_sha256": "f83af34a71b5953f6f133f0bc02d988f5f46c1269087ff4cbfd6bf666175a9b0",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0794BadrDinZarkashi.TadhkiraFiAhadithMashhura.Shamela0006061-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0794BadrDinZarkashi/0794BadrDinZarkashi.TadhkiraFiAhadithMashhura/0794BadrDinZarkashi.TadhkiraFiAhadithMashhura.Shamela0006061-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0794/0794BadrDinZarkashi.TadhkiraFiAhadithMashhura.Shamela0006061-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0794BadrDinZarkashi/0794BadrDinZarkashi.TadhkiraFiAhadithMashhura/0794BadrDinZarkashi.TadhkiraFiAhadithMashhura.Shamela0006061-ara1",
+      "size_bytes": 192773,
+      "checksum_sha256": "a864d356d863cb86b3e643849bf3f2d71f411b9214582a844943b2ab5251e7f0",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مصطفى عبد القادر عطا | دار الكتب العلمية - بيروت"
+    }
+  ]
+}

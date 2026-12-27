@@ -1,0 +1,73 @@
+{
+  "id": "oir-004221",
+  "slug": "0728-ibn-taymiyya-istiqama",
+  "title": {
+    "canonical": "Istiqama",
+    "ar": "الاستقامة"
+  },
+  "author": {
+    "canonical": "Taqi al-Din ibn Taymiyya",
+    "ar": "تقي الدين ابن تيمية",
+    "tr": "Takıyyüddin İbn Teymiyye"
+  },
+  "aliases": [],
+  "author_death_hijri": 728,
+  "author_death_ce": 1328,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tasawwuf",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0728IbnTaymiyya.Istiqama.JK000028-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0728IbnTaymiyya/0728IbnTaymiyya.Istiqama/0728IbnTaymiyya.Istiqama.JK000028-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0728/0728IbnTaymiyya.Istiqama.JK000028-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0728IbnTaymiyya/0728IbnTaymiyya.Istiqama/0728IbnTaymiyya.Istiqama.JK000028-ara1",
+      "size_bytes": 1043705,
+      "checksum_sha256": "3a99f22f96dda8ae3c83fa0f3b93532501a2649493a082373fe3468349bb2178",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. محمد رشاد سالم | المدينة المنورة | 1403 | جامعة الإمام محمد بن سعود"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0728IbnTaymiyya.Istiqama.Shamela0006820-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0728IbnTaymiyya/0728IbnTaymiyya.Istiqama/0728IbnTaymiyya.Istiqama.Shamela0006820-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0728/0728IbnTaymiyya.Istiqama.Shamela0006820-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0728IbnTaymiyya/0728IbnTaymiyya.Istiqama/0728IbnTaymiyya.Istiqama.Shamela0006820-ara1",
+      "size_bytes": 1041212,
+      "checksum_sha256": "d3d8cee4ea268a638d942620f997fb5dbad913ab9868a771b452cf846e92adb2",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. محمد رشاد سالم | جامعة الإمام محمد بن سعود - المدينة المنورة"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "oir-002502",
+  "slug": "0467-ibn-hasan-bakharzi-dumyat-qasr",
+  "title": {
+    "canonical": "Dumyat Qasr",
+    "ar": "دمية القصر وعصرة أهل العصر"
+  },
+  "author": {
+    "canonical": "Ibn Hasan Bakharzi",
+    "ar": "الباخرزي"
+  },
+  "aliases": [],
+  "author_death_hijri": 467,
+  "author_death_ce": 1075,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0467IbnHasanBakharzi.DumyatQasr.Shamela0010665-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0467IbnHasanBakharzi/0467IbnHasanBakharzi.DumyatQasr/0467IbnHasanBakharzi.DumyatQasr.Shamela0010665-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0467/0467IbnHasanBakharzi.DumyatQasr.Shamela0010665-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0467IbnHasanBakharzi/0467IbnHasanBakharzi.DumyatQasr/0467IbnHasanBakharzi.DumyatQasr.Shamela0010665-ara1.completed",
+      "size_bytes": 1254791,
+      "checksum_sha256": "2a8d3932acb776d4daf0ed44cbe5a30f21a5097f3c9b3acc8ff532f36a503c64",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://search.worldcat.org/en/title/491553412 | دار الجيل، بيروت"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0467IbnHasanBakharzi.DumyatQasr.JK009211-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0467IbnHasanBakharzi/0467IbnHasanBakharzi.DumyatQasr/0467IbnHasanBakharzi.DumyatQasr.JK009211-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0467/0467IbnHasanBakharzi.DumyatQasr.JK009211-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0467IbnHasanBakharzi/0467IbnHasanBakharzi.DumyatQasr/0467IbnHasanBakharzi.DumyatQasr.JK009211-ara1",
+      "size_bytes": 1166232,
+      "checksum_sha256": "2c035bb170b5a4ebe7f5add315ee1cc90f8d9762dcc1ff074030e954d2f86cdf",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د.محمد ألتونجي | لبنان / بيروت | 1414هـ - 1993م | دار الجيل"
+    }
+  ]
+}

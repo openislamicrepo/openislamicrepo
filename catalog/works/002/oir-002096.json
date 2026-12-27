@@ -1,0 +1,72 @@
+{
+  "id": "oir-002096",
+  "slug": "0429-abu-mansur-thaalibi-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "ar": "ديوان أبو منصور الثعالبي"
+  },
+  "author": {
+    "canonical": "al-Thaalibi",
+    "ar": "الثعالبي"
+  },
+  "aliases": [
+    "ديوان أبي منصور الثعالبي"
+  ],
+  "author_death_hijri": 429,
+  "author_death_ce": 1038,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0429AbuMansurThacalibi.Diwan.JK007585-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0429AbuMansurThacalibi/0429AbuMansurThacalibi.Diwan/0429AbuMansurThacalibi.Diwan.JK007585-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0429/0429AbuMansurThacalibi.Diwan.JK007585-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0429AbuMansurThacalibi/0429AbuMansurThacalibi.Diwan/0429AbuMansurThacalibi.Diwan.JK007585-ara1.completed",
+      "size_bytes": 46915,
+      "checksum_sha256": "0342cace0858fc1760ac09e25949efefe1b950e0f5dbe10a75d44124b248bdd2",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0429AbuMansurThacalibi.Diwan.ShamAY0037824-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0429AbuMansurThacalibi/0429AbuMansurThacalibi.Diwan/0429AbuMansurThacalibi.Diwan.ShamAY0037824-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0429/0429AbuMansurThacalibi.Diwan.ShamAY0037824-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0429AbuMansurThacalibi/0429AbuMansurThacalibi.Diwan/0429AbuMansurThacalibi.Diwan.ShamAY0037824-ara1",
+      "size_bytes": 47513,
+      "checksum_sha256": "a2a598be619fbe786c720570f14ba638376e6245a81f4a100bbd103f177e0e2c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

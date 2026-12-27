@@ -1,0 +1,71 @@
+{
+  "id": "oir-002284",
+  "slug": "0449-abu-fath-karajiki-taajjub",
+  "title": {
+    "canonical": "Taajjub",
+    "ar": "التعجب"
+  },
+  "author": {
+    "canonical": "Abu al-Fath al-Karajuki",
+    "ar": "أبو الفتح الكراجكي"
+  },
+  "aliases": [],
+  "author_death_hijri": 449,
+  "author_death_ce": 1057,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0449AbuFathKarajiki.Tacajjub.Shia001331-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0449AbuFathKarajiki/0449AbuFathKarajiki.Tacajjub/0449AbuFathKarajiki.Tacajjub.Shia001331-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0449/0449AbuFathKarajiki.Tacajjub.Shia001331-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0449AbuFathKarajiki/0449AbuFathKarajiki.Tacajjub/0449AbuFathKarajiki.Tacajjub.Shia001331-ara1",
+      "size_bytes": 229559,
+      "checksum_sha256": "edc4bc98a46bdafcedaf97065b146edec5892a3a490dcd269efce754cce9ae43",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "تصحيح وتخريج : فارس حسون كريم"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0449AbuFathKarajiki.Tacajjub.Zaydiyya0000116-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0449AbuFathKarajiki/0449AbuFathKarajiki.Tacajjub/0449AbuFathKarajiki.Tacajjub.Zaydiyya0000116-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0449/0449AbuFathKarajiki.Tacajjub.Zaydiyya0000116-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0449AbuFathKarajiki/0449AbuFathKarajiki.Tacajjub/0449AbuFathKarajiki.Tacajjub.Zaydiyya0000116-ara1",
+      "size_bytes": 204482,
+      "checksum_sha256": "29c15c06e518fc1640557ec28a2b0e176a4bb01753cb80538340820f568b8483",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

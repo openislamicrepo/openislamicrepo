@@ -1,0 +1,48 @@
+{
+  "id": "oir-005905",
+  "slug": "1004-shams-din-ramli-hashiyat-ramli",
+  "title": {
+    "canonical": "Hashiyat Ramli",
+    "ar": "حاشية الرملي"
+  },
+  "author": {
+    "canonical": "Shams Din Ramli",
+    "ar": "شمس الدين محمد بن أبي العباس أحمد بن حمزة شهاب الدين الرملي"
+  },
+  "aliases": [],
+  "author_death_hijri": 1004,
+  "author_death_ce": 1596,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1004ShamsDinRamli.HashiyatRamli.JK007114-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1004ShamsDinRamli/1004ShamsDinRamli.HashiyatRamli/1004ShamsDinRamli.HashiyatRamli.JK007114-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1004/1004ShamsDinRamli.HashiyatRamli.JK007114-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1004ShamsDinRamli/1004ShamsDinRamli.HashiyatRamli/1004ShamsDinRamli.HashiyatRamli.JK007114-ara1",
+      "size_bytes": 5860271,
+      "checksum_sha256": "3aec5000653bd80367cbd41b86e4d4e730365475b4093ebcbbff24e09c99fbb3",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

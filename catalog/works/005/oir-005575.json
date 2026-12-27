@@ -1,0 +1,73 @@
+{
+  "id": "oir-005575",
+  "slug": "0911-suyuti-muzhir-fi-ulum-lugha",
+  "title": {
+    "canonical": "Muzhir Fi Ulum Lugha",
+    "ar": "المزهر في علوم اللغة وأنواعها"
+  },
+  "author": {
+    "canonical": "Jalal al-Din al-Suyuti",
+    "ar": "جلال الدين السيوطي",
+    "tr": "Celâleddin es-Süyûtî"
+  },
+  "aliases": [],
+  "author_death_hijri": 911,
+  "author_death_ce": 1505,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "lexicography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0911Suyuti.MuzhirFiCulumLugha.JK001460-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0911Suyuti/0911Suyuti.MuzhirFiCulumLugha/0911Suyuti.MuzhirFiCulumLugha.JK001460-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0911/0911Suyuti.MuzhirFiCulumLugha.JK001460-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0911Suyuti/0911Suyuti.MuzhirFiCulumLugha/0911Suyuti.MuzhirFiCulumLugha.JK001460-ara1",
+      "size_bytes": 2010244,
+      "checksum_sha256": "0b7cb2e430134ea206d8703a585761fe69aa2527223b54a0049d87f89014eea3",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "فؤاد علي منصور | بيروت | 1418هـ 1998م | دار الكتب العلمية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0911Suyuti.MuzhirFiCulumLugha.Shamela0006936-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0911Suyuti/0911Suyuti.MuzhirFiCulumLugha/0911Suyuti.MuzhirFiCulumLugha.Shamela0006936-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0911/0911Suyuti.MuzhirFiCulumLugha.Shamela0006936-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0911Suyuti/0911Suyuti.MuzhirFiCulumLugha/0911Suyuti.MuzhirFiCulumLugha.Shamela0006936-ara1",
+      "size_bytes": 1975735,
+      "checksum_sha256": "f42302da2b10d41a2b7583bc5f24f610cab0974f158a39d70186fa3c720132ca",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "فؤاد علي منصور | دار الكتب العلمية - بيروت"
+    }
+  ]
+}

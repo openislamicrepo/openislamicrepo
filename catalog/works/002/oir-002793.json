@@ -1,0 +1,49 @@
+{
+  "id": "oir-002793",
+  "slug": "0517-abu-nuaym-haddad-isbahani-jami-sahihayn",
+  "title": {
+    "canonical": "Jami Sahihayn",
+    "ar": "جامع الصحيحين بحذف المعاد والطرق"
+  },
+  "author": {
+    "canonical": "Abu Nuaym Haddad Isbahani",
+    "ar": "أبو نعيم الحداد عبيد الله بن الحسن بن أحمد الأصبهاني"
+  },
+  "aliases": [],
+  "author_death_hijri": 517,
+  "author_death_ce": 1123,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0517AbuNucaymHaddadIsbahani.JamicSahihayn.ShamAY0034005-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0517AbuNucaymHaddadIsbahani/0517AbuNucaymHaddadIsbahani.JamicSahihayn/0517AbuNucaymHaddadIsbahani.JamicSahihayn.ShamAY0034005-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0517/0517AbuNucaymHaddadIsbahani.JamicSahihayn.ShamAY0034005-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0517AbuNucaymHaddadIsbahani/0517AbuNucaymHaddadIsbahani.JamicSahihayn/0517AbuNucaymHaddadIsbahani.JamicSahihayn.ShamAY0034005-ara1",
+      "size_bytes": 4424626,
+      "checksum_sha256": "49415e3d827aa7992ffaf41679827ebda93fc08b5cdd84a5d638a8cf2c29ed6b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "لجنة مختصة من المحققين بإشراف نور الدين طالب | الأولى 1431 ه - 2010 م | دار النوادر"
+    }
+  ]
+}

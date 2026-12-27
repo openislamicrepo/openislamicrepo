@@ -1,0 +1,70 @@
+{
+  "id": "oir-001599",
+  "slug": "0380-ibn-abd-rahman-isbahani-wadih",
+  "title": {
+    "canonical": "Wadih",
+    "ar": "الواضح في مشكلات شعر المتنبي"
+  },
+  "author": {
+    "canonical": "Ibn Abd Rahman Isbahani",
+    "ar": "أبو القاسم الأصبهاني"
+  },
+  "aliases": [],
+  "author_death_hijri": 380,
+  "author_death_ce": 990,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0380IbnCabdRahmanIsbahani.Wadih.JK010779-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0380IbnCabdRahmanIsbahani/0380IbnCabdRahmanIsbahani.Wadih/0380IbnCabdRahmanIsbahani.Wadih.JK010779-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0380/0380IbnCabdRahmanIsbahani.Wadih.JK010779-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0380IbnCabdRahmanIsbahani/0380IbnCabdRahmanIsbahani.Wadih/0380IbnCabdRahmanIsbahani.Wadih.JK010779-ara1",
+      "size_bytes": 135424,
+      "checksum_sha256": "eff7af63a3f2ebc8da86984fd2991786e7b4c5a59166cc4dc50f5f633ff2aeb5",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0380IbnCabdRahmanIsbahani.Wadih.Shamela0000779-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0380IbnCabdRahmanIsbahani/0380IbnCabdRahmanIsbahani.Wadih/0380IbnCabdRahmanIsbahani.Wadih.Shamela0000779-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0380/0380IbnCabdRahmanIsbahani.Wadih.Shamela0000779-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0380IbnCabdRahmanIsbahani/0380IbnCabdRahmanIsbahani.Wadih/0380IbnCabdRahmanIsbahani.Wadih.Shamela0000779-ara1",
+      "size_bytes": 135487,
+      "checksum_sha256": "6b0808466b0ab26380b07351109bae294eb8d08f240fc89b853fe35cea16869b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

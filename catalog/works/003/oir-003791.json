@@ -1,0 +1,74 @@
+{
+  "id": "oir-003791",
+  "slug": "0664-ibn-tawus-tahsin",
+  "title": {
+    "canonical": "Tahsin",
+    "ar": "التحصين"
+  },
+  "author": {
+    "canonical": "Ibn Tawus",
+    "ar": "السيد ابن طاووس"
+  },
+  "aliases": [
+    "التحصين لأسرار ما زاد من كتاب اليقين"
+  ],
+  "author_death_hijri": 664,
+  "author_death_ce": 1266,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0664IbnTawus.Tahsin.Shia001366-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0664IbnTawus/0664IbnTawus.Tahsin/0664IbnTawus.Tahsin.Shia001366-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0664/0664IbnTawus.Tahsin.Shia001366-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0664IbnTawus/0664IbnTawus.Tahsin/0664IbnTawus.Tahsin.Shia001366-ara1",
+      "size_bytes": 195555,
+      "checksum_sha256": "1173d62583632c6435ee4148e4c0c9533eab3ca85fa7c9fb6800d00e588cae46",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الأنصاري | ربيع الثاني 1413"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0664IbnTawus.Tahsin.Masaha004805-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0664IbnTawus/0664IbnTawus.Tahsin/0664IbnTawus.Tahsin.Masaha004805-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0664/0664IbnTawus.Tahsin.Masaha004805-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0664IbnTawus/0664IbnTawus.Tahsin/0664IbnTawus.Tahsin.Masaha004805-ara1",
+      "size_bytes": 565403,
+      "checksum_sha256": "d0301cf789e6069e71fdfa9a376b6b2d6ecd7be1ec582ea3b2e950445593f486",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "إسماعيل الأنصاري الزنجاني | مؤسسة دار الكتاب"
+    }
+  ]
+}

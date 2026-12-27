@@ -1,0 +1,50 @@
+{
+  "id": "oir-005508",
+  "slug": "0911-suyuti-uqud-juman",
+  "title": {
+    "canonical": "Uqud Juman",
+    "ar": "عقود الجمان في علم المعاني والبيان"
+  },
+  "author": {
+    "canonical": "Jalal al-Din al-Suyuti",
+    "ar": "جلال الدين السيوطي",
+    "tr": "Celâleddin es-Süyûtî"
+  },
+  "aliases": [],
+  "author_death_hijri": 911,
+  "author_death_ce": 1505,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0911Suyuti.CuqudJuman.Shamela0097803-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0911Suyuti/0911Suyuti.CuqudJuman/0911Suyuti.CuqudJuman.Shamela0097803-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0911/0911Suyuti.CuqudJuman.Shamela0097803-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0911Suyuti/0911Suyuti.CuqudJuman/0911Suyuti.CuqudJuman.Shamela0097803-ara1",
+      "size_bytes": 111001,
+      "checksum_sha256": "c2253b22c12a057f5c0e26b5a0eb62ed0e1150bd9f502e6815213b4cbce15237",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الحميد ضحا | دار الإمام مسلم للطباعة والنشر والتوزيع، القاهرة"
+    }
+  ]
+}

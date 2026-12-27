@@ -1,0 +1,51 @@
+{
+  "id": "oir-004450",
+  "slug": "0748-dhahabi-ishara",
+  "title": {
+    "canonical": "Ishara",
+    "ar": "الاشارة الى وفيات الأعيان المنتقى من تأريخ الاسلام"
+  },
+  "author": {
+    "canonical": "Shams al-Din al-Dhahabi",
+    "ar": "شمس الدين الذهبي",
+    "tr": "Şemseddin ez-Zehebî"
+  },
+  "aliases": [],
+  "author_death_hijri": 748,
+  "author_death_ce": 1348,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0748Dhahabi.Ishara.AOCP2023091837-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0748Dhahabi/0748Dhahabi.Ishara/0748Dhahabi.Ishara.AOCP2023091837-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0748/0748Dhahabi.Ishara.AOCP2023091837-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0748Dhahabi/0748Dhahabi.Ishara/0748Dhahabi.Ishara.AOCP2023091837-ara1",
+      "size_bytes": 526937,
+      "checksum_sha256": "a7f91d902154baf05f8b3b7a4d3415ff7a69fee4c4ff8274f040bb8c6f91340c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://www.worldcat.org/title/745232733",
+      "uncorrected_ocr": true
+    }
+  ]
+}

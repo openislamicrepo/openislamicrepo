@@ -1,0 +1,72 @@
+{
+  "id": "oir-003613",
+  "slug": "0643-diya-din-maqdisi-fadail-bayt-maqdis",
+  "title": {
+    "canonical": "Fadail Bayt Maqdis",
+    "ar": "فضائل بيت المقدس"
+  },
+  "author": {
+    "canonical": "Diya al-Din al-Maqdisi",
+    "ar": "ضياء الدين المقدسي"
+  },
+  "aliases": [],
+  "author_death_hijri": 643,
+  "author_death_ce": 1245,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0643DiyaDinMaqdisi.FadailBaytMaqdis.JK000508-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0643DiyaDinMaqdisi/0643DiyaDinMaqdisi.FadailBaytMaqdis/0643DiyaDinMaqdisi.FadailBaytMaqdis.JK000508-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0643/0643DiyaDinMaqdisi.FadailBaytMaqdis.JK000508-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0643DiyaDinMaqdisi/0643DiyaDinMaqdisi.FadailBaytMaqdis/0643DiyaDinMaqdisi.FadailBaytMaqdis.JK000508-ara1.completed",
+      "size_bytes": 103189,
+      "checksum_sha256": "46420e0d5fd25db919b5d0e815b8a36a7ece7d56a9d3a9034cc674c601c5ea56",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/145082426 | محمد مطيع الحافظ | سورية | 1405 | دار الفكر"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0643DiyaDinMaqdisi.FadailBaytMaqdis.Shamela0005721-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0643DiyaDinMaqdisi/0643DiyaDinMaqdisi.FadailBaytMaqdis/0643DiyaDinMaqdisi.FadailBaytMaqdis.Shamela0005721-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0643/0643DiyaDinMaqdisi.FadailBaytMaqdis.Shamela0005721-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0643DiyaDinMaqdisi/0643DiyaDinMaqdisi.FadailBaytMaqdis/0643DiyaDinMaqdisi.FadailBaytMaqdis.Shamela0005721-ara1",
+      "size_bytes": 103704,
+      "checksum_sha256": "47b86c14305c5ad1c01dcd6048e525bf845b086821b08fa30e4cc09dd17a6fe2",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد مطيع الحافظ | دار الفكر - سورية"
+    }
+  ]
+}

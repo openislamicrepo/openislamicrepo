@@ -1,0 +1,96 @@
+{
+  "id": "oir-007197",
+  "slug": "1351-yusuf-ilyan-sarkis-mujam-matbuat",
+  "title": {
+    "canonical": "Mujam Matbuat",
+    "ar": "معجم المطبوعات العربية والمعربة"
+  },
+  "author": {
+    "canonical": "Yusuf Ilyan Sarkis",
+    "ar": "اليان سركيس"
+  },
+  "aliases": [
+    "معجم المطبوعات العربية"
+  ],
+  "author_death_hijri": 1351,
+  "author_death_ce": 1932,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "bibliography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1351YusufIlyanSarkis.MucjamMatbucat.Shamela0001242-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1351YusufIlyanSarkis/1351YusufIlyanSarkis.MucjamMatbucat/1351YusufIlyanSarkis.MucjamMatbucat.Shamela0001242-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1351/1351YusufIlyanSarkis.MucjamMatbucat.Shamela0001242-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1351YusufIlyanSarkis/1351YusufIlyanSarkis.MucjamMatbucat/1351YusufIlyanSarkis.MucjamMatbucat.Shamela0001242-ara1",
+      "size_bytes": 3788700,
+      "checksum_sha256": "d2b86ce90635a9c0aef006efe685d72dacc4f6397d5ed3a23c9caa4f03276afe",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مطبعة سركيس بمصر 1346 هـ - 1928 م"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1351YusufIlyanSarkis.MucjamMatbucat.Shia003364Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1351YusufIlyanSarkis/1351YusufIlyanSarkis.MucjamMatbucat/1351YusufIlyanSarkis.MucjamMatbucat.Shia003364Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1351/1351YusufIlyanSarkis.MucjamMatbucat.Shia003364Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1351YusufIlyanSarkis/1351YusufIlyanSarkis.MucjamMatbucat/1351YusufIlyanSarkis.MucjamMatbucat.Shia003364Vols-ara1",
+      "size_bytes": 4000831,
+      "checksum_sha256": "5e833508d56ecc66f1f6412dcf4b29097ea27ecb4a7677be8b743da63f47ca9d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "1410"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1351YusufIlyanSarkis.MucjamMatbucat.Zaydiyya0000223-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1351YusufIlyanSarkis/1351YusufIlyanSarkis.MucjamMatbucat/1351YusufIlyanSarkis.MucjamMatbucat.Zaydiyya0000223-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1351/1351YusufIlyanSarkis.MucjamMatbucat.Zaydiyya0000223-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1351YusufIlyanSarkis/1351YusufIlyanSarkis.MucjamMatbucat/1351YusufIlyanSarkis.MucjamMatbucat.Zaydiyya0000223-ara1",
+      "size_bytes": 3999891,
+      "checksum_sha256": "0d3ab26054eec8b84cdb096b9a56a91029157b5ab5122ea4eaed1477335b3c22",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "oir-005958",
+  "slug": "1020-ibn-ahmad-badr-din-amili-husayni-hashiya-ala-usul-kafi",
+  "title": {
+    "canonical": "Hashiya Ala Usul Kafi",
+    "ar": "الحاشية على أصول الكافي"
+  },
+  "author": {
+    "canonical": "Ibn Ahmad Badr Din Amili Husayni",
+    "ar": "السيد بدر الدين بن أحمد الحسيني العاملي"
+  },
+  "aliases": [],
+  "author_death_hijri": 1020,
+  "author_death_ce": 1611,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1020IbnAhmadBadrDinCamiliHusayni.HashiyaCalaUsulKafi.Shia001173-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1020IbnAhmadBadrDinCamiliHusayni/1020IbnAhmadBadrDinCamiliHusayni.HashiyaCalaUsulKafi/1020IbnAhmadBadrDinCamiliHusayni.HashiyaCalaUsulKafi.Shia001173-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1020/1020IbnAhmadBadrDinCamiliHusayni.HashiyaCalaUsulKafi.Shia001173-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1020IbnAhmadBadrDinCamiliHusayni/1020IbnAhmadBadrDinCamiliHusayni.HashiyaCalaUsulKafi/1020IbnAhmadBadrDinCamiliHusayni.HashiyaCalaUsulKafi.Shia001173-ara1",
+      "size_bytes": 550921,
+      "checksum_sha256": "32a3a5e14ac5cac1d235d3842ebff72515a51d46a1bd7971705cb890274bb1b8",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "جمعها ورتبها السيد محمد تقي الموسوي سنة 1094 / تحقيق علي الفاضلي | 1425 - 1383ش"
+    }
+  ]
+}

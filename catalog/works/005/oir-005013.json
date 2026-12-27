@@ -1,0 +1,48 @@
+{
+  "id": "oir-005013",
+  "slug": "0825-awliya-allah-amuli-tarikh-ruyan",
+  "title": {
+    "canonical": "Tarikh Ruyan"
+  },
+  "author": {
+    "canonical": "Awliya Allah Amuli"
+  },
+  "aliases": [],
+  "author_death_hijri": 825,
+  "author_death_ce": 1422,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0825AwliyaAllahAmuli.TarikhRuyan.AOCP20250214626-per1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0825AwliyaAllahAmuli/0825AwliyaAllahAmuli.TarikhRuyan/0825AwliyaAllahAmuli.TarikhRuyan.AOCP20250214626-per1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0825/0825AwliyaAllahAmuli.TarikhRuyan.AOCP20250214626-per1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0825AwliyaAllahAmuli/0825AwliyaAllahAmuli.TarikhRuyan/0825AwliyaAllahAmuli.TarikhRuyan.AOCP20250214626-per1",
+      "size_bytes": 437899,
+      "checksum_sha256": "70cb035f56dab6132d48dd50df1c1b7bc57331b29f5a747eeef8f222c639e8c7",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://search.worldcat.org/title/1014981891",
+      "uncorrected_ocr": true
+    }
+  ]
+}

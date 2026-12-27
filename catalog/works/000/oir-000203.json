@@ -1,0 +1,49 @@
+{
+  "id": "oir-000203",
+  "slug": "0141-musa-ibn-uqba-ahadith-min-maghazi",
+  "title": {
+    "canonical": "Ahadith Min Maghazi",
+    "ar": "أحاديث منتخبة من مغازي موسى بن عقبة"
+  },
+  "author": {
+    "canonical": "Musa Ibn Uqba",
+    "ar": "موسى بن عقبة بن أبي عياش الأسدي بالولاء، أبو محمد، مولى آل الزبير"
+  },
+  "aliases": [],
+  "author_death_hijri": 141,
+  "author_death_ce": 758,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0141MusaIbnCuqba.AhadithMinMaghazi.Shamela0001342-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0141MusaIbnCuqba/0141MusaIbnCuqba.AhadithMinMaghazi/0141MusaIbnCuqba.AhadithMinMaghazi.Shamela0001342-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0141/0141MusaIbnCuqba.AhadithMinMaghazi.Shamela0001342-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0141MusaIbnCuqba/0141MusaIbnCuqba.AhadithMinMaghazi/0141MusaIbnCuqba.AhadithMinMaghazi.Shamela0001342-ara1",
+      "size_bytes": 18019,
+      "checksum_sha256": "6af98a98f12b38289ab52bd9cd95ae7338d2d32754d615aee4b4ec1163b95942",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مشهور حسن سلمان | مؤسسة الريان - دار ابن حزم"
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "id": "oir-007216",
+  "slug": "1354-rashid-rida-manar",
+  "title": {
+    "canonical": "Manar",
+    "ar": "مجلة المنار"
+  },
+  "author": {
+    "canonical": "Rashid Rida",
+    "ar": "محمد رشيد بن علي رضا بن محمد شمس الدين بن محمد بهاء الدين بن منلا علي خليفة القلموني الحسيني"
+  },
+  "aliases": [
+    "تفسير القرآن الحكيم (تفسير المنار)",
+    "تفسير المنار"
+  ],
+  "author_death_hijri": 1354,
+  "author_death_ce": 1935,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tafsir",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1354RashidRida.Manar.Shamela0006947-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1354RashidRida/1354RashidRida.Manar/1354RashidRida.Manar.Shamela0006947-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1354/1354RashidRida.Manar.Shamela0006947-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1354RashidRida/1354RashidRida.Manar/1354RashidRida.Manar.Shamela0006947-ara1",
+      "size_bytes": 68557905,
+      "checksum_sha256": "8169bee00ad12383c8bec11d48a03ba0ff1943602afd327a4ce2b9c1e82104f7",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1354RashidRida.Manar.ShamAY0012304-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1354RashidRida/1354RashidRida.Manar/1354RashidRida.Manar.ShamAY0012304-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1354/1354RashidRida.Manar.ShamAY0012304-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1354RashidRida/1354RashidRida.Manar/1354RashidRida.Manar.ShamAY0012304-ara1",
+      "size_bytes": 19365242,
+      "checksum_sha256": "5c43c42709c0e74b85993b5cecdf7042d242499419d3eaa6f83fd98014975fd1",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "1990 م | الهيئة المصرية العامة للكتاب"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1354RashidRida.Manar.Tafsir02103-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1354RashidRida/1354RashidRida.Manar/1354RashidRida.Manar.Tafsir02103-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1354/1354RashidRida.Manar.Tafsir02103-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1354RashidRida/1354RashidRida.Manar/1354RashidRida.Manar.Tafsir02103-ara1",
+      "size_bytes": 18820482,
+      "checksum_sha256": "3a203ca3a43367783da7399ed2149bebef35fb7c559c5d1c84b7eaa8f90c9a1a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

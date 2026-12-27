@@ -1,0 +1,49 @@
+{
+  "id": "oir-002740",
+  "slug": "0507-ibn-qaysarani-masalat-tasmiyya",
+  "title": {
+    "canonical": "Masalat Tasmiyya",
+    "ar": "مسألة التسمية"
+  },
+  "author": {
+    "canonical": "Ibn Qaysarani",
+    "ar": "أبو الفضل محمد بن طاهر بن علي بن أحمد المقدسي الشيباني"
+  },
+  "aliases": [],
+  "author_death_hijri": 507,
+  "author_death_ce": 1113,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0507IbnQaysarani.MasalatTasmiyya.Shamela0026591-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0507IbnQaysarani/0507IbnQaysarani.MasalatTasmiyya/0507IbnQaysarani.MasalatTasmiyya.Shamela0026591-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0507/0507IbnQaysarani.MasalatTasmiyya.Shamela0026591-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0507IbnQaysarani/0507IbnQaysarani.MasalatTasmiyya/0507IbnQaysarani.MasalatTasmiyya.Shamela0026591-ara1",
+      "size_bytes": 51192,
+      "checksum_sha256": "4d64cfd9c561434a523469a7aeb6c2068cb0e16ccc560dfc0dd25cd8a4cd824c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الله بن علي مرشد | مكتبة الصحابة - جدة"
+    }
+  ]
+}

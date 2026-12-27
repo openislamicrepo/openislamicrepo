@@ -1,0 +1,71 @@
+{
+  "id": "oir-000233",
+  "slug": "0175-layth-ibn-sad-awali",
+  "title": {
+    "canonical": "Awali",
+    "ar": "عوالي الليث بن سعد"
+  },
+  "author": {
+    "canonical": "Layth Ibn Sad",
+    "ar": "أبو الحارث الليث بن سعد بن عبد الرحمن الفهمي المصري"
+  },
+  "aliases": [],
+  "author_death_hijri": 175,
+  "author_death_ce": 791,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0175LaythIbnSacd.Cawali.JK000492-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0175LaythIbnSacd/0175LaythIbnSacd.Cawali/0175LaythIbnSacd.Cawali.JK000492-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0175/0175LaythIbnSacd.Cawali.JK000492-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0175LaythIbnSacd/0175LaythIbnSacd.Cawali/0175LaythIbnSacd.Cawali.JK000492-ara1",
+      "size_bytes": 22961,
+      "checksum_sha256": "2827e0de0a2052c234027cb55ca3a5f05d0ecb07278b5eea22416eaf3d2c1b3d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0175LaythIbnSacd.Cawali.Shamela0005676-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0175LaythIbnSacd/0175LaythIbnSacd.Cawali/0175LaythIbnSacd.Cawali.Shamela0005676-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0175/0175LaythIbnSacd.Cawali.Shamela0005676-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0175LaythIbnSacd/0175LaythIbnSacd.Cawali/0175LaythIbnSacd.Cawali.Shamela0005676-ara1",
+      "size_bytes": 23400,
+      "checksum_sha256": "1425da420beaf10137ddb178799815463703a3564c01ef20783fb9337c9b305f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الكريم بكر الموصلي النعيمي | مكتبة دار الوفاء - جدة"
+    }
+  ]
+}

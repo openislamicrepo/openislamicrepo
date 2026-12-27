@@ -1,0 +1,48 @@
+{
+  "id": "oir-005088",
+  "slug": "0840-mahdi-ahmad-ibn-yahya-hasani-faraid",
+  "title": {
+    "canonical": "Faraid",
+    "ar": "كتاب الفرائد في معرفة الحي الواحد"
+  },
+  "author": {
+    "canonical": "al-Mahdi Ahmad ibn Yahya",
+    "ar": "المهدي أحمد بن يحيى"
+  },
+  "aliases": [],
+  "author_death_hijri": 840,
+  "author_death_ce": 1437,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0840MahdiAhmadIbnYahyaHasani.Faraid.Zaydiyya0000337-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0840MahdiAhmadIbnYahyaHasani/0840MahdiAhmadIbnYahyaHasani.Faraid/0840MahdiAhmadIbnYahyaHasani.Faraid.Zaydiyya0000337-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0840/0840MahdiAhmadIbnYahyaHasani.Faraid.Zaydiyya0000337-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0840MahdiAhmadIbnYahyaHasani/0840MahdiAhmadIbnYahyaHasani.Faraid/0840MahdiAhmadIbnYahyaHasani.Faraid.Zaydiyya0000337-ara1",
+      "size_bytes": 169644,
+      "checksum_sha256": "21b0bc9ffb46bd966853c14b872cd21fbf03227b862879db8d4453bf4cb58f2b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

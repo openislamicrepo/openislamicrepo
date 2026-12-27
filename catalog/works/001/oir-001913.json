@@ -1,0 +1,74 @@
+{
+  "id": "oir-001913",
+  "slug": "0412-sulami-majlis",
+  "title": {
+    "canonical": "Majlis",
+    "ar": "مجلس لأبي عبد الرحمن السلمي"
+  },
+  "author": {
+    "canonical": "al-Sulami",
+    "ar": "السلمي"
+  },
+  "aliases": [
+    "مجلس من أمالي أبي العباس منير بن أحمد الخشاب"
+  ],
+  "author_death_hijri": 412,
+  "author_death_ce": 1021,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0412Sulami.Majlis.Shamela0030142-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0412Sulami/0412Sulami.Majlis/0412Sulami.Majlis.Shamela0030142-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0412/0412Sulami.Majlis.Shamela0030142-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0412Sulami/0412Sulami.Majlis/0412Sulami.Majlis.Shamela0030142-ara1",
+      "size_bytes": 13894,
+      "checksum_sha256": "b15024eaa786e17eafba1bf2ed0702c19aa39de0f959f95b78cd7eaf31267e21",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مخطوط نشر في برنامج جوامع الكلم المجاني التابع لموقع الشبكة الإسلامية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0412Sulami.Majlis.ShamAY0033640-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0412Sulami/0412Sulami.Majlis/0412Sulami.Majlis.ShamAY0033640-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0412/0412Sulami.Majlis.ShamAY0033640-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0412Sulami/0412Sulami.Majlis/0412Sulami.Majlis.ShamAY0033640-ara1",
+      "size_bytes": 15132,
+      "checksum_sha256": "df693671ea02a599c2d7bc8ac0567f0f5eefa55d0b8a4f11b55e4fbbfa606f1a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "حسن محمد عبه جيه | 1427 ه - 2006 م | مجلة الأحمدية - العدد 22"
+    }
+  ]
+}

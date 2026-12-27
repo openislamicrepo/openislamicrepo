@@ -1,0 +1,73 @@
+{
+  "id": "oir-002639",
+  "slug": "0492-abu-hasan-khuli-fawaid",
+  "title": {
+    "canonical": "Fawaid",
+    "ar": "الفوائد المنتقاة الحسان الصحاح والغرائب (الخلعيات)"
+  },
+  "author": {
+    "canonical": "Abu Hasan Khuli",
+    "ar": "علي بن الحسن بن الحسين بن محمد، أبو الحسن الخلعي الشافعي"
+  },
+  "aliases": [
+    "الفوائد الحسان الصحاح والغرائب"
+  ],
+  "author_death_hijri": 492,
+  "author_death_ce": 1099,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "lexicography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0492AbuHasanKhulci.Fawaid.Shamela0010835-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0492AbuHasanKhulci/0492AbuHasanKhulci.Fawaid/0492AbuHasanKhulci.Fawaid.Shamela0010835-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0492/0492AbuHasanKhulci.Fawaid.Shamela0010835-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0492AbuHasanKhulci/0492AbuHasanKhulci.Fawaid/0492AbuHasanKhulci.Fawaid.Shamela0010835-ara1",
+      "size_bytes": 987730,
+      "checksum_sha256": "83c838ca280790a94ec49992b275d9019519cf2b6d7cc3f9eeb9640f17d594b7",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0492AbuHasanKhulci.Fawaid.Shamela0029775-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0492AbuHasanKhulci/0492AbuHasanKhulci.Fawaid/0492AbuHasanKhulci.Fawaid.Shamela0029775-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0492/0492AbuHasanKhulci.Fawaid.Shamela0029775-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0492AbuHasanKhulci/0492AbuHasanKhulci.Fawaid/0492AbuHasanKhulci.Fawaid.Shamela0029775-ara1",
+      "size_bytes": 60522,
+      "checksum_sha256": "0b876fad9ace09aa79bcf0c4a42fd48c401f1c3d7be8310ee4fe8bea3bf0fa02",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مخطوط نشر في برنامج جوامع الكلم المجاني التابع لموقع الشبكة الإسلامية"
+    }
+  ]
+}

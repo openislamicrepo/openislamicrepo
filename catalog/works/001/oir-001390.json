@@ -1,0 +1,73 @@
+{
+  "id": "oir-001390",
+  "slug": "0359-abu-bakr-nasibi-fawaid",
+  "title": {
+    "canonical": "Fawaid",
+    "ar": "من فوائد النصيبي ومن حديثه عن الكديمي"
+  },
+  "author": {
+    "canonical": "Abu Bakr Nasibi",
+    "ar": "أبو بكر أحمد بن يوسف بن خلاد بن منصور النصيبي ثم البغدادي العطار"
+  },
+  "aliases": [
+    "فوائد أبي بكر النصيبي"
+  ],
+  "author_death_hijri": 359,
+  "author_death_ce": 970,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0359AbuBakrNasibi.Fawaid.ShamAY0032824-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0359AbuBakrNasibi/0359AbuBakrNasibi.Fawaid/0359AbuBakrNasibi.Fawaid.ShamAY0032824-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0359/0359AbuBakrNasibi.Fawaid.ShamAY0032824-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0359AbuBakrNasibi/0359AbuBakrNasibi.Fawaid/0359AbuBakrNasibi.Fawaid.ShamAY0032824-ara1",
+      "size_bytes": 71866,
+      "checksum_sha256": "cf0dd80e498cb77a0865fbee45880172c264246019d82a298a8ba83deff75363",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0359AbuBakrNasibi.Fawaid.Shamela0029779-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0359AbuBakrNasibi/0359AbuBakrNasibi.Fawaid/0359AbuBakrNasibi.Fawaid.Shamela0029779-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0359/0359AbuBakrNasibi.Fawaid.Shamela0029779-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0359AbuBakrNasibi/0359AbuBakrNasibi.Fawaid/0359AbuBakrNasibi.Fawaid.Shamela0029779-ara1",
+      "size_bytes": 115834,
+      "checksum_sha256": "c92dcc2ced3bd7feb03e62c47ee406f0512c025a2367a58662264656d81b727c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مخطوط نشر في برنامج جوامع الكلم المجاني التابع لموقع الشبكة الإسلامية"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "oir-002560",
+  "slug": "0476-alam-shantamari-ashar-shuara",
+  "title": {
+    "canonical": "Ashar Shuara",
+    "ar": "أشعار الشعراء الستة الجاهليين"
+  },
+  "author": {
+    "canonical": "Alam Shantamari",
+    "ar": "أبو الحجاج، يوسف بن سليمان بن عيسى الشنتمري الأندلسي المعروف بالأعلم"
+  },
+  "aliases": [],
+  "author_death_hijri": 476,
+  "author_death_ce": 1083,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0476AclamShantamari.AshcarShucara.Shamela0005449-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0476AclamShantamari/0476AclamShantamari.AshcarShucara/0476AclamShantamari.AshcarShucara.Shamela0005449-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0476/0476AclamShantamari.AshcarShucara.Shamela0005449-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0476AclamShantamari/0476AclamShantamari.AshcarShucara/0476AclamShantamari.AshcarShucara.Shamela0005449-ara1",
+      "size_bytes": 804583,
+      "checksum_sha256": "269ad6acd7857e2ca82ed062d4fae0b841a495b197faf7ecfacd82dd7c084048",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

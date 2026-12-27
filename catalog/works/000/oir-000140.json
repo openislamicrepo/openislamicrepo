@@ -1,0 +1,70 @@
+{
+  "id": "oir-000140",
+  "slug": "0001-shanfara-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "ar": "ديوان الشنفرى"
+  },
+  "author": {
+    "canonical": "Shanfara",
+    "ar": "الشنفرى"
+  },
+  "aliases": [],
+  "author_death_hijri": 1,
+  "author_death_ce": 623,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0001Shanfara.Diwan.ShamAY0037893-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0001Shanfara/0001Shanfara.Diwan/0001Shanfara.Diwan.ShamAY0037893-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0001/0001Shanfara.Diwan.ShamAY0037893-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0001Shanfara/0001Shanfara.Diwan/0001Shanfara.Diwan.ShamAY0037893-ara1",
+      "size_bytes": 23721,
+      "checksum_sha256": "15b8e1f679b852003ac7b84dd073eef4572bae8bd5203d27dc61fab89c27a57f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0001Shanfara.Diwan.JK007509-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0001Shanfara/0001Shanfara.Diwan/0001Shanfara.Diwan.JK007509-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0001/0001Shanfara.Diwan.JK007509-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0001Shanfara/0001Shanfara.Diwan/0001Shanfara.Diwan.JK007509-ara1",
+      "size_bytes": 8634,
+      "checksum_sha256": "0f381077bc20a5719446c727637cad08a688eccd428b32c9dd4cfcb2c046441d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

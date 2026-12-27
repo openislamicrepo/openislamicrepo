@@ -1,0 +1,48 @@
+{
+  "id": "oir-003543",
+  "slug": "0631-uthman-asamm-nur",
+  "title": {
+    "canonical": "Nur",
+    "ar": "النور لعثمان الأصم"
+  },
+  "author": {
+    "canonical": "Uthman al-Asamm",
+    "ar": "عثمان الأصم"
+  },
+  "aliases": [],
+  "author_death_hijri": 631,
+  "author_death_ce": 1234,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0631CuthmanAsamm.Nur.ShamIbadiyya0000197-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0631CuthmanAsamm/0631CuthmanAsamm.Nur/0631CuthmanAsamm.Nur.ShamIbadiyya0000197-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0631/0631CuthmanAsamm.Nur.ShamIbadiyya0000197-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0631CuthmanAsamm/0631CuthmanAsamm.Nur/0631CuthmanAsamm.Nur.ShamIbadiyya0000197-ara1",
+      "size_bytes": 648913,
+      "checksum_sha256": "3c4cddbf3d389eaa0219eb0151674088da7416018dcb65fbb423e8b6dd890932",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

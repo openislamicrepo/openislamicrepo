@@ -1,0 +1,70 @@
+{
+  "id": "oir-000153",
+  "slug": "0026-kab-ibn-zuhayr-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "ar": "ديوان كعب بن زهير"
+  },
+  "author": {
+    "canonical": "Kab Ibn Zuhayr",
+    "ar": "كعب بن زهير"
+  },
+  "aliases": [],
+  "author_death_hijri": 26,
+  "author_death_ce": 647,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0026KacbIbnZuhayr.Diwan.JK007537-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0026KacbIbnZuhayr/0026KacbIbnZuhayr.Diwan/0026KacbIbnZuhayr.Diwan.JK007537-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0026/0026KacbIbnZuhayr.Diwan.JK007537-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0026KacbIbnZuhayr/0026KacbIbnZuhayr.Diwan/0026KacbIbnZuhayr.Diwan.JK007537-ara1",
+      "size_bytes": 69066,
+      "checksum_sha256": "1b4bb80f759c6c2d343e78fb378d34f9d4a5a862e1427bf0ce80e4c5deafd9a4",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0026KacbIbnZuhayr.Diwan.ShamAY0037833-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0026KacbIbnZuhayr/0026KacbIbnZuhayr.Diwan/0026KacbIbnZuhayr.Diwan.ShamAY0037833-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0026/0026KacbIbnZuhayr.Diwan.ShamAY0037833-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0026KacbIbnZuhayr/0026KacbIbnZuhayr.Diwan/0026KacbIbnZuhayr.Diwan.ShamAY0037833-ara1",
+      "size_bytes": 82401,
+      "checksum_sha256": "23abc8443fd1199e904c2623acc3af04f19a24cfed73ebfaaa6933d5f359c51e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

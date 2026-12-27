@@ -1,0 +1,71 @@
+{
+  "id": "oir-004010",
+  "slug": "0697-mutahhar-ibn-yahya-husayni-silat-ikhwan",
+  "title": {
+    "canonical": "Silat Ikhwan",
+    "ar": "صلة الإخوان"
+  },
+  "author": {
+    "canonical": "al-Mutahhar ibn Yahya al-Husayni",
+    "ar": "المطهر بن يحيى الحسيني"
+  },
+  "aliases": [],
+  "author_death_hijri": 697,
+  "author_death_ce": 1298,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0697MutahharIbnYahyaHusayni.SilatIkhwan.Zaydiyya0000355-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0697MutahharIbnYahyaHusayni/0697MutahharIbnYahyaHusayni.SilatIkhwan/0697MutahharIbnYahyaHusayni.SilatIkhwan.Zaydiyya0000355-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0697/0697MutahharIbnYahyaHusayni.SilatIkhwan.Zaydiyya0000355-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0697MutahharIbnYahyaHusayni/0697MutahharIbnYahyaHusayni.SilatIkhwan/0697MutahharIbnYahyaHusayni.SilatIkhwan.Zaydiyya0000355-ara1",
+      "size_bytes": 613482,
+      "checksum_sha256": "e761dbf5965a47c193e804b42671914ff04776cad0fce3381f4169e5e7682e8c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "(مؤسسة الإمام زيد بن علي(ع) الثقافية)"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0697MutahharIbnYahyaHusayni.SilatIkhwan.Zaydiyya0000354-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0697MutahharIbnYahyaHusayni/0697MutahharIbnYahyaHusayni.SilatIkhwan/0697MutahharIbnYahyaHusayni.SilatIkhwan.Zaydiyya0000354-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0697/0697MutahharIbnYahyaHusayni.SilatIkhwan.Zaydiyya0000354-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0697MutahharIbnYahyaHusayni/0697MutahharIbnYahyaHusayni.SilatIkhwan/0697MutahharIbnYahyaHusayni.SilatIkhwan.Zaydiyya0000354-ara1",
+      "size_bytes": 740259,
+      "checksum_sha256": "9a4ad7cc681ecbf368ccc72d7bf46223cf37f97899ac0bf63412c2438a8fd7a3",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "oir-000506",
+  "slug": "0249-abd-ibn-hamid-min-awali-musnad",
+  "title": {
+    "canonical": "Min Awali Musnad",
+    "ar": "من عوالي مسند عبد بن حميد"
+  },
+  "author": {
+    "canonical": "Abd Ibn Hamid",
+    "ar": "أبو محمد عبد الحميد بن حميد بن نصر الكسي ويقال له: الكشي بالفتح والإعجام"
+  },
+  "aliases": [],
+  "author_death_hijri": 249,
+  "author_death_ce": 863,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0249CabdIbnHamid.MinCawaliMusnad.Shamela0021676-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0249CabdIbnHamid/0249CabdIbnHamid.MinCawaliMusnad/0249CabdIbnHamid.MinCawaliMusnad.Shamela0021676-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0249/0249CabdIbnHamid.MinCawaliMusnad.Shamela0021676-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0249CabdIbnHamid/0249CabdIbnHamid.MinCawaliMusnad/0249CabdIbnHamid.MinCawaliMusnad.Shamela0021676-ara1",
+      "size_bytes": 34028,
+      "checksum_sha256": "9d1cc82266741c87b133ee167bd998e01765b5fdbc40d84cc0cdca09d6ee72ca",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

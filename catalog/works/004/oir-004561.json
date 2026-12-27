@@ -1,0 +1,98 @@
+{
+  "id": "oir-004561",
+  "slug": "0751-ibn-qayyim-jawziyya-manar-munif",
+  "title": {
+    "canonical": "Manar Munif",
+    "ar": "المنار المنيف"
+  },
+  "author": {
+    "canonical": "Ibn Qayyim al-Jawziyya",
+    "ar": "ابن قيم الجوزية",
+    "tr": "İbn Kayyim el-Cevziyye"
+  },
+  "aliases": [
+    "المنار المنيف في الصحيح والضعيف"
+  ],
+  "author_death_hijri": 751,
+  "author_death_ce": 1350,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0751IbnQayyimJawziyya.ManarMunif.JK000092-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0751IbnQayyimJawziyya/0751IbnQayyimJawziyya.ManarMunif/0751IbnQayyimJawziyya.ManarMunif.JK000092-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0751/0751IbnQayyimJawziyya.ManarMunif.JK000092-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0751IbnQayyimJawziyya/0751IbnQayyimJawziyya.ManarMunif/0751IbnQayyimJawziyya.ManarMunif.JK000092-ara1",
+      "size_bytes": 140667,
+      "checksum_sha256": "d17562053dddc1acbb132e30c00222ec888c761ea46d4a5deef14bdd2f503dd6",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الفتاح أبو غدة | حلب | 1403 هـ | مكتب المطبوعات الإسلامية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0751IbnQayyimJawziyya.ManarMunif.ShamAY0038386-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0751IbnQayyimJawziyya/0751IbnQayyimJawziyya.ManarMunif/0751IbnQayyimJawziyya.ManarMunif.ShamAY0038386-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0751/0751IbnQayyimJawziyya.ManarMunif.ShamAY0038386-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0751IbnQayyimJawziyya/0751IbnQayyimJawziyya.ManarMunif/0751IbnQayyimJawziyya.ManarMunif.ShamAY0038386-ara1",
+      "size_bytes": 337743,
+      "checksum_sha256": "bac45cf7a05fd1dca4e1bac14640e058f93d47d7a62ef4698f5962743efc323f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "يحي بن عبد الله الثمالي | دار عالم الفوائد للنشر والتوزيع"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0751IbnQayyimJawziyya.ManarMunif.Shamela0008566-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0751IbnQayyimJawziyya/0751IbnQayyimJawziyya.ManarMunif/0751IbnQayyimJawziyya.ManarMunif.Shamela0008566-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0751/0751IbnQayyimJawziyya.ManarMunif.Shamela0008566-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0751IbnQayyimJawziyya/0751IbnQayyimJawziyya.ManarMunif/0751IbnQayyimJawziyya.ManarMunif.Shamela0008566-ara1",
+      "size_bytes": 146722,
+      "checksum_sha256": "36cde66a3c17906a6db1e6146073780c8db4feb3962b788cff967da81cd1afef",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الفتاح أبو غدة | مكتبة المطبوعات الإسلامية، حلب"
+    }
+  ]
+}

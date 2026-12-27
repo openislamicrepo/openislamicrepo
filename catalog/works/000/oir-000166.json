@@ -1,0 +1,70 @@
+{
+  "id": "oir-000166",
+  "slug": "0068-qays-ibn-dharih-lubna-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "ar": "ديوان قيس لبنى"
+  },
+  "author": {
+    "canonical": "Qays Ibn Dharih Lubna",
+    "ar": "قيس لبنى"
+  },
+  "aliases": [],
+  "author_death_hijri": 68,
+  "author_death_ce": 688,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0068QaysIbnDharihLubna.Diwan.JK007557-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0068QaysIbnDharihLubna/0068QaysIbnDharihLubna.Diwan/0068QaysIbnDharihLubna.Diwan.JK007557-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0068/0068QaysIbnDharihLubna.Diwan.JK007557-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0068QaysIbnDharihLubna/0068QaysIbnDharihLubna.Diwan/0068QaysIbnDharihLubna.Diwan.JK007557-ara1",
+      "size_bytes": 43204,
+      "checksum_sha256": "da9f852edecc25e9435eb6a2be4e399daba538e43f7a91f9ce2d6f8b9fb272d2",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0068QaysIbnDharihLubna.Diwan.ShamAY0037908-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0068QaysIbnDharihLubna/0068QaysIbnDharihLubna.Diwan/0068QaysIbnDharihLubna.Diwan.ShamAY0037908-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0068/0068QaysIbnDharihLubna.Diwan.ShamAY0037908-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0068QaysIbnDharihLubna/0068QaysIbnDharihLubna.Diwan/0068QaysIbnDharihLubna.Diwan.ShamAY0037908-ara1",
+      "size_bytes": 42948,
+      "checksum_sha256": "cb03db34397c34cd6d73c7fb180f5643f8fb3056a664fcd22913c3145abd8007",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

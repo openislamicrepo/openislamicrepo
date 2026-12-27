@@ -1,0 +1,74 @@
+{
+  "id": "oir-002001",
+  "slug": "0418-hibat-allah-lalikai-karamat-awliya",
+  "title": {
+    "canonical": "Karamat Awliya",
+    "ar": "كرامات الأولياء"
+  },
+  "author": {
+    "canonical": "Hiba Allah al-Lalikai",
+    "ar": "هبة الله اللالكائي"
+  },
+  "aliases": [
+    "كرامات الأولياء للالكائي - من كتاب شرح أصول اعتقاد أهل السنة والجماعة للالكائي"
+  ],
+  "author_death_hijri": 418,
+  "author_death_ce": 1027,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0418HibatAllahLalikai.KaramatAwliya.JK000326-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0418HibatAllahLalikai/0418HibatAllahLalikai.KaramatAwliya/0418HibatAllahLalikai.KaramatAwliya.JK000326-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0418/0418HibatAllahLalikai.KaramatAwliya.JK000326-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0418HibatAllahLalikai/0418HibatAllahLalikai.KaramatAwliya/0418HibatAllahLalikai.KaramatAwliya.JK000326-ara1",
+      "size_bytes": 226445,
+      "checksum_sha256": "b70bc166d5031749b2c941e2609604eb50d24033559d3ba20a3eb18effc408ac",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. أحمد سعد الحمان | الرياض | 1412 | دار طيبة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0418HibatAllahLalikai.KaramatAwliya.Shamela0013150-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0418HibatAllahLalikai/0418HibatAllahLalikai.KaramatAwliya/0418HibatAllahLalikai.KaramatAwliya.Shamela0013150-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0418/0418HibatAllahLalikai.KaramatAwliya.Shamela0013150-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0418HibatAllahLalikai/0418HibatAllahLalikai.KaramatAwliya/0418HibatAllahLalikai.KaramatAwliya.Shamela0013150-ara1",
+      "size_bytes": 239598,
+      "checksum_sha256": "04323b4154f0abcc8ac9a4fe1511eb92e2944d19436860c27e0683581e711f22",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أحمد بن سعد بن حمدان الغامدي | دار طيبة - السعودية"
+    }
+  ]
+}

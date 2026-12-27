@@ -1,0 +1,74 @@
+{
+  "id": "oir-002181",
+  "slug": "0436-sharif-murtada-muqni-fi-ghayba",
+  "title": {
+    "canonical": "Muqni Fi Ghayba",
+    "ar": "المقنع في الغيبة والزيادة المكملة له"
+  },
+  "author": {
+    "canonical": "al-Sharif al-Murtada",
+    "ar": "الشريف المرتضى"
+  },
+  "aliases": [
+    "المقنع في الغيبة"
+  ],
+  "author_death_hijri": 436,
+  "author_death_ce": 1045,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "sira",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0436SharifMurtada.MuqnicFiGhayba.Masaha000428-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0436SharifMurtada/0436SharifMurtada.MuqnicFiGhayba/0436SharifMurtada.MuqnicFiGhayba.Masaha000428-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0436/0436SharifMurtada.MuqnicFiGhayba.Masaha000428-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0436SharifMurtada/0436SharifMurtada.MuqnicFiGhayba/0436SharifMurtada.MuqnicFiGhayba.Masaha000428-ara1",
+      "size_bytes": 88369,
+      "checksum_sha256": "4c1f88c77905c893cec3417cb1cf04efb9fc347ac0a5acc27086acc6d93e1a90",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مؤسسة آل البيت عليهم السلام لاحياء التراث"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0436SharifMurtada.MuqnicFiGhayba.Shia003688-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0436SharifMurtada/0436SharifMurtada.MuqnicFiGhayba/0436SharifMurtada.MuqnicFiGhayba.Shia003688-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0436/0436SharifMurtada.MuqnicFiGhayba.Shia003688-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0436SharifMurtada/0436SharifMurtada.MuqnicFiGhayba/0436SharifMurtada.MuqnicFiGhayba.Shia003688-ara1",
+      "size_bytes": 136409,
+      "checksum_sha256": "aa6862d7076ae9cddd23f16942cd3bf5ac0072def7847d99913122d101593c29",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "السيد محمد علي الحكيم | جمادي الآخرة 1416"
+    }
+  ]
+}

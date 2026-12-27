@@ -1,0 +1,73 @@
+{
+  "id": "oir-000991",
+  "slug": "0303-nasai-nuut",
+  "title": {
+    "canonical": "Nuut",
+    "ar": "كتاب النعوت الأسماء والصفات"
+  },
+  "author": {
+    "canonical": "Ahmad ibn Shuayb al-Nasai",
+    "ar": "أحمد بن شعيب النسائي",
+    "tr": "İmam Nesâî"
+  },
+  "aliases": [],
+  "author_death_hijri": 303,
+  "author_death_ce": 915,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0303Nasai.Nucut.JK001202-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0303Nasai/0303Nasai.Nucut/0303Nasai.Nucut.JK001202-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0303/0303Nasai.Nucut.JK001202-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0303Nasai/0303Nasai.Nucut/0303Nasai.Nucut.JK001202-ara1.mARkdown",
+      "size_bytes": 71048,
+      "checksum_sha256": "50464b97a55a3a8ef5e44030c0c0564931cde69454a3137fd02e71e1acf577b2",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/4771401132 | عبد العزيز بن إبراهيم الشهوان | السعودية | 1419هـ - 1998م | مكتبة العبيكان"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0303Nasai.Nucut.Shamela0006434-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0303Nasai/0303Nasai.Nucut/0303Nasai.Nucut.Shamela0006434-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0303/0303Nasai.Nucut.Shamela0006434-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0303Nasai/0303Nasai.Nucut/0303Nasai.Nucut.Shamela0006434-ara1",
+      "size_bytes": 80725,
+      "checksum_sha256": "c53d8780ecd6997c186840c6f871810b188fa7031313b2bc311b43bb8470ef2e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/4771401132 | عبد العزيز بن إبراهيم الشهوان | مكتبة العبيكان - السعودية"
+    }
+  ]
+}

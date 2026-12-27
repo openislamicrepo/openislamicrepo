@@ -1,0 +1,49 @@
+{
+  "id": "oir-005918",
+  "slug": "1011-abu-fadl-allami-akbar-nama",
+  "title": {
+    "canonical": "Akbar Nama"
+  },
+  "author": {
+    "canonical": "Abu al-Fadl Allami",
+    "fa": "أبو الفضل علامي"
+  },
+  "aliases": [],
+  "author_death_hijri": 1011,
+  "author_death_ce": 1602,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1011AbuFadlCallami.AkbarNama.AOCP20250214701Vols-per1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1011AbuFadlCallami/1011AbuFadlCallami.AkbarNama/1011AbuFadlCallami.AkbarNama.AOCP20250214701Vols-per1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1011/1011AbuFadlCallami.AkbarNama.AOCP20250214701Vols-per1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1011AbuFadlCallami/1011AbuFadlCallami.AkbarNama/1011AbuFadlCallami.AkbarNama.AOCP20250214701Vols-per1",
+      "size_bytes": 3707667,
+      "checksum_sha256": "8f9aeaa91a9933ae6ca77a126b165330bfb98ff5d4a0b15320f465e71ef48074",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://search.worldcat.org/title/898422769",
+      "uncorrected_ocr": true
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "oir-000447",
+  "slug": "0243-yuhanna-ibn-masawayh-nawadir-tibbiyya",
+  "title": {
+    "canonical": "Nawadir Tibbiyya"
+  },
+  "author": {
+    "canonical": "Yuhanna ibn Masawayh",
+    "ar": "يحنى بن ماسويه"
+  },
+  "aliases": [],
+  "author_death_hijri": 243,
+  "author_death_ce": 857,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "science",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0243YuhannaIbnMasawayh.NawadirTibbiyya.ALCorpus00031-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0243YuhannaIbnMasawayh/0243YuhannaIbnMasawayh.NawadirTibbiyya/0243YuhannaIbnMasawayh.NawadirTibbiyya.ALCorpus00031-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0243/0243YuhannaIbnMasawayh.NawadirTibbiyya.ALCorpus00031-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0243YuhannaIbnMasawayh/0243YuhannaIbnMasawayh.NawadirTibbiyya/0243YuhannaIbnMasawayh.NawadirTibbiyya.ALCorpus00031-ara1",
+      "size_bytes": 31800,
+      "checksum_sha256": "dc80a922c97c037e9aa873ef6dc4bfb61875aa8ef8393ca339ff0852a029dd2e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

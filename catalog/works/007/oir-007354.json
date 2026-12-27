@@ -1,0 +1,48 @@
+{
+  "id": "oir-007354",
+  "slug": "1365-umar-fakhuri-haqiqa-lubnaniyya",
+  "title": {
+    "canonical": "Haqiqa Lubnaniyya",
+    "ar": "الحقيقة اللبنانية: خواطر وأحاديث"
+  },
+  "author": {
+    "canonical": "Umar Fakhuri",
+    "ar": "عمر فاخوري"
+  },
+  "aliases": [],
+  "author_death_hijri": 1365,
+  "author_death_ce": 1946,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1365CumarFakhuri.HaqiqaLubnaniyya.Hindawi080929709-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1365CumarFakhuri/1365CumarFakhuri.HaqiqaLubnaniyya/1365CumarFakhuri.HaqiqaLubnaniyya.Hindawi080929709-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1365/1365CumarFakhuri.HaqiqaLubnaniyya.Hindawi080929709-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1365CumarFakhuri/1365CumarFakhuri.HaqiqaLubnaniyya/1365CumarFakhuri.HaqiqaLubnaniyya.Hindawi080929709-ara1",
+      "size_bytes": 159782,
+      "checksum_sha256": "97f4685fa22a97d983567f3e4f3a6e767efb31d39d1b6c10e62a8ae10a306067",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

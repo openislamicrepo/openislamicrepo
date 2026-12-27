@@ -1,0 +1,49 @@
+{
+  "id": "oir-001926",
+  "slug": "0413-shaykh-mufid-amali",
+  "title": {
+    "canonical": "Amali",
+    "ar": "الأمالي"
+  },
+  "author": {
+    "canonical": "Shaykh Mufid",
+    "ar": "الشيخ المفيد"
+  },
+  "aliases": [],
+  "author_death_hijri": 413,
+  "author_death_ce": 1022,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0413ShaykhMufid.Amali.Shia001299-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0413ShaykhMufid/0413ShaykhMufid.Amali/0413ShaykhMufid.Amali.Shia001299-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0413/0413ShaykhMufid.Amali.Shia001299-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0413ShaykhMufid/0413ShaykhMufid.Amali/0413ShaykhMufid.Amali.Shia001299-ara1",
+      "size_bytes": 561009,
+      "checksum_sha256": "032bec92e50052ee1855588f5d6d5d4b7ec509d2e23f4cb12e5f3348f6e98f15",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "حسين الأستاد ولي ، علي أكبر الغفاري | 1414 - 1993 م"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "oir-004317",
+  "slug": "0730-nasir-din-bayadi-nizam-tawarikh",
+  "title": {
+    "canonical": "Nizam Tawarikh"
+  },
+  "author": {
+    "canonical": "Nasir Din Bayadi"
+  },
+  "aliases": [],
+  "author_death_hijri": 730,
+  "author_death_ce": 1330,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0730NasirDinBayadi.NizamTawarikh.AOCP20250214596-per1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0730NasirDinBayadi/0730NasirDinBayadi.NizamTawarikh/0730NasirDinBayadi.NizamTawarikh.AOCP20250214596-per1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0730/0730NasirDinBayadi.NizamTawarikh.AOCP20250214596-per1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0730NasirDinBayadi/0730NasirDinBayadi.NizamTawarikh/0730NasirDinBayadi.NizamTawarikh.AOCP20250214596-per1",
+      "size_bytes": 183043,
+      "checksum_sha256": "e084e6f25eabe981eef7c1cf7c8a50c1b42f859e25b2427881e3478e7e7e81fd",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://search.worldcat.org/title/40369664",
+      "uncorrected_ocr": true
+    }
+  ]
+}

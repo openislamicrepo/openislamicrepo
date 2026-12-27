@@ -1,0 +1,72 @@
+{
+  "id": "oir-006633",
+  "slug": "1277-ibn-darwish-hut-asna-matalib",
+  "title": {
+    "canonical": "Asna Matalib",
+    "ar": "أسنى المطالب في أحاديث مختلفة المراتب"
+  },
+  "author": {
+    "canonical": "Ibn Darwish Hut",
+    "ar": "الحوت"
+  },
+  "aliases": [],
+  "author_death_hijri": 1277,
+  "author_death_ce": 1861,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1277IbnDarwishHut.AsnaMatalib.JK005014-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1277IbnDarwishHut/1277IbnDarwishHut.AsnaMatalib/1277IbnDarwishHut.AsnaMatalib.JK005014-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1277/1277IbnDarwishHut.AsnaMatalib.JK005014-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1277IbnDarwishHut/1277IbnDarwishHut.AsnaMatalib/1277IbnDarwishHut.AsnaMatalib.JK005014-ara1",
+      "size_bytes": 436865,
+      "checksum_sha256": "10f3f7770ba580c06099da53c53f60281169466082938479f905e6e5464041ab",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مصطفى عبد القادر عطا | بيروت | 1418 هـ -1997م | دار الكتب العلمية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1277IbnDarwishHut.AsnaMatalib.Shamela0006076-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1277IbnDarwishHut/1277IbnDarwishHut.AsnaMatalib/1277IbnDarwishHut.AsnaMatalib.Shamela0006076-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1277/1277IbnDarwishHut.AsnaMatalib.Shamela0006076-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1277IbnDarwishHut/1277IbnDarwishHut.AsnaMatalib/1277IbnDarwishHut.AsnaMatalib.Shamela0006076-ara1",
+      "size_bytes": 435129,
+      "checksum_sha256": "93085f7c407f6270b2e7d123912d55583f0c768bf75385a66d8f6c4d047f3f8a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مصطفى عبد القادر عطا | دار الكتب العلمية - بيروت"
+    }
+  ]
+}

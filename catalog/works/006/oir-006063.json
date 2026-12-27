@@ -1,0 +1,72 @@
+{
+  "id": "oir-006063",
+  "slug": "1052-abd-haqq-dihlawi-muqaddima-fi-usul-hadith",
+  "title": {
+    "canonical": "Muqaddima Fi Usul Hadith",
+    "ar": "مقدمة في أصول الحديث"
+  },
+  "author": {
+    "canonical": "Abd Haqq Dihlawi",
+    "ar": "عبد الحق بن سيف الدين بن سعد الله البخاري الدهلوي الحنفي «المولود بدهلي في الهند سنة (958 ه) والمتوفى بها سنة (1052 ه) رحمه الله تعالى»"
+  },
+  "aliases": [],
+  "author_death_hijri": 1052,
+  "author_death_ce": 1642,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1052CabdHaqqDihlawi.MuqaddimaFiUsulHadith.JK000978-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1052CabdHaqqDihlawi/1052CabdHaqqDihlawi.MuqaddimaFiUsulHadith/1052CabdHaqqDihlawi.MuqaddimaFiUsulHadith.JK000978-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1052/1052CabdHaqqDihlawi.MuqaddimaFiUsulHadith.JK000978-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1052CabdHaqqDihlawi/1052CabdHaqqDihlawi.MuqaddimaFiUsulHadith/1052CabdHaqqDihlawi.MuqaddimaFiUsulHadith.JK000978-ara1",
+      "size_bytes": 48699,
+      "checksum_sha256": "7ea2d4256e31e20f0afdf5852816eba50c664423e906cc1ce3ce3c720fe056ca",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "سلمان الحسيني الندوي | بيروت - لبنان | 1406هـ - 1986م | دار البشائر الإسلامية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1052CabdHaqqDihlawi.MuqaddimaFiUsulHadith.Shamela0005988-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1052CabdHaqqDihlawi/1052CabdHaqqDihlawi.MuqaddimaFiUsulHadith/1052CabdHaqqDihlawi.MuqaddimaFiUsulHadith.Shamela0005988-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1052/1052CabdHaqqDihlawi.MuqaddimaFiUsulHadith.Shamela0005988-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1052CabdHaqqDihlawi/1052CabdHaqqDihlawi.MuqaddimaFiUsulHadith/1052CabdHaqqDihlawi.MuqaddimaFiUsulHadith.Shamela0005988-ara1",
+      "size_bytes": 49354,
+      "checksum_sha256": "ae0ad61a430d74500f27663809339638b1c1ebb5af9566c762852820403fbbd0",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "سلمان الحسيني الندوي | دار البشائر الإسلامية - بيروت - لبنان"
+    }
+  ]
+}

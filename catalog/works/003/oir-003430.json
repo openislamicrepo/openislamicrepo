@@ -1,0 +1,74 @@
+{
+  "id": "oir-003430",
+  "slug": "0616-muhibb-din-ukbari-sharh-diwan-mutanabbi",
+  "title": {
+    "canonical": "Sharh Diwan Mutanabbi",
+    "ar": "ديوان المتنبي"
+  },
+  "author": {
+    "canonical": "Muhibb al-Din al-Ukbari",
+    "ar": "محب الدين العكبري"
+  },
+  "aliases": [
+    "شرح ديوان المتنبي"
+  ],
+  "author_death_hijri": 616,
+  "author_death_ce": 1219,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0616MuhibbDinCukbari.SharhDiwanMutanabbi.JK006914-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0616MuhibbDinCukbari/0616MuhibbDinCukbari.SharhDiwanMutanabbi/0616MuhibbDinCukbari.SharhDiwanMutanabbi.JK006914-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0616/0616MuhibbDinCukbari.SharhDiwanMutanabbi.JK006914-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0616MuhibbDinCukbari/0616MuhibbDinCukbari.SharhDiwanMutanabbi/0616MuhibbDinCukbari.SharhDiwanMutanabbi.JK006914-ara1",
+      "size_bytes": 3554251,
+      "checksum_sha256": "eea0d9d92c35dc226e0fff800d2f6ca74671ab19cb1798c899b14d9f9212f69b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مصطفى السقا/إبراهيم الأبياري/عبد الحفيظ شلبي | بيروت | دار المعرفة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0616MuhibbDinCukbari.SharhDiwanMutanabbi.Shamela0006908-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0616MuhibbDinCukbari/0616MuhibbDinCukbari.SharhDiwanMutanabbi/0616MuhibbDinCukbari.SharhDiwanMutanabbi.Shamela0006908-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0616/0616MuhibbDinCukbari.SharhDiwanMutanabbi.Shamela0006908-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0616MuhibbDinCukbari/0616MuhibbDinCukbari.SharhDiwanMutanabbi/0616MuhibbDinCukbari.SharhDiwanMutanabbi.Shamela0006908-ara1",
+      "size_bytes": 3567249,
+      "checksum_sha256": "6d56750edeb1f504e6dc300feb7bb56e065f9ffea5858a8d5cded61aedeca530",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مصطفى السقا/إبراهيم الأبياري/عبد الحفيظ شلبي | دار المعرفة - بيروت"
+    }
+  ]
+}

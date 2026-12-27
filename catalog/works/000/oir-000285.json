@@ -1,0 +1,49 @@
+{
+  "id": "oir-000285",
+  "slug": "0200-yahya-ibn-bitriq-thulujiya",
+  "title": {
+    "canonical": "Thulujiya",
+    "ar": "ما استخرجه الاسكندر الأفروديسي من كتاب أرسطوطاليس المسمى ثولوجيا ومعناه الكلام في الربوبية"
+  },
+  "author": {
+    "canonical": "Yahya ibn al-Bitriq",
+    "ar": "يحيى بن البطريق"
+  },
+  "aliases": [],
+  "author_death_hijri": 200,
+  "author_death_ce": 816,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "philosophy",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0200YahyaIbnBitriq.Thulujiya.GRAR000066-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0200YahyaIbnBitriq/0200YahyaIbnBitriq.Thulujiya/0200YahyaIbnBitriq.Thulujiya.GRAR000066-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0200/0200YahyaIbnBitriq.Thulujiya.GRAR000066-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0200YahyaIbnBitriq/0200YahyaIbnBitriq.Thulujiya/0200YahyaIbnBitriq.Thulujiya.GRAR000066-ara1",
+      "size_bytes": 43947,
+      "checksum_sha256": "2116c09d855bc37b6ac310534fef1a48a34d151ba07f7b566efd375907c4b52f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/841196 | https://www.graeco-arabic-studies.org/single-text/text/endress-93.html"
+    }
+  ]
+}

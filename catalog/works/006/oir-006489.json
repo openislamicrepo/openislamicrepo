@@ -1,0 +1,72 @@
+{
+  "id": "oir-006489",
+  "slug": "1218-salih-fulani-qatf-thamar",
+  "title": {
+    "canonical": "Qatf Thamar",
+    "ar": "قطف الثمر في رفع أسانيد المنصنفات في الفنون والأثر"
+  },
+  "author": {
+    "canonical": "Salih Fulani",
+    "ar": "صالح بن محمد بن نوح بن عبد الله العمري المعروف بالفلاني المالكي"
+  },
+  "aliases": [],
+  "author_death_hijri": 1218,
+  "author_death_ce": 1803,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "bibliography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1218SalihFulani.QatfThamar.Shamela0010730-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1218SalihFulani/1218SalihFulani.QatfThamar/1218SalihFulani.QatfThamar.Shamela0010730-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1218/1218SalihFulani.QatfThamar.Shamela0010730-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1218SalihFulani/1218SalihFulani.QatfThamar/1218SalihFulani.QatfThamar.Shamela0010730-ara1.completed",
+      "size_bytes": 166159,
+      "checksum_sha256": "cd11712b80e302c491bb23c912acf2cd2040457bc130b0351690990d83920358",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/1107067720 | عامر حسن صبري | دار الشروق - مكة."
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1218SalihFulani.QatfThamar.JK000957-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1218SalihFulani/1218SalihFulani.QatfThamar/1218SalihFulani.QatfThamar.JK000957-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1218/1218SalihFulani.QatfThamar.JK000957-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1218SalihFulani/1218SalihFulani.QatfThamar/1218SalihFulani.QatfThamar.JK000957-ara1",
+      "size_bytes": 166372,
+      "checksum_sha256": "e541be24b362a174ffcd9566ab31f81371ba9743d0412c69c39b642784978c76",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عامر حسن صبري | مكة . | 1984م_1405هـ | دار الشروق"
+    }
+  ]
+}

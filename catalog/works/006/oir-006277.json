@@ -1,0 +1,49 @@
+{
+  "id": "oir-006277",
+  "slug": "1137-fadil-hindi-sharh-ayniyya",
+  "title": {
+    "canonical": "Sharh Ayniyya",
+    "ar": "شرح العينية الحميرية"
+  },
+  "author": {
+    "canonical": "Fadil Hindi",
+    "ar": "الفاضل الهندي"
+  },
+  "aliases": [],
+  "author_death_hijri": 1137,
+  "author_death_ce": 1725,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1137FadilHindi.SharhCayniyya.Shia004664-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1137FadilHindi/1137FadilHindi.SharhCayniyya/1137FadilHindi.SharhCayniyya.Shia004664-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1137/1137FadilHindi.SharhCayniyya.Shia004664-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1137FadilHindi/1137FadilHindi.SharhCayniyya/1137FadilHindi.SharhCayniyya.Shia004664-ara1",
+      "size_bytes": 1020278,
+      "checksum_sha256": "5b974b05dc861305c0ee9e09bda587d0e49fafdf37584666155195c7fd9b029d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "تحقيق : لجنة تحقيق / قدم له : الشيخ جعفر السبحاني | 1421"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "oir-005481",
+  "slug": "0910-ibn-abi-jumhur-ahsai-mudih-diraya",
+  "title": {
+    "canonical": "Mudih Diraya"
+  },
+  "author": {
+    "canonical": "Muhammad ibn Ali Ibn Abi Jumhur al-Ahsai",
+    "ar": "محمد بن علي ابن أبي جمهور الأحسائي"
+  },
+  "aliases": [],
+  "author_death_hijri": 910,
+  "author_death_ce": 1504,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0910IbnAbiJumhurAhsai.MudihDiraya.AOCP20251104114Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0910IbnAbiJumhurAhsai/0910IbnAbiJumhurAhsai.MudihDiraya/0910IbnAbiJumhurAhsai.MudihDiraya.AOCP20251104114Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0910/0910IbnAbiJumhurAhsai.MudihDiraya.AOCP20251104114Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0910IbnAbiJumhurAhsai/0910IbnAbiJumhurAhsai.MudihDiraya/0910IbnAbiJumhurAhsai.MudihDiraya.AOCP20251104114Vols-ara1",
+      "size_bytes": 1909528,
+      "checksum_sha256": "1b5eb7fb8e039a45239b26db1bbf855f1a67b208b7ee845312efffb81eb6c9bc",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "uncorrected_ocr": true
+    }
+  ]
+}

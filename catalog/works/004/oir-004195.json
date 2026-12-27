@@ -1,0 +1,98 @@
+{
+  "id": "oir-004195",
+  "slug": "0728-ibn-taymiyya-daqaiq-tafsir",
+  "title": {
+    "canonical": "Daqaiq Tafsir",
+    "ar": "دقائق التفسير الجامع لتفسير ابن تيمية"
+  },
+  "author": {
+    "canonical": "Taqi al-Din ibn Taymiyya",
+    "ar": "تقي الدين ابن تيمية",
+    "tr": "Takıyyüddin İbn Teymiyye"
+  },
+  "aliases": [
+    "دقائق التفسير"
+  ],
+  "author_death_hijri": 728,
+  "author_death_ce": 1328,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tafsir",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0728IbnTaymiyya.DaqaiqTafsir.JK000378-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0728IbnTaymiyya/0728IbnTaymiyya.DaqaiqTafsir/0728IbnTaymiyya.DaqaiqTafsir.JK000378-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0728/0728IbnTaymiyya.DaqaiqTafsir.JK000378-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0728IbnTaymiyya/0728IbnTaymiyya.DaqaiqTafsir/0728IbnTaymiyya.DaqaiqTafsir.JK000378-ara1",
+      "size_bytes": 858854,
+      "checksum_sha256": "f45d7c7604c4a09ce40b805a82324bb539bc3ff31a9bd373d14b36f1966f738b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. محمد السيد الجليند | دمشق | 1404 | مؤسسة علوم القرآن"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0728IbnTaymiyya.DaqaiqTafsir.Shamela0005487-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0728IbnTaymiyya/0728IbnTaymiyya.DaqaiqTafsir/0728IbnTaymiyya.DaqaiqTafsir.Shamela0005487-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0728/0728IbnTaymiyya.DaqaiqTafsir.Shamela0005487-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0728IbnTaymiyya/0728IbnTaymiyya.DaqaiqTafsir/0728IbnTaymiyya.DaqaiqTafsir.Shamela0005487-ara1",
+      "size_bytes": 852153,
+      "checksum_sha256": "24e4fd3a8930a3779ba877f616f196a267888c8ced83e0c6c9ccfbe4b445a34b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. محمد السيد الجليند | مؤسسة علوم القرآن - دمشق"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0728IbnTaymiyya.DaqaiqTafsir.Shia002642Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0728IbnTaymiyya/0728IbnTaymiyya.DaqaiqTafsir/0728IbnTaymiyya.DaqaiqTafsir.Shia002642Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0728/0728IbnTaymiyya.DaqaiqTafsir.Shia002642Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0728IbnTaymiyya/0728IbnTaymiyya.DaqaiqTafsir/0728IbnTaymiyya.DaqaiqTafsir.Shia002642Vols-ara1",
+      "size_bytes": 852864,
+      "checksum_sha256": "c95294d6583eb0484d1c35b75b8f638ade24e0e87b919b975d805975c9d0ff67",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. محمد السيد الجليند | 1404"
+    }
+  ]
+}

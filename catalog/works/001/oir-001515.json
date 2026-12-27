@@ -1,0 +1,49 @@
+{
+  "id": "oir-001515",
+  "slug": "0370-abu-mansur-azhari-maani-qiraat",
+  "title": {
+    "canonical": "Maani Qiraat",
+    "ar": "معاني القراءات للأزهري"
+  },
+  "author": {
+    "canonical": "Abu Mansur al-Azhari",
+    "ar": "أبو منصور الأزهري"
+  },
+  "aliases": [],
+  "author_death_hijri": 370,
+  "author_death_ce": 981,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "ulum-al-quran",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0370AbuMansurAzhari.MacaniQiraat.Shamela0008229-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0370AbuMansurAzhari/0370AbuMansurAzhari.MacaniQiraat/0370AbuMansurAzhari.MacaniQiraat.Shamela0008229-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0370/0370AbuMansurAzhari.MacaniQiraat.Shamela0008229-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0370AbuMansurAzhari/0370AbuMansurAzhari.MacaniQiraat/0370AbuMansurAzhari.MacaniQiraat.Shamela0008229-ara1",
+      "size_bytes": 977360,
+      "checksum_sha256": "2ef85772c1c08931abb3e1718959a962525dcdd52d31495da90357ef668a4616",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مركز البحوث في كلية الآداب - جامعة الملك سعود"
+    }
+  ]
+}

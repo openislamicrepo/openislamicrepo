@@ -1,0 +1,72 @@
+{
+  "id": "oir-005772",
+  "slug": "0963-abd-rahman-abu-fath-abbasi-maahid-tansis",
+  "title": {
+    "canonical": "Maahid Tansis",
+    "ar": "معاهد التنصيص على شواهد التلخيص"
+  },
+  "author": {
+    "canonical": "Abd Rahman Abu Fath Abbasi",
+    "ar": "عبد الرحيم بن أحمد العباسي"
+  },
+  "aliases": [],
+  "author_death_hijri": 963,
+  "author_death_ce": 1556,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0963CabdRahmanAbuFathCabbasi.MacahidTansis.JK001477-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0963CabdRahmanAbuFathCabbasi/0963CabdRahmanAbuFathCabbasi.MacahidTansis/0963CabdRahmanAbuFathCabbasi.MacahidTansis.JK001477-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0963/0963CabdRahmanAbuFathCabbasi.MacahidTansis.JK001477-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0963CabdRahmanAbuFathCabbasi/0963CabdRahmanAbuFathCabbasi.MacahidTansis/0963CabdRahmanAbuFathCabbasi.MacahidTansis.JK001477-ara1",
+      "size_bytes": 1195250,
+      "checksum_sha256": "c56bd6622fb45fb41d0f5002c7ac3e5e5d12b8af94817ce6fff39bed8394f30f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد محيي الدين عبد الحميد | بيروت | 1367هـ 1947م | عالم الكتب"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0963CabdRahmanAbuFathCabbasi.MacahidTansis.Shamela0006951-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0963CabdRahmanAbuFathCabbasi/0963CabdRahmanAbuFathCabbasi.MacahidTansis/0963CabdRahmanAbuFathCabbasi.MacahidTansis.Shamela0006951-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0963/0963CabdRahmanAbuFathCabbasi.MacahidTansis.Shamela0006951-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0963CabdRahmanAbuFathCabbasi/0963CabdRahmanAbuFathCabbasi.MacahidTansis/0963CabdRahmanAbuFathCabbasi.MacahidTansis.Shamela0006951-ara1",
+      "size_bytes": 1201264,
+      "checksum_sha256": "a794d35ef9b189caf7a04bd46fffa49a14c98ea61d05dda9d87662396d21e653",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد محيي الدين عبد الحميد | عالم الكتب - بيروت"
+    }
+  ]
+}

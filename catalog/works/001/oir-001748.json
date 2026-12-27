@@ -1,0 +1,72 @@
+{
+  "id": "oir-001748",
+  "slug": "0392-ibn-jinni-mawsili-uqud-hamz",
+  "title": {
+    "canonical": "Uqud Hamz",
+    "ar": "عقود الهمز"
+  },
+  "author": {
+    "canonical": "Ibn Jinni al-Mawsili",
+    "ar": "ابن جني الموصلي"
+  },
+  "aliases": [],
+  "author_death_hijri": 392,
+  "author_death_ce": 1002,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "grammar",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0392IbnJinniMawsili.CuqudHamz.JK006987-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0392IbnJinniMawsili/0392IbnJinniMawsili.CuqudHamz/0392IbnJinniMawsili.CuqudHamz.JK006987-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0392/0392IbnJinniMawsili.CuqudHamz.JK006987-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0392IbnJinniMawsili/0392IbnJinniMawsili.CuqudHamz/0392IbnJinniMawsili.CuqudHamz.JK006987-ara1",
+      "size_bytes": 5521,
+      "checksum_sha256": "7e99d16ed51ed10833ef04f0174af0903caadd862c54bb9f1e22c35220e428de",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مازن المبارك | دمشق | 1409هـ 1988م | دار الفكر"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0392IbnJinniMawsili.CuqudHamz.Shamela0006994-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0392IbnJinniMawsili/0392IbnJinniMawsili.CuqudHamz/0392IbnJinniMawsili.CuqudHamz.Shamela0006994-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0392/0392IbnJinniMawsili.CuqudHamz.Shamela0006994-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0392IbnJinniMawsili/0392IbnJinniMawsili.CuqudHamz/0392IbnJinniMawsili.CuqudHamz.Shamela0006994-ara1",
+      "size_bytes": 5591,
+      "checksum_sha256": "bf1c90230bcb86d2be2013f7cc5acc692ce292f5c94e7141589a10d2fc53bba1",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مازن المبارك | دار الفكر - دمشق"
+    }
+  ]
+}

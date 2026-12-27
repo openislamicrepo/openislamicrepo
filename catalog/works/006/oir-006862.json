@@ -1,0 +1,49 @@
+{
+  "id": "oir-006862",
+  "slug": "1324-fuad-afram-bustani-qamus-arabi-farsi",
+  "title": {
+    "canonical": "Qamus Arabi Farsi",
+    "ar": "فرهنگ ابجدى = المنجد الأبجدي"
+  },
+  "author": {
+    "canonical": "Fuad Afram Bustani",
+    "ar": "فؤاد افرام البستاني"
+  },
+  "aliases": [],
+  "author_death_hijri": 1324,
+  "author_death_ce": 1906,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1324FuadAframBustani.QamusCarabiFarsi.ShamAY0034691-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1324FuadAframBustani/1324FuadAframBustani.QamusCarabiFarsi/1324FuadAframBustani.QamusCarabiFarsi.ShamAY0034691-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1324/1324FuadAframBustani.QamusCarabiFarsi.ShamAY0034691-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1324FuadAframBustani/1324FuadAframBustani.QamusCarabiFarsi/1324FuadAframBustani.QamusCarabiFarsi.ShamAY0034691-ara1",
+      "size_bytes": 6808051,
+      "checksum_sha256": "7dbcc7596d5a0d7c963e1ea5adaadefa5d9ec475f0eeb8663acb9bd3b68090ce",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الإسلامية - طهران"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "oir-002994",
+  "slug": "0562-samani-tahbir",
+  "title": {
+    "canonical": "Tahbir",
+    "ar": "التحبير في المعجم الكبير"
+  },
+  "author": {
+    "canonical": "al-Samani",
+    "ar": "السمعاني"
+  },
+  "aliases": [
+    "التجبير في المعجم الكبير"
+  ],
+  "author_death_hijri": 562,
+  "author_death_ce": 1167,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0562Samcani.Tahbir.Shamela0001694-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0562Samcani/0562Samcani.Tahbir/0562Samcani.Tahbir.Shamela0001694-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0562/0562Samcani.Tahbir.Shamela0001694-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0562Samcani/0562Samcani.Tahbir/0562Samcani.Tahbir.Shamela0001694-ara1.completed",
+      "size_bytes": 1085446,
+      "checksum_sha256": "016b5dcd7e9051b35a45e3757bb2059a75fac9d1ee1d5b4b7c4d76910b110d50",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/4770493785 | منيرة ناجي سالم | رئاسة ديوان الأوقاف - بغداد"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0562Samcani.Tahbir.JK001322-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0562Samcani/0562Samcani.Tahbir/0562Samcani.Tahbir.JK001322-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0562/0562Samcani.Tahbir.JK001322-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0562Samcani/0562Samcani.Tahbir/0562Samcani.Tahbir.JK001322-ara1",
+      "size_bytes": 1060748,
+      "checksum_sha256": "fb58b91cb1877608c58e6cddc8d92df189481f88f1a014aa4dcccd7acdeba24c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "منيرة ناجي سالم | بغداد | 1395هـ- 1975م | رئاسة ديوان الأوقاف"
+    }
+  ]
+}

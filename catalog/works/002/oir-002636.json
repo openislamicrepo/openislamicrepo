@@ -1,0 +1,73 @@
+{
+  "id": "oir-002636",
+  "slug": "0491-ibn-muhammad-zaynabi-amali",
+  "title": {
+    "canonical": "Amali",
+    "ar": "تسعة مجالس من أمالي طراد بن محمد الزينبي"
+  },
+  "author": {
+    "canonical": "Ibn Muhammad Zaynabi",
+    "ar": "طراد بن محمد بن علي الهاشمي العباسي الزينبي، أبو الفوارس"
+  },
+  "aliases": [
+    "مجلس من إملاء أبي الفوارس الزينبي"
+  ],
+  "author_death_hijri": 491,
+  "author_death_ce": 1098,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0491IbnMuhammadZaynabi.Amali.Shamela0030725-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0491IbnMuhammadZaynabi/0491IbnMuhammadZaynabi.Amali/0491IbnMuhammadZaynabi.Amali.Shamela0030725-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0491/0491IbnMuhammadZaynabi.Amali.Shamela0030725-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0491IbnMuhammadZaynabi/0491IbnMuhammadZaynabi.Amali/0491IbnMuhammadZaynabi.Amali.Shamela0030725-ara1",
+      "size_bytes": 104345,
+      "checksum_sha256": "862cbdda87ffb36f62a8086e5afddbbeb4ce6fe6b0451cbbbdb742fef1203b51",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مخطوط نشر في برنامج جوامع الكلم المجاني التابع لموقع الشبكة الإسلامية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0491IbnMuhammadZaynabi.Amali.Shamela0012549-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0491IbnMuhammadZaynabi/0491IbnMuhammadZaynabi.Amali/0491IbnMuhammadZaynabi.Amali.Shamela0012549-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0491/0491IbnMuhammadZaynabi.Amali.Shamela0012549-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0491IbnMuhammadZaynabi/0491IbnMuhammadZaynabi.Amali/0491IbnMuhammadZaynabi.Amali.Shamela0012549-ara1",
+      "size_bytes": 14862,
+      "checksum_sha256": "a171aff00c83226e7c40e8d3a2d3a027e77608f452602296360030882bc1d0ca",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

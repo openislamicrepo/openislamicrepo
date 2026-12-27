@@ -1,0 +1,72 @@
+{
+  "id": "oir-000331",
+  "slug": "0215-akhfash-awsat-qawafi",
+  "title": {
+    "canonical": "Qawafi",
+    "ar": "القوافي للأخفش الأوسط"
+  },
+  "author": {
+    "canonical": "Akhfash Awsat",
+    "ar": "أبو الحسن المجاشعي بالولاء، البلخي ثم البصري"
+  },
+  "aliases": [
+    "القوافي"
+  ],
+  "author_death_hijri": 215,
+  "author_death_ce": 830,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0215AkhfashAwsat.Qawafi.JK010737-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0215AkhfashAwsat/0215AkhfashAwsat.Qawafi/0215AkhfashAwsat.Qawafi.JK010737-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0215/0215AkhfashAwsat.Qawafi.JK010737-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0215AkhfashAwsat/0215AkhfashAwsat.Qawafi/0215AkhfashAwsat.Qawafi.JK010737-ara1",
+      "size_bytes": 101940,
+      "checksum_sha256": "7ab1602dc8236ce154133cd99e223dec9ade1d56186f3a017d541a724890149c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0215AkhfashAwsat.Qawafi.Shamela0000737-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0215AkhfashAwsat/0215AkhfashAwsat.Qawafi/0215AkhfashAwsat.Qawafi.Shamela0000737-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0215/0215AkhfashAwsat.Qawafi.Shamela0000737-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0215AkhfashAwsat/0215AkhfashAwsat.Qawafi/0215AkhfashAwsat.Qawafi.Shamela0000737-ara1",
+      "size_bytes": 102224,
+      "checksum_sha256": "5ee307faaf975ea7f45113e9e52824e3133f84d02b1726278498c4774b23ea2d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

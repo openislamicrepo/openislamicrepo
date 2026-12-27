@@ -1,0 +1,70 @@
+{
+  "id": "oir-000874",
+  "slug": "0296-muhammad-ibn-jarrah-waraqa",
+  "title": {
+    "canonical": "Waraqa",
+    "ar": "الورقة"
+  },
+  "author": {
+    "canonical": "Muhammad Ibn Jarrah",
+    "ar": "أبو عبد الله محمد بن داود بن الجراح"
+  },
+  "aliases": [],
+  "author_death_hijri": 296,
+  "author_death_ce": 909,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0296MuhammadIbnJarrah.Waraqa.Shamela0000618-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0296MuhammadIbnJarrah/0296MuhammadIbnJarrah.Waraqa/0296MuhammadIbnJarrah.Waraqa.Shamela0000618-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0296/0296MuhammadIbnJarrah.Waraqa.Shamela0000618-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0296MuhammadIbnJarrah/0296MuhammadIbnJarrah.Waraqa/0296MuhammadIbnJarrah.Waraqa.Shamela0000618-ara1.completed",
+      "size_bytes": 153199,
+      "checksum_sha256": "e9744de67c952dd48b053f6519d4e1285226af9bce01d3079207f8cc92bc89a7",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0296MuhammadIbnJarrah.Waraqa.JK010618-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0296MuhammadIbnJarrah/0296MuhammadIbnJarrah.Waraqa/0296MuhammadIbnJarrah.Waraqa.JK010618-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0296/0296MuhammadIbnJarrah.Waraqa.JK010618-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0296MuhammadIbnJarrah/0296MuhammadIbnJarrah.Waraqa/0296MuhammadIbnJarrah.Waraqa.JK010618-ara1",
+      "size_bytes": 152844,
+      "checksum_sha256": "9aeb9fad32bec79cea3dc8b59541df8be304b2a5b780b0221efc095f7ddd8e96",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "oir-006198",
+  "slug": "1102-nur-din-yusi-zahr-akam",
+  "title": {
+    "canonical": "Zahr Akam",
+    "ar": "زهر الأكم في الأمثال و الحكم"
+  },
+  "author": {
+    "canonical": "Nur Din Yusi",
+    "ar": "الحسن بن مسعود بن محمد، أبو علي، نور الدين اليوسي"
+  },
+  "aliases": [],
+  "author_death_hijri": 1102,
+  "author_death_ce": 1691,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1102NurDinYusi.ZahrAkam.JK010766-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1102NurDinYusi/1102NurDinYusi.ZahrAkam/1102NurDinYusi.ZahrAkam.JK010766-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1102/1102NurDinYusi.ZahrAkam.JK010766-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1102NurDinYusi/1102NurDinYusi.ZahrAkam/1102NurDinYusi.ZahrAkam.JK010766-ara1",
+      "size_bytes": 1986346,
+      "checksum_sha256": "9e9a10b72fa9a337c494c95f0d4e041299453fa82ee703a656ba7b4a473f8822",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1102NurDinYusi.ZahrAkam.Shamela0007414-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1102NurDinYusi/1102NurDinYusi.ZahrAkam/1102NurDinYusi.ZahrAkam.Shamela0007414-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1102/1102NurDinYusi.ZahrAkam.Shamela0007414-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1102NurDinYusi/1102NurDinYusi.ZahrAkam/1102NurDinYusi.ZahrAkam.Shamela0007414-ara1",
+      "size_bytes": 1994940,
+      "checksum_sha256": "a537cbabd1249dfdccdf1ac5cb786eac4eb14e9027b61b0ef40b708ffc666f31",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د محمد حجي، د محمد الأخضر | الشركة الجديدة - دار الثقافة، الدار البيضاء - المغرب"
+    }
+  ]
+}

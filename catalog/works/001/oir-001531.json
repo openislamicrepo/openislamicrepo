@@ -1,0 +1,72 @@
+{
+  "id": "oir-001531",
+  "slug": "0371-ahmad-jurjani-itiqad-aimmat-hadith",
+  "title": {
+    "canonical": "Itiqad Aimmat Hadith",
+    "ar": "اعتقاد أئمة الحديث"
+  },
+  "author": {
+    "canonical": "Ahmad Jurjani",
+    "ar": "أبو بكر أحمد بن إبراهيم بن إسماعيل بن العباس بن مرداس الإسماعيلي الجرجاني"
+  },
+  "aliases": [],
+  "author_death_hijri": 371,
+  "author_death_ce": 982,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0371AhmadJurjani.IctiqadAimmatHadith.JK000356-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0371AhmadJurjani/0371AhmadJurjani.IctiqadAimmatHadith/0371AhmadJurjani.IctiqadAimmatHadith.JK000356-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0371/0371AhmadJurjani.IctiqadAimmatHadith.JK000356-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0371AhmadJurjani/0371AhmadJurjani.IctiqadAimmatHadith/0371AhmadJurjani.IctiqadAimmatHadith.JK000356-ara1",
+      "size_bytes": 25864,
+      "checksum_sha256": "a69183e2f656f47b92cc07dc1db03fdcfbc28d0ee5f6df93744427f9775fff90",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد بن عبد الرحمن الخميس | الرياض | 1412هـ | دار العاصمة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0371AhmadJurjani.IctiqadAimmatHadith.Shamela0010472-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0371AhmadJurjani/0371AhmadJurjani.IctiqadAimmatHadith/0371AhmadJurjani.IctiqadAimmatHadith.Shamela0010472-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0371/0371AhmadJurjani.IctiqadAimmatHadith.Shamela0010472-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0371AhmadJurjani/0371AhmadJurjani.IctiqadAimmatHadith/0371AhmadJurjani.IctiqadAimmatHadith.Shamela0010472-ara1",
+      "size_bytes": 26634,
+      "checksum_sha256": "c108de5ddba04e37869ea173a0d1eed596fb035a6340696d9a4671bae4743cfd",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد بن عبد الرحمن الخميس | دار العاصمة - الرياض"
+    }
+  ]
+}

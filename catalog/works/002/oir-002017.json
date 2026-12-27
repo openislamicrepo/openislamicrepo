@@ -1,0 +1,49 @@
+{
+  "id": "oir-002017",
+  "slug": "0420-ibn-muhammad-ibn-fadala-fawaid",
+  "title": {
+    "canonical": "Fawaid",
+    "ar": "فوائد أبي علي بن فضالة"
+  },
+  "author": {
+    "canonical": "Ibn Muhammad Ibn Fadala",
+    "ar": "عبد الرحمن بن محمد بن أحمد بن فضالة (رافضي جلد)"
+  },
+  "aliases": [],
+  "author_death_hijri": 420,
+  "author_death_ce": 1029,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0420IbnMuhammadIbnFadala.Fawaid.Shamela0029750-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0420IbnMuhammadIbnFadala/0420IbnMuhammadIbnFadala.Fawaid/0420IbnMuhammadIbnFadala.Fawaid.Shamela0029750-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0420/0420IbnMuhammadIbnFadala.Fawaid.Shamela0029750-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0420IbnMuhammadIbnFadala/0420IbnMuhammadIbnFadala.Fawaid/0420IbnMuhammadIbnFadala.Fawaid.Shamela0029750-ara1",
+      "size_bytes": 21971,
+      "checksum_sha256": "6407edf3f3768ea9492acc867546215ec3ba248a76b4d98da24bff3203ea0cda",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مخطوط نشر في برنامج جوامع الكلم المجاني التابع لموقع الشبكة الإسلامية"
+    }
+  ]
+}

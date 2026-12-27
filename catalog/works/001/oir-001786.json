@@ -1,0 +1,74 @@
+{
+  "id": "oir-001786",
+  "slug": "0395-ibn-manda-muhammad-fawaid",
+  "title": {
+    "canonical": "Fawaid",
+    "ar": "الفوائد لابن منده"
+  },
+  "author": {
+    "canonical": "Ibn Manda Muhammad",
+    "ar": "أبو عبد الله محمد بن إسحاق بن محمد بن يحيى بن منده العبدي"
+  },
+  "aliases": [
+    "الفوائد"
+  ],
+  "author_death_hijri": 395,
+  "author_death_ce": 1005,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0395IbnMandaMuhammad.Fawaid.JK000587-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0395IbnMandaMuhammad/0395IbnMandaMuhammad.Fawaid/0395IbnMandaMuhammad.Fawaid.JK000587-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0395/0395IbnMandaMuhammad.Fawaid.JK000587-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0395IbnMandaMuhammad/0395IbnMandaMuhammad.Fawaid/0395IbnMandaMuhammad.Fawaid.JK000587-ara1",
+      "size_bytes": 39215,
+      "checksum_sha256": "d7b696908fb285fd4e5e89d2ea4706a6274d026e9a73424804c3130c38b6c30a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مجدي السيد إبراهيم | القاهرة | مكتبة القرآن"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0395IbnMandaMuhammad.Fawaid.Shamela0009347-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0395IbnMandaMuhammad/0395IbnMandaMuhammad.Fawaid/0395IbnMandaMuhammad.Fawaid.Shamela0009347-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0395/0395IbnMandaMuhammad.Fawaid.Shamela0009347-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0395IbnMandaMuhammad/0395IbnMandaMuhammad.Fawaid/0395IbnMandaMuhammad.Fawaid.Shamela0009347-ara1",
+      "size_bytes": 39774,
+      "checksum_sha256": "b0df641f7abe93dfb596efce0730d76a8663edc15f4118b05c428422f527e683",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مجدي السيد إبراهيم | مكتبة القرآن - القاهرة"
+    }
+  ]
+}

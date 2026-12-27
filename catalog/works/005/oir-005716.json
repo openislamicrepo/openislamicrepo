@@ -1,0 +1,49 @@
+{
+  "id": "oir-005716",
+  "slug": "0945-shams-din-dawudi-tabaqat-mufassirin",
+  "title": {
+    "canonical": "Tabaqat Mufassirin",
+    "ar": "طبقات المفسرين"
+  },
+  "author": {
+    "canonical": "al-Dawudi",
+    "ar": "الداوودي"
+  },
+  "aliases": [],
+  "author_death_hijri": 945,
+  "author_death_ce": 1538,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0945ShamsDinDawudi.TabaqatMufassirin.Shamela0027084-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0945ShamsDinDawudi/0945ShamsDinDawudi.TabaqatMufassirin/0945ShamsDinDawudi.TabaqatMufassirin.Shamela0027084-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0945/0945ShamsDinDawudi.TabaqatMufassirin.Shamela0027084-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0945ShamsDinDawudi/0945ShamsDinDawudi.TabaqatMufassirin/0945ShamsDinDawudi.TabaqatMufassirin.Shamela0027084-ara1.mARkdown",
+      "size_bytes": 1433489,
+      "checksum_sha256": "d9c8d3d0f6e3748b82350fa8a333412742c4832ca55890848e19da840bc64048",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/1107150478 | دار الكتب العلمية - بيروت"
+    }
+  ]
+}

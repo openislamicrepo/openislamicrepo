@@ -1,0 +1,70 @@
+{
+  "id": "oir-000150",
+  "slug": "0021-amr-zubaydi-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "ar": "ديوان عمرو بن معدي كرب"
+  },
+  "author": {
+    "canonical": "Amr Zubaydi",
+    "ar": "عمرو بن معدي كرب"
+  },
+  "aliases": [],
+  "author_death_hijri": 21,
+  "author_death_ce": 642,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0021CamrZubaydi.Diwan.JK007536-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0021CamrZubaydi/0021CamrZubaydi.Diwan/0021CamrZubaydi.Diwan.JK007536-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0021/0021CamrZubaydi.Diwan.JK007536-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0021CamrZubaydi/0021CamrZubaydi.Diwan/0021CamrZubaydi.Diwan.JK007536-ara1",
+      "size_bytes": 10996,
+      "checksum_sha256": "76f6e869c8cf4c644aa933878687f10b036be30cdeeb939b347811053f07f3eb",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0021CamrZubaydi.Diwan.ShamAY0037905-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0021CamrZubaydi/0021CamrZubaydi.Diwan/0021CamrZubaydi.Diwan.ShamAY0037905-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0021/0021CamrZubaydi.Diwan.ShamAY0037905-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0021CamrZubaydi/0021CamrZubaydi.Diwan/0021CamrZubaydi.Diwan.ShamAY0037905-ara1",
+      "size_bytes": 11002,
+      "checksum_sha256": "c5f6789558e463f1be3c748ad91a80ffb4989671d00af0bfb02d73d17c7a5f2a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

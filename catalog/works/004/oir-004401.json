@@ -1,0 +1,49 @@
+{
+  "id": "oir-004401",
+  "slug": "0743-diwani-rawdat-taqrir",
+  "title": {
+    "canonical": "Rawdat Taqrir",
+    "ar": "روضة التقرير في اختلاف القراءات بين الإرشاد والتيسير"
+  },
+  "author": {
+    "canonical": "Diwani",
+    "ar": "علي بن أبي محمد بن أبي سعد بن الحسن الواسطي المعروف بالديواني (663 - 743 ه)"
+  },
+  "aliases": [],
+  "author_death_hijri": 743,
+  "author_death_ce": 1342,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "ulum-al-quran",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0743Diwani.RawdatTaqrir.Sham19Y0145211-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0743Diwani/0743Diwani.RawdatTaqrir/0743Diwani.RawdatTaqrir.Sham19Y0145211-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0743/0743Diwani.RawdatTaqrir.Sham19Y0145211-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0743Diwani/0743Diwani.RawdatTaqrir/0743Diwani.RawdatTaqrir.Sham19Y0145211-ara1",
+      "size_bytes": 57027,
+      "checksum_sha256": "4ede72f5cec377020ce11056b59311b2bc7e511f7f3bd4c11ad27a3f2690840f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الأولى، 1432 ه - 2011 م | دار العاصمة للنشر والتوزيع، الرياض - المملكة العربية السعودية"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "oir-004339",
+  "slug": "0733-ibn-jamaa-badr-din-hamawi-manhal-rawi",
+  "title": {
+    "canonical": "Manhal Rawi",
+    "ar": "المنهل الروي"
+  },
+  "author": {
+    "canonical": "Ibn Jamaa Badr Din Hamawi",
+    "ar": "أبو عبد الله، محمد بن إبراهيم بن سعد الله بن جماعة الكناني الحموي الشافعي، بدر الدين"
+  },
+  "aliases": [
+    "المنهل الروي في مختصر علوم الحديث النبوي"
+  ],
+  "author_death_hijri": 733,
+  "author_death_ce": 1333,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0733IbnJamacaBadrDinHamawi.ManhalRawi.JK000745-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0733IbnJamacaBadrDinHamawi/0733IbnJamacaBadrDinHamawi.ManhalRawi/0733IbnJamacaBadrDinHamawi.ManhalRawi.JK000745-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0733/0733IbnJamacaBadrDinHamawi.ManhalRawi.JK000745-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0733IbnJamacaBadrDinHamawi/0733IbnJamacaBadrDinHamawi.ManhalRawi/0733IbnJamacaBadrDinHamawi.ManhalRawi.JK000745-ara1",
+      "size_bytes": 221916,
+      "checksum_sha256": "71cf01cc673750d20d339026e28d81c0eda95a2425a357b7117b51a5b70cebeb",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. محيي الدين عبد الرحمن رمضان | دمشق | 1406 | دار الفكر"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0733IbnJamacaBadrDinHamawi.ManhalRawi.Shamela0005959-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0733IbnJamacaBadrDinHamawi/0733IbnJamacaBadrDinHamawi.ManhalRawi/0733IbnJamacaBadrDinHamawi.ManhalRawi.Shamela0005959-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0733/0733IbnJamacaBadrDinHamawi.ManhalRawi.Shamela0005959-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0733IbnJamacaBadrDinHamawi/0733IbnJamacaBadrDinHamawi.ManhalRawi/0733IbnJamacaBadrDinHamawi.ManhalRawi.Shamela0005959-ara1",
+      "size_bytes": 222379,
+      "checksum_sha256": "264692a95eb5e0f8bfe83168d283a3c5ab78a55ac978ff1828a6641f17423850",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. محيي الدين عبد الرحمن رمضان | دار الفكر - دمشق"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "oir-004501",
+  "slug": "0749-ibn-akfani-sinjari-nukhab-dhakhair",
+  "title": {
+    "canonical": "Nukhab Dhakhair",
+    "ar": "نخب الذخائر في أحوال الجواهر"
+  },
+  "author": {
+    "canonical": "Ibn al-Akfani",
+    "ar": "ابن الأكفاني"
+  },
+  "aliases": [],
+  "author_death_hijri": 749,
+  "author_death_ce": 1348,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0749IbnAkfaniSinjari.NukhabDhakhair.Shamela0000693-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0749IbnAkfaniSinjari/0749IbnAkfaniSinjari.NukhabDhakhair/0749IbnAkfaniSinjari.NukhabDhakhair.Shamela0000693-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0749/0749IbnAkfaniSinjari.NukhabDhakhair.Shamela0000693-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0749IbnAkfaniSinjari/0749IbnAkfaniSinjari.NukhabDhakhair/0749IbnAkfaniSinjari.NukhabDhakhair.Shamela0000693-ara1",
+      "size_bytes": 38095,
+      "checksum_sha256": "9b5fc54f3276a80f2025ac7eaf6dc6573ae8b756872d6a33745d0624da9c36b3",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

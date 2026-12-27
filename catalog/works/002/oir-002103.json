@@ -1,0 +1,48 @@
+{
+  "id": "oir-002103",
+  "slug": "0429-abu-mansur-thaalibi-lutf",
+  "title": {
+    "canonical": "Lutf",
+    "ar": "اللطف واللطائف"
+  },
+  "author": {
+    "canonical": "al-Thaalibi",
+    "ar": "الثعالبي"
+  },
+  "aliases": [],
+  "author_death_hijri": 429,
+  "author_death_ce": 1038,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0429AbuMansurThacalibi.Lutf.Shamela0000595-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0429AbuMansurThacalibi/0429AbuMansurThacalibi.Lutf/0429AbuMansurThacalibi.Lutf.Shamela0000595-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0429/0429AbuMansurThacalibi.Lutf.Shamela0000595-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0429AbuMansurThacalibi/0429AbuMansurThacalibi.Lutf/0429AbuMansurThacalibi.Lutf.Shamela0000595-ara1.completed",
+      "size_bytes": 117426,
+      "checksum_sha256": "7ba8d3c01e83c5282b45b0337deadb032cb5c43eeb9d22b45369378e9f0c7f6d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

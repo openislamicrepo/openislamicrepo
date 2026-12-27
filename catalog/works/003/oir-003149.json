@@ -1,0 +1,72 @@
+{
+  "id": "oir-003149",
+  "slug": "0581-abu-qasim-suhayli-faraid",
+  "title": {
+    "canonical": "Faraid",
+    "ar": "الفرائض وشرح آيات الوصية"
+  },
+  "author": {
+    "canonical": "Abu al-Qasim al-Suhayli",
+    "ar": "أبو القاسم السهيلي"
+  },
+  "aliases": [],
+  "author_death_hijri": 581,
+  "author_death_ce": 1185,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0581AbuQasimSuhayli.Faraid.JK000301-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0581AbuQasimSuhayli/0581AbuQasimSuhayli.Faraid/0581AbuQasimSuhayli.Faraid.JK000301-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0581/0581AbuQasimSuhayli.Faraid.JK000301-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0581AbuQasimSuhayli/0581AbuQasimSuhayli.Faraid/0581AbuQasimSuhayli.Faraid.JK000301-ara1",
+      "size_bytes": 171820,
+      "checksum_sha256": "0802d2f5c3c36e1821794a203e829f71ba8cbc33b09271cc9eb978e63dcdac91",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. محمد إبراهيم البنا | مكة المكرمة | 1405 | المكتبة الفيصلية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0581AbuQasimSuhayli.Faraid.Shamela0006251-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0581AbuQasimSuhayli/0581AbuQasimSuhayli.Faraid/0581AbuQasimSuhayli.Faraid.Shamela0006251-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0581/0581AbuQasimSuhayli.Faraid.Shamela0006251-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0581AbuQasimSuhayli/0581AbuQasimSuhayli.Faraid/0581AbuQasimSuhayli.Faraid.Shamela0006251-ara1",
+      "size_bytes": 170539,
+      "checksum_sha256": "40794d1475035ed5492a7d5d8bac6e0b8f5c35a85dd1deab6ffcbb80b43a2e02",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. محمد إبراهيم البنا | المكتبة الفيصلية - مكة المكرمة"
+    }
+  ]
+}

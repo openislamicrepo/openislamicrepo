@@ -1,0 +1,48 @@
+{
+  "id": "oir-005673",
+  "slug": "0927-shaykh-ammi-said-jawabat",
+  "title": {
+    "canonical": "Jawabat",
+    "ar": "جوابات الشيخ عمي سعيد تحقيق محمد بوكراع"
+  },
+  "author": {
+    "canonical": "Shaykh Ammi Said",
+    "ar": "شيخ عمي سعيد"
+  },
+  "aliases": [],
+  "author_death_hijri": 927,
+  "author_death_ce": 1521,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0927ShaykhCammiSacid.Jawabat.ShamIbadiyya0000511-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0927ShaykhCammiSacid/0927ShaykhCammiSacid.Jawabat/0927ShaykhCammiSacid.Jawabat.ShamIbadiyya0000511-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0927/0927ShaykhCammiSacid.Jawabat.ShamIbadiyya0000511-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0927ShaykhCammiSacid/0927ShaykhCammiSacid.Jawabat/0927ShaykhCammiSacid.Jawabat.ShamIbadiyya0000511-ara1",
+      "size_bytes": 241157,
+      "checksum_sha256": "46b9c651887e9797da7e6f1d1f147883644f39cc9540834702fddf34031dbd27",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

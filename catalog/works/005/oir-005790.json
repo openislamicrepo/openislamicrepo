@@ -1,0 +1,73 @@
+{
+  "id": "oir-005790",
+  "slug": "0965-shahid-thani-tamhid-qawaid",
+  "title": {
+    "canonical": "Tamhid Qawaid",
+    "ar": "تمهيد القواعد"
+  },
+  "author": {
+    "canonical": "Shahid Thani",
+    "ar": "الشهيد الثاني"
+  },
+  "aliases": [
+    "تمهيد القواعد الأصولية و العربية"
+  ],
+  "author_death_hijri": 965,
+  "author_death_ce": 1558,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0965ShahidThani.TamhidQawacid.Rafed001344-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0965ShahidThani/0965ShahidThani.TamhidQawacid/0965ShahidThani.TamhidQawacid.Rafed001344-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0965/0965ShahidThani.TamhidQawacid.Rafed001344-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0965ShahidThani/0965ShahidThani.TamhidQawacid/0965ShahidThani.TamhidQawacid.Rafed001344-ara1.completed",
+      "size_bytes": 871585,
+      "checksum_sha256": "2c8b81d7f8017841b0e37e4af62141d5c61bdc37b33008ce8e2eb52c39b13588",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/39828904 | مكتب الإعلام الإسلامي , 1995"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0965ShahidThani.TamhidQawacid.Masaha001151-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0965ShahidThani/0965ShahidThani.TamhidQawacid/0965ShahidThani.TamhidQawacid.Masaha001151-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0965/0965ShahidThani.TamhidQawacid.Masaha001151-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0965ShahidThani/0965ShahidThani.TamhidQawacid/0965ShahidThani.TamhidQawacid.Masaha001151-ara1",
+      "size_bytes": 1182432,
+      "checksum_sha256": "f89ab3213838d0314002b6dbd928519400867d57d161fd043b38566f0d671790",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

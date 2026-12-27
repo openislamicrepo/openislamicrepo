@@ -1,0 +1,72 @@
+{
+  "id": "oir-005693",
+  "slug": "0938-ibn-ali-balawi-thabat",
+  "title": {
+    "canonical": "Thabat",
+    "ar": "ثبت"
+  },
+  "author": {
+    "canonical": "al-Balawi",
+    "ar": "البلوي"
+  },
+  "aliases": [],
+  "author_death_hijri": 938,
+  "author_death_ce": 1532,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "bibliography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0938IbnCaliBalawi.Thabat.Shamela0010736BK1-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0938IbnCaliBalawi/0938IbnCaliBalawi.Thabat/0938IbnCaliBalawi.Thabat.Shamela0010736BK1-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0938/0938IbnCaliBalawi.Thabat.Shamela0010736BK1-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0938IbnCaliBalawi/0938IbnCaliBalawi.Thabat/0938IbnCaliBalawi.Thabat.Shamela0010736BK1-ara1.mARkdown",
+      "size_bytes": 523287,
+      "checksum_sha256": "4676d91e714aebac80ff170d63e2426ee4cbc6c12c8aef9c1f2f8fb5609352db",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/4770110924 | عبد الله العمراني | دار الغرب الاسلامي - بيروت/ لبنان"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0938IbnCaliBalawi.Thabat.JK001251BK1-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0938IbnCaliBalawi/0938IbnCaliBalawi.Thabat/0938IbnCaliBalawi.Thabat.JK001251BK1-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0938/0938IbnCaliBalawi.Thabat.JK001251BK1-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0938IbnCaliBalawi/0938IbnCaliBalawi.Thabat/0938IbnCaliBalawi.Thabat.JK001251BK1-ara1",
+      "size_bytes": 523159,
+      "checksum_sha256": "e63cec10fdaf8afda325654df92bdc6a13e513767a132539e7dee19157b4a45e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الله العمراني | بيروت/ لبنان | 1403هـ | دار الغرب الاسلامي"
+    }
+  ]
+}

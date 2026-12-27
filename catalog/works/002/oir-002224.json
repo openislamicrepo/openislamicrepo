@@ -1,0 +1,97 @@
+{
+  "id": "oir-002224",
+  "slug": "0441-ibn-ali-suri-fawaid-muntaqat",
+  "title": {
+    "canonical": "Fawaid Muntaqat",
+    "ar": "الفوائد المنتقاة والغرائب الحسان عن الشيوخ الكوفيين"
+  },
+  "author": {
+    "canonical": "Ibn Ali al-Suri",
+    "ar": "ابن علي السوري"
+  },
+  "aliases": [
+    "الفوائد المنتقاة"
+  ],
+  "author_death_hijri": 441,
+  "author_death_ce": 1049,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0441IbnCaliSuri.FawaidMuntaqat.JK000605-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0441IbnCaliSuri/0441IbnCaliSuri.FawaidMuntaqat/0441IbnCaliSuri.FawaidMuntaqat.JK000605-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0441/0441IbnCaliSuri.FawaidMuntaqat.JK000605-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0441IbnCaliSuri/0441IbnCaliSuri.FawaidMuntaqat/0441IbnCaliSuri.FawaidMuntaqat.JK000605-ara1",
+      "size_bytes": 61906,
+      "checksum_sha256": "5e3edaac4489d8bb23d7d29fbf9d93988b2670678263dc138f61d5c9d3d45f4c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. عمر عبدالسلام تدمري | بيروت | 1407 | دار الكتاب العربي"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0441IbnCaliSuri.FawaidMuntaqat.Shamela0005693-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0441IbnCaliSuri/0441IbnCaliSuri.FawaidMuntaqat/0441IbnCaliSuri.FawaidMuntaqat.Shamela0005693-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0441/0441IbnCaliSuri.FawaidMuntaqat.Shamela0005693-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0441IbnCaliSuri/0441IbnCaliSuri.FawaidMuntaqat/0441IbnCaliSuri.FawaidMuntaqat.Shamela0005693-ara1",
+      "size_bytes": 62287,
+      "checksum_sha256": "ba420a6b8e9a2afdf1ca61e3f112bea87007f7d7d9d22023f0253ffb72c47d25",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. عمر عبد السلام تدمري | دار الكتاب العربي - بيروت"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0441IbnCaliSuri.FawaidMuntaqat.Shia002100-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0441IbnCaliSuri/0441IbnCaliSuri.FawaidMuntaqat/0441IbnCaliSuri.FawaidMuntaqat.Shia002100-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0441/0441IbnCaliSuri.FawaidMuntaqat.Shia002100-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0441IbnCaliSuri/0441IbnCaliSuri.FawaidMuntaqat/0441IbnCaliSuri.FawaidMuntaqat.Shia002100-ara1",
+      "size_bytes": 95354,
+      "checksum_sha256": "692e95c711b675651d9837f68a023b30ad2495ad5c9a3f8c3e41cd53a0173ff6",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عمر عبد السلام تدمري | 1407 - 1987 م"
+    }
+  ]
+}

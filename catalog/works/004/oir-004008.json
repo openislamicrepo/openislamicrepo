@@ -1,0 +1,49 @@
+{
+  "id": "oir-004008",
+  "slug": "0697-kazaruni-maqama-fi-qawaid-baghdad",
+  "title": {
+    "canonical": "Maqama Fi Qawaid Baghdad"
+  },
+  "author": {
+    "canonical": "al-Kazaruni",
+    "ar": "الكازروني"
+  },
+  "aliases": [],
+  "author_death_hijri": 697,
+  "author_death_ce": 1298,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0697Kazaruni.MaqamaFiQawacidBaghdad.Kraken22060217014103-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0697Kazaruni/0697Kazaruni.MaqamaFiQawacidBaghdad/0697Kazaruni.MaqamaFiQawacidBaghdad.Kraken22060217014103-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0697/0697Kazaruni.MaqamaFiQawacidBaghdad.Kraken22060217014103-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0697Kazaruni/0697Kazaruni.MaqamaFiQawacidBaghdad/0697Kazaruni.MaqamaFiQawacidBaghdad.Kraken22060217014103-ara1",
+      "size_bytes": 69592,
+      "checksum_sha256": "22674c3c8fa37cea7a51c5ae75af9513c51d09621bfa6a4606a6248f40ee75dc",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/48385123",
+      "uncorrected_ocr": true
+    }
+  ]
+}

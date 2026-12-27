@@ -1,0 +1,73 @@
+{
+  "id": "oir-002483",
+  "slug": "0463-khatib-baghdadi-taqyid-ilm",
+  "title": {
+    "canonical": "Taqyid Ilm",
+    "ar": "تقييد العلم للخطيب البغدادي"
+  },
+  "author": {
+    "canonical": "al-Khatib al-Baghdadi",
+    "ar": "الخطيب البغدادي",
+    "tr": "Hatîb el-Bağdâdî"
+  },
+  "aliases": [],
+  "author_death_hijri": 463,
+  "author_death_ce": 1071,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tasawwuf",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0463KhatibBaghdadi.TaqyidCilm.JK000627-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0463KhatibBaghdadi/0463KhatibBaghdadi.TaqyidCilm/0463KhatibBaghdadi.TaqyidCilm.JK000627-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0463/0463KhatibBaghdadi.TaqyidCilm.JK000627-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0463KhatibBaghdadi/0463KhatibBaghdadi.TaqyidCilm/0463KhatibBaghdadi.TaqyidCilm.JK000627-ara1",
+      "size_bytes": 253785,
+      "checksum_sha256": "a3565aaeba63920d6a4ed0a1b4b86624ac49725c41fb517f6de6ac4be302b80e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دار إحياء السنة النبوية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0463KhatibBaghdadi.TaqyidCilm.Shamela0013089-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0463KhatibBaghdadi/0463KhatibBaghdadi.TaqyidCilm/0463KhatibBaghdadi.TaqyidCilm.Shamela0013089-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0463/0463KhatibBaghdadi.TaqyidCilm.Shamela0013089-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0463KhatibBaghdadi/0463KhatibBaghdadi.TaqyidCilm/0463KhatibBaghdadi.TaqyidCilm.Shamela0013089-ara1",
+      "size_bytes": 269203,
+      "checksum_sha256": "9d4e8b62b8654572ceafa1a702eeba20a46683ebc4b675044e9961d0ffcca2c5",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "إحياء السنة النبوية - بيروت"
+    }
+  ]
+}

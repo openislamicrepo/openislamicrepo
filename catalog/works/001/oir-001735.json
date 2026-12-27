@@ -1,0 +1,72 @@
+{
+  "id": "oir-001735",
+  "slug": "0390-ibn-abd-allah-askari-hathth-ala-talab-ilm",
+  "title": {
+    "canonical": "Hathth Ala Talab Ilm",
+    "ar": "الحث على طلب العلم والاجتهاد في جمعه"
+  },
+  "author": {
+    "canonical": "Ibn Abd Allah Askari",
+    "ar": "أبو هلال الحسن بن عبد الله العسكري"
+  },
+  "aliases": [],
+  "author_death_hijri": 390,
+  "author_death_ce": 1000,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tasawwuf",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0390IbnCabdAllahCaskari.HaththCalaTalabCilm.JK001096-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0390IbnCabdAllahCaskari/0390IbnCabdAllahCaskari.HaththCalaTalabCilm/0390IbnCabdAllahCaskari.HaththCalaTalabCilm.JK001096-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0390/0390IbnCabdAllahCaskari.HaththCalaTalabCilm.JK001096-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0390IbnCabdAllahCaskari/0390IbnCabdAllahCaskari.HaththCalaTalabCilm/0390IbnCabdAllahCaskari.HaththCalaTalabCilm.JK001096-ara1",
+      "size_bytes": 60112,
+      "checksum_sha256": "f6bb34600260a0562c59963bc010b20a8b76110fe52899e3a0f8168f759519aa",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د.مروان قباني | بيروت | 1406هـ -1986م | المكتب الإسلامي"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0390IbnCabdAllahCaskari.HaththCalaTalabCilm.Shamela0006861-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0390IbnCabdAllahCaskari/0390IbnCabdAllahCaskari.HaththCalaTalabCilm/0390IbnCabdAllahCaskari.HaththCalaTalabCilm.Shamela0006861-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0390/0390IbnCabdAllahCaskari.HaththCalaTalabCilm.Shamela0006861-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0390IbnCabdAllahCaskari/0390IbnCabdAllahCaskari.HaththCalaTalabCilm/0390IbnCabdAllahCaskari.HaththCalaTalabCilm.Shamela0006861-ara1",
+      "size_bytes": 59234,
+      "checksum_sha256": "ae99dd496be1c4ddfd0235874f118ce83027b456e365a86bdffa1857a7748f82",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. مروان قباني | المكتب الإسلامي - بيروت"
+    }
+  ]
+}

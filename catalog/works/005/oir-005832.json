@@ -1,0 +1,74 @@
+{
+  "id": "oir-005832",
+  "slug": "0974-ibn-hajar-haytami-manhaj-qawim",
+  "title": {
+    "canonical": "Manhaj Qawim",
+    "ar": "المنهج القويم"
+  },
+  "author": {
+    "canonical": "Ibn Hajar al-Haytami",
+    "ar": "ابن حجر الهيتمي",
+    "tr": "İbn Hacer el-Heytemî"
+  },
+  "aliases": [
+    "المنهاج القويم"
+  ],
+  "author_death_hijri": 974,
+  "author_death_ce": 1567,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0974IbnHajarHaytami.ManhajQawim.JK000203-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0974IbnHajarHaytami/0974IbnHajarHaytami.ManhajQawim/0974IbnHajarHaytami.ManhajQawim.JK000203-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0974/0974IbnHajarHaytami.ManhajQawim.JK000203-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0974IbnHajarHaytami/0974IbnHajarHaytami.ManhajQawim/0974IbnHajarHaytami.ManhajQawim.JK000203-ara1",
+      "size_bytes": 878048,
+      "checksum_sha256": "a9291b8d33ad2566d4db2bb30cb7defe83e460178f75b4eee3aa6a07e3bea320",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0974IbnHajarHaytami.ManhajQawim.Shamela0009973-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0974IbnHajarHaytami/0974IbnHajarHaytami.ManhajQawim/0974IbnHajarHaytami.ManhajQawim.Shamela0009973-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0974/0974IbnHajarHaytami.ManhajQawim.Shamela0009973-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0974IbnHajarHaytami/0974IbnHajarHaytami.ManhajQawim/0974IbnHajarHaytami.ManhajQawim.Shamela0009973-ara1",
+      "size_bytes": 1053649,
+      "checksum_sha256": "9f3f4d5b717986dfe0f3a2e372b5684d8b05390bac73bd2362b7883ba4b7f7a1",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دار الكتب العلمية"
+    }
+  ]
+}

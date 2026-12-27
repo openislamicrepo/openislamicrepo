@@ -1,0 +1,51 @@
+{
+  "id": "oir-000104",
+  "slug": "0792-hafiz-shirazi-diwan",
+  "title": {
+    "canonical": "Divan-i Hafiz",
+    "fa": "دیوان حافظ",
+    "tr": "Hâfız Dîvânı",
+    "en": "The Divan of Hafiz"
+  },
+  "author": {
+    "canonical": "Hafiz Shirazi",
+    "fa": "حافظ شیرازی",
+    "tr": "Hâfız-ı Şîrâzî"
+  },
+  "aliases": [],
+  "author_death_hijri": 792,
+  "author_death_ce": 1390,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0792Hafiz.Diwan.PDL00072-per1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0792Hafiz/0792Hafiz.Diwan/0792Hafiz.Diwan.PDL00072-per1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0792/0792Hafiz.Diwan.PDL00072-per1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0792Hafiz/0792Hafiz.Diwan/0792Hafiz.Diwan.PDL00072-per1",
+      "size_bytes": 581228,
+      "checksum_sha256": "91c4e9d8f90166a520cddba91960f86ba6088d198ba509c6cc6419e0daeb16d4",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://ganjoor.net/hafez/divan/"
+    }
+  ]
+}

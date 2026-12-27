@@ -1,0 +1,70 @@
+{
+  "id": "oir-000273",
+  "slug": "0198-rabia-raqqi-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "ar": "ديوان ربيعة الرقي"
+  },
+  "author": {
+    "canonical": "Rabia Raqqi",
+    "ar": "ربيعة الرقي"
+  },
+  "aliases": [],
+  "author_death_hijri": 198,
+  "author_death_ce": 814,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0198RabicaRaqqi.Diwan.JK007617-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0198RabicaRaqqi/0198RabicaRaqqi.Diwan/0198RabicaRaqqi.Diwan.JK007617-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0198/0198RabicaRaqqi.Diwan.JK007617-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0198RabicaRaqqi/0198RabicaRaqqi.Diwan/0198RabicaRaqqi.Diwan.JK007617-ara1",
+      "size_bytes": 28203,
+      "checksum_sha256": "03bb0597e11a3abb3d306fea8646b32b35101704d123ca68c95f40f3c9356c60",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0198RabicaRaqqi.Diwan.ShamAY0037920-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0198RabicaRaqqi/0198RabicaRaqqi.Diwan/0198RabicaRaqqi.Diwan.ShamAY0037920-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0198/0198RabicaRaqqi.Diwan.ShamAY0037920-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0198RabicaRaqqi/0198RabicaRaqqi.Diwan/0198RabicaRaqqi.Diwan.ShamAY0037920-ara1",
+      "size_bytes": 27574,
+      "checksum_sha256": "b06422fcf9cd9426045a43c4b9d6d89bb48f91337a47b61257dfeaf142ff6f32",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

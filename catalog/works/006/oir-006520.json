@@ -1,0 +1,72 @@
+{
+  "id": "oir-006520",
+  "slug": "1228-mahmud-maqdish-safaqsi-nuzhat-anzar",
+  "title": {
+    "canonical": "Nuzhat Anzar",
+    "ar": "نزهة الأنظار في عجائب التواريخ والأخبار"
+  },
+  "author": {
+    "canonical": "Mahmud Maqdish Safaqsi",
+    "ar": "محمود مقديش"
+  },
+  "aliases": [],
+  "author_death_hijri": 1228,
+  "author_death_ce": 1813,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1228MahmudMaqdishSafaqsi.NuzhatAnzar.Sham19Y0017048-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1228MahmudMaqdishSafaqsi/1228MahmudMaqdishSafaqsi.NuzhatAnzar/1228MahmudMaqdishSafaqsi.NuzhatAnzar.Sham19Y0017048-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1228/1228MahmudMaqdishSafaqsi.NuzhatAnzar.Sham19Y0017048-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1228MahmudMaqdishSafaqsi/1228MahmudMaqdishSafaqsi.NuzhatAnzar/1228MahmudMaqdishSafaqsi.NuzhatAnzar.Sham19Y0017048-ara1",
+      "size_bytes": 2525964,
+      "checksum_sha256": "669b96f7d3bcfef99f4f7c101cce5e8b04be16c30577089551190e568dda4b61",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "علي الزواري، محمد محفوظ | الأولى، 1988 م | دار الغرب الاسلامي، بيروت - لبنان"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1228MahmudMaqdishSafaqsi.NuzhatAnzar.ShamAY0032217-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1228MahmudMaqdishSafaqsi/1228MahmudMaqdishSafaqsi.NuzhatAnzar/1228MahmudMaqdishSafaqsi.NuzhatAnzar.ShamAY0032217-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1228/1228MahmudMaqdishSafaqsi.NuzhatAnzar.ShamAY0032217-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1228MahmudMaqdishSafaqsi/1228MahmudMaqdishSafaqsi.NuzhatAnzar/1228MahmudMaqdishSafaqsi.NuzhatAnzar.ShamAY0032217-ara1",
+      "size_bytes": 3441516,
+      "checksum_sha256": "dd43e754cc6d7ffe2a83853af3ee310cdbd5e212719e67536bbe2c8733cf9188",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "علي الزواري، محمد محفوظ | الأولى، 1988 م | دار الغرب الاسلامي، بيروت - لبنان"
+    }
+  ]
+}

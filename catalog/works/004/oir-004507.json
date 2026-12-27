@@ -1,0 +1,49 @@
+{
+  "id": "oir-004507",
+  "slug": "0749-ibn-fadl-allah-umari-shitawiyat",
+  "title": {
+    "canonical": "Shitawiyat",
+    "ar": "كتاب الشتويات"
+  },
+  "author": {
+    "canonical": "Ibn Fadl Allah al-Umari",
+    "ar": "ابن فضل الله العمري"
+  },
+  "aliases": [],
+  "author_death_hijri": 749,
+  "author_death_ce": 1348,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0749IbnFadlAllahCumari.Shitawiyat.AOCP20251104087-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0749IbnFadlAllahCumari/0749IbnFadlAllahCumari.Shitawiyat/0749IbnFadlAllahCumari.Shitawiyat.AOCP20251104087-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0749/0749IbnFadlAllahCumari.Shitawiyat.AOCP20251104087-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0749IbnFadlAllahCumari/0749IbnFadlAllahCumari.Shitawiyat/0749IbnFadlAllahCumari.Shitawiyat.AOCP20251104087-ara1",
+      "size_bytes": 416726,
+      "checksum_sha256": "27da394c2d945b4b9d63f813c91bf408ce948a611b021419fccc783de5a5a1b5",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "uncorrected_ocr": true
+    }
+  ]
+}

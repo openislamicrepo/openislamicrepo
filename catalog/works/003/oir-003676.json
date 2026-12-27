@@ -1,0 +1,49 @@
+{
+  "id": "oir-003676",
+  "slug": "0646-ibn-qifti-tarikh-hukama",
+  "title": {
+    "canonical": "Tarikh Hukama"
+  },
+  "author": {
+    "canonical": "Ibn al-Qifti",
+    "ar": "ابن القفطي"
+  },
+  "aliases": [],
+  "author_death_hijri": 646,
+  "author_death_ce": 1248,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0646IbnQifti.TarikhHukama.Kraken220308195636-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0646IbnQifti/0646IbnQifti.TarikhHukama/0646IbnQifti.TarikhHukama.Kraken220308195636-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0646/0646IbnQifti.TarikhHukama.Kraken220308195636-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0646IbnQifti/0646IbnQifti.TarikhHukama/0646IbnQifti.TarikhHukama.Kraken220308195636-ara1",
+      "size_bytes": 1090969,
+      "checksum_sha256": "410fb2f9ad24c83684e9008680ea64b3db5c7432f467d4d2f0a9d6ca822a58d3",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/993669008",
+      "uncorrected_ocr": true
+    }
+  ]
+}

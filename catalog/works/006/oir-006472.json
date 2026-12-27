@@ -1,0 +1,72 @@
+{
+  "id": "oir-006472",
+  "slug": "1207-ibn-ahmad-abd-qadir-kawkabani-fulk-qamus",
+  "title": {
+    "canonical": "Fulk Qamus",
+    "ar": "فلك القاموس"
+  },
+  "author": {
+    "canonical": "Ibn Ahmad Abd Qadir Kawkabani",
+    "ar": "عبد القادر الحسيني"
+  },
+  "aliases": [],
+  "author_death_hijri": 1207,
+  "author_death_ce": 1793,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1207IbnAhmadCabdQadirKawkabani.FulkQamus.JK001088-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1207IbnAhmadCabdQadirKawkabani/1207IbnAhmadCabdQadirKawkabani.FulkQamus/1207IbnAhmadCabdQadirKawkabani.FulkQamus.JK001088-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1207/1207IbnAhmadCabdQadirKawkabani.FulkQamus.JK001088-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1207IbnAhmadCabdQadirKawkabani/1207IbnAhmadCabdQadirKawkabani.FulkQamus/1207IbnAhmadCabdQadirKawkabani.FulkQamus.JK001088-ara1",
+      "size_bytes": 107761,
+      "checksum_sha256": "f200178487f3223c0f6120898e074c40555f24fcd811fd87190afa1dd3086fe2",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "إبراهيم السامرائي | بيروت | 1414هـ 1994م | دار الجيل"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1207IbnAhmadCabdQadirKawkabani.FulkQamus.Shamela0007059-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1207IbnAhmadCabdQadirKawkabani/1207IbnAhmadCabdQadirKawkabani.FulkQamus/1207IbnAhmadCabdQadirKawkabani.FulkQamus.Shamela0007059-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1207/1207IbnAhmadCabdQadirKawkabani.FulkQamus.Shamela0007059-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1207IbnAhmadCabdQadirKawkabani/1207IbnAhmadCabdQadirKawkabani.FulkQamus/1207IbnAhmadCabdQadirKawkabani.FulkQamus.Shamela0007059-ara1",
+      "size_bytes": 108284,
+      "checksum_sha256": "d364ccdc5e02d134e4f34e6d93acfc78b9ee00181171e2b5d397e5ed15306a31",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "إبراهيم السامرائي | دار الجيل - بيروت"
+    }
+  ]
+}

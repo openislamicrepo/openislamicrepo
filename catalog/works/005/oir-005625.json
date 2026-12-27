@@ -1,0 +1,74 @@
+{
+  "id": "oir-005625",
+  "slug": "0914-ibn-yahya-wansharisi-idah-masalik",
+  "title": {
+    "canonical": "Idah Masalik",
+    "ar": "إيضاح المسالك إلى قواعد الإمام مالك ت بو طاهر"
+  },
+  "author": {
+    "canonical": "Ibn Yahya Wansharisi",
+    "ar": "الونشريسي"
+  },
+  "aliases": [
+    "إيضاح المسالك إلى قواعد الإمام مالك ت الغرياني"
+  ],
+  "author_death_hijri": 914,
+  "author_death_ce": 1508,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "geography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0914IbnYahyaWansharisi.IdahMasalik.Sham19Y0132374-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0914IbnYahyaWansharisi/0914IbnYahyaWansharisi.IdahMasalik/0914IbnYahyaWansharisi.IdahMasalik.Sham19Y0132374-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0914/0914IbnYahyaWansharisi.IdahMasalik.Sham19Y0132374-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0914IbnYahyaWansharisi/0914IbnYahyaWansharisi.IdahMasalik/0914IbnYahyaWansharisi.IdahMasalik.Sham19Y0132374-ara1.completed",
+      "size_bytes": 215961,
+      "checksum_sha256": "e57af43514e022da4a096acb955da77f2f87ce99f49c6339912d006e166d66cd",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/4771030213 | اللجنة المشتركة لنشر التراث الإسلامي, 1980"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0914IbnYahyaWansharisi.IdahMasalik.Sham19Y0133360-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0914IbnYahyaWansharisi/0914IbnYahyaWansharisi.IdahMasalik/0914IbnYahyaWansharisi.IdahMasalik.Sham19Y0133360-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0914/0914IbnYahyaWansharisi.IdahMasalik.Sham19Y0133360-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0914IbnYahyaWansharisi/0914IbnYahyaWansharisi.IdahMasalik/0914IbnYahyaWansharisi.IdahMasalik.Sham19Y0133360-ara1",
+      "size_bytes": 203101,
+      "checksum_sha256": "16626702560251ef836f783bd43fe10628f806e6529e81f175414ea8884457a0",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الصادق بن عبد الرحمن الغرياني | الأولى، 1427 ه - 2006 م | دار ابن حزم للطباعة والنشر والتوزيع، بيروت - لبنان"
+    }
+  ]
+}

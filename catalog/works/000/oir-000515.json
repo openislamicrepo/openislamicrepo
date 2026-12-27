@@ -1,0 +1,97 @@
+{
+  "id": "oir-000515",
+  "slug": "0254-muammal-ibn-ihab-juz-muammal",
+  "title": {
+    "canonical": "Juz Muammal",
+    "ar": "جزء المؤمل بن إيهاب"
+  },
+  "author": {
+    "canonical": "Muammal Ibn Ihab",
+    "ar": "مؤمل بن إيهاب"
+  },
+  "aliases": [
+    "جزء مؤمل"
+  ],
+  "author_death_hijri": 254,
+  "author_death_ce": 868,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0254MuammalIbnIhab.JuzMuammal.JK000606-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0254MuammalIbnIhab/0254MuammalIbnIhab.JuzMuammal/0254MuammalIbnIhab.JuzMuammal.JK000606-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0254/0254MuammalIbnIhab.JuzMuammal.JK000606-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0254MuammalIbnIhab/0254MuammalIbnIhab.JuzMuammal/0254MuammalIbnIhab.JuzMuammal.JK000606-ara1",
+      "size_bytes": 26372,
+      "checksum_sha256": "bad6caaadb45db53428609984c65d44047a1448e67c36fb9a954873b8512f5dc",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عماد بن فرة | بريدة | 1413 | دار البخاري"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0254MuammalIbnIhab.JuzMuammal.Shamela0013102-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0254MuammalIbnIhab/0254MuammalIbnIhab.JuzMuammal/0254MuammalIbnIhab.JuzMuammal.Shamela0013102-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0254/0254MuammalIbnIhab.JuzMuammal.Shamela0013102-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0254MuammalIbnIhab/0254MuammalIbnIhab.JuzMuammal/0254MuammalIbnIhab.JuzMuammal.Shamela0013102-ara1",
+      "size_bytes": 22849,
+      "checksum_sha256": "7122520057297b38c96bd38819991c1a3808fe35a74b8e20263e175850e16dc1",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عماد بن فرة | دار البخاري - بريدة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0254MuammalIbnIhab.JuzMuammal.Shia001921-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0254MuammalIbnIhab/0254MuammalIbnIhab.JuzMuammal/0254MuammalIbnIhab.JuzMuammal.Shia001921-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0254/0254MuammalIbnIhab.JuzMuammal.Shia001921-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0254MuammalIbnIhab/0254MuammalIbnIhab.JuzMuammal/0254MuammalIbnIhab.JuzMuammal.Shia001921-ara1",
+      "size_bytes": 25355,
+      "checksum_sha256": "787bb7460a0836903d85789a34bfe78c01d6e3845621cd94c419f179c4d523cc",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عماد بن فرة | 1413"
+    }
+  ]
+}

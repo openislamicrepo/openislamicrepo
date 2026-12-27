@@ -1,0 +1,50 @@
+{
+  "id": "oir-003449",
+  "slug": "0618-farid-din-attar-mazhar",
+  "title": {
+    "canonical": "Mazhar",
+    "fa": "مظهر"
+  },
+  "author": {
+    "canonical": "Farid al-Din Attar",
+    "fa": "فریدالدین عطار نیشابوری",
+    "tr": "Ferîdüddin Attâr"
+  },
+  "aliases": [],
+  "author_death_hijri": 618,
+  "author_death_ce": 1221,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0618FaridDinCattar.Mazhar.PDL00038-per1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0618FaridDinCattar/0618FaridDinCattar.Mazhar/0618FaridDinCattar.Mazhar.PDL00038-per1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0618/0618FaridDinCattar.Mazhar.PDL00038-per1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0618FaridDinCattar/0618FaridDinCattar.Mazhar/0618FaridDinCattar.Mazhar.PDL00038-per1",
+      "size_bytes": 107385,
+      "checksum_sha256": "29f53d9fafe132ea3607566f7a2b653dc1bec42f305b6c9acdfb2fdd6584771a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://ganjoor.net/attar/mazhar/"
+    }
+  ]
+}

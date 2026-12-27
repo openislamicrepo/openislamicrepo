@@ -1,0 +1,49 @@
+{
+  "id": "oir-003601",
+  "slug": "0643-ali-sakhawi-safar-saada",
+  "title": {
+    "canonical": "Safar Saada",
+    "ar": "سفر السعادة وسفير الإفادة"
+  },
+  "author": {
+    "canonical": "Ali al-Sakhawi",
+    "ar": "علي السخاوي"
+  },
+  "aliases": [],
+  "author_death_hijri": 643,
+  "author_death_ce": 1245,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "grammar",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0643CaliSakhawi.SafarSacada.Sham19Y0017823-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0643CaliSakhawi/0643CaliSakhawi.SafarSacada/0643CaliSakhawi.SafarSacada.Sham19Y0017823-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0643/0643CaliSakhawi.SafarSacada.Sham19Y0017823-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0643CaliSakhawi/0643CaliSakhawi.SafarSacada/0643CaliSakhawi.SafarSacada.Sham19Y0017823-ara1",
+      "size_bytes": 959056,
+      "checksum_sha256": "8993ace8c06b68ef0ff41240acfe163742c5568612f61e23abaf1d017d28da5b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. محمد الدالي | الثانية، 1415 ه - 1995 م | دار صادر"
+    }
+  ]
+}

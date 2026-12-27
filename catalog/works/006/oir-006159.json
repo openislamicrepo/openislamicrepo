@@ -1,0 +1,49 @@
+{
+  "id": "oir-006159",
+  "slug": "1093-abd-qadir-baghdadi-sharh-abyat-mughni",
+  "title": {
+    "canonical": "Sharh Abyat Mughni",
+    "ar": "شرح أبيات مغني اللبيب"
+  },
+  "author": {
+    "canonical": "Abd al-Qadir ibn Umar al-Baghdadi",
+    "ar": "عبد القادر بن عمر البغدادي"
+  },
+  "aliases": [],
+  "author_death_hijri": 1093,
+  "author_death_ce": 1682,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "grammar",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1093CabdQadirBaghdadi.SharhAbyatMughni.Sham19Y0150966-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1093CabdQadirBaghdadi/1093CabdQadirBaghdadi.SharhAbyatMughni/1093CabdQadirBaghdadi.SharhAbyatMughni.Sham19Y0150966-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1093/1093CabdQadirBaghdadi.SharhAbyatMughni.Sham19Y0150966-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1093CabdQadirBaghdadi/1093CabdQadirBaghdadi.SharhAbyatMughni/1093CabdQadirBaghdadi.SharhAbyatMughni.Sham19Y0150966-ara1",
+      "size_bytes": 5725297,
+      "checksum_sha256": "bc028082a93459f45f83e420ba6144a2441e14b6503a6095dac03cd75f9c23ed",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد العزيز رباح - أحمد يوسف دقاق | (ج 1 - 4) الثانية، (ج 5 - 8 الأولى) | عدة سنوات (1393 - 1414 ه) | دار المأمون للتراث، بيروت"
+    }
+  ]
+}

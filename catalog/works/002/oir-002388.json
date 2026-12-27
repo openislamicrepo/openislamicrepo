@@ -1,0 +1,74 @@
+{
+  "id": "oir-002388",
+  "slug": "0458-bayhaqi-jami-fi-khatim",
+  "title": {
+    "canonical": "Jami Fi Khatim",
+    "ar": "الجامع في الخاتم للبيهقي"
+  },
+  "author": {
+    "canonical": "Ahmad ibn al-Husayn al-Bayhaqi",
+    "ar": "أحمد بن الحسين البيهقي",
+    "tr": "İmam Beyhakî"
+  },
+  "aliases": [
+    "الجامع في الخاتم"
+  ],
+  "author_death_hijri": 458,
+  "author_death_ce": 1066,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0458Bayhaqi.JamicFiKhatim.Shamela0009300-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0458Bayhaqi/0458Bayhaqi.JamicFiKhatim/0458Bayhaqi.JamicFiKhatim.Shamela0009300-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0458/0458Bayhaqi.JamicFiKhatim.Shamela0009300-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0458Bayhaqi/0458Bayhaqi.JamicFiKhatim/0458Bayhaqi.JamicFiKhatim.Shamela0009300-ara1.completed",
+      "size_bytes": 26425,
+      "checksum_sha256": "4f96b015ea52e558eed2e753fe9ae52f8522291968026fe1b54dc40b3bf7439f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/1044622113 | الدار السلفية، بومباي - الهند"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0458Bayhaqi.JamicFiKhatim.JK011331-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0458Bayhaqi/0458Bayhaqi.JamicFiKhatim/0458Bayhaqi.JamicFiKhatim.JK011331-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0458/0458Bayhaqi.JamicFiKhatim.JK011331-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0458Bayhaqi/0458Bayhaqi.JamicFiKhatim/0458Bayhaqi.JamicFiKhatim.JK011331-ara1",
+      "size_bytes": 25580,
+      "checksum_sha256": "4568cdb909449b4eeab376ddb55c2a88d30011424940d0b42b4b68ef35153c6c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

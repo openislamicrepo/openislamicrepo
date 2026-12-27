@@ -1,0 +1,49 @@
+{
+  "id": "oir-003180",
+  "slug": "0586-jadi-tabaqat-fuqaha-yaman",
+  "title": {
+    "canonical": "Tabaqat Fuqaha Yaman"
+  },
+  "author": {
+    "canonical": "al-Jadi",
+    "ar": "الجعدي"
+  },
+  "aliases": [],
+  "author_death_hijri": 586,
+  "author_death_ce": 1190,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0586Jacdi.TabaqatFuqahaYaman.Kraken22021817402401-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0586Jacdi/0586Jacdi.TabaqatFuqahaYaman/0586Jacdi.TabaqatFuqahaYaman.Kraken22021817402401-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0586/0586Jacdi.TabaqatFuqahaYaman.Kraken22021817402401-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0586Jacdi/0586Jacdi.TabaqatFuqahaYaman/0586Jacdi.TabaqatFuqahaYaman.Kraken22021817402401-ara1",
+      "size_bytes": 759152,
+      "checksum_sha256": "fba00831ac5eac3188ba6033aae01d5f9bc75a72df8f0655ef4344a30f07238a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/4771112051",
+      "uncorrected_ocr": true
+    }
+  ]
+}

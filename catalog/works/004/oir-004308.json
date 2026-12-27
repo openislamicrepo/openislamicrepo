@@ -1,0 +1,73 @@
+{
+  "id": "oir-004308",
+  "slug": "0728-ibn-taymiyya-ziyarat-qubur",
+  "title": {
+    "canonical": "Ziyarat Qubur",
+    "ar": "زيارة القبور والاستنجاد بالمقبور"
+  },
+  "author": {
+    "canonical": "Taqi al-Din ibn Taymiyya",
+    "ar": "تقي الدين ابن تيمية",
+    "tr": "Takıyyüddin İbn Teymiyye"
+  },
+  "aliases": [],
+  "author_death_hijri": 728,
+  "author_death_ce": 1328,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0728IbnTaymiyya.ZiyaratQubur.JK000355-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0728IbnTaymiyya/0728IbnTaymiyya.ZiyaratQubur/0728IbnTaymiyya.ZiyaratQubur.JK000355-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0728/0728IbnTaymiyya.ZiyaratQubur.JK000355-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0728IbnTaymiyya/0728IbnTaymiyya.ZiyaratQubur/0728IbnTaymiyya.ZiyaratQubur.JK000355-ara1",
+      "size_bytes": 79563,
+      "checksum_sha256": "6aca0a9be75cce27be87e526af005ed2d7c2a9e171485afb8bebdd138b5b63b0",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الرياض | 1410هـ | الإدارة العامة للطبع والترجمة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0728IbnTaymiyya.ZiyaratQubur.Shamela0006919-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0728IbnTaymiyya/0728IbnTaymiyya.ZiyaratQubur/0728IbnTaymiyya.ZiyaratQubur.Shamela0006919-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0728/0728IbnTaymiyya.ZiyaratQubur.Shamela0006919-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0728IbnTaymiyya/0728IbnTaymiyya.ZiyaratQubur/0728IbnTaymiyya.ZiyaratQubur.Shamela0006919-ara1",
+      "size_bytes": 84353,
+      "checksum_sha256": "0ac7ba24be9f4f7395dd2cddb4a2f4ffc0082f7339355befafce897a2c06449d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دار طيبة، الرياض، المملكة العربية السعودية"
+    }
+  ]
+}

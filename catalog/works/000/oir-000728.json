@@ -1,0 +1,71 @@
+{
+  "id": "oir-000728",
+  "slug": "0281-abu-zura-dimashqi-tarikh",
+  "title": {
+    "canonical": "Tarikh",
+    "ar": "تاريخ أبي زرعة الدمشقي"
+  },
+  "author": {
+    "canonical": "Abu Zura Dimashqi",
+    "ar": "عبد الرحمن بن عمرو بن عبد الله بن صفوان النصري المشهور بأبي زرعة الدمشقي الملقب بشيخ الشباب"
+  },
+  "aliases": [],
+  "author_death_hijri": 281,
+  "author_death_ce": 894,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0281AbuZurcaDimashqi.Tarikh.Shamela0030741-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0281AbuZurcaDimashqi/0281AbuZurcaDimashqi.Tarikh/0281AbuZurcaDimashqi.Tarikh.Shamela0030741-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0281/0281AbuZurcaDimashqi.Tarikh.Shamela0030741-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0281AbuZurcaDimashqi/0281AbuZurcaDimashqi.Tarikh/0281AbuZurcaDimashqi.Tarikh.Shamela0030741-ara1.mARkdown",
+      "size_bytes": 689293,
+      "checksum_sha256": "7cd80153c0ac10783909c7e72fc4d11d938d72d5b6ebd545314d65df0f4e4054",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/784210703 | شكر الله نعمة الله القوجاني (أصل الكتاب رسالة ماجستير بكلية الآداب - بغداد) | مجمع اللغة العربية - دمشق"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0281AbuZurcaDimashqi.Tarikh.JK010374-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0281AbuZurcaDimashqi/0281AbuZurcaDimashqi.Tarikh/0281AbuZurcaDimashqi.Tarikh.JK010374-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0281/0281AbuZurcaDimashqi.Tarikh.JK010374-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0281AbuZurcaDimashqi/0281AbuZurcaDimashqi.Tarikh/0281AbuZurcaDimashqi.Tarikh.JK010374-ara1",
+      "size_bytes": 683179,
+      "checksum_sha256": "c363ea39180b421d61e0787fe1be1525ca7aff32606454dff406026ecf2faac9",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

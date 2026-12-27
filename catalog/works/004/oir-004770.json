@@ -1,0 +1,71 @@
+{
+  "id": "oir-004770",
+  "slug": "0779-ibn-habib-halabi-nasim-saba",
+  "title": {
+    "canonical": "Nasim Saba",
+    "ar": "نسيم الصبا"
+  },
+  "author": {
+    "canonical": "Ibn Habib Halabi",
+    "ar": "الحسن بن عمر بن الحسن بن حبيب، أبو محمد، بدر الدين الحلبي"
+  },
+  "aliases": [],
+  "author_death_hijri": 779,
+  "author_death_ce": 1377,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0779IbnHabibHalabi.NasimSaba.JK010575-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0779IbnHabibHalabi/0779IbnHabibHalabi.NasimSaba/0779IbnHabibHalabi.NasimSaba.JK010575-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0779/0779IbnHabibHalabi.NasimSaba.JK010575-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0779IbnHabibHalabi/0779IbnHabibHalabi.NasimSaba/0779IbnHabibHalabi.NasimSaba.JK010575-ara1",
+      "size_bytes": 204889,
+      "checksum_sha256": "a61c82b41257bd3ee0a2a894bff9331d679f150bd42d5bd0c260b9ec0ab0fce0",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0779IbnHabibHalabi.NasimSaba.Shamela0000575-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0779IbnHabibHalabi/0779IbnHabibHalabi.NasimSaba/0779IbnHabibHalabi.NasimSaba.Shamela0000575-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0779/0779IbnHabibHalabi.NasimSaba.Shamela0000575-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0779IbnHabibHalabi/0779IbnHabibHalabi.NasimSaba/0779IbnHabibHalabi.NasimSaba.Shamela0000575-ara1",
+      "size_bytes": 207733,
+      "checksum_sha256": "7aec1db7b09a36f151846d35ea40b2c5dec08faa970b2735e42c0ecce16a0355",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "1302 هـ | مطبعة الجوائب، قسطنطينية"
+    }
+  ]
+}

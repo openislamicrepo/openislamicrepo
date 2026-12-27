@@ -1,0 +1,74 @@
+{
+  "id": "oir-001574",
+  "slug": "0377-ibn-ahmad-jurjani-juz-ibn-ghitrif",
+  "title": {
+    "canonical": "Juz Ibn Ghitrif",
+    "ar": "جزء ابن غطريف"
+  },
+  "author": {
+    "canonical": "Ibn Ahmad Jurjani",
+    "ar": "محمد بن أحمد بن الغطريف الجرجاني"
+  },
+  "aliases": [
+    "جزء ابن غطريف للجرجاني"
+  ],
+  "author_death_hijri": 377,
+  "author_death_ce": 987,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0377IbnAhmadJurjani.JuzIbnGhitrif.JK000646-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0377IbnAhmadJurjani/0377IbnAhmadJurjani.JuzIbnGhitrif/0377IbnAhmadJurjani.JuzIbnGhitrif.JK000646-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0377/0377IbnAhmadJurjani.JuzIbnGhitrif.JK000646-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0377IbnAhmadJurjani/0377IbnAhmadJurjani.JuzIbnGhitrif/0377IbnAhmadJurjani.JuzIbnGhitrif.JK000646-ara1",
+      "size_bytes": 46332,
+      "checksum_sha256": "a9d03c48e09daf1f46fb102dfb0c6d4c4f8dbb2912328169348e0a7f4699d9dd",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. عامر حسن صبري | بيروت | 1417 - 1997 | دار البشائر الإسلامية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0377IbnAhmadJurjani.JuzIbnGhitrif.Shamela0013096-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0377IbnAhmadJurjani/0377IbnAhmadJurjani.JuzIbnGhitrif/0377IbnAhmadJurjani.JuzIbnGhitrif.Shamela0013096-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0377/0377IbnAhmadJurjani.JuzIbnGhitrif.Shamela0013096-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0377IbnAhmadJurjani/0377IbnAhmadJurjani.JuzIbnGhitrif/0377IbnAhmadJurjani.JuzIbnGhitrif.Shamela0013096-ara1",
+      "size_bytes": 49748,
+      "checksum_sha256": "2435d344edda7da59031fed5a5f17e72e1dd0b6fcf9c456a8cf26ca0afe26d19",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. عامر حسن صبري | دار البشائر الإسلامية - بيروت"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "oir-003718",
+  "slug": "0656-ibn-abi-hadid-falak-dair",
+  "title": {
+    "canonical": "Falak Dair",
+    "ar": "الفلك الدائر على المثل السائر"
+  },
+  "author": {
+    "canonical": "Ibn Abi al-Hadid",
+    "ar": "ابن أبي الحديد"
+  },
+  "aliases": [],
+  "author_death_hijri": 656,
+  "author_death_ce": 1258,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "science",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0656IbnAbiHadid.FalakDair.Shamela0010550-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0656IbnAbiHadid/0656IbnAbiHadid.FalakDair/0656IbnAbiHadid.FalakDair.Shamela0010550-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0656/0656IbnAbiHadid.FalakDair.Shamela0010550-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0656IbnAbiHadid/0656IbnAbiHadid.FalakDair/0656IbnAbiHadid.FalakDair.Shamela0010550-ara1",
+      "size_bytes": 438329,
+      "checksum_sha256": "977277066a3e064868d04bddad20c1a20eda694e91749c381ee6ca62ef097c30",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أحمد الحوفي، بدوي طبانة | دار نهضة مصر للطباعة والنشر والتوزيع، الفجالة ـ القاهرة"
+    }
+  ]
+}

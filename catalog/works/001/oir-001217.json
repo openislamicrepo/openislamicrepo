@@ -1,0 +1,49 @@
+{
+  "id": "oir-001217",
+  "slug": "0330-bahith-ibn-marzuban-kitab-tahani",
+  "title": {
+    "canonical": "Kitab Tahani",
+    "ar": "كتاب التهاني والتعازي"
+  },
+  "author": {
+    "canonical": "Muhammad ibn Sahl Ibn al-Marzuban",
+    "ar": "محمد بن سهل ابن المرزبان"
+  },
+  "aliases": [],
+  "author_death_hijri": 330,
+  "author_death_ce": 942,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0330BahithIbnMarzuban.KitabTahani.AOCP20251104013-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0330BahithIbnMarzuban/0330BahithIbnMarzuban.KitabTahani/0330BahithIbnMarzuban.KitabTahani.AOCP20251104013-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0330/0330BahithIbnMarzuban.KitabTahani.AOCP20251104013-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0330BahithIbnMarzuban/0330BahithIbnMarzuban.KitabTahani/0330BahithIbnMarzuban.KitabTahani.AOCP20251104013-ara1",
+      "size_bytes": 137704,
+      "checksum_sha256": "b48c917036c27f67a22568f00dcec642b927a12f91fca121d5bdd2254a700dfc",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "uncorrected_ocr": true
+    }
+  ]
+}

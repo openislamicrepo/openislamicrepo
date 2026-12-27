@@ -1,0 +1,48 @@
+{
+  "id": "oir-001449",
+  "slug": "0362-abu-faraj-isbahani-adab-ghuraba",
+  "title": {
+    "canonical": "Adab Ghuraba",
+    "ar": "أدب الغرباء"
+  },
+  "author": {
+    "canonical": "Abu al-Faraj al-Isbahani",
+    "ar": "أبو الفرج الاصبهاني"
+  },
+  "aliases": [],
+  "author_death_hijri": 362,
+  "author_death_ce": 973,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0362AbuFarajIsbahani.AdabGhuraba.ShamAY0034452-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0362AbuFarajIsbahani/0362AbuFarajIsbahani.AdabGhuraba/0362AbuFarajIsbahani.AdabGhuraba.ShamAY0034452-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0362/0362AbuFarajIsbahani.AdabGhuraba.ShamAY0034452-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0362AbuFarajIsbahani/0362AbuFarajIsbahani.AdabGhuraba/0362AbuFarajIsbahani.AdabGhuraba.ShamAY0034452-ara1",
+      "size_bytes": 97402,
+      "checksum_sha256": "76d483a128358bde5efd55046cb1b1a4094112a11b6b41ba7ed15363aa74cdaf",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

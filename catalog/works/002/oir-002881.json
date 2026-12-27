@@ -1,0 +1,48 @@
+{
+  "id": "oir-002881",
+  "slug": "0538-ibn-qasim-shafii-majlisan",
+  "title": {
+    "canonical": "Majlisan",
+    "ar": "مجلسان الأول لأبي بكر الشيرازي والثاني لأبي بكر النيسابوري"
+  },
+  "author": {
+    "canonical": "Ibn Qasim Shafii",
+    "ar": "أبو بكر محمد بن القاسم بن المظفر بن علي الشافعي"
+  },
+  "aliases": [],
+  "author_death_hijri": 538,
+  "author_death_ce": 1144,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0538IbnQasimShafici.Majlisan.ShamAY0032943-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0538IbnQasimShafici/0538IbnQasimShafici.Majlisan/0538IbnQasimShafici.Majlisan.ShamAY0032943-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0538/0538IbnQasimShafici.Majlisan.ShamAY0032943-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0538IbnQasimShafici/0538IbnQasimShafici.Majlisan/0538IbnQasimShafici.Majlisan.ShamAY0032943-ara1",
+      "size_bytes": 29668,
+      "checksum_sha256": "0d48f2d069d7a5c21ef6662fd7fed5ad94e598710f18829a6d1a66613bf87083",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

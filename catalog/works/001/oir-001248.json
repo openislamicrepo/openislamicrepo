@@ -1,0 +1,73 @@
+{
+  "id": "oir-001248",
+  "slug": "0335-ibn-abi-awamm-fadail-abi-hanifa",
+  "title": {
+    "canonical": "Fadail Abi Hanifa",
+    "ar": "فضائل أبي حنيفة وأخباره ومناقبه"
+  },
+  "author": {
+    "canonical": "Ibn Abi Awamm",
+    "ar": "أبو القاسم عبد الله بن محمد بن أحمد بن يحيى بن الحارث السعدي"
+  },
+  "aliases": [
+    "الجزء الرابع من فضائل أبي حنيفة وأخباره ومناقبه للسعدي"
+  ],
+  "author_death_hijri": 335,
+  "author_death_ce": 947,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0335IbnAbiCawamm.FadailAbiHanifa.ShamAY0033942-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0335IbnAbiCawamm/0335IbnAbiCawamm.FadailAbiHanifa/0335IbnAbiCawamm.FadailAbiHanifa.ShamAY0033942-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0335/0335IbnAbiCawamm.FadailAbiHanifa.ShamAY0033942-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0335IbnAbiCawamm/0335IbnAbiCawamm.FadailAbiHanifa/0335IbnAbiCawamm.FadailAbiHanifa.ShamAY0033942-ara1",
+      "size_bytes": 613694,
+      "checksum_sha256": "50d5822630da4b56a0bfae792d8cf1643885288cbdeb1be5562807ea45ffd438",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "لطيف الرحمن البهرائجي القاسمي | الأولى 1431 ه - 2010 م | المكتبة الإمدادية - مكة المكرمة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0335IbnAbiCawamm.FadailAbiHanifa.ShamAY0032755-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0335IbnAbiCawamm/0335IbnAbiCawamm.FadailAbiHanifa/0335IbnAbiCawamm.FadailAbiHanifa.ShamAY0032755-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0335/0335IbnAbiCawamm.FadailAbiHanifa.ShamAY0032755-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0335IbnAbiCawamm/0335IbnAbiCawamm.FadailAbiHanifa/0335IbnAbiCawamm.FadailAbiHanifa.ShamAY0032755-ara1",
+      "size_bytes": 7442,
+      "checksum_sha256": "3af517cc7722c92634d73c7124caf3de788a158b5b682f97bcc2eea23b606fe8",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

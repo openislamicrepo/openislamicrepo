@@ -1,0 +1,72 @@
+{
+  "id": "oir-004910",
+  "slug": "0804-ibn-mulaqqin-ghayat-sul",
+  "title": {
+    "canonical": "Ghayat Sul",
+    "ar": "غاية السول في خصائص الرسول صلى الله عليه وسلم"
+  },
+  "author": {
+    "canonical": "Ibn Mulaqqin",
+    "ar": "ابن الملقن سراج الدين أبو حفص عمر بن علي بن أحمد الشافعي المصري"
+  },
+  "aliases": [],
+  "author_death_hijri": 804,
+  "author_death_ce": 1402,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "sira",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0804IbnMulaqqin.GhayatSul.JK001472-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0804IbnMulaqqin/0804IbnMulaqqin.GhayatSul/0804IbnMulaqqin.GhayatSul.JK001472-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0804/0804IbnMulaqqin.GhayatSul.JK001472-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0804IbnMulaqqin/0804IbnMulaqqin.GhayatSul/0804IbnMulaqqin.GhayatSul.JK001472-ara1",
+      "size_bytes": 234320,
+      "checksum_sha256": "44122000d7fe8e98eba9df699a7548ca9cc7e3521784f44763abf373b28a4d7e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الله بحر الدين عبد الله | بيروت | 1414هـ - 1993م. | دار البشائر الإسلامية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0804IbnMulaqqin.GhayatSul.Shamela0006588-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0804IbnMulaqqin/0804IbnMulaqqin.GhayatSul/0804IbnMulaqqin.GhayatSul.Shamela0006588-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0804/0804IbnMulaqqin.GhayatSul.Shamela0006588-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0804IbnMulaqqin/0804IbnMulaqqin.GhayatSul/0804IbnMulaqqin.GhayatSul.Shamela0006588-ara1",
+      "size_bytes": 233567,
+      "checksum_sha256": "2d9d4e23d7d59abc9826cdbe318ca6eb1b13e9cc45c7ca70728e2efc7fdada10",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الله بحر الدين عبد الله | دار البشائر الإسلامية - بيروت"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "oir-004377",
+  "slug": "0739-safi-din-hanbali-marasid",
+  "title": {
+    "canonical": "Marasid",
+    "ar": "مراصد الاطلاع على أسماء الأمكنة والبقاع"
+  },
+  "author": {
+    "canonical": "Safi Din Hanbali",
+    "ar": "عبد المؤمن بن عبد الحق، ابن شمائل القطيعي البغدادي، الحنبلي، صفي الدين"
+  },
+  "aliases": [],
+  "author_death_hijri": 739,
+  "author_death_ce": 1339,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "geography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0739SafiDinHanbali.Marasid.Shamela0011484-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0739SafiDinHanbali/0739SafiDinHanbali.Marasid/0739SafiDinHanbali.Marasid.Shamela0011484-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0739/0739SafiDinHanbali.Marasid.Shamela0011484-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0739SafiDinHanbali/0739SafiDinHanbali.Marasid/0739SafiDinHanbali.Marasid.Shamela0011484-ara1",
+      "size_bytes": 2346719,
+      "checksum_sha256": "86cdf1ccb29e4667d6ec485a80de7d70ef587803e8d5367a8f379e28be6ff583",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دار الجيل، بيروت"
+    }
+  ]
+}

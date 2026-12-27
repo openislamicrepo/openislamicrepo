@@ -1,0 +1,71 @@
+{
+  "id": "oir-001355",
+  "slug": "0350-muhammad-kindi-wulat-misr",
+  "title": {
+    "canonical": "Wulat Misr",
+    "ar": "ولات مصر"
+  },
+  "author": {
+    "canonical": "Muhammad al-Kindi",
+    "ar": "محمد الكندي"
+  },
+  "aliases": [],
+  "author_death_hijri": 350,
+  "author_death_ce": 961,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0350MuhammadKindi.WulatMisr.JK010325-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0350MuhammadKindi/0350MuhammadKindi.WulatMisr/0350MuhammadKindi.WulatMisr.JK010325-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0350/0350MuhammadKindi.WulatMisr.JK010325-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0350MuhammadKindi/0350MuhammadKindi.WulatMisr/0350MuhammadKindi.WulatMisr.JK010325-ara1.mARkdown",
+      "size_bytes": 492443,
+      "checksum_sha256": "5b4d568998674bfa258a47be63ea8ab3c6d2c1fc77379e141550381e5ee0f703",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0350MuhammadKindi.WulatMisr.Shamela0012831-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0350MuhammadKindi/0350MuhammadKindi.WulatMisr/0350MuhammadKindi.WulatMisr.Shamela0012831-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0350/0350MuhammadKindi.WulatMisr.Shamela0012831-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0350MuhammadKindi/0350MuhammadKindi.WulatMisr/0350MuhammadKindi.WulatMisr.Shamela0012831-ara1",
+      "size_bytes": 490291,
+      "checksum_sha256": "54cd40ad651de8c21ee4c1a39d1e97ed3bbcd7fbcf56b9fe0c795a9030ad5bf4",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد حسن محمد حسن إسماعيل، وأحمد فريد المزيدي | دار الكتب العلمية، بيروت - لبنان"
+    }
+  ]
+}

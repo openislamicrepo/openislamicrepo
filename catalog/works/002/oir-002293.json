@@ -1,0 +1,98 @@
+{
+  "id": "oir-002293",
+  "slug": "0450-abu-hasan-mawardi-hawi-kabir",
+  "title": {
+    "canonical": "Hawi Kabir",
+    "ar": "الحاوي الكبير في فقه مذهب الإمام الشافعي وهو شرح مختصر المزني"
+  },
+  "author": {
+    "canonical": "Abu al-Hasan al-Mawardi",
+    "ar": "أبو الحسن الماوردي",
+    "tr": "İmam Mâverdî"
+  },
+  "aliases": [
+    "كتاب الحاوى الكبير الماوردى"
+  ],
+  "author_death_hijri": 450,
+  "author_death_ce": 1058,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0450AbuHasanMawardi.HawiKabir.JK009139-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0450AbuHasanMawardi/0450AbuHasanMawardi.HawiKabir/0450AbuHasanMawardi.HawiKabir.JK009139-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0450/0450AbuHasanMawardi.HawiKabir.JK009139-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0450AbuHasanMawardi/0450AbuHasanMawardi.HawiKabir/0450AbuHasanMawardi.HawiKabir.JK009139-ara1",
+      "size_bytes": 26877582,
+      "checksum_sha256": "aabd0f417f907eca564553d2056eacf2f2660cf588bbe17601679eab44f4ca24",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الشيخ علي محمد معوض - الشيخ عادل أحمد عبد الموجود | بيروت - لبنان | 1419 هـ -1999 م | دار الكتب العلمية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0450AbuHasanMawardi.HawiKabir.ShamAY0034249-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0450AbuHasanMawardi/0450AbuHasanMawardi.HawiKabir/0450AbuHasanMawardi.HawiKabir.ShamAY0034249-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0450/0450AbuHasanMawardi.HawiKabir.ShamAY0034249-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0450AbuHasanMawardi/0450AbuHasanMawardi.HawiKabir/0450AbuHasanMawardi.HawiKabir.ShamAY0034249-ara1",
+      "size_bytes": 28062214,
+      "checksum_sha256": "1cf3debeafe621dfcaa41944e612d69379362effc80df4e8298e310ea6e9fe6a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دار الفكر بيروت"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0450AbuHasanMawardi.HawiKabir.Shamela0006157-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0450AbuHasanMawardi/0450AbuHasanMawardi.HawiKabir/0450AbuHasanMawardi.HawiKabir.Shamela0006157-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0450/0450AbuHasanMawardi.HawiKabir.Shamela0006157-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0450AbuHasanMawardi/0450AbuHasanMawardi.HawiKabir/0450AbuHasanMawardi.HawiKabir.Shamela0006157-ara1",
+      "size_bytes": 26589367,
+      "checksum_sha256": "244a97ed460216d7265fb054e703351e66db95f16dabf37f140b4116be53cd6f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الشيخ علي محمد معوض - الشيخ عادل أحمد عبد الموجود | دار الكتب العلمية، بيروت - لبنان"
+    }
+  ]
+}

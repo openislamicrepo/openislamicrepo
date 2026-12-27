@@ -1,0 +1,73 @@
+{
+  "id": "oir-004473",
+  "slug": "0748-dhahabi-radd",
+  "title": {
+    "canonical": "Radd",
+    "ar": "الرد على ابن القطان في كتابه بيان الوهم والإيهام"
+  },
+  "author": {
+    "canonical": "Shams al-Din al-Dhahabi",
+    "ar": "شمس الدين الذهبي",
+    "tr": "Şemseddin ez-Zehebî"
+  },
+  "aliases": [],
+  "author_death_hijri": 748,
+  "author_death_ce": 1348,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0748Dhahabi.Radd.JK009387-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0748Dhahabi/0748Dhahabi.Radd/0748Dhahabi.Radd.JK009387-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0748/0748Dhahabi.Radd.JK009387-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0748Dhahabi/0748Dhahabi.Radd/0748Dhahabi.Radd.JK009387-ara1",
+      "size_bytes": 70166,
+      "checksum_sha256": "a1571d0da6ed20af86a0e3ddabd6942e24e51d727715f766d4579b40181be0d0",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أبو عبد الأعلى خالد بن محمد بن عثمان المصري | القاهرة / مصر | 1426 هـ / 2005 م | الفاروق الحديثة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0748Dhahabi.Radd.Shamela0009075-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0748Dhahabi/0748Dhahabi.Radd/0748Dhahabi.Radd.Shamela0009075-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0748/0748Dhahabi.Radd.Shamela0009075-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0748Dhahabi/0748Dhahabi.Radd/0748Dhahabi.Radd.Shamela0009075-ara1",
+      "size_bytes": 69729,
+      "checksum_sha256": "f3e4803e05eb5e6507571fd65b4dfb7c147168bf239d7601006455e3354026df",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أبو عبد الأعلى خالد بن محمد بن عثمان المصري | الفاروق الحديثة - القاهرة / مصر"
+    }
+  ]
+}

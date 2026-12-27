@@ -1,0 +1,99 @@
+{
+  "id": "oir-004222",
+  "slug": "0728-ibn-taymiyya-jami-masail",
+  "title": {
+    "canonical": "Jami Masail",
+    "ar": "جامع المسائل لابن تيمية ط عالم الفوائد"
+  },
+  "author": {
+    "canonical": "Taqi al-Din ibn Taymiyya",
+    "ar": "تقي الدين ابن تيمية",
+    "tr": "Takıyyüddin İbn Teymiyye"
+  },
+  "aliases": [
+    "جامع المسائل",
+    "جامع المسائل لابن تيمية - عزير شمس"
+  ],
+  "author_death_hijri": 728,
+  "author_death_ce": 1328,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0728IbnTaymiyya.JamicMasail.Sham19Y0016953Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0728IbnTaymiyya/0728IbnTaymiyya.JamicMasail/0728IbnTaymiyya.JamicMasail.Sham19Y0016953Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0728/0728IbnTaymiyya.JamicMasail.Sham19Y0016953Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0728IbnTaymiyya/0728IbnTaymiyya.JamicMasail/0728IbnTaymiyya.JamicMasail.Sham19Y0016953Vols-ara1",
+      "size_bytes": 5534592,
+      "checksum_sha256": "845209f2b926c80df4a4bd0ee9a4c245395926261f55e32a7ad254e7817df127",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد عزير شمس | محمد عزير شمس | محمد عزير شمس | الأولى، 1422 ه | الأولى، 1422 ه | الأولى، 1422 ه | دار عالم الفوائد للنشر والتوزيع - مكة | دار عالم الفوائد للنشر والتوزيع - مكة | دار عالم الفوائد للنشر والتوزيع - مكة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0728IbnTaymiyya.JamicMasail.ShamAY0037987-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0728IbnTaymiyya/0728IbnTaymiyya.JamicMasail/0728IbnTaymiyya.JamicMasail.ShamAY0037987-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0728/0728IbnTaymiyya.JamicMasail.ShamAY0037987-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0728IbnTaymiyya/0728IbnTaymiyya.JamicMasail/0728IbnTaymiyya.JamicMasail.ShamAY0037987-ara1",
+      "size_bytes": 799220,
+      "checksum_sha256": "3fb04001451b2a9c26bd8f28710ce3dcfa79cfc375457621774774f74030f7da",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد عزير شمس | الأولى، 1429 هـ | دار عالم الفوائد للنشر والتوزيع - مكة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0728IbnTaymiyya.JamicMasail.Shamela0022797-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0728IbnTaymiyya/0728IbnTaymiyya.JamicMasail/0728IbnTaymiyya.JamicMasail.Shamela0022797-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0728/0728IbnTaymiyya.JamicMasail.Shamela0022797-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0728IbnTaymiyya/0728IbnTaymiyya.JamicMasail/0728IbnTaymiyya.JamicMasail.Shamela0022797-ara1",
+      "size_bytes": 3736139,
+      "checksum_sha256": "de5acce854e4b66f323a0aa58645813ef0f592db8bc23a9cc215ddce8445b463",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد عزير شمس | دار عالم الفوائد للنشر والتوزيع"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "oir-004379",
+  "slug": "0739-shams-din-jazari-hawadith-zaman",
+  "title": {
+    "canonical": "Hawadith Zaman"
+  },
+  "author": {
+    "canonical": "Shams al-Din al-Jazari",
+    "ar": "شمس الدين الجزري"
+  },
+  "aliases": [],
+  "author_death_hijri": 739,
+  "author_death_ce": 1339,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0739ShamsDinJazari.HawadithZaman.Kraken2107192215372-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0739ShamsDinJazari/0739ShamsDinJazari.HawadithZaman/0739ShamsDinJazari.HawadithZaman.Kraken2107192215372-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0739/0739ShamsDinJazari.HawadithZaman.Kraken2107192215372-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0739ShamsDinJazari/0739ShamsDinJazari.HawadithZaman/0739ShamsDinJazari.HawadithZaman.Kraken2107192215372-ara1",
+      "size_bytes": 4195413,
+      "checksum_sha256": "2094433a4edfdd9f2143e7762c2c786f6b99048f25fa99c9c488e63a77c3e084",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/41218733",
+      "uncorrected_ocr": true
+    }
+  ]
+}

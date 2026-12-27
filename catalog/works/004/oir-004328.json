@@ -1,0 +1,70 @@
+{
+  "id": "oir-004328",
+  "slug": "0732-abu-fida-yawaqit",
+  "title": {
+    "canonical": "Yawaqit",
+    "ar": "اليواقيت والضرب في تاريخ حلب"
+  },
+  "author": {
+    "canonical": "Abu l-Fida",
+    "ar": "أبو لفداء"
+  },
+  "aliases": [],
+  "author_death_hijri": 732,
+  "author_death_ce": 1332,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0732AbuFida.Yawaqit.JK010465-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0732AbuFida/0732AbuFida.Yawaqit/0732AbuFida.Yawaqit.JK010465-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0732/0732AbuFida.Yawaqit.JK010465-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0732AbuFida/0732AbuFida.Yawaqit/0732AbuFida.Yawaqit.JK010465-ara1",
+      "size_bytes": 209221,
+      "checksum_sha256": "eed843ee592f65f1f571d7fca0f0a85c677192d353b5ccdcb2115e15eab76a75",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0732AbuFida.Yawaqit.Shamela0000465-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0732AbuFida/0732AbuFida.Yawaqit/0732AbuFida.Yawaqit.Shamela0000465-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0732/0732AbuFida.Yawaqit.Shamela0000465-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0732AbuFida/0732AbuFida.Yawaqit/0732AbuFida.Yawaqit.Shamela0000465-ara1",
+      "size_bytes": 209424,
+      "checksum_sha256": "73b461bbe86e288985ae30cdcc55adb8f8fd24857c9396398cae695ab6e31359",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

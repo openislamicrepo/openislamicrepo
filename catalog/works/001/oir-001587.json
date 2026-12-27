@@ -1,0 +1,73 @@
+{
+  "id": "oir-001587",
+  "slug": "0379-ibn-muzaffar-bazzaz-gharaib-hadith-malik",
+  "title": {
+    "canonical": "Gharaib Hadith Malik",
+    "ar": "غرائب حديث الإمام مالك بن أنس رضي الله عنه"
+  },
+  "author": {
+    "canonical": "Ibn Muzaffar al-Bazzaz",
+    "ar": "ابن مظفر البزاز"
+  },
+  "aliases": [
+    "غرائب مالك بن أنس"
+  ],
+  "author_death_hijri": 379,
+  "author_death_ce": 989,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0379IbnMuzaffarBazzaz.GharaibHadithMalik.Shamela0008236-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0379IbnMuzaffarBazzaz/0379IbnMuzaffarBazzaz.GharaibHadithMalik/0379IbnMuzaffarBazzaz.GharaibHadithMalik.Shamela0008236-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0379/0379IbnMuzaffarBazzaz.GharaibHadithMalik.Shamela0008236-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0379IbnMuzaffarBazzaz/0379IbnMuzaffarBazzaz.GharaibHadithMalik/0379IbnMuzaffarBazzaz.GharaibHadithMalik.Shamela0008236-ara1",
+      "size_bytes": 101453,
+      "checksum_sha256": "7b6526b42073bb67fe2bd02e229874849868a90d9657c135405db23c47a1e704",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أبي عبد الباري رضا بن خالد الجزائري | دار السلف، الرياض - السعودية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0379IbnMuzaffarBazzaz.GharaibHadithMalik.JK011554-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0379IbnMuzaffarBazzaz/0379IbnMuzaffarBazzaz.GharaibHadithMalik/0379IbnMuzaffarBazzaz.GharaibHadithMalik.JK011554-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0379/0379IbnMuzaffarBazzaz.GharaibHadithMalik.JK011554-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0379IbnMuzaffarBazzaz/0379IbnMuzaffarBazzaz.GharaibHadithMalik/0379IbnMuzaffarBazzaz.GharaibHadithMalik.JK011554-ara1",
+      "size_bytes": 99327,
+      "checksum_sha256": "5d77ae30da0e9c29eb200f427ce2a93e65c58c4a833be04827f22f6d45f74799",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

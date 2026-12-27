@@ -1,0 +1,49 @@
+{
+  "id": "oir-006410",
+  "slug": "1200-shaykh-abd-husayn-aqtab-dawair",
+  "title": {
+    "canonical": "Aqtab Dawair",
+    "ar": "أقطاب الدوائر"
+  },
+  "author": {
+    "canonical": "Shaykh Abd Husayn",
+    "ar": "الشيخ عبد الحسين"
+  },
+  "aliases": [],
+  "author_death_hijri": 1200,
+  "author_death_ce": 1786,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1200ShaykhCabdHusayn.AqtabDawair.Shia004040-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1200ShaykhCabdHusayn/1200ShaykhCabdHusayn.AqtabDawair/1200ShaykhCabdHusayn.AqtabDawair.Shia004040-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1200/1200ShaykhCabdHusayn.AqtabDawair.Shia004040-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1200ShaykhCabdHusayn/1200ShaykhCabdHusayn.AqtabDawair/1200ShaykhCabdHusayn.AqtabDawair.Shia004040-ara1",
+      "size_bytes": 91402,
+      "checksum_sha256": "55751fbb6c96290940c072b7787237cff43cd5f88de82fab44ee66f8d03ccd73",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "تحقيق وتخريج : علي الفاضل القائيني النجفي | 1403"
+    }
+  ]
+}

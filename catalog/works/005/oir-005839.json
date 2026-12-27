@@ -1,0 +1,48 @@
+{
+  "id": "oir-005839",
+  "slug": "0975-bakathir-hadrami-tanbih-adib",
+  "title": {
+    "canonical": "Tanbih Adib",
+    "ar": "تنبه الأديب على ما في شعر أبي الطيب من الحسن والمعيب"
+  },
+  "author": {
+    "canonical": "Bakathir Hadrami",
+    "ar": "وجيه الدين عبد الرحمن بن عبد الله الملك الشافعي الشهير ب باكثير الحضرمي (975ه - 1567م)"
+  },
+  "aliases": [],
+  "author_death_hijri": 975,
+  "author_death_ce": 1568,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0975BakathirHadrami.TanbihAdib.ShamAY0034457-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0975BakathirHadrami/0975BakathirHadrami.TanbihAdib/0975BakathirHadrami.TanbihAdib.ShamAY0034457-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0975/0975BakathirHadrami.TanbihAdib.ShamAY0034457-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0975BakathirHadrami/0975BakathirHadrami.TanbihAdib/0975BakathirHadrami.TanbihAdib.ShamAY0034457-ara1",
+      "size_bytes": 363446,
+      "checksum_sha256": "7356bd0053ebfc3d8f74107ff62ac0727ae37f35f9034558088d739b93fa8fc7",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

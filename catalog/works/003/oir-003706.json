@@ -1,0 +1,49 @@
+{
+  "id": "oir-003706",
+  "slug": "0654-ibn-shaar-mawsili-qalaid",
+  "title": {
+    "canonical": "Qalaid",
+    "ar": "قلائد الجمان في فرائد شعراء هذا الزمان، المشهور ب «عقود الجمان في شعراء هذا الزمان»"
+  },
+  "author": {
+    "canonical": "Ibn Shaar Mawsili",
+    "ar": "كمال الدين أبو البركات المبارك بن الشعار الموصلي"
+  },
+  "aliases": [],
+  "author_death_hijri": 654,
+  "author_death_ce": 1256,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0654IbnShaccarMawsili.Qalaid.Sham19Y0020990-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0654IbnShaccarMawsili/0654IbnShaccarMawsili.Qalaid/0654IbnShaccarMawsili.Qalaid.Sham19Y0020990-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0654/0654IbnShaccarMawsili.Qalaid.Sham19Y0020990-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0654IbnShaccarMawsili/0654IbnShaccarMawsili.Qalaid/0654IbnShaccarMawsili.Qalaid.Sham19Y0020990-ara1.completed",
+      "size_bytes": 5825123,
+      "checksum_sha256": "841762ae4abb27f9a12ace7dfe286754786f839d2a40d6f67090b7e2b4c34c3a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://worldcat.org/en/title/4771340966 | كامل سلمان الجبوري | الأولى - 2005 م | دار الكتب العلمية بيروت - لبنان"
+    }
+  ]
+}

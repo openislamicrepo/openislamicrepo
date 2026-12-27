@@ -1,0 +1,49 @@
+{
+  "id": "oir-000405",
+  "slug": "0238-ibn-habib-qurtubi-ashrat-saa",
+  "title": {
+    "canonical": "Ashrat Saa",
+    "ar": "أشراط الساعة وذهاب الأخيار وبقاء الأشرار"
+  },
+  "author": {
+    "canonical": "Ibn Habib",
+    "ar": "ابن حبيب، القرطبي"
+  },
+  "aliases": [],
+  "author_death_hijri": 238,
+  "author_death_ce": 852,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0238IbnHabibQurtubi.AshratSaca.Shamela0026569-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0238IbnHabibQurtubi/0238IbnHabibQurtubi.AshratSaca/0238IbnHabibQurtubi.AshratSaca.Shamela0026569-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0238/0238IbnHabibQurtubi.AshratSaca.Shamela0026569-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0238IbnHabibQurtubi/0238IbnHabibQurtubi.AshratSaca/0238IbnHabibQurtubi.AshratSaca.Shamela0026569-ara1",
+      "size_bytes": 46917,
+      "checksum_sha256": "71d77066608d778dec6c4475dce0a8a8f1fc13f9137fa9d4254d37511ac3033e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الله عبد المؤمن الغماري الحسني | أضواء السلف"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "oir-001088",
+  "slug": "0317-abu-qasim-baghawi-masail-ibn-hanbal",
+  "title": {
+    "canonical": "Masail Ibn Hanbal",
+    "ar": "مسائل الإمام أحمد بن حنبل رواية أبي القاسم البغوي"
+  },
+  "author": {
+    "canonical": "Abu Qasim Baghawi",
+    "ar": "أبو القاسم عبد الله بن محمد بن عبد العزيز بن المرزبان بن سابور بن شاهنشاه البغوي"
+  },
+  "aliases": [],
+  "author_death_hijri": 317,
+  "author_death_ce": 929,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0317AbuQasimBaghawi.MasailIbnHanbal.ShamAY0034168-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0317AbuQasimBaghawi/0317AbuQasimBaghawi.MasailIbnHanbal/0317AbuQasimBaghawi.MasailIbnHanbal.ShamAY0034168-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0317/0317AbuQasimBaghawi.MasailIbnHanbal.ShamAY0034168-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0317AbuQasimBaghawi/0317AbuQasimBaghawi.MasailIbnHanbal/0317AbuQasimBaghawi.MasailIbnHanbal.ShamAY0034168-ara1",
+      "size_bytes": 29997,
+      "checksum_sha256": "286127827fcd45407e34b81641e4508dadbb4ea33f3a80a6e86596c47d130c9e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أبو عمر محمد بن علي الأزهري | الأولى، 1430 ه - 2009 م | الفاروق الحديثة للطباعة والنشر - القاهرة"
+    }
+  ]
+}

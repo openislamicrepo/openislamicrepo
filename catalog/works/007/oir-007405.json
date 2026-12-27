@@ -1,0 +1,48 @@
+{
+  "id": "oir-007405",
+  "slug": "1368-ali-mahmud-taha-diwan-ali-mahmud-taha",
+  "title": {
+    "canonical": "Diwan Ali Mahmud Taha",
+    "ar": "ديوان علي محمود طه"
+  },
+  "author": {
+    "canonical": "Ali Mahmud Taha",
+    "ar": "علي محمود طه"
+  },
+  "aliases": [],
+  "author_death_hijri": 1368,
+  "author_death_ce": 1949,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1368CaliMahmudTaha.DiwanCaliMahmudTaha.Hindawi042647963-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1368CaliMahmudTaha/1368CaliMahmudTaha.DiwanCaliMahmudTaha/1368CaliMahmudTaha.DiwanCaliMahmudTaha.Hindawi042647963-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1368/1368CaliMahmudTaha.DiwanCaliMahmudTaha.Hindawi042647963-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1368CaliMahmudTaha/1368CaliMahmudTaha.DiwanCaliMahmudTaha/1368CaliMahmudTaha.DiwanCaliMahmudTaha.Hindawi042647963-ara1",
+      "size_bytes": 613647,
+      "checksum_sha256": "f28491e126ca6245f1eb8f681dc5085f943c1be9a6d1d4a82ccdd25acb7b09c5",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

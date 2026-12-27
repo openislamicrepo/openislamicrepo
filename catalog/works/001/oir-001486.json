@@ -1,0 +1,49 @@
+{
+  "id": "oir-001486",
+  "slug": "0366-ibn-abd-jabbar-niffari-mawqif-mawaqif",
+  "title": {
+    "canonical": "Mawqif Mawaqif",
+    "ar": "كتاب موقف المواقف"
+  },
+  "author": {
+    "canonical": "al-Niffari",
+    "ar": "النفري"
+  },
+  "aliases": [],
+  "author_death_hijri": 366,
+  "author_death_ce": 977,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0366IbnCabdJabbarNiffari.MawqifMawaqif.LMN20200929-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0366IbnCabdJabbarNiffari/0366IbnCabdJabbarNiffari.MawqifMawaqif/0366IbnCabdJabbarNiffari.MawqifMawaqif.LMN20200929-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0366/0366IbnCabdJabbarNiffari.MawqifMawaqif.LMN20200929-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0366IbnCabdJabbarNiffari/0366IbnCabdJabbarNiffari.MawqifMawaqif/0366IbnCabdJabbarNiffari.MawqifMawaqif.LMN20200929-ara1.mARkdown",
+      "size_bytes": 94082,
+      "checksum_sha256": "77aa4dd81e9140bdc696e7152d079f4f0e75ff8c93eca683e851bc039b3fc5d2",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/1073229040"
+    }
+  ]
+}

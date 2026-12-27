@@ -1,0 +1,73 @@
+{
+  "id": "oir-003709",
+  "slug": "0654-sibt-ibn-jawzi-tadhkirat-khawass",
+  "title": {
+    "canonical": "Tadhkirat Khawass",
+    "ar": "تذكرة الخواص المعروف بتذكرة خواص الأمة في خصائص الأئمة"
+  },
+  "author": {
+    "canonical": "Sibt Ibn al-Jawzi",
+    "ar": "سبط ابن الجوزي"
+  },
+  "aliases": [
+    "تذكرة الخواص"
+  ],
+  "author_death_hijri": 654,
+  "author_death_ce": 1256,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "science",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0654SibtIbnJawzi.TadhkiratKhawass.ShamAY0033599-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0654SibtIbnJawzi/0654SibtIbnJawzi.TadhkiratKhawass/0654SibtIbnJawzi.TadhkiratKhawass.ShamAY0033599-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0654/0654SibtIbnJawzi.TadhkiratKhawass.ShamAY0033599-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0654SibtIbnJawzi/0654SibtIbnJawzi.TadhkiratKhawass/0654SibtIbnJawzi.TadhkiratKhawass.ShamAY0033599-ara1",
+      "size_bytes": 733489,
+      "checksum_sha256": "c9361ac215f8afa0d9a38d252a0e17882ca2b85e452a32a373c68804feb4b35b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الدكتور عامر النجار | الأولى 1429 ه - 2008 م | مكتبة الثقافة الدينية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0654SibtIbnJawzi.TadhkiratKhawass.Masaha001954-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0654SibtIbnJawzi/0654SibtIbnJawzi.TadhkiratKhawass/0654SibtIbnJawzi.TadhkiratKhawass.Masaha001954-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0654/0654SibtIbnJawzi.TadhkiratKhawass.Masaha001954-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0654SibtIbnJawzi/0654SibtIbnJawzi.TadhkiratKhawass/0654SibtIbnJawzi.TadhkiratKhawass.Masaha001954-ara1",
+      "size_bytes": 990785,
+      "checksum_sha256": "e044882a849cdf103ed9015bd14abf009e8bfdb98ef4696d1623340699f34594",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

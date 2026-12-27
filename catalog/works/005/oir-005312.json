@@ -1,0 +1,49 @@
+{
+  "id": "oir-005312",
+  "slug": "0879-ibn-qutlubugha-majmu-rasail",
+  "title": {
+    "canonical": "Majmu Rasail",
+    "ar": "مجموعة رسائل العلامة قاسم بن قطلوبغا"
+  },
+  "author": {
+    "canonical": "Ibn Qutlubugha",
+    "ar": "ابن قطلوبغا"
+  },
+  "aliases": [],
+  "author_death_hijri": 879,
+  "author_death_ce": 1474,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0879IbnQutlubugha.MajmucRasail.Sham19Y0016817-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0879IbnQutlubugha/0879IbnQutlubugha.MajmucRasail/0879IbnQutlubugha.MajmucRasail.Sham19Y0016817-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0879/0879IbnQutlubugha.MajmucRasail.Sham19Y0016817-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0879IbnQutlubugha/0879IbnQutlubugha.MajmucRasail/0879IbnQutlubugha.MajmucRasail.Sham19Y0016817-ara1",
+      "size_bytes": 713120,
+      "checksum_sha256": "e7bacce8e0fc3cde99dbf4ed85d42eddf212b0cf3e6535428bef9939bce29522",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الأولى، 1434 ه - 2013 م | دار النوادر، سوريا"
+    }
+  ]
+}

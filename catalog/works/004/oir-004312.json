@@ -1,0 +1,73 @@
+{
+  "id": "oir-004312",
+  "slug": "0729-ibn-ukhuwwa-maalim-qurba",
+  "title": {
+    "canonical": "Maalim Qurba",
+    "ar": "معالم القربة"
+  },
+  "author": {
+    "canonical": "Ibn Ukhuwwa",
+    "ar": "ابن الأخوة"
+  },
+  "aliases": [
+    "معالم القربة في طلب الحسبة"
+  ],
+  "author_death_hijri": 729,
+  "author_death_ce": 1329,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0729IbnUkhuwwa.MacalimQurba.JK011677-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0729IbnUkhuwwa/0729IbnUkhuwwa.MacalimQurba/0729IbnUkhuwwa.MacalimQurba.JK011677-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0729/0729IbnUkhuwwa.MacalimQurba.JK011677-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0729IbnUkhuwwa/0729IbnUkhuwwa.MacalimQurba/0729IbnUkhuwwa.MacalimQurba.JK011677-ara1",
+      "size_bytes": 506204,
+      "checksum_sha256": "285c3a7a53ac7bc63c186d714741d4f000b0b7be7e631c2bae49a80cc8089ee6",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0729IbnUkhuwwa.MacalimQurba.Shamela0010526-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0729IbnUkhuwwa/0729IbnUkhuwwa.MacalimQurba/0729IbnUkhuwwa.MacalimQurba.Shamela0010526-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0729/0729IbnUkhuwwa.MacalimQurba.Shamela0010526-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0729IbnUkhuwwa/0729IbnUkhuwwa.MacalimQurba/0729IbnUkhuwwa.MacalimQurba.Shamela0010526-ara1",
+      "size_bytes": 512018,
+      "checksum_sha256": "67556af6fe88083845a8fe06f4d31019425788d4bcc80915c16acf6910b64f40",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دار الفنون «كمبردج»"
+    }
+  ]
+}

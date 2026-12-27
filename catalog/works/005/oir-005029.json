@@ -1,0 +1,48 @@
+{
+  "id": "oir-005029",
+  "slug": "0827-ibn-shihab-bazzazi-fatawa",
+  "title": {
+    "canonical": "Fatawa",
+    "ar": "الفتاوى البزازية أو الجامع الوجيز في مذهب الامام الأعظم أبي حنيفة النعمان"
+  },
+  "author": {
+    "canonical": "Ibn Shihab Bazzazi",
+    "ar": "البزازي"
+  },
+  "aliases": [],
+  "author_death_hijri": 827,
+  "author_death_ce": 1424,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0827IbnShihabBazzazi.Fatawa.ShamAY0037657-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0827IbnShihabBazzazi/0827IbnShihabBazzazi.Fatawa/0827IbnShihabBazzazi.Fatawa.ShamAY0037657-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0827/0827IbnShihabBazzazi.Fatawa.ShamAY0037657-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0827IbnShihabBazzazi/0827IbnShihabBazzazi.Fatawa/0827IbnShihabBazzazi.Fatawa.ShamAY0037657-ara1",
+      "size_bytes": 3130660,
+      "checksum_sha256": "3bb239cf7115b38d283f18326a0c76fbb23392f02a45cc6cfce884fd0d9493f1",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

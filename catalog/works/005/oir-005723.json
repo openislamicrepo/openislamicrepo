@@ -1,0 +1,49 @@
+{
+  "id": "oir-005723",
+  "slug": "0950-anonymous-umdat-akhbar-mukhtar",
+  "title": {
+    "canonical": "Umdat Akhbar Mukhtar",
+    "ar": "عمدة الأخبار في مدينة المختار"
+  },
+  "author": {
+    "canonical": "Anonymous",
+    "ar": "أحمد بن عبد الحميد العباسي"
+  },
+  "aliases": [],
+  "author_death_hijri": 950,
+  "author_death_ce": 1543,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0950Anonymous.CumdatAkhbarMukhtar.ShamAY0038419-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0950Anonymous/0950Anonymous.CumdatAkhbarMukhtar/0950Anonymous.CumdatAkhbarMukhtar.ShamAY0038419-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0950/0950Anonymous.CumdatAkhbarMukhtar.ShamAY0038419-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0950Anonymous/0950Anonymous.CumdatAkhbarMukhtar/0950Anonymous.CumdatAkhbarMukhtar.ShamAY0038419-ara1",
+      "size_bytes": 1042963,
+      "checksum_sha256": "10d6ca3c5ed3bf6c88a7164c882666a4abd54b35e676d62ac67cec30588f9533",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الخامسة | أسعد رابزوني الحسيني"
+    }
+  ]
+}

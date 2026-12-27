@@ -1,0 +1,48 @@
+{
+  "id": "oir-006547",
+  "slug": "1241-ibn-muhammad-khalwati-sawi-hashiya-ala-tafsir-jalalayn",
+  "title": {
+    "canonical": "Hashiya Ala Tafsir Jalalayn",
+    "ar": "حاشية الصاوي"
+  },
+  "author": {
+    "canonical": "Ibn Muhammad Khalwati Sawi",
+    "ar": "أحمد الصاوي"
+  },
+  "aliases": [],
+  "author_death_hijri": 1241,
+  "author_death_ce": 1826,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tafsir",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1241IbnMuhammadKhalwatiSawi.HashiyaCalaTafsirJalalayn.Tafsir02096-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1241IbnMuhammadKhalwatiSawi/1241IbnMuhammadKhalwatiSawi.HashiyaCalaTafsirJalalayn/1241IbnMuhammadKhalwatiSawi.HashiyaCalaTafsirJalalayn.Tafsir02096-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1241/1241IbnMuhammadKhalwatiSawi.HashiyaCalaTafsirJalalayn.Tafsir02096-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1241IbnMuhammadKhalwatiSawi/1241IbnMuhammadKhalwatiSawi.HashiyaCalaTafsirJalalayn/1241IbnMuhammadKhalwatiSawi.HashiyaCalaTafsirJalalayn.Tafsir02096-ara1",
+      "size_bytes": 7142438,
+      "checksum_sha256": "83b4cba8e4aea4327e6e184fd6ed3dac18d0ecbad4cd3bda772399696c11a435",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

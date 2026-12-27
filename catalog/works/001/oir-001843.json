@@ -1,0 +1,73 @@
+{
+  "id": "oir-001843",
+  "slug": "0401-ibn-ayyash-jawhari-muqtadab-athar",
+  "title": {
+    "canonical": "Muqtadab Athar",
+    "ar": "مقتضب الأثر في النص على الأئمة الإثني عشر(ع)"
+  },
+  "author": {
+    "canonical": "Ibn Ayyash Jawhari",
+    "ar": "أحمد بن محمد الجوهري"
+  },
+  "aliases": [
+    "مقتضب الأثر"
+  ],
+  "author_death_hijri": 401,
+  "author_death_ce": 1011,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0401IbnAyyashJawhari.MuqtadabAthar.Masaha003308-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0401IbnAyyashJawhari/0401IbnAyyashJawhari.MuqtadabAthar/0401IbnAyyashJawhari.MuqtadabAthar.Masaha003308-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0401/0401IbnAyyashJawhari.MuqtadabAthar.Masaha003308-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0401IbnAyyashJawhari/0401IbnAyyashJawhari.MuqtadabAthar/0401IbnAyyashJawhari.MuqtadabAthar.Masaha003308-ara1",
+      "size_bytes": 110738,
+      "checksum_sha256": "f60a5871dbbd6aad1705ef2ee64866881ee1b0532ced33d9eea48eb7537cbb67",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مكتبة الطباطبائي"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0401IbnAyyashJawhari.MuqtadabAthar.Shia001289-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0401IbnAyyashJawhari/0401IbnAyyashJawhari.MuqtadabAthar/0401IbnAyyashJawhari.MuqtadabAthar.Shia001289-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0401/0401IbnAyyashJawhari.MuqtadabAthar.Shia001289-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0401IbnAyyashJawhari/0401IbnAyyashJawhari.MuqtadabAthar/0401IbnAyyashJawhari.MuqtadabAthar.Shia001289-ara1",
+      "size_bytes": 175631,
+      "checksum_sha256": "e6a1702858ec142f69a9fb14c20dde2aa10f59bf1fa58c4797429aba330e0926",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "oir-001026",
+  "slug": "0310-abd-allah-ibn-husayn-rassi-nasikh-wa-mansukh",
+  "title": {
+    "canonical": "Nasikh Wa Mansukh",
+    "ar": "الناسخ والمنسوخ من القرآن الكريم"
+  },
+  "author": {
+    "canonical": "Abd Allah Ibn Husayn Rassi",
+    "ar": "الإمام المجتهد عبد الله بن الحسين بن القاسم الرسي"
+  },
+  "aliases": [],
+  "author_death_hijri": 310,
+  "author_death_ce": 922,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tafsir",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0310CabdAllahIbnHusaynRassi.NasikhWaMansukh.Zaydiyya0000027-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0310CabdAllahIbnHusaynRassi/0310CabdAllahIbnHusaynRassi.NasikhWaMansukh/0310CabdAllahIbnHusaynRassi.NasikhWaMansukh.Zaydiyya0000027-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0310/0310CabdAllahIbnHusaynRassi.NasikhWaMansukh.Zaydiyya0000027-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0310CabdAllahIbnHusaynRassi/0310CabdAllahIbnHusaynRassi.NasikhWaMansukh/0310CabdAllahIbnHusaynRassi.NasikhWaMansukh.Zaydiyya0000027-ara1",
+      "size_bytes": 174856,
+      "checksum_sha256": "8d06abf4023b7deeb2bb269da569285c475c8af2f00dd35d9f02948e91093e9b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبدالله بن عبدالله الحوثي."
+    }
+  ]
+}

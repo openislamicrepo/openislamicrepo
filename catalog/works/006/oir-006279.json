@@ -1,0 +1,49 @@
+{
+  "id": "oir-006279",
+  "slug": "1138-ibn-abd-hadi-nur-din-sindi-hashiya-ala-ibn-majah",
+  "title": {
+    "canonical": "Hashiya Ala Ibn Majah",
+    "ar": "حاشية السندي على سنن ابن ماجه = كفاية الحاجة في شرح سنن ابن ماجه"
+  },
+  "author": {
+    "canonical": "Ibn Abd Hadi Nur Din Sindi",
+    "ar": "محمد بن عبد الهادي التتوي، أبو الحسن، نور الدين السندي"
+  },
+  "aliases": [],
+  "author_death_hijri": 1138,
+  "author_death_ce": 1726,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith-commentary",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1138IbnCabdHadiNurDinSindi.HashiyaCalaIbnMajah.Shamela0009810-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1138IbnCabdHadiNurDinSindi/1138IbnCabdHadiNurDinSindi.HashiyaCalaIbnMajah/1138IbnCabdHadiNurDinSindi.HashiyaCalaIbnMajah.Shamela0009810-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1138/1138IbnCabdHadiNurDinSindi.HashiyaCalaIbnMajah.Shamela0009810-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1138IbnCabdHadiNurDinSindi/1138IbnCabdHadiNurDinSindi.HashiyaCalaIbnMajah/1138IbnCabdHadiNurDinSindi.HashiyaCalaIbnMajah.Shamela0009810-ara1",
+      "size_bytes": 4772613,
+      "checksum_sha256": "4e55ec4bfd9b818feb88569fe5d50ce4a64e65f00eceb03a084e1a7052c418f8",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دار الجيل - بيروت، بدون طبعة"
+    }
+  ]
+}

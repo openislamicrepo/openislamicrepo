@@ -1,0 +1,70 @@
+{
+  "id": "oir-003539",
+  "slug": "0630-ibn-unayn-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "ar": "ديوان"
+  },
+  "author": {
+    "canonical": "Ibn Unayn",
+    "ar": "ابن عنين"
+  },
+  "aliases": [],
+  "author_death_hijri": 630,
+  "author_death_ce": 1233,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0630IbnCunayn.Diwan.JK007597-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0630IbnCunayn/0630IbnCunayn.Diwan/0630IbnCunayn.Diwan.JK007597-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0630/0630IbnCunayn.Diwan.JK007597-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0630IbnCunayn/0630IbnCunayn.Diwan/0630IbnCunayn.Diwan.JK007597-ara1.mARkdown",
+      "size_bytes": 184667,
+      "checksum_sha256": "fda3c6c6f61ab5888eae78a5635e6706b467f7898cca0b9d99b3802e68ca8dc2",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0630IbnCunayn.Diwan.ShamAY0037875-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0630IbnCunayn/0630IbnCunayn.Diwan/0630IbnCunayn.Diwan.ShamAY0037875-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0630/0630IbnCunayn.Diwan.ShamAY0037875-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0630IbnCunayn/0630IbnCunayn.Diwan/0630IbnCunayn.Diwan.ShamAY0037875-ara1",
+      "size_bytes": 185168,
+      "checksum_sha256": "0925c96a6db5e02c5ccc7e9e4c84c4f152e0d3e241df1cd6c95494a305fe62fe",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

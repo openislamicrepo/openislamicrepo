@@ -1,0 +1,48 @@
+{
+  "id": "oir-005091",
+  "slug": "0840-qattan-hilli-maalim-din",
+  "title": {
+    "canonical": "Maalim Din",
+    "ar": "معالم الدين في فقه آل ياسين"
+  },
+  "author": {
+    "canonical": "Qattan Hilli",
+    "ar": "شمس الدين محمد القطان الحلي"
+  },
+  "aliases": [],
+  "author_death_hijri": 840,
+  "author_death_ce": 1437,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0840QattanHilli.MacalimDin.Masaha001127Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0840QattanHilli/0840QattanHilli.MacalimDin/0840QattanHilli.MacalimDin.Masaha001127Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0840/0840QattanHilli.MacalimDin.Masaha001127Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0840QattanHilli/0840QattanHilli.MacalimDin/0840QattanHilli.MacalimDin.Masaha001127Vols-ara1",
+      "size_bytes": 1593589,
+      "checksum_sha256": "62890319abfcc5df74cf738152a04c5862e166a23ee3ec37353a349557d84ca4",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "oir-002692",
+  "slug": "0502-ibn-ali-tabrizi-shaybani-sharh-qasaid",
+  "title": {
+    "canonical": "Sharh Qasaid",
+    "ar": "شرح القصائد العشر"
+  },
+  "author": {
+    "canonical": "Ibn Ali Tabrizi Shaybani",
+    "ar": "يحيى بن علي بن محمد الشيباني التبريزي، أبو زكريا"
+  },
+  "aliases": [],
+  "author_death_hijri": 502,
+  "author_death_ce": 1109,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0502IbnCaliTabriziShaybani.SharhQasaid.Shamela0037488-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0502IbnCaliTabriziShaybani/0502IbnCaliTabriziShaybani.SharhQasaid/0502IbnCaliTabriziShaybani.SharhQasaid.Shamela0037488-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0502/0502IbnCaliTabriziShaybani.SharhQasaid.Shamela0037488-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0502IbnCaliTabriziShaybani/0502IbnCaliTabriziShaybani.SharhQasaid/0502IbnCaliTabriziShaybani.SharhQasaid.Shamela0037488-ara1",
+      "size_bytes": 586566,
+      "checksum_sha256": "4c79fd2b84af472a6ec457cc52ae2395cc53ec0ef75e13d14a164d5112759866",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "1352 هـ | عنيت بتصحيحها وضبطها والتعليق عليها للمرة الثانية: إدارة الطباعة المنيرية"
+    }
+  ]
+}

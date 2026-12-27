@@ -1,0 +1,70 @@
+{
+  "id": "oir-000192",
+  "slug": "0125-nabigha-shaybani-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "ar": "ديوان النابغة الشيباني"
+  },
+  "author": {
+    "canonical": "Nabigha Shaybani",
+    "ar": "النابغة الشيباني"
+  },
+  "aliases": [],
+  "author_death_hijri": 125,
+  "author_death_ce": 743,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0125NabighaShaybani.Diwan.JK007548-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0125NabighaShaybani/0125NabighaShaybani.Diwan/0125NabighaShaybani.Diwan.JK007548-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0125/0125NabighaShaybani.Diwan.JK007548-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0125NabighaShaybani/0125NabighaShaybani.Diwan/0125NabighaShaybani.Diwan.JK007548-ara1",
+      "size_bytes": 120355,
+      "checksum_sha256": "f2025978dacfa226aed92e2c7f7cf33b046f97a4c888c2dc2874d0e5d52955e7",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0125NabighaShaybani.Diwan.ShamAY0037897-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0125NabighaShaybani/0125NabighaShaybani.Diwan/0125NabighaShaybani.Diwan.ShamAY0037897-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0125/0125NabighaShaybani.Diwan.ShamAY0037897-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0125NabighaShaybani/0125NabighaShaybani.Diwan/0125NabighaShaybani.Diwan.ShamAY0037897-ara1",
+      "size_bytes": 113488,
+      "checksum_sha256": "fc9fb905bf3233347ae5130210d5bb39e54603d40c6e0cd9b9be79abd0294e1d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

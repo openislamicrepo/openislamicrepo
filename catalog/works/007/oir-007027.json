@@ -1,0 +1,49 @@
+{
+  "id": "oir-007027",
+  "slug": "1338-tawzari-tawdih-ahkam",
+  "title": {
+    "canonical": "Tawdih Ahkam",
+    "ar": "توضيح الأحكام شرح تحفة الحكام"
+  },
+  "author": {
+    "canonical": "Tawzari",
+    "ar": "عثمان بن المكي التوزري الزبيدي"
+  },
+  "aliases": [],
+  "author_death_hijri": 1338,
+  "author_death_ce": 1920,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1338Tawzari.TawdihAhkam.Sham19Y0133369-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1338Tawzari/1338Tawzari.TawdihAhkam/1338Tawzari.TawdihAhkam.Sham19Y0133369-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1338/1338Tawzari.TawdihAhkam.Sham19Y0133369-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1338Tawzari/1338Tawzari.TawdihAhkam/1338Tawzari.TawdihAhkam.Sham19Y0133369-ara1",
+      "size_bytes": 2092016,
+      "checksum_sha256": "12e045af793d693ec0545a2d40afa0d4d0a826f6f35998ed6166b3b7984ce4cb",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الأولى، 1339 ه | المطبعة التونسية"
+    }
+  ]
+}

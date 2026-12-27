@@ -1,0 +1,48 @@
+{
+  "id": "oir-007308",
+  "slug": "1361-abd-allah-husayn-masala-yahudiyya",
+  "title": {
+    "canonical": "Masala Yahudiyya",
+    "ar": "المسألة اليهودية"
+  },
+  "author": {
+    "canonical": "Abd Allah Husayn",
+    "ar": "عبد الله حسين"
+  },
+  "aliases": [],
+  "author_death_hijri": 1361,
+  "author_death_ce": 1942,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1361CabdAllahHusayn.MasalaYahudiyya.Hindawi014964935-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1361CabdAllahHusayn/1361CabdAllahHusayn.MasalaYahudiyya/1361CabdAllahHusayn.MasalaYahudiyya.Hindawi014964935-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1361/1361CabdAllahHusayn.MasalaYahudiyya.Hindawi014964935-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1361CabdAllahHusayn/1361CabdAllahHusayn.MasalaYahudiyya/1361CabdAllahHusayn.MasalaYahudiyya.Hindawi014964935-ara1",
+      "size_bytes": 632312,
+      "checksum_sha256": "3103ed6b9c6aff95d8efc7f0246ff813a31714c0ba6caadd21107f5ae19daa7c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

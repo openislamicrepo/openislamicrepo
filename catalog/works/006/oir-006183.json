@@ -1,0 +1,74 @@
+{
+  "id": "oir-006183",
+  "slug": "1100-ibn-abd-karim-ashmuni-misri-manar-huda",
+  "title": {
+    "canonical": "Manar Huda",
+    "ar": "منار الهدى في بيان الوقف والابتدا"
+  },
+  "author": {
+    "canonical": "Ibn Abd Karim Ashmuni Misri",
+    "ar": "أحمد بن عبد الكريم بن محمد بن عبد الكريم الأشموني المصري الشافعي"
+  },
+  "aliases": [
+    "منار الهدى في بيان الوقف والابتدا ومعه المقصد لتلخيص ما في المرشد"
+  ],
+  "author_death_hijri": 1100,
+  "author_death_ce": 1689,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "ulum-al-quran",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1100IbnCabdKarimAshmuniMisri.ManarHuda.Shamela0006496-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1100IbnCabdKarimAshmuniMisri/1100IbnCabdKarimAshmuniMisri.ManarHuda/1100IbnCabdKarimAshmuniMisri.ManarHuda.Shamela0006496-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1100/1100IbnCabdKarimAshmuniMisri.ManarHuda.Shamela0006496-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1100IbnCabdKarimAshmuniMisri/1100IbnCabdKarimAshmuniMisri.ManarHuda/1100IbnCabdKarimAshmuniMisri.ManarHuda.Shamela0006496-ara1",
+      "size_bytes": 1934599,
+      "checksum_sha256": "07482456ddf76a3e2da9b6de03ab351d4ec5d1a9cb0b4de99aaf00c266550ff2",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الرحيم الطرهوني | 2008 | دار الحديث - القاهرة، مصر"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1100IbnCabdKarimAshmuniMisri.ManarHuda.Shamela0038091-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1100IbnCabdKarimAshmuniMisri/1100IbnCabdKarimAshmuniMisri.ManarHuda/1100IbnCabdKarimAshmuniMisri.ManarHuda.Shamela0038091-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1100/1100IbnCabdKarimAshmuniMisri.ManarHuda.Shamela0038091-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1100IbnCabdKarimAshmuniMisri/1100IbnCabdKarimAshmuniMisri.ManarHuda/1100IbnCabdKarimAshmuniMisri.ManarHuda.Shamela0038091-ara1",
+      "size_bytes": 1927837,
+      "checksum_sha256": "ed833f93f468c39c2b5e7ae24e4f4adb2b8b3deec7c0112630c65de340827f4a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "شريف أبو العلا العدوي | دار الكتب العلمية - بيروت"
+    }
+  ]
+}

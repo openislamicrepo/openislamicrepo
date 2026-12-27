@@ -1,0 +1,71 @@
+{
+  "id": "oir-003194",
+  "slug": "0590-ibn-nasr-jalal-din-shayzari-nihayat-rutba",
+  "title": {
+    "canonical": "Nihayat Rutba",
+    "ar": "نهاية الرتبة في طلب الحسبة"
+  },
+  "author": {
+    "canonical": "Ibn Nasr Jalal Din Shayzari",
+    "ar": "عبد الرحمن بن نصر بن عبد الله، أبو النجيب، جلال الدين العدوي الشيزري الشافعي"
+  },
+  "aliases": [],
+  "author_death_hijri": 590,
+  "author_death_ce": 1194,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0590IbnNasrJalalDinShayzari.NihayatRutba.Shamela0021584-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0590IbnNasrJalalDinShayzari/0590IbnNasrJalalDinShayzari.NihayatRutba/0590IbnNasrJalalDinShayzari.NihayatRutba.Shamela0021584-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0590/0590IbnNasrJalalDinShayzari.NihayatRutba.Shamela0021584-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0590IbnNasrJalalDinShayzari/0590IbnNasrJalalDinShayzari.NihayatRutba/0590IbnNasrJalalDinShayzari.NihayatRutba.Shamela0021584-ara1.mARkdown",
+      "size_bytes": 178530,
+      "checksum_sha256": "434da93c1a9b2a2bdd44dd9727c552496ffcf24cd093bcbc8298d53863e2082e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/1035730851 | مطبعة لجنة التأليف والترجمة والنشر"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0590IbnNasrJalalDinShayzari.NihayatRutba.JK011689-ara2",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0590IbnNasrJalalDinShayzari/0590IbnNasrJalalDinShayzari.NihayatRutba/0590IbnNasrJalalDinShayzari.NihayatRutba.JK011689-ara2",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0590/0590IbnNasrJalalDinShayzari.NihayatRutba.JK011689-ara2",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0590IbnNasrJalalDinShayzari/0590IbnNasrJalalDinShayzari.NihayatRutba/0590IbnNasrJalalDinShayzari.NihayatRutba.JK011689-ara2",
+      "size_bytes": 179402,
+      "checksum_sha256": "58b5e166a6ebd79c077fabd95693666c7d7be7fcb5afbb9d58cc4804a17900ad",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

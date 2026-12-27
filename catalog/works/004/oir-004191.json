@@ -1,0 +1,50 @@
+{
+  "id": "oir-004191",
+  "slug": "0728-ibn-taymiyya-arbauna-taymiyya",
+  "title": {
+    "canonical": "Arbauna Taymiyya",
+    "ar": "الأربعون التيمية"
+  },
+  "author": {
+    "canonical": "Taqi al-Din ibn Taymiyya",
+    "ar": "تقي الدين ابن تيمية",
+    "tr": "Takıyyüddin İbn Teymiyye"
+  },
+  "aliases": [],
+  "author_death_hijri": 728,
+  "author_death_ce": 1328,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0728IbnTaymiyya.ArbacunaTaymiyya.Shamela0009370-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0728IbnTaymiyya/0728IbnTaymiyya.ArbacunaTaymiyya/0728IbnTaymiyya.ArbacunaTaymiyya.Shamela0009370-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0728/0728IbnTaymiyya.ArbacunaTaymiyya.Shamela0009370-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0728IbnTaymiyya/0728IbnTaymiyya.ArbacunaTaymiyya/0728IbnTaymiyya.ArbacunaTaymiyya.Shamela0009370-ara1",
+      "size_bytes": 56574,
+      "checksum_sha256": "bdfadb66e703826a535bfe11421fc40fc9f006f5654e5cb6c81ae24b659171e6",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مؤسسة الريان للتراث، بيروت - لبنان"
+    }
+  ]
+}

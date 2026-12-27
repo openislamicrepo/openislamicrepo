@@ -1,0 +1,72 @@
+{
+  "id": "oir-006102",
+  "slug": "1070-muhammad-kibrit-jawahir-thamina",
+  "title": {
+    "canonical": "Jawahir Thamina",
+    "ar": "الجواهر الثمينة في محاسن المدينة"
+  },
+  "author": {
+    "canonical": "Muhammad Kibrit",
+    "ar": "محمّد كبريت الحسيني المدني"
+  },
+  "aliases": [],
+  "author_death_hijri": 1070,
+  "author_death_ce": 1660,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1070MuhammadKibrit.JawahirThamina.ShamAY0038440-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1070MuhammadKibrit/1070MuhammadKibrit.JawahirThamina/1070MuhammadKibrit.JawahirThamina.ShamAY0038440-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1070/1070MuhammadKibrit.JawahirThamina.ShamAY0038440-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1070MuhammadKibrit/1070MuhammadKibrit.JawahirThamina/1070MuhammadKibrit.JawahirThamina.ShamAY0038440-ara1",
+      "size_bytes": 597745,
+      "checksum_sha256": "c8e0d198b88cae71b8cb10e9e27b14e154866dc309f60b709a0fc4a662b15d76",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أحمد سعيد بن سلم"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1070MuhammadKibrit.JawahirThamina.Rafed0002347-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1070MuhammadKibrit/1070MuhammadKibrit.JawahirThamina/1070MuhammadKibrit.JawahirThamina.Rafed0002347-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1070/1070MuhammadKibrit.JawahirThamina.Rafed0002347-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1070MuhammadKibrit/1070MuhammadKibrit.JawahirThamina/1070MuhammadKibrit.JawahirThamina.Rafed0002347-ara1",
+      "size_bytes": 696554,
+      "checksum_sha256": "91e3081c8f8892ca552a5c6ce9186e99ba4399c823be133253b141f65f40b2ce",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمّد حسن محمّد حسن إسماعيل الشافعي | 1 | دار الكتب العلميّة"
+    }
+  ]
+}

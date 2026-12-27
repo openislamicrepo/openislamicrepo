@@ -1,0 +1,49 @@
+{
+  "id": "oir-001577",
+  "slug": "0378-hakim-kabir-asami-wa-kuna",
+  "title": {
+    "canonical": "Asami Wa Kuna",
+    "ar": "الأسامي والكنى لأبي أحمد الحاكم"
+  },
+  "author": {
+    "canonical": "Hakim Kabir",
+    "ar": "أبو أحمد محمد بن محمد بن أحمد بن إسحاق النيسابوري الكرابيسي المعروف بالحاكم الكبير"
+  },
+  "aliases": [],
+  "author_death_hijri": 378,
+  "author_death_ce": 988,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0378HakimKabir.AsamiWaKuna.ShamAY0034585-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0378HakimKabir/0378HakimKabir.AsamiWaKuna/0378HakimKabir.AsamiWaKuna.ShamAY0034585-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0378/0378HakimKabir.AsamiWaKuna.ShamAY0034585-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0378HakimKabir/0378HakimKabir.AsamiWaKuna/0378HakimKabir.AsamiWaKuna.ShamAY0034585-ara1",
+      "size_bytes": 2598308,
+      "checksum_sha256": "448b315d9f392bc76b13656d0546880d39a03e420d2e88ad5a11026cb13ac8c7",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "يوسق بن محمد الدخيل | الأولى، 1994 م | دار الغرباء الأثرية بالمدينة"
+    }
+  ]
+}

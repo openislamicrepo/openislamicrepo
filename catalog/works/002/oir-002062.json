@@ -1,0 +1,48 @@
+{
+  "id": "oir-002062",
+  "slug": "0427-ibn-ali-shahrazuri-hadith",
+  "title": {
+    "canonical": "Hadith",
+    "ar": "من حديث الفقيه أبي القاسم الشهرزوري عن شيوخه"
+  },
+  "author": {
+    "canonical": "Ibn Ali Shahrazuri",
+    "ar": "عبد العزيز بن علي بن الحسن أبو القاسم الشهرزوري المالكي"
+  },
+  "aliases": [],
+  "author_death_hijri": 427,
+  "author_death_ce": 1036,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0427IbnCaliShahrazuri.Hadith.Shamela0021691-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0427IbnCaliShahrazuri/0427IbnCaliShahrazuri.Hadith/0427IbnCaliShahrazuri.Hadith.Shamela0021691-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0427/0427IbnCaliShahrazuri.Hadith.Shamela0021691-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0427IbnCaliShahrazuri/0427IbnCaliShahrazuri.Hadith/0427IbnCaliShahrazuri.Hadith.Shamela0021691-ara1",
+      "size_bytes": 65519,
+      "checksum_sha256": "6670a86405ab0d6e21d5e154934977bc8fede29f82a84394c0a2d6800594157d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

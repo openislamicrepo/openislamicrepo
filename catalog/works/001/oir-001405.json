@@ -1,0 +1,72 @@
+{
+  "id": "oir-001405",
+  "slug": "0360-abu-bakr-ajurri-masalat-taifin",
+  "title": {
+    "canonical": "Masalat Taifin",
+    "ar": "مسألة الطائفين"
+  },
+  "author": {
+    "canonical": "Abu Bakr al-Ajurri",
+    "ar": "أبو بكر الآجري"
+  },
+  "aliases": [],
+  "author_death_hijri": 360,
+  "author_death_ce": 971,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0360AbuBakrAjurri.MasalatTaifin.JK000608-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0360AbuBakrAjurri/0360AbuBakrAjurri.MasalatTaifin/0360AbuBakrAjurri.MasalatTaifin.JK000608-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0360/0360AbuBakrAjurri.MasalatTaifin.JK000608-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0360AbuBakrAjurri/0360AbuBakrAjurri.MasalatTaifin/0360AbuBakrAjurri.MasalatTaifin.JK000608-ara1",
+      "size_bytes": 20865,
+      "checksum_sha256": "8f0a698b729ada77dd014b808e4b2a6156ccdf259862f1e44f0e083a1939298c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عمرو علي عمر | مصر | 1412 | دار الكتبي"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0360AbuBakrAjurri.MasalatTaifin.Shamela0006233-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0360AbuBakrAjurri/0360AbuBakrAjurri.MasalatTaifin/0360AbuBakrAjurri.MasalatTaifin.Shamela0006233-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0360/0360AbuBakrAjurri.MasalatTaifin.Shamela0006233-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0360AbuBakrAjurri/0360AbuBakrAjurri.MasalatTaifin/0360AbuBakrAjurri.MasalatTaifin.Shamela0006233-ara1",
+      "size_bytes": 20955,
+      "checksum_sha256": "8ed6e4f10b3d6f09c761256a0717ddc52ffcf4f9345faacc77d060811fb8ec7a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عمرو علي عمر | دار الكتبي - مصر"
+    }
+  ]
+}

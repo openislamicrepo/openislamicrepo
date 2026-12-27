@@ -1,0 +1,74 @@
+{
+  "id": "oir-003311",
+  "slug": "0599-ibn-yahya-hanafi-kufi-ahadith",
+  "title": {
+    "canonical": "Ahadith",
+    "ar": "مسلسلات ابن ناقة"
+  },
+  "author": {
+    "canonical": "Ibn Yahya Hanafi Kufi",
+    "ar": "أبو العباس أحمد بن يحيى بن أحمد بن زيد بن ناقه الكوفي الحنفي"
+  },
+  "aliases": [
+    "أحاديث مسلسلة رواية ابن ناقة"
+  ],
+  "author_death_hijri": 599,
+  "author_death_ce": 1203,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0599IbnYahyaHanafiKufi.Ahadith.ShamAY0033639-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0599IbnYahyaHanafiKufi/0599IbnYahyaHanafiKufi.Ahadith/0599IbnYahyaHanafiKufi.Ahadith.ShamAY0033639-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0599/0599IbnYahyaHanafiKufi.Ahadith.ShamAY0033639-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0599IbnYahyaHanafiKufi/0599IbnYahyaHanafiKufi.Ahadith/0599IbnYahyaHanafiKufi.Ahadith.ShamAY0033639-ara1",
+      "size_bytes": 14444,
+      "checksum_sha256": "1056566708600c7e3f33ea9bbabfd162f1b4bdc7b21687505dab313fed615d41",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "نبيل سعد الدين جرار | الأولى 1432 ه - 2011 م | دار البشائر الإسلامية [ضمن سلسلة الأجزاء المنسوخة (4 - 8)]"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0599IbnYahyaHanafiKufi.Ahadith.Shamela0029786-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0599IbnYahyaHanafiKufi/0599IbnYahyaHanafiKufi.Ahadith/0599IbnYahyaHanafiKufi.Ahadith.Shamela0029786-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0599/0599IbnYahyaHanafiKufi.Ahadith.Shamela0029786-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0599IbnYahyaHanafiKufi/0599IbnYahyaHanafiKufi.Ahadith/0599IbnYahyaHanafiKufi.Ahadith.Shamela0029786-ara1",
+      "size_bytes": 12649,
+      "checksum_sha256": "3098a416ef52328a2550e019b3b35f874695332503d4d547c1cf78ff680b9020",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مخطوط نشر في برنامج جوامع الكلم المجاني التابع لموقع الشبكة الإسلامية"
+    }
+  ]
+}

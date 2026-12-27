@@ -1,0 +1,48 @@
+{
+  "id": "oir-001106",
+  "slug": "0319-abu-abbas-tahir-tamimi-nuskha",
+  "title": {
+    "canonical": "Nuskha",
+    "ar": "نسخة أبي العباس طاهر بن محمد بن الحكم التميمي"
+  },
+  "author": {
+    "canonical": "Abu Abbas Tahir Tamimi",
+    "ar": "أبو العباس طاهر بن محمد بن الحكم التميمي"
+  },
+  "aliases": [],
+  "author_death_hijri": 319,
+  "author_death_ce": 931,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0319AbuCabbasTahirTamimi.Nuskha.ShamAY0032874-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0319AbuCabbasTahirTamimi/0319AbuCabbasTahirTamimi.Nuskha/0319AbuCabbasTahirTamimi.Nuskha.ShamAY0032874-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0319/0319AbuCabbasTahirTamimi.Nuskha.ShamAY0032874-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0319AbuCabbasTahirTamimi/0319AbuCabbasTahirTamimi.Nuskha/0319AbuCabbasTahirTamimi.Nuskha.ShamAY0032874-ara1",
+      "size_bytes": 27394,
+      "checksum_sha256": "c321ae331d42b9f181e871df40f6fb968dbfeaec6406200580e19bde261cd287",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

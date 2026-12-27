@@ -1,0 +1,71 @@
+{
+  "id": "oir-000280",
+  "slug": "0200-ibn-jafar-sadiq-masail",
+  "title": {
+    "canonical": "Masail",
+    "ar": "مسائل علي بن جعفر"
+  },
+  "author": {
+    "canonical": "Ibn Jafar Sadiq",
+    "ar": "ابن الإمام جعفر الصادق (ع)"
+  },
+  "aliases": [],
+  "author_death_hijri": 200,
+  "author_death_ce": 816,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0200IbnJacfarSadiq.Masail.Shia001114-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0200IbnJacfarSadiq/0200IbnJacfarSadiq.Masail/0200IbnJacfarSadiq.Masail.Shia001114-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0200/0200IbnJacfarSadiq.Masail.Shia001114-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0200IbnJacfarSadiq/0200IbnJacfarSadiq.Masail/0200IbnJacfarSadiq.Masail.Shia001114-ara1",
+      "size_bytes": 291730,
+      "checksum_sha256": "7baa975a6478baa09f76aea8a6bd1b41d53656681269ea814cd9217ff83273ca",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مؤسسة آل البيت عليهم السلام لإحياء التراث - قم المشرفة | ذي القعدة 1409"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0200IbnJacfarSadiq.Masail.Zaydiyya0000221-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0200IbnJacfarSadiq/0200IbnJacfarSadiq.Masail/0200IbnJacfarSadiq.Masail.Zaydiyya0000221-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0200/0200IbnJacfarSadiq.Masail.Zaydiyya0000221-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0200IbnJacfarSadiq/0200IbnJacfarSadiq.Masail/0200IbnJacfarSadiq.Masail.Zaydiyya0000221-ara1",
+      "size_bytes": 563131,
+      "checksum_sha256": "d045f53b27b7f112e3c71b4815069daeeaa3fea5268ed1296a93d4761a931632",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "oir-007267",
+  "slug": "1359-amin-rihani-antum-shuara",
+  "title": {
+    "canonical": "Antum Shuara",
+    "ar": "أنتم الشعراء"
+  },
+  "author": {
+    "canonical": "Amin Rihani",
+    "ar": "أمين الريحاني"
+  },
+  "aliases": [],
+  "author_death_hijri": 1359,
+  "author_death_ce": 1940,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1359AminRihani.AntumShucara.Hindawi085030482-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1359AminRihani/1359AminRihani.AntumShucara/1359AminRihani.AntumShucara.Hindawi085030482-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1359/1359AminRihani.AntumShucara.Hindawi085030482-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1359AminRihani/1359AminRihani.AntumShucara/1359AminRihani.AntumShucara.Hindawi085030482-ara1",
+      "size_bytes": 83170,
+      "checksum_sha256": "1b520ae1584467b22ba609b476586a7ba178e65d7985a157b3d462ae01ce8c1c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

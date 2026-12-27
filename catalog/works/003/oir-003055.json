@@ -1,0 +1,95 @@
+{
+  "id": "oir-003055",
+  "slug": "0571-ibn-asakir-taziyat-muslim",
+  "title": {
+    "canonical": "Taziyat Muslim",
+    "ar": "تعزية المسلم عن أخيه"
+  },
+  "author": {
+    "canonical": "Ibn Asakir",
+    "ar": "ابن عساكر"
+  },
+  "aliases": [
+    "تعزية المسلم"
+  ],
+  "author_death_hijri": 571,
+  "author_death_ce": 1176,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0571IbnCasakir.TacziyatMuslim.Shamela0006766-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0571IbnCasakir/0571IbnCasakir.TacziyatMuslim/0571IbnCasakir.TacziyatMuslim.Shamela0006766-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0571/0571IbnCasakir.TacziyatMuslim.Shamela0006766-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0571IbnCasakir/0571IbnCasakir.TacziyatMuslim/0571IbnCasakir.TacziyatMuslim.Shamela0006766-ara1.completed",
+      "size_bytes": 91849,
+      "checksum_sha256": "a533206a795413dc7a5484b80faf9db2b0c2046c60e20cd2fb91bd47494bf84e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/4770486468 | مجدي فتحي السيد | مكتبة الصحابة - جدة-الشرقية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0571IbnCasakir.TacziyatMuslim.JK000023-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0571IbnCasakir/0571IbnCasakir.TacziyatMuslim/0571IbnCasakir.TacziyatMuslim.JK000023-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0571/0571IbnCasakir.TacziyatMuslim.JK000023-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0571IbnCasakir/0571IbnCasakir.TacziyatMuslim/0571IbnCasakir.TacziyatMuslim.JK000023-ara1",
+      "size_bytes": 90813,
+      "checksum_sha256": "7624e27455f217fdffab8a2f14b06a6cb3bcea7c295703b2acd8be14191f54de",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0571IbnCasakir.TacziyatMuslim.Shia002180-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0571IbnCasakir/0571IbnCasakir.TacziyatMuslim/0571IbnCasakir.TacziyatMuslim.Shia002180-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0571/0571IbnCasakir.TacziyatMuslim.Shia002180-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0571IbnCasakir/0571IbnCasakir.TacziyatMuslim/0571IbnCasakir.TacziyatMuslim.Shia002180-ara1",
+      "size_bytes": 90113,
+      "checksum_sha256": "16a2e082e9856f6a14d49c55b3f64987d19b66cd0676956e6abe22bb13251285",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

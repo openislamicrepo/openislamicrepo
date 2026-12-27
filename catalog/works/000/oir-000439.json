@@ -1,0 +1,72 @@
+{
+  "id": "oir-000439",
+  "slug": "0243-harith-muhasibi-fahm-quran",
+  "title": {
+    "canonical": "Fahm Quran",
+    "ar": "فهم القرآن ومعانيه"
+  },
+  "author": {
+    "canonical": "al-Harith al-Muhasibi",
+    "ar": "الحارث المحاسبي"
+  },
+  "aliases": [],
+  "author_death_hijri": 243,
+  "author_death_ce": 857,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "ulum-al-quran",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0243HarithMuhasibi.FahmQuran.Shamela0005550-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0243HarithMuhasibi/0243HarithMuhasibi.FahmQuran/0243HarithMuhasibi.FahmQuran.Shamela0005550-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0243/0243HarithMuhasibi.FahmQuran.Shamela0005550-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0243HarithMuhasibi/0243HarithMuhasibi.FahmQuran/0243HarithMuhasibi.FahmQuran.Shamela0005550-ara1",
+      "size_bytes": 302435,
+      "checksum_sha256": "ca8595705db691ee914784a784f616b260e420ef0468140f0a6cc8f81e1dd4b0",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "حسين القوتلي | دار الكندي , دار الفكر - بيروت"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0243HarithMuhasibi.FahmQuran.JK000446-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0243HarithMuhasibi/0243HarithMuhasibi.FahmQuran/0243HarithMuhasibi.FahmQuran.JK000446-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0243/0243HarithMuhasibi.FahmQuran.JK000446-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0243HarithMuhasibi/0243HarithMuhasibi.FahmQuran/0243HarithMuhasibi.FahmQuran.JK000446-ara1",
+      "size_bytes": 307344,
+      "checksum_sha256": "3620b6ce12381c4b72bb506040d7318663d3d0cdcdc4a95919f0c3ad8975582d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "حسين القوتلي | بيروت | 1398 | دار الكندي , دار الفكر"
+    }
+  ]
+}

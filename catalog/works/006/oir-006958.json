@@ -1,0 +1,72 @@
+{
+  "id": "oir-006958",
+  "slug": "1332-nur-din-salimi-bahjat-anwar",
+  "title": {
+    "canonical": "Bahjat Anwar",
+    "ar": "بهجة الأنوار"
+  },
+  "author": {
+    "canonical": "Nur Din Salimi",
+    "ar": "نور الدين أبو محمد عبد الله بن حميد السالمي"
+  },
+  "aliases": [
+    "بهجة الأنوار للسالمي"
+  ],
+  "author_death_hijri": 1332,
+  "author_death_ce": 1914,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1332NurDinSalimi.BahjatAnwar.ShamIbadiyya0000038-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1332NurDinSalimi/1332NurDinSalimi.BahjatAnwar/1332NurDinSalimi.BahjatAnwar.ShamIbadiyya0000038-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1332/1332NurDinSalimi.BahjatAnwar.ShamIbadiyya0000038-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1332NurDinSalimi/1332NurDinSalimi.BahjatAnwar/1332NurDinSalimi.BahjatAnwar.ShamIbadiyya0000038-ara1",
+      "size_bytes": 782123,
+      "checksum_sha256": "9c942212afb7a6101096cfc073ec7a56e72cefc117e8910db68ff644b6646401",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1332NurDinSalimi.BahjatAnwar.ShamIbadiyya0000146-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1332NurDinSalimi/1332NurDinSalimi.BahjatAnwar/1332NurDinSalimi.BahjatAnwar.ShamIbadiyya0000146-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1332/1332NurDinSalimi.BahjatAnwar.ShamIbadiyya0000146-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1332NurDinSalimi/1332NurDinSalimi.BahjatAnwar/1332NurDinSalimi.BahjatAnwar.ShamIbadiyya0000146-ara1",
+      "size_bytes": 440091,
+      "checksum_sha256": "2bed0e6e0092be9560708403712cbcd34c2e9a676a13ac59764ead7638378035",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

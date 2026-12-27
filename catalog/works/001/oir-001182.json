@@ -1,0 +1,74 @@
+{
+  "id": "oir-001182",
+  "slug": "0327-abu-bakr-kharaiti-muntaqa-min-makarim",
+  "title": {
+    "canonical": "Muntaqa Min Makarim",
+    "ar": "المنتقى من كتاب مكارم الأخلاق ومعاليها"
+  },
+  "author": {
+    "canonical": "Abu Bakr al-Kharaiti",
+    "ar": "أبو بكر الخرائطي"
+  },
+  "aliases": [
+    "المنتقى من كتاب مكارم الأخلاق ومعاليها ومحمود طرائقها"
+  ],
+  "author_death_hijri": 327,
+  "author_death_ce": 939,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tasawwuf",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0327AbuBakrKharaiti.MuntaqaMinMakarim.JK001171-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0327AbuBakrKharaiti/0327AbuBakrKharaiti.MuntaqaMinMakarim/0327AbuBakrKharaiti.MuntaqaMinMakarim.JK001171-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0327/0327AbuBakrKharaiti.MuntaqaMinMakarim.JK001171-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0327AbuBakrKharaiti/0327AbuBakrKharaiti.MuntaqaMinMakarim/0327AbuBakrKharaiti.MuntaqaMinMakarim.JK001171-ara1",
+      "size_bytes": 320363,
+      "checksum_sha256": "7ecc41fb5d11f32609d6df41b060199956cbc08bf86eb885238f5c25e14cfe12",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أبو طاهر أحمد بن محمد السلقي الأصبهاني | دمشق سورية | 1986م | دار الفكر-"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0327AbuBakrKharaiti.MuntaqaMinMakarim.Shamela0011930-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0327AbuBakrKharaiti/0327AbuBakrKharaiti.MuntaqaMinMakarim/0327AbuBakrKharaiti.MuntaqaMinMakarim.Shamela0011930-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0327/0327AbuBakrKharaiti.MuntaqaMinMakarim.Shamela0011930-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0327AbuBakrKharaiti/0327AbuBakrKharaiti.MuntaqaMinMakarim/0327AbuBakrKharaiti.MuntaqaMinMakarim.Shamela0011930-ara1",
+      "size_bytes": 334880,
+      "checksum_sha256": "d18644609e887372bd78ba80d89c726d8f0b9f2d8172189be94b0f0c78b58e98",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد مطيع الحافظ، وغزوة بدير | 1406 هـ. | دار الفكر - دمشق سورية"
+    }
+  ]
+}

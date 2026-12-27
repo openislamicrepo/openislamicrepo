@@ -1,0 +1,72 @@
+{
+  "id": "oir-004174",
+  "slug": "0726-allama-hilli-qawaid-ahkam",
+  "title": {
+    "canonical": "Qawaid Ahkam",
+    "ar": "قواعد الأحكام"
+  },
+  "author": {
+    "canonical": "al-Allama al-Hilli",
+    "ar": "العلامة الحلي"
+  },
+  "aliases": [],
+  "author_death_hijri": 726,
+  "author_death_ce": 1326,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0726CallamaHilli.QawacidAhkam.Shia000091Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0726CallamaHilli/0726CallamaHilli.QawacidAhkam/0726CallamaHilli.QawacidAhkam.Shia000091Vols-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0726/0726CallamaHilli.QawacidAhkam.Shia000091Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0726CallamaHilli/0726CallamaHilli.QawacidAhkam/0726CallamaHilli.QawacidAhkam.Shia000091Vols-ara1.completed",
+      "size_bytes": 2893962,
+      "checksum_sha256": "86ed1234ab980d833a1f5aa3b0c36c44b50a91795802f4658209e3e1ef7462c9",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مؤسسة النشر الإسلامي | ربيع الثاني 1413"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0726CallamaHilli.QawacidAhkam.Shia000134VolsBK1-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0726CallamaHilli/0726CallamaHilli.QawacidAhkam/0726CallamaHilli.QawacidAhkam.Shia000134VolsBK1-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0726/0726CallamaHilli.QawacidAhkam.Shia000134VolsBK1-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0726CallamaHilli/0726CallamaHilli.QawacidAhkam/0726CallamaHilli.QawacidAhkam.Shia000134VolsBK1-ara1.completed",
+      "size_bytes": 1679821,
+      "checksum_sha256": "3eef5c1986e587dfa36296ea7583e6ce4644db12ed37d1403f9c6c7251cb8604",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مؤسسة آل البيت عليهم السلام لإحياء التراث | ربيع الأول 1408"
+    }
+  ]
+}

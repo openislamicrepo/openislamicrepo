@@ -1,0 +1,74 @@
+{
+  "id": "oir-001089",
+  "slug": "0317-abu-qasim-baghawi-mujam-sahaba",
+  "title": {
+    "canonical": "Mujam Sahaba",
+    "ar": "معجم الصحابة"
+  },
+  "author": {
+    "canonical": "Abu Qasim Baghawi",
+    "ar": "أبو القاسم عبد الله بن محمد بن عبد العزيز بن المرزبان بن سابور بن شاهنشاه البغوي"
+  },
+  "aliases": [
+    "معجم الصحابة للبغوي"
+  ],
+  "author_death_hijri": 317,
+  "author_death_ce": 929,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0317AbuQasimBaghawi.MucjamSahaba.Shamela0023100-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0317AbuQasimBaghawi/0317AbuQasimBaghawi.MucjamSahaba/0317AbuQasimBaghawi.MucjamSahaba.Shamela0023100-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0317/0317AbuQasimBaghawi.MucjamSahaba.Shamela0023100-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0317AbuQasimBaghawi/0317AbuQasimBaghawi.MucjamSahaba/0317AbuQasimBaghawi.MucjamSahaba.Shamela0023100-ara1.completed",
+      "size_bytes": 1933290,
+      "checksum_sha256": "00284ad6295f6a42aea5fc814aa5f62f2fecd524489d86a312665a1ab63ade6d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/956759123 | محمد الأمين بن محمد الجكني | مكتبة دار البيان - الكويت"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0317AbuQasimBaghawi.MucjamSahaba.ShamAY0034636-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0317AbuQasimBaghawi/0317AbuQasimBaghawi.MucjamSahaba/0317AbuQasimBaghawi.MucjamSahaba.ShamAY0034636-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0317/0317AbuQasimBaghawi.MucjamSahaba.ShamAY0034636-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0317AbuQasimBaghawi/0317AbuQasimBaghawi.MucjamSahaba/0317AbuQasimBaghawi.MucjamSahaba.ShamAY0034636-ara1",
+      "size_bytes": 2028622,
+      "checksum_sha256": "d9adcc1a139e2198487313ea358233e8d1715c9ba4564df31243b1e265909a0b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد عوض المنقوش - إبراهيم إسماعيل القاضي | الأولى 1432 ه - 2011 م | مبرة الآل والأصحاب - دولة الكويت"
+    }
+  ]
+}

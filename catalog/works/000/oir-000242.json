@@ -1,0 +1,98 @@
+{
+  "id": "oir-000242",
+  "slug": "0181-ibn-mubarak-zuhd",
+  "title": {
+    "canonical": "Zuhd",
+    "ar": "الزهد"
+  },
+  "author": {
+    "canonical": "Ibn Mubarak",
+    "ar": "ابن مبارك"
+  },
+  "aliases": [
+    "الزهد ويليه الرقائق",
+    "الزهد والرقائق لابن المبارك (يليه «ما رواه نعيم بن حماد في نسخته زائدا على ما رواه المروزي عن ابن المبارك في كتاب الزهد»)"
+  ],
+  "author_death_hijri": 181,
+  "author_death_ce": 797,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tasawwuf",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0181IbnMubarak.Zuhd.JK000055-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0181IbnMubarak/0181IbnMubarak.Zuhd/0181IbnMubarak.Zuhd.JK000055-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0181/0181IbnMubarak.Zuhd.JK000055-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0181IbnMubarak/0181IbnMubarak.Zuhd/0181IbnMubarak.Zuhd.JK000055-ara1",
+      "size_bytes": 1267191,
+      "checksum_sha256": "3ffa3cce7c6bc940d5e5f30c484cc337fc65228e85a1d97487200641489096d3",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "حبيب الرحمن الأعظمي | بيروت | دار الكتب العلمية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0181IbnMubarak.Zuhd.JK006954-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0181IbnMubarak/0181IbnMubarak.Zuhd/0181IbnMubarak.Zuhd.JK006954-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0181/0181IbnMubarak.Zuhd.JK006954-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0181IbnMubarak/0181IbnMubarak.Zuhd/0181IbnMubarak.Zuhd.JK006954-ara1",
+      "size_bytes": 229294,
+      "checksum_sha256": "304444d976f549146a3b75119bbc41b28df285629172091470f4c6cc5ec542b0",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "حبيب الرحمن الأعظمي | بيروت | دار الكتب العلمية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0181IbnMubarak.Zuhd.Shamela0013028-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0181IbnMubarak/0181IbnMubarak.Zuhd/0181IbnMubarak.Zuhd.Shamela0013028-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0181/0181IbnMubarak.Zuhd.Shamela0013028-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0181IbnMubarak/0181IbnMubarak.Zuhd/0181IbnMubarak.Zuhd.Shamela0013028-ara1",
+      "size_bytes": 1340136,
+      "checksum_sha256": "0c2b26f6bf959f301467a493af0714debb8c0350597df465eadaf2fcce46da3a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "حبيب الرحمن الأعظمي | دار الكتب العلمية - بيروت"
+    }
+  ]
+}

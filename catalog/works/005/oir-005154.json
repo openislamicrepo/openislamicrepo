@@ -1,0 +1,49 @@
+{
+  "id": "oir-005154",
+  "slug": "0845-maqrizi-muqaffa",
+  "title": {
+    "canonical": "Muqaffa",
+    "ar": "المقفى الكبير"
+  },
+  "author": {
+    "canonical": "al-Maqrizi",
+    "ar": "المقريزي"
+  },
+  "aliases": [],
+  "author_death_hijri": 845,
+  "author_death_ce": 1441,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0845Maqrizi.Muqaffa.Sham19Y0145334-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0845Maqrizi/0845Maqrizi.Muqaffa/0845Maqrizi.Muqaffa.Sham19Y0145334-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0845/0845Maqrizi.Muqaffa.Sham19Y0145334-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0845Maqrizi/0845Maqrizi.Muqaffa/0845Maqrizi.Muqaffa.Sham19Y0145334-ara1.completed",
+      "size_bytes": 9383235,
+      "checksum_sha256": "b8516c587c4438aed3f40da66900ad1298fc80cb2803cebbc4b369596b99cbbd",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد اليعلاوي | الثانية، 1427 هـ - 2006 م | دار الغرب الاسلامي، بيروت - لبنان"
+    }
+  ]
+}

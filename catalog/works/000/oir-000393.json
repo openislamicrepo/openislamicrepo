@@ -1,0 +1,98 @@
+{
+  "id": "oir-000393",
+  "slug": "0234-ali-ibn-madini-ilal",
+  "title": {
+    "canonical": "Ilal",
+    "ar": "العلل للمديني"
+  },
+  "author": {
+    "canonical": "Ali Ibn Madini",
+    "ar": "علي بن عبد الله بن جعفر السعدي بالولاء المديني، البصري، أبو الحسن"
+  },
+  "aliases": [
+    "العلل ومعرفة الرجال",
+    "العلل"
+  ],
+  "author_death_hijri": 234,
+  "author_death_ce": 849,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0234CaliIbnMadini.Cilal.JK000708-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0234CaliIbnMadini/0234CaliIbnMadini.Cilal/0234CaliIbnMadini.Cilal.JK000708-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0234/0234CaliIbnMadini.Cilal.JK000708-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0234CaliIbnMadini/0234CaliIbnMadini.Cilal/0234CaliIbnMadini.Cilal.JK000708-ara1",
+      "size_bytes": 89414,
+      "checksum_sha256": "b7a959db1d7438c762678ea2a30598f9371a9fb647b6957da5421fceff7a18c8",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد مصطفى الأعظمي | بيروت | 1980 | المكتب الإسلامي"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0234CaliIbnMadini.Cilal.ShamAY0034150-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0234CaliIbnMadini/0234CaliIbnMadini.Cilal/0234CaliIbnMadini.Cilal.ShamAY0034150-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0234/0234CaliIbnMadini.Cilal.ShamAY0034150-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0234CaliIbnMadini/0234CaliIbnMadini.Cilal/0234CaliIbnMadini.Cilal.ShamAY0034150-ara1",
+      "size_bytes": 108859,
+      "checksum_sha256": "d9a59d65fb47d82eb57e5be32d9bf50bd635594db4765b7723686a00e45e171e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أبو عمر محمد بن علي الأزهري | الأولى، 1427 ه - 2006 م | الفاروق الحديثة للطباعة والنشر - القاهرة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0234CaliIbnMadini.Cilal.Shamela0006038-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0234CaliIbnMadini/0234CaliIbnMadini.Cilal/0234CaliIbnMadini.Cilal.Shamela0006038-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0234/0234CaliIbnMadini.Cilal.Shamela0006038-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0234CaliIbnMadini/0234CaliIbnMadini.Cilal/0234CaliIbnMadini.Cilal.Shamela0006038-ara1",
+      "size_bytes": 91616,
+      "checksum_sha256": "2088abf2d9fe26a9ab1adc3d116be2cdcc55caefbcef17c747aa01d09a58d99b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد مصطفى الأعظمي | المكتب الإسلامي - بيروت"
+    }
+  ]
+}

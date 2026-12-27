@@ -1,0 +1,72 @@
+{
+  "id": "oir-000200",
+  "slug": "0139-ibn-muqaffa-adab-kabir",
+  "title": {
+    "canonical": "Adab Kabir",
+    "ar": "كتاب الأدب الكبير"
+  },
+  "author": {
+    "canonical": "Ibn Muqaffa",
+    "ar": "عبد الله بن المقفع"
+  },
+  "aliases": [],
+  "author_death_hijri": 139,
+  "author_death_ce": 756,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tasawwuf",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0139IbnMuqaffac.AdabKabir.Shamela0007528BK2-ara2",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0139IbnMuqaffac/0139IbnMuqaffac.AdabKabir/0139IbnMuqaffac.AdabKabir.Shamela0007528BK2-ara2",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0139/0139IbnMuqaffac.AdabKabir.Shamela0007528BK2-ara2",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0139IbnMuqaffac/0139IbnMuqaffac.AdabKabir/0139IbnMuqaffac.AdabKabir.Shamela0007528BK2-ara2",
+      "size_bytes": 94671,
+      "checksum_sha256": "e2250389dd769e42a9582de36f1a3ee0e88d77fec35016ddf4aef688fc95b07c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دار صادر - بيروت"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0139IbnMuqaffac.AdabKabir.JK009203-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0139IbnMuqaffac/0139IbnMuqaffac.AdabKabir/0139IbnMuqaffac.AdabKabir.JK009203-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0139/0139IbnMuqaffac.AdabKabir.JK009203-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0139IbnMuqaffac/0139IbnMuqaffac.AdabKabir/0139IbnMuqaffac.AdabKabir.JK009203-ara1",
+      "size_bytes": 95949,
+      "checksum_sha256": "7b6aa0a311465a28ae5f52b04c919fd89118e8b29cb283ac96a71710c62381b1",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أحمد زكي باشا | لبنان / بيروت | 1414هـ - 1994م | دار ابن حزم"
+    }
+  ]
+}

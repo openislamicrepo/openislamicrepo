@@ -1,0 +1,49 @@
+{
+  "id": "oir-002952",
+  "slug": "0550-anonymous-ompiler-sijillat-mustansiriyya",
+  "title": {
+    "canonical": "Sijillat Mustansiriyya",
+    "ar": "السجلات المستنصرية"
+  },
+  "author": {
+    "canonical": "Anonymous Compiler",
+    "ar": "أنoنيمoس coمپلeر"
+  },
+  "aliases": [],
+  "author_death_hijri": 550,
+  "author_death_ce": 1155,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0550AnonymousCompiler.SijillatMustansiriyya.Kraken210223142009-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0550AnonymousCompiler/0550AnonymousCompiler.SijillatMustansiriyya/0550AnonymousCompiler.SijillatMustansiriyya.Kraken210223142009-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0550/0550AnonymousCompiler.SijillatMustansiriyya.Kraken210223142009-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0550AnonymousCompiler/0550AnonymousCompiler.SijillatMustansiriyya/0550AnonymousCompiler.SijillatMustansiriyya.Kraken210223142009-ara1",
+      "size_bytes": 735490,
+      "checksum_sha256": "4f0134704f0dfabc8f0766c7f4b8b72d61e37e72b8d1380b8ebc217e478f3493",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "uncorrected_ocr": true
+    }
+  ]
+}

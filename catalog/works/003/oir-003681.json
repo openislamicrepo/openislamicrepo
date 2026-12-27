@@ -1,0 +1,49 @@
+{
+  "id": "oir-003681",
+  "slug": "0648-ibn-khalil-halabi-awali-abi-hanifa",
+  "title": {
+    "canonical": "Awali Abi Hanifa",
+    "ar": "جزء عوالي الإمام أبي حنيفة رضي الله عنه"
+  },
+  "author": {
+    "canonical": "Ibn Khalil al-Halabi",
+    "ar": "ابن خليل الحلبي"
+  },
+  "aliases": [],
+  "author_death_hijri": 648,
+  "author_death_ce": 1250,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0648IbnKhalilHalabi.CawaliAbiHanifa.Shamela0012741-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0648IbnKhalilHalabi/0648IbnKhalilHalabi.CawaliAbiHanifa/0648IbnKhalilHalabi.CawaliAbiHanifa.Shamela0012741-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0648/0648IbnKhalilHalabi.CawaliAbiHanifa.Shamela0012741-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0648IbnKhalilHalabi/0648IbnKhalilHalabi.CawaliAbiHanifa/0648IbnKhalilHalabi.CawaliAbiHanifa.Shamela0012741-ara1",
+      "size_bytes": 19443,
+      "checksum_sha256": "d5c2a6da08d1544a5f0db09c39f50da537f67e926e6b602644b48811b6c426d2",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "خالد العواد | دار الفرفور - دمشق [طبع مع الأربعين المختارة من حديث أبي حنيقة]"
+    }
+  ]
+}

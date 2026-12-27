@@ -1,0 +1,49 @@
+{
+  "id": "oir-006195",
+  "slug": "1101-shihab-din-kurani-ifadat-allam",
+  "title": {
+    "canonical": "Ifadat Allam",
+    "ar": "افا دت العلام بتحقيق مسألة الكلام"
+  },
+  "author": {
+    "canonical": "Ibrahim ibn al-Hasan al-Kurani",
+    "ar": "ابراهيم بن الحسن الكوراني"
+  },
+  "aliases": [],
+  "author_death_hijri": 1101,
+  "author_death_ce": 1690,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1101ShihabDinKurani.IfadatCallam.AOCP20251104139-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1101ShihabDinKurani/1101ShihabDinKurani.IfadatCallam/1101ShihabDinKurani.IfadatCallam.AOCP20251104139-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1101/1101ShihabDinKurani.IfadatCallam.AOCP20251104139-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1101ShihabDinKurani/1101ShihabDinKurani.IfadatCallam/1101ShihabDinKurani.IfadatCallam.AOCP20251104139-ara1",
+      "size_bytes": 340108,
+      "checksum_sha256": "b54af7c1f630409e0a7adf911b9d2bc3242fc259c44190ba0b91604c4f00d091",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "uncorrected_ocr": true
+    }
+  ]
+}

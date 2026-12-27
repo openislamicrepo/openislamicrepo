@@ -1,0 +1,74 @@
+{
+  "id": "oir-000936",
+  "slug": "0300-anonymous-akhbar-dawla-abbasiyya",
+  "title": {
+    "canonical": "Akhbar Dawla Abbasiyya",
+    "ar": "أخبار الدولة العباسية وفيه أخبار العباس وولده"
+  },
+  "author": {
+    "canonical": "Muallif majhul",
+    "ar": "مؤلف مجهول"
+  },
+  "aliases": [
+    "أخبار الدولة العباسية"
+  ],
+  "author_death_hijri": 300,
+  "author_death_ce": 913,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0300Anonymous.AkhbarDawlaCabbasiyya.Shamela0012226-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0300Anonymous/0300Anonymous.AkhbarDawlaCabbasiyya/0300Anonymous.AkhbarDawlaCabbasiyya.Shamela0012226-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0300/0300Anonymous.AkhbarDawlaCabbasiyya.Shamela0012226-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0300Anonymous/0300Anonymous.AkhbarDawlaCabbasiyya/0300Anonymous.AkhbarDawlaCabbasiyya.Shamela0012226-ara1.completed",
+      "size_bytes": 748458,
+      "checksum_sha256": "8585cd304a4718093265120aa9f6ebb515415810b603739c7f85e78337190f79",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/949611695 | عبد العزيز الدوري، عبد الجبار المطلبي | دار الطليعة، بيروت"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0300Anonymous.AkhbarDawlaCabbasiyya.Shia003471-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0300Anonymous/0300Anonymous.AkhbarDawlaCabbasiyya/0300Anonymous.AkhbarDawlaCabbasiyya.Shia003471-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0300/0300Anonymous.AkhbarDawlaCabbasiyya.Shia003471-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0300Anonymous/0300Anonymous.AkhbarDawlaCabbasiyya/0300Anonymous.AkhbarDawlaCabbasiyya.Shia003471-ara1",
+      "size_bytes": 967734,
+      "checksum_sha256": "40b6253ce6f48b1decbffdab43caee2bb04faca7943a70ddae50fd1707794772",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الدكتور عبد العزيز الدوري ، الدكتور عبد الجبار المطلبي"
+    }
+  ]
+}

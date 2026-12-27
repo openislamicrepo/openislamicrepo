@@ -1,0 +1,97 @@
+{
+  "id": "oir-001498",
+  "slug": "0368-ibn-jafar-qatii-fawaid",
+  "title": {
+    "canonical": "Fawaid",
+    "ar": "جزء الألف دينار"
+  },
+  "author": {
+    "canonical": "Ibn Jafar al-Qatifi",
+    "ar": "ابن جعفر القطيفي"
+  },
+  "aliases": [
+    "الجزء الرابع من الفوائد المنتقاة العوالي من حديث القطيعي",
+    "جزء الألف دينار وهو الخامس من الفوائد المنتقاة والأفراد الغرائب الحسان"
+  ],
+  "author_death_hijri": 368,
+  "author_death_ce": 979,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0368IbnJacfarQatici.Fawaid.JK000935-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0368IbnJacfarQatici/0368IbnJacfarQatici.Fawaid/0368IbnJacfarQatici.Fawaid.JK000935-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0368/0368IbnJacfarQatici.Fawaid.JK000935-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0368IbnJacfarQatici/0368IbnJacfarQatici.Fawaid/0368IbnJacfarQatici.Fawaid.JK000935-ara1",
+      "size_bytes": 158105,
+      "checksum_sha256": "e89392b8d9dee3bcb834e6c52b3ad055ad72d7d29c31413658932fa8c89c8e7e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "بدر بن عبد الله البدر | الكويب | 1414هـ - 1993م | دار النفائس"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0368IbnJacfarQatici.Fawaid.Shamela0010515-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0368IbnJacfarQatici/0368IbnJacfarQatici.Fawaid/0368IbnJacfarQatici.Fawaid.Shamela0010515-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0368/0368IbnJacfarQatici.Fawaid.Shamela0010515-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0368IbnJacfarQatici/0368IbnJacfarQatici.Fawaid/0368IbnJacfarQatici.Fawaid.Shamela0010515-ara1",
+      "size_bytes": 54571,
+      "checksum_sha256": "f4007083282e18807cd075e53fb4ccd93e0dfcf498843b8e712253e1fd910056",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0368IbnJacfarQatici.Fawaid.Shamela0013099-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0368IbnJacfarQatici/0368IbnJacfarQatici.Fawaid/0368IbnJacfarQatici.Fawaid.Shamela0013099-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0368/0368IbnJacfarQatici.Fawaid.Shamela0013099-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0368IbnJacfarQatici/0368IbnJacfarQatici.Fawaid/0368IbnJacfarQatici.Fawaid.Shamela0013099-ara1",
+      "size_bytes": 161315,
+      "checksum_sha256": "69cd8cea2788256c6598b48fd024ce286e0a05f6038477b884ae21c747223b6d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "بدر بن عبد الله البدر | دار النفائس - الكويت"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "oir-004142",
+  "slug": "0725-amir-khusraw-khusraw-u-shirin",
+  "title": {
+    "canonical": "Khusraw U Shirin",
+    "fa": "خسرو أو شيرين"
+  },
+  "author": {
+    "canonical": "Amir Khusraw",
+    "fa": "أمير خسرو"
+  },
+  "aliases": [],
+  "author_death_hijri": 725,
+  "author_death_ce": 1325,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0725AmirKhusraw.KhusrawUShirin.PDL00058-per1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0725AmirKhusraw/0725AmirKhusraw.KhusrawUShirin/0725AmirKhusraw.KhusrawUShirin.PDL00058-per1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0725/0725AmirKhusraw.KhusrawUShirin.PDL00058-per1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0725AmirKhusraw/0725AmirKhusraw.KhusrawUShirin/0725AmirKhusraw.KhusrawUShirin.PDL00058-per1",
+      "size_bytes": 96353,
+      "checksum_sha256": "60ba5ce22770e2cd808a97de77dd2a87e68408bd5efb048f2d328161a564c2cd",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://ganjoor.net/khosro/khosro-shirin2/"
+    }
+  ]
+}

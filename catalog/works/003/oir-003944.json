@@ -1,0 +1,49 @@
+{
+  "id": "oir-003944",
+  "slug": "0686-ibn-nazim-sharh-alfiyya",
+  "title": {
+    "canonical": "Sharh Alfiyya",
+    "ar": "شرح ابن الناظم على ألفية ابن مالك"
+  },
+  "author": {
+    "canonical": "Ibn Nazim",
+    "ar": "بدر الدين ابن مالك"
+  },
+  "aliases": [],
+  "author_death_hijri": 686,
+  "author_death_ce": 1287,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "grammar",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0686IbnNazim.SharhAlfiyya.Sham19Y0018115-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0686IbnNazim/0686IbnNazim.SharhAlfiyya/0686IbnNazim.SharhAlfiyya.Sham19Y0018115-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0686/0686IbnNazim.SharhAlfiyya.Sham19Y0018115-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0686IbnNazim/0686IbnNazim.SharhAlfiyya/0686IbnNazim.SharhAlfiyya.Sham19Y0018115-ara1",
+      "size_bytes": 1174779,
+      "checksum_sha256": "8a451e1fe32e212d5f959dba1af602cd88bb3ca52d77d50902676dbb35bec527",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد باسل عيون السود | الأولى، 1420 ه - 2000 م | دار الكتب العلمية"
+    }
+  ]
+}

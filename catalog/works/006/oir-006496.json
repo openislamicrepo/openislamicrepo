@@ -1,0 +1,70 @@
+{
+  "id": "oir-006496",
+  "slug": "1221-ibn-ahmad-sayyaghi-tuhfat-mushtaq",
+  "title": {
+    "canonical": "Tuhfat Mushtaq",
+    "ar": "تحفة المشتاق إلى شرح أبيات المولى اسحق"
+  },
+  "author": {
+    "canonical": "Ibn Ahmad Sayyaghi",
+    "ar": "السياغي"
+  },
+  "aliases": [],
+  "author_death_hijri": 1221,
+  "author_death_ce": 1806,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1221IbnAhmadSayyaghi.TuhfatMushtaq.JK010662-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1221IbnAhmadSayyaghi/1221IbnAhmadSayyaghi.TuhfatMushtaq/1221IbnAhmadSayyaghi.TuhfatMushtaq.JK010662-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1221/1221IbnAhmadSayyaghi.TuhfatMushtaq.JK010662-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1221IbnAhmadSayyaghi/1221IbnAhmadSayyaghi.TuhfatMushtaq/1221IbnAhmadSayyaghi.TuhfatMushtaq.JK010662-ara1",
+      "size_bytes": 117161,
+      "checksum_sha256": "d40c8660f05404426111b9bfa5047740e85a439df67131cade13c596426ecc44",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1221IbnAhmadSayyaghi.TuhfatMushtaq.Shamela0000662-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1221IbnAhmadSayyaghi/1221IbnAhmadSayyaghi.TuhfatMushtaq/1221IbnAhmadSayyaghi.TuhfatMushtaq.Shamela0000662-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1221/1221IbnAhmadSayyaghi.TuhfatMushtaq.Shamela0000662-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1221IbnAhmadSayyaghi/1221IbnAhmadSayyaghi.TuhfatMushtaq/1221IbnAhmadSayyaghi.TuhfatMushtaq.Shamela0000662-ara1",
+      "size_bytes": 117314,
+      "checksum_sha256": "4344752b8a2aa23f7973599fd1e822299061057f3f6ec1c1508a2cbc63384ec7",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

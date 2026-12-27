@@ -1,0 +1,73 @@
+{
+  "id": "oir-001980",
+  "slug": "0414-abu-said-naqqash-majalis",
+  "title": {
+    "canonical": "Majalis",
+    "ar": "ثلاثة مجالس من أمالي أبي سعيد النقاش"
+  },
+  "author": {
+    "canonical": "Abu Said Naqqash",
+    "ar": "أبو سعيد محمد بن علي بن عمر بن مهدي الأصبهاني الحنبلي النقاش"
+  },
+  "aliases": [
+    "من مجالس أبي سعيد النقاش"
+  ],
+  "author_death_hijri": 414,
+  "author_death_ce": 1023,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0414AbuSacidNaqqash.Majalis.Shamela0029747-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0414AbuSacidNaqqash/0414AbuSacidNaqqash.Majalis/0414AbuSacidNaqqash.Majalis.Shamela0029747-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0414/0414AbuSacidNaqqash.Majalis.Shamela0029747-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0414AbuSacidNaqqash/0414AbuSacidNaqqash.Majalis/0414AbuSacidNaqqash.Majalis.Shamela0029747-ara1",
+      "size_bytes": 50320,
+      "checksum_sha256": "98b3fcafd41a83fa78f1b6331d08c7c3e03ed9a6f21437658e3ffc57886c3da0",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مخطوط نشر في برنامج جوامع الكلم المجاني التابع لموقع الشبكة الإسلامية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0414AbuSacidNaqqash.Majalis.Shamela0021702-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0414AbuSacidNaqqash/0414AbuSacidNaqqash.Majalis/0414AbuSacidNaqqash.Majalis.Shamela0021702-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0414/0414AbuSacidNaqqash.Majalis.Shamela0021702-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0414AbuSacidNaqqash/0414AbuSacidNaqqash.Majalis/0414AbuSacidNaqqash.Majalis.Shamela0021702-ara1",
+      "size_bytes": 21286,
+      "checksum_sha256": "5f7ac6792a5a160d543661d5715c9a01f81fb6325acbee7144e6b24b57e452b0",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

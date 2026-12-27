@@ -1,0 +1,49 @@
+{
+  "id": "oir-006418",
+  "slug": "1205-murtada-zabidi-iqd-juman",
+  "title": {
+    "canonical": "Iqd Juman",
+    "ar": "عقد الجمان في بيان شعب الإيمان"
+  },
+  "author": {
+    "canonical": "Murtada Zabidi",
+    "ar": "الزبيدي، مرتضى"
+  },
+  "aliases": [],
+  "author_death_hijri": 1205,
+  "author_death_ce": 1791,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1205MurtadaZabidi.CiqdJuman.Sham19Y0017795-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1205MurtadaZabidi/1205MurtadaZabidi.CiqdJuman/1205MurtadaZabidi.CiqdJuman.Sham19Y0017795-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1205/1205MurtadaZabidi.CiqdJuman.Sham19Y0017795-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1205MurtadaZabidi/1205MurtadaZabidi.CiqdJuman/1205MurtadaZabidi.CiqdJuman.Sham19Y0017795-ara1",
+      "size_bytes": 10783,
+      "checksum_sha256": "011af8d3f01c3658deaed946445c4696d783f7f533e6583cf1f86e81dca7e0f5",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الأولى، 1421 ه - 2000 م | دار البشائر الإسلامية للطباعة والنشر والتوزيع، بيروت - لبنان"
+    }
+  ]
+}

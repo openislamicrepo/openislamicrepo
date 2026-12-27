@@ -1,0 +1,49 @@
+{
+  "id": "oir-003685",
+  "slug": "0649-muhammad-idrisi-anwar",
+  "title": {
+    "canonical": "Anwar"
+  },
+  "author": {
+    "canonical": "Muhammad al-Idrisi",
+    "ar": "محمد الادريسي"
+  },
+  "aliases": [],
+  "author_death_hijri": 649,
+  "author_death_ce": 1251,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0649MuhammadIdrisi.Anwar.Kraken220413202320-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0649MuhammadIdrisi/0649MuhammadIdrisi.Anwar/0649MuhammadIdrisi.Anwar.Kraken220413202320-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0649/0649MuhammadIdrisi.Anwar.Kraken220413202320-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0649MuhammadIdrisi/0649MuhammadIdrisi.Anwar/0649MuhammadIdrisi.Anwar.Kraken220413202320-ara1",
+      "size_bytes": 564844,
+      "checksum_sha256": "a93243215cfb6a982da99ac8b3019a9fbb5f94b3896d128bd28baa7b93cdc398",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/25657855",
+      "uncorrected_ocr": true
+    }
+  ]
+}

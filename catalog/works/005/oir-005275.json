@@ -1,0 +1,72 @@
+{
+  "id": "oir-005275",
+  "slug": "0862-ibn-muhammad-mujari-barnamaj",
+  "title": {
+    "canonical": "Barnamaj",
+    "ar": "برنامج المجاري"
+  },
+  "author": {
+    "canonical": "Ibn Muhammad al-Mujari",
+    "ar": "ابن محمد المجاري"
+  },
+  "aliases": [],
+  "author_death_hijri": 862,
+  "author_death_ce": 1458,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "bibliography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0862IbnMuhammadMujari.Barnamaj.JK001156-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0862IbnMuhammadMujari/0862IbnMuhammadMujari.Barnamaj/0862IbnMuhammadMujari.Barnamaj.JK001156-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0862/0862IbnMuhammadMujari.Barnamaj.JK001156-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0862IbnMuhammadMujari/0862IbnMuhammadMujari.Barnamaj/0862IbnMuhammadMujari.Barnamaj.JK001156-ara1",
+      "size_bytes": 84859,
+      "checksum_sha256": "a84c388c61ce05966f875d05e72249ce9858885be64796c79bdcf39dc35f46e1",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد أبو الاجفان | بيروت/ لبنان | 1982م/ 1400 | دار الغرب الاسلامي"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0862IbnMuhammadMujari.Barnamaj.Shamela0010735-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0862IbnMuhammadMujari/0862IbnMuhammadMujari.Barnamaj/0862IbnMuhammadMujari.Barnamaj.Shamela0010735-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0862/0862IbnMuhammadMujari.Barnamaj.Shamela0010735-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0862IbnMuhammadMujari/0862IbnMuhammadMujari.Barnamaj/0862IbnMuhammadMujari.Barnamaj.Shamela0010735-ara1",
+      "size_bytes": 86678,
+      "checksum_sha256": "ba5d7ada270657b328a4d5804dd644938086a6404d48523e2d83e106f77e5795",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد أبو الاجفان | دار الغرب الاسلامي - بيروت/ لبنان"
+    }
+  ]
+}

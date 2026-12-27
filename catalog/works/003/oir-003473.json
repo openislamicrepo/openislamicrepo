@@ -1,0 +1,73 @@
+{
+  "id": "oir-003473",
+  "slug": "0620-ibn-qudama-maqdisi-dhamm-tawil",
+  "title": {
+    "canonical": "Dhamm Tawil",
+    "ar": "ذم التأويل"
+  },
+  "author": {
+    "canonical": "Muwaffaq al-Din ibn Qudama al-Maqdisi",
+    "ar": "موفق الدين ابن قدامة المقدسي",
+    "tr": "Muvaffakuddin İbn Kudâme"
+  },
+  "aliases": [],
+  "author_death_hijri": 620,
+  "author_death_ce": 1223,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0620IbnQudamaMaqdisi.DhammTawil.JK000335-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0620IbnQudamaMaqdisi/0620IbnQudamaMaqdisi.DhammTawil/0620IbnQudamaMaqdisi.DhammTawil.JK000335-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0620/0620IbnQudamaMaqdisi.DhammTawil.JK000335-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0620IbnQudamaMaqdisi/0620IbnQudamaMaqdisi.DhammTawil/0620IbnQudamaMaqdisi.DhammTawil.JK000335-ara1",
+      "size_bytes": 64528,
+      "checksum_sha256": "cdc43734b88f136a44365d8d8af40c736258e412dd94706f4377bddb53db44e2",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "بدر بن عبد الله البدر | الكويت | 1406 | الدار السلفية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0620IbnQudamaMaqdisi.DhammTawil.Shamela0006425-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0620IbnQudamaMaqdisi/0620IbnQudamaMaqdisi.DhammTawil/0620IbnQudamaMaqdisi.DhammTawil.Shamela0006425-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0620/0620IbnQudamaMaqdisi.DhammTawil.Shamela0006425-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0620IbnQudamaMaqdisi/0620IbnQudamaMaqdisi.DhammTawil/0620IbnQudamaMaqdisi.DhammTawil.Shamela0006425-ara1",
+      "size_bytes": 65139,
+      "checksum_sha256": "0e5380cb3038717afa3a4748baf54946f3579f586c3c7b67b4024ee42949bca5",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "بدر بن عبد الله البدر | الدار السلفية - الكويت"
+    }
+  ]
+}

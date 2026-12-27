@@ -1,0 +1,73 @@
+{
+  "id": "oir-001330",
+  "slug": "0348-ibn-muhammad-khuldi-fawaid",
+  "title": {
+    "canonical": "Fawaid",
+    "ar": "الفوائد والزهد والرقائق والمراثي"
+  },
+  "author": {
+    "canonical": "Ibn Muhammad Khuldi",
+    "ar": "جعفر الخلدي"
+  },
+  "aliases": [
+    "الفوائد والزهد والرقائق والمراثي لجعفر الخلدي"
+  ],
+  "author_death_hijri": 348,
+  "author_death_ce": 959,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tasawwuf",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0348IbnMuhammadKhuldi.Fawaid.Shamela0009310-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0348IbnMuhammadKhuldi/0348IbnMuhammadKhuldi.Fawaid/0348IbnMuhammadKhuldi.Fawaid.Shamela0009310-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0348/0348IbnMuhammadKhuldi.Fawaid.Shamela0009310-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0348IbnMuhammadKhuldi/0348IbnMuhammadKhuldi.Fawaid/0348IbnMuhammadKhuldi.Fawaid.Shamela0009310-ara1",
+      "size_bytes": 41143,
+      "checksum_sha256": "a4e4468381f5d6d3685a98d7b0bca778ba655c5954f9032fc6e073d34160218f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مجدي فتحي السيد | دار الصحابة للتراث للنشر والتحقيق والتوزيع، طنطا - مصر"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0348IbnMuhammadKhuldi.Fawaid.JK011405-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0348IbnMuhammadKhuldi/0348IbnMuhammadKhuldi.Fawaid/0348IbnMuhammadKhuldi.Fawaid.JK011405-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0348/0348IbnMuhammadKhuldi.Fawaid.JK011405-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0348IbnMuhammadKhuldi/0348IbnMuhammadKhuldi.Fawaid/0348IbnMuhammadKhuldi.Fawaid.JK011405-ara1",
+      "size_bytes": 45468,
+      "checksum_sha256": "057f95155474482f6252eb4c5cb2b7b45ed4633795677ec6d32c953a4294cb79",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

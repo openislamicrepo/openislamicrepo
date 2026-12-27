@@ -1,0 +1,72 @@
+{
+  "id": "oir-000318",
+  "slug": "0211-abu-atahiya-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "ar": "ديوان أبو العتاهية"
+  },
+  "author": {
+    "canonical": "Abu al-Atahiya",
+    "ar": "أبو العتاهي"
+  },
+  "aliases": [
+    "ديوان أبي العتاهية"
+  ],
+  "author_death_hijri": 211,
+  "author_death_ce": 826,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0211AbuCatahiya.Diwan.JK007579-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0211AbuCatahiya/0211AbuCatahiya.Diwan/0211AbuCatahiya.Diwan.JK007579-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0211/0211AbuCatahiya.Diwan.JK007579-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0211AbuCatahiya/0211AbuCatahiya.Diwan/0211AbuCatahiya.Diwan.JK007579-ara1",
+      "size_bytes": 128427,
+      "checksum_sha256": "80fab03a9ac8f26555995be2a898e5c4a281707051fb28a2e8bb8e2e1eca28d1",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0211AbuCatahiya.Diwan.ShamAY0037815-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0211AbuCatahiya/0211AbuCatahiya.Diwan/0211AbuCatahiya.Diwan.ShamAY0037815-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0211/0211AbuCatahiya.Diwan.ShamAY0037815-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0211AbuCatahiya/0211AbuCatahiya.Diwan/0211AbuCatahiya.Diwan.ShamAY0037815-ara1",
+      "size_bytes": 125303,
+      "checksum_sha256": "f65d8253362d8b47c3763193d2ea6dcc9badc77cc4983e615d8822fcf8b446f4",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

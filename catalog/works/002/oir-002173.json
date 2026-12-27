@@ -1,0 +1,72 @@
+{
+  "id": "oir-002173",
+  "slug": "0436-abu-fadl-mikali-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "ar": "ديوان أبو الفضل الميكالي"
+  },
+  "author": {
+    "canonical": "Abu Fadl Mikali",
+    "ar": "أبو الفضل الميكالي"
+  },
+  "aliases": [
+    "ديوان أبي الفضل الميكالي"
+  ],
+  "author_death_hijri": 436,
+  "author_death_ce": 1045,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0436AbuFadlMikali.Diwan.JK007581-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0436AbuFadlMikali/0436AbuFadlMikali.Diwan/0436AbuFadlMikali.Diwan.JK007581-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0436/0436AbuFadlMikali.Diwan.JK007581-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0436AbuFadlMikali/0436AbuFadlMikali.Diwan/0436AbuFadlMikali.Diwan.JK007581-ara1",
+      "size_bytes": 64297,
+      "checksum_sha256": "11f335d5d42dc2b29cd9917056da61d5b78b4fb2446c2634818bb4f27fced93e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0436AbuFadlMikali.Diwan.ShamAY0037817-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0436AbuFadlMikali/0436AbuFadlMikali.Diwan/0436AbuFadlMikali.Diwan.ShamAY0037817-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0436/0436AbuFadlMikali.Diwan.ShamAY0037817-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0436AbuFadlMikali/0436AbuFadlMikali.Diwan/0436AbuFadlMikali.Diwan.ShamAY0037817-ara1",
+      "size_bytes": 62497,
+      "checksum_sha256": "bca2abaf8aef3c1fc619a478797bf775b46961089ae6ad48e0e76da59f92badc",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

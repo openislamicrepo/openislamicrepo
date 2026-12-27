@@ -1,0 +1,50 @@
+{
+  "id": "oir-005565",
+  "slug": "0911-suyuti-mirqat-suud",
+  "title": {
+    "canonical": "Mirqat Suud",
+    "ar": "مرقاة الصعود إلى سنن أبي داود"
+  },
+  "author": {
+    "canonical": "Jalal al-Din al-Suyuti",
+    "ar": "جلال الدين السيوطي",
+    "tr": "Celâleddin es-Süyûtî"
+  },
+  "aliases": [],
+  "author_death_hijri": 911,
+  "author_death_ce": 1505,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith-commentary",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0911Suyuti.MirqatSucud.Sham19Y0150639-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0911Suyuti/0911Suyuti.MirqatSucud/0911Suyuti.MirqatSucud.Sham19Y0150639-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0911/0911Suyuti.MirqatSucud.Sham19Y0150639-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0911Suyuti/0911Suyuti.MirqatSucud/0911Suyuti.MirqatSucud.Sham19Y0150639-ara1",
+      "size_bytes": 1419162,
+      "checksum_sha256": "6ccb1354bfa5a7bda249e7de2750bd35c8fa6dcec8af3fc4a4d2a6d48129bc2f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الأولى، 1433 ه - 2012 م | دار ابن حزم، بيروت - لبنان"
+    }
+  ]
+}

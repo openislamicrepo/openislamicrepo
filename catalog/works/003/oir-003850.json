@@ -1,0 +1,50 @@
+{
+  "id": "oir-003850",
+  "slug": "0672-nasir-din-tusi-tahrir-majisti",
+  "title": {
+    "canonical": "Tahrir al-Majisti"
+  },
+  "author": {
+    "canonical": "Nasir al-Din al-Tusi",
+    "ar": "نصير الدين الطوسي"
+  },
+  "aliases": [
+    "Tahrir Majisti"
+  ],
+  "author_death_hijri": 672,
+  "author_death_ce": 1274,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "science",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0672NasirDinTusi.TahrirMajisti.PAL071701068-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0672NasirDinTusi/0672NasirDinTusi.TahrirMajisti/0672NasirDinTusi.TahrirMajisti.PAL071701068-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0672/0672NasirDinTusi.TahrirMajisti.PAL071701068-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0672NasirDinTusi/0672NasirDinTusi.TahrirMajisti/0672NasirDinTusi.TahrirMajisti.PAL071701068-ara1.completed",
+      "size_bytes": 99892,
+      "checksum_sha256": "727fc825df0fbaf6182f0163972b89e72b8d2fd0f639ef6c41d541db49687538",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://ptolemaeus.badw.de/ms/717/1068/transcription/1 | Istanbul Nuruosmaniye 2941"
+    }
+  ]
+}

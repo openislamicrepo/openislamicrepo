@@ -1,0 +1,50 @@
+{
+  "id": "oir-000430",
+  "slug": "0241-ibn-hanbal-min-sualat-ibn-muhammad-athram",
+  "title": {
+    "canonical": "Min Sualat Ibn Muhammad Athram",
+    "ar": "سؤلات أبي بكر الأثرم"
+  },
+  "author": {
+    "canonical": "Ahmad ibn Hanbal",
+    "ar": "أحمد بن حنبل",
+    "tr": "İmam Ahmed b. Hanbel"
+  },
+  "aliases": [],
+  "author_death_hijri": 241,
+  "author_death_ce": 855,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0241IbnHanbal.MinSualatIbnMuhammadAthram.Shamela0025873-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0241IbnHanbal/0241IbnHanbal.MinSualatIbnMuhammadAthram/0241IbnHanbal.MinSualatIbnMuhammadAthram.Shamela0025873-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0241/0241IbnHanbal.MinSualatIbnMuhammadAthram.Shamela0025873-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0241IbnHanbal/0241IbnHanbal.MinSualatIbnMuhammadAthram/0241IbnHanbal.MinSualatIbnMuhammadAthram.Shamela0025873-ara1.mARkdown",
+      "size_bytes": 26777,
+      "checksum_sha256": "34f045393ae8cb10d0abba7c8f060322837422a11764095a806875b2c4b6bb05",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. عامر حسن صبري | Beirut | 1425هـ - 2004م | دار البشائر الإسلامية - بيروت"
+    }
+  ]
+}

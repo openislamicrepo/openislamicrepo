@@ -1,0 +1,48 @@
+{
+  "id": "oir-001370",
+  "slug": "0354-ibn-abd-allah-bazzaz-majlisan",
+  "title": {
+    "canonical": "Majlisan",
+    "ar": "مجلسان لأبي بكر الشافعي"
+  },
+  "author": {
+    "canonical": "Ibn Abd Allah al-Bazzaz",
+    "ar": "ابن عبد الله البزاز"
+  },
+  "aliases": [],
+  "author_death_hijri": 354,
+  "author_death_ce": 965,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0354IbnCabdAllahBazzaz.Majlisan.ShamAY0032913-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0354IbnCabdAllahBazzaz/0354IbnCabdAllahBazzaz.Majlisan/0354IbnCabdAllahBazzaz.Majlisan.ShamAY0032913-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0354/0354IbnCabdAllahBazzaz.Majlisan.ShamAY0032913-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0354IbnCabdAllahBazzaz/0354IbnCabdAllahBazzaz.Majlisan/0354IbnCabdAllahBazzaz.Majlisan.ShamAY0032913-ara1",
+      "size_bytes": 34781,
+      "checksum_sha256": "b0d54e4d4b687ed91f174de4b78384eb63a3f35f20b34eba247c916bc78c10db",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

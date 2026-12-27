@@ -1,0 +1,49 @@
+{
+  "id": "oir-002605",
+  "slug": "0486-ibn-ahmad-zuzani-sharh-muallaqat",
+  "title": {
+    "canonical": "Sharh Muallaqat",
+    "ar": "شرح المعلقات السبع"
+  },
+  "author": {
+    "canonical": "Ibn Ahmad Zuzani",
+    "ar": "حسين بن أحمد بن حسين الزوزني، أبو عبد الله"
+  },
+  "aliases": [],
+  "author_death_hijri": 486,
+  "author_death_ce": 1093,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0486IbnAhmadZuzani.SharhMucallaqat.Shamela0011253-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0486IbnAhmadZuzani/0486IbnAhmadZuzani.SharhMucallaqat/0486IbnAhmadZuzani.SharhMucallaqat.Shamela0011253-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0486/0486IbnAhmadZuzani.SharhMucallaqat.Shamela0011253-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0486IbnAhmadZuzani/0486IbnAhmadZuzani.SharhMucallaqat/0486IbnAhmadZuzani.SharhMucallaqat.Shamela0011253-ara1",
+      "size_bytes": 612995,
+      "checksum_sha256": "5405086e3448b49ccfe2f8d73479a5ef7bad7ac20bc3656f0ba224ae06469329",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دار احياء التراث العربي"
+    }
+  ]
+}

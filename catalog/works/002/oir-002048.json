@@ -1,0 +1,48 @@
+{
+  "id": "oir-002048",
+  "slug": "0425-muaddib-sirjani-ahadith",
+  "title": {
+    "canonical": "Ahadith",
+    "ar": "أحاديث أحمد بن محمد بن إسماعيل السرجاني"
+  },
+  "author": {
+    "canonical": "Muaddib Sirjani",
+    "ar": "أبو بكر أحمد بن محمد بن إسماعيل بن علي بن عمران بن غريب المؤدب السرجاني"
+  },
+  "aliases": [],
+  "author_death_hijri": 425,
+  "author_death_ce": 1034,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0425MuaddibSirjani.Ahadith.ShamAY0032830-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0425MuaddibSirjani/0425MuaddibSirjani.Ahadith/0425MuaddibSirjani.Ahadith.ShamAY0032830-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0425/0425MuaddibSirjani.Ahadith.ShamAY0032830-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0425MuaddibSirjani/0425MuaddibSirjani.Ahadith/0425MuaddibSirjani.Ahadith.ShamAY0032830-ara1",
+      "size_bytes": 8529,
+      "checksum_sha256": "30415b13ab1d9c8cedee7882e0524a990ff2e63c2920d2619ebba7e2e9759da1",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

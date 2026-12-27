@@ -1,0 +1,48 @@
+{
+  "id": "oir-007227",
+  "slug": "1356-mustafa-sadiq-rafii-masakin",
+  "title": {
+    "canonical": "Masakin",
+    "ar": "المساكين"
+  },
+  "author": {
+    "canonical": "Mustafa Sadiq Rafii",
+    "ar": "مصطفى صادق بن عبد الرزاق بن سعيد بن أحمد بن عبد القادر الرافعي"
+  },
+  "aliases": [],
+  "author_death_hijri": 1356,
+  "author_death_ce": 1937,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1356MustafaSadiqRafici.Masakin.Shamela0005418-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1356MustafaSadiqRafici/1356MustafaSadiqRafici.Masakin/1356MustafaSadiqRafici.Masakin.Shamela0005418-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1356/1356MustafaSadiqRafici.Masakin.Shamela0005418-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1356MustafaSadiqRafici/1356MustafaSadiqRafici.Masakin/1356MustafaSadiqRafici.Masakin.Shamela0005418-ara1",
+      "size_bytes": 384812,
+      "checksum_sha256": "ec63028057a08cd55ff9fd9ab6b3905be3f07689ec6661673f86924f563ecefd",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

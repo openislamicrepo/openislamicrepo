@@ -1,0 +1,73 @@
+{
+  "id": "oir-004161",
+  "slug": "0726-allama-hilli-khulasat-aqwal",
+  "title": {
+    "canonical": "Khulasat Aqwal",
+    "ar": "خلاصة الأقوال"
+  },
+  "author": {
+    "canonical": "al-Allama al-Hilli",
+    "ar": "العلامة الحلي"
+  },
+  "aliases": [
+    "خلاصة الاقوال في معرفة الرجال"
+  ],
+  "author_death_hijri": 726,
+  "author_death_ce": 1326,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "rijal",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0726CallamaHilli.KhulasatAqwal.Shia002940-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0726CallamaHilli/0726CallamaHilli.KhulasatAqwal/0726CallamaHilli.KhulasatAqwal.Shia002940-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0726/0726CallamaHilli.KhulasatAqwal.Shia002940-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0726CallamaHilli/0726CallamaHilli.KhulasatAqwal/0726CallamaHilli.KhulasatAqwal.Shia002940-ara1.completed",
+      "size_bytes": 638277,
+      "checksum_sha256": "656d4315bf72440ccd1314df495e205e7187b4a9a4a120a052fe7beafd660eab",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/38868226 | الشيخ جواد القيومي | عيد الغدير 1417"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0726CallamaHilli.KhulasatAqwal.Masaha000547-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0726CallamaHilli/0726CallamaHilli.KhulasatAqwal/0726CallamaHilli.KhulasatAqwal.Masaha000547-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0726/0726CallamaHilli.KhulasatAqwal.Masaha000547-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0726CallamaHilli/0726CallamaHilli.KhulasatAqwal/0726CallamaHilli.KhulasatAqwal.Masaha000547-ara1",
+      "size_bytes": 591626,
+      "checksum_sha256": "7e535cda680ab266c3e149b5faa38592aa050f51bfb8e98f4c88e2328e688477",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

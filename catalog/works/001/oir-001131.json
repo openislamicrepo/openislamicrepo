@@ -1,0 +1,96 @@
+{
+  "id": "oir-001131",
+  "slug": "0321-ibn-durayd-azdi-ishtiqaq",
+  "title": {
+    "canonical": "Ishtiqaq",
+    "ar": "الإشتقاق"
+  },
+  "author": {
+    "canonical": "Ibn Durayd al-Azdi",
+    "ar": "ابن دريد الأزدي"
+  },
+  "aliases": [
+    "الاشتقاق لابن دريد"
+  ],
+  "author_death_hijri": 321,
+  "author_death_ce": 933,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "grammar",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0321IbnDuraydAzdi.Ishtiqaq.JK009327-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0321IbnDuraydAzdi/0321IbnDuraydAzdi.Ishtiqaq/0321IbnDuraydAzdi.Ishtiqaq.JK009327-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0321/0321IbnDuraydAzdi.Ishtiqaq.JK009327-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0321IbnDuraydAzdi/0321IbnDuraydAzdi.Ishtiqaq/0321IbnDuraydAzdi.Ishtiqaq.JK009327-ara1",
+      "size_bytes": 920062,
+      "checksum_sha256": "8934c8d127498b997d69eafec2593687eb584fba626cb5c6c905d358b852fc2a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد السلام محمد هارون | القاهرة/مصر | لا يوجد | مكتبة الخانجي"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0321IbnDuraydAzdi.Ishtiqaq.ShamIbadiyya0000603-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0321IbnDuraydAzdi/0321IbnDuraydAzdi.Ishtiqaq/0321IbnDuraydAzdi.Ishtiqaq.ShamIbadiyya0000603-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0321/0321IbnDuraydAzdi.Ishtiqaq.ShamIbadiyya0000603-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0321IbnDuraydAzdi/0321IbnDuraydAzdi.Ishtiqaq/0321IbnDuraydAzdi.Ishtiqaq.ShamIbadiyya0000603-ara1",
+      "size_bytes": 909474,
+      "checksum_sha256": "4bbc0709d6e841ecc8a342e2e991360412f74871c953c4d9cee4e32c2357c295",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0321IbnDuraydAzdi.Ishtiqaq.Shamela0009211-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0321IbnDuraydAzdi/0321IbnDuraydAzdi.Ishtiqaq/0321IbnDuraydAzdi.Ishtiqaq.Shamela0009211-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0321/0321IbnDuraydAzdi.Ishtiqaq.Shamela0009211-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0321IbnDuraydAzdi/0321IbnDuraydAzdi.Ishtiqaq/0321IbnDuraydAzdi.Ishtiqaq.Shamela0009211-ara1",
+      "size_bytes": 898283,
+      "checksum_sha256": "055cf7692b878366da7d7ed8bc8546cf9927c7254b04f25e14093505652b268a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد السلام محمد هارون | دار الجيل، بيروت - لبنان"
+    }
+  ]
+}

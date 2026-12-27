@@ -1,0 +1,49 @@
+{
+  "id": "oir-000279",
+  "slug": "0200-anonymous-ashbah-wa-azilla",
+  "title": {
+    "canonical": "Ashbah Wa Azilla",
+    "ar": "كتاب الأشباح والأظلة"
+  },
+  "author": {
+    "canonical": "Muallif majhul",
+    "ar": "مؤلف مجهول"
+  },
+  "aliases": [],
+  "author_death_hijri": 200,
+  "author_death_ce": 816,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0200Anonymous.AshbahWaAzilla.MA001-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0200Anonymous/0200Anonymous.AshbahWaAzilla/0200Anonymous.AshbahWaAzilla.MA001-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0200/0200Anonymous.AshbahWaAzilla.MA001-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0200Anonymous/0200Anonymous.AshbahWaAzilla/0200Anonymous.AshbahWaAzilla.MA001-ara1",
+      "size_bytes": 45903,
+      "checksum_sha256": "004fa742db1a66a89625242a8e717a35f5b53fd5fa587c54ab533fe839fd1a17",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://doi.org/10.1163/19585705-12341311"
+    }
+  ]
+}

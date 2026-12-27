@@ -1,0 +1,49 @@
+{
+  "id": "oir-000683",
+  "slug": "0275-sukkari-diwan-abi-aswad-duali",
+  "title": {
+    "canonical": "Diwan Abi Aswad Duali",
+    "ar": "ديوان أبي الأسود الدؤلي"
+  },
+  "author": {
+    "canonical": "Sukkari",
+    "ar": "أبو سعيد السكري"
+  },
+  "aliases": [],
+  "author_death_hijri": 275,
+  "author_death_ce": 888,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0275Sukkari.DiwanAbiAswadDuali.Sham19Y0148539-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0275Sukkari/0275Sukkari.DiwanAbiAswadDuali/0275Sukkari.DiwanAbiAswadDuali.Sham19Y0148539-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0275/0275Sukkari.DiwanAbiAswadDuali.Sham19Y0148539-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0275Sukkari/0275Sukkari.DiwanAbiAswadDuali/0275Sukkari.DiwanAbiAswadDuali.Sham19Y0148539-ara1",
+      "size_bytes": 202242,
+      "checksum_sha256": "00c55b12994e22255d12d71ed29c0aa9e3634eae3663ae69f0edfb72009ff0d9",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد حسن آل ياسين | الثانية، 1998 م - 1418 ه | دار ومكتبة الهلال - بيروت، لبنان"
+    }
+  ]
+}

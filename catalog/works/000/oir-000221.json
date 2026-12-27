@@ -1,0 +1,49 @@
+{
+  "id": "oir-000221",
+  "slug": "0164-majishun-madani-hajj",
+  "title": {
+    "canonical": "Hajj",
+    "ar": "كتاب الحج من كتب عبد العزيز بن عبد الله بن أبي سلمة الماجشون"
+  },
+  "author": {
+    "canonical": "Majishun Madani",
+    "ar": "أبو عبد الله، وأبو الأصبغ الماجشون عبد العزيز بن عبد الله التيمي ابن أبي سلمة ميمون - وقيل: دينار - التيمي مولاهم، المدني"
+  },
+  "aliases": [],
+  "author_death_hijri": 164,
+  "author_death_ce": 781,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0164MajishunMadani.Hajj.Shamela0026922-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0164MajishunMadani/0164MajishunMadani.Hajj/0164MajishunMadani.Hajj.Shamela0026922-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0164/0164MajishunMadani.Hajj.Shamela0026922-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0164MajishunMadani/0164MajishunMadani.Hajj/0164MajishunMadani.Hajj.Shamela0026922-ara1",
+      "size_bytes": 18652,
+      "checksum_sha256": "b2f9381d8496119e28c90ec6484b2a4dd81b555f2f7c4fe3e001f930109f4397",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "ميكلوش موراني | دار ابن حزم [طبع مع كتاب الحج مما ليس في المدونة للعتبي]"
+    }
+  ]
+}

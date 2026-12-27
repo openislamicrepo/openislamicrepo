@@ -1,0 +1,50 @@
+{
+  "id": "oir-004838",
+  "slug": "0795-haydar-shirazi-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "fa": "ديوان"
+  },
+  "author": {
+    "canonical": "Haydar al-Shirazi",
+    "fa": "هيدر الشيرازي"
+  },
+  "aliases": [],
+  "author_death_hijri": 795,
+  "author_death_ce": 1393,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0795HaydarShirazi.Diwan.AOCP20251117025-per1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0795HaydarShirazi/0795HaydarShirazi.Diwan/0795HaydarShirazi.Diwan.AOCP20251117025-per1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0795/0795HaydarShirazi.Diwan.AOCP20251117025-per1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0795HaydarShirazi/0795HaydarShirazi.Diwan/0795HaydarShirazi.Diwan.AOCP20251117025-per1",
+      "size_bytes": 149568,
+      "checksum_sha256": "1d1fa58a29ebd11833776562ffab0c3ecc971e8ef0b46b90acdfa997cd21d70e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://search.worldcat.org/title/213937398",
+      "uncorrected_ocr": true
+    }
+  ]
+}

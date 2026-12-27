@@ -1,0 +1,49 @@
+{
+  "id": "oir-005655",
+  "slug": "0926-zakariyya-ansari-fath-allam",
+  "title": {
+    "canonical": "Fath Allam",
+    "ar": "فتح العلام بشرح الإعلام بأحاديث الأحكام"
+  },
+  "author": {
+    "canonical": "Zakariya al-Ansari",
+    "ar": "زكريا الأنصاري"
+  },
+  "aliases": [],
+  "author_death_hijri": 926,
+  "author_death_ce": 1520,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith-commentary",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0926ZakariyyaAnsari.FathCallam.Sham19Y0020590-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0926ZakariyyaAnsari/0926ZakariyyaAnsari.FathCallam/0926ZakariyyaAnsari.FathCallam.Sham19Y0020590-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0926/0926ZakariyyaAnsari.FathCallam.Sham19Y0020590-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0926ZakariyyaAnsari/0926ZakariyyaAnsari.FathCallam/0926ZakariyyaAnsari.FathCallam.Sham19Y0020590-ara1",
+      "size_bytes": 815014,
+      "checksum_sha256": "0f7c5bcdf0c6ce917abe2f7aaa6593bd4563a92d8f010ec279619979018b80f6",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الشيخ علي محمد معوض، الشيخ عادل أحمد عبد الموجود | الأولى، 1421 ه - 2000 م | دار الكتب العلمية، بيروت - لبنان"
+    }
+  ]
+}

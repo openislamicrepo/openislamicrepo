@@ -1,0 +1,49 @@
+{
+  "id": "oir-003778",
+  "slug": "0664-ibn-tawus-bina-maqala-fatimiyya",
+  "title": {
+    "canonical": "Bina Maqala Fatimiyya",
+    "ar": "بناء المقالة الفاطمية"
+  },
+  "author": {
+    "canonical": "Ibn Tawus",
+    "ar": "السيد ابن طاووس"
+  },
+  "aliases": [],
+  "author_death_hijri": 664,
+  "author_death_ce": 1266,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0664IbnTawus.BinaMaqalaFatimiyya.Shia004007-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0664IbnTawus/0664IbnTawus.BinaMaqalaFatimiyya/0664IbnTawus.BinaMaqalaFatimiyya.Shia004007-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0664/0664IbnTawus.BinaMaqalaFatimiyya.Shia004007-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0664IbnTawus/0664IbnTawus.BinaMaqalaFatimiyya/0664IbnTawus.BinaMaqalaFatimiyya.Shia004007-ara1",
+      "size_bytes": 487388,
+      "checksum_sha256": "422459caf4d0c1177ce941528451d5062e702e85ccba8ef977209ddfd567a1f7",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "السيد علي العدناني الغريفي | 1411 - 1991 م"
+    }
+  ]
+}

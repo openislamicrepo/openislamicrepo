@@ -1,0 +1,74 @@
+{
+  "id": "oir-001424",
+  "slug": "0360-tabarani-fadail-ramy",
+  "title": {
+    "canonical": "Fadail Ramy",
+    "ar": "فضل الرمي وتعليمه"
+  },
+  "author": {
+    "canonical": "Sulayman ibn Ahmad al-Tabarani",
+    "ar": "سليمان بن أحمد الطبراني",
+    "tr": "İmam Taberânî"
+  },
+  "aliases": [
+    "فضائل الرمي وتعليمه للطبراني"
+  ],
+  "author_death_hijri": 360,
+  "author_death_ce": 971,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0360Tabarani.FadailRamy.Shamela0008239-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0360Tabarani/0360Tabarani.FadailRamy/0360Tabarani.FadailRamy.Shamela0008239-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0360/0360Tabarani.FadailRamy.Shamela0008239-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0360Tabarani/0360Tabarani.FadailRamy/0360Tabarani.FadailRamy.Shamela0008239-ara1",
+      "size_bytes": 38710,
+      "checksum_sha256": "92e970a5ba4341ce145081c4c2efa5825cbff6e43162d3dd8c38eaabf29bd698",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الأستاذ الدكتور محمد بن حسن بن أحمد الغماري عضو هيئة التدريس بجامعة أم القرى كلية الدعوة وأصول الدين قسم الكتاب والسنة | مكتبة الملك فهد الوطنية، السعودية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0360Tabarani.FadailRamy.JK011560-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0360Tabarani/0360Tabarani.FadailRamy/0360Tabarani.FadailRamy.JK011560-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0360/0360Tabarani.FadailRamy.JK011560-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0360Tabarani/0360Tabarani.FadailRamy/0360Tabarani.FadailRamy.JK011560-ara1",
+      "size_bytes": 44047,
+      "checksum_sha256": "110e87576f09c031be5e2ed928e7f22fc261d4b013ee184f452e4e2dfd5dc336",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

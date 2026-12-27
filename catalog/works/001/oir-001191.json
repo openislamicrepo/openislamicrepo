@@ -1,0 +1,74 @@
+{
+  "id": "oir-001191",
+  "slug": "0328-abu-bakr-ibn-anbari-khutbat-aisha",
+  "title": {
+    "canonical": "Khutbat Aisha",
+    "ar": "شرح خطبة عائشة أم المؤمنين في أبيها"
+  },
+  "author": {
+    "canonical": "Abu Bakr Ibn Anbari",
+    "ar": "ابن الأنباري"
+  },
+  "aliases": [
+    "خطبة السيدة عائشة في الدفاع عن أبيها"
+  ],
+  "author_death_hijri": 328,
+  "author_death_ce": 940,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0328AbuBakrIbnAnbari.KhutbatCaisha.ShamAY0033578-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0328AbuBakrIbnAnbari/0328AbuBakrIbnAnbari.KhutbatCaisha/0328AbuBakrIbnAnbari.KhutbatCaisha.ShamAY0033578-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0328/0328AbuBakrIbnAnbari.KhutbatCaisha.ShamAY0033578-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0328AbuBakrIbnAnbari/0328AbuBakrIbnAnbari.KhutbatCaisha/0328AbuBakrIbnAnbari.KhutbatCaisha.ShamAY0033578-ara1",
+      "size_bytes": 10061,
+      "checksum_sha256": "4170213bd705412d90efd7c93b147e03e1c8cb14a685755a553edd7b665e5422",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الدكتور صلاح الدين المنجد | الثانية 1400 ه - 1980 م | دار الكتاب الجديد - لبنان"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0328AbuBakrIbnAnbari.KhutbatCaisha.ShamAY0035243-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0328AbuBakrIbnAnbari/0328AbuBakrIbnAnbari.KhutbatCaisha/0328AbuBakrIbnAnbari.KhutbatCaisha.ShamAY0035243-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0328/0328AbuBakrIbnAnbari.KhutbatCaisha.ShamAY0035243-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0328AbuBakrIbnAnbari/0328AbuBakrIbnAnbari.KhutbatCaisha/0328AbuBakrIbnAnbari.KhutbatCaisha.ShamAY0035243-ara1",
+      "size_bytes": 27125,
+      "checksum_sha256": "201136ba17d42e223e87da38878ef3b86b4edf6f9554b6291957ed3f93a667a5",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الدكتور جميل عبد الله عويضة"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "id": "oir-002381",
+  "slug": "0458-bayhaqi-daawat-kabir",
+  "title": {
+    "canonical": "Daawat Kabir",
+    "ar": "الدعوات الكبير"
+  },
+  "author": {
+    "canonical": "Ahmad ibn al-Husayn al-Bayhaqi",
+    "ar": "أحمد بن الحسين البيهقي",
+    "tr": "İmam Beyhakî"
+  },
+  "aliases": [],
+  "author_death_hijri": 458,
+  "author_death_ce": 1066,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0458Bayhaqi.DacawatKabir.Shamela0008970-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0458Bayhaqi/0458Bayhaqi.DacawatKabir/0458Bayhaqi.DacawatKabir.Shamela0008970-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0458/0458Bayhaqi.DacawatKabir.Shamela0008970-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0458Bayhaqi/0458Bayhaqi.DacawatKabir/0458Bayhaqi.DacawatKabir.Shamela0008970-ara1.completed",
+      "size_bytes": 591270,
+      "checksum_sha256": "029a41156b8b6c0a177c0848fb4d383ade71e084038857803d0cc7f8741e5d89",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/4771282823 | بدر بن عبد الله البدر | غراس للنشر والتوزيع - الكويت"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0458Bayhaqi.DacawatKabir.JK007124-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0458Bayhaqi/0458Bayhaqi.DacawatKabir/0458Bayhaqi.DacawatKabir.JK007124-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0458/0458Bayhaqi.DacawatKabir.JK007124-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0458Bayhaqi/0458Bayhaqi.DacawatKabir/0458Bayhaqi.DacawatKabir.JK007124-ara1",
+      "size_bytes": 475985,
+      "checksum_sha256": "acde2449a7cd8180f732db9691f7deed16ecb1589171a1bb3443411a392e87f5",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "بدر بن عبد الله البدر | الكويت | 1414هـ - 1993م | منشورات مركز المخطوطات والتراث والوثائق"
+    }
+  ]
+}

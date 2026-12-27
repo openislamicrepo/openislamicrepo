@@ -1,0 +1,49 @@
+{
+  "id": "oir-001366",
+  "slug": "0353-ibn-muhammad-makki-fawaid",
+  "title": {
+    "canonical": "Fawaid",
+    "ar": "فوائد أبي محمد الفاكهي"
+  },
+  "author": {
+    "canonical": "Ibn Muhammad Makki",
+    "ar": "عبد الله بن محمد بن العباس الفاكهي، أبو محمد المكي"
+  },
+  "aliases": [],
+  "author_death_hijri": 353,
+  "author_death_ce": 964,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0353IbnMuhammadMakki.Fawaid.Shamela0009323-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0353IbnMuhammadMakki/0353IbnMuhammadMakki.Fawaid/0353IbnMuhammadMakki.Fawaid.Shamela0009323-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0353/0353IbnMuhammadMakki.Fawaid.Shamela0009323-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0353IbnMuhammadMakki/0353IbnMuhammadMakki.Fawaid/0353IbnMuhammadMakki.Fawaid.Shamela0009323-ara1",
+      "size_bytes": 155041,
+      "checksum_sha256": "f9d1e9566d43eaf81c23d00e08d1579619697610aec3f0fdc05da77aa6bb166c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد بن عبد الله بن عايض الغباني | مكتبة الرشد، الرياض - السعودية، شركة الرياض للنشر والتوزيع"
+    }
+  ]
+}

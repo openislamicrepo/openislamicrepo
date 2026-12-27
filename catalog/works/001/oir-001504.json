@@ -1,0 +1,74 @@
+{
+  "id": "oir-001504",
+  "slug": "0369-abu-shaykh-isbahani-amthal-fi-hadith",
+  "title": {
+    "canonical": "Amthal Fi Hadith",
+    "ar": "الأمثال في الحديث النبوي"
+  },
+  "author": {
+    "canonical": "Abu al-Shaykh al-Hafiz al-Isbahani",
+    "ar": "أبو الشيخ الحافظ الاصبهاني"
+  },
+  "aliases": [
+    "كتاب الأمثال في الحديث النبوي"
+  ],
+  "author_death_hijri": 369,
+  "author_death_ce": 980,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0369AbuShaykhIsbahani.AmthalFiHadith.JK000946-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0369AbuShaykhIsbahani/0369AbuShaykhIsbahani.AmthalFiHadith/0369AbuShaykhIsbahani.AmthalFiHadith.JK000946-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0369/0369AbuShaykhIsbahani.AmthalFiHadith.JK000946-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0369AbuShaykhIsbahani/0369AbuShaykhIsbahani.AmthalFiHadith/0369AbuShaykhIsbahani.AmthalFiHadith.JK000946-ara1",
+      "size_bytes": 225265,
+      "checksum_sha256": "edad2dd81356923775f41ce53a6dc923084d959e90e40f9e4a4780b470f0234e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الدكتور عبد العلي عبد الحميد حامد | بومباي - الهند | 1408 - 1987م | الدار السلفية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0369AbuShaykhIsbahani.AmthalFiHadith.Shamela0013082-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0369AbuShaykhIsbahani/0369AbuShaykhIsbahani.AmthalFiHadith/0369AbuShaykhIsbahani.AmthalFiHadith.Shamela0013082-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0369/0369AbuShaykhIsbahani.AmthalFiHadith.Shamela0013082-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0369AbuShaykhIsbahani/0369AbuShaykhIsbahani.AmthalFiHadith/0369AbuShaykhIsbahani.AmthalFiHadith.Shamela0013082-ara1",
+      "size_bytes": 223087,
+      "checksum_sha256": "2c4ba296dfd31923e079e7b24b62baf919c84199f37493e2a19ea43a30e142d8",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الدكتور عبد العلي عبد الحميد حامد | الدار السلفية - بومباي - الهند"
+    }
+  ]
+}

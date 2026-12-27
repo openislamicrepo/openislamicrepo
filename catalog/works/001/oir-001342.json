@@ -1,0 +1,73 @@
+{
+  "id": "oir-001342",
+  "slug": "0350-balawi-sirat-ahmad-ibn-tulun",
+  "title": {
+    "canonical": "Sirat Ahmad Ibn Tulun",
+    "ar": "سيرة أحمد ابن طولون"
+  },
+  "author": {
+    "canonical": "al-Balawi",
+    "ar": "البلوي"
+  },
+  "aliases": [],
+  "author_death_hijri": 350,
+  "author_death_ce": 961,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0350Balawi.SiratAhmadIbnTulun.Hindawi039520625-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0350Balawi/0350Balawi.SiratAhmadIbnTulun/0350Balawi.SiratAhmadIbnTulun.Hindawi039520625-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0350/0350Balawi.SiratAhmadIbnTulun.Hindawi039520625-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0350Balawi/0350Balawi.SiratAhmadIbnTulun/0350Balawi.SiratAhmadIbnTulun.Hindawi039520625-ara1",
+      "size_bytes": 579912,
+      "checksum_sha256": "8243b91833be1778a955cec74b9fd7ac3c56b51fcd45b50b1be18e6986f8331b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد كرد علي"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0350Balawi.SiratAhmadIbnTulun.Kraken21033119-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0350Balawi/0350Balawi.SiratAhmadIbnTulun/0350Balawi.SiratAhmadIbnTulun.Kraken21033119-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0350/0350Balawi.SiratAhmadIbnTulun.Kraken21033119-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0350Balawi/0350Balawi.SiratAhmadIbnTulun/0350Balawi.SiratAhmadIbnTulun.Kraken21033119-ara1.mARkdown",
+      "size_bytes": 586826,
+      "checksum_sha256": "dee47a85bf40711a4bc2c20230c014cd8eae053279a9bfcb15c33a30e1edb0d8",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/313782117",
+      "uncorrected_ocr": true
+    }
+  ]
+}

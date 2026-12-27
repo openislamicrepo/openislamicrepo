@@ -1,0 +1,74 @@
+{
+  "id": "oir-004127",
+  "slug": "0721-ibn-rushayd-sabti-sunan-abyan",
+  "title": {
+    "canonical": "Sunan Abyan",
+    "ar": "السنن الأبين"
+  },
+  "author": {
+    "canonical": "Ibn Rushayd Sabti",
+    "ar": "محمد بن عمر بن محمد، أبو عبد الله، محب الدين ابن رشيد الفهري السبتي"
+  },
+  "aliases": [
+    "السنن الأبين والمورد الأمعن في المحاكمة بين الإمامين في السند المعنعن"
+  ],
+  "author_death_hijri": 721,
+  "author_death_ce": 1321,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0721IbnRushaydSabti.SunanAbyan.JK000590-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0721IbnRushaydSabti/0721IbnRushaydSabti.SunanAbyan/0721IbnRushaydSabti.SunanAbyan.JK000590-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0721/0721IbnRushaydSabti.SunanAbyan.JK000590-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0721IbnRushaydSabti/0721IbnRushaydSabti.SunanAbyan/0721IbnRushaydSabti.SunanAbyan.JK000590-ara1",
+      "size_bytes": 180891,
+      "checksum_sha256": "7765b78b28090c6f46143db57849ced9b7f06b3092c0c2debcba8a2770d1ec90",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "صلاح بن سالم المصراتي | المدينة المنورة | 1417 | مكتبة الغرباء الأثرية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0721IbnRushaydSabti.SunanAbyan.Shamela0006011-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0721IbnRushaydSabti/0721IbnRushaydSabti.SunanAbyan/0721IbnRushaydSabti.SunanAbyan.Shamela0006011-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0721/0721IbnRushaydSabti.SunanAbyan.Shamela0006011-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0721IbnRushaydSabti/0721IbnRushaydSabti.SunanAbyan/0721IbnRushaydSabti.SunanAbyan.Shamela0006011-ara1",
+      "size_bytes": 180819,
+      "checksum_sha256": "8611a57bb07a19e56ecc3a4e301cd9f423ad098562c041cc04088acc8fdeb51d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "صلاح بن سالم المصراتي | مكتبة الغرباء الأثرية - المدينة المنورة"
+    }
+  ]
+}

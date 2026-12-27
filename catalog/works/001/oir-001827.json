@@ -1,0 +1,49 @@
+{
+  "id": "oir-001827",
+  "slug": "0400-ibn-haddad-afal",
+  "title": {
+    "canonical": "Afal",
+    "ar": "كتاب الأفعال"
+  },
+  "author": {
+    "canonical": "Ibn Haddad",
+    "ar": "سعيد بن محمد المعافري القرطبي ثم السرقسطي، أبو عثمان"
+  },
+  "aliases": [],
+  "author_death_hijri": 400,
+  "author_death_ce": 1010,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "grammar",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0400IbnHaddad.Afcal.Sham19Y0017667-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0400IbnHaddad/0400IbnHaddad.Afcal/0400IbnHaddad.Afcal.Sham19Y0017667-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0400/0400IbnHaddad.Afcal.Sham19Y0017667-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0400IbnHaddad/0400IbnHaddad.Afcal/0400IbnHaddad.Afcal.Sham19Y0017667-ara1",
+      "size_bytes": 2538276,
+      "checksum_sha256": "050e0acd04ff5e2e5e27a63d300bd49ca49d80747bab54215666ab586f128c98",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "حسين محمد محمد شرف | بدون | 1395 ه - 1975 م | مؤسسة دار الشعب للصحافة والطباعة والنشر، القاهرة - جمهورية مصر العربية"
+    }
+  ]
+}

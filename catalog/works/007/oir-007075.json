@@ -1,0 +1,48 @@
+{
+  "id": "oir-007075",
+  "slug": "1342-tawfiq-azuz-tarikh-umma-qibtiyya",
+  "title": {
+    "canonical": "Tarikh Umma Qibtiyya",
+    "ar": "الهدية التوفيقية في تاريخ الأمة القبطية"
+  },
+  "author": {
+    "canonical": "Tawfiq Azuz",
+    "ar": "توفيق عزوز"
+  },
+  "aliases": [],
+  "author_death_hijri": 1342,
+  "author_death_ce": 1924,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1342TawfiqCazuz.TarikhUmmaQibtiyya.Hindawi062094931-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1342TawfiqCazuz/1342TawfiqCazuz.TarikhUmmaQibtiyya/1342TawfiqCazuz.TarikhUmmaQibtiyya.Hindawi062094931-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1342/1342TawfiqCazuz.TarikhUmmaQibtiyya.Hindawi062094931-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1342TawfiqCazuz/1342TawfiqCazuz.TarikhUmmaQibtiyya/1342TawfiqCazuz.TarikhUmmaQibtiyya.Hindawi062094931-ara1",
+      "size_bytes": 180211,
+      "checksum_sha256": "37ccf10e728a88a73fdda27a62fa625b1b0fbbf28086bf9377e10ede9a3f5338",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "oir-001456",
+  "slug": "0362-ibn-hani-andalusi-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "ar": "ديوان ابن هانئ الأندلسي"
+  },
+  "author": {
+    "canonical": "Ibn Hani Andalusi",
+    "ar": "ابن هانئ الأندلسي"
+  },
+  "aliases": [],
+  "author_death_hijri": 362,
+  "author_death_ce": 973,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0362IbnHaniAndalusi.Diwan.JK007572-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0362IbnHaniAndalusi/0362IbnHaniAndalusi.Diwan/0362IbnHaniAndalusi.Diwan.JK007572-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0362/0362IbnHaniAndalusi.Diwan.JK007572-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0362IbnHaniAndalusi/0362IbnHaniAndalusi.Diwan/0362IbnHaniAndalusi.Diwan.JK007572-ara1.completed",
+      "size_bytes": 373790,
+      "checksum_sha256": "433b9dddf780e3f1ea6ca7eada0f645ff9a23a0c7954b33161bc9c6571c07f9d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0362IbnHaniAndalusi.Diwan.ShamAY0037881-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0362IbnHaniAndalusi/0362IbnHaniAndalusi.Diwan/0362IbnHaniAndalusi.Diwan.ShamAY0037881-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0362/0362IbnHaniAndalusi.Diwan.ShamAY0037881-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0362IbnHaniAndalusi/0362IbnHaniAndalusi.Diwan/0362IbnHaniAndalusi.Diwan.ShamAY0037881-ara1",
+      "size_bytes": 351055,
+      "checksum_sha256": "4f2bfa2c13b0edd7b534498d58800439aa1444c3776b02f07317108fb98176b6",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

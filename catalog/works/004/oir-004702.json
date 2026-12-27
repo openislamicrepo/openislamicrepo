@@ -1,0 +1,49 @@
+{
+  "id": "oir-004702",
+  "slug": "0771-taj-din-subki-qaida-fi-jarh",
+  "title": {
+    "canonical": "Qaida Fi Jarh",
+    "ar": "قاعدة في الجرح والتعديل"
+  },
+  "author": {
+    "canonical": "al-Subki",
+    "ar": "السبكي"
+  },
+  "aliases": [],
+  "author_death_hijri": 771,
+  "author_death_ce": 1370,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "rijal",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0771TajDinSubki.QacidaFiJarh.Shamela0026113-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0771TajDinSubki/0771TajDinSubki.QacidaFiJarh/0771TajDinSubki.QacidaFiJarh.Shamela0026113-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0771/0771TajDinSubki.QacidaFiJarh.Shamela0026113-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0771TajDinSubki/0771TajDinSubki.QacidaFiJarh/0771TajDinSubki.QacidaFiJarh.Shamela0026113-ara1",
+      "size_bytes": 38471,
+      "checksum_sha256": "71e385ce9ecc7360524cb4cba771197aef0925ca0ea1f68b9d980eba0280fce7",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الفتاح أبو غدة | دار البشائر - بيروت"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "oir-006510",
+  "slug": "1225-ibn-nasir-najdi-tuhfa-madaniyya",
+  "title": {
+    "canonical": "Tuhfa Madaniyya",
+    "ar": "التحفة المدنية في العقيدة السلفية"
+  },
+  "author": {
+    "canonical": "Ibn Nasir Najdi",
+    "ar": "حمد بن ناصر بن عثمان بن معمر النجدي التميمي الحنبلي"
+  },
+  "aliases": [],
+  "author_death_hijri": 1225,
+  "author_death_ce": 1810,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1225IbnNasirNajdi.TuhfaMadaniyya.JK001254-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1225IbnNasirNajdi/1225IbnNasirNajdi.TuhfaMadaniyya/1225IbnNasirNajdi.TuhfaMadaniyya.JK001254-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1225/1225IbnNasirNajdi.TuhfaMadaniyya.JK001254-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1225IbnNasirNajdi/1225IbnNasirNajdi.TuhfaMadaniyya/1225IbnNasirNajdi.TuhfaMadaniyya.JK001254-ara1",
+      "size_bytes": 195057,
+      "checksum_sha256": "14c75e70d5ec82c559ad7661ed9b6473068043054f655290db6bb35dd580ea46",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد السلام بن برجس بن ناصر آل عبد الكريم | الرياض | 1413هـ | دار العاصمة للنشر والتوزيع"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1225IbnNasirNajdi.TuhfaMadaniyya.Shamela0008585-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1225IbnNasirNajdi/1225IbnNasirNajdi.TuhfaMadaniyya/1225IbnNasirNajdi.TuhfaMadaniyya.Shamela0008585-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1225/1225IbnNasirNajdi.TuhfaMadaniyya.Shamela0008585-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1225IbnNasirNajdi/1225IbnNasirNajdi.TuhfaMadaniyya/1225IbnNasirNajdi.TuhfaMadaniyya.Shamela0008585-ara1",
+      "size_bytes": 204985,
+      "checksum_sha256": "eea153028f2f39e964346fc4f13780ee671c09a8fd124bee6d041010d32bb872",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد السلام بن برجس بن ناصر آل عبد الكريم"
+    }
+  ]
+}

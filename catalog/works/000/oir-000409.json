@@ -1,0 +1,49 @@
+{
+  "id": "oir-000409",
+  "slug": "0238-ibn-habib-qurtubi-wasf-firdaws",
+  "title": {
+    "canonical": "Wasf Firdaws",
+    "ar": "وصف الفردوس لعبد الملك بن حبيب"
+  },
+  "author": {
+    "canonical": "Ibn Habib",
+    "ar": "ابن حبيب، القرطبي"
+  },
+  "aliases": [],
+  "author_death_hijri": 238,
+  "author_death_ce": 852,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0238IbnHabibQurtubi.WasfFirdaws.ShamAY0033596-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0238IbnHabibQurtubi/0238IbnHabibQurtubi.WasfFirdaws/0238IbnHabibQurtubi.WasfFirdaws.ShamAY0033596-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0238/0238IbnHabibQurtubi.WasfFirdaws.ShamAY0033596-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0238IbnHabibQurtubi/0238IbnHabibQurtubi.WasfFirdaws/0238IbnHabibQurtubi.WasfFirdaws.ShamAY0033596-ara1",
+      "size_bytes": 299166,
+      "checksum_sha256": "89213baaa16dbca497ecf0be804a4048c80537f5a0c1990baf424cdfb0aa22bb",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد اللطيف حسن عبد الرحمن | الأولى، 2002 م | دار الكتب العلمية"
+    }
+  ]
+}

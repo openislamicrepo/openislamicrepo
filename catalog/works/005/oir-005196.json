@@ -1,0 +1,50 @@
+{
+  "id": "oir-005196",
+  "slug": "0852-ibn-hajar-asqalani-juz-fihi-asharat-ahadith",
+  "title": {
+    "canonical": "Juz Fihi Asharat Ahadith",
+    "ar": "جزء فيه عشرة أحاديث منتقاة من عشرة الحداد لابن حجر"
+  },
+  "author": {
+    "canonical": "Ibn Hajar al-Asqalani",
+    "ar": "ابن حجر العسقلاني",
+    "tr": "İbn Hacer el-Askalânî"
+  },
+  "aliases": [],
+  "author_death_hijri": 852,
+  "author_death_ce": 1449,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0852IbnHajarCasqalani.JuzFihiCasharatAhadith.ShamAY0033575-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0852IbnHajarCasqalani/0852IbnHajarCasqalani.JuzFihiCasharatAhadith/0852IbnHajarCasqalani.JuzFihiCasharatAhadith.ShamAY0033575-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0852/0852IbnHajarCasqalani.JuzFihiCasharatAhadith.ShamAY0033575-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0852IbnHajarCasqalani/0852IbnHajarCasqalani.JuzFihiCasharatAhadith/0852IbnHajarCasqalani.JuzFihiCasharatAhadith.ShamAY0033575-ara1",
+      "size_bytes": 11617,
+      "checksum_sha256": "1c5221cc96fa0cb4a35b2423b8291a3f13c399dcb1feff29c8c8fc9debe38cc0",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "حمدي عبد المجيد السلفي | الأولى 1429 ه - 2008 م | مكتبة الأصالة والتراث [ضمن مجموع فيه خمس أجزاء حديثية]"
+    }
+  ]
+}

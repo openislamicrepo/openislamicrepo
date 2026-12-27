@@ -1,0 +1,49 @@
+{
+  "id": "oir-004883",
+  "slug": "0800-ibn-abi-hasan-daylami-alam-din",
+  "title": {
+    "canonical": "Alam Din",
+    "ar": "أعلام الدين في صفات المؤمنين"
+  },
+  "author": {
+    "canonical": "Ibn Abi Hasan Daylami",
+    "ar": "الديلمي"
+  },
+  "aliases": [],
+  "author_death_hijri": 800,
+  "author_death_ce": 1398,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0800IbnAbiHasanDaylami.AclamDin.Shia004021-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0800IbnAbiHasanDaylami/0800IbnAbiHasanDaylami.AclamDin/0800IbnAbiHasanDaylami.AclamDin.Shia004021-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0800/0800IbnAbiHasanDaylami.AclamDin.Shia004021-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0800IbnAbiHasanDaylami/0800IbnAbiHasanDaylami.AclamDin/0800IbnAbiHasanDaylami.AclamDin.Shia004021-ara1",
+      "size_bytes": 983872,
+      "checksum_sha256": "ca12f44d4e2e4b8bbf8665597fb06a86e0cdb62243cc5e930fb17c8d633f3c77",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مؤسسة آل البيت عليهم السلام لإحياء التراث . قم"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "oir-001321",
+  "slug": "0346-ibn-sahl-jundisaburi-nuskha",
+  "title": {
+    "canonical": "Nuskha",
+    "ar": "نسخة السري بن سهل"
+  },
+  "author": {
+    "canonical": "Ibn Sahl Jundisaburi",
+    "ar": "السري بن سهل الجنديسابوري"
+  },
+  "aliases": [],
+  "author_death_hijri": 346,
+  "author_death_ce": 957,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0346IbnSahlJundisaburi.Nuskha.Shamela0028851-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0346IbnSahlJundisaburi/0346IbnSahlJundisaburi.Nuskha/0346IbnSahlJundisaburi.Nuskha.Shamela0028851-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0346/0346IbnSahlJundisaburi.Nuskha.Shamela0028851-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0346IbnSahlJundisaburi/0346IbnSahlJundisaburi.Nuskha/0346IbnSahlJundisaburi.Nuskha.Shamela0028851-ara1",
+      "size_bytes": 12776,
+      "checksum_sha256": "8b174d728fd8c73affd26298e7e932a75992e591b3addce1f52e2d93d48f140c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

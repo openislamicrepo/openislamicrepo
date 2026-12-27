@@ -1,0 +1,72 @@
+{
+  "id": "oir-001098",
+  "slug": "0318-abu-aruba-harrani-awail",
+  "title": {
+    "canonical": "Awail",
+    "ar": "كتاب الأوائل"
+  },
+  "author": {
+    "canonical": "Abu Aruba Harrani",
+    "ar": "أبو عروبة الحسين بن محمد بن أبي معشر مودود السلمي الجزري الحراني"
+  },
+  "aliases": [],
+  "author_death_hijri": 318,
+  "author_death_ce": 930,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0318AbuCarubaHarrani.Awail.JK009176-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0318AbuCarubaHarrani/0318AbuCarubaHarrani.Awail/0318AbuCarubaHarrani.Awail.JK009176-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0318/0318AbuCarubaHarrani.Awail.JK009176-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0318AbuCarubaHarrani/0318AbuCarubaHarrani.Awail/0318AbuCarubaHarrani.Awail.JK009176-ara1",
+      "size_bytes": 92556,
+      "checksum_sha256": "16918567d537b658f9bd77aaafd50a1b822e393caaf2f7012944f88ce0e78052",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مشعل بن باني الجبرين المطيري | لبنان / بيروت | 1424هـ - 2003م | دار ابن حزم"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0318AbuCarubaHarrani.Awail.Shamela0005744-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0318AbuCarubaHarrani/0318AbuCarubaHarrani.Awail/0318AbuCarubaHarrani.Awail.Shamela0005744-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0318/0318AbuCarubaHarrani.Awail.Shamela0005744-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0318AbuCarubaHarrani/0318AbuCarubaHarrani.Awail/0318AbuCarubaHarrani.Awail.Shamela0005744-ara1",
+      "size_bytes": 94290,
+      "checksum_sha256": "6878ef923b42f6b8e93bdbe3e5f3cde41265d5755cfb67b57741811a62cc621f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مشعل بن باني الجبرين المطيري | دار ابن حزم - لبنان / بيروت"
+    }
+  ]
+}

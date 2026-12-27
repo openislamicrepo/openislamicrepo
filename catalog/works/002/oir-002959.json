@@ -1,0 +1,48 @@
+{
+  "id": "oir-002959",
+  "slug": "0550-nizami-arudi-chahar-maqala",
+  "title": {
+    "canonical": "Chahar Maqala"
+  },
+  "author": {
+    "canonical": "Nizami Arudi"
+  },
+  "aliases": [],
+  "author_death_hijri": 550,
+  "author_death_ce": 1155,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0550NizamiCarudi.ChaharMaqala.AOCP202502141202-per1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0550NizamiCarudi/0550NizamiCarudi.ChaharMaqala/0550NizamiCarudi.ChaharMaqala.AOCP202502141202-per1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0550/0550NizamiCarudi.ChaharMaqala.AOCP202502141202-per1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0550NizamiCarudi/0550NizamiCarudi.ChaharMaqala/0550NizamiCarudi.ChaharMaqala.AOCP202502141202-per1",
+      "size_bytes": 252233,
+      "checksum_sha256": "4f474e1753c41564c8af4b07805b28092ad9153d0f446b19f7f239afe2f63e69",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://search.worldcat.org/title/918417866",
+      "uncorrected_ocr": true
+    }
+  ]
+}

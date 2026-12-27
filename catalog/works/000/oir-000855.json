@@ -1,0 +1,49 @@
+{
+  "id": "oir-000855",
+  "slug": "0292-ibn-ali-marwazi-juma-wa-fadluha",
+  "title": {
+    "canonical": "Juma Wa Fadluha",
+    "ar": "الجمعة وفضلها"
+  },
+  "author": {
+    "canonical": "Ibn Ali Marwazi",
+    "ar": "أبو بكر أحمد بن علي بن سعيد بن إبراهيم الأموي المروزي"
+  },
+  "aliases": [],
+  "author_death_hijri": 292,
+  "author_death_ce": 905,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0292IbnCaliMarwazi.JumcaWaFadluha.Shamela0008212-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0292IbnCaliMarwazi/0292IbnCaliMarwazi.JumcaWaFadluha/0292IbnCaliMarwazi.JumcaWaFadluha.Shamela0008212-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0292/0292IbnCaliMarwazi.JumcaWaFadluha.Shamela0008212-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0292IbnCaliMarwazi/0292IbnCaliMarwazi.JumcaWaFadluha/0292IbnCaliMarwazi.JumcaWaFadluha.Shamela0008212-ara1",
+      "size_bytes": 38687,
+      "checksum_sha256": "70ece6db51f03e70c452636121e0b1dce5a5800012d9eac02f854b757bfe98bf",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "سمير بن أمين الزهيري | دار عمار، عمان"
+    }
+  ]
+}

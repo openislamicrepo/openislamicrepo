@@ -1,0 +1,48 @@
+{
+  "id": "oir-003544",
+  "slug": "0631-sayf-din-amidi-abkar-afkar",
+  "title": {
+    "canonical": "Abkar Afkar"
+  },
+  "author": {
+    "canonical": "Sayf al-Din al-Amidi",
+    "ar": "سيف الدين الآمدي"
+  },
+  "aliases": [],
+  "author_death_hijri": 631,
+  "author_death_ce": 1234,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0631SayfDinAmidi.AbkarAfkar.Rafed0003376Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0631SayfDinAmidi/0631SayfDinAmidi.AbkarAfkar/0631SayfDinAmidi.AbkarAfkar.Rafed0003376Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0631/0631SayfDinAmidi.AbkarAfkar.Rafed0003376Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0631SayfDinAmidi/0631SayfDinAmidi.AbkarAfkar/0631SayfDinAmidi.AbkarAfkar.Rafed0003376Vols-ara1",
+      "size_bytes": 4587146,
+      "checksum_sha256": "011b4226605cd6963efcd108adcd5f8f1af3c387a8eed0ce49a5840b3c6713d6",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. أحمد محمد المهدي | 2 | دار الكتب والوثائق القوميّة"
+    }
+  ]
+}

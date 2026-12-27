@@ -1,0 +1,72 @@
+{
+  "id": "oir-004342",
+  "slug": "0733-ibn-jamaa-badr-din-hamawi-tahrir-ahkam",
+  "title": {
+    "canonical": "Tahrir Ahkam",
+    "ar": "تحرير الأحكام في تدبير أهل الإسلام"
+  },
+  "author": {
+    "canonical": "Ibn Jamaa Badr Din Hamawi",
+    "ar": "أبو عبد الله، محمد بن إبراهيم بن سعد الله بن جماعة الكناني الحموي الشافعي، بدر الدين"
+  },
+  "aliases": [],
+  "author_death_hijri": 733,
+  "author_death_ce": 1333,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0733IbnJamacaBadrDinHamawi.TahrirAhkam.Shamela0009685-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0733IbnJamacaBadrDinHamawi/0733IbnJamacaBadrDinHamawi.TahrirAhkam/0733IbnJamacaBadrDinHamawi.TahrirAhkam.Shamela0009685-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0733/0733IbnJamacaBadrDinHamawi.TahrirAhkam.Shamela0009685-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0733IbnJamacaBadrDinHamawi/0733IbnJamacaBadrDinHamawi.TahrirAhkam/0733IbnJamacaBadrDinHamawi.TahrirAhkam.Shamela0009685-ara1",
+      "size_bytes": 253084,
+      "checksum_sha256": "1981c9cf46c824f2c0f24dd9b2211361f3e2e8f2a9fa1c938c2ef1b3dc8a2a4a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "قدم له: الشيخ عبد الله بن زيد آل محمود، تحقيق ودراسة وتعليق: د. فؤاد عبد المنعم أحمد | دار الثقافة بتفويض من رئاسة المحاكم الشرعية بقطر - قطر/ الدوحة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0733IbnJamacaBadrDinHamawi.TahrirAhkam.JK007090-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0733IbnJamacaBadrDinHamawi/0733IbnJamacaBadrDinHamawi.TahrirAhkam/0733IbnJamacaBadrDinHamawi.TahrirAhkam.JK007090-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0733/0733IbnJamacaBadrDinHamawi.TahrirAhkam.JK007090-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0733IbnJamacaBadrDinHamawi/0733IbnJamacaBadrDinHamawi.TahrirAhkam/0733IbnJamacaBadrDinHamawi.TahrirAhkam.JK007090-ara1",
+      "size_bytes": 259211,
+      "checksum_sha256": "1aebf14e13498f76a49e951a6a90e3f4614ca6951b0b2686d57b9261edfc7d11",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "قدم له: الشيخ عبد الله بن زيد آل محمود، تحقيق ودراسة وتعليق: د. فؤاد عبد المنعم أحمد | قطر/ الدوحة | 1408هـ -1988م | دار الثقافة بتفويض من رئاسة المحاكم الشرعية بقطر"
+    }
+  ]
+}

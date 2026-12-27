@@ -1,0 +1,73 @@
+{
+  "id": "oir-000715",
+  "slug": "0279-tirmidhi-ilal-kabir",
+  "title": {
+    "canonical": "Ilal Kabir",
+    "ar": "علل الترمذي الكبير"
+  },
+  "author": {
+    "canonical": "Muhammad ibn Isa al-Tirmidhi",
+    "ar": "محمد بن عيسى الترمذي",
+    "tr": "İmam Tirmizî"
+  },
+  "aliases": [],
+  "author_death_hijri": 279,
+  "author_death_ce": 892,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0279Tirmidhi.CilalKabir.JK000679-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0279Tirmidhi/0279Tirmidhi.CilalKabir/0279Tirmidhi.CilalKabir.JK000679-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0279/0279Tirmidhi.CilalKabir.JK000679-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0279Tirmidhi/0279Tirmidhi.CilalKabir/0279Tirmidhi.CilalKabir.JK000679-ara1",
+      "size_bytes": 437343,
+      "checksum_sha256": "6aff1d0588484702e788d33d30b9d8449e4dbf460be7392b99ee8d2780bb595c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "صبحي السامرائي , أبو المعاطي النوري , محمود محمد الصعيدي | بيروت | 1409 | عالم الكتب , مكتبة النهضة العربية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0279Tirmidhi.CilalKabir.Shamela0013131-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0279Tirmidhi/0279Tirmidhi.CilalKabir/0279Tirmidhi.CilalKabir.Shamela0013131-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0279/0279Tirmidhi.CilalKabir.Shamela0013131-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0279Tirmidhi/0279Tirmidhi.CilalKabir/0279Tirmidhi.CilalKabir.Shamela0013131-ara1",
+      "size_bytes": 465478,
+      "checksum_sha256": "2fff4369716c6b715631313ed9b5b512e01ab2335a75f2c8d4647088504a9d45",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "صبحي السامرائي , أبو المعاطي النوري , محمود خليل الصعيدي | عالم الكتب , مكتبة النهضة العربية - بيروت"
+    }
+  ]
+}

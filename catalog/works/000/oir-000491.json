@@ -1,0 +1,71 @@
+{
+  "id": "oir-000491",
+  "slug": "0246-qasim-rassi-radd-ala-mujabbira",
+  "title": {
+    "canonical": "Radd Ala Mujabbira",
+    "ar": "الرد على المجبرة"
+  },
+  "author": {
+    "canonical": "al-Qasim al-Rassi",
+    "ar": "القاسم الرسي"
+  },
+  "aliases": [],
+  "author_death_hijri": 246,
+  "author_death_ce": 860,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0246QasimRassi.RaddCalaMujabbira.Zaydiyya0000075BK12-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0246QasimRassi/0246QasimRassi.RaddCalaMujabbira/0246QasimRassi.RaddCalaMujabbira.Zaydiyya0000075BK12-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0246/0246QasimRassi.RaddCalaMujabbira.Zaydiyya0000075BK12-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0246QasimRassi/0246QasimRassi.RaddCalaMujabbira/0246QasimRassi.RaddCalaMujabbira.Zaydiyya0000075BK12-ara1",
+      "size_bytes": 33408,
+      "checksum_sha256": "3d5b456b0711974f414d3c48627f794a8e2ef2eaae00fa53127bdb69e35d464b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0246QasimRassi.RaddCalaMujabbira.Rafed0003477VolsBK7-ara2",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0246QasimRassi/0246QasimRassi.RaddCalaMujabbira/0246QasimRassi.RaddCalaMujabbira.Rafed0003477VolsBK7-ara2",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0246/0246QasimRassi.RaddCalaMujabbira.Rafed0003477VolsBK7-ara2",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0246QasimRassi/0246QasimRassi.RaddCalaMujabbira/0246QasimRassi.RaddCalaMujabbira.Rafed0003477VolsBK7-ara2",
+      "size_bytes": 34029,
+      "checksum_sha256": "44c64e0a5e85072ec58622ea9b2d18172b90f9e856433c74dafa7aa57f0af695",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبدالكريم أحمد جدبان | 1 | دار الحكمة اليمانية للتجارة والتوكيلات العامة"
+    }
+  ]
+}

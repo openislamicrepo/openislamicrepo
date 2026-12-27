@@ -1,0 +1,73 @@
+{
+  "id": "oir-001667",
+  "slug": "0385-daraqutni-fadail-sahaba",
+  "title": {
+    "canonical": "Fadail Sahaba",
+    "ar": "فضائل الصحابة ومناقبهم وقول بعضهم في بعض صلوات الله عليهم"
+  },
+  "author": {
+    "canonical": "al-Daraqutni",
+    "ar": "الدارقطني"
+  },
+  "aliases": [
+    "فضائل الصحابة للدارقطني"
+  ],
+  "author_death_hijri": 385,
+  "author_death_ce": 995,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "sira",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0385Daraqutni.FadailSahaba.Shamela0008238-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0385Daraqutni/0385Daraqutni.FadailSahaba/0385Daraqutni.FadailSahaba.Shamela0008238-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0385/0385Daraqutni.FadailSahaba.Shamela0008238-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0385Daraqutni/0385Daraqutni.FadailSahaba/0385Daraqutni.FadailSahaba.Shamela0008238-ara1.completed",
+      "size_bytes": 47639,
+      "checksum_sha256": "937e893d397bcc0b4d11272cf28b40ee457ee706585b742fbdbd31c705fdb442",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/43253645 | مكتبة الغرباء الأثرية، المملكة العربية السعودية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0385Daraqutni.FadailSahaba.JK011562-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0385Daraqutni/0385Daraqutni.FadailSahaba/0385Daraqutni.FadailSahaba.JK011562-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0385/0385Daraqutni.FadailSahaba.JK011562-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0385Daraqutni/0385Daraqutni.FadailSahaba/0385Daraqutni.FadailSahaba.JK011562-ara1",
+      "size_bytes": 46857,
+      "checksum_sha256": "7ff9672ac12ff05bc65201c3c4662352d29976b8b852a31a646afe7476749396",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "oir-001314",
+  "slug": "0345-ibn-abd-wahid-ghulam-thalab-yaqutat-sirat",
+  "title": {
+    "canonical": "Yaqutat Sirat",
+    "ar": "ياقوتة الصراط في تفسير غريب القرآن"
+  },
+  "author": {
+    "canonical": "Ibn Abd al-Wahid Ghulam Thalab",
+    "ar": "ابن عبد الواحد غلام ثعلب"
+  },
+  "aliases": [
+    "ياقوتة الصراط"
+  ],
+  "author_death_hijri": 345,
+  "author_death_ce": 956,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tasawwuf",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0345IbnCabdWahidGhulamThaclab.YaqutatSirat.Shamela0006887-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0345IbnCabdWahidGhulamThaclab/0345IbnCabdWahidGhulamThaclab.YaqutatSirat/0345IbnCabdWahidGhulamThaclab.YaqutatSirat.Shamela0006887-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0345/0345IbnCabdWahidGhulamThaclab.YaqutatSirat.Shamela0006887-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0345IbnCabdWahidGhulamThaclab/0345IbnCabdWahidGhulamThaclab.YaqutatSirat/0345IbnCabdWahidGhulamThaclab.YaqutatSirat.Shamela0006887-ara1",
+      "size_bytes": 113929,
+      "checksum_sha256": "dae38f601a735c8e47ffe627adfc0689b9f1bdafb955658b467db6480a10c33a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "حققه وقدم له محمد بن يعقوب التركستاني | مكتبة العلوم والحكم - السعودية/ المدينة المنورة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0345IbnCabdWahidGhulamThaclab.YaqutatSirat.JK007051-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0345IbnCabdWahidGhulamThaclab/0345IbnCabdWahidGhulamThaclab.YaqutatSirat/0345IbnCabdWahidGhulamThaclab.YaqutatSirat.JK007051-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0345/0345IbnCabdWahidGhulamThaclab.YaqutatSirat.JK007051-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0345IbnCabdWahidGhulamThaclab/0345IbnCabdWahidGhulamThaclab.YaqutatSirat/0345IbnCabdWahidGhulamThaclab.YaqutatSirat.JK007051-ara1",
+      "size_bytes": 128169,
+      "checksum_sha256": "9869f046737e98287144f0a2a7b799c2fb9ba48c527797dc51df46caaeff58b1",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "حققه وقدم له محمد بن يعقوب التركستاني | السعودية/ المدينة المنورة | 1423هـ - 2002م | مكتبة العلوم والحكم"
+    }
+  ]
+}

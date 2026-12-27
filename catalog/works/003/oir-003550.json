@@ -1,0 +1,72 @@
+{
+  "id": "oir-003550",
+  "slug": "0632-baha-din-ibn-shaddad-nawadir-sultaniyya",
+  "title": {
+    "canonical": "Nawadir Sultaniyya",
+    "ar": "النوادر السلطانية و المحاسن اليوسفية"
+  },
+  "author": {
+    "canonical": "Baha al-Din Ibn Shaddad",
+    "ar": "بهاء الدين ابن شداد"
+  },
+  "aliases": [],
+  "author_death_hijri": 632,
+  "author_death_ce": 1235,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0632BahaDinIbnShaddad.NawadirSultaniyya.JK009276-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0632BahaDinIbnShaddad/0632BahaDinIbnShaddad.NawadirSultaniyya/0632BahaDinIbnShaddad.NawadirSultaniyya.JK009276-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0632/0632BahaDinIbnShaddad.NawadirSultaniyya.JK009276-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0632BahaDinIbnShaddad/0632BahaDinIbnShaddad.NawadirSultaniyya/0632BahaDinIbnShaddad.NawadirSultaniyya.JK009276-ara1.mARkdown",
+      "size_bytes": 625486,
+      "checksum_sha256": "db271bf0325c4787eeca08e8ae28a574a29e56d9d0d3458042a84ba68addd44e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/4771241534 (1964 edition) | جمال الدين الشيال | لا يوجد | 1964 | لا يوجد"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0632BahaDinIbnShaddad.NawadirSultaniyya.Shamela0012716-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0632BahaDinIbnShaddad/0632BahaDinIbnShaddad.NawadirSultaniyya/0632BahaDinIbnShaddad.NawadirSultaniyya.Shamela0012716-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0632/0632BahaDinIbnShaddad.NawadirSultaniyya.Shamela0012716-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0632BahaDinIbnShaddad/0632BahaDinIbnShaddad.NawadirSultaniyya/0632BahaDinIbnShaddad.NawadirSultaniyya.Shamela0012716-ara1",
+      "size_bytes": 765658,
+      "checksum_sha256": "bd0152f11e89cfbb89554bc51ada1407229e8b9172f11ff2b966420a9fe4193d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الدكتور جمال الدين الشيال | مكتبة الخانجي، القاهرة"
+    }
+  ]
+}

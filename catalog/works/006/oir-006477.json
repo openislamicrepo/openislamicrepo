@@ -1,0 +1,48 @@
+{
+  "id": "oir-006477",
+  "slug": "1209-muhammad-mahdi-naraqi-jami-jawami-ulum",
+  "title": {
+    "canonical": "Jami Jawami Ulum",
+    "ar": "الجامع لجوامع العلوم"
+  },
+  "author": {
+    "canonical": "Muhammad Mahdi Naraqi",
+    "ar": "محمد مهدي النراقي"
+  },
+  "aliases": [],
+  "author_death_hijri": 1209,
+  "author_death_ce": 1795,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tafsir",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1209MuhammadMahdiNaraqi.JamicJawamicCulum.Shia002396-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1209MuhammadMahdiNaraqi/1209MuhammadMahdiNaraqi.JamicJawamicCulum/1209MuhammadMahdiNaraqi.JamicJawamicCulum.Shia002396-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1209/1209MuhammadMahdiNaraqi.JamicJawamicCulum.Shia002396-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1209MuhammadMahdiNaraqi/1209MuhammadMahdiNaraqi.JamicJawamicCulum/1209MuhammadMahdiNaraqi.JamicJawamicCulum.Shia002396-ara1",
+      "size_bytes": 340109,
+      "checksum_sha256": "4a9bf6fdb250dfe161dd9bd8925c62eb1e818b0828b9d93e135f960e709559a8",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

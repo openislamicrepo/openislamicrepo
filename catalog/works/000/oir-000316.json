@@ -1,0 +1,49 @@
+{
+  "id": "oir-000316",
+  "slug": "0209-abu-ubayda-sharh-naqaid-jarir",
+  "title": {
+    "canonical": "Sharh Naqaid Jarir",
+    "ar": "شرح نقائض جرير والفرزدق"
+  },
+  "author": {
+    "canonical": "Abu Ubayda",
+    "ar": "أبو عبيدة"
+  },
+  "aliases": [],
+  "author_death_hijri": 209,
+  "author_death_ce": 824,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0209AbuCubayda.SharhNaqaidJarir.Sham19Y0013609-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0209AbuCubayda/0209AbuCubayda.SharhNaqaidJarir/0209AbuCubayda.SharhNaqaidJarir.Sham19Y0013609-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0209/0209AbuCubayda.SharhNaqaidJarir.Sham19Y0013609-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0209AbuCubayda/0209AbuCubayda.SharhNaqaidJarir/0209AbuCubayda.SharhNaqaidJarir.Sham19Y0013609-ara1",
+      "size_bytes": 1783722,
+      "checksum_sha256": "222518421bbcd0348552f0ae7c9642fa65319487de90f6f1b53977812e6bc9ac",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد إبراهيم حور - وليد محمود خالص | الثانية، 1998م | المجمع الثقافي، أبو ظبي، الإمارات"
+    }
+  ]
+}

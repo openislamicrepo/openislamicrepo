@@ -1,0 +1,50 @@
+{
+  "id": "oir-004150",
+  "slug": "0725-abbasi-safadi-athar-uwal",
+  "title": {
+    "canonical": "Athar Uwal",
+    "ar": "آثار الأول في ترتيب الدول"
+  },
+  "author": {
+    "canonical": "al-Hasan al-Safadi",
+    "ar": "الحسن الصفدي"
+  },
+  "aliases": [],
+  "author_death_hijri": 725,
+  "author_death_ce": 1325,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0725CabbasiSafadi.AtharUwal.AOCP2023092779-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0725CabbasiSafadi/0725CabbasiSafadi.AtharUwal/0725CabbasiSafadi.AtharUwal.AOCP2023092779-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0725/0725CabbasiSafadi.AtharUwal.AOCP2023092779-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0725CabbasiSafadi/0725CabbasiSafadi.AtharUwal/0725CabbasiSafadi.AtharUwal.AOCP2023092779-ara1",
+      "size_bytes": 491442,
+      "checksum_sha256": "1f03c9bb6a1e80e55d6be7d4c230fe0c7bcf14ad5ce2b88273b9af79119af556",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://worldcat.org/en/title/25519826",
+      "uncorrected_ocr": true
+    }
+  ]
+}

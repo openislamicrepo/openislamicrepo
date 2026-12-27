@@ -1,0 +1,72 @@
+{
+  "id": "oir-004350",
+  "slug": "0734-ibn-qaddah-hawari-mulhaq-fatawa",
+  "title": {
+    "canonical": "Mulhaq Fatawa",
+    "ar": "ملحق فتاوى لابن قداح لم تتضمنها مسائله"
+  },
+  "author": {
+    "canonical": "Ibn Qaddah Hawari",
+    "ar": "أبو علي عمر بن قداح الهواري"
+  },
+  "aliases": [],
+  "author_death_hijri": 734,
+  "author_death_ce": 1334,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0734IbnQaddahHawari.MulhaqFatawa.JK008007-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0734IbnQaddahHawari/0734IbnQaddahHawari.MulhaqFatawa/0734IbnQaddahHawari.MulhaqFatawa.JK008007-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0734/0734IbnQaddahHawari.MulhaqFatawa.JK008007-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0734IbnQaddahHawari/0734IbnQaddahHawari.MulhaqFatawa/0734IbnQaddahHawari.MulhaqFatawa.JK008007-ara1",
+      "size_bytes": 17581,
+      "checksum_sha256": "9ce3dcb317e964515432fc05a3e95306f1486b1efb93c6fa34a248611486ccea",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد بن الهادي أبو الأجفان | مالطا | 1996م | مركز المصطفى للدراسات الإسلامية ( منشورات ELGA)"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0734IbnQaddahHawari.MulhaqFatawa.Shamela0006256-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0734IbnQaddahHawari/0734IbnQaddahHawari.MulhaqFatawa/0734IbnQaddahHawari.MulhaqFatawa.Shamela0006256-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0734/0734IbnQaddahHawari.MulhaqFatawa.Shamela0006256-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0734IbnQaddahHawari/0734IbnQaddahHawari.MulhaqFatawa/0734IbnQaddahHawari.MulhaqFatawa.Shamela0006256-ara1",
+      "size_bytes": 16889,
+      "checksum_sha256": "aace0fb7a694dccda935d32fc47aa2f30e131e936759332431bbca7fe434cbeb",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد بن الهادي أبو الأجفان | مركز المصطفى للدراسات الإسلامية (منشورات ELGA) - مالطا"
+    }
+  ]
+}

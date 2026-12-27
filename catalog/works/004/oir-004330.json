@@ -1,0 +1,72 @@
+{
+  "id": "oir-004330",
+  "slug": "0732-ibn-umar-burhan-din-jabari-rusum-tahdith",
+  "title": {
+    "canonical": "Rusum Tahdith",
+    "ar": "رسوم التحديث في علوم الحديث"
+  },
+  "author": {
+    "canonical": "Ibn Umar Burhan Din Jabari",
+    "ar": "الجعبري"
+  },
+  "aliases": [],
+  "author_death_hijri": 732,
+  "author_death_ce": 1332,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0732IbnCumarBurhanDinJacbari.RusumTahdith.JK009169-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0732IbnCumarBurhanDinJacbari/0732IbnCumarBurhanDinJacbari.RusumTahdith/0732IbnCumarBurhanDinJacbari.RusumTahdith.JK009169-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0732/0732IbnCumarBurhanDinJacbari.RusumTahdith.JK009169-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0732IbnCumarBurhanDinJacbari/0732IbnCumarBurhanDinJacbari.RusumTahdith/0732IbnCumarBurhanDinJacbari.RusumTahdith.JK009169-ara1",
+      "size_bytes": 137865,
+      "checksum_sha256": "1897949cca9363a04bdf24e5f45751d643c66021ee8bca5601d9aa88ee5dbe34",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "إبراهيم بن شريف الميلي | لبنان / بيروت | 1421هـ - 2000م | دار ابن حزم"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0732IbnCumarBurhanDinJacbari.RusumTahdith.Shamela0005992-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0732IbnCumarBurhanDinJacbari/0732IbnCumarBurhanDinJacbari.RusumTahdith/0732IbnCumarBurhanDinJacbari.RusumTahdith.Shamela0005992-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0732/0732IbnCumarBurhanDinJacbari.RusumTahdith.Shamela0005992-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0732IbnCumarBurhanDinJacbari/0732IbnCumarBurhanDinJacbari.RusumTahdith/0732IbnCumarBurhanDinJacbari.RusumTahdith.Shamela0005992-ara1",
+      "size_bytes": 133434,
+      "checksum_sha256": "8369fa0b51b626318dec2b7411e1c5c66ed2ac267fc87d5377ae11530d554440",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "إبراهيم بن شريف الميلي | دار ابن حزم - لبنان / بيروت"
+    }
+  ]
+}

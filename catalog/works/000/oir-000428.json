@@ -1,0 +1,50 @@
+{
+  "id": "oir-000428",
+  "slug": "0241-ibn-hanbal-masail-riwayat-ibn-hani",
+  "title": {
+    "canonical": "Masail Riwayat Ibn Hani",
+    "ar": "مسائل الإمام أبي عبد الله أحمد بن حنبل"
+  },
+  "author": {
+    "canonical": "Ahmad ibn Hanbal",
+    "ar": "أحمد بن حنبل",
+    "tr": "İmam Ahmed b. Hanbel"
+  },
+  "aliases": [],
+  "author_death_hijri": 241,
+  "author_death_ce": 855,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0241IbnHanbal.MasailRiwayatIbnHani.ShamAY0038134-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0241IbnHanbal/0241IbnHanbal.MasailRiwayatIbnHani/0241IbnHanbal.MasailRiwayatIbnHani.ShamAY0038134-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0241/0241IbnHanbal.MasailRiwayatIbnHani.ShamAY0038134-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0241IbnHanbal/0241IbnHanbal.MasailRiwayatIbnHani/0241IbnHanbal.MasailRiwayatIbnHani.ShamAY0038134-ara1",
+      "size_bytes": 712015,
+      "checksum_sha256": "d7c08087e0ba6c08d19148bb84758abfaff2e714bbb79fb95a974bb23629f941",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أبو عمر محمد بن علي الأزهري | الأولى، 1434 ه - 2013 م | دار الفاروق الحديثة للطباعة والنشر - القاهرة"
+    }
+  ]
+}

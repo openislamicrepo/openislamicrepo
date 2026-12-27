@@ -1,0 +1,50 @@
+{
+  "id": "oir-002945",
+  "slug": "0550-abu-abd-allah-zuhri-jughrafiya",
+  "title": {
+    "canonical": "Jughrafiya",
+    "ar": "كتاب الجغرافيا"
+  },
+  "author": {
+    "canonical": "Abu Abd Allah al-Zuhri",
+    "ar": "أبو عبد الله الزهري"
+  },
+  "aliases": [],
+  "author_death_hijri": 550,
+  "author_death_ce": 1155,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "geography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0550AbuCabdAllahZuhri.Jughrafiya.Kraken22080816591303-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0550AbuCabdAllahZuhri/0550AbuCabdAllahZuhri.Jughrafiya/0550AbuCabdAllahZuhri.Jughrafiya.Kraken22080816591303-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0550/0550AbuCabdAllahZuhri.Jughrafiya.Kraken22080816591303-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0550AbuCabdAllahZuhri/0550AbuCabdAllahZuhri.Jughrafiya/0550AbuCabdAllahZuhri.Jughrafiya.Kraken22080816591303-ara1",
+      "size_bytes": 623520,
+      "checksum_sha256": "1583198be6015d810db4057530b4c8fcb4237fcea4650b9a55b3b5a783c2a4a7",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/1103727462",
+      "uncorrected_ocr": true
+    }
+  ]
+}

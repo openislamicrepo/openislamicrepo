@@ -1,0 +1,73 @@
+{
+  "id": "oir-000595",
+  "slug": "0258-ibn-yahya-naysaburi-juz",
+  "title": {
+    "canonical": "Juz",
+    "ar": "من أحاديث أبي عبد الله محمد بن يحيى الذهلي"
+  },
+  "author": {
+    "canonical": "Ibn Yahya Naysaburi",
+    "ar": "محمد بن يحيى بن عبد الله الذهلي، مولاهم، النيسابورى، أبو عبد الله"
+  },
+  "aliases": [
+    "جزء محمد بن يحيى الذهلي"
+  ],
+  "author_death_hijri": 258,
+  "author_death_ce": 872,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0258IbnYahyaNaysaburi.Juz.Shamela0021684-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0258IbnYahyaNaysaburi/0258IbnYahyaNaysaburi.Juz/0258IbnYahyaNaysaburi.Juz.Shamela0021684-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0258/0258IbnYahyaNaysaburi.Juz.Shamela0021684-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0258IbnYahyaNaysaburi/0258IbnYahyaNaysaburi.Juz/0258IbnYahyaNaysaburi.Juz.Shamela0021684-ara1",
+      "size_bytes": 64264,
+      "checksum_sha256": "27f8e2456bd72e8e3ee347f53b1b4b3b472f907e18349de80f89dea342be09f4",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0258IbnYahyaNaysaburi.Juz.Shamela0030368-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0258IbnYahyaNaysaburi/0258IbnYahyaNaysaburi.Juz/0258IbnYahyaNaysaburi.Juz.Shamela0030368-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0258/0258IbnYahyaNaysaburi.Juz.Shamela0030368-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0258IbnYahyaNaysaburi/0258IbnYahyaNaysaburi.Juz/0258IbnYahyaNaysaburi.Juz.Shamela0030368-ara1",
+      "size_bytes": 63720,
+      "checksum_sha256": "f701a664d0918021a91236baac9f88e9a2d07e9c5f4bc49debbd19ba2afe0a74",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مخطوط نشر في برنامج جوامع الكلم المجاني التابع لموقع الشبكة الإسلامية"
+    }
+  ]
+}

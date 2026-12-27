@@ -1,0 +1,72 @@
+{
+  "id": "oir-005930",
+  "slug": "1014-mulla-ali-qari-ahadith-qudsiyya",
+  "title": {
+    "canonical": "Ahadith Qudsiyya",
+    "ar": "الأحاديث القدسية الأربعينية"
+  },
+  "author": {
+    "canonical": "Mulla Ali Qari",
+    "ar": "علي بن (سلطان) محمد، أبو الحسن نور الدين الملا الهروي القاري"
+  },
+  "aliases": [],
+  "author_death_hijri": 1014,
+  "author_death_ce": 1605,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1014MullaCaliQari.AhadithQudsiyya.Shamela0037652-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1014MullaCaliQari/1014MullaCaliQari.AhadithQudsiyya/1014MullaCaliQari.AhadithQudsiyya.Shamela0037652-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1014/1014MullaCaliQari.AhadithQudsiyya.Shamela0037652-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1014MullaCaliQari/1014MullaCaliQari.AhadithQudsiyya/1014MullaCaliQari.AhadithQudsiyya.Shamela0037652-ara1",
+      "size_bytes": 88325,
+      "checksum_sha256": "7a1faa49cf89e957aafa692c9338e8f8b1783d9c2c34c91053fa603c2db81e3c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أ. د عبد العزيز مختار إبراهيم الأمين، أستاذ الحديث وعلومه - كلية التربية والآداب/قسم الدراسات الإسلامية -جامعة تبوك | دار التوحيد للنشر والتوزيع - الرياض"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1014MullaCaliQari.AhadithQudsiyya.Shamela0019482-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1014MullaCaliQari/1014MullaCaliQari.AhadithQudsiyya/1014MullaCaliQari.AhadithQudsiyya.Shamela0019482-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1014/1014MullaCaliQari.AhadithQudsiyya.Shamela0019482-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1014MullaCaliQari/1014MullaCaliQari.AhadithQudsiyya/1014MullaCaliQari.AhadithQudsiyya.Shamela0019482-ara1",
+      "size_bytes": 158722,
+      "checksum_sha256": "640f26f04f8271f536f6725c74de1d5ed8887dbc00fe32ead039c71b9342080b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مكتبة الصحابة، جدة - الشرفية، مكتبة التابعين، سليم الأول - الزيتون"
+    }
+  ]
+}

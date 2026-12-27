@@ -1,0 +1,49 @@
+{
+  "id": "oir-006784",
+  "slug": "1307-qannawji-fath-bayan",
+  "title": {
+    "canonical": "Fath Bayan",
+    "ar": "فتح البيان في مقاصد القرآن"
+  },
+  "author": {
+    "canonical": "Qannawji",
+    "ar": "أبو الطيب محمد صديق خان بن حسن بن علي ابن لطف الله الحسيني البخاري القنوجي"
+  },
+  "aliases": [],
+  "author_death_hijri": 1307,
+  "author_death_ce": 1890,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tafsir",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1307Qannawji.FathBayan.Shamela0037458-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1307Qannawji/1307Qannawji.FathBayan/1307Qannawji.FathBayan.Shamela0037458-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1307/1307Qannawji.FathBayan.Shamela0037458-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1307Qannawji/1307Qannawji.FathBayan/1307Qannawji.FathBayan.Shamela0037458-ara1",
+      "size_bytes": 15049148,
+      "checksum_sha256": "187959b940859518af9b9c6bb32aa20c4b93a28f47699f1582a9608f25ab0914",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "1412 هـ - 1992 م | المكتبة العصرية للطباعة والنشر، صيدا - بيروت"
+    }
+  ]
+}

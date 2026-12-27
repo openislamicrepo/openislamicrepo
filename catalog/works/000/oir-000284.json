@@ -1,0 +1,48 @@
+{
+  "id": "oir-000284",
+  "slug": "0200-yahya-ibn-bitriq-sirr-asrar",
+  "title": {
+    "canonical": "Sirr Asrar",
+    "ar": "كتاب سر الأسرار"
+  },
+  "author": {
+    "canonical": "Yahya ibn al-Bitriq",
+    "ar": "يحيى بن البطريق"
+  },
+  "aliases": [],
+  "author_death_hijri": 200,
+  "author_death_ce": 816,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0200YahyaIbnBitriq.SirrAsrar.NH001-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0200YahyaIbnBitriq/0200YahyaIbnBitriq.SirrAsrar/0200YahyaIbnBitriq.SirrAsrar.NH001-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0200/0200YahyaIbnBitriq.SirrAsrar.NH001-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0200YahyaIbnBitriq/0200YahyaIbnBitriq.SirrAsrar/0200YahyaIbnBitriq.SirrAsrar.NH001-ara1.completed",
+      "size_bytes": 104616,
+      "checksum_sha256": "3cb71812f4aca608369a1834807dff60500a5609215271cc7257e647bbdfc7a1",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

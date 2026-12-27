@@ -1,0 +1,73 @@
+{
+  "id": "oir-003827",
+  "slug": "0671-abu-muzaffar-nabulusi-ahadith-sitta-iraqiyya",
+  "title": {
+    "canonical": "Ahadith Sitta Iraqiyya",
+    "ar": "الأحاديث الستة العراقية"
+  },
+  "author": {
+    "canonical": "Abu Muzaffar Nabulusi",
+    "ar": "النابلسي، أبو المظفر"
+  },
+  "aliases": [
+    "الحديث المسلسل والأحاديث الستة العراقية تخريج النابلسي"
+  ],
+  "author_death_hijri": 671,
+  "author_death_ce": 1273,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0671AbuMuzaffarNabulusi.AhadithSittaCiraqiyya.Shamela0029466-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0671AbuMuzaffarNabulusi/0671AbuMuzaffarNabulusi.AhadithSittaCiraqiyya/0671AbuMuzaffarNabulusi.AhadithSittaCiraqiyya.Shamela0029466-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0671/0671AbuMuzaffarNabulusi.AhadithSittaCiraqiyya.Shamela0029466-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0671AbuMuzaffarNabulusi/0671AbuMuzaffarNabulusi.AhadithSittaCiraqiyya/0671AbuMuzaffarNabulusi.AhadithSittaCiraqiyya.Shamela0029466-ara1",
+      "size_bytes": 13528,
+      "checksum_sha256": "0e87488b129c168a2ca72107928d82b27ff73e50977f83a58771d1b42edd2993",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أبي عمار عبد الله بن ضيف الله الشمراني | الريان - الإمارات العربية المتحدة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0671AbuMuzaffarNabulusi.AhadithSittaCiraqiyya.ShamAY0032758-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0671AbuMuzaffarNabulusi/0671AbuMuzaffarNabulusi.AhadithSittaCiraqiyya/0671AbuMuzaffarNabulusi.AhadithSittaCiraqiyya.ShamAY0032758-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0671/0671AbuMuzaffarNabulusi.AhadithSittaCiraqiyya.ShamAY0032758-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0671AbuMuzaffarNabulusi/0671AbuMuzaffarNabulusi.AhadithSittaCiraqiyya/0671AbuMuzaffarNabulusi.AhadithSittaCiraqiyya.ShamAY0032758-ara1",
+      "size_bytes": 20699,
+      "checksum_sha256": "198bf419d2e38e6144dc16f9b09c77d39d786c140c2de5058d22a828570bab1d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

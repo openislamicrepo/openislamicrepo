@@ -1,0 +1,74 @@
+{
+  "id": "oir-001383",
+  "slug": "0356-abu-ali-qali-ittiba",
+  "title": {
+    "canonical": "Ittiba",
+    "ar": "الإتباع"
+  },
+  "author": {
+    "canonical": "Abu Ali al-Qali",
+    "ar": "أبو علي القالي"
+  },
+  "aliases": [
+    "الإتباع لأبي علي القالي"
+  ],
+  "author_death_hijri": 356,
+  "author_death_ce": 967,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0356AbuCaliQali.Ittibac.Shamela0006934-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0356AbuCaliQali/0356AbuCaliQali.Ittibac/0356AbuCaliQali.Ittibac.Shamela0006934-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0356/0356AbuCaliQali.Ittibac.Shamela0006934-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0356AbuCaliQali/0356AbuCaliQali.Ittibac/0356AbuCaliQali.Ittibac.Shamela0006934-ara1",
+      "size_bytes": 31921,
+      "checksum_sha256": "c175edb41a32e2d7770a01b24c0720de3a2b313928296861847d28376f8648b6",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "كمال مصطفى | مكتبة الخانجي - القاهر / مصر"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0356AbuCaliQali.Ittibac.JK009164-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0356AbuCaliQali/0356AbuCaliQali.Ittibac/0356AbuCaliQali.Ittibac.JK009164-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0356/0356AbuCaliQali.Ittibac.JK009164-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0356AbuCaliQali/0356AbuCaliQali.Ittibac/0356AbuCaliQali.Ittibac.JK009164-ara1",
+      "size_bytes": 33265,
+      "checksum_sha256": "13fe780457117ec62aaaf71f8953d8a7c24d1e8d034990906cec5ec4d6652c25",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "كمال مصطفى | القاهر / مصر | مكتبة الخانجي"
+    }
+  ]
+}

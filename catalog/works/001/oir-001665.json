@@ -1,0 +1,74 @@
+{
+  "id": "oir-001665",
+  "slug": "0385-daraqutni-dhikr-asma-tabiin",
+  "title": {
+    "canonical": "Dhikr Asma Tabiin",
+    "ar": "ذكر أسماء التابعين ومن بعدهم ممن صحت روايته عن الثقات عند البخاري ومسلم"
+  },
+  "author": {
+    "canonical": "al-Daraqutni",
+    "ar": "الدارقطني"
+  },
+  "aliases": [
+    "ذكر اسماء التابعين ومن بعدهم"
+  ],
+  "author_death_hijri": 385,
+  "author_death_ce": 995,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0385Daraqutni.DhikrAsmaTabicin.Shamela0005881-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0385Daraqutni/0385Daraqutni.DhikrAsmaTabicin/0385Daraqutni.DhikrAsmaTabicin.Shamela0005881-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0385/0385Daraqutni.DhikrAsmaTabicin.Shamela0005881-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0385Daraqutni/0385Daraqutni.DhikrAsmaTabicin/0385Daraqutni.DhikrAsmaTabicin.Shamela0005881-ara1.completed",
+      "size_bytes": 190606,
+      "checksum_sha256": "fbc7413d94e48fa8f818dcfaa8d14dc99da7cfb55ba8cb7ad7c393574ce250ce",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/745126287 | بوران الضناوي / كمال يوسف الحوت | مؤسسة الكتب الثقافية - بيروت - لبنان"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0385Daraqutni.DhikrAsmaTabicin.JK001323-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0385Daraqutni/0385Daraqutni.DhikrAsmaTabicin/0385Daraqutni.DhikrAsmaTabicin.JK001323-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0385/0385Daraqutni.DhikrAsmaTabicin.JK001323-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0385Daraqutni/0385Daraqutni.DhikrAsmaTabicin/0385Daraqutni.DhikrAsmaTabicin.JK001323-ara1",
+      "size_bytes": 170763,
+      "checksum_sha256": "b782586e1e1329260911194ec80748ebdf5a482e74d8d93eae763fefe801cacd",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "بوران الضناوي / كمال يوسف الحوت | بيروت - لبنان | 1406هـ - 1985م | مؤسسة الكتب الثقافية"
+    }
+  ]
+}

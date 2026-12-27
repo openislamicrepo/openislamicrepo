@@ -1,0 +1,96 @@
+{
+  "id": "oir-000847",
+  "slug": "0290-ibn-hasan-saffar-basair-darajat",
+  "title": {
+    "canonical": "Basair Darajat",
+    "ar": "بصائر الدرجات في فضائل آل محمد"
+  },
+  "author": {
+    "canonical": "Ibn Hasan Saffar",
+    "ar": "محمد بن حسن الصفار"
+  },
+  "aliases": [
+    "بصائر الدرجات"
+  ],
+  "author_death_hijri": 290,
+  "author_death_ce": 903,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "science",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0290IbnHasanSaffar.BasairDarajat.Masaha001945-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0290IbnHasanSaffar/0290IbnHasanSaffar.BasairDarajat/0290IbnHasanSaffar.BasairDarajat.Masaha001945-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0290/0290IbnHasanSaffar.BasairDarajat.Masaha001945-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0290IbnHasanSaffar/0290IbnHasanSaffar.BasairDarajat/0290IbnHasanSaffar.BasairDarajat.Masaha001945-ara1",
+      "size_bytes": 1220273,
+      "checksum_sha256": "113e2635b414d44b9ce1865ed25eb7bd39bb3a625548bf913b41dd40690b3c1a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0290IbnHasanSaffar.BasairDarajat.Shia001117-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0290IbnHasanSaffar/0290IbnHasanSaffar.BasairDarajat/0290IbnHasanSaffar.BasairDarajat.Shia001117-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0290/0290IbnHasanSaffar.BasairDarajat.Shia001117-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0290IbnHasanSaffar/0290IbnHasanSaffar.BasairDarajat/0290IbnHasanSaffar.BasairDarajat.Shia001117-ara1",
+      "size_bytes": 1388381,
+      "checksum_sha256": "00bf2dcb1e52207d795544d3d2ffe5cf29fdccdae36bdf6b5998b50232f02f05",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "تصحيح وتعليق وتقديم: الحاج ميرزا حسن كوچه باغي | 1404 - 1362 ش"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0290IbnHasanSaffar.BasairDarajat.Zaydiyya0000179-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0290IbnHasanSaffar/0290IbnHasanSaffar.BasairDarajat/0290IbnHasanSaffar.BasairDarajat.Zaydiyya0000179-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0290/0290IbnHasanSaffar.BasairDarajat.Zaydiyya0000179-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0290IbnHasanSaffar/0290IbnHasanSaffar.BasairDarajat/0290IbnHasanSaffar.BasairDarajat.Zaydiyya0000179-ara1",
+      "size_bytes": 1395401,
+      "checksum_sha256": "7be1964bbb020f242b91b843b04a5ff2c84fb4d176d833957c6e7e9cd0aab9d3",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "منشورات الاعلمي - طهران"
+    }
+  ]
+}

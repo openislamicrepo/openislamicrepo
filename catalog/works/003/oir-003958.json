@@ -1,0 +1,49 @@
+{
+  "id": "oir-003958",
+  "slug": "0688-ibn-ahmad-ishbili-umawi-tafsir-kitab-aziz",
+  "title": {
+    "canonical": "Tafsir Kitab Aziz",
+    "ar": "تفسير الكتاب العزيز وإعرابه"
+  },
+  "author": {
+    "canonical": "Ibn Ahmad al-Ishbili al-Umawi",
+    "ar": "ابن أحمد الاشبيلي الأموي"
+  },
+  "aliases": [],
+  "author_death_hijri": 688,
+  "author_death_ce": 1289,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tafsir",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0688IbnAhmadIshbiliUmawi.TafsirKitabCaziz.Shamela0010091-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0688IbnAhmadIshbiliUmawi/0688IbnAhmadIshbiliUmawi.TafsirKitabCaziz/0688IbnAhmadIshbiliUmawi.TafsirKitabCaziz.Shamela0010091-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0688/0688IbnAhmadIshbiliUmawi.TafsirKitabCaziz.Shamela0010091-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0688IbnAhmadIshbiliUmawi/0688IbnAhmadIshbiliUmawi.TafsirKitabCaziz/0688IbnAhmadIshbiliUmawi.TafsirKitabCaziz.Shamela0010091-ara1",
+      "size_bytes": 46605,
+      "checksum_sha256": "ec55bad8e644b65c1b18e329ee55be2d6458d597212b2bdcae598e8d2e1e8e40",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "علي بن سلطان الحكمي | الجامعة الإسلامية بالدينة المنورة"
+    }
+  ]
+}

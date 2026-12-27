@@ -1,0 +1,73 @@
+{
+  "id": "oir-005075",
+  "slug": "0837-ibn-hijja-hamawi-qahwat-insha",
+  "title": {
+    "canonical": "Qahwat Insha",
+    "ar": "قهوة الانشاء"
+  },
+  "author": {
+    "canonical": "Ibn Hijja al-Hamawi",
+    "ar": "ابن حجة الحموي"
+  },
+  "aliases": [],
+  "author_death_hijri": 837,
+  "author_death_ce": 1434,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0837IbnHijjaHamawi.QahwatInsha.MMS00006-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0837IbnHijjaHamawi/0837IbnHijjaHamawi.QahwatInsha/0837IbnHijjaHamawi.QahwatInsha.MMS00006-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0837/0837IbnHijjaHamawi.QahwatInsha.MMS00006-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0837IbnHijjaHamawi/0837IbnHijjaHamawi.QahwatInsha/0837IbnHijjaHamawi.QahwatInsha.MMS00006-ara1",
+      "size_bytes": 1088747,
+      "checksum_sha256": "80809d1c4297fb1aa59e7a057a97788a1ef22aefe571f5ac43c2430ef443d643",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "Rudolf Vesely | Klaus Schwarz Verlag"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0837IbnHijjaHamawi.QahwatInsha.Kraken220413030901-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0837IbnHijjaHamawi/0837IbnHijjaHamawi.QahwatInsha/0837IbnHijjaHamawi.QahwatInsha.Kraken220413030901-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0837/0837IbnHijjaHamawi.QahwatInsha.Kraken220413030901-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0837IbnHijjaHamawi/0837IbnHijjaHamawi.QahwatInsha/0837IbnHijjaHamawi.QahwatInsha.Kraken220413030901-ara1",
+      "size_bytes": 1688390,
+      "checksum_sha256": "28b5b7965ae13e498127192b765074b85c45bc4cea460b971d005789c1202755",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/187795216",
+      "uncorrected_ocr": true
+    }
+  ]
+}

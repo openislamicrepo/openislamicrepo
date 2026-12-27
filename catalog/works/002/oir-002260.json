@@ -1,0 +1,49 @@
+{
+  "id": "oir-002260",
+  "slug": "0446-fakhr-din-gurgani-vis-u-ramin",
+  "title": {
+    "canonical": "Vis U Ramin",
+    "fa": "ويس أو رامين"
+  },
+  "author": {
+    "canonical": "Fakhr al-Din Asad Gurgani",
+    "fa": "فخر الدين أسعد گرگاني"
+  },
+  "aliases": [],
+  "author_death_hijri": 446,
+  "author_death_ce": 1054,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0446FakhrDinGurgani.VisURamin.PDL00008-per1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0446FakhrDinGurgani/0446FakhrDinGurgani.VisURamin/0446FakhrDinGurgani.VisURamin.PDL00008-per1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0446/0446FakhrDinGurgani.VisURamin.PDL00008-per1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0446FakhrDinGurgani/0446FakhrDinGurgani.VisURamin/0446FakhrDinGurgani.VisURamin.PDL00008-per1",
+      "size_bytes": 933847,
+      "checksum_sha256": "d7af8064ec75d26328ccb33ee100b3022f51b83642924f7e1ee0c128b44840a5",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://ganjoor.net/gorgani/veysoramin/"
+    }
+  ]
+}

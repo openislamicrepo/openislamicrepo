@@ -1,0 +1,70 @@
+{
+  "id": "oir-004388",
+  "slug": "0741-ibn-ahmad-gharnati-kalbi-qawanin-fiqhiyya",
+  "title": {
+    "canonical": "Qawanin Fiqhiyya",
+    "ar": "القوانين الفقهية"
+  },
+  "author": {
+    "canonical": "Ibn Ahmad Gharnati Kalbi",
+    "ar": "أبو القاسم، محمد بن أحمد بن محمد بن عبد الله، ابن جزي الكلبي الغرناطي"
+  },
+  "aliases": [],
+  "author_death_hijri": 741,
+  "author_death_ce": 1341,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0741IbnAhmadGharnatiKalbi.QawaninFiqhiyya.JK000253-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0741IbnAhmadGharnatiKalbi/0741IbnAhmadGharnatiKalbi.QawaninFiqhiyya/0741IbnAhmadGharnatiKalbi.QawaninFiqhiyya.JK000253-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0741/0741IbnAhmadGharnatiKalbi.QawaninFiqhiyya.JK000253-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0741IbnAhmadGharnatiKalbi/0741IbnAhmadGharnatiKalbi.QawaninFiqhiyya/0741IbnAhmadGharnatiKalbi.QawaninFiqhiyya.JK000253-ara1",
+      "size_bytes": 1096199,
+      "checksum_sha256": "707dd22d217229203bf26a7c21ccc96951c11c90f272d59f6dd0a4d76c5e4a1b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0741IbnAhmadGharnatiKalbi.QawaninFiqhiyya.Shamela0006193-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0741IbnAhmadGharnatiKalbi/0741IbnAhmadGharnatiKalbi.QawaninFiqhiyya/0741IbnAhmadGharnatiKalbi.QawaninFiqhiyya.Shamela0006193-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0741/0741IbnAhmadGharnatiKalbi.QawaninFiqhiyya.Shamela0006193-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0741IbnAhmadGharnatiKalbi/0741IbnAhmadGharnatiKalbi.QawaninFiqhiyya/0741IbnAhmadGharnatiKalbi.QawaninFiqhiyya.Shamela0006193-ara1",
+      "size_bytes": 1092332,
+      "checksum_sha256": "1432e8a01690224b2d5d157b17b514dc2f1e4f747e2fe53c5577d56bf476c700",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

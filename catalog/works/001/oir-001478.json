@@ -1,0 +1,48 @@
+{
+  "id": "oir-001478",
+  "slug": "0365-abu-ahmad-mudari-fawaid",
+  "title": {
+    "canonical": "Fawaid",
+    "ar": "من فوائد أبي أحمد عبد الله بن محمد بن شجاع المضري"
+  },
+  "author": {
+    "canonical": "Abu Ahmad al-Mudari",
+    "ar": "أبو أحمد المضري"
+  },
+  "aliases": [],
+  "author_death_hijri": 365,
+  "author_death_ce": 976,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0365AbuAhmadMudari.Fawaid.ShamAY0032821-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0365AbuAhmadMudari/0365AbuAhmadMudari.Fawaid/0365AbuAhmadMudari.Fawaid.ShamAY0032821-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0365/0365AbuAhmadMudari.Fawaid.ShamAY0032821-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0365AbuAhmadMudari/0365AbuAhmadMudari.Fawaid/0365AbuAhmadMudari.Fawaid.ShamAY0032821-ara1",
+      "size_bytes": 18010,
+      "checksum_sha256": "511c9c4c5d7aff9ab1f6f298d747fd8f7510f8ae7deb56af010c8ae259a0505f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

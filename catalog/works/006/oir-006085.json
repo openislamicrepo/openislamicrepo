@@ -1,0 +1,49 @@
+{
+  "id": "oir-006085",
+  "slug": "1064-shamsa-jilani-masalik-yaqin",
+  "title": {
+    "canonical": "Masalik Yaqin",
+    "ar": "مسالك اليقين في بيان عمدة أصول الدين"
+  },
+  "author": {
+    "canonical": "Shamsa al-Jilani",
+    "ar": "شمسا الجيلاني"
+  },
+  "aliases": [],
+  "author_death_hijri": 1064,
+  "author_death_ce": 1654,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "geography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1064ShamsaJilani.MasalikYaqin.AOCP20251104135-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1064ShamsaJilani/1064ShamsaJilani.MasalikYaqin/1064ShamsaJilani.MasalikYaqin.AOCP20251104135-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1064/1064ShamsaJilani.MasalikYaqin.AOCP20251104135-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1064ShamsaJilani/1064ShamsaJilani.MasalikYaqin/1064ShamsaJilani.MasalikYaqin.AOCP20251104135-ara1",
+      "size_bytes": 679376,
+      "checksum_sha256": "6b25a29221ffae720d4427ef86a144702ade656c0e46896c853e0d7ae34662f9",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "uncorrected_ocr": true
+    }
+  ]
+}

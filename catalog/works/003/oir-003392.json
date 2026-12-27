@@ -1,0 +1,49 @@
+{
+  "id": "oir-003392",
+  "slug": "0610-ibn-hubal-mukhtarat-fi-tibb",
+  "title": {
+    "canonical": "Mukhtarat Fi Tibb",
+    "ar": "كتاب المختارات في الطب"
+  },
+  "author": {
+    "canonical": "Ali ibn Ahmad Ibn Hubal",
+    "ar": "علي بن أحمد ابن هبل"
+  },
+  "aliases": [],
+  "author_death_hijri": 610,
+  "author_death_ce": 1213,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "science",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0610IbnHubal.MukhtaratFiTibb.AOCP20251118059Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0610IbnHubal/0610IbnHubal.MukhtaratFiTibb/0610IbnHubal.MukhtaratFiTibb.AOCP20251118059Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0610/0610IbnHubal.MukhtaratFiTibb.AOCP20251118059Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0610IbnHubal/0610IbnHubal.MukhtaratFiTibb/0610IbnHubal.MukhtaratFiTibb.AOCP20251118059Vols-ara1",
+      "size_bytes": 3631611,
+      "checksum_sha256": "df95a501a57a5fb8a00ba7a9e4071d858de20f0d73e46c3303f63fe9cf8ea0be",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "uncorrected_ocr": true
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "id": "oir-000184",
+  "slug": "0110-jarir-shair-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "ar": "ديوان جرير"
+  },
+  "author": {
+    "canonical": "Jarir Shair",
+    "ar": "جرير"
+  },
+  "aliases": [
+    "ديوان جرير بشرح محمد بن حبيب"
+  ],
+  "author_death_hijri": 110,
+  "author_death_ce": 728,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0110JarirShacir.Diwan.JK007549-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0110JarirShacir/0110JarirShacir.Diwan/0110JarirShacir.Diwan.JK007549-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0110/0110JarirShacir.Diwan.JK007549-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0110JarirShacir/0110JarirShacir.Diwan/0110JarirShacir.Diwan.JK007549-ara1",
+      "size_bytes": 566892,
+      "checksum_sha256": "92a624f094c5dd14f2a84c0416e4398b4a4aa94ebda85909b5ff7d14a3030c34",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0110JarirShacir.Diwan.Sham19Y0133412-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0110JarirShacir/0110JarirShacir.Diwan/0110JarirShacir.Diwan.Sham19Y0133412-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0110/0110JarirShacir.Diwan.Sham19Y0133412-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0110JarirShacir/0110JarirShacir.Diwan/0110JarirShacir.Diwan.Sham19Y0133412-ara1",
+      "size_bytes": 1128309,
+      "checksum_sha256": "7cee974a0d165479afd27ed3843c5476f26c5db7bd72900c7f2dd27d5b78332b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. نعمان محمد أمين طه | الثالثة | دار المعارف، القاهرة - مصر"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0110JarirShacir.Diwan.ShamAY0037926-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0110JarirShacir/0110JarirShacir.Diwan/0110JarirShacir.Diwan.ShamAY0037926-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0110/0110JarirShacir.Diwan.ShamAY0037926-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0110JarirShacir/0110JarirShacir.Diwan/0110JarirShacir.Diwan.ShamAY0037926-ara1",
+      "size_bytes": 539195,
+      "checksum_sha256": "85f3d1366fac99655f86b6e7ec1cc6fcd8fad097056b321241a89f208671fad2",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

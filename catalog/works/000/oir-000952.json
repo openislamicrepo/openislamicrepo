@@ -1,0 +1,70 @@
+{
+  "id": "oir-000952",
+  "slug": "0300-ibn-khurdadhbih-mukhtar-min-kitab-lahw",
+  "title": {
+    "canonical": "Mukhtar Min Kitab Lahw",
+    "ar": "المختار من كتاب اللهو والملاهي"
+  },
+  "author": {
+    "canonical": "Ibn Khurdadhbih",
+    "ar": "ابن خرداذبه"
+  },
+  "aliases": [],
+  "author_death_hijri": 300,
+  "author_death_ce": 913,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0300IbnKhurdadhbih.MukhtarMinKitabLahw.Shamela0000785-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0300IbnKhurdadhbih/0300IbnKhurdadhbih.MukhtarMinKitabLahw/0300IbnKhurdadhbih.MukhtarMinKitabLahw.Shamela0000785-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0300/0300IbnKhurdadhbih.MukhtarMinKitabLahw.Shamela0000785-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0300IbnKhurdadhbih/0300IbnKhurdadhbih.MukhtarMinKitabLahw/0300IbnKhurdadhbih.MukhtarMinKitabLahw.Shamela0000785-ara1.completed",
+      "size_bytes": 66694,
+      "checksum_sha256": "c8fabd2d55a1b6350fbfbafe872f3f8ee574e01c3a02b954fbfe50d528a0647d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0300IbnKhurdadhbih.MukhtarMinKitabLahw.JK010785-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0300IbnKhurdadhbih/0300IbnKhurdadhbih.MukhtarMinKitabLahw/0300IbnKhurdadhbih.MukhtarMinKitabLahw.JK010785-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0300/0300IbnKhurdadhbih.MukhtarMinKitabLahw.JK010785-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0300IbnKhurdadhbih/0300IbnKhurdadhbih.MukhtarMinKitabLahw/0300IbnKhurdadhbih.MukhtarMinKitabLahw.JK010785-ara1",
+      "size_bytes": 66254,
+      "checksum_sha256": "abb56817e07657bc3d51ce6379a05bdd0579fb2c2d375a8ca00a3cbb54384006",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

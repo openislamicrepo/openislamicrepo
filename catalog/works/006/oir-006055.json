@@ -1,0 +1,48 @@
+{
+  "id": "oir-006055",
+  "slug": "1050-sadr-din-shirazi-tafsir",
+  "title": {
+    "canonical": "Tafsir",
+    "ar": "تفسير صدر المتألهين"
+  },
+  "author": {
+    "canonical": "Sadr al-Din al-Shirazi",
+    "ar": "صدر الدين الشيرازي"
+  },
+  "aliases": [],
+  "author_death_hijri": 1050,
+  "author_death_ce": 1640,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tafsir",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1050SadrDinShirazi.Tafsir.Tafsir04040-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1050SadrDinShirazi/1050SadrDinShirazi.Tafsir/1050SadrDinShirazi.Tafsir.Tafsir04040-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1050/1050SadrDinShirazi.Tafsir.Tafsir04040-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1050SadrDinShirazi/1050SadrDinShirazi.Tafsir/1050SadrDinShirazi.Tafsir.Tafsir04040-ara1",
+      "size_bytes": 6361699,
+      "checksum_sha256": "477d636fefa352b21ba45a6d4bceaf0193244cbf295ec66ede9cafe4ab73c836",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "id": "oir-001132",
+  "slug": "0321-ibn-durayd-azdi-jamharat-lugha",
+  "title": {
+    "canonical": "Jamharat Lugha",
+    "ar": "جمهرة اللغة"
+  },
+  "author": {
+    "canonical": "Ibn Durayd al-Azdi",
+    "ar": "ابن دريد الأزدي"
+  },
+  "aliases": [
+    "جمهرة اللغة لابن دريد"
+  ],
+  "author_death_hijri": 321,
+  "author_death_ce": 933,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "lexicography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0321IbnDuraydAzdi.JamharatLugha.JK007100-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0321IbnDuraydAzdi/0321IbnDuraydAzdi.JamharatLugha/0321IbnDuraydAzdi.JamharatLugha.JK007100-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0321/0321IbnDuraydAzdi.JamharatLugha.JK007100-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0321IbnDuraydAzdi/0321IbnDuraydAzdi.JamharatLugha/0321IbnDuraydAzdi.JamharatLugha.JK007100-ara1",
+      "size_bytes": 4149073,
+      "checksum_sha256": "c22c270664ae41eda21930de0c1530f2e100de6bcaf5aaacb296a9cf0eb3d4f2",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "رمزي منير بعلبكي | بيروت | 1987م | دار العلم للملايين"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0321IbnDuraydAzdi.JamharatLugha.ShamIbadiyya0000223-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0321IbnDuraydAzdi/0321IbnDuraydAzdi.JamharatLugha/0321IbnDuraydAzdi.JamharatLugha.ShamIbadiyya0000223-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0321/0321IbnDuraydAzdi.JamharatLugha.ShamIbadiyya0000223-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0321IbnDuraydAzdi/0321IbnDuraydAzdi.JamharatLugha/0321IbnDuraydAzdi.JamharatLugha.ShamIbadiyya0000223-ara1",
+      "size_bytes": 4058896,
+      "checksum_sha256": "89f2ed2441d6d8fb1557f6007a5dac500808ca541d3f44a28b994d0cf9b227fe",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0321IbnDuraydAzdi.JamharatLugha.Shamela0007032-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0321IbnDuraydAzdi/0321IbnDuraydAzdi.JamharatLugha/0321IbnDuraydAzdi.JamharatLugha.Shamela0007032-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0321/0321IbnDuraydAzdi.JamharatLugha.Shamela0007032-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0321IbnDuraydAzdi/0321IbnDuraydAzdi.JamharatLugha/0321IbnDuraydAzdi.JamharatLugha.Shamela0007032-ara1",
+      "size_bytes": 4031989,
+      "checksum_sha256": "f9fced087caaedf92a4f735aae4e6cf00bedc2971940c73496ff51112dbce963",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "رمزي منير بعلبكي | دار العلم للملايين - بيروت"
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "id": "oir-001428",
+  "slug": "0360-tabarani-makarim-akhlaq",
+  "title": {
+    "canonical": "Makarim Akhlaq",
+    "ar": "مكارم الأخلاق للطبراني"
+  },
+  "author": {
+    "canonical": "Sulayman ibn Ahmad al-Tabarani",
+    "ar": "سليمان بن أحمد الطبراني",
+    "tr": "İmam Taberânî"
+  },
+  "aliases": [
+    "مكارم الأخلاق"
+  ],
+  "author_death_hijri": 360,
+  "author_death_ce": 971,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tasawwuf",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0360Tabarani.MakarimAkhlaq.JK011642-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0360Tabarani/0360Tabarani.MakarimAkhlaq/0360Tabarani.MakarimAkhlaq.JK011642-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0360/0360Tabarani.MakarimAkhlaq.JK011642-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0360Tabarani/0360Tabarani.MakarimAkhlaq/0360Tabarani.MakarimAkhlaq.JK011642-ara1",
+      "size_bytes": 128094,
+      "checksum_sha256": "652150b04474bf7b37b298382ad114d19e647a0f9c549567605c95f49b2c050d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0360Tabarani.MakarimAkhlaq.ShamAY0038139-ara3",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0360Tabarani/0360Tabarani.MakarimAkhlaq/0360Tabarani.MakarimAkhlaq.ShamAY0038139-ara3",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0360/0360Tabarani.MakarimAkhlaq.ShamAY0038139-ara3",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0360Tabarani/0360Tabarani.MakarimAkhlaq/0360Tabarani.MakarimAkhlaq.ShamAY0038139-ara3",
+      "size_bytes": 151259,
+      "checksum_sha256": "650e9b766db119a3d06ce3dd0a4474cf6f4d7fe644b988b957f8b216a7232b71",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أبو بسطام محمد بن مصطفى | الأولى، 1434 هـ - 2013 م | دار البشائر الإسلامية - بيروت"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0360Tabarani.MakarimAkhlaq.Shamela0009324-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0360Tabarani/0360Tabarani.MakarimAkhlaq/0360Tabarani.MakarimAkhlaq.Shamela0009324-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0360/0360Tabarani.MakarimAkhlaq.Shamela0009324-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0360Tabarani/0360Tabarani.MakarimAkhlaq/0360Tabarani.MakarimAkhlaq.Shamela0009324-ara1",
+      "size_bytes": 136820,
+      "checksum_sha256": "57e3278c2933497c54877866642fd8c62b1c4f9db75f6d9484d729db467ccc31",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دار الكتب العلمية، بيروت - لبنان"
+    }
+  ]
+}

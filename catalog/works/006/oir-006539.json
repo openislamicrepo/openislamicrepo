@@ -1,0 +1,48 @@
+{
+  "id": "oir-006539",
+  "slug": "1237-abu-nabhan-kharusi-tafsir-surat-fatiha",
+  "title": {
+    "canonical": "Tafsir Surat Fatiha",
+    "ar": "تفسير سورة الفاتحة لجاعد الخروصي"
+  },
+  "author": {
+    "canonical": "Abu Nabhan Kharusi",
+    "ar": "جاعد بن خميس الخروصي"
+  },
+  "aliases": [],
+  "author_death_hijri": 1237,
+  "author_death_ce": 1822,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tafsir",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1237AbuNabhanKharusi.TafsirSuratFatiha.ShamIbadiyya0000437-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1237AbuNabhanKharusi/1237AbuNabhanKharusi.TafsirSuratFatiha/1237AbuNabhanKharusi.TafsirSuratFatiha.ShamIbadiyya0000437-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1237/1237AbuNabhanKharusi.TafsirSuratFatiha.ShamIbadiyya0000437-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1237AbuNabhanKharusi/1237AbuNabhanKharusi.TafsirSuratFatiha/1237AbuNabhanKharusi.TafsirSuratFatiha.ShamIbadiyya0000437-ara1",
+      "size_bytes": 52168,
+      "checksum_sha256": "0311cd21dd5ae0575dd500855c785948491392db3ac48b1378f8c760790ef456",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

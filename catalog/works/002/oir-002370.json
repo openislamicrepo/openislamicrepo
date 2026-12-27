@@ -1,0 +1,49 @@
+{
+  "id": "oir-002370",
+  "slug": "0458-abu-yala-ibn-farra-masail-fiqhiyya",
+  "title": {
+    "canonical": "Masail Fiqhiyya",
+    "ar": "المسائل الفقهية من كتاب الروايتين والوجهين"
+  },
+  "author": {
+    "canonical": "Ibn al-Farra",
+    "ar": "ابن الفراء"
+  },
+  "aliases": [],
+  "author_death_hijri": 458,
+  "author_death_ce": 1066,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0458AbuYaclaIbnFarra.MasailFiqhiyya.Sham19Y0013246-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0458AbuYaclaIbnFarra/0458AbuYaclaIbnFarra.MasailFiqhiyya/0458AbuYaclaIbnFarra.MasailFiqhiyya.Sham19Y0013246-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0458/0458AbuYaclaIbnFarra.MasailFiqhiyya.Sham19Y0013246-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0458AbuYaclaIbnFarra/0458AbuYaclaIbnFarra.MasailFiqhiyya/0458AbuYaclaIbnFarra.MasailFiqhiyya.Sham19Y0013246-ara1",
+      "size_bytes": 1737063,
+      "checksum_sha256": "f993bbbb3b78c380dfbe337e546f4c9c28e75fa7d0d1d3368675629e9f20ea48",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. عبد الكريم بن محمد اللاحم | الأولى (1405ه - 1985م) | مكتبة المعارف، الرياض"
+    }
+  ]
+}

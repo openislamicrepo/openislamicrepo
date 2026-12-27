@@ -1,0 +1,48 @@
+{
+  "id": "oir-000306",
+  "slug": "0206-ishaq-ibn-bishr-qurashi-mubtada",
+  "title": {
+    "canonical": "Mubtada",
+    "ar": "الجزء الرابع من كتاب المبتدأ"
+  },
+  "author": {
+    "canonical": "Ishaq Ibn Bishr Qurashi",
+    "ar": "أبي حذيفة إسحاق بن بشر القرشي"
+  },
+  "aliases": [],
+  "author_death_hijri": 206,
+  "author_death_ce": 821,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0206IshaqIbnBishrQurashi.Mubtada.ShamAY0032756-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0206IshaqIbnBishrQurashi/0206IshaqIbnBishrQurashi.Mubtada/0206IshaqIbnBishrQurashi.Mubtada.ShamAY0032756-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0206/0206IshaqIbnBishrQurashi.Mubtada.ShamAY0032756-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0206IshaqIbnBishrQurashi/0206IshaqIbnBishrQurashi.Mubtada/0206IshaqIbnBishrQurashi.Mubtada.ShamAY0032756-ara1",
+      "size_bytes": 55221,
+      "checksum_sha256": "bc0d5f4c3ee24ff25a7ced42296a9e86e3c5b8005499a817b5d661c8c463509f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "oir-007009",
+  "slug": "1337-ahmad-jindari-jami-wajiz",
+  "title": {
+    "canonical": "Jami Wajiz",
+    "ar": "الجامع الوجيز في وفيات العلماء أولي التبريز - للجنداري"
+  },
+  "author": {
+    "canonical": "Ahmad Jindari"
+  },
+  "aliases": [],
+  "author_death_hijri": 1337,
+  "author_death_ce": 1919,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1337AhmadJindari.JamicWajiz.Zaydiyya0000276-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1337AhmadJindari/1337AhmadJindari.JamicWajiz/1337AhmadJindari.JamicWajiz.Zaydiyya0000276-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1337/1337AhmadJindari.JamicWajiz.Zaydiyya0000276-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1337AhmadJindari/1337AhmadJindari.JamicWajiz/1337AhmadJindari.JamicWajiz.Zaydiyya0000276-ara1",
+      "size_bytes": 1788521,
+      "checksum_sha256": "8ee478f8b6dc0e91886f54a5773119d173ab3d865b8fcb55a5c03453c319b45d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "(مؤسسة الإمام زيد بن علي(ع) الثقافية)"
+    }
+  ]
+}

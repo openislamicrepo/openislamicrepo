@@ -1,0 +1,73 @@
+{
+  "id": "oir-004997",
+  "slug": "0817-majd-din-firuzabadi-risala-fi-bayan",
+  "title": {
+    "canonical": "Risala Fi Bayan",
+    "ar": "رسالة في بيان ما لم يثبت فيه حديث صحيح من الأبواب"
+  },
+  "author": {
+    "canonical": "Majd al-Din al-Firuzabadi",
+    "ar": "مجد الدين الفيروزابادي"
+  },
+  "aliases": [
+    "رسالة في بيان ما لم يثبت فيه حديث من الأبواب"
+  ],
+  "author_death_hijri": 817,
+  "author_death_ce": 1414,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0817MajdDinFiruzabadi.RisalaFiBayan.Shamela0011760-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0817MajdDinFiruzabadi/0817MajdDinFiruzabadi.RisalaFiBayan/0817MajdDinFiruzabadi.RisalaFiBayan.Shamela0011760-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0817/0817MajdDinFiruzabadi.RisalaFiBayan.Shamela0011760-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0817MajdDinFiruzabadi/0817MajdDinFiruzabadi.RisalaFiBayan/0817MajdDinFiruzabadi.RisalaFiBayan.Shamela0011760-ara1",
+      "size_bytes": 17412,
+      "checksum_sha256": "62b7785e29feeac26f33df8ca9485025aa2a3a07a99ffe73ffa363e21bb8a42a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0817MajdDinFiruzabadi.RisalaFiBayan.ShamAY0034139-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0817MajdDinFiruzabadi/0817MajdDinFiruzabadi.RisalaFiBayan/0817MajdDinFiruzabadi.RisalaFiBayan.ShamAY0034139-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0817/0817MajdDinFiruzabadi.RisalaFiBayan.ShamAY0034139-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0817MajdDinFiruzabadi/0817MajdDinFiruzabadi.RisalaFiBayan/0817MajdDinFiruzabadi.RisalaFiBayan.ShamAY0034139-ara1",
+      "size_bytes": 146688,
+      "checksum_sha256": "917bf47dd65e178dd26ede4df54cd3e3d603c6faeaeada23a46ab02589036a38",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الشيخ العلامة المحدث أبي عبد الرحمن يحيى بن علي الحجوري | دار الكتاب والسنة المصرية"
+    }
+  ]
+}

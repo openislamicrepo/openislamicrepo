@@ -1,0 +1,48 @@
+{
+  "id": "oir-001446",
+  "slug": "0361-khushani-akhbar-fuqaha",
+  "title": {
+    "canonical": "Akhbar Fuqaha"
+  },
+  "author": {
+    "canonical": "al-Khushani",
+    "ar": "الخشني"
+  },
+  "aliases": [],
+  "author_death_hijri": 361,
+  "author_death_ce": 972,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0361Khushani.AkhbarFuqaha.Kraken210809220214-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0361Khushani/0361Khushani.AkhbarFuqaha/0361Khushani.AkhbarFuqaha.Kraken210809220214-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0361/0361Khushani.AkhbarFuqaha.Kraken210809220214-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0361Khushani/0361Khushani.AkhbarFuqaha/0361Khushani.AkhbarFuqaha.Kraken210809220214-ara1",
+      "size_bytes": 785121,
+      "checksum_sha256": "188fdcdcab3c0ba7be8d3d2503b9bd25ff2182bb34b16ece9d529ccd0c094fca",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "uncorrected_ocr": true
+    }
+  ]
+}

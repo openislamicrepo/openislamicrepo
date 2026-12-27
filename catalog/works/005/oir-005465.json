@@ -1,0 +1,49 @@
+{
+  "id": "oir-005465",
+  "slug": "0909-ibn-mabrid-mahd-sawab",
+  "title": {
+    "canonical": "Mahd Sawab",
+    "ar": "محض الصواب في فضائل أمير المؤمنين عمر بن الخطاب"
+  },
+  "author": {
+    "canonical": "Ibn al-Mabrid",
+    "ar": "ابن المبرد، ابن عبد الهادي"
+  },
+  "aliases": [],
+  "author_death_hijri": 909,
+  "author_death_ce": 1504,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0909IbnMabrid.MahdSawab.Shamela0012062-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0909IbnMabrid/0909IbnMabrid.MahdSawab/0909IbnMabrid.MahdSawab.Shamela0012062-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0909/0909IbnMabrid.MahdSawab.Shamela0012062-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0909IbnMabrid/0909IbnMabrid.MahdSawab/0909IbnMabrid.MahdSawab.Shamela0012062-ara1",
+      "size_bytes": 1151820,
+      "checksum_sha256": "32ecd5852f5424772d6265cd377622ffb23a1b415cd9b4a768c2024a68ab9cca",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد العزيز بن محمد بن عبد المحسن | عمادة البحث العلمي بالجامعة الإسلامية، المدينة النبوية، المملكة العربية السعودية"
+    }
+  ]
+}

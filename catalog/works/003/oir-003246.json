@@ -1,0 +1,70 @@
+{
+  "id": "oir-003246",
+  "slug": "0597-ibn-jawzi-birr-walidayn",
+  "title": {
+    "canonical": "Birr Walidayn",
+    "ar": "بر الوالدين"
+  },
+  "author": {
+    "canonical": "Ibn al-Jawzi",
+    "ar": "ابن الجوزي"
+  },
+  "aliases": [],
+  "author_death_hijri": 597,
+  "author_death_ce": 1201,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tasawwuf",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0597IbnJawzi.BirrWalidayn.JK010244-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0597IbnJawzi/0597IbnJawzi.BirrWalidayn/0597IbnJawzi.BirrWalidayn.JK010244-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0597/0597IbnJawzi.BirrWalidayn.JK010244-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0597IbnJawzi/0597IbnJawzi.BirrWalidayn/0597IbnJawzi.BirrWalidayn.JK010244-ara1",
+      "size_bytes": 68382,
+      "checksum_sha256": "b68f6af0fbe1316d12fe82953015666124f90f0e740b73d7e3cbb7def4ccb65a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0597IbnJawzi.BirrWalidayn.Shamela0000244-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0597IbnJawzi/0597IbnJawzi.BirrWalidayn/0597IbnJawzi.BirrWalidayn.Shamela0000244-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0597/0597IbnJawzi.BirrWalidayn.Shamela0000244-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0597IbnJawzi/0597IbnJawzi.BirrWalidayn/0597IbnJawzi.BirrWalidayn.Shamela0000244-ara1",
+      "size_bytes": 68753,
+      "checksum_sha256": "1bd48968aa04a88433725e85623900c17c4053dc0cf5c8a668c428151930c64e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

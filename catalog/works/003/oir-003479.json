@@ -1,0 +1,98 @@
+{
+  "id": "oir-003479",
+  "slug": "0620-ibn-qudama-maqdisi-kafi-fi-fiqh",
+  "title": {
+    "canonical": "Kafi Fi Fiqh",
+    "ar": "الكافي في فقه الإمام المبجل أحمد بن حنبل"
+  },
+  "author": {
+    "canonical": "Muwaffaq al-Din ibn Qudama al-Maqdisi",
+    "ar": "موفق الدين ابن قدامة المقدسي",
+    "tr": "Muvaffakuddin İbn Kudâme"
+  },
+  "aliases": [
+    "الكافي في فقه الإمام أحمد"
+  ],
+  "author_death_hijri": 620,
+  "author_death_ce": 1223,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0620IbnQudamaMaqdisi.KafiFiFiqh.JK000254-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0620IbnQudamaMaqdisi/0620IbnQudamaMaqdisi.KafiFiFiqh/0620IbnQudamaMaqdisi.KafiFiFiqh.JK000254-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0620/0620IbnQudamaMaqdisi.KafiFiFiqh.JK000254-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0620IbnQudamaMaqdisi/0620IbnQudamaMaqdisi.KafiFiFiqh/0620IbnQudamaMaqdisi.KafiFiFiqh.JK000254-ara1",
+      "size_bytes": 3953805,
+      "checksum_sha256": "8928a34d19732348a4989f1ef340718be683fa4c0b59265dcece2d3111b20e82",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "بيروت | المكتب الاسلامي"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0620IbnQudamaMaqdisi.KafiFiFiqh.ShamAY0034259-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0620IbnQudamaMaqdisi/0620IbnQudamaMaqdisi.KafiFiFiqh/0620IbnQudamaMaqdisi.KafiFiFiqh.ShamAY0034259-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0620/0620IbnQudamaMaqdisi.KafiFiFiqh.ShamAY0034259-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0620IbnQudamaMaqdisi/0620IbnQudamaMaqdisi.KafiFiFiqh/0620IbnQudamaMaqdisi.KafiFiFiqh.ShamAY0034259-ara1",
+      "size_bytes": 3994622,
+      "checksum_sha256": "e9755395e6f538a8deafd6b72a8aefb3c05b80b401ec4380b663b79534f4543d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "المكتب الاسلامي"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0620IbnQudamaMaqdisi.KafiFiFiqh.Shamela0021731-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0620IbnQudamaMaqdisi/0620IbnQudamaMaqdisi.KafiFiFiqh/0620IbnQudamaMaqdisi.KafiFiFiqh.Shamela0021731-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0620/0620IbnQudamaMaqdisi.KafiFiFiqh.Shamela0021731-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0620IbnQudamaMaqdisi/0620IbnQudamaMaqdisi.KafiFiFiqh/0620IbnQudamaMaqdisi.KafiFiFiqh.Shamela0021731-ara1",
+      "size_bytes": 4160675,
+      "checksum_sha256": "fb266148352c751f431c4c368368282b56857527d4ec492fbf13a1692130b6ce",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دار الكتب العلمية"
+    }
+  ]
+}

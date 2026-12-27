@@ -1,0 +1,49 @@
+{
+  "id": "oir-000206",
+  "slug": "0148-abu-hamza-thumali-tafsir",
+  "title": {
+    "canonical": "Tafsir",
+    "ar": "تفسير أبي حمزة الثمالي"
+  },
+  "author": {
+    "canonical": "Abu Hamza Thumali",
+    "ar": "أبو حمزة الثمالي"
+  },
+  "aliases": [],
+  "author_death_hijri": 148,
+  "author_death_ce": 765,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tafsir",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0148AbuHamzaThumali.Tafsir.Shia002333-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0148AbuHamzaThumali/0148AbuHamzaThumali.Tafsir/0148AbuHamzaThumali.Tafsir.Shia002333-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0148/0148AbuHamzaThumali.Tafsir.Shia002333-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0148AbuHamzaThumali/0148AbuHamzaThumali.Tafsir/0148AbuHamzaThumali.Tafsir.Shia002333-ara1",
+      "size_bytes": 397570,
+      "checksum_sha256": "117c661d596f1a6944ab7eec0e77db1199ddc84e841078f8bfb408d497a0dd88",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أعاد جمعه وتأليفه : عبد الرزاق محمد حسين حرز الدين / مراجعة وتقديم : الشيخ محمد هادي معرفة | 1420 - 1378 ش"
+    }
+  ]
+}

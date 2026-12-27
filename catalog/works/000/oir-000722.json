@@ -1,0 +1,72 @@
+{
+  "id": "oir-000722",
+  "slug": "0280-hud-hawwari-tafsir",
+  "title": {
+    "canonical": "Tafsir",
+    "ar": "تفسير كتاب الله العزيز"
+  },
+  "author": {
+    "canonical": "Hud Hawwari",
+    "ar": "الهواري - إباضي"
+  },
+  "aliases": [
+    "تفسير الهواري"
+  ],
+  "author_death_hijri": 280,
+  "author_death_ce": 893,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tafsir",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0280HudHawwari.Tafsir.Tafsir06048-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0280HudHawwari/0280HudHawwari.Tafsir/0280HudHawwari.Tafsir.Tafsir06048-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0280/0280HudHawwari.Tafsir.Tafsir06048-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0280HudHawwari/0280HudHawwari.Tafsir/0280HudHawwari.Tafsir.Tafsir06048-ara1",
+      "size_bytes": 3947528,
+      "checksum_sha256": "7f99c2d17566c852dd801d06160e1afcdb017ad318fea6d64b2efa6591c67871",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0280HudHawwari.Tafsir.ShamIbadiyya0000194-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0280HudHawwari/0280HudHawwari.Tafsir/0280HudHawwari.Tafsir.ShamIbadiyya0000194-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0280/0280HudHawwari.Tafsir.ShamIbadiyya0000194-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0280HudHawwari/0280HudHawwari.Tafsir/0280HudHawwari.Tafsir.ShamIbadiyya0000194-ara1",
+      "size_bytes": 3983170,
+      "checksum_sha256": "7e286d527dd60cf5748c1cf37c7b185602b60a2ced7b71f6b4a929e4158c1be3",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

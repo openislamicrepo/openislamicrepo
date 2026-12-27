@@ -1,0 +1,49 @@
+{
+  "id": "oir-003355",
+  "slug": "0600-qasim-ibn-asakir-siyam-ramadan",
+  "title": {
+    "canonical": "Siyam Ramadan",
+    "ar": "صيام رمضان"
+  },
+  "author": {
+    "canonical": "Qasim Ibn Asakir",
+    "ar": "أبي محمد القاسم ابن الحافظ علي بن الحسن بن هبة الله الشافعي المعروف بابن عساكر (600 ه)"
+  },
+  "aliases": [],
+  "author_death_hijri": 600,
+  "author_death_ce": 1204,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0600QasimIbnCasakir.SiyamRamadan.ShamAY0033581-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0600QasimIbnCasakir/0600QasimIbnCasakir.SiyamRamadan/0600QasimIbnCasakir.SiyamRamadan.ShamAY0033581-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0600/0600QasimIbnCasakir.SiyamRamadan.ShamAY0033581-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0600QasimIbnCasakir/0600QasimIbnCasakir.SiyamRamadan/0600QasimIbnCasakir.SiyamRamadan.ShamAY0033581-ara1",
+      "size_bytes": 19776,
+      "checksum_sha256": "4573f3fa00d5a93f1174fc7383b98b78cd1b1685a81789252b77104082b60b60",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد مطيع الحافظ | الأولى 1427 ه - 2006 م | دار البيروتي [طبع ضمن كتاب (المحاسن السلطانية في دار الحديث النورية) للمحقق]"
+    }
+  ]
+}

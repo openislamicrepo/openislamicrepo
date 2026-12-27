@@ -1,0 +1,72 @@
+{
+  "id": "oir-002050",
+  "slug": "0425-raqiq-qayrawani-qutb-surur",
+  "title": {
+    "canonical": "Qutb Surur",
+    "ar": "قطب السرور في اوصاف الخمور"
+  },
+  "author": {
+    "canonical": "Raqiq Qayrawani",
+    "ar": "الرقيق القيرواني"
+  },
+  "aliases": [
+    "قطب السرور في أوصاف الأنبذة والخمور"
+  ],
+  "author_death_hijri": 425,
+  "author_death_ce": 1034,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "science",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0425RaqiqQayrawani.QutbSurur.JK010672-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0425RaqiqQayrawani/0425RaqiqQayrawani.QutbSurur/0425RaqiqQayrawani.QutbSurur.JK010672-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0425/0425RaqiqQayrawani.QutbSurur.JK010672-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0425RaqiqQayrawani/0425RaqiqQayrawani.QutbSurur/0425RaqiqQayrawani.QutbSurur.JK010672-ara1",
+      "size_bytes": 798170,
+      "checksum_sha256": "a537f10c700afe46ff8d98cf1481ce885eff752c52a8786819e0b3f0fa8ab185",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0425RaqiqQayrawani.QutbSurur.Shamela0000672-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0425RaqiqQayrawani/0425RaqiqQayrawani.QutbSurur/0425RaqiqQayrawani.QutbSurur.Shamela0000672-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0425/0425RaqiqQayrawani.QutbSurur.Shamela0000672-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0425RaqiqQayrawani/0425RaqiqQayrawani.QutbSurur/0425RaqiqQayrawani.QutbSurur.Shamela0000672-ara1",
+      "size_bytes": 798827,
+      "checksum_sha256": "a9333caf5bdd322ee08004c00fd69fce0d2cf3691d78267a7228f772ef5337c6",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

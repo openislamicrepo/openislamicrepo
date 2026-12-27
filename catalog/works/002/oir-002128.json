@@ -1,0 +1,73 @@
+{
+  "id": "oir-002128",
+  "slug": "0430-abu-nuaym-isbahani-fadail-khulafa-rashidin",
+  "title": {
+    "canonical": "Fadail Khulafa Rashidin",
+    "ar": "فضائل الخلفاء الأربعة وغيرهم لأبي نعيم الأصبهاني"
+  },
+  "author": {
+    "canonical": "al-Isbahani",
+    "ar": "الاصبهاني"
+  },
+  "aliases": [
+    "فضائل الخلفاء الراشدين"
+  ],
+  "author_death_hijri": 430,
+  "author_death_ce": 1039,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "sira",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0430AbuNucaymIsbahani.FadailKhulafaRashidin.Shamela0008237-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0430AbuNucaymIsbahani/0430AbuNucaymIsbahani.FadailKhulafaRashidin/0430AbuNucaymIsbahani.FadailKhulafaRashidin.Shamela0008237-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0430/0430AbuNucaymIsbahani.FadailKhulafaRashidin.Shamela0008237-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0430AbuNucaymIsbahani/0430AbuNucaymIsbahani.FadailKhulafaRashidin/0430AbuNucaymIsbahani.FadailKhulafaRashidin.Shamela0008237-ara1",
+      "size_bytes": 215187,
+      "checksum_sha256": "d08032fd0d464f3f3ec80830885d95b8089464b6ca772b07b02cfaa70269bfe3",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "صالح بن محمد العقيل | دار البخاري للنشر والتوزيع، المدينة المنورة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0430AbuNucaymIsbahani.FadailKhulafaRashidin.JK011558-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0430AbuNucaymIsbahani/0430AbuNucaymIsbahani.FadailKhulafaRashidin/0430AbuNucaymIsbahani.FadailKhulafaRashidin.JK011558-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0430/0430AbuNucaymIsbahani.FadailKhulafaRashidin.JK011558-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0430AbuNucaymIsbahani/0430AbuNucaymIsbahani.FadailKhulafaRashidin/0430AbuNucaymIsbahani.FadailKhulafaRashidin.JK011558-ara1",
+      "size_bytes": 216631,
+      "checksum_sha256": "321371328ac3a178bce77cf9581e4a2867088134d6a6e445d4d24d35801425ad",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "oir-005023",
+  "slug": "0826-ibn-iraqi-tuhfat-tahsil",
+  "title": {
+    "canonical": "Tuhfat Tahsil",
+    "ar": "تحفة التحصيل في ذكر رواة المراسيل"
+  },
+  "author": {
+    "canonical": "Ibn al-Iraqi",
+    "ar": "ابن العراقي"
+  },
+  "aliases": [],
+  "author_death_hijri": 826,
+  "author_death_ce": 1423,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0826IbnCiraqi.TuhfatTahsil.Shamela0005838-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0826IbnCiraqi/0826IbnCiraqi.TuhfatTahsil/0826IbnCiraqi.TuhfatTahsil.Shamela0005838-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0826/0826IbnCiraqi.TuhfatTahsil.Shamela0005838-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0826IbnCiraqi/0826IbnCiraqi.TuhfatTahsil/0826IbnCiraqi.TuhfatTahsil.Shamela0005838-ara1.completed",
+      "size_bytes": 554071,
+      "checksum_sha256": "6de94976d9d339d3c0193af858164526d8d5973df135afada67b7cd508bbdbd2",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/4771225398 | عبد الله نوارة | مكتبة الرشد - الرياض"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0826IbnCiraqi.TuhfatTahsil.JK001255-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0826IbnCiraqi/0826IbnCiraqi.TuhfatTahsil/0826IbnCiraqi.TuhfatTahsil.JK001255-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0826/0826IbnCiraqi.TuhfatTahsil.JK001255-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0826IbnCiraqi/0826IbnCiraqi.TuhfatTahsil/0826IbnCiraqi.TuhfatTahsil.JK001255-ara1",
+      "size_bytes": 548789,
+      "checksum_sha256": "d2043ab1c951ed3953e0042cea764c5484fefc411110ccaf2014d37ed3aaee55",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الله نوارة | الرياض | 1999م | مكتبة الرشد"
+    }
+  ]
+}

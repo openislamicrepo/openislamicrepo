@@ -1,0 +1,49 @@
+{
+  "id": "oir-004923",
+  "slug": "0805-bahram-damiri-tahbir-mukhtasar",
+  "title": {
+    "canonical": "Tahbir Mukhtasar",
+    "ar": "تحبير المختصر وهو الشرح الوسط على مختصر خليل في الفقه المالكي"
+  },
+  "author": {
+    "canonical": "Bahram Damiri",
+    "ar": "الدميري، بهرام"
+  },
+  "aliases": [],
+  "author_death_hijri": 805,
+  "author_death_ce": 1403,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0805BahramDamiri.TahbirMukhtasar.Sham19Y0147313-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0805BahramDamiri/0805BahramDamiri.TahbirMukhtasar/0805BahramDamiri.TahbirMukhtasar.Sham19Y0147313-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0805/0805BahramDamiri.TahbirMukhtasar.Sham19Y0147313-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0805BahramDamiri/0805BahramDamiri.TahbirMukhtasar/0805BahramDamiri.TahbirMukhtasar.Sham19Y0147313-ara1",
+      "size_bytes": 6149213,
+      "checksum_sha256": "bd9aa0e3a3356d3f0261d7f51535274f78f6580a9cb402e7bed4072ee4eb06c1",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. أحمد بن عبد الكريم نجيب د. حافظ بن عبد الرحمن خير | الأولى، 1434 ه - 2013 م | مركز نجيبويه للمخطوطات وخدمة التراث"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "oir-002603",
+  "slug": "0486-abu-asbagh-gharnati-diwan-ahkam-kubra",
+  "title": {
+    "canonical": "Diwan Ahkam Kubra",
+    "ar": "ديوان الأحكام الكبرى أو الإعلام بنوازل الأحكام وقطر من سير الحكام"
+  },
+  "author": {
+    "canonical": "Abu Asbagh Gharnati",
+    "ar": "أبو الأصبغ"
+  },
+  "aliases": [
+    "ديوان الأحكام الكبرى"
+  ],
+  "author_death_hijri": 486,
+  "author_death_ce": 1093,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0486AbuAsbaghGharnati.DiwanAhkamKubra.Sham19Y0014593-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0486AbuAsbaghGharnati/0486AbuAsbaghGharnati.DiwanAhkamKubra/0486AbuAsbaghGharnati.DiwanAhkamKubra.Sham19Y0014593-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0486/0486AbuAsbaghGharnati.DiwanAhkamKubra.Sham19Y0014593-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0486AbuAsbaghGharnati/0486AbuAsbaghGharnati.DiwanAhkamKubra/0486AbuAsbaghGharnati.DiwanAhkamKubra.Sham19Y0014593-ara1",
+      "size_bytes": 2227812,
+      "checksum_sha256": "08ea3b3aba1301cf9777768f8f011a56dd83da6cb0e61715592e3b78a4d19773",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "يحيي مراد | 1428 ه - 2007 م | دار الحديث، القاهرة - جمهورية مصر العربية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0486AbuAsbaghGharnati.DiwanAhkamKubra.ShamAY0034231-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0486AbuAsbaghGharnati/0486AbuAsbaghGharnati.DiwanAhkamKubra/0486AbuAsbaghGharnati.DiwanAhkamKubra.ShamAY0034231-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0486/0486AbuAsbaghGharnati.DiwanAhkamKubra.ShamAY0034231-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0486AbuAsbaghGharnati/0486AbuAsbaghGharnati.DiwanAhkamKubra/0486AbuAsbaghGharnati.DiwanAhkamKubra.ShamAY0034231-ara1",
+      "size_bytes": 2219346,
+      "checksum_sha256": "bbf8b82c52a073e16d4441cfa5c30b835143d4239b8d1a086e7449bcf3f2cfc5",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "يحيي مراد"
+    }
+  ]
+}

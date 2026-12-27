@@ -1,0 +1,72 @@
+{
+  "id": "oir-005281",
+  "slug": "0866-muhammad-ibn-sayyid-hasan-ramuz-ala-sihah",
+  "title": {
+    "canonical": "Ramuz Ala Sihah",
+    "ar": "الراموز على الصحاح"
+  },
+  "author": {
+    "canonical": "Muhammad Ibn Sayyid Hasan",
+    "ar": "محمد بن السيد حسن"
+  },
+  "aliases": [],
+  "author_death_hijri": 866,
+  "author_death_ce": 1462,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0866MuhammadIbnSayyidHasan.RamuzCalaSihah.Shamela0007051-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0866MuhammadIbnSayyidHasan/0866MuhammadIbnSayyidHasan.RamuzCalaSihah/0866MuhammadIbnSayyidHasan.RamuzCalaSihah.Shamela0007051-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0866/0866MuhammadIbnSayyidHasan.RamuzCalaSihah.Shamela0007051-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0866MuhammadIbnSayyidHasan/0866MuhammadIbnSayyidHasan.RamuzCalaSihah/0866MuhammadIbnSayyidHasan.RamuzCalaSihah.Shamela0007051-ara1",
+      "size_bytes": 179081,
+      "checksum_sha256": "f759090818c356425500738451f4c0fae5e5c84a40aac23813cf3a724a16bebc",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د محمد علي عبد الكريم الرديني | دار أسامة - دمشق"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0866MuhammadIbnSayyidHasan.RamuzCalaSihah.JK001215-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0866MuhammadIbnSayyidHasan/0866MuhammadIbnSayyidHasan.RamuzCalaSihah/0866MuhammadIbnSayyidHasan.RamuzCalaSihah.JK001215-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0866/0866MuhammadIbnSayyidHasan.RamuzCalaSihah.JK001215-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0866MuhammadIbnSayyidHasan/0866MuhammadIbnSayyidHasan.RamuzCalaSihah/0866MuhammadIbnSayyidHasan.RamuzCalaSihah.JK001215-ara1",
+      "size_bytes": 177800,
+      "checksum_sha256": "87c9624704d0d677b972f53dad80fe436bdc4c768e91b4a26a73e05c73d13114",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د محمد علي عبد الكريم الرديني | دمشق | 1986 | دار أسامة"
+    }
+  ]
+}

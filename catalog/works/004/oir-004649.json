@@ -1,0 +1,72 @@
+{
+  "id": "oir-004649",
+  "slug": "0763-ibn-muflih-maqdisi-adab-shariyya",
+  "title": {
+    "canonical": "Adab Shariyya",
+    "ar": "الآداب الشرعية والمنح المرعية"
+  },
+  "author": {
+    "canonical": "Ibn Muflih Maqdisi",
+    "ar": "محمد بن مفلح بن محمد بن مفرج، أبو عبد الله، شمس الدين المقدسي الرامينى ثم الصالحي الحنبلي"
+  },
+  "aliases": [],
+  "author_death_hijri": 763,
+  "author_death_ce": 1362,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tasawwuf",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0763IbnMuflihMaqdisi.AdabSharciyya.JK007054-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0763IbnMuflihMaqdisi/0763IbnMuflihMaqdisi.AdabSharciyya/0763IbnMuflihMaqdisi.AdabSharciyya.JK007054-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0763/0763IbnMuflihMaqdisi.AdabSharciyya.JK007054-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0763IbnMuflihMaqdisi/0763IbnMuflihMaqdisi.AdabSharciyya/0763IbnMuflihMaqdisi.AdabSharciyya.JK007054-ara1",
+      "size_bytes": 3406526,
+      "checksum_sha256": "5a2be61617a45b6688e73549b5810fc743ba6793222c00549557e39ee773cf62",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "شعيب الأرنؤوط / عمر القيام | بيروت | 1417هـ - 1996م | مؤسسة الرسالة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0763IbnMuflihMaqdisi.AdabSharciyya.Shamela0021582-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0763IbnMuflihMaqdisi/0763IbnMuflihMaqdisi.AdabSharciyya/0763IbnMuflihMaqdisi.AdabSharciyya.Shamela0021582-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0763/0763IbnMuflihMaqdisi.AdabSharciyya.Shamela0021582-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0763IbnMuflihMaqdisi/0763IbnMuflihMaqdisi.AdabSharciyya/0763IbnMuflihMaqdisi.AdabSharciyya.Shamela0021582-ara1",
+      "size_bytes": 3292837,
+      "checksum_sha256": "75098a055ac156f6b55024b8540ec0ce2e1b232c0521dff1aa886faebf93d186",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عالم الكتب"
+    }
+  ]
+}

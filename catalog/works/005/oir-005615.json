@@ -1,0 +1,50 @@
+{
+  "id": "oir-005615",
+  "slug": "0911-suyuti-tiraz-fi-alghaz",
+  "title": {
+    "canonical": "Tiraz Fi Alghaz",
+    "ar": "الألغاز النحوية وهو الكتاب المسمى (الطراز في الألغاز)"
+  },
+  "author": {
+    "canonical": "Jalal al-Din al-Suyuti",
+    "ar": "جلال الدين السيوطي",
+    "tr": "Celâleddin es-Süyûtî"
+  },
+  "aliases": [],
+  "author_death_hijri": 911,
+  "author_death_ce": 1505,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "grammar",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0911Suyuti.TirazFiAlghaz.Shamela0029729-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0911Suyuti/0911Suyuti.TirazFiAlghaz/0911Suyuti.TirazFiAlghaz.Shamela0029729-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0911/0911Suyuti.TirazFiAlghaz.Shamela0029729-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0911Suyuti/0911Suyuti.TirazFiAlghaz/0911Suyuti.TirazFiAlghaz.Shamela0029729-ara1",
+      "size_bytes": 129041,
+      "checksum_sha256": "ab1ce3e8511fbad249a93ee903ca21c3be8983328baa341099b167a880ebc979",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "1422 هـ - 2003 م | المكتبة الأزهرية للثراث"
+    }
+  ]
+}

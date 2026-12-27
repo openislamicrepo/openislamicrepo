@@ -1,0 +1,48 @@
+{
+  "id": "oir-004502",
+  "slug": "0749-ibn-akfani-sinjari-wasaya-mulukiyya",
+  "title": {
+    "canonical": "Wasaya Mulukiyya"
+  },
+  "author": {
+    "canonical": "Ibn al-Akfani",
+    "ar": "ابن الأكفاني"
+  },
+  "aliases": [],
+  "author_death_hijri": 749,
+  "author_death_ce": 1348,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0749IbnAkfaniSinjari.WasayaMulukiyya.GVDB20220716-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0749IbnAkfaniSinjari/0749IbnAkfaniSinjari.WasayaMulukiyya/0749IbnAkfaniSinjari.WasayaMulukiyya.GVDB20220716-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0749/0749IbnAkfaniSinjari.WasayaMulukiyya.GVDB20220716-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0749IbnAkfaniSinjari/0749IbnAkfaniSinjari.WasayaMulukiyya/0749IbnAkfaniSinjari.WasayaMulukiyya.GVDB20220716-ara1.completed",
+      "size_bytes": 12154,
+      "checksum_sha256": "7cf49ad008ab90fd4985846c33ae87faf1ba10e533e9eed940d171e2b712bf78",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/470784046"
+    }
+  ]
+}

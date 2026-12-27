@@ -1,0 +1,49 @@
+{
+  "id": "oir-004680",
+  "slug": "0768-ibn-muhammad-taqi-din-balabakki-hadith",
+  "title": {
+    "canonical": "Hadith",
+    "ar": "حديث التقي بن المجد"
+  },
+  "author": {
+    "canonical": "Ibn Muhammad Taqi Din Balabakki",
+    "ar": "تقي الدين محمد بن محمد بن عيسى البعلبكي"
+  },
+  "aliases": [],
+  "author_death_hijri": 768,
+  "author_death_ce": 1367,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0768IbnMuhammadTaqiDinBaclabakki.Hadith.Shamela0009426-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0768IbnMuhammadTaqiDinBaclabakki/0768IbnMuhammadTaqiDinBaclabakki.Hadith/0768IbnMuhammadTaqiDinBaclabakki.Hadith.Shamela0009426-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0768/0768IbnMuhammadTaqiDinBaclabakki.Hadith.Shamela0009426-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0768IbnMuhammadTaqiDinBaclabakki/0768IbnMuhammadTaqiDinBaclabakki.Hadith/0768IbnMuhammadTaqiDinBaclabakki.Hadith.Shamela0009426-ara1",
+      "size_bytes": 6742,
+      "checksum_sha256": "b7d8506245d85c3bad984824c121b44cd879edd9d12cc62abc6214f8679e5742",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مكتبة العبيكان، الرياض"
+    }
+  ]
+}

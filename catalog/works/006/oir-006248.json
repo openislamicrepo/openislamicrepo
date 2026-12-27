@@ -1,0 +1,93 @@
+{
+  "id": "oir-006248",
+  "slug": "1119-ibn-masum-sulafa-asr",
+  "title": {
+    "canonical": "Sulafa Asr",
+    "ar": "سلافة العصر في محاسن الشعراء بكل مصر"
+  },
+  "author": {
+    "canonical": "Ibn Masum",
+    "ar": "صدر الدين المدني، علي بن أحمد بن محمد معصوم الحسني الحسيني"
+  },
+  "aliases": [],
+  "author_death_hijri": 1119,
+  "author_death_ce": 1707,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1119IbnMacsum.SulafaCasr.ShamAY0034642-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1119IbnMacsum/1119IbnMacsum.SulafaCasr/1119IbnMacsum.SulafaCasr.ShamAY0034642-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1119/1119IbnMacsum.SulafaCasr.ShamAY0034642-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1119IbnMacsum/1119IbnMacsum.SulafaCasr/1119IbnMacsum.SulafaCasr.ShamAY0034642-ara1.completed",
+      "size_bytes": 1647681,
+      "checksum_sha256": "a6178de6bb9828e40ba2d02aa43e3cf2327495d28bf02e2d1cd673be15a114c6",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://search.worldcat.org/en/title/235993681 | مكتبة الخانجي - مصر"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1119IbnMacsum.SulafaCasr.JK010298-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1119IbnMacsum/1119IbnMacsum.SulafaCasr/1119IbnMacsum.SulafaCasr.JK010298-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1119/1119IbnMacsum.SulafaCasr.JK010298-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1119IbnMacsum/1119IbnMacsum.SulafaCasr/1119IbnMacsum.SulafaCasr.JK010298-ara1",
+      "size_bytes": 1653172,
+      "checksum_sha256": "389ead6dcd51bf85b72d3b59b1608c60151469aa3166f597536551fdbc67c551",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1119IbnMacsum.SulafaCasr.Shamela0000298-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1119IbnMacsum/1119IbnMacsum.SulafaCasr/1119IbnMacsum.SulafaCasr.Shamela0000298-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1119/1119IbnMacsum.SulafaCasr.Shamela0000298-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1119IbnMacsum/1119IbnMacsum.SulafaCasr/1119IbnMacsum.SulafaCasr.Shamela0000298-ara1",
+      "size_bytes": 1654742,
+      "checksum_sha256": "83753d0e17bb9d61989b6e2bb58aafac33ca0477120c35dda7c6603df2a6e3fe",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

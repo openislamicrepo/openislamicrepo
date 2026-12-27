@@ -1,0 +1,73 @@
+{
+  "id": "oir-002465",
+  "slug": "0463-khatib-baghdadi-ghunyat-multamis",
+  "title": {
+    "canonical": "Ghunyat Multamis",
+    "ar": "غنية الملتمس ايضاح الملتبس"
+  },
+  "author": {
+    "canonical": "al-Khatib al-Baghdadi",
+    "ar": "الخطيب البغدادي",
+    "tr": "Hatîb el-Bağdâdî"
+  },
+  "aliases": [],
+  "author_death_hijri": 463,
+  "author_death_ce": 1071,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0463KhatibBaghdadi.GhunyatMultamis.Shamela0005777-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0463KhatibBaghdadi/0463KhatibBaghdadi.GhunyatMultamis/0463KhatibBaghdadi.GhunyatMultamis.Shamela0005777-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0463/0463KhatibBaghdadi.GhunyatMultamis.Shamela0005777-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0463KhatibBaghdadi/0463KhatibBaghdadi.GhunyatMultamis/0463KhatibBaghdadi.GhunyatMultamis.Shamela0005777-ara1.completed",
+      "size_bytes": 282279,
+      "checksum_sha256": "cc88d26c0a5eb122191770b4f8e61871cf3436f0cecb93df046ec47869409592",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/48048150 | د. يحيى بن عبد الله البكري الشهري | مكتبة الرشد - السعودية/ الرياض"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0463KhatibBaghdadi.GhunyatMultamis.JK007120-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0463KhatibBaghdadi/0463KhatibBaghdadi.GhunyatMultamis/0463KhatibBaghdadi.GhunyatMultamis.JK007120-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0463/0463KhatibBaghdadi.GhunyatMultamis.JK007120-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0463KhatibBaghdadi/0463KhatibBaghdadi.GhunyatMultamis/0463KhatibBaghdadi.GhunyatMultamis.JK007120-ara1",
+      "size_bytes": 298453,
+      "checksum_sha256": "9ab874266a29ff9175e06f8994e9da2112adbffec88b3cad02a142aa0299bbbe",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. يحيى بن عبد الله البكري الشهري | السعودية/ الرياض | 1422هـ - 2001م | مكتبة الرشد"
+    }
+  ]
+}

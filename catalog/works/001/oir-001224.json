@@ -1,0 +1,71 @@
+{
+  "id": "oir-001224",
+  "slug": "0330-ibn-muhammad-sulami-juz",
+  "title": {
+    "canonical": "Juz",
+    "ar": "جزء"
+  },
+  "author": {
+    "canonical": "Ibn Muhammad Sulami",
+    "ar": "أبو عمر عبد الله بن محمد بن أحمد بن عبد الوهاب"
+  },
+  "aliases": [],
+  "author_death_hijri": 330,
+  "author_death_ce": 942,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0330IbnMuhammadSulami.Juz.Shamela0009396-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0330IbnMuhammadSulami/0330IbnMuhammadSulami.Juz/0330IbnMuhammadSulami.Juz.Shamela0009396-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0330/0330IbnMuhammadSulami.Juz.Shamela0009396-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0330IbnMuhammadSulami/0330IbnMuhammadSulami.Juz/0330IbnMuhammadSulami.Juz.Shamela0009396-ara1.completed",
+      "size_bytes": 12978,
+      "checksum_sha256": "2cfbf5bbfa1e21c9190406ab6c386cb60fe5b5913ef6ac988534fe0aed3426b9",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "خلاف محمود عبد السميع | دار الكتب العلمية، بيروت - لبنان"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0330IbnMuhammadSulami.Juz.ShamAY0032829-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0330IbnMuhammadSulami/0330IbnMuhammadSulami.Juz/0330IbnMuhammadSulami.Juz.ShamAY0032829-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0330/0330IbnMuhammadSulami.Juz.ShamAY0032829-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0330IbnMuhammadSulami/0330IbnMuhammadSulami.Juz/0330IbnMuhammadSulami.Juz.ShamAY0032829-ara1",
+      "size_bytes": 11296,
+      "checksum_sha256": "85dd4e22869cb028bcc436731e32730242f8259d3840c1ca54fc462dfd2a9ac3",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

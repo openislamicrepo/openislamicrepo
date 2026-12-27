@@ -1,0 +1,70 @@
+{
+  "id": "oir-000196",
+  "slug": "0130-urwa-ibn-udhayna-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "ar": "ديوان عروة بن أذينة"
+  },
+  "author": {
+    "canonical": "Urwa Ibn Udhayna",
+    "ar": "عروة بن أذينة"
+  },
+  "aliases": [],
+  "author_death_hijri": 130,
+  "author_death_ce": 748,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0130CurwaIbnUdhayna.Diwan.JK007554-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0130CurwaIbnUdhayna/0130CurwaIbnUdhayna.Diwan/0130CurwaIbnUdhayna.Diwan.JK007554-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0130/0130CurwaIbnUdhayna.Diwan.JK007554-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0130CurwaIbnUdhayna/0130CurwaIbnUdhayna.Diwan/0130CurwaIbnUdhayna.Diwan.JK007554-ara1",
+      "size_bytes": 77279,
+      "checksum_sha256": "fa556bb8fac08d1c5320275ef712e3c3ead898851af6657bbf03c1abc84cc32a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0130CurwaIbnUdhayna.Diwan.ShamAY0037958-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0130CurwaIbnUdhayna/0130CurwaIbnUdhayna.Diwan/0130CurwaIbnUdhayna.Diwan.ShamAY0037958-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0130/0130CurwaIbnUdhayna.Diwan.ShamAY0037958-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0130CurwaIbnUdhayna/0130CurwaIbnUdhayna.Diwan/0130CurwaIbnUdhayna.Diwan.ShamAY0037958-ara1",
+      "size_bytes": 73071,
+      "checksum_sha256": "a8b07e876d86e50972f820d23d32c9e899f68fe7fbb8dfd7015d0c07757e140f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

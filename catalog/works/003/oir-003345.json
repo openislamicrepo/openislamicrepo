@@ -1,0 +1,48 @@
+{
+  "id": "oir-003345",
+  "slug": "0600-ibn-ibrahim-tiflisi-qanun-adab",
+  "title": {
+    "canonical": "Qanun Adab"
+  },
+  "author": {
+    "canonical": "Ibn Ibrahim Tiflisi"
+  },
+  "aliases": [],
+  "author_death_hijri": 600,
+  "author_death_ce": 1204,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0600IbnIbrahimTiflisi.QanunAdab.AOCP202502141220Vols-per1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0600IbnIbrahimTiflisi/0600IbnIbrahimTiflisi.QanunAdab/0600IbnIbrahimTiflisi.QanunAdab.AOCP202502141220Vols-per1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0600/0600IbnIbrahimTiflisi.QanunAdab.AOCP202502141220Vols-per1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0600IbnIbrahimTiflisi/0600IbnIbrahimTiflisi.QanunAdab/0600IbnIbrahimTiflisi.QanunAdab.AOCP202502141220Vols-per1",
+      "size_bytes": 2697219,
+      "checksum_sha256": "d8ef544e11c9a72d4f595f9406240b71c89fdb1d99683621705f3100b8abfb18",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://search.worldcat.org/title/21842325",
+      "uncorrected_ocr": true
+    }
+  ]
+}

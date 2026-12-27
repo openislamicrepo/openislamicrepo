@@ -1,0 +1,74 @@
+{
+  "id": "oir-000437",
+  "slug": "0243-hannad-ibn-sari-zuhd",
+  "title": {
+    "canonical": "Zuhd",
+    "ar": "الزهد لابن السري"
+  },
+  "author": {
+    "canonical": "Hannad Ibn Sari",
+    "ar": "هناد بن السري"
+  },
+  "aliases": [
+    "الزهد"
+  ],
+  "author_death_hijri": 243,
+  "author_death_ce": 857,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tasawwuf",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0243HannadIbnSari.Zuhd.JK000085-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0243HannadIbnSari/0243HannadIbnSari.Zuhd/0243HannadIbnSari.Zuhd.JK000085-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0243/0243HannadIbnSari.Zuhd.JK000085-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0243HannadIbnSari/0243HannadIbnSari.Zuhd/0243HannadIbnSari.Zuhd.JK000085-ara1",
+      "size_bytes": 616418,
+      "checksum_sha256": "dc36bac80f3e608289a546d260bddf456b2139e5a947f47cc8a3f2db2b765453",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الرحمن عبد الجبار الفريوائي | الكويت | 1406 | دار الخلفاء للكتاب الإسلامي"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0243HannadIbnSari.Zuhd.Shamela0013027-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0243HannadIbnSari/0243HannadIbnSari.Zuhd/0243HannadIbnSari.Zuhd.Shamela0013027-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0243/0243HannadIbnSari.Zuhd.Shamela0013027-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0243HannadIbnSari/0243HannadIbnSari.Zuhd/0243HannadIbnSari.Zuhd.Shamela0013027-ara1",
+      "size_bytes": 655609,
+      "checksum_sha256": "dbf61de0d1ae6bdb8967a28c3fbf1661fd0dd02be5819b0739d65075399ae54a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الرحمن عبد الجبار الفريوائي | دار الخلفاء للكتاب الإسلامي - الكويت"
+    }
+  ]
+}

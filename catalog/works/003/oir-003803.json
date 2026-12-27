@@ -1,0 +1,72 @@
+{
+  "id": "oir-003803",
+  "slug": "0665-abu-shama-rawdatayn",
+  "title": {
+    "canonical": "Rawdatayn",
+    "ar": "الروضتين في أخبار الدولتين النورية و الصلاحية"
+  },
+  "author": {
+    "canonical": "Abu Shama",
+    "ar": "أبو شامة"
+  },
+  "aliases": [],
+  "author_death_hijri": 665,
+  "author_death_ce": 1267,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0665AbuShama.Rawdatayn.Shamela0006631-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0665AbuShama/0665AbuShama.Rawdatayn/0665AbuShama.Rawdatayn.Shamela0006631-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0665/0665AbuShama.Rawdatayn.Shamela0006631-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0665AbuShama/0665AbuShama.Rawdatayn/0665AbuShama.Rawdatayn.Shamela0006631-ara1.mARkdown",
+      "size_bytes": 3101444,
+      "checksum_sha256": "5cb4840b1fe9b26afa9df447001cf61155679e01fbc7257ef07246e1ab5c10a0",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/956923950 | إبراهيم الزيبق | مؤسسة الرسالة - بيروت"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0665AbuShama.Rawdatayn.JK001290-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0665AbuShama/0665AbuShama.Rawdatayn/0665AbuShama.Rawdatayn.JK001290-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0665/0665AbuShama.Rawdatayn.JK001290-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0665AbuShama/0665AbuShama.Rawdatayn/0665AbuShama.Rawdatayn.JK001290-ara1",
+      "size_bytes": 3112274,
+      "checksum_sha256": "c73451db62e0ee76f2f1de4e8e2d3788ce049507a12e3ad3af2dd7f43ed5bfe4",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "إبراهيم الزيبق | بيروت | 1418هـ/ 1997م | مؤسسة الرسالة"
+    }
+  ]
+}

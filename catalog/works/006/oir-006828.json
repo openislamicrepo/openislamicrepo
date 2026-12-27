@@ -1,0 +1,48 @@
+{
+  "id": "oir-006828",
+  "slug": "1316-najib-haddad-tharat-arab",
+  "title": {
+    "canonical": "Tharat Arab",
+    "ar": "ثارات العرب: أدبية تاريخية غرامية تشخيصية"
+  },
+  "author": {
+    "canonical": "Najib Haddad",
+    "ar": "نجيب الحداد"
+  },
+  "aliases": [],
+  "author_death_hijri": 1316,
+  "author_death_ce": 1898,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1316NajibHaddad.TharatCarab.Hindawi040350828-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1316NajibHaddad/1316NajibHaddad.TharatCarab/1316NajibHaddad.TharatCarab.Hindawi040350828-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1316/1316NajibHaddad.TharatCarab.Hindawi040350828-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1316NajibHaddad/1316NajibHaddad.TharatCarab/1316NajibHaddad.TharatCarab.Hindawi040350828-ara1",
+      "size_bytes": 98546,
+      "checksum_sha256": "0cc3c352b3283f62fd132704d54738fadb5a4965c2427a2ad3e48162c3ddf150",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

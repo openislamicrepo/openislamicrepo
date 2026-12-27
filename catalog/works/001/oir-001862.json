@@ -1,0 +1,73 @@
+{
+  "id": "oir-001862",
+  "slug": "0405-hakim-naysaburi-madkhal-ila-iklil",
+  "title": {
+    "canonical": "Madkhal Ila Iklil",
+    "ar": "المدخل إلى كتاب الإكليل"
+  },
+  "author": {
+    "canonical": "al-Hakim al-Naysaburi",
+    "ar": "الحاكم النيسابوري",
+    "tr": "Hâkim en-Nîsâbûrî"
+  },
+  "aliases": [],
+  "author_death_hijri": 405,
+  "author_death_ce": 1014,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0405HakimNaysaburi.MadkhalIlaIklil.JK000804-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0405HakimNaysaburi/0405HakimNaysaburi.MadkhalIlaIklil/0405HakimNaysaburi.MadkhalIlaIklil.JK000804-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0405/0405HakimNaysaburi.MadkhalIlaIklil.JK000804-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0405HakimNaysaburi/0405HakimNaysaburi.MadkhalIlaIklil/0405HakimNaysaburi.MadkhalIlaIklil.JK000804-ara1",
+      "size_bytes": 78091,
+      "checksum_sha256": "c4074da6edb1ad7073c65ff9364ef2cc9eedda386587d911235a131748d87590",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. فؤاد عبد المنعم أحمد | الاسكندرية | دار الدعوة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0405HakimNaysaburi.MadkhalIlaIklil.Shamela0005997-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0405HakimNaysaburi/0405HakimNaysaburi.MadkhalIlaIklil/0405HakimNaysaburi.MadkhalIlaIklil.Shamela0005997-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0405/0405HakimNaysaburi.MadkhalIlaIklil.Shamela0005997-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0405HakimNaysaburi/0405HakimNaysaburi.MadkhalIlaIklil/0405HakimNaysaburi.MadkhalIlaIklil.Shamela0005997-ara1",
+      "size_bytes": 78247,
+      "checksum_sha256": "10752eddc41da219d7c29a0619f080a593072ce16347178038e1da8412a1515a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. فؤاد عبد المنعم أحمد | دار الدعوة - الاسكندرية"
+    }
+  ]
+}

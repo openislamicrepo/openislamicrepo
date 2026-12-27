@@ -1,0 +1,49 @@
+{
+  "id": "oir-007096",
+  "slug": "1345-ibn-jafar-kattani-risalat-musalsalat",
+  "title": {
+    "canonical": "Risalat Musalsalat",
+    "ar": "رسالة المسلسلات"
+  },
+  "author": {
+    "canonical": "Ibn Jafar al-Kattani",
+    "ar": "ابن جعفر الكتاني"
+  },
+  "aliases": [],
+  "author_death_hijri": 1345,
+  "author_death_ce": 1927,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1345IbnJacfarKattani.RisalatMusalsalat.Shamela0011781-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1345IbnJacfarKattani/1345IbnJacfarKattani.RisalatMusalsalat/1345IbnJacfarKattani.RisalatMusalsalat.Shamela0011781-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1345/1345IbnJacfarKattani.RisalatMusalsalat.Shamela0011781-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1345IbnJacfarKattani/1345IbnJacfarKattani.RisalatMusalsalat/1345IbnJacfarKattani.RisalatMusalsalat.Shamela0011781-ara1",
+      "size_bytes": 60351,
+      "checksum_sha256": "488d0f82191525e3700fc7febe70142d3cf1595e548c593ce4c909fcfa46540e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دار الكتب العلمية، بيروت - لبنان"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "oir-000258",
+  "slug": "0191-ibn-qasim-misri-majalis-ibn-qasim",
+  "title": {
+    "canonical": "Majalis Ibn Qasim",
+    "ar": "مجالس ابن القاسم التي سأل عنها مالكا رحمه الله"
+  },
+  "author": {
+    "canonical": "Ibn Qasim Misri",
+    "ar": "عبد الرحمن بن القاسم بن خالد بن جنادة العتقي المصري، أبو عبد الله"
+  },
+  "aliases": [],
+  "author_death_hijri": 191,
+  "author_death_ce": 807,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0191IbnQasimMisri.MajalisIbnQasim.Shamela0096602-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0191IbnQasimMisri/0191IbnQasimMisri.MajalisIbnQasim/0191IbnQasimMisri.MajalisIbnQasim.Shamela0096602-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0191/0191IbnQasimMisri.MajalisIbnQasim.Shamela0096602-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0191IbnQasimMisri/0191IbnQasimMisri.MajalisIbnQasim/0191IbnQasimMisri.MajalisIbnQasim.Shamela0096602-ara1",
+      "size_bytes": 62915,
+      "checksum_sha256": "2bc994b095af0a5b9a586745d489a1b619924ada3557f9befa345e7d5bdf3748",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مصطفى باحو"
+    }
+  ]
+}

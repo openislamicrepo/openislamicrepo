@@ -1,0 +1,96 @@
+{
+  "id": "oir-003071",
+  "slug": "0573-nashwan-himyari-shams-ulum",
+  "title": {
+    "canonical": "Shams Ulum",
+    "ar": "شمس العلوم ودواء كلام العرب من الكلوم"
+  },
+  "author": {
+    "canonical": "Nashwan al-Himyari",
+    "ar": "نشوان الحميري"
+  },
+  "aliases": [
+    "شمس العلوم ودواء كلام العرب من الكلوم لنشوان الحميري ج3 4 5"
+  ],
+  "author_death_hijri": 573,
+  "author_death_ce": 1178,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0573NashwanHimyari.ShamsCulum.Shamela0023358-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0573NashwanHimyari/0573NashwanHimyari.ShamsCulum/0573NashwanHimyari.ShamsCulum.Shamela0023358-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0573/0573NashwanHimyari.ShamsCulum.Shamela0023358-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0573NashwanHimyari/0573NashwanHimyari.ShamsCulum/0573NashwanHimyari.ShamsCulum.Shamela0023358-ara1",
+      "size_bytes": 7951845,
+      "checksum_sha256": "093172d269220a8d67d1307979c2e7355aa4ce049a172ee9e12b4fb2bc184d7a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د حسين بن عبد الله العمري - مطهر بن علي الإرياني - د يوسف محمد عبد الله | دار الفكر المعاصر (بيروت - لبنان)، دار الفكر (دمشق - سورية)"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0573NashwanHimyari.ShamsCulum.Masaha003682Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0573NashwanHimyari/0573NashwanHimyari.ShamsCulum/0573NashwanHimyari.ShamsCulum.Masaha003682Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0573/0573NashwanHimyari.ShamsCulum.Masaha003682Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0573NashwanHimyari/0573NashwanHimyari.ShamsCulum/0573NashwanHimyari.ShamsCulum.Masaha003682Vols-ara1",
+      "size_bytes": 12855331,
+      "checksum_sha256": "a834d68ff3116dec30aaa4fe27c4d709784b6905d554d682bdae9566c47e7c81",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "يوسف محمد عبد الله‌ | دار الفكر المعاصر‌"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0573NashwanHimyari.ShamsCulum.ShamIbadiyya0000880-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0573NashwanHimyari/0573NashwanHimyari.ShamsCulum/0573NashwanHimyari.ShamsCulum.ShamIbadiyya0000880-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0573/0573NashwanHimyari.ShamsCulum.ShamIbadiyya0000880-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0573NashwanHimyari/0573NashwanHimyari.ShamsCulum/0573NashwanHimyari.ShamsCulum.ShamIbadiyya0000880-ara1",
+      "size_bytes": 1605776,
+      "checksum_sha256": "3fa8aef8ac0be071be21a690908b944ab6652cfe67f4f5f7d81676d565e8a6d9",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "oir-003627",
+  "slug": "0643-diya-din-maqdisi-min-hadith-ibn-yazid-muqri",
+  "title": {
+    "canonical": "Min Hadith Ibn Yazid Muqri",
+    "ar": "من حديث عبد الله بن يزيد المقرىء"
+  },
+  "author": {
+    "canonical": "Diya al-Din al-Maqdisi",
+    "ar": "ضياء الدين المقدسي"
+  },
+  "aliases": [
+    "من حديث أبي عبد الرحمن عبد الله بن يزيد المقرئ مما وافق رواية الإمام أحمد بن حنبل في المسند"
+  ],
+  "author_death_hijri": 643,
+  "author_death_ce": 1245,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0643DiyaDinMaqdisi.MinHadithIbnYazidMuqri.Shamela0009624-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0643DiyaDinMaqdisi/0643DiyaDinMaqdisi.MinHadithIbnYazidMuqri/0643DiyaDinMaqdisi.MinHadithIbnYazidMuqri.Shamela0009624-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0643/0643DiyaDinMaqdisi.MinHadithIbnYazidMuqri.Shamela0009624-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0643DiyaDinMaqdisi/0643DiyaDinMaqdisi.MinHadithIbnYazidMuqri/0643DiyaDinMaqdisi.MinHadithIbnYazidMuqri.Shamela0009624-ara1",
+      "size_bytes": 75005,
+      "checksum_sha256": "73b4f0664473a5aea7ab5f90cf8840b8464baf58787ec292b121d04ecf08702f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عامر حسن صبري | دار البشائر الإسلامية، بيروت"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0643DiyaDinMaqdisi.MinHadithIbnYazidMuqri.Shamela0026733-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0643DiyaDinMaqdisi/0643DiyaDinMaqdisi.MinHadithIbnYazidMuqri/0643DiyaDinMaqdisi.MinHadithIbnYazidMuqri.Shamela0026733-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0643/0643DiyaDinMaqdisi.MinHadithIbnYazidMuqri.Shamela0026733-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0643DiyaDinMaqdisi/0643DiyaDinMaqdisi.MinHadithIbnYazidMuqri/0643DiyaDinMaqdisi.MinHadithIbnYazidMuqri.Shamela0026733-ara1",
+      "size_bytes": 76137,
+      "checksum_sha256": "27d61de17de727d718bc287f56763b3d37c53ffd9627f83df2e9ebac946dd316",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عامر حسن صبري | دار البشائر الإسلامية [ضمن سلسلة الأجزاء والكتب الحديثية (6)]"
+    }
+  ]
+}

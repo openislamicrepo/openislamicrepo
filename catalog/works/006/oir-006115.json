@@ -1,0 +1,72 @@
+{
+  "id": "oir-006115",
+  "slug": "1078-riyad-zadah-asma-kutub",
+  "title": {
+    "canonical": "Asma Kutub",
+    "ar": "أسماء الكتب"
+  },
+  "author": {
+    "canonical": "Riyad Zadah",
+    "ar": "عبد اللطيف بن محمد رياض زادة"
+  },
+  "aliases": [],
+  "author_death_hijri": 1078,
+  "author_death_ce": 1667,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "bibliography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1078RiyadZadah.AsmaKutub.Shamela0010734-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1078RiyadZadah/1078RiyadZadah.AsmaKutub/1078RiyadZadah.AsmaKutub.Shamela0010734-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1078/1078RiyadZadah.AsmaKutub.Shamela0010734-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1078RiyadZadah/1078RiyadZadah.AsmaKutub/1078RiyadZadah.AsmaKutub.Shamela0010734-ara1.completed",
+      "size_bytes": 363560,
+      "checksum_sha256": "ce8c9f29b7690bcba6b3d761e79e92d61e48eb75e93eaa6131839d335ca50fce",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/4771018292 | د. محمد التونجي | دار الفكر - دمشق/ سورية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1078RiyadZadah.AsmaKutub.JK001121-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1078RiyadZadah/1078RiyadZadah.AsmaKutub/1078RiyadZadah.AsmaKutub.JK001121-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1078/1078RiyadZadah.AsmaKutub.JK001121-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1078RiyadZadah/1078RiyadZadah.AsmaKutub/1078RiyadZadah.AsmaKutub.JK001121-ara1",
+      "size_bytes": 356440,
+      "checksum_sha256": "3059e173ea6ce47604d0a8a06406b18b528e8774e77acc022f0e8f409ced6504",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. محمد التونجي | دمشق/ سورية | 1403هـ/ 1983م | دار الفكر"
+    }
+  ]
+}

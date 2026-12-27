@@ -1,0 +1,72 @@
+{
+  "id": "oir-002765",
+  "slug": "0510-ibn-masud-baghawi-sharh-sunna",
+  "title": {
+    "canonical": "Sharh Sunna",
+    "ar": "شرح السنة"
+  },
+  "author": {
+    "canonical": "Ibn Masud Baghawi",
+    "ar": "محيي السنة، أبو محمد الحسين بن مسعود بن محمد بن الفراء البغوي الشافعي"
+  },
+  "aliases": [],
+  "author_death_hijri": 510,
+  "author_death_ce": 1116,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith-commentary",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0510IbnMascudBaghawi.SharhSunna.JK009152-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0510IbnMascudBaghawi/0510IbnMascudBaghawi.SharhSunna/0510IbnMascudBaghawi.SharhSunna.JK009152-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0510/0510IbnMascudBaghawi.SharhSunna.JK009152-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0510IbnMascudBaghawi/0510IbnMascudBaghawi.SharhSunna/0510IbnMascudBaghawi.SharhSunna.JK009152-ara1",
+      "size_bytes": 7747006,
+      "checksum_sha256": "1983f3dcc93437c0bf9f133ca8101a425f12eef62267e21a6c0cb5bb1e961b09",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "شعيب الأرناؤوط - محمد زهير الشاويش | دمشق _ بيروت | 1403هـ - 1983م | المكتب الإسلامي"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0510IbnMascudBaghawi.SharhSunna.Shamela0007891-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0510IbnMascudBaghawi/0510IbnMascudBaghawi.SharhSunna/0510IbnMascudBaghawi.SharhSunna.Shamela0007891-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0510/0510IbnMascudBaghawi.SharhSunna.Shamela0007891-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0510IbnMascudBaghawi/0510IbnMascudBaghawi.SharhSunna/0510IbnMascudBaghawi.SharhSunna.Shamela0007891-ara1",
+      "size_bytes": 7776101,
+      "checksum_sha256": "272d387f4287f718247a8329c7a620e1fd1320e6d2539d004f0c1b5ca02cfb25",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "شعيب الأرنؤوط-محمد زهير الشاويش | المكتب الإسلامي - دمشق، بيروت"
+    }
+  ]
+}

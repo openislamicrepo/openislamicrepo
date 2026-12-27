@@ -1,0 +1,74 @@
+{
+  "id": "oir-001245",
+  "slug": "0334-ibn-husayn-khiraqi-mukhtasar-min-masail-ibn-hanbal",
+  "title": {
+    "canonical": "Mukhtasar Min Masail Ibn Hanbal",
+    "ar": "مختصر الخرقي"
+  },
+  "author": {
+    "canonical": "Ibn Husayn Khiraqi",
+    "ar": "أبو القاسم عمر بن الحسين الخرقي"
+  },
+  "aliases": [
+    "متن الخرقى على مذهب ابي عبد الله أحمد بن حنبل الشيباني"
+  ],
+  "author_death_hijri": 334,
+  "author_death_ce": 946,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0334IbnHusaynKhiraqi.MukhtasarMinMasailIbnHanbal.JK000428-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0334IbnHusaynKhiraqi/0334IbnHusaynKhiraqi.MukhtasarMinMasailIbnHanbal/0334IbnHusaynKhiraqi.MukhtasarMinMasailIbnHanbal.JK000428-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0334/0334IbnHusaynKhiraqi.MukhtasarMinMasailIbnHanbal.JK000428-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0334IbnHusaynKhiraqi/0334IbnHusaynKhiraqi.MukhtasarMinMasailIbnHanbal/0334IbnHusaynKhiraqi.MukhtasarMinMasailIbnHanbal.JK000428-ara1",
+      "size_bytes": 293125,
+      "checksum_sha256": "05fda78b364ed99c031283340a44f0ddbcbf251bfa0f9d80a5b0f6a15a9313b7",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "زهير الشاويش | بيروت | 1403 | المكتب الإسلامي"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0334IbnHusaynKhiraqi.MukhtasarMinMasailIbnHanbal.Shamela0002977-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0334IbnHusaynKhiraqi/0334IbnHusaynKhiraqi.MukhtasarMinMasailIbnHanbal/0334IbnHusaynKhiraqi.MukhtasarMinMasailIbnHanbal.Shamela0002977-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0334/0334IbnHusaynKhiraqi.MukhtasarMinMasailIbnHanbal.Shamela0002977-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0334IbnHusaynKhiraqi/0334IbnHusaynKhiraqi.MukhtasarMinMasailIbnHanbal/0334IbnHusaynKhiraqi.MukhtasarMinMasailIbnHanbal.Shamela0002977-ara1",
+      "size_bytes": 285590,
+      "checksum_sha256": "57e941c895d909b7562433ef994a713689e3349f1ce49935e85b513e7ac459b8",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دار الصحابة للتراث"
+    }
+  ]
+}

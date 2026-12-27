@@ -1,0 +1,48 @@
+{
+  "id": "oir-006295",
+  "slug": "1144-ibn-zikri-fasi-sharh-nasiha",
+  "title": {
+    "canonical": "Sharh Nasiha"
+  },
+  "author": {
+    "canonical": "Muhammad ibn Abd al-Rahman Ibn Zikri al-Fasi",
+    "ar": "محمد بن عبد الرحمن ابن زكري الفاسي"
+  },
+  "aliases": [],
+  "author_death_hijri": 1144,
+  "author_death_ce": 1732,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1144IbnZikriFasi.SharhNasiha.AOCP20251104145Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1144IbnZikriFasi/1144IbnZikriFasi.SharhNasiha/1144IbnZikriFasi.SharhNasiha.AOCP20251104145Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1144/1144IbnZikriFasi.SharhNasiha.AOCP20251104145Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1144IbnZikriFasi/1144IbnZikriFasi.SharhNasiha/1144IbnZikriFasi.SharhNasiha.AOCP20251104145Vols-ara1",
+      "size_bytes": 2784873,
+      "checksum_sha256": "37acd789d310440fe33a86fab7474e86b5c74c23e8094c3a1bb65a085ae41982",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "uncorrected_ocr": true
+    }
+  ]
+}

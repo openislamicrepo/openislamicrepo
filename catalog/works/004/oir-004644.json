@@ -1,0 +1,49 @@
+{
+  "id": "oir-004644",
+  "slug": "0762-mughultay-ibn-qilij-ishara-ila-sira",
+  "title": {
+    "canonical": "Ishara Ila Sira",
+    "ar": "الإشارة إلى سيرة المصطفى وتاريخ من بعده من الخلفا"
+  },
+  "author": {
+    "canonical": "Mughultay ibn Qilij",
+    "ar": "مغلطاي ابن قليج"
+  },
+  "aliases": [],
+  "author_death_hijri": 762,
+  "author_death_ce": 1361,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "sira",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0762MughultayIbnQilij.IsharaIlaSira.Sham19Y0122236-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0762MughultayIbnQilij/0762MughultayIbnQilij.IsharaIlaSira/0762MughultayIbnQilij.IsharaIlaSira.Sham19Y0122236-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0762/0762MughultayIbnQilij.IsharaIlaSira.Sham19Y0122236-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0762MughultayIbnQilij/0762MughultayIbnQilij.IsharaIlaSira/0762MughultayIbnQilij.IsharaIlaSira.Sham19Y0122236-ara1",
+      "size_bytes": 292857,
+      "checksum_sha256": "5ebfab4fd0187deecf5a44dd9e51fda127560c17f668d25c8108b237eeff1620",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد نظام الدين الفتيح | الأولى، 1416 ه - 1996 م | دار القلم - دمشق، الدار الشامية - بيروت"
+    }
+  ]
+}

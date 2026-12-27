@@ -1,0 +1,49 @@
+{
+  "id": "oir-003830",
+  "slug": "0672-ibn-malik-ajwiba-ala-masail-nawawi",
+  "title": {
+    "canonical": "Ajwiba Ala Masail Nawawi",
+    "ar": "أجوبة على مسائل سألها النووي في ألفاظ من الحديث"
+  },
+  "author": {
+    "canonical": "Ibn Malik",
+    "ar": "جمال الدين أبي عبد الله محمد بن عبد الله بن محمد بن عبد الله بن مالك الطاعي الجياني"
+  },
+  "aliases": [],
+  "author_death_hijri": 672,
+  "author_death_ce": 1274,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith-commentary",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0672IbnMalik.AjwibaCalaMasailNawawi.ShamAY0035977-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0672IbnMalik/0672IbnMalik.AjwibaCalaMasailNawawi/0672IbnMalik.AjwibaCalaMasailNawawi.ShamAY0035977-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0672/0672IbnMalik.AjwibaCalaMasailNawawi.ShamAY0035977-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0672IbnMalik/0672IbnMalik.AjwibaCalaMasailNawawi/0672IbnMalik.AjwibaCalaMasailNawawi.ShamAY0035977-ara1",
+      "size_bytes": 25101,
+      "checksum_sha256": "dc9a1114a5cc7a63ecc3c9592cb4cc0255845dfa8609c14311dad94f2bfaea01",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "يوسف العيساوي"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "oir-000152",
+  "slug": "0024-tumadir-bin-amr-khansa-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "ar": "ديوان الخنساء"
+  },
+  "author": {
+    "canonical": "Tumadir Bin Amr Khansa",
+    "ar": "الخنساء"
+  },
+  "aliases": [],
+  "author_death_hijri": 24,
+  "author_death_ce": 645,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0024TumadirBinCamrKhansa.Diwan.JK007532-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0024TumadirBinCamrKhansa/0024TumadirBinCamrKhansa.Diwan/0024TumadirBinCamrKhansa.Diwan.JK007532-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0024/0024TumadirBinCamrKhansa.Diwan.JK007532-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0024TumadirBinCamrKhansa/0024TumadirBinCamrKhansa.Diwan/0024TumadirBinCamrKhansa.Diwan.JK007532-ara1",
+      "size_bytes": 91657,
+      "checksum_sha256": "7e88188991f8468e5047da9f3db49f28dcfd257deb98ce51b100baec2f11d664",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0024TumadirBinCamrKhansa.Diwan.ShamAY0037828-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0024TumadirBinCamrKhansa/0024TumadirBinCamrKhansa.Diwan/0024TumadirBinCamrKhansa.Diwan.ShamAY0037828-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0024/0024TumadirBinCamrKhansa.Diwan.ShamAY0037828-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0024TumadirBinCamrKhansa/0024TumadirBinCamrKhansa.Diwan/0024TumadirBinCamrKhansa.Diwan.ShamAY0037828-ara1",
+      "size_bytes": 89669,
+      "checksum_sha256": "b42418b69e9ad9675ad270a17c71e666ea38436457b5f4f67ee418d3bab137b2",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

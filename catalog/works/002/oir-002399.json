@@ -1,0 +1,75 @@
+{
+  "id": "oir-002399",
+  "slug": "0458-bayhaqi-zuhd-kabir",
+  "title": {
+    "canonical": "Zuhd Kabir",
+    "ar": "الزهد الكبير"
+  },
+  "author": {
+    "canonical": "Ahmad ibn al-Husayn al-Bayhaqi",
+    "ar": "أحمد بن الحسين البيهقي",
+    "tr": "İmam Beyhakî"
+  },
+  "aliases": [
+    "كتاب الزهد الكبير"
+  ],
+  "author_death_hijri": 458,
+  "author_death_ce": 1066,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tasawwuf",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0458Bayhaqi.ZuhdKabir.JK001288-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0458Bayhaqi/0458Bayhaqi.ZuhdKabir/0458Bayhaqi.ZuhdKabir.JK001288-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0458/0458Bayhaqi.ZuhdKabir.JK001288-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0458Bayhaqi/0458Bayhaqi.ZuhdKabir/0458Bayhaqi.ZuhdKabir.JK001288-ara1.completed",
+      "size_bytes": 547038,
+      "checksum_sha256": "73b7353948dbc8333ea7f2190b259d8c26790ee4dd1fb71017c2f14363db29b5",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/4771214603 (1996 reprint) | عامر أحمد حيدر | بيروت | 1996 | مؤسسة الكتب الثقافية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0458Bayhaqi.ZuhdKabir.Shamela0013025-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0458Bayhaqi/0458Bayhaqi.ZuhdKabir/0458Bayhaqi.ZuhdKabir.Shamela0013025-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0458/0458Bayhaqi.ZuhdKabir.Shamela0013025-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0458Bayhaqi/0458Bayhaqi.ZuhdKabir/0458Bayhaqi.ZuhdKabir.Shamela0013025-ara1",
+      "size_bytes": 582005,
+      "checksum_sha256": "98c306be736386fa79c18bc03b9798f0ecee00a1ef18439850a417a8d9095536",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عامر أحمد حيدر | مؤسسة الكتب الثقافية - بيروت"
+    }
+  ]
+}

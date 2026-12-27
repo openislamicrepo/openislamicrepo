@@ -1,0 +1,49 @@
+{
+  "id": "oir-003604",
+  "slug": "0643-diya-din-maqdisi-ahadith-sahiha-mimma-rawahu-muslim",
+  "title": {
+    "canonical": "Ahadith Sahiha Mimma Rawahu Muslim",
+    "ar": "أحاديث صحيحة مما رواه مسلم بن الحجاج بين المصطفى وبينه تسعة نفر لضياء الدين المقدسي"
+  },
+  "author": {
+    "canonical": "Diya al-Din al-Maqdisi",
+    "ar": "ضياء الدين المقدسي"
+  },
+  "aliases": [],
+  "author_death_hijri": 643,
+  "author_death_ce": 1245,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0643DiyaDinMaqdisi.AhadithSahihaMimmaRawahuMuslim.Shamela0029428-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0643DiyaDinMaqdisi/0643DiyaDinMaqdisi.AhadithSahihaMimmaRawahuMuslim/0643DiyaDinMaqdisi.AhadithSahihaMimmaRawahuMuslim.Shamela0029428-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0643/0643DiyaDinMaqdisi.AhadithSahihaMimmaRawahuMuslim.Shamela0029428-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0643DiyaDinMaqdisi/0643DiyaDinMaqdisi.AhadithSahihaMimmaRawahuMuslim/0643DiyaDinMaqdisi.AhadithSahihaMimmaRawahuMuslim.Shamela0029428-ara1",
+      "size_bytes": 15743,
+      "checksum_sha256": "ee11196a78ef81dac2247e36cbb415634f22224711cd6da83dc8ec6119fa01e8",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد مطيع الحافظ | دار البشائر الإسلامية - بيروت"
+    }
+  ]
+}

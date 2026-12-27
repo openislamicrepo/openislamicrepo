@@ -1,0 +1,97 @@
+{
+  "id": "oir-001761",
+  "slug": "0393-ibn-hammad-jawhari-sihah-taj-lugha",
+  "title": {
+    "canonical": "Sihah Taj Lugha",
+    "ar": "الصحاح‌ تاج اللغة و صحاح العربية‌‌"
+  },
+  "author": {
+    "canonical": "Ibn Hammad Jawhari",
+    "ar": "أبو نصر إسماعيل بن حماد الجوهري الفارابي"
+  },
+  "aliases": [
+    "الصحاح"
+  ],
+  "author_death_hijri": 393,
+  "author_death_ce": 1003,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "lexicography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0393IbnHammadJawhari.SihahTajLugha.Masaha000955Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0393IbnHammadJawhari/0393IbnHammadJawhari.SihahTajLugha/0393IbnHammadJawhari.SihahTajLugha.Masaha000955Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0393/0393IbnHammadJawhari.SihahTajLugha.Masaha000955Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0393IbnHammadJawhari/0393IbnHammadJawhari.SihahTajLugha/0393IbnHammadJawhari.SihahTajLugha.Masaha000955Vols-ara1",
+      "size_bytes": 5437564,
+      "checksum_sha256": "d01ddbf13c54a6381189cbe70bb6767a302e12fcd76e53f9710b679588517b17",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دار العلم للملايين"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0393IbnHammadJawhari.SihahTajLugha.Shamela0023235-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0393IbnHammadJawhari/0393IbnHammadJawhari.SihahTajLugha/0393IbnHammadJawhari.SihahTajLugha.Shamela0023235-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0393/0393IbnHammadJawhari.SihahTajLugha.Shamela0023235-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0393IbnHammadJawhari/0393IbnHammadJawhari.SihahTajLugha/0393IbnHammadJawhari.SihahTajLugha.Shamela0023235-ara1",
+      "size_bytes": 5501164,
+      "checksum_sha256": "f8d6b52d65c8b1f0c58e0cbdcd1e4463770f51eeea27e0211bf7d1acd35a89bc",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أحمد عبد الغفور عطار | دار العلم للملايين - بيروت"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0393IbnHammadJawhari.SihahTajLugha.Shia003906Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0393IbnHammadJawhari/0393IbnHammadJawhari.SihahTajLugha/0393IbnHammadJawhari.SihahTajLugha.Shia003906Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0393/0393IbnHammadJawhari.SihahTajLugha.Shia003906Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0393IbnHammadJawhari/0393IbnHammadJawhari.SihahTajLugha/0393IbnHammadJawhari.SihahTajLugha.Shia003906Vols-ara1",
+      "size_bytes": 6287952,
+      "checksum_sha256": "3004cafe1863140dd85bc15f41cc5f2ea486ce9fb851e6189bf9b46a2072d77a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أحمد عبد الغفور العطار | 1407 - 1987 م"
+    }
+  ]
+}

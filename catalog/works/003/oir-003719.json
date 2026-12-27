@@ -1,0 +1,92 @@
+{
+  "id": "oir-003719",
+  "slug": "0656-ibn-abi-hadid-rawda-mukhtara",
+  "title": {
+    "canonical": "Rawda Mukhtara",
+    "ar": "الروضة المختارة"
+  },
+  "author": {
+    "canonical": "Ibn Abi al-Hadid",
+    "ar": "ابن أبي الحديد"
+  },
+  "aliases": [],
+  "author_death_hijri": 656,
+  "author_death_ce": 1258,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "sira",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0656IbnAbiHadid.RawdaMukhtara.Zaydiyya0000036-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0656IbnAbiHadid/0656IbnAbiHadid.RawdaMukhtara/0656IbnAbiHadid.RawdaMukhtara.Zaydiyya0000036-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0656/0656IbnAbiHadid.RawdaMukhtara.Zaydiyya0000036-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0656IbnAbiHadid/0656IbnAbiHadid.RawdaMukhtara/0656IbnAbiHadid.RawdaMukhtara.Zaydiyya0000036-ara1",
+      "size_bytes": 87647,
+      "checksum_sha256": "0b4f9d34b45a0d0a637381296d95b20c0986b874850dbb9a0e67fdfe8d8bcf45",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0656IbnAbiHadid.RawdaMukhtara.Masaha001700-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0656IbnAbiHadid/0656IbnAbiHadid.RawdaMukhtara/0656IbnAbiHadid.RawdaMukhtara.Masaha001700-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0656/0656IbnAbiHadid.RawdaMukhtara.Masaha001700-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0656IbnAbiHadid/0656IbnAbiHadid.RawdaMukhtara/0656IbnAbiHadid.RawdaMukhtara.Masaha001700-ara1",
+      "size_bytes": 359421,
+      "checksum_sha256": "af665611270f2fa9cda172c7c47de6f49bb3b38ac3324301e552ba6f98a177a0",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0656IbnAbiHadid.RawdaMukhtara.Shia003703-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0656IbnAbiHadid/0656IbnAbiHadid.RawdaMukhtara/0656IbnAbiHadid.RawdaMukhtara.Shia003703-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0656/0656IbnAbiHadid.RawdaMukhtara.Shia003703-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0656IbnAbiHadid/0656IbnAbiHadid.RawdaMukhtara/0656IbnAbiHadid.RawdaMukhtara.Shia003703-ara1",
+      "size_bytes": 193055,
+      "checksum_sha256": "759ec71008f8cf22a7e16453044fb0438d4fceaed5398ffb4b861bbb8b8312e3",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

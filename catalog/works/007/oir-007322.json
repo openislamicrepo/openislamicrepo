@@ -1,0 +1,49 @@
+{
+  "id": "oir-007322",
+  "slug": "1362-abd-rahman-ibn-dirham-nuzhat-absar",
+  "title": {
+    "canonical": "Nuzhat Absar",
+    "ar": "نزهة الأبصار بطرائف الأخبار والأشعار"
+  },
+  "author": {
+    "canonical": "Abd Rahman Ibn Dirham",
+    "ar": "عبد الرحمن بن عبد الله بن أحمد بن درهم"
+  },
+  "aliases": [],
+  "author_death_hijri": 1362,
+  "author_death_ce": 1943,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1362CabdRahmanIbnDirham.NuzhatAbsar.ShamAY0005375-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1362CabdRahmanIbnDirham/1362CabdRahmanIbnDirham.NuzhatAbsar/1362CabdRahmanIbnDirham.NuzhatAbsar.ShamAY0005375-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1362/1362CabdRahmanIbnDirham.NuzhatAbsar.ShamAY0005375-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1362CabdRahmanIbnDirham/1362CabdRahmanIbnDirham.NuzhatAbsar/1362CabdRahmanIbnDirham.NuzhatAbsar.ShamAY0005375-ara1",
+      "size_bytes": 1930907,
+      "checksum_sha256": "39c6c35c24373e53ecba402b3dc4999cb26b28905550bde5540ebb077be95d12",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دار العباد - بيروت"
+    }
+  ]
+}

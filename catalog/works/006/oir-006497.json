@@ -1,0 +1,74 @@
+{
+  "id": "oir-006497",
+  "slug": "1221-ibn-muhammad-bujayrimi-misri-tajrid-li-naf-abid",
+  "title": {
+    "canonical": "Tajrid Li Naf Abid",
+    "ar": "حاشية البجيرمي على شرح منهج الطلاب (التجريد لنفع العبيد)"
+  },
+  "author": {
+    "canonical": "Ibn Muhammad Bujayrimi Misri",
+    "ar": "سليمان بن محمد بن عمر البجيرمي المصري الشافعي"
+  },
+  "aliases": [
+    "التجريد لنفع العبيد = حاشية البجيرمي على شرح المنهج (منهج الطلاب اختصره زكريا الأنصاري من منهاج الطالبين للنووي ثم شرحه في شرح منهج الطلاب)"
+  ],
+  "author_death_hijri": 1221,
+  "author_death_ce": 1806,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1221IbnMuhammadBujayrimiMisri.TajridLiNafcCabid.JK000208-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1221IbnMuhammadBujayrimiMisri/1221IbnMuhammadBujayrimiMisri.TajridLiNafcCabid/1221IbnMuhammadBujayrimiMisri.TajridLiNafcCabid.JK000208-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1221/1221IbnMuhammadBujayrimiMisri.TajridLiNafcCabid.JK000208-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1221IbnMuhammadBujayrimiMisri/1221IbnMuhammadBujayrimiMisri.TajridLiNafcCabid/1221IbnMuhammadBujayrimiMisri.TajridLiNafcCabid.JK000208-ara1",
+      "size_bytes": 13404774,
+      "checksum_sha256": "ff0a5ea294fa1633031fa891196d662e3f4645a9e7c4a210d64a141a14d2d308",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "ديار بكر - تركيا | المكتبة الإسلامية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1221IbnMuhammadBujayrimiMisri.TajridLiNafcCabid.Shamela0021603-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1221IbnMuhammadBujayrimiMisri/1221IbnMuhammadBujayrimiMisri.TajridLiNafcCabid/1221IbnMuhammadBujayrimiMisri.TajridLiNafcCabid.Shamela0021603-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1221/1221IbnMuhammadBujayrimiMisri.TajridLiNafcCabid.Shamela0021603-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1221IbnMuhammadBujayrimiMisri/1221IbnMuhammadBujayrimiMisri.TajridLiNafcCabid/1221IbnMuhammadBujayrimiMisri.TajridLiNafcCabid.Shamela0021603-ara1",
+      "size_bytes": 13384159,
+      "checksum_sha256": "98518b5b6f31dcb15477796c615456f1215306b228991ae3094d6e0ceef33d63",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "1369هـ - 1950م | مطبعة الحلبي"
+    }
+  ]
+}

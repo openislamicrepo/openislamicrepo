@@ -1,0 +1,73 @@
+{
+  "id": "oir-002467",
+  "slug": "0463-khatib-baghdadi-ihtijaj-bi-shafii",
+  "title": {
+    "canonical": "Ihtijaj Bi Shafii",
+    "ar": "مسألة الاحتجاج بالشافعي"
+  },
+  "author": {
+    "canonical": "al-Khatib al-Baghdadi",
+    "ar": "الخطيب البغدادي",
+    "tr": "Hatîb el-Bağdâdî"
+  },
+  "aliases": [],
+  "author_death_hijri": 463,
+  "author_death_ce": 1071,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0463KhatibBaghdadi.IhtijajBiShafici.JK000275-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0463KhatibBaghdadi/0463KhatibBaghdadi.IhtijajBiShafici/0463KhatibBaghdadi.IhtijajBiShafici.JK000275-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0463/0463KhatibBaghdadi.IhtijajBiShafici.JK000275-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0463KhatibBaghdadi/0463KhatibBaghdadi.IhtijajBiShafici/0463KhatibBaghdadi.IhtijajBiShafici.JK000275-ara1",
+      "size_bytes": 66345,
+      "checksum_sha256": "e826cef2d7083719bd779a843e867fbf055ac154ed33dd5eeee0960de8e05f09",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "خليل إبراهيم ملا خاطر | باكستان | المكتبة الأثرية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0463KhatibBaghdadi.IhtijajBiShafici.Shamela0006353-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0463KhatibBaghdadi/0463KhatibBaghdadi.IhtijajBiShafici/0463KhatibBaghdadi.IhtijajBiShafici.Shamela0006353-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0463/0463KhatibBaghdadi.IhtijajBiShafici.Shamela0006353-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0463KhatibBaghdadi/0463KhatibBaghdadi.IhtijajBiShafici/0463KhatibBaghdadi.IhtijajBiShafici.Shamela0006353-ara1",
+      "size_bytes": 66432,
+      "checksum_sha256": "d0658628228c08384bec7c33907fca4aad08e3dc99a8653ee380805791d228b3",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "خليل إبراهيم ملا خاطر | المكتبة الأثرية - باكستان"
+    }
+  ]
+}

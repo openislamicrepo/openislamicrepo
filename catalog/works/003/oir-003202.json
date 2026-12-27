@@ -1,0 +1,49 @@
+{
+  "id": "oir-003202",
+  "slug": "0595-ibn-abd-qadir-baghdadi-jilani-arbauna-jilaniyya",
+  "title": {
+    "canonical": "Arbauna Jilaniyya",
+    "ar": "الأربعون الكيلانية"
+  },
+  "author": {
+    "canonical": "Ibn Abd Qadir Baghdadi Jilani",
+    "ar": "عبد الرزاق بن عبد القادر الكيلاني، البغدادي، الحلبي، تاج الدين، أبو الفرج"
+  },
+  "aliases": [],
+  "author_death_hijri": 595,
+  "author_death_ce": 1199,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0595IbnCabdQadirBaghdadiJilani.ArbacunaJilaniyya.Shamela0006439-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0595IbnCabdQadirBaghdadiJilani/0595IbnCabdQadirBaghdadiJilani.ArbacunaJilaniyya/0595IbnCabdQadirBaghdadiJilani.ArbacunaJilaniyya.Shamela0006439-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0595/0595IbnCabdQadirBaghdadiJilani.ArbacunaJilaniyya.Shamela0006439-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0595IbnCabdQadirBaghdadiJilani/0595IbnCabdQadirBaghdadiJilani.ArbacunaJilaniyya/0595IbnCabdQadirBaghdadiJilani.ArbacunaJilaniyya.Shamela0006439-ara1",
+      "size_bytes": 48596,
+      "checksum_sha256": "57c5571ef2c449f366b44e9c309dfb0307d1626a22b8c9f976bfbc51ecdba963",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "زهير الشاويش | المكتب الإسلامي"
+    }
+  ]
+}

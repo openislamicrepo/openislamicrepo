@@ -1,0 +1,96 @@
+{
+  "id": "oir-002431",
+  "slug": "0460-shaykh-tusi-tibyan",
+  "title": {
+    "canonical": "Tibyan",
+    "ar": "التبيان الجامع لعلوم القرآن"
+  },
+  "author": {
+    "canonical": "al-Shaykh al-Tusi",
+    "ar": "الشيخ الطوسي"
+  },
+  "aliases": [
+    "التبيان",
+    "التبيان في تفسير القرآن - الشيخ الطوسي"
+  ],
+  "author_death_hijri": 460,
+  "author_death_ce": 1068,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tafsir",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0460ShaykhTusi.Tibyan.Tafsir04039-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0460ShaykhTusi/0460ShaykhTusi.Tibyan/0460ShaykhTusi.Tibyan.Tafsir04039-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0460/0460ShaykhTusi.Tibyan.Tafsir04039-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0460ShaykhTusi/0460ShaykhTusi.Tibyan/0460ShaykhTusi.Tibyan.Tafsir04039-ara1",
+      "size_bytes": 11067289,
+      "checksum_sha256": "2d2f7d2580943709fdac7f59924a1b8ba9996c10529cc07483e3b628f2d59384",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0460ShaykhTusi.Tibyan.Shia002341Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0460ShaykhTusi/0460ShaykhTusi.Tibyan/0460ShaykhTusi.Tibyan.Shia002341Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0460/0460ShaykhTusi.Tibyan.Shia002341Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0460ShaykhTusi/0460ShaykhTusi.Tibyan/0460ShaykhTusi.Tibyan.Shia002341Vols-ara1",
+      "size_bytes": 12781666,
+      "checksum_sha256": "1d07907a012421b00d03553f5fa8d560399a5f5e520c6ff32448520a895a4fac",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "تحقيق وتصحيح : أحمد حبيب قصير العاملي | رمضان المبارك 1409"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0460ShaykhTusi.Tibyan.Zaydiyya0000279-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0460ShaykhTusi/0460ShaykhTusi.Tibyan/0460ShaykhTusi.Tibyan.Zaydiyya0000279-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0460/0460ShaykhTusi.Tibyan.Zaydiyya0000279-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0460ShaykhTusi/0460ShaykhTusi.Tibyan/0460ShaykhTusi.Tibyan.Zaydiyya0000279-ara1",
+      "size_bytes": 12790300,
+      "checksum_sha256": "d890f624d745fa913472b30313b0c46230f21f3abbc5507c4baf81f88d450618",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

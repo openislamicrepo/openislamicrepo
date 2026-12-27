@@ -1,0 +1,49 @@
+{
+  "id": "oir-000688",
+  "slug": "0276-ibn-hazim-ghifari-musnad-ghifari",
+  "title": {
+    "canonical": "Musnad Ghifari",
+    "ar": "الجزء فيه مسند عابس الغفاري وجماعة من الصحابة رضي الله عنهم"
+  },
+  "author": {
+    "canonical": "Ibn Hazim Ghifari",
+    "ar": "أحمد بن حازم بن محمد بن يونس بن قيس بن أبي غرزة، أبو عمرو الغفاري الكوفي"
+  },
+  "aliases": [],
+  "author_death_hijri": 276,
+  "author_death_ce": 889,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0276IbnHazimGhifari.MusnadGhifari.Shamela0026449-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0276IbnHazimGhifari/0276IbnHazimGhifari.MusnadGhifari/0276IbnHazimGhifari.MusnadGhifari.Shamela0026449-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0276/0276IbnHazimGhifari.MusnadGhifari.Shamela0026449-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0276IbnHazimGhifari/0276IbnHazimGhifari.MusnadGhifari/0276IbnHazimGhifari.MusnadGhifari.Shamela0026449-ara1",
+      "size_bytes": 36464,
+      "checksum_sha256": "c5c1d0171fd95ccb8bcde6492d8483ef104aa518756e3c9849541cb40f740dea",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الدكتور غالب بن محمد أبو القاسم الحامضي | دار الوطن - الرياض"
+    }
+  ]
+}

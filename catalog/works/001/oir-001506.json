@@ -1,0 +1,72 @@
+{
+  "id": "oir-001506",
+  "slug": "0369-abu-shaykh-isbahani-uzma",
+  "title": {
+    "canonical": "Uzma",
+    "ar": "العظمة"
+  },
+  "author": {
+    "canonical": "Abu al-Shaykh al-Hafiz al-Isbahani",
+    "ar": "أبو الشيخ الحافظ الاصبهاني"
+  },
+  "aliases": [],
+  "author_death_hijri": 369,
+  "author_death_ce": 980,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0369AbuShaykhIsbahani.Cuzma.JK000742-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0369AbuShaykhIsbahani/0369AbuShaykhIsbahani.Cuzma/0369AbuShaykhIsbahani.Cuzma.JK000742-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0369/0369AbuShaykhIsbahani.Cuzma.JK000742-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0369AbuShaykhIsbahani/0369AbuShaykhIsbahani.Cuzma/0369AbuShaykhIsbahani.Cuzma.JK000742-ara1",
+      "size_bytes": 1127707,
+      "checksum_sha256": "2b447cb14d74f50524738ab4b2cb0464d7448e63f22a1f2aba427264093e2386",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "رضاء الله بن محمد إدريس المباركفوري | الرياض | 1408 | دار العاصمة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0369AbuShaykhIsbahani.Cuzma.Shamela0013043-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0369AbuShaykhIsbahani/0369AbuShaykhIsbahani.Cuzma/0369AbuShaykhIsbahani.Cuzma.Shamela0013043-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0369/0369AbuShaykhIsbahani.Cuzma.Shamela0013043-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0369AbuShaykhIsbahani/0369AbuShaykhIsbahani.Cuzma/0369AbuShaykhIsbahani.Cuzma.Shamela0013043-ara1",
+      "size_bytes": 1180146,
+      "checksum_sha256": "e33141924d711fb1023ad1fcc45386c5e58dbf677e2eefc18ae456a81e2b1e3d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "رضاء الله بن محمد إدريس المباركفوري | دار العاصمة - الرياض"
+    }
+  ]
+}

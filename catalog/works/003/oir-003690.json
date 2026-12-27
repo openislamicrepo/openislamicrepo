@@ -1,0 +1,74 @@
+{
+  "id": "oir-003690",
+  "slug": "0650-ibn-muhammad-radi-din-saghani-mawduat",
+  "title": {
+    "canonical": "Mawduat",
+    "ar": "موضوعات الصغاني"
+  },
+  "author": {
+    "canonical": "Ibn Muhammad Radi Din Saghani",
+    "ar": "رضي الدين الحسن بن محمد بن الحسن بن حيدر العدوي العمري القرشي الصغاني الحنفي"
+  },
+  "aliases": [
+    "الموضوعات"
+  ],
+  "author_death_hijri": 650,
+  "author_death_ce": 1252,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0650IbnMuhammadRadiDinSaghani.Mawducat.JK005010-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0650IbnMuhammadRadiDinSaghani/0650IbnMuhammadRadiDinSaghani.Mawducat/0650IbnMuhammadRadiDinSaghani.Mawducat.JK005010-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0650/0650IbnMuhammadRadiDinSaghani.Mawducat.JK005010-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0650IbnMuhammadRadiDinSaghani/0650IbnMuhammadRadiDinSaghani.Mawducat/0650IbnMuhammadRadiDinSaghani.Mawducat.JK005010-ara1",
+      "size_bytes": 28359,
+      "checksum_sha256": "48018e6d4af9379d7f077eb9c9df29e0f98bfcd33398ec4764eb62841c13c26f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "نجم عبد الرحمن خلف | دمشق | 1405 هـ | دار المأمون للتراث"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0650IbnMuhammadRadiDinSaghani.Mawducat.Shamela0006070-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0650IbnMuhammadRadiDinSaghani/0650IbnMuhammadRadiDinSaghani.Mawducat/0650IbnMuhammadRadiDinSaghani.Mawducat.Shamela0006070-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0650/0650IbnMuhammadRadiDinSaghani.Mawducat.Shamela0006070-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0650IbnMuhammadRadiDinSaghani/0650IbnMuhammadRadiDinSaghani.Mawducat/0650IbnMuhammadRadiDinSaghani.Mawducat.Shamela0006070-ara1",
+      "size_bytes": 29015,
+      "checksum_sha256": "ee07d7c505a39473aed7d4e158753ab078e70fe9b14543565e67f45cbcd2b2cf",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "نجم عبد الرحمن خلف | دار المأمون للتراث - دمشق"
+    }
+  ]
+}

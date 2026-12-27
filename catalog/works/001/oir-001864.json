@@ -1,0 +1,99 @@
+{
+  "id": "oir-001864",
+  "slug": "0405-hakim-naysaburi-sualat",
+  "title": {
+    "canonical": "Sualat",
+    "ar": "سؤالات أبي عبد الله الحاكم النيسابوري للإمام أبي الحسن الدارقطني"
+  },
+  "author": {
+    "canonical": "al-Hakim al-Naysaburi",
+    "ar": "الحاكم النيسابوري",
+    "tr": "Hâkim en-Nîsâbûrî"
+  },
+  "aliases": [
+    "سؤالات السجزي لأبي عبد الله الحاكم النيسابوري",
+    "سؤالات مسعود بن علي السجزي (مع أسئلة البغداديين عن أحوال الرواة للإمام الحافظ أبي عبد الله محمد بن عبد الله الحاكم النيسابوري)"
+  ],
+  "author_death_hijri": 405,
+  "author_death_ce": 1014,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0405HakimNaysaburi.Sualat.ShamAY0034162-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0405HakimNaysaburi/0405HakimNaysaburi.Sualat/0405HakimNaysaburi.Sualat.ShamAY0034162-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0405/0405HakimNaysaburi.Sualat.ShamAY0034162-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0405HakimNaysaburi/0405HakimNaysaburi.Sualat/0405HakimNaysaburi.Sualat.ShamAY0034162-ara1",
+      "size_bytes": 78267,
+      "checksum_sha256": "300ca522ec22a949358f1046193e8572ffc433395bcbca22400f52d1c28ff6b5",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أبو عمر محمد بن علي الأزهري | الأولى، 1427 ه - 2006 م | الفاروق الحديثة للطباعة والنشر - القاهرة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0405HakimNaysaburi.Sualat.ShamAY0034163-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0405HakimNaysaburi/0405HakimNaysaburi.Sualat/0405HakimNaysaburi.Sualat.ShamAY0034163-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0405/0405HakimNaysaburi.Sualat.ShamAY0034163-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0405HakimNaysaburi/0405HakimNaysaburi.Sualat/0405HakimNaysaburi.Sualat.ShamAY0034163-ara1",
+      "size_bytes": 81676,
+      "checksum_sha256": "64863258aed18e6addeba1148340edce6c3802423b70a7e4c4aaf43791e1d121",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أبو عمر محمد بن علي الأزهري | الأولى، 1427 ه - 2006 م | الفاروق الحديثة للطباعة والنشر - القاهرة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0405HakimNaysaburi.Sualat.Shamela0000535-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0405HakimNaysaburi/0405HakimNaysaburi.Sualat/0405HakimNaysaburi.Sualat.Shamela0000535-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0405/0405HakimNaysaburi.Sualat.Shamela0000535-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0405HakimNaysaburi/0405HakimNaysaburi.Sualat/0405HakimNaysaburi.Sualat.Shamela0000535-ara1",
+      "size_bytes": 70454,
+      "checksum_sha256": "e87503bf7afabb9ece56be2c7e4547408e3b12783426620ab5881f5429898d2e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "موفق بن عبد الله بن عبد القادر | دار الغرب الإسلامي - بيروت"
+    }
+  ]
+}

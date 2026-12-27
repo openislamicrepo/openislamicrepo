@@ -1,0 +1,49 @@
+{
+  "id": "oir-005255",
+  "slug": "0855-badr-din-ayni-minhat-suluk",
+  "title": {
+    "canonical": "Minhat Suluk",
+    "ar": "منحة السلوك في شرح تحفة الملوك"
+  },
+  "author": {
+    "canonical": "Badr al-Din al-Ayni",
+    "ar": "بدر الدين العيني"
+  },
+  "aliases": [],
+  "author_death_hijri": 855,
+  "author_death_ce": 1451,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0855BadrDinCayni.MinhatSuluk.Sham19Y0013784-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0855BadrDinCayni/0855BadrDinCayni.MinhatSuluk/0855BadrDinCayni.MinhatSuluk.Sham19Y0013784-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0855/0855BadrDinCayni.MinhatSuluk.Sham19Y0013784-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0855BadrDinCayni/0855BadrDinCayni.MinhatSuluk/0855BadrDinCayni.MinhatSuluk.Sham19Y0013784-ara1",
+      "size_bytes": 804550,
+      "checksum_sha256": "dfd90abca60cd2eb7d6764e026501b80ff040e829bc21f62ef2f9710240fa746",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. أحمد عبد الرزاق الكبيسي | الأولى، 1428ه - 2007م | وزارة الأوقاف والشؤون الإسلامية - قطر"
+    }
+  ]
+}

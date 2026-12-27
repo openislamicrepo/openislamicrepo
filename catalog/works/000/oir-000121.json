@@ -1,0 +1,48 @@
+{
+  "id": "oir-000121",
+  "slug": "0001-amr-ibn-kulthum-muallaqa",
+  "title": {
+    "canonical": "Muallaqa",
+    "ar": "معلقة عمرو بن كلثوم"
+  },
+  "author": {
+    "canonical": "Amr Ibn Kulthum",
+    "ar": "عمرو بن كلثوم"
+  },
+  "aliases": [],
+  "author_death_hijri": 1,
+  "author_death_ce": 623,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0001CamrIbnKulthum.Mucallaqa.ShamAY0038526-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0001CamrIbnKulthum/0001CamrIbnKulthum.Mucallaqa/0001CamrIbnKulthum.Mucallaqa.ShamAY0038526-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0001/0001CamrIbnKulthum.Mucallaqa.ShamAY0038526-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0001CamrIbnKulthum/0001CamrIbnKulthum.Mucallaqa/0001CamrIbnKulthum.Mucallaqa.ShamAY0038526-ara1",
+      "size_bytes": 10227,
+      "checksum_sha256": "dfa99b08a967954f32e8de5d7e1a3124e3cae1c07052ee40cb987791796ea6f3",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

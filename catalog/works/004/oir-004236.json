@@ -1,0 +1,50 @@
+{
+  "id": "oir-004236",
+  "slug": "0728-ibn-taymiyya-masala-mardiniyya",
+  "title": {
+    "canonical": "Masala Mardiniyya",
+    "ar": "المسائل الماردينية - وهي مسائل يكثر وقوعها ويحصل الابتلاء بها"
+  },
+  "author": {
+    "canonical": "Taqi al-Din ibn Taymiyya",
+    "ar": "تقي الدين ابن تيمية",
+    "tr": "Takıyyüddin İbn Teymiyye"
+  },
+  "aliases": [],
+  "author_death_hijri": 728,
+  "author_death_ce": 1328,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0728IbnTaymiyya.MasalaMardiniyya.Shamela0096844-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0728IbnTaymiyya/0728IbnTaymiyya.MasalaMardiniyya/0728IbnTaymiyya.MasalaMardiniyya.Shamela0096844-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0728/0728IbnTaymiyya.MasalaMardiniyya.Shamela0096844-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0728IbnTaymiyya/0728IbnTaymiyya.MasalaMardiniyya/0728IbnTaymiyya.MasalaMardiniyya.Shamela0096844-ara1",
+      "size_bytes": 229971,
+      "checksum_sha256": "fa3c2915d04e855d5e31cd51d1ec609c4bcec410c108ec940380b5e8d1e5cce4",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دار الفلاح، مصر"
+    }
+  ]
+}

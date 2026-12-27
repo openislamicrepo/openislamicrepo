@@ -1,0 +1,73 @@
+{
+  "id": "oir-004751",
+  "slug": "0776-lisan-din-ibn-khatib-katiba-kamina",
+  "title": {
+    "canonical": "Katiba Kamina",
+    "ar": "الكتيبة الكامنة في من لقيناه بالأندلس من شعراء المائة الثامنة"
+  },
+  "author": {
+    "canonical": "Lisan Din Ibn Khatib",
+    "ar": "محمد بن عبد الله بن سعيد السلماني اللوشي الأصل، الغرناطي الأندلسي، أبو عبد الله، الشهير بلسان الدين ابن الخطيب"
+  },
+  "aliases": [
+    "الكتيبة الكامنة"
+  ],
+  "author_death_hijri": 776,
+  "author_death_ce": 1374,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0776LisanDinIbnKhatib.KatibaKamina.Shamela0001027-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0776LisanDinIbnKhatib/0776LisanDinIbnKhatib.KatibaKamina/0776LisanDinIbnKhatib.KatibaKamina.Shamela0001027-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0776/0776LisanDinIbnKhatib.KatibaKamina.Shamela0001027-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0776LisanDinIbnKhatib/0776LisanDinIbnKhatib.KatibaKamina/0776LisanDinIbnKhatib.KatibaKamina.Shamela0001027-ara1.completed",
+      "size_bytes": 433367,
+      "checksum_sha256": "162ed9ae8aebd5897db0690254f493d5f8b7c88c458bff5be448e72ad7f601da",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/891838333 | إحسان عباس | دار الثقافة، بيروت - لبنان"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0776LisanDinIbnKhatib.KatibaKamina.JK011027-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0776LisanDinIbnKhatib/0776LisanDinIbnKhatib.KatibaKamina/0776LisanDinIbnKhatib.KatibaKamina.JK011027-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0776/0776LisanDinIbnKhatib.KatibaKamina.JK011027-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0776LisanDinIbnKhatib/0776LisanDinIbnKhatib.KatibaKamina/0776LisanDinIbnKhatib.KatibaKamina.JK011027-ara1",
+      "size_bytes": 538422,
+      "checksum_sha256": "002735e1955dbd4784adb940f815b279799ac6b87b631635446fcb5b391fb8e7",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "oir-001490",
+  "slug": "0367-ibn-ahmad-dhuhli-juz",
+  "title": {
+    "canonical": "Juz",
+    "ar": "عشرة أحاديث منتخبة من الجزء الثالث عشر من حديث أبي طاهر الذهلي"
+  },
+  "author": {
+    "canonical": "Ibn Ahmad Dhuhli",
+    "ar": "محمد بن أحمد بن عبد الله بن نصر الذهلي، أبو الطاهر المالكي"
+  },
+  "aliases": [],
+  "author_death_hijri": 367,
+  "author_death_ce": 978,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0367IbnAhmadDhuhli.Juz.Shamela0010485-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0367IbnAhmadDhuhli/0367IbnAhmadDhuhli.Juz/0367IbnAhmadDhuhli.Juz.Shamela0010485-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0367/0367IbnAhmadDhuhli.Juz.Shamela0010485-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0367IbnAhmadDhuhli/0367IbnAhmadDhuhli.Juz/0367IbnAhmadDhuhli.Juz.Shamela0010485-ara1",
+      "size_bytes": 11929,
+      "checksum_sha256": "abc157fc51b595fb0b5d2701e70a26baff4a03dea6f7fb3b6931317f42b3650c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

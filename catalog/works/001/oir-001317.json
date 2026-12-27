@@ -1,0 +1,49 @@
+{
+  "id": "oir-001317",
+  "slug": "0346-asamm-naysaburi-majmu",
+  "title": {
+    "canonical": "Majmu",
+    "ar": "مجموع فيه مصنفات أبي العباس الأصم وإسماعيل الصفار"
+  },
+  "author": {
+    "canonical": "Asamm Naysaburi",
+    "ar": "أبو العباس الأصم محمد بن يعقوب بن يوسف النيسابوري (346 هـ)"
+  },
+  "aliases": [],
+  "author_death_hijri": 346,
+  "author_death_ce": 957,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0346AsammNaysaburi.Majmuc.Shamela0038194-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0346AsammNaysaburi/0346AsammNaysaburi.Majmuc/0346AsammNaysaburi.Majmuc.Shamela0038194-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0346/0346AsammNaysaburi.Majmuc.Shamela0038194-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0346AsammNaysaburi/0346AsammNaysaburi.Majmuc/0346AsammNaysaburi.Majmuc.Shamela0038194-ara1",
+      "size_bytes": 353700,
+      "checksum_sha256": "16f1b9b67b327794a536418e12269151fdd7b22e4334a8fc09b7a05a3acb7fda",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "نبيل سعد الدين جرار | دار البشائر الإسلامية [ضمن سلسلة مجاميع الأجزاء الحديثية (3)]"
+    }
+  ]
+}

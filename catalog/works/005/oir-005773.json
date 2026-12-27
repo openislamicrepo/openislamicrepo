@@ -1,0 +1,74 @@
+{
+  "id": "oir-005773",
+  "slug": "0963-ibn-muhammad-ibn-iraq-kanani-tanzih-sharia",
+  "title": {
+    "canonical": "Tanzih Sharia",
+    "ar": "تنزيه الشريعة"
+  },
+  "author": {
+    "canonical": "Ibn Muhammad Ibn Iraq Kanani",
+    "ar": "علي بن محمد بن علي بن عراق الكناني أبو الحسن"
+  },
+  "aliases": [
+    "تنزيه الشريعة المرفوعة عن الأخبار الشنيعة الموضوعة"
+  ],
+  "author_death_hijri": 963,
+  "author_death_ce": 1556,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0963IbnMuhammadIbnCiraqKanani.TanzihSharica.JK005005-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0963IbnMuhammadIbnCiraqKanani/0963IbnMuhammadIbnCiraqKanani.TanzihSharica/0963IbnMuhammadIbnCiraqKanani.TanzihSharica.JK005005-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0963/0963IbnMuhammadIbnCiraqKanani.TanzihSharica.JK005005-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0963IbnMuhammadIbnCiraqKanani/0963IbnMuhammadIbnCiraqKanani.TanzihSharica/0963IbnMuhammadIbnCiraqKanani.TanzihSharica.JK005005-ara1",
+      "size_bytes": 2458790,
+      "checksum_sha256": "ca73f2dfc6ec937ab6dc51e795012ae77c071c0f196868abdee9df63b1fe3fdd",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الوهاب عبد اللطيف , عبد الله محمد الصديق الغماري | بيروت | 1399 هـ | دار الكتب العلمية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0963IbnMuhammadIbnCiraqKanani.TanzihSharica.Shamela0001432-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0963IbnMuhammadIbnCiraqKanani/0963IbnMuhammadIbnCiraqKanani.TanzihSharica/0963IbnMuhammadIbnCiraqKanani.TanzihSharica.Shamela0001432-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0963/0963IbnMuhammadIbnCiraqKanani.TanzihSharica.Shamela0001432-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0963IbnMuhammadIbnCiraqKanani/0963IbnMuhammadIbnCiraqKanani.TanzihSharica/0963IbnMuhammadIbnCiraqKanani.TanzihSharica.Shamela0001432-ara1",
+      "size_bytes": 2417461,
+      "checksum_sha256": "4e15648b10843884b58f1fd8b02c73aafca0745c93230863b827a7af669558f7",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الوهاب عبد اللطيف , عبد الله محمد الصديق الغماري | دار الكتب العلمية - بيروت"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "oir-000625",
+  "slug": "0260-imam-askari-tafsir",
+  "title": {
+    "canonical": "Tafsir",
+    "ar": "تفسير الإمام العسكري (ع)"
+  },
+  "author": {
+    "canonical": "Imam Askari",
+    "ar": "المنسوب إلى الإمام العسكري (ع)"
+  },
+  "aliases": [],
+  "author_death_hijri": 260,
+  "author_death_ce": 874,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tafsir",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0260ImamCaskari.Tafsir.Shia002334-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0260ImamCaskari/0260ImamCaskari.Tafsir/0260ImamCaskari.Tafsir.Shia002334-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0260/0260ImamCaskari.Tafsir.Shia002334-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0260ImamCaskari/0260ImamCaskari.Tafsir/0260ImamCaskari.Tafsir.Shia002334-ara1",
+      "size_bytes": 1327041,
+      "checksum_sha256": "4b4c8a14ba7e8b60ef8d7f56ac7c1c2a36f35dda30ced2b9f2e1ab947877802c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مدرسة الإمام المهدي (ع) | ربيع الأول 1409"
+    }
+  ]
+}

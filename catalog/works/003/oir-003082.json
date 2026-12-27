@@ -1,0 +1,74 @@
+{
+  "id": "oir-003082",
+  "slug": "0575-ibn-babawayh-muntajab-din-fihrist",
+  "title": {
+    "canonical": "Fihrist",
+    "ar": "فهرست منتجب الدين"
+  },
+  "author": {
+    "canonical": "Ibn Babawayh Muntajab Din",
+    "ar": "الشيخ منتجب الدين علي بن بابويه القمي"
+  },
+  "aliases": [
+    "الفهرست - فهرست أسماء علماء الشيعة و مصنفيهم‌"
+  ],
+  "author_death_hijri": 575,
+  "author_death_ce": 1179,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "bibliography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0575IbnBabawayhMuntajabDin.Fihrist.Shia002937-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0575IbnBabawayhMuntajabDin/0575IbnBabawayhMuntajabDin.Fihrist/0575IbnBabawayhMuntajabDin.Fihrist.Shia002937-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0575/0575IbnBabawayhMuntajabDin.Fihrist.Shia002937-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0575IbnBabawayhMuntajabDin/0575IbnBabawayhMuntajabDin.Fihrist/0575IbnBabawayhMuntajabDin.Fihrist.Shia002937-ara1.completed",
+      "size_bytes": 120732,
+      "checksum_sha256": "f33ae5d8957cfdf3047e8a760f051e2160d142acc0a58d953394bb1aba6cace6",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/19051821 | سيد جلال الدين محدث الأرموي | 1366 ش"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0575IbnBabawayhMuntajabDin.Fihrist.Masaha003497-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0575IbnBabawayhMuntajabDin/0575IbnBabawayhMuntajabDin.Fihrist/0575IbnBabawayhMuntajabDin.Fihrist.Masaha003497-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0575/0575IbnBabawayhMuntajabDin.Fihrist.Masaha003497-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0575IbnBabawayhMuntajabDin/0575IbnBabawayhMuntajabDin.Fihrist/0575IbnBabawayhMuntajabDin.Fihrist.Masaha003497-ara1",
+      "size_bytes": 113951,
+      "checksum_sha256": "f7991330ec9aae3b6b622a381ea98e748401015380a4fda2467329ab42347bbe",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "السيد جلال الدين محدث ارموي | منشورات مكتبة آية الله المرعشي النجفي"
+    }
+  ]
+}

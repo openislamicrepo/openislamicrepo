@@ -1,0 +1,73 @@
+{
+  "id": "oir-002417",
+  "slug": "0460-shaykh-tusi-amali",
+  "title": {
+    "canonical": "Amali",
+    "ar": "الأمالي"
+  },
+  "author": {
+    "canonical": "al-Shaykh al-Tusi",
+    "ar": "الشيخ الطوسي"
+  },
+  "aliases": [
+    "الأمالي(الطوسي)"
+  ],
+  "author_death_hijri": 460,
+  "author_death_ce": 1068,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0460ShaykhTusi.Amali.Shia001334-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0460ShaykhTusi/0460ShaykhTusi.Amali/0460ShaykhTusi.Amali.Shia001334-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0460/0460ShaykhTusi.Amali.Shia001334-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0460ShaykhTusi/0460ShaykhTusi.Amali/0460ShaykhTusi.Amali.Shia001334-ara1",
+      "size_bytes": 1933205,
+      "checksum_sha256": "82d1347d29760b39100948d570b7be324d6c7b74e278bc1db2e80849920b8dc5",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "قسم الدراسات الإسلامية - مؤسسة البعثة | 1414"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0460ShaykhTusi.Amali.Zaydiyya0000277-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0460ShaykhTusi/0460ShaykhTusi.Amali/0460ShaykhTusi.Amali.Zaydiyya0000277-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0460/0460ShaykhTusi.Amali.Zaydiyya0000277-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0460ShaykhTusi/0460ShaykhTusi.Amali/0460ShaykhTusi.Amali.Zaydiyya0000277-ara1",
+      "size_bytes": 2015700,
+      "checksum_sha256": "1097ea36b6e2f4b4fba0fbdb82859cff3540bdacf7a2d255ea7d69d40c69888d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

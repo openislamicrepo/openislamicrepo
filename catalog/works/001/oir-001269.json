@@ -1,0 +1,74 @@
+{
+  "id": "oir-001269",
+  "slug": "0337-ibn-ishaq-zajjaji-huruf-maani",
+  "title": {
+    "canonical": "Huruf Maani",
+    "ar": "حروف المعاني"
+  },
+  "author": {
+    "canonical": "Ibn Ishaq al-Zajjaji",
+    "ar": "ابن اسحاق الزجاجي"
+  },
+  "aliases": [
+    "حروف المعاني والصفات"
+  ],
+  "author_death_hijri": 337,
+  "author_death_ce": 949,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "grammar",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0337IbnIshaqZajjaji.HurufMacani.JK001104-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0337IbnIshaqZajjaji/0337IbnIshaqZajjaji.HurufMacani/0337IbnIshaqZajjaji.HurufMacani.JK001104-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0337/0337IbnIshaqZajjaji.HurufMacani.JK001104-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0337IbnIshaqZajjaji/0337IbnIshaqZajjaji.HurufMacani/0337IbnIshaqZajjaji.HurufMacani.JK001104-ara1",
+      "size_bytes": 69247,
+      "checksum_sha256": "7a3ede2be358b397df92d18fc491760e0d2ddc7ea41fba8395c8f713ddcb4538",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "علي توفيق الحمد | بيروت | 1984م | مؤسسة الرسالة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0337IbnIshaqZajjaji.HurufMacani.Shamela0006989-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0337IbnIshaqZajjaji/0337IbnIshaqZajjaji.HurufMacani/0337IbnIshaqZajjaji.HurufMacani.Shamela0006989-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0337/0337IbnIshaqZajjaji.HurufMacani.Shamela0006989-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0337IbnIshaqZajjaji/0337IbnIshaqZajjaji.HurufMacani/0337IbnIshaqZajjaji.HurufMacani.Shamela0006989-ara1",
+      "size_bytes": 69590,
+      "checksum_sha256": "99bfc5ead5014492322695478da843188d6760895bff79f20a6c3cacacbbdb4c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "علي توفيق الحمد | مؤسسة الرسالة - بيروت"
+    }
+  ]
+}

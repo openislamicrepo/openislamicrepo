@@ -1,0 +1,50 @@
+{
+  "id": "oir-000420",
+  "slug": "0241-ibn-hanbal-ahkam-nisa",
+  "title": {
+    "canonical": "Ahkam Nisa",
+    "ar": "أحكم النساء"
+  },
+  "author": {
+    "canonical": "Ahmad ibn Hanbal",
+    "ar": "أحمد بن حنبل",
+    "tr": "İmam Ahmed b. Hanbel"
+  },
+  "aliases": [],
+  "author_death_hijri": 241,
+  "author_death_ce": 855,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0241IbnHanbal.AhkamNisa.Shamela0095563-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0241IbnHanbal/0241IbnHanbal.AhkamNisa/0241IbnHanbal.AhkamNisa.Shamela0095563-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0241/0241IbnHanbal.AhkamNisa.Shamela0095563-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0241IbnHanbal/0241IbnHanbal.AhkamNisa/0241IbnHanbal.AhkamNisa.Shamela0095563-ara1.mARkdown",
+      "size_bytes": 44810,
+      "checksum_sha256": "8da218e67a824923a11dd202a83a97de9d10aaeb232cc445b51e2d9e854781bc",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/57147938 | عمرو عبد المنعم سليم | Beirut | 2002\\1423 | مؤسسة الريان للنشر والتوزيع"
+    }
+  ]
+}

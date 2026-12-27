@@ -1,0 +1,50 @@
+{
+  "id": "oir-001035",
+  "slug": "0310-tabari-tabsir-fi-maalim-din",
+  "title": {
+    "canonical": "Tabsir Fi Maalim Din",
+    "ar": "التبصير في معالم الدين"
+  },
+  "author": {
+    "canonical": "Muhammad ibn Jarir al-Tabari",
+    "ar": "محمد بن جرير الطبري",
+    "tr": "Muhammed b. Cerîr et-Taberî"
+  },
+  "aliases": [],
+  "author_death_hijri": 310,
+  "author_death_ce": 923,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0310Tabari.TabsirFiMacalimDin.Shamela0026464-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0310Tabari/0310Tabari.TabsirFiMacalimDin/0310Tabari.TabsirFiMacalimDin.Shamela0026464-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0310/0310Tabari.TabsirFiMacalimDin.Shamela0026464-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0310Tabari/0310Tabari.TabsirFiMacalimDin/0310Tabari.TabsirFiMacalimDin.Shamela0026464-ara1.completed",
+      "size_bytes": 105282,
+      "checksum_sha256": "a23634bbc3e8e43d1c58aac5d0f1242ed559c90164d9060dbe36138aabb4dbaa",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/36727588 | علي بن عبد العزيز بن علي الشبل | دار العاصمة"
+    }
+  ]
+}

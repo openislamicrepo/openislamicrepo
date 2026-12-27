@@ -1,0 +1,48 @@
+{
+  "id": "oir-002011",
+  "slug": "0420-abu-qasim-busti-maratib",
+  "title": {
+    "canonical": "Maratib",
+    "ar": "كتاب المراتب في فضائل أمير المؤمنين و سيد الوصيين(ع)"
+  },
+  "author": {
+    "canonical": "Abu Qasim Busti",
+    "ar": "أبو القاسم إسماعيل بن أحمد البستي"
+  },
+  "aliases": [],
+  "author_death_hijri": 420,
+  "author_death_ce": 1029,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0420AbuQasimBusti.Maratib.Masaha002490-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0420AbuQasimBusti/0420AbuQasimBusti.Maratib/0420AbuQasimBusti.Maratib.Masaha002490-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0420/0420AbuQasimBusti.Maratib.Masaha002490-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0420AbuQasimBusti/0420AbuQasimBusti.Maratib/0420AbuQasimBusti.Maratib.Masaha002490-ara1",
+      "size_bytes": 228366,
+      "checksum_sha256": "f06e0620404d3d7768263b778199b5fd591ad02aaf1cf3e56dcfb882e4592b95",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

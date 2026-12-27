@@ -1,0 +1,49 @@
+{
+  "id": "oir-000678",
+  "slug": "0275-anonymous-juz-jami-ibn-wahb",
+  "title": {
+    "canonical": "Juz Jami Ibn Wahb",
+    "ar": "جزء الجامع في الحديث لابن وهب"
+  },
+  "author": {
+    "canonical": "Anonymous",
+    "ar": "أبو محمد عبد الله بن وهب بن مسلم المصري القرشي"
+  },
+  "aliases": [],
+  "author_death_hijri": 275,
+  "author_death_ce": 888,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0275Anonymous.JuzJamicIbnWahb.Shamela0026865-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0275Anonymous/0275Anonymous.JuzJamicIbnWahb/0275Anonymous.JuzJamicIbnWahb.Shamela0026865-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0275/0275Anonymous.JuzJamicIbnWahb.Shamela0026865-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0275Anonymous/0275Anonymous.JuzJamicIbnWahb/0275Anonymous.JuzJamicIbnWahb.Shamela0026865-ara1",
+      "size_bytes": 265599,
+      "checksum_sha256": "b230dd040e97423e393948ed36931cb08898d5916b1c4d740953ac932a5c837b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الدكتور رفعت فوزي عبد المطلب - الدكتور علي عبد الباسط مزيد | دار الوفاء"
+    }
+  ]
+}

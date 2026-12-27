@@ -1,0 +1,70 @@
+{
+  "id": "oir-002057",
+  "slug": "0426-ibn-shuhayd-ashjai-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "ar": "ديوان ابن شهيد"
+  },
+  "author": {
+    "canonical": "Ibn Shuhayd Ashjai",
+    "ar": "ابن شهيد"
+  },
+  "aliases": [],
+  "author_death_hijri": 426,
+  "author_death_ce": 1035,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0426IbnShuhaydAshjaci.Diwan.ShamAY0037873-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0426IbnShuhaydAshjaci/0426IbnShuhaydAshjaci.Diwan/0426IbnShuhaydAshjaci.Diwan.ShamAY0037873-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0426/0426IbnShuhaydAshjaci.Diwan.ShamAY0037873-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0426IbnShuhaydAshjaci/0426IbnShuhaydAshjaci.Diwan/0426IbnShuhaydAshjaci.Diwan.ShamAY0037873-ara1",
+      "size_bytes": 84307,
+      "checksum_sha256": "989029b50552d98c99225838a3029786720d3ac59adf619da7a4c4832c3de064",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0426IbnShuhaydAshjaci.Diwan.JK007570-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0426IbnShuhaydAshjaci/0426IbnShuhaydAshjaci.Diwan/0426IbnShuhaydAshjaci.Diwan.JK007570-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0426/0426IbnShuhaydAshjaci.Diwan.JK007570-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0426IbnShuhaydAshjaci/0426IbnShuhaydAshjaci.Diwan/0426IbnShuhaydAshjaci.Diwan.JK007570-ara1",
+      "size_bytes": 85434,
+      "checksum_sha256": "3f1cf654ad43b62bbf3e9a75a93e361aafc1164b0c5a604590193cbc791b2838",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

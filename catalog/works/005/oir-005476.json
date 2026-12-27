@@ -1,0 +1,48 @@
+{
+  "id": "oir-005476",
+  "slug": "0909-ibn-mabrid-zinat-arais",
+  "title": {
+    "canonical": "Zinat Arais",
+    "ar": "زينة العرائس من الطرف والنفائس في تخريج الفروع الفقهية على القواعد النحوية"
+  },
+  "author": {
+    "canonical": "Ibn al-Mabrid",
+    "ar": "ابن المبرد، ابن عبد الهادي"
+  },
+  "aliases": [],
+  "author_death_hijri": 909,
+  "author_death_ce": 1504,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "grammar",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0909IbnMabrid.ZinatCarais.Shamela0005356-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0909IbnMabrid/0909IbnMabrid.ZinatCarais/0909IbnMabrid.ZinatCarais.Shamela0005356-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0909/0909IbnMabrid.ZinatCarais.Shamela0005356-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0909IbnMabrid/0909IbnMabrid.ZinatCarais/0909IbnMabrid.ZinatCarais.Shamela0005356-ara1",
+      "size_bytes": 165285,
+      "checksum_sha256": "dc62eeddb5258f4911cfcb46cbaf73f979bbfb93e3d5a4e19a474f320a31b655",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

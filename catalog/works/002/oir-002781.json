@@ -1,0 +1,48 @@
+{
+  "id": "oir-002781",
+  "slug": "0515-abu-ali-haddad-mujam",
+  "title": {
+    "canonical": "Mujam",
+    "ar": "الجزء الأول من معجم أسامي مشايخ أبي علي الحداد"
+  },
+  "author": {
+    "canonical": "Abu Ali Haddad",
+    "ar": "أبو علي الحسن بن أحمد بن الحسن الحداد المقرئ"
+  },
+  "aliases": [],
+  "author_death_hijri": 515,
+  "author_death_ce": 1121,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "lexicography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0515AbuCaliHaddad.Mucjam.ShamAY0032841-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0515AbuCaliHaddad/0515AbuCaliHaddad.Mucjam/0515AbuCaliHaddad.Mucjam.ShamAY0032841-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0515/0515AbuCaliHaddad.Mucjam.ShamAY0032841-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0515AbuCaliHaddad/0515AbuCaliHaddad.Mucjam/0515AbuCaliHaddad.Mucjam.ShamAY0032841-ara1",
+      "size_bytes": 56771,
+      "checksum_sha256": "32dd33ebf63fdc6e22554563cfe0e009271f1f2b937e6030947836165d5be8df",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

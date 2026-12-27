@@ -1,0 +1,95 @@
+{
+  "id": "oir-004513",
+  "slug": "0749-muayyad-yahya-intisar",
+  "title": {
+    "canonical": "Intisar",
+    "ar": "الإنتصار على علماء الأمصار"
+  },
+  "author": {
+    "canonical": "al-Muayyad Yahya",
+    "ar": "المؤيد يحيى"
+  },
+  "aliases": [
+    "الأنتصار على علماء الأمصار - المجلد الأول حتى 197",
+    "الأنتصار على علماء الأمصار - الباب الثالث: في بيان آداب قضاء الحاجة"
+  ],
+  "author_death_hijri": 749,
+  "author_death_ce": 1348,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0749MuayyadYahya.Intisar.Zaydiyya0000162-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0749MuayyadYahya/0749MuayyadYahya.Intisar/0749MuayyadYahya.Intisar.Zaydiyya0000162-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0749/0749MuayyadYahya.Intisar.Zaydiyya0000162-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0749MuayyadYahya/0749MuayyadYahya.Intisar/0749MuayyadYahya.Intisar.Zaydiyya0000162-ara1",
+      "size_bytes": 5609335,
+      "checksum_sha256": "3efd5880ecf6fcab14cc8ae3d5191cd2fd2185811def1b2dee7523be08b940c7",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0749MuayyadYahya.Intisar.Zaydiyya0000391Vols-ara2",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0749MuayyadYahya/0749MuayyadYahya.Intisar/0749MuayyadYahya.Intisar.Zaydiyya0000391Vols-ara2",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0749/0749MuayyadYahya.Intisar.Zaydiyya0000391Vols-ara2",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0749MuayyadYahya/0749MuayyadYahya.Intisar/0749MuayyadYahya.Intisar.Zaydiyya0000391Vols-ara2",
+      "size_bytes": 1461610,
+      "checksum_sha256": "d3cbee8220442c63062398ed394d7520811fffbcfb138906312af0b9f0221805",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0749MuayyadYahya.Intisar.Zaydiyya0000393Vols-ara3",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0749MuayyadYahya/0749MuayyadYahya.Intisar/0749MuayyadYahya.Intisar.Zaydiyya0000393Vols-ara3",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0749/0749MuayyadYahya.Intisar.Zaydiyya0000393Vols-ara3",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0749MuayyadYahya/0749MuayyadYahya.Intisar/0749MuayyadYahya.Intisar.Zaydiyya0000393Vols-ara3",
+      "size_bytes": 1250296,
+      "checksum_sha256": "aff9f5f75443d45b481f004c5bfbb397c1ab6997f81527018e943cf7bf6b484c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

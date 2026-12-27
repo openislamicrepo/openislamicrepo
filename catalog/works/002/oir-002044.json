@@ -1,0 +1,49 @@
+{
+  "id": "oir-002044",
+  "slug": "0425-anonymous-tafsir-muza-pars",
+  "title": {
+    "canonical": "Tafsir Muza Pars"
+  },
+  "author": {
+    "canonical": "Anonymous",
+    "ar": "أبو الحسن أحمد بن محمد بن الصلت (405 ه) - وأبو أحمد عبيد الله بن محمد بن أبي مسلم الفرضي (406 ه)"
+  },
+  "aliases": [],
+  "author_death_hijri": 425,
+  "author_death_ce": 1034,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tafsir",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0425Anonymous.TafsirMuzaPars.AOCP202502141158-per1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0425Anonymous/0425Anonymous.TafsirMuzaPars/0425Anonymous.TafsirMuzaPars.AOCP202502141158-per1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0425/0425Anonymous.TafsirMuzaPars.AOCP202502141158-per1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0425Anonymous/0425Anonymous.TafsirMuzaPars/0425Anonymous.TafsirMuzaPars.AOCP202502141158-per1",
+      "size_bytes": 759854,
+      "checksum_sha256": "c8f2f75be2b8b19c3037f6f31f908f27e70a062bfbbaf95f858300f0d321d396",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://search.worldcat.org/title/957277755",
+      "uncorrected_ocr": true
+    }
+  ]
+}

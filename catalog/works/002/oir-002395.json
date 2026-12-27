@@ -1,0 +1,73 @@
+{
+  "id": "oir-002395",
+  "slug": "0458-bayhaqi-qiraa-khalfa-imam",
+  "title": {
+    "canonical": "Qiraa Khalfa Imam",
+    "ar": "كتاب القراءة خلف الإمام"
+  },
+  "author": {
+    "canonical": "Ahmad ibn al-Husayn al-Bayhaqi",
+    "ar": "أحمد بن الحسين البيهقي",
+    "tr": "İmam Beyhakî"
+  },
+  "aliases": [],
+  "author_death_hijri": 458,
+  "author_death_ce": 1066,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0458Bayhaqi.QiraaKhalfaImam.JK000631-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0458Bayhaqi/0458Bayhaqi.QiraaKhalfaImam/0458Bayhaqi.QiraaKhalfaImam.JK000631-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0458/0458Bayhaqi.QiraaKhalfaImam.JK000631-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0458Bayhaqi/0458Bayhaqi.QiraaKhalfaImam/0458Bayhaqi.QiraaKhalfaImam.JK000631-ara1.completed",
+      "size_bytes": 489649,
+      "checksum_sha256": "75c6836134bb50d94e459cf976bfdaddc71dff93993d7ff2a93ff687b7f0ebee",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/14085475 | محمد السعيد بن بسيوني زغلول | بيروت | 1405 | دار الكتب العلمية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0458Bayhaqi.QiraaKhalfaImam.Shamela0001378-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0458Bayhaqi/0458Bayhaqi.QiraaKhalfaImam/0458Bayhaqi.QiraaKhalfaImam.Shamela0001378-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0458/0458Bayhaqi.QiraaKhalfaImam.Shamela0001378-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0458Bayhaqi/0458Bayhaqi.QiraaKhalfaImam/0458Bayhaqi.QiraaKhalfaImam.Shamela0001378-ara1",
+      "size_bytes": 502184,
+      "checksum_sha256": "e3832485f89488c7e873c10c04eeddb30cd45cec4d53ee8b409fa9b043b63c64",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد السعيد بن بسيوني زغلول | دار الكتب العلمية - بيروت"
+    }
+  ]
+}

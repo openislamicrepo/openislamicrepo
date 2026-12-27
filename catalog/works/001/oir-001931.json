@@ -1,0 +1,73 @@
+{
+  "id": "oir-001931",
+  "slug": "0413-shaykh-mufid-awis",
+  "title": {
+    "canonical": "Awis",
+    "ar": "العويص ـ جوابات المسائل النيسابورية"
+  },
+  "author": {
+    "canonical": "Shaykh Mufid",
+    "ar": "الشيخ المفيد"
+  },
+  "aliases": [
+    "العويص"
+  ],
+  "author_death_hijri": 413,
+  "author_death_ce": 1022,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0413ShaykhMufid.Cawis.Masaha000981-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0413ShaykhMufid/0413ShaykhMufid.Cawis/0413ShaykhMufid.Cawis.Masaha000981-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0413/0413ShaykhMufid.Cawis.Masaha000981-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0413ShaykhMufid/0413ShaykhMufid.Cawis/0413ShaykhMufid.Cawis.Masaha000981-ara1",
+      "size_bytes": 64395,
+      "checksum_sha256": "97ff118667f05b29c48e52fd80cdf6d847a433c7221ca73f0fa8b55bd062fd4f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0413ShaykhMufid.Cawis.Shia000006-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0413ShaykhMufid/0413ShaykhMufid.Cawis/0413ShaykhMufid.Cawis.Shia000006-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0413/0413ShaykhMufid.Cawis.Shia000006-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0413ShaykhMufid/0413ShaykhMufid.Cawis/0413ShaykhMufid.Cawis.Shia000006-ara1",
+      "size_bytes": 79814,
+      "checksum_sha256": "af2ce9f6b16d78899c5b8a561b53da6ca444a91e9905ae3bbbc8f01ecf99fa0b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الشيخ محسن احمدي | 1414 - 1993 م"
+    }
+  ]
+}

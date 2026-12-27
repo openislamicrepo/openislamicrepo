@@ -1,0 +1,49 @@
+{
+  "id": "oir-003686",
+  "slug": "0649-ibn-abd-allah-muzaffari-shafii-juz",
+  "title": {
+    "canonical": "Juz",
+    "ar": "جزء فيه منتقى من سيرة ابن هشام"
+  },
+  "author": {
+    "canonical": "Ibn Abd Allah Muzaffari Shafii",
+    "ar": "محمد بن عبد الله المظفري الشافعي"
+  },
+  "aliases": [],
+  "author_death_hijri": 649,
+  "author_death_ce": 1251,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0649ibnCabdAllahMuzaffariShafici.Juz.Shamela0012855-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0649ibnCabdAllahMuzaffariShafici/0649ibnCabdAllahMuzaffariShafici.Juz/0649ibnCabdAllahMuzaffariShafici.Juz.Shamela0012855-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0649/0649ibnCabdAllahMuzaffariShafici.Juz.Shamela0012855-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0649ibnCabdAllahMuzaffariShafici/0649ibnCabdAllahMuzaffariShafici.Juz/0649ibnCabdAllahMuzaffariShafici.Juz.Shamela0012855-ara1",
+      "size_bytes": 27281,
+      "checksum_sha256": "371bc6c2d8db265f9dabc37f3cefce740c7ae463fe9092dd4e932e330a89378d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "خلاف محمود عبد السميع | دار الكتب العلمية، بيروت - لبنان"
+    }
+  ]
+}

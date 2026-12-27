@@ -1,0 +1,97 @@
+{
+  "id": "oir-001630",
+  "slug": "0381-ibn-muqri-isbahani-juz-nafi",
+  "title": {
+    "canonical": "Juz Nafi",
+    "ar": "جزء فيه أحاديث نافع بن أبي نعيم"
+  },
+  "author": {
+    "canonical": "Ibn Muqri Isbahani",
+    "ar": "أبو بكر محمد بن إبراهيم بن علي بن عاصم بن زاذان الأصبهاني الخازن، المشهور بابن المقرئ"
+  },
+  "aliases": [
+    "جزء نافع بن أبي نعيم"
+  ],
+  "author_death_hijri": 381,
+  "author_death_ce": 991,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0381IbnMuqriIsbahani.JuzNafic.JK000634-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0381IbnMuqriIsbahani/0381IbnMuqriIsbahani.JuzNafic/0381IbnMuqriIsbahani.JuzNafic.JK000634-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0381/0381IbnMuqriIsbahani.JuzNafic.JK000634-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0381IbnMuqriIsbahani/0381IbnMuqriIsbahani.JuzNafic/0381IbnMuqriIsbahani.JuzNafic.JK000634-ara1",
+      "size_bytes": 17247,
+      "checksum_sha256": "f0777274d247880a60627a83fd37c2b6db1bb23490191fa381ef7478fa1528f0",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أبو الفضل الحويني الأثري | طنطا | 1411 | دار الصحابة للتراث"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0381IbnMuqriIsbahani.JuzNafic.Shamela0013103-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0381IbnMuqriIsbahani/0381IbnMuqriIsbahani.JuzNafic/0381IbnMuqriIsbahani.JuzNafic.Shamela0013103-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0381/0381IbnMuqriIsbahani.JuzNafic.Shamela0013103-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0381IbnMuqriIsbahani/0381IbnMuqriIsbahani.JuzNafic/0381IbnMuqriIsbahani.JuzNafic.Shamela0013103-ara1",
+      "size_bytes": 16741,
+      "checksum_sha256": "faabaaa548176baded3e3d585ca17ccfd2359e59150fc2aa4fa4fe16dc233249",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أبو الفضل الحويني الأثري | دار الصحابة للتراث - طنطا"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0381IbnMuqriIsbahani.JuzNafic.Shia002075-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0381IbnMuqriIsbahani/0381IbnMuqriIsbahani.JuzNafic/0381IbnMuqriIsbahani.JuzNafic.Shia002075-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0381/0381IbnMuqriIsbahani.JuzNafic.Shia002075-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0381IbnMuqriIsbahani/0381IbnMuqriIsbahani.JuzNafic/0381IbnMuqriIsbahani.JuzNafic.Shia002075-ara1",
+      "size_bytes": 39479,
+      "checksum_sha256": "24b5e34a46fee2c008cdee0e46a496e2a4ae3543e74757092d8a1e0ab9e67220",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "حقق وعلق عليه : أبو الفضل الحويني الاثرى | 1411 - 1991 م"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "oir-004594",
+  "slug": "0756-taqi-din-subki-man-tarmim-kanais",
+  "title": {
+    "canonical": "Man Tarmim Kanais",
+    "ar": "مسألة في منع ترميم الكنائس"
+  },
+  "author": {
+    "canonical": "Taqi al-Din al-Subki",
+    "ar": "تقي الدين السبكي"
+  },
+  "aliases": [],
+  "author_death_hijri": 756,
+  "author_death_ce": 1355,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0756TaqiDinSubki.MancTarmimKanais.ShamAY0038007-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0756TaqiDinSubki/0756TaqiDinSubki.MancTarmimKanais/0756TaqiDinSubki.MancTarmimKanais.ShamAY0038007-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0756/0756TaqiDinSubki.MancTarmimKanais.ShamAY0038007-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0756TaqiDinSubki/0756TaqiDinSubki.MancTarmimKanais/0756TaqiDinSubki.MancTarmimKanais.ShamAY0038007-ara1",
+      "size_bytes": 160665,
+      "checksum_sha256": "1c6b17d46b53e47c0a31c7bf02a9096ba7a7eddc4cbde0f19ca4826c02dded02",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

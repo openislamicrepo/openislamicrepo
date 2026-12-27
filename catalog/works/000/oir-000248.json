@@ -1,0 +1,49 @@
+{
+  "id": "oir-000248",
+  "slug": "0184-abu-ishaq-zuhri-juz-min-nuskha",
+  "title": {
+    "canonical": "Juz Min Nuskha",
+    "ar": "جزء من نسخة إبراهيم بن سعد"
+  },
+  "author": {
+    "canonical": "Abu Ishaq Zuhri",
+    "ar": "إبراهيم بن سعد بن إبراهيم بن عبد الرحمن بن عوف، أبو إسحاق الزهري"
+  },
+  "aliases": [],
+  "author_death_hijri": 184,
+  "author_death_ce": 800,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0184AbuIshaqZuhri.JuzMinNuskha.Shamela0009412-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0184AbuIshaqZuhri/0184AbuIshaqZuhri.JuzMinNuskha/0184AbuIshaqZuhri.JuzMinNuskha.Shamela0009412-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0184/0184AbuIshaqZuhri.JuzMinNuskha.Shamela0009412-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0184AbuIshaqZuhri/0184AbuIshaqZuhri.JuzMinNuskha/0184AbuIshaqZuhri.JuzMinNuskha.Shamela0009412-ara1",
+      "size_bytes": 61052,
+      "checksum_sha256": "5f9b7b3893fb79533d37b6131eac3df1dfc8786be7fe3ff4657d540ce32039b8",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "خلاف محمود عبد السميع | دار الكتب العلمية، بيروت - لبنان"
+    }
+  ]
+}

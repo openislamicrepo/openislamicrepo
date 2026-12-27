@@ -1,0 +1,49 @@
+{
+  "id": "oir-000599",
+  "slug": "0259-hunayn-ibn-ishaq-abuqrat-fi-tadbir-amrad",
+  "title": {
+    "canonical": "Abuqrat Fi Tadbir Amrad",
+    "ar": "كتاب أبقراط في تدبير الأمراض الحادة"
+  },
+  "author": {
+    "canonical": "Hunayn ibn Ishaq",
+    "ar": "هنين بن اسحاق"
+  },
+  "aliases": [],
+  "author_death_hijri": 259,
+  "author_death_ce": 873,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "science",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0259HunaynIbnIshaq.AbuqratFiTadbirAmrad.GRAR000090-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0259HunaynIbnIshaq/0259HunaynIbnIshaq.AbuqratFiTadbirAmrad/0259HunaynIbnIshaq.AbuqratFiTadbirAmrad.GRAR000090-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0259/0259HunaynIbnIshaq.AbuqratFiTadbirAmrad.GRAR000090-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0259HunaynIbnIshaq/0259HunaynIbnIshaq.AbuqratFiTadbirAmrad/0259HunaynIbnIshaq.AbuqratFiTadbirAmrad.GRAR000090-ara1",
+      "size_bytes": 62844,
+      "checksum_sha256": "2d3d5785f694518c88f2e1f9224380a7dc05ec94d5bf4337fd09e2ff73fa5ee0",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/81275978 | https://www.graeco-arabic-studies.org/single-text/text/lyons-302.html"
+    }
+  ]
+}

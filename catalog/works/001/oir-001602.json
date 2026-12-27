@@ -1,0 +1,48 @@
+{
+  "id": "oir-001602",
+  "slug": "0380-khalidiyyan-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "ar": "ديوان الخالديان"
+  },
+  "author": {
+    "canonical": "Khalidiyyan",
+    "ar": "الخالديان"
+  },
+  "aliases": [],
+  "author_death_hijri": 380,
+  "author_death_ce": 990,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0380Khalidiyyan.Diwan.ShamAY0037826-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0380Khalidiyyan/0380Khalidiyyan.Diwan/0380Khalidiyyan.Diwan.ShamAY0037826-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0380/0380Khalidiyyan.Diwan.ShamAY0037826-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0380Khalidiyyan/0380Khalidiyyan.Diwan/0380Khalidiyyan.Diwan.ShamAY0037826-ara1",
+      "size_bytes": 72246,
+      "checksum_sha256": "4a8e7e07e121cd68adf20dc30ffa766a01914c636d8a4b284144b8bf372a4be2",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

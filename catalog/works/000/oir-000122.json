@@ -1,0 +1,48 @@
+{
+  "id": "oir-000122",
+  "slug": "0001-amr-ibn-malik-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "ar": "ديوان عمرو بن مالك"
+  },
+  "author": {
+    "canonical": "Amr Ibn Malik",
+    "ar": "عمرو بن مالك"
+  },
+  "aliases": [],
+  "author_death_hijri": 1,
+  "author_death_ce": 623,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0001CamrIbnMalik.Diwan.JK007525-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0001CamrIbnMalik/0001CamrIbnMalik.Diwan/0001CamrIbnMalik.Diwan.JK007525-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0001/0001CamrIbnMalik.Diwan.JK007525-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0001CamrIbnMalik/0001CamrIbnMalik.Diwan/0001CamrIbnMalik.Diwan.JK007525-ara1",
+      "size_bytes": 16791,
+      "checksum_sha256": "9460a32f143e00b2c7ee37bc162682b19d3bc4488c558ac6ee6b4b629c5335cf",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

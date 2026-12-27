@@ -1,0 +1,70 @@
+{
+  "id": "oir-000907",
+  "slug": "0298-hadi-ila-haqq-yahya-qiyas",
+  "title": {
+    "canonical": "Qiyas",
+    "ar": "كتاب القياس"
+  },
+  "author": {
+    "canonical": "al-Hadi Ila al-Haqq Yahya",
+    "ar": "الهادي الى الحقق يحيى"
+  },
+  "aliases": [],
+  "author_death_hijri": 298,
+  "author_death_ce": 911,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "philosophy",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0298HadiIlaHaqqYahya.Qiyas.Zaydiyya0000076BK25-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0298HadiIlaHaqqYahya/0298HadiIlaHaqqYahya.Qiyas/0298HadiIlaHaqqYahya.Qiyas.Zaydiyya0000076BK25-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0298/0298HadiIlaHaqqYahya.Qiyas.Zaydiyya0000076BK25-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0298HadiIlaHaqqYahya/0298HadiIlaHaqqYahya.Qiyas/0298HadiIlaHaqqYahya.Qiyas.Zaydiyya0000076BK25-ara1.completed",
+      "size_bytes": 48630,
+      "checksum_sha256": "9c463efc799ea748496a6870b68ddc172669528aa161c2bafc9a9aad4d7fc1ea",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0298HadiIlaHaqqYahya.Qiyas.Zaydiyya0000073BK25-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0298HadiIlaHaqqYahya/0298HadiIlaHaqqYahya.Qiyas/0298HadiIlaHaqqYahya.Qiyas.Zaydiyya0000073BK25-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0298/0298HadiIlaHaqqYahya.Qiyas.Zaydiyya0000073BK25-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0298HadiIlaHaqqYahya/0298HadiIlaHaqqYahya.Qiyas/0298HadiIlaHaqqYahya.Qiyas.Zaydiyya0000073BK25-ara1.completed",
+      "size_bytes": 50631,
+      "checksum_sha256": "87a7a9c811ab172eefc547d513861ea4471780aa7452257a11911e6bd6953aed",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

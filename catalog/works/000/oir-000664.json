@@ -1,0 +1,72 @@
+{
+  "id": "oir-000664",
+  "slug": "0273-hanbal-ibn-ishaq-shaybani-fitan",
+  "title": {
+    "canonical": "Fitan",
+    "ar": "الفتن"
+  },
+  "author": {
+    "canonical": "Hanbal Ibn Ishaq Shaybani",
+    "ar": "أبو علي حنبل بن إسحاق بن حنبل بن هلال بن أسد الشيباني"
+  },
+  "aliases": [],
+  "author_death_hijri": 273,
+  "author_death_ce": 886,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0273HanbalIbnIshaqShaybani.Fitan.JK001081-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0273HanbalIbnIshaqShaybani/0273HanbalIbnIshaqShaybani.Fitan/0273HanbalIbnIshaqShaybani.Fitan.JK001081-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0273/0273HanbalIbnIshaqShaybani.Fitan.JK001081-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0273HanbalIbnIshaqShaybani/0273HanbalIbnIshaqShaybani.Fitan/0273HanbalIbnIshaqShaybani.Fitan.JK001081-ara1",
+      "size_bytes": 100590,
+      "checksum_sha256": "cae79dbb915dc0b72ed958ea8c9d93a72a66406f002c031a7a27d00dd715c562",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عامر حسن صبري | لبنان | 1419هـ - 1998م | دار البشائر الإسلامية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0273HanbalIbnIshaqShaybani.Fitan.Shamela0013046-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0273HanbalIbnIshaqShaybani/0273HanbalIbnIshaqShaybani.Fitan/0273HanbalIbnIshaqShaybani.Fitan.Shamela0013046-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0273/0273HanbalIbnIshaqShaybani.Fitan.Shamela0013046-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0273HanbalIbnIshaqShaybani/0273HanbalIbnIshaqShaybani.Fitan/0273HanbalIbnIshaqShaybani.Fitan.Shamela0013046-ara1",
+      "size_bytes": 58701,
+      "checksum_sha256": "46731123ff69c1e175b22df5a20286a5faf98fecf290584ce57e992168a362ad",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عامر حسن صبري | دار البشائر الإسلامية - لبنان"
+    }
+  ]
+}

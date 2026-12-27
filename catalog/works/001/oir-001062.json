@@ -1,0 +1,50 @@
+{
+  "id": "oir-001062",
+  "slug": "0313-ibn-zakariyya-razi-madkhal-saghir",
+  "title": {
+    "canonical": "Madkhal Saghir",
+    "ar": "المدخل الصغير الى علم الطب"
+  },
+  "author": {
+    "canonical": "Abu Bakr Muhammad ibn Zakariyya al-Razi",
+    "ar": "أبو بكر محمد بن زكريا الرازي",
+    "tr": "Ebû Bekir er-Râzî"
+  },
+  "aliases": [],
+  "author_death_hijri": 313,
+  "author_death_ce": 925,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "science",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0313IbnZakariyyaRazi.MadkhalSaghir.AOCP20251104007-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0313IbnZakariyyaRazi/0313IbnZakariyyaRazi.MadkhalSaghir/0313IbnZakariyyaRazi.MadkhalSaghir.AOCP20251104007-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0313/0313IbnZakariyyaRazi.MadkhalSaghir.AOCP20251104007-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0313IbnZakariyyaRazi/0313IbnZakariyyaRazi.MadkhalSaghir/0313IbnZakariyyaRazi.MadkhalSaghir.AOCP20251104007-ara1",
+      "size_bytes": 14620,
+      "checksum_sha256": "208007b32bbb73ae3cee68f5e73751710b5bcc8063a80ac027f5656e0c892a97",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "uncorrected_ocr": true
+    }
+  ]
+}

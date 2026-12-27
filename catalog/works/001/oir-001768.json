@@ -1,0 +1,74 @@
+{
+  "id": "oir-001768",
+  "slug": "0395-abu-hilal-askari-sinaatayn",
+  "title": {
+    "canonical": "Sinaatayn",
+    "ar": "الصناعتين الكتابة والشعر"
+  },
+  "author": {
+    "canonical": "Abu Hilal Askari",
+    "ar": "أبو هلال الحسن بن عبد الله بن سهل بن سعيد بن يحيى بن مهران العسكري"
+  },
+  "aliases": [
+    "الصناعتين"
+  ],
+  "author_death_hijri": 395,
+  "author_death_ce": 1005,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0395AbuHilalCaskari.Sinacatayn.JK006910-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0395AbuHilalCaskari/0395AbuHilalCaskari.Sinacatayn/0395AbuHilalCaskari.Sinacatayn.JK006910-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0395/0395AbuHilalCaskari.Sinacatayn.JK006910-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0395AbuHilalCaskari/0395AbuHilalCaskari.Sinacatayn/0395AbuHilalCaskari.Sinacatayn.JK006910-ara1",
+      "size_bytes": 772539,
+      "checksum_sha256": "25ccef92945b9d573f01b5981615907163c3176458d1a9e68cb9bca693c352be",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "علي محمد البجاوي ومحمد أبو الفضل إبراهيم | بيروت | 1406هـ- 1986م | المكتبة العصرية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0395AbuHilalCaskari.Sinacatayn.Shamela0023787-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0395AbuHilalCaskari/0395AbuHilalCaskari.Sinacatayn/0395AbuHilalCaskari.Sinacatayn.Shamela0023787-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0395/0395AbuHilalCaskari.Sinacatayn.Shamela0023787-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0395AbuHilalCaskari/0395AbuHilalCaskari.Sinacatayn/0395AbuHilalCaskari.Sinacatayn.Shamela0023787-ara1",
+      "size_bytes": 790190,
+      "checksum_sha256": "a11063fab410ba823aa85fa400a689615db9edc5ed50551c99ad1ad09cd4a4c9",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "علي محمد البجاوي ومحمد أبو الفضل إبراهيم | 1419 هـ | المكتبة العنصرية - بيروت"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "oir-006056",
+  "slug": "1051-imadi-rawda-rayya",
+  "title": {
+    "canonical": "Rawda Rayya",
+    "ar": "الروضة الريا فيمن دفن بدريا"
+  },
+  "author": {
+    "canonical": "Imadi",
+    "ar": "عبد الرحمن بن عماد الدين محمد بن محمد العمادي الدمشقي"
+  },
+  "aliases": [],
+  "author_death_hijri": 1051,
+  "author_death_ce": 1641,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1051Cimadi.RawdaRayya.Shamela0005864-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1051Cimadi/1051Cimadi.RawdaRayya/1051Cimadi.RawdaRayya.Shamela0005864-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1051/1051Cimadi.RawdaRayya.Shamela0005864-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1051Cimadi/1051Cimadi.RawdaRayya/1051Cimadi.RawdaRayya.Shamela0005864-ara1.completed",
+      "size_bytes": 46085,
+      "checksum_sha256": "80d1ec228bf77611b39880c20e593a9a6bffb45650b4e97ffba2e63c06eebf72",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/4770845294 | عبده علي الأشعث | دار المأمون للتراث - دمشق - سوريا"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1051Cimadi.RawdaRayya.JK001216-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1051Cimadi/1051Cimadi.RawdaRayya/1051Cimadi.RawdaRayya.JK001216-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1051/1051Cimadi.RawdaRayya.JK001216-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1051Cimadi/1051Cimadi.RawdaRayya/1051Cimadi.RawdaRayya.JK001216-ara1",
+      "size_bytes": 46077,
+      "checksum_sha256": "e80be68fc2c1a7fb247986847cfb9ce7880e75a301a995bdf1db788a82b368e4",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبده علي الأشعث | دمشق - سوريا | 1408هـ - 1988م | دار المأمون للتراث"
+    }
+  ]
+}

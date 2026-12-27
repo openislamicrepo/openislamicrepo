@@ -1,0 +1,98 @@
+{
+  "id": "oir-000513",
+  "slug": "0251-ibn-mansur-kawsaj-masail",
+  "title": {
+    "canonical": "Masail",
+    "ar": "مسائل الإمام أحمد بن حنبل وابن راهويه"
+  },
+  "author": {
+    "canonical": "Ibn Mansur Kawsaj",
+    "ar": "إسحاق بن منصور بن بهرام، أبو يعقوب المروزي"
+  },
+  "aliases": [
+    "مسائل الإمام أحمد بن حنبل وابن راهويه (دار الهجرة)",
+    "مسائل الإمام أحمد بن حنبل وإسحاق بن راهويه"
+  ],
+  "author_death_hijri": 251,
+  "author_death_ce": 865,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0251IbnMansurKawsaj.Masail.JK009171-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0251IbnMansurKawsaj/0251IbnMansurKawsaj.Masail/0251IbnMansurKawsaj.Masail.JK009171-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0251/0251IbnMansurKawsaj.Masail.JK009171-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0251IbnMansurKawsaj/0251IbnMansurKawsaj.Masail/0251IbnMansurKawsaj.Masail.JK009171-ara1",
+      "size_bytes": 1417000,
+      "checksum_sha256": "1589c20717a4cb20d3207f30fd634517eff3f04d0d32bfe41bc796cae8e7a322",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "خالد بن محمود الرباط - وئام الحوشي - د. جمعة فتحي | الرياض / السعودية | 1425 هـ -2004 م | دار الهجرة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0251IbnMansurKawsaj.Masail.ShamAY0034258-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0251IbnMansurKawsaj/0251IbnMansurKawsaj.Masail/0251IbnMansurKawsaj.Masail.ShamAY0034258-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0251/0251IbnMansurKawsaj.Masail.ShamAY0034258-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0251IbnMansurKawsaj/0251IbnMansurKawsaj.Masail/0251IbnMansurKawsaj.Masail.ShamAY0034258-ara1",
+      "size_bytes": 1435135,
+      "checksum_sha256": "a732da9a1935bdd76aa90d50cb4cae4a68be0d4656233abf8874d37f2e901247",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "خالد بن محمود الرباط - وئام الحوشي - د. جمعة فتحي | دار الهجرة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0251IbnMansurKawsaj.Masail.Shamela0003125-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0251IbnMansurKawsaj/0251IbnMansurKawsaj.Masail/0251IbnMansurKawsaj.Masail.Shamela0003125-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0251/0251IbnMansurKawsaj.Masail.Shamela0003125-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0251IbnMansurKawsaj/0251IbnMansurKawsaj.Masail/0251IbnMansurKawsaj.Masail.Shamela0003125-ara1",
+      "size_bytes": 1855062,
+      "checksum_sha256": "057fd68b59ab11f7b6fc13c16aaa41773d49ebe8a86ddc3275586af94b7ee267",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عمادة البحث العلمي، الجامعة الإسلامية بالمدينة المنورة، المملكة العربية السعودية"
+    }
+  ]
+}

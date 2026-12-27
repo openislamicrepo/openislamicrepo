@@ -1,0 +1,73 @@
+{
+  "id": "oir-002469",
+  "slug": "0463-khatib-baghdadi-jami-li-akhlaq-rawi-wa-adab-sami",
+  "title": {
+    "canonical": "Jami Li Akhlaq Rawi Wa Adab Sami",
+    "ar": "الجامع لأخلاق الراوي وآداب السامع"
+  },
+  "author": {
+    "canonical": "al-Khatib al-Baghdadi",
+    "ar": "الخطيب البغدادي",
+    "tr": "Hatîb el-Bağdâdî"
+  },
+  "aliases": [],
+  "author_death_hijri": 463,
+  "author_death_ce": 1071,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0463KhatibBaghdadi.JamicLiAkhlaqRawiWaAdabSamic.JK000761-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0463KhatibBaghdadi/0463KhatibBaghdadi.JamicLiAkhlaqRawiWaAdabSamic/0463KhatibBaghdadi.JamicLiAkhlaqRawiWaAdabSamic.JK000761-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0463/0463KhatibBaghdadi.JamicLiAkhlaqRawiWaAdabSamic.JK000761-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0463KhatibBaghdadi/0463KhatibBaghdadi.JamicLiAkhlaqRawiWaAdabSamic/0463KhatibBaghdadi.JamicLiAkhlaqRawiWaAdabSamic.JK000761-ara1",
+      "size_bytes": 1259548,
+      "checksum_sha256": "9da417d59253e4c8d11cdc7c5554631e7462d430df84128328b68a6e4f4f8ce4",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. محمود الطحان | الرياض | 1403 | مكتبة المعارف"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0463KhatibBaghdadi.JamicLiAkhlaqRawiWaAdabSamic.Shamela0013012-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0463KhatibBaghdadi/0463KhatibBaghdadi.JamicLiAkhlaqRawiWaAdabSamic/0463KhatibBaghdadi.JamicLiAkhlaqRawiWaAdabSamic.Shamela0013012-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0463/0463KhatibBaghdadi.JamicLiAkhlaqRawiWaAdabSamic.Shamela0013012-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0463KhatibBaghdadi/0463KhatibBaghdadi.JamicLiAkhlaqRawiWaAdabSamic/0463KhatibBaghdadi.JamicLiAkhlaqRawiWaAdabSamic.Shamela0013012-ara1",
+      "size_bytes": 1336774,
+      "checksum_sha256": "f40bcdada0700a1497197b8a79b4366ad6a250aeb18d7419824cc0413ccf3768",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. محمود الطحان | مكتبة المعارف - الرياض"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "oir-000835",
+  "slug": "0287-ibn-abi-asim-zuhd",
+  "title": {
+    "canonical": "Zuhd",
+    "ar": "الزهد"
+  },
+  "author": {
+    "canonical": "Ibn Abi Asim",
+    "ar": "ابن أبي عاصم"
+  },
+  "aliases": [],
+  "author_death_hijri": 287,
+  "author_death_ce": 900,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tasawwuf",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0287IbnAbiCasim.Zuhd.JK000503-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0287IbnAbiCasim/0287IbnAbiCasim.Zuhd/0287IbnAbiCasim.Zuhd.JK000503-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0287/0287IbnAbiCasim.Zuhd.JK000503-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0287IbnAbiCasim/0287IbnAbiCasim.Zuhd/0287IbnAbiCasim.Zuhd.JK000503-ara1",
+      "size_bytes": 115259,
+      "checksum_sha256": "fb4d9ae2407e55584dd3875edd1468ca12f848488879943652f017ab2cc33da5",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد العلي عبد الحميد حامد | القاهرة | 1408 | دار الريان للتراث"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0287IbnAbiCasim.Zuhd.Shamela0013026-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0287IbnAbiCasim/0287IbnAbiCasim.Zuhd/0287IbnAbiCasim.Zuhd.Shamela0013026-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0287/0287IbnAbiCasim.Zuhd.Shamela0013026-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0287IbnAbiCasim/0287IbnAbiCasim.Zuhd/0287IbnAbiCasim.Zuhd.Shamela0013026-ara1",
+      "size_bytes": 126085,
+      "checksum_sha256": "35761cbcefda9c4fb8e7ecd9a7262d8913de2728904945da4daf2f9cf74f3de9",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد العلي عبد الحميد حامد | دار الريان للتراث - القاهرة"
+    }
+  ]
+}

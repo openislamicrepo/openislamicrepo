@@ -1,0 +1,70 @@
+{
+  "id": "oir-003903",
+  "slug": "0682-ibn-abdak-kunji-mashyakhat-diya-din-turkumani",
+  "title": {
+    "canonical": "Mashyakhat Diya Din Turkumani",
+    "ar": "مشيخة دانيال"
+  },
+  "author": {
+    "canonical": "Ibn Abdak Kunji",
+    "ar": "ضياء الدين أبو الفضائل دانيال بن منكلي بن صرفا الكركي"
+  },
+  "aliases": [],
+  "author_death_hijri": 682,
+  "author_death_ce": 1283,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0682IbnCabdakKunji.MashyakhatDiyaDinTurkumani.Shamela0021681-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0682IbnCabdakKunji/0682IbnCabdakKunji.MashyakhatDiyaDinTurkumani/0682IbnCabdakKunji.MashyakhatDiyaDinTurkumani.Shamela0021681-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0682/0682IbnCabdakKunji.MashyakhatDiyaDinTurkumani.Shamela0021681-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0682IbnCabdakKunji/0682IbnCabdakKunji.MashyakhatDiyaDinTurkumani/0682IbnCabdakKunji.MashyakhatDiyaDinTurkumani.Shamela0021681-ara1.completed",
+      "size_bytes": 146931,
+      "checksum_sha256": "dabd2fa8fe84af9fbbb51dc43bd294bda068d0f0a7f9a001ac8dbf18646c14cc",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0682IbnCabdakKunji.MashyakhatDiyaDinTurkumani.ShamAY0032968-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0682IbnCabdakKunji/0682IbnCabdakKunji.MashyakhatDiyaDinTurkumani/0682IbnCabdakKunji.MashyakhatDiyaDinTurkumani.ShamAY0032968-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0682/0682IbnCabdakKunji.MashyakhatDiyaDinTurkumani.ShamAY0032968-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0682IbnCabdakKunji/0682IbnCabdakKunji.MashyakhatDiyaDinTurkumani/0682IbnCabdakKunji.MashyakhatDiyaDinTurkumani.ShamAY0032968-ara1",
+      "size_bytes": 267538,
+      "checksum_sha256": "ba030ce7c20141c561229d661eb81d2ffa6c12b45f47c9d3da6a4c2331d61beb",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

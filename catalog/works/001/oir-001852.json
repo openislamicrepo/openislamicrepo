@@ -1,0 +1,72 @@
+{
+  "id": "oir-001852",
+  "slug": "0403-ibn-faradi-tarikh-ulama-andalus",
+  "title": {
+    "canonical": "Tarikh Ulama Andalus",
+    "ar": "تاريخ العلماء والرواة للعلم بالأندلس"
+  },
+  "author": {
+    "canonical": "Ibn al-Faradi",
+    "ar": "ابن الفرضي"
+  },
+  "aliases": [],
+  "author_death_hijri": 403,
+  "author_death_ce": 1013,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0403IbnFaradi.TarikhCulamaAndalus.JK001462-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0403IbnFaradi/0403IbnFaradi.TarikhCulamaAndalus/0403IbnFaradi.TarikhCulamaAndalus.JK001462-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0403/0403IbnFaradi.TarikhCulamaAndalus.JK001462-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0403IbnFaradi/0403IbnFaradi.TarikhCulamaAndalus/0403IbnFaradi.TarikhCulamaAndalus.JK001462-ara1.mARkdown",
+      "size_bytes": 1109927,
+      "checksum_sha256": "d8c1fe367f09ffff48a50b8b4ecdbb3e7257c164fdcdba4f9672feaa975afd4e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://worldcat.org/en/title/4770841052 | عزت العطار الحسيني | القاهرة | 1408هـ/ 1988م | مطبعة المدني"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0403IbnFaradi.TarikhCulamaAndalus.Shamela0030743-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0403IbnFaradi/0403IbnFaradi.TarikhCulamaAndalus/0403IbnFaradi.TarikhCulamaAndalus.Shamela0030743-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0403/0403IbnFaradi.TarikhCulamaAndalus.Shamela0030743-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0403IbnFaradi/0403IbnFaradi.TarikhCulamaAndalus/0403IbnFaradi.TarikhCulamaAndalus.Shamela0030743-ara1",
+      "size_bytes": 1132813,
+      "checksum_sha256": "278cf6459d246624a5023b0d9f648ed85ece93ed4033c0e19b104d307c926dc1",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مكتبة الخانجي، القاهرة"
+    }
+  ]
+}

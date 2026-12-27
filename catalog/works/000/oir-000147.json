@@ -1,0 +1,70 @@
+{
+  "id": "oir-000147",
+  "slug": "0005-hadira-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "ar": "ديوان الحادرة"
+  },
+  "author": {
+    "canonical": "Hadira",
+    "ar": "الحادرة"
+  },
+  "aliases": [],
+  "author_death_hijri": 5,
+  "author_death_ce": 626,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0005Hadira.Diwan.JK007504-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0005Hadira/0005Hadira.Diwan/0005Hadira.Diwan.JK007504-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0005/0005Hadira.Diwan.JK007504-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0005Hadira/0005Hadira.Diwan/0005Hadira.Diwan.JK007504-ara1",
+      "size_bytes": 10934,
+      "checksum_sha256": "ad4200cec54b014bf87cec6fefb1f8b14961d8ea6a227a318a42cd794676a738",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0005Hadira.Diwan.ShamAY0037847-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0005Hadira/0005Hadira.Diwan/0005Hadira.Diwan.ShamAY0037847-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0005/0005Hadira.Diwan.ShamAY0037847-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0005Hadira/0005Hadira.Diwan/0005Hadira.Diwan.ShamAY0037847-ara1",
+      "size_bytes": 10797,
+      "checksum_sha256": "d6a210f7353c6b30353f1ddff69ac57c287e99005d39268a6c0d6afa763ca61a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

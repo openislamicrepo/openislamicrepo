@@ -1,0 +1,71 @@
+{
+  "id": "oir-002058",
+  "slug": "0426-ibn-shuhayd-ashjai-tawabi-wa-zawabi",
+  "title": {
+    "canonical": "Tawabi Wa Zawabi",
+    "ar": "رسالة التوابع والزوابع"
+  },
+  "author": {
+    "canonical": "Ibn Shuhayd Ashjai",
+    "ar": "ابن شهيد"
+  },
+  "aliases": [],
+  "author_death_hijri": 426,
+  "author_death_ce": 1035,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0426IbnShuhaydAshjaci.TawabicWaZawabic.JK010545-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0426IbnShuhaydAshjaci/0426IbnShuhaydAshjaci.TawabicWaZawabic/0426IbnShuhaydAshjaci.TawabicWaZawabic.JK010545-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0426/0426IbnShuhaydAshjaci.TawabicWaZawabic.JK010545-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0426IbnShuhaydAshjaci/0426IbnShuhaydAshjaci.TawabicWaZawabic/0426IbnShuhaydAshjaci.TawabicWaZawabic.JK010545-ara1",
+      "size_bytes": 76552,
+      "checksum_sha256": "feb1f3423babc9db80684b41ee5d9657918c55e2d196cd2764d60a19f7a4a4cb",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0426IbnShuhaydAshjaci.TawabicWaZawabic.Shamela0012858-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0426IbnShuhaydAshjaci/0426IbnShuhaydAshjaci.TawabicWaZawabic/0426IbnShuhaydAshjaci.TawabicWaZawabic.Shamela0012858-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0426/0426IbnShuhaydAshjaci.TawabicWaZawabic.Shamela0012858-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0426IbnShuhaydAshjaci/0426IbnShuhaydAshjaci.TawabicWaZawabic/0426IbnShuhaydAshjaci.TawabicWaZawabic.Shamela0012858-ara1",
+      "size_bytes": 77562,
+      "checksum_sha256": "9fba761bdbfd348c23d3cbf77df3dba6b879f1314b502db02fe3b550fb11d0b8",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دار صادر للطباعة والنشر، بيروت - لبنان"
+    }
+  ]
+}

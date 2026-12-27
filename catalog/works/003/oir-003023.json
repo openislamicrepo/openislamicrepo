@@ -1,0 +1,48 @@
+{
+  "id": "oir-003023",
+  "slug": "0570-abu-ammar-abd-kafi-ibadi-mujaz",
+  "title": {
+    "canonical": "Mujaz",
+    "ar": "الموجز لأبي عمار عبد الكافي تخريج عميرة"
+  },
+  "author": {
+    "canonical": "Abu Ammar Abd al-Kafi al-Ibadi",
+    "ar": "أبو عمار عبد الكافي الابا دي"
+  },
+  "aliases": [],
+  "author_death_hijri": 570,
+  "author_death_ce": 1175,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0570AbuCammarCabdKafiIbadi.Mujaz.ShamIbadiyya0000730-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0570AbuCammarCabdKafiIbadi/0570AbuCammarCabdKafiIbadi.Mujaz/0570AbuCammarCabdKafiIbadi.Mujaz.ShamIbadiyya0000730-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0570/0570AbuCammarCabdKafiIbadi.Mujaz.ShamIbadiyya0000730-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0570AbuCammarCabdKafiIbadi/0570AbuCammarCabdKafiIbadi.Mujaz/0570AbuCammarCabdKafiIbadi.Mujaz.ShamIbadiyya0000730-ara1",
+      "size_bytes": 1149652,
+      "checksum_sha256": "115fbd80736118ef07752343fdd706cacdd7dd794d572b23306487fbd7771897",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

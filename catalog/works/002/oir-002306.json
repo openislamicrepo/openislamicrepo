@@ -1,0 +1,48 @@
+{
+  "id": "oir-002306",
+  "slug": "0450-ibn-yaqub-dibaji-min-fawaid",
+  "title": {
+    "canonical": "Min Fawaid",
+    "ar": "من فوائد أبي عبد الله محمد بن يعقوب الديباجي"
+  },
+  "author": {
+    "canonical": "Ibn Yaqub al-Dibaji",
+    "ar": "ابن يعقوب الديباجي"
+  },
+  "aliases": [],
+  "author_death_hijri": 450,
+  "author_death_ce": 1058,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0450IbnYacqubDibaji.MinFawaid.ShamAY0032822-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0450IbnYacqubDibaji/0450IbnYacqubDibaji.MinFawaid/0450IbnYacqubDibaji.MinFawaid.ShamAY0032822-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0450/0450IbnYacqubDibaji.MinFawaid.ShamAY0032822-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0450IbnYacqubDibaji/0450IbnYacqubDibaji.MinFawaid/0450IbnYacqubDibaji.MinFawaid.ShamAY0032822-ara1",
+      "size_bytes": 5245,
+      "checksum_sha256": "cc7ce92d402bb8fd1241a605a160be21ca5b9dadcf643df9e62109580db7a106",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

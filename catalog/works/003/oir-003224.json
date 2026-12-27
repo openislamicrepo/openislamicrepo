@@ -1,0 +1,48 @@
+{
+  "id": "oir-003224",
+  "slug": "0596-ibn-kulayb-harrani-ahadith",
+  "title": {
+    "canonical": "Ahadith",
+    "ar": "أحاديث عن النبي صلى الله عليه وسلم"
+  },
+  "author": {
+    "canonical": "Ibn Kulayb Harrani",
+    "ar": "أبو الفرج عبد المنعم بن عبد الوهاب بن سعد بن كليب الحراني"
+  },
+  "aliases": [],
+  "author_death_hijri": 596,
+  "author_death_ce": 1200,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0596IbnKulaybHarrani.Ahadith.ShamAY0032898-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0596IbnKulaybHarrani/0596IbnKulaybHarrani.Ahadith/0596IbnKulaybHarrani.Ahadith.ShamAY0032898-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0596/0596IbnKulaybHarrani.Ahadith.ShamAY0032898-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0596IbnKulaybHarrani/0596IbnKulaybHarrani.Ahadith/0596IbnKulaybHarrani.Ahadith.ShamAY0032898-ara1",
+      "size_bytes": 17667,
+      "checksum_sha256": "4c9129595488aedff449ae75ccd86de734dd5deca47be807289e22b197af2d30",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

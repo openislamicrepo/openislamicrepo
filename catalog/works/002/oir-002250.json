@@ -1,0 +1,74 @@
+{
+  "id": "oir-002250",
+  "slug": "0444-ibn-abi-hawl-fadail-sham",
+  "title": {
+    "canonical": "Fadail Sham",
+    "ar": "فضائل الشام ودمشق"
+  },
+  "author": {
+    "canonical": "Ibn Abi Hawl",
+    "ar": "محمد بن أحمد المقدسي"
+  },
+  "aliases": [
+    "فضائل الشام"
+  ],
+  "author_death_hijri": 444,
+  "author_death_ce": 1052,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0444IbnAbiHawl.FadailSham.Shamela0026527-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0444IbnAbiHawl/0444IbnAbiHawl.FadailSham/0444IbnAbiHawl.FadailSham.Shamela0026527-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0444/0444IbnAbiHawl.FadailSham.Shamela0026527-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0444IbnAbiHawl/0444IbnAbiHawl.FadailSham/0444IbnAbiHawl.FadailSham.Shamela0026527-ara1",
+      "size_bytes": 96922,
+      "checksum_sha256": "e72a1582e41fa6607a038432ea6c63e36ce021fd9d0b69c86c601a41775e6510",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "صلاح الدين المنجد | مطبوعات المجمع العلمي العربي بدمشق"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0444IbnAbiHawl.FadailSham.Masaha004845BK2-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0444IbnAbiHawl/0444IbnAbiHawl.FadailSham/0444IbnAbiHawl.FadailSham.Masaha004845BK2-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0444/0444IbnAbiHawl.FadailSham.Masaha004845BK2-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0444IbnAbiHawl/0444IbnAbiHawl.FadailSham/0444IbnAbiHawl.FadailSham.Masaha004845BK2-ara1.completed",
+      "size_bytes": 109861,
+      "checksum_sha256": "e20088b563621e089b8b0fdaba8e562aa80cb2dfbf2a32ef0a823d90324868b5",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://www.worldcat.org/title/827861948 | عادل ابن سعد | دار الكتب العلمية"
+    }
+  ]
+}

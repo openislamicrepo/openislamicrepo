@@ -1,0 +1,49 @@
+{
+  "id": "oir-003641",
+  "slug": "0643-diya-din-maqdisi-ziyadat-ala-kabair",
+  "title": {
+    "canonical": "Ziyadat Ala Kabair",
+    "ar": "الزيادات على كتاب الكبائر للبرديجي"
+  },
+  "author": {
+    "canonical": "Diya al-Din al-Maqdisi",
+    "ar": "ضياء الدين المقدسي"
+  },
+  "aliases": [],
+  "author_death_hijri": 643,
+  "author_death_ce": 1245,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0643DiyaDinMaqdisi.ZiyadatCalaKabair.Shamela0003128-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0643DiyaDinMaqdisi/0643DiyaDinMaqdisi.ZiyadatCalaKabair/0643DiyaDinMaqdisi.ZiyadatCalaKabair.Shamela0003128-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0643/0643DiyaDinMaqdisi.ZiyadatCalaKabair.Shamela0003128-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0643DiyaDinMaqdisi/0643DiyaDinMaqdisi.ZiyadatCalaKabair/0643DiyaDinMaqdisi.ZiyadatCalaKabair.Shamela0003128-ara1",
+      "size_bytes": 7523,
+      "checksum_sha256": "ac331c97db6a92c21b0a6fe3b4cdb56215717a4ab90a61673be4856ebaed558e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد بن تركي التركي | دار أطلس الخضراء"
+    }
+  ]
+}

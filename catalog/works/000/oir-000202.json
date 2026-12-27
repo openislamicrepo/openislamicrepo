@@ -1,0 +1,72 @@
+{
+  "id": "oir-000202",
+  "slug": "0139-ibn-muqaffa-kalila-wa-dimna",
+  "title": {
+    "canonical": "Kalila Wa Dimna",
+    "ar": "كليلة ودمنة"
+  },
+  "author": {
+    "canonical": "Ibn Muqaffa",
+    "ar": "عبد الله بن المقفع"
+  },
+  "aliases": [],
+  "author_death_hijri": 139,
+  "author_death_ce": 756,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0139IbnMuqaffac.KalilaWaDimna.LAL2022011101-ara2",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0139IbnMuqaffac/0139IbnMuqaffac.KalilaWaDimna/0139IbnMuqaffac.KalilaWaDimna.LAL2022011101-ara2",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0139/0139IbnMuqaffac.KalilaWaDimna.LAL2022011101-ara2",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0139IbnMuqaffac/0139IbnMuqaffac.KalilaWaDimna/0139IbnMuqaffac.KalilaWaDimna.LAL2022011101-ara2",
+      "size_bytes": 512992,
+      "checksum_sha256": "21320c5cc5b939e73bc0e5b336e7685c4809bcea94dc757ce0a1a9b6aee941a4",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://www.worldcat.org/nl/title/1302164357 | مايكل فشبن | Michael Fishbein | New York University Press"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0139IbnMuqaffac.KalilaWaDimna.Shamela0026537-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0139IbnMuqaffac/0139IbnMuqaffac.KalilaWaDimna/0139IbnMuqaffac.KalilaWaDimna.Shamela0026537-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0139/0139IbnMuqaffac.KalilaWaDimna.Shamela0026537-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0139IbnMuqaffac/0139IbnMuqaffac.KalilaWaDimna/0139IbnMuqaffac.KalilaWaDimna.Shamela0026537-ara1",
+      "size_bytes": 430145,
+      "checksum_sha256": "0b55371e4c69f44ffb5a1876b11e174398f3f84f400302c24007bdf1004afdc9",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "المطبعة الأميرية ببولاق - القاهرة، 1937"
+    }
+  ]
+}

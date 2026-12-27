@@ -1,0 +1,48 @@
+{
+  "id": "oir-001560",
+  "slug": "0376-abu-amr-hiri-fawaid",
+  "title": {
+    "canonical": "Fawaid",
+    "ar": "الجزء الرابع من فوائد الحاج من حديث أبي عمرو الحيري"
+  },
+  "author": {
+    "canonical": "Abu Amr Hiri",
+    "ar": "أبو عمرو محمد بن أحمد بن حمدان الحيري الضرير"
+  },
+  "aliases": [],
+  "author_death_hijri": 376,
+  "author_death_ce": 986,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0376AbuCamrHiri.Fawaid.ShamAY0032919-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0376AbuCamrHiri/0376AbuCamrHiri.Fawaid/0376AbuCamrHiri.Fawaid.ShamAY0032919-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0376/0376AbuCamrHiri.Fawaid.ShamAY0032919-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0376AbuCamrHiri/0376AbuCamrHiri.Fawaid/0376AbuCamrHiri.Fawaid.ShamAY0032919-ara1",
+      "size_bytes": 56052,
+      "checksum_sha256": "f4b4ec6071b8a1867c85ecede9528386252841ab7087217df471b1aa77eafde2",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

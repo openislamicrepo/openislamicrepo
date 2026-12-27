@@ -1,0 +1,48 @@
+{
+  "id": "oir-004885",
+  "slug": "0800-ibn-abi-hasan-daylami-irshad-qulub",
+  "title": {
+    "canonical": "Irshad Qulub",
+    "ar": "إرشاد القلوب"
+  },
+  "author": {
+    "canonical": "Ibn Abi Hasan Daylami",
+    "ar": "الديلمي"
+  },
+  "aliases": [],
+  "author_death_hijri": 800,
+  "author_death_ce": 1398,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tasawwuf",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0800IbnAbiHasanDaylami.IrshadQulub.Masaha000146Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0800IbnAbiHasanDaylami/0800IbnAbiHasanDaylami.IrshadQulub/0800IbnAbiHasanDaylami.IrshadQulub.Masaha000146Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0800/0800IbnAbiHasanDaylami.IrshadQulub.Masaha000146Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0800IbnAbiHasanDaylami/0800IbnAbiHasanDaylami.IrshadQulub/0800IbnAbiHasanDaylami.IrshadQulub.Masaha000146Vols-ara1",
+      "size_bytes": 869999,
+      "checksum_sha256": "65a23903031723b7e2515ac75bdaa65c9e2d49a51648615c58c9b331be8ea507",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

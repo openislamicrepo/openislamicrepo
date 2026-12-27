@@ -1,0 +1,70 @@
+{
+  "id": "oir-000808",
+  "slug": "0284-buhturi-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "ar": "ديوان البحتري"
+  },
+  "author": {
+    "canonical": "Buhturi",
+    "ar": "البحتري"
+  },
+  "aliases": [],
+  "author_death_hijri": 284,
+  "author_death_ce": 897,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0284Buhturi.Diwan.JK007601-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0284Buhturi/0284Buhturi.Diwan/0284Buhturi.Diwan.JK007601-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0284/0284Buhturi.Diwan.JK007601-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0284Buhturi/0284Buhturi.Diwan/0284Buhturi.Diwan.JK007601-ara1",
+      "size_bytes": 139407,
+      "checksum_sha256": "b5cf326aee4881f929628968b73eb3e112bd42bf7b73dc8222329fd7ab81bcaa",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0284Buhturi.Diwan.ShamAY0037844-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0284Buhturi/0284Buhturi.Diwan/0284Buhturi.Diwan.ShamAY0037844-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0284/0284Buhturi.Diwan.ShamAY0037844-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0284Buhturi/0284Buhturi.Diwan/0284Buhturi.Diwan.ShamAY0037844-ara1",
+      "size_bytes": 136998,
+      "checksum_sha256": "74cfedb66554a365790a98f599a34bb1e29f75d7b680a90ea287d74fdda14c51",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

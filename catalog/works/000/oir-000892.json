@@ -1,0 +1,70 @@
+{
+  "id": "oir-000892",
+  "slug": "0298-hadi-ila-haqq-yahya-jawab-masail-tabari",
+  "title": {
+    "canonical": "Jawab Masail Tabari",
+    "ar": "جواب مسائل الحسين بن عبد الله الطبري"
+  },
+  "author": {
+    "canonical": "al-Hadi Ila al-Haqq Yahya",
+    "ar": "الهادي الى الحقق يحيى"
+  },
+  "aliases": [],
+  "author_death_hijri": 298,
+  "author_death_ce": 911,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "science",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0298HadiIlaHaqqYahya.JawabMasailTabari.Zaydiyya0000076BK27-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0298HadiIlaHaqqYahya/0298HadiIlaHaqqYahya.JawabMasailTabari/0298HadiIlaHaqqYahya.JawabMasailTabari.Zaydiyya0000076BK27-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0298/0298HadiIlaHaqqYahya.JawabMasailTabari.Zaydiyya0000076BK27-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0298HadiIlaHaqqYahya/0298HadiIlaHaqqYahya.JawabMasailTabari/0298HadiIlaHaqqYahya.JawabMasailTabari.Zaydiyya0000076BK27-ara1.completed",
+      "size_bytes": 42388,
+      "checksum_sha256": "2a04557ea62cb035fb346a239f8fb06bb7d1f6fbc7d68580980bb1ed4f358e4b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0298HadiIlaHaqqYahya.JawabMasailTabari.Zaydiyya0000073BK29-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0298HadiIlaHaqqYahya/0298HadiIlaHaqqYahya.JawabMasailTabari/0298HadiIlaHaqqYahya.JawabMasailTabari.Zaydiyya0000073BK29-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0298/0298HadiIlaHaqqYahya.JawabMasailTabari.Zaydiyya0000073BK29-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0298HadiIlaHaqqYahya/0298HadiIlaHaqqYahya.JawabMasailTabari/0298HadiIlaHaqqYahya.JawabMasailTabari.Zaydiyya0000073BK29-ara1.completed",
+      "size_bytes": 44675,
+      "checksum_sha256": "ca9fe1c0e5d556557bf69e55a1b2d40f7b711e3d9f42c6ed301dec48f4ad75b8",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "oir-003501",
+  "slug": "0623-abu-qasim-rafii-sharh-musnad-shafii",
+  "title": {
+    "canonical": "Sharh Musnad Shafii",
+    "ar": "شرح مسند الشافعي"
+  },
+  "author": {
+    "canonical": "Abu al-Qasim al-Rafii",
+    "ar": "أبو القاسم الرافعي"
+  },
+  "aliases": [],
+  "author_death_hijri": 623,
+  "author_death_ce": 1226,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith-commentary",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0623AbuQasimRafici.SharhMusnadShafici.Sham19Y0123510-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0623AbuQasimRafici/0623AbuQasimRafici.SharhMusnadShafici/0623AbuQasimRafici.SharhMusnadShafici.Sham19Y0123510-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0623/0623AbuQasimRafici.SharhMusnadShafici.Sham19Y0123510-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0623AbuQasimRafici/0623AbuQasimRafici.SharhMusnadShafici/0623AbuQasimRafici.SharhMusnadShafici.Sham19Y0123510-ara1",
+      "size_bytes": 3014769,
+      "checksum_sha256": "97ecaaba495d0af902c80f66d0fdf87a60ffb54265fc65ed01fb96de73ee06b6",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أبو بكر وائل محمد بكر زهران | الأولى، 1428 ه - 2007 م | وزارة الأوقاف والشؤون الإسلامية إدارة الشؤون الإسلامية، قطر"
+    }
+  ]
+}

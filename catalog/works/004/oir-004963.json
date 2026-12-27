@@ -1,0 +1,49 @@
+{
+  "id": "oir-004963",
+  "slug": "0808-muhammad-damiri-sharh-lamiyyat-ajam",
+  "title": {
+    "canonical": "Sharh Lamiyyat Ajam",
+    "ar": "شرح لامية العجم (وهو مختصر شرح الصفدي المسمى الغيث المسجم)"
+  },
+  "author": {
+    "canonical": "Muhammad Damiri",
+    "ar": "كمال الدين، محمد بن موسى بن عيسى بن علي الدميري أبو البقاء الشافعي"
+  },
+  "aliases": [],
+  "author_death_hijri": 808,
+  "author_death_ce": 1406,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0808MuhammadDamiri.SharhLamiyyatCajam.Shamela0095860-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0808MuhammadDamiri/0808MuhammadDamiri.SharhLamiyyatCajam/0808MuhammadDamiri.SharhLamiyyatCajam.Shamela0095860-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0808/0808MuhammadDamiri.SharhLamiyyatCajam.Shamela0095860-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0808MuhammadDamiri/0808MuhammadDamiri.SharhLamiyyatCajam/0808MuhammadDamiri.SharhLamiyyatCajam.Shamela0095860-ara1",
+      "size_bytes": 325284,
+      "checksum_sha256": "b43c014f86e65165f4f37650d8b757413d60274dfb21d489a8fb0476e38742a7",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الدكتور جميل عبد الله عويضة"
+    }
+  ]
+}

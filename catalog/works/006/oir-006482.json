@@ -1,0 +1,49 @@
+{
+  "id": "oir-006482",
+  "slug": "1211-kazim-uzri-diwan-uzri",
+  "title": {
+    "canonical": "Diwan Uzri",
+    "ar": "ديوان الأزري الكبير"
+  },
+  "author": {
+    "canonical": "Kazim Uzri",
+    "ar": "الشيخ كاظم الأزري التميمي"
+  },
+  "aliases": [],
+  "author_death_hijri": 1211,
+  "author_death_ce": 1797,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1211KazimUzri.DiwanUzri.Shia004045-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1211KazimUzri/1211KazimUzri.DiwanUzri/1211KazimUzri.DiwanUzri.Shia004045-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1211/1211KazimUzri.DiwanUzri.Shia004045-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1211KazimUzri/1211KazimUzri.DiwanUzri/1211KazimUzri.DiwanUzri.Shia004045-ara1",
+      "size_bytes": 513907,
+      "checksum_sha256": "3ba2a7dd2cac03c0ed973a8485cb71a503a61dcab5ebbcae7f0227bd9826744b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "تحقيق وتقديم وتكملة: شاكر هادي شكر | 1400 - 1980 م"
+    }
+  ]
+}

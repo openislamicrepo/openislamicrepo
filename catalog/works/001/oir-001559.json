@@ -1,0 +1,74 @@
+{
+  "id": "oir-001559",
+  "slug": "0375-ikhwan-safa-risalat-jamia",
+  "title": {
+    "canonical": "Risalat Jamia",
+    "ar": "الرسالة الجامعة"
+  },
+  "author": {
+    "canonical": "Ikhwan al-Safa",
+    "ar": "اخوان الصفا"
+  },
+  "aliases": [],
+  "author_death_hijri": 375,
+  "author_death_ce": 985,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0375IkhwanSafa.RisalatJamica.Kraken220610012301-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0375IkhwanSafa/0375IkhwanSafa.RisalatJamica/0375IkhwanSafa.RisalatJamica.Kraken220610012301-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0375/0375IkhwanSafa.RisalatJamica.Kraken220610012301-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0375IkhwanSafa/0375IkhwanSafa.RisalatJamica/0375IkhwanSafa.RisalatJamica.Kraken220610012301-ara1.completed",
+      "size_bytes": 1085280,
+      "checksum_sha256": "49841b41991418c1ff6b6a58f8c36dad9cfd5a846799632ff520103fb1e0d7ae",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://www.worldcat.org/title/4771032056",
+      "uncorrected_ocr": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0375IkhwanSafa.RisalatJamica.Kraken210622021802-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0375IkhwanSafa/0375IkhwanSafa.RisalatJamica/0375IkhwanSafa.RisalatJamica.Kraken210622021802-ara1.inProgress",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0375/0375IkhwanSafa.RisalatJamica.Kraken210622021802-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0375IkhwanSafa/0375IkhwanSafa.RisalatJamica/0375IkhwanSafa.RisalatJamica.Kraken210622021802-ara1.inProgress",
+      "size_bytes": 1111402,
+      "checksum_sha256": "18bec8744b16d0ba0568a5cf8d8fc60a8f49bbc374390478077df0dc41b9e179",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/30425464",
+      "uncorrected_ocr": true
+    }
+  ]
+}

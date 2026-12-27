@@ -1,0 +1,75 @@
+{
+  "id": "oir-001865",
+  "slug": "0405-hakim-naysaburi-tasmiyat-man-akhrajahum",
+  "title": {
+    "canonical": "Tasmiyat Man Akhrajahum",
+    "ar": "تسمية من أخرجهم البخاري ومسلم وما انفرد كل واحد منهما"
+  },
+  "author": {
+    "canonical": "al-Hakim al-Naysaburi",
+    "ar": "الحاكم النيسابوري",
+    "tr": "Hâkim en-Nîsâbûrî"
+  },
+  "aliases": [
+    "تسمية من أخرجهم البخاري ومسلم"
+  ],
+  "author_death_hijri": 405,
+  "author_death_ce": 1014,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "rijal",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0405HakimNaysaburi.TasmiyatManAkhrajahum.Shamela0005853-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0405HakimNaysaburi/0405HakimNaysaburi.TasmiyatManAkhrajahum/0405HakimNaysaburi.TasmiyatManAkhrajahum.Shamela0005853-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0405/0405HakimNaysaburi.TasmiyatManAkhrajahum.Shamela0005853-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0405HakimNaysaburi/0405HakimNaysaburi.TasmiyatManAkhrajahum/0405HakimNaysaburi.TasmiyatManAkhrajahum.Shamela0005853-ara1.completed",
+      "size_bytes": 157927,
+      "checksum_sha256": "732f677fbfa148456c600cf269bc3e67ca5d40fb44989cf5cdfd11cca204dea4",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/4771090605 | كمال يوسف الحوت | مؤسسة الكتب الثقافية , دار الجنان - بيروت"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0405HakimNaysaburi.TasmiyatManAkhrajahum.JK000759-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0405HakimNaysaburi/0405HakimNaysaburi.TasmiyatManAkhrajahum/0405HakimNaysaburi.TasmiyatManAkhrajahum.JK000759-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0405/0405HakimNaysaburi.TasmiyatManAkhrajahum.JK000759-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0405HakimNaysaburi/0405HakimNaysaburi.TasmiyatManAkhrajahum/0405HakimNaysaburi.TasmiyatManAkhrajahum.JK000759-ara1",
+      "size_bytes": 134173,
+      "checksum_sha256": "dac73848a59e984c3199d9769aa438045d8505f98270499277b699d66ba2da63",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "كمال يوسف الحوت | بيروت | 1407 | مؤسسة الكتب الثقافية , دار الجنان"
+    }
+  ]
+}

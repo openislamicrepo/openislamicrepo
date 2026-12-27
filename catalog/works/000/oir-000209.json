@@ -1,0 +1,50 @@
+{
+  "id": "oir-000209",
+  "slug": "0150-abu-hanifa-musnad",
+  "title": {
+    "canonical": "Musnad",
+    "ar": "مسند أبي حنيفة رواية الحصكفي"
+  },
+  "author": {
+    "canonical": "Abu Hanifa al-Numan ibn Thabit",
+    "ar": "أبو حنيفة النعمان بن ثابت",
+    "tr": "İmam Ebû Hanîfe"
+  },
+  "aliases": [],
+  "author_death_hijri": 150,
+  "author_death_ce": 767,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0150AbuHanifa.Musnad.Shamela0029120-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0150AbuHanifa/0150AbuHanifa.Musnad/0150AbuHanifa.Musnad.Shamela0029120-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0150/0150AbuHanifa.Musnad.Shamela0029120-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0150AbuHanifa/0150AbuHanifa.Musnad/0150AbuHanifa.Musnad.Shamela0029120-ara1",
+      "size_bytes": 269850,
+      "checksum_sha256": "0088edf200c1508e1bf7e9fcf0d90c142d8528221402a2cada8ddff166fe34e2",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الرحمن حسن محمود | الآداب - مصر"
+    }
+  ]
+}

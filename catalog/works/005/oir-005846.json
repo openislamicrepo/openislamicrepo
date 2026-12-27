@@ -1,0 +1,73 @@
+{
+  "id": "oir-005846",
+  "slug": "0977-khatib-shirbini-siraj-munir",
+  "title": {
+    "canonical": "Siraj Munir",
+    "ar": "السراج المنير في الإعانة على معرفة بعض معاني كلام ربنا الحكيم الخبير"
+  },
+  "author": {
+    "canonical": "Khatib Shirbini",
+    "ar": "شمس الدين، محمد بن أحمد الخطيب الشربيني الشافعي"
+  },
+  "aliases": [
+    "تفسير السراج المنير موافق للمطبوع"
+  ],
+  "author_death_hijri": 977,
+  "author_death_ce": 1569,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tafsir",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0977KhatibShirbini.SirajMunir.Shamela0001466-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0977KhatibShirbini/0977KhatibShirbini.SirajMunir/0977KhatibShirbini.SirajMunir.Shamela0001466-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0977/0977KhatibShirbini.SirajMunir.Shamela0001466-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0977KhatibShirbini/0977KhatibShirbini.SirajMunir/0977KhatibShirbini.SirajMunir.Shamela0001466-ara1",
+      "size_bytes": 12513246,
+      "checksum_sha256": "fc90c52156e53faa971bf9d4141d1e86e6d27a6e8e47649318d5950c3e6d7693",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "1285 هـ | مطبعة بولاق (الأميرية) - القاهرة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0977KhatibShirbini.SirajMunir.ShamAY0034068-ara2",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0977KhatibShirbini/0977KhatibShirbini.SirajMunir/0977KhatibShirbini.SirajMunir.ShamAY0034068-ara2",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0977/0977KhatibShirbini.SirajMunir.ShamAY0034068-ara2",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0977KhatibShirbini/0977KhatibShirbini.SirajMunir/0977KhatibShirbini.SirajMunir.ShamAY0034068-ara2",
+      "size_bytes": 12840153,
+      "checksum_sha256": "140c677d7efae7b94661c70fb72b654531212ec0f03c9789cc33f34a4d756a07",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

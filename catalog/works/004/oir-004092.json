@@ -1,0 +1,50 @@
+{
+  "id": "oir-004092",
+  "slug": "0711-ibn-manzur-ifriqi-mulhaq-aghani",
+  "title": {
+    "canonical": "Mulhaq Aghani",
+    "ar": "ملحق الأغاني (أخبار أبي نواس)"
+  },
+  "author": {
+    "canonical": "Muhammad ibn Mukarram ibn Manzur",
+    "ar": "محمد بن مكرم ابن منظور",
+    "tr": "İbn Manzûr"
+  },
+  "aliases": [],
+  "author_death_hijri": 711,
+  "author_death_ce": 1311,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0711IbnManzurIfriqi.MulhaqAghani.JK001138-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0711IbnManzurIfriqi/0711IbnManzurIfriqi.MulhaqAghani/0711IbnManzurIfriqi.MulhaqAghani.JK001138-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0711/0711IbnManzurIfriqi.MulhaqAghani.JK001138-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0711IbnManzurIfriqi/0711IbnManzurIfriqi.MulhaqAghani/0711IbnManzurIfriqi.MulhaqAghani.JK001138-ara1.completed",
+      "size_bytes": 466154,
+      "checksum_sha256": "43eb74e7a12c0e7967c89f0f72892b71a68376d119b50d613f655fa4db8df714",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/236018251 (???) | علي مهنا وسمير جابر | لبنان | دار الفكر للطباعة والنشر"
+    }
+  ]
+}

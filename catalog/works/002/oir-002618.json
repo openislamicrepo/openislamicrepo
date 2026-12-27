@@ -1,0 +1,49 @@
+{
+  "id": "oir-002618",
+  "slug": "0488-ibn-futuh-humaydi-tadhkira",
+  "title": {
+    "canonical": "Tadhkira",
+    "ar": "التذكرة للحميدي (وهو مطبوع ضمن كتاب الفوائد)"
+  },
+  "author": {
+    "canonical": "Ibn Futuh Humaydi",
+    "ar": "محمد بن فتوح بن عبد الله بن فتوح بن حميد الأزدي الميورقي الحميدي أبو عبد الله بن أبي نصر"
+  },
+  "aliases": [],
+  "author_death_hijri": 488,
+  "author_death_ce": 1095,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "science",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0488IbnFutuhHumaydi.Tadhkira.Shamela0010025-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0488IbnFutuhHumaydi/0488IbnFutuhHumaydi.Tadhkira/0488IbnFutuhHumaydi.Tadhkira.Shamela0010025-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0488/0488IbnFutuhHumaydi.Tadhkira.Shamela0010025-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0488IbnFutuhHumaydi/0488IbnFutuhHumaydi.Tadhkira/0488IbnFutuhHumaydi.Tadhkira.Shamela0010025-ara1",
+      "size_bytes": 29911,
+      "checksum_sha256": "2b2365d262a1cc3d4e6efccbf5f0422d8cbeea2b076a8fb220c00c2c2a60f2bb",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "خلاف محمود عبد السميع | دار الكتب العلمية، بيروت - لبنان"
+    }
+  ]
+}

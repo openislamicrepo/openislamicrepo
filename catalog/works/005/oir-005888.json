@@ -1,0 +1,74 @@
+{
+  "id": "oir-005888",
+  "slug": "0992-ibn-qasim-ibadi-risala-fi-ism-fail",
+  "title": {
+    "canonical": "Risala Fi Ism Fail",
+    "ar": "رسالة في اسم الفاعل"
+  },
+  "author": {
+    "canonical": "Ibn Qasim Ibadi",
+    "ar": "زكريا بن محمد بن أحمد بن زكريا الأنصاري، زين الدين أبو يحيى السنيكي"
+  },
+  "aliases": [
+    "رسالة في اسم الفاعل، المراد به الاستمرار في جميع الأزمنة"
+  ],
+  "author_death_hijri": 992,
+  "author_death_ce": 1584,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "grammar",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0992IbnQasimCibadi.RisalaFiIsmFacil.JK001047-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0992IbnQasimCibadi/0992IbnQasimCibadi.RisalaFiIsmFacil/0992IbnQasimCibadi.RisalaFiIsmFacil.JK001047-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0992/0992IbnQasimCibadi.RisalaFiIsmFacil.JK001047-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0992IbnQasimCibadi/0992IbnQasimCibadi.RisalaFiIsmFacil/0992IbnQasimCibadi.RisalaFiIsmFacil.JK001047-ara1",
+      "size_bytes": 15161,
+      "checksum_sha256": "8a83d101f271eae4adca8a5a99c74c6881ffc890d44335e6a6ff46f474c7747c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الدكتور محمد حسن عواد | عمان | 1403هـ - 1983م | دار الفرقان"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0992IbnQasimCibadi.RisalaFiIsmFacil.Shamela0006992-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0992IbnQasimCibadi/0992IbnQasimCibadi.RisalaFiIsmFacil/0992IbnQasimCibadi.RisalaFiIsmFacil.Shamela0006992-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0992/0992IbnQasimCibadi.RisalaFiIsmFacil.Shamela0006992-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0992IbnQasimCibadi/0992IbnQasimCibadi.RisalaFiIsmFacil/0992IbnQasimCibadi.RisalaFiIsmFacil.Shamela0006992-ara1",
+      "size_bytes": 15197,
+      "checksum_sha256": "4f7393ba8b183c0fcb85f212a4f524675aae08b4c3f3a17e22ee58fe49a22c63",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الدكتور محمد حسن عواد | دار الفرقان - عمان"
+    }
+  ]
+}

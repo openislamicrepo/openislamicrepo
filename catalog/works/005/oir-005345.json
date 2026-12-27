@@ -1,0 +1,49 @@
+{
+  "id": "oir-005345",
+  "slug": "0885-ala-din-mardawi-tahrir-manqul",
+  "title": {
+    "canonical": "Tahrir Manqul",
+    "ar": "تحرير المنقول وتهذيب علم الأصول"
+  },
+  "author": {
+    "canonical": "Ala Din Mardawi",
+    "ar": "علاء الدين أبو الحسن علي بن سليمان المرداوي الدمشقي الصالحي الحنبلي"
+  },
+  "aliases": [],
+  "author_death_hijri": 885,
+  "author_death_ce": 1480,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0885CalaDinMardawi.TahrirManqul.Sham19Y0016983-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0885CalaDinMardawi/0885CalaDinMardawi.TahrirManqul/0885CalaDinMardawi.TahrirManqul.Sham19Y0016983-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0885/0885CalaDinMardawi.TahrirManqul.Sham19Y0016983-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0885CalaDinMardawi/0885CalaDinMardawi.TahrirManqul/0885CalaDinMardawi.TahrirManqul.Sham19Y0016983-ara1",
+      "size_bytes": 426552,
+      "checksum_sha256": "ba423e62f9737419048b7849fde712f61770fdd694f5dd8a44a128c59be25b29",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الله هاشم، د. هشام العربي | الأولى، 1434 ه - 2013 م | وزارة الأوقاف والشؤون الإسلامية، قطر"
+    }
+  ]
+}

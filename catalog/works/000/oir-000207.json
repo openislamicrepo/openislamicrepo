@@ -1,0 +1,49 @@
+{
+  "id": "oir-000207",
+  "slug": "0148-jafar-sadiq-misbah-sharia",
+  "title": {
+    "canonical": "Misbah Sharia",
+    "ar": "مصباح الشريعة"
+  },
+  "author": {
+    "canonical": "Jafar Sadiq",
+    "ar": "المنسوب للإمام الصادق (ع)"
+  },
+  "aliases": [],
+  "author_death_hijri": 148,
+  "author_death_ce": 765,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0148JacfarSadiq.MisbahSharica.Shia001266-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0148JacfarSadiq/0148JacfarSadiq.MisbahSharica/0148JacfarSadiq.MisbahSharica.Shia001266-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0148/0148JacfarSadiq.MisbahSharica.Shia001266-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0148JacfarSadiq/0148JacfarSadiq.MisbahSharica/0148JacfarSadiq.MisbahSharica.Shia001266-ara1",
+      "size_bytes": 173299,
+      "checksum_sha256": "f18215df8209718d2f0922e51e027b881ae71a8485ecff8035208587b3b9412f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "1400 - 1980 م"
+    }
+  ]
+}

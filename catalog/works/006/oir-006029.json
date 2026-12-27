@@ -1,0 +1,49 @@
+{
+  "id": "oir-006029",
+  "slug": "1037-razi-artimani-sugand-namah",
+  "title": {
+    "canonical": "Sugand Namah",
+    "fa": "سگندنامه"
+  },
+  "author": {
+    "canonical": "Radi al-Din Artimani",
+    "fa": "رضي الدين آرتيماني"
+  },
+  "aliases": [],
+  "author_death_hijri": 1037,
+  "author_death_ce": 1628,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1037RaziArtimani.SugandNamah.PDL00094-per1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1037RaziArtimani/1037RaziArtimani.SugandNamah/1037RaziArtimani.SugandNamah.PDL00094-per1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1037/1037RaziArtimani.SugandNamah.PDL00094-per1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1037RaziArtimani/1037RaziArtimani.SugandNamah/1037RaziArtimani.SugandNamah.PDL00094-per1",
+      "size_bytes": 9554,
+      "checksum_sha256": "3bd0998f4059e90d56dd84178011827178865eddc4cb7bd4f0ac7e9d40326a1f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://ganjoor.net/razi/sougandname/"
+    }
+  ]
+}

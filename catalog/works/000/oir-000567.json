@@ -1,0 +1,73 @@
+{
+  "id": "oir-000567",
+  "slug": "0255-jahiz-tabsira-bi-tijara",
+  "title": {
+    "canonical": "Tabsira Bi Tijara",
+    "ar": "التبصرة بلتجارة"
+  },
+  "author": {
+    "canonical": "Amr ibn Bahr al-Jahiz",
+    "ar": "عمرو بن بحر الجاحظ",
+    "tr": "Câhiz"
+  },
+  "aliases": [],
+  "author_death_hijri": 255,
+  "author_death_ce": 869,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "geography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0255Jahiz.TabsiraBiTijara.Shamela0006956-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0255Jahiz/0255Jahiz.TabsiraBiTijara/0255Jahiz.TabsiraBiTijara.Shamela0006956-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0255/0255Jahiz.TabsiraBiTijara.Shamela0006956-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0255Jahiz/0255Jahiz.TabsiraBiTijara/0255Jahiz.TabsiraBiTijara.Shamela0006956-ara1.mARkdown",
+      "size_bytes": 27041,
+      "checksum_sha256": "220fc3bb532eef44b35da112aea6e7e6fbc0e70ef1ad2b992005c010fbde0c2b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "حسن حسني عبد الوهاب التونسي | مكتبة الخانجي - القاهرة / مصر"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0255Jahiz.TabsiraBiTijara.JK009177-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0255Jahiz/0255Jahiz.TabsiraBiTijara/0255Jahiz.TabsiraBiTijara.JK009177-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0255/0255Jahiz.TabsiraBiTijara.JK009177-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0255Jahiz/0255Jahiz.TabsiraBiTijara/0255Jahiz.TabsiraBiTijara.JK009177-ara1",
+      "size_bytes": 27594,
+      "checksum_sha256": "05b5484acf36a2c88459a9fb998cb3cb1856165905954188cbe8d65ca6fedf0e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "حسن حسني عبد الوهاب التونسي | القاهرة / مصر | 1414هـ - 1994م | مكتبة الخانجي"
+    }
+  ]
+}

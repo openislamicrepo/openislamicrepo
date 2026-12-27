@@ -1,0 +1,48 @@
+{
+  "id": "oir-004530",
+  "slug": "0750-ismail-jaytali-aqida",
+  "title": {
+    "canonical": "Aqida",
+    "ar": "عقيدة التوحيد للجيطالي"
+  },
+  "author": {
+    "canonical": "Ismail al-Jaytali",
+    "ar": "اسماعيل الجيتلي"
+  },
+  "aliases": [],
+  "author_death_hijri": 750,
+  "author_death_ce": 1349,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0750IsmacilJaytali.Caqida.ShamIbadiyya0000054-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0750IsmacilJaytali/0750IsmacilJaytali.Caqida/0750IsmacilJaytali.Caqida.ShamIbadiyya0000054-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0750/0750IsmacilJaytali.Caqida.ShamIbadiyya0000054-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0750IsmacilJaytali/0750IsmacilJaytali.Caqida/0750IsmacilJaytali.Caqida.ShamIbadiyya0000054-ara1",
+      "size_bytes": 8306,
+      "checksum_sha256": "fb281fd0ca25fa3e5aad8ce22368ac07712b7390fe942d4f9cd8e366c87bfcd6",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

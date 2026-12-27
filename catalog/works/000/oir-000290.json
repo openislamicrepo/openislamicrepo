@@ -1,0 +1,96 @@
+{
+  "id": "oir-000290",
+  "slug": "0203-ali-rida-sahifa",
+  "title": {
+    "canonical": "Sahifa",
+    "ar": "صحيفة علي بن موسى الرضى"
+  },
+  "author": {
+    "canonical": "Ali al-Rida",
+    "ar": "علي الرضى"
+  },
+  "aliases": [
+    "صحيفة الرضا",
+    "صحيفة الرضا (ع)"
+  ],
+  "author_death_hijri": 203,
+  "author_death_ce": 819,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0203CaliRida.Sahifa.Zaydiyya0000121-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0203CaliRida/0203CaliRida.Sahifa/0203CaliRida.Sahifa.Zaydiyya0000121-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0203/0203CaliRida.Sahifa.Zaydiyya0000121-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0203CaliRida/0203CaliRida.Sahifa/0203CaliRida.Sahifa.Zaydiyya0000121-ara1.completed",
+      "size_bytes": 84452,
+      "checksum_sha256": "cfeb5bfe7937fda1bdb90550140608355db1bc6556dd5d1806fb91cd6df99019",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/22068398"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0203CaliRida.Sahifa.Masaha001003-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0203CaliRida/0203CaliRida.Sahifa/0203CaliRida.Sahifa.Masaha001003-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0203/0203CaliRida.Sahifa.Masaha001003-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0203CaliRida/0203CaliRida.Sahifa/0203CaliRida.Sahifa.Masaha001003-ara1",
+      "size_bytes": 269619,
+      "checksum_sha256": "6645a85a69ba93f25d0ed08f3787583d32a99253413aeb6ee723371e29fc1463",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0203CaliRida.Sahifa.Zaydiyya0000158-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0203CaliRida/0203CaliRida.Sahifa/0203CaliRida.Sahifa.Zaydiyya0000158-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0203/0203CaliRida.Sahifa.Zaydiyya0000158-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0203CaliRida/0203CaliRida.Sahifa/0203CaliRida.Sahifa.Zaydiyya0000158-ara1",
+      "size_bytes": 841713,
+      "checksum_sha256": "3718f5e501fc0dd4e4364ee1a077f0cea31273312e67a1908a2e0ad54dc8d7b9",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

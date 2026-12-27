@@ -1,0 +1,48 @@
+{
+  "id": "oir-007109",
+  "slug": "1346-ilyas-ayyubi-misr-khadiwi-ismail",
+  "title": {
+    "canonical": "Misr Khadiwi Ismail",
+    "ar": "تاريخ مصر في عهد الخديو إسماعيل باشا"
+  },
+  "author": {
+    "canonical": "Ilyas Ayyubi",
+    "ar": "إلياس الأيوبي"
+  },
+  "aliases": [],
+  "author_death_hijri": 1346,
+  "author_death_ce": 1927,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1346IlyasAyyubi.MisrKhadiwiIsmacil.Hindawi024697404-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1346IlyasAyyubi/1346IlyasAyyubi.MisrKhadiwiIsmacil/1346IlyasAyyubi.MisrKhadiwiIsmacil.Hindawi024697404-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1346/1346IlyasAyyubi.MisrKhadiwiIsmacil.Hindawi024697404-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1346IlyasAyyubi/1346IlyasAyyubi.MisrKhadiwiIsmacil/1346IlyasAyyubi.MisrKhadiwiIsmacil.Hindawi024697404-ara1",
+      "size_bytes": 2574265,
+      "checksum_sha256": "7ef9dde8ee5f67c8a0aea09b1367fc1763381309962f4103c0a2c142a549edd3",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

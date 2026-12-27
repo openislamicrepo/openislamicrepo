@@ -1,0 +1,98 @@
+{
+  "id": "oir-002791",
+  "slug": "0516-ibn-ali-hariri-maqamat",
+  "title": {
+    "canonical": "Maqamat",
+    "ar": "المقامات \"شرح مقامات الحريري\""
+  },
+  "author": {
+    "canonical": "Ibn Ali Hariri",
+    "ar": "القاسم بن علي الحريري"
+  },
+  "aliases": [
+    "مقامات الحريري موافقا للمطبوع",
+    "مقامات الحريري"
+  ],
+  "author_death_hijri": 516,
+  "author_death_ce": 1122,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0516IbnCaliHariri.Maqamat.JK009202-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0516IbnCaliHariri/0516IbnCaliHariri.Maqamat/0516IbnCaliHariri.Maqamat.JK009202-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0516/0516IbnCaliHariri.Maqamat.JK009202-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0516IbnCaliHariri/0516IbnCaliHariri.Maqamat/0516IbnCaliHariri.Maqamat.JK009202-ara1",
+      "size_bytes": 503391,
+      "checksum_sha256": "7d6e3a89d9baf10b27883dc8558258168138c7ff1815471de86156f4d030f173",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "يوسف بقاعي | بيروت | 1981 | دار الكتب اللبناني"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0516IbnCaliHariri.Maqamat.ShamAY0033787-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0516IbnCaliHariri/0516IbnCaliHariri.Maqamat/0516IbnCaliHariri.Maqamat.ShamAY0033787-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0516/0516IbnCaliHariri.Maqamat.ShamAY0033787-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0516IbnCaliHariri/0516IbnCaliHariri.Maqamat/0516IbnCaliHariri.Maqamat.ShamAY0033787-ara1",
+      "size_bytes": 519955,
+      "checksum_sha256": "5e7659e8dc70005bd293e7b60900b21a83f04cb04e3e5d51b89fc531ee883cdc",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "يوسف بقاعي | الأولى | دار الكتب اللبناني - بيروت - 1981"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0516IbnCaliHariri.Maqamat.Shamela0026585-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0516IbnCaliHariri/0516IbnCaliHariri.Maqamat/0516IbnCaliHariri.Maqamat.Shamela0026585-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0516/0516IbnCaliHariri.Maqamat.Shamela0026585-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0516IbnCaliHariri/0516IbnCaliHariri.Maqamat/0516IbnCaliHariri.Maqamat.Shamela0026585-ara1",
+      "size_bytes": 527474,
+      "checksum_sha256": "47bbbf942b78f25cb5f25cf7e6ccd71bb1cc387bc9ea2ec113a25f929564ad56",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "1873 م | مطبعة المعارف، بيروت"
+    }
+  ]
+}

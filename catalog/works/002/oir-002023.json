@@ -1,0 +1,72 @@
+{
+  "id": "oir-002023",
+  "slug": "0421-ibn-muhammad-marzuqi-amali-marzuqi",
+  "title": {
+    "canonical": "Amali Marzuqi",
+    "ar": "الأمالي"
+  },
+  "author": {
+    "canonical": "Ibn Muhammad Marzuqi",
+    "ar": "المرزوقي"
+  },
+  "aliases": [
+    "أمالي المرزوقي"
+  ],
+  "author_death_hijri": 421,
+  "author_death_ce": 1030,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0421IbnMuhammadMarzuqi.AmaliMarzuqi.Shamela0000722-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0421IbnMuhammadMarzuqi/0421IbnMuhammadMarzuqi.AmaliMarzuqi/0421IbnMuhammadMarzuqi.AmaliMarzuqi.Shamela0000722-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0421/0421IbnMuhammadMarzuqi.AmaliMarzuqi.Shamela0000722-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0421IbnMuhammadMarzuqi/0421IbnMuhammadMarzuqi.AmaliMarzuqi/0421IbnMuhammadMarzuqi.AmaliMarzuqi.Shamela0000722-ara1.completed",
+      "size_bytes": 438531,
+      "checksum_sha256": "e8c76a4072f37adf883b8945b5ab218a247ec76ec065209608d13db88876490c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0421IbnMuhammadMarzuqi.AmaliMarzuqi.JK010722-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0421IbnMuhammadMarzuqi/0421IbnMuhammadMarzuqi.AmaliMarzuqi/0421IbnMuhammadMarzuqi.AmaliMarzuqi.JK010722-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0421/0421IbnMuhammadMarzuqi.AmaliMarzuqi.JK010722-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0421IbnMuhammadMarzuqi/0421IbnMuhammadMarzuqi.AmaliMarzuqi/0421IbnMuhammadMarzuqi.AmaliMarzuqi.JK010722-ara1",
+      "size_bytes": 437748,
+      "checksum_sha256": "8d515977ecf97c21f9f60d12a96868a0e00f13b15ebb42ea8eeda1886ee8f808",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

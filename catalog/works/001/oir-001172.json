@@ -1,0 +1,73 @@
+{
+  "id": "oir-001172",
+  "slug": "0325-ibn-ishaq-washsha-muwashsha",
+  "title": {
+    "canonical": "Muwashsha",
+    "ar": "الموشى = الظرف والظرفاء"
+  },
+  "author": {
+    "canonical": "Muhammad ibn Ishaq ibn Yahya al-Washsha",
+    "ar": "محمد بن اسحاق بن يحيى الوشاء"
+  },
+  "aliases": [
+    "الموشى"
+  ],
+  "author_death_hijri": 325,
+  "author_death_ce": 937,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0325IbnIshaqWashsha.Muwashsha.Shamela0026102-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0325IbnIshaqWashsha/0325IbnIshaqWashsha.Muwashsha/0325IbnIshaqWashsha.Muwashsha.Shamela0026102-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0325/0325IbnIshaqWashsha.Muwashsha.Shamela0026102-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0325IbnIshaqWashsha/0325IbnIshaqWashsha.Muwashsha/0325IbnIshaqWashsha.Muwashsha.Shamela0026102-ara1.completed",
+      "size_bytes": 436335,
+      "checksum_sha256": "8d678c47dd65a7e378eb81affbad076f36a8a8b54490bb17cc20f5dc314bf47d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/34637861 | كمال مصطفى | مكتبة الخانجي، شارع عبد العزيز، مصر - مطبعة الاعتماد"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0325IbnIshaqWashsha.Muwashsha.JK010551-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0325IbnIshaqWashsha/0325IbnIshaqWashsha.Muwashsha/0325IbnIshaqWashsha.Muwashsha.JK010551-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0325/0325IbnIshaqWashsha.Muwashsha.JK010551-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0325IbnIshaqWashsha/0325IbnIshaqWashsha.Muwashsha/0325IbnIshaqWashsha.Muwashsha.JK010551-ara1",
+      "size_bytes": 432944,
+      "checksum_sha256": "24cece113a88d4bef01f7d122b7c71d0813dbec11642c354e16c892f829d1082",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

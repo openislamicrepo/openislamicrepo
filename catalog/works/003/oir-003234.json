@@ -1,0 +1,49 @@
+{
+  "id": "oir-003234",
+  "slug": "0597-imad-din-katib-isfahani-bustan-jami",
+  "title": {
+    "canonical": "Bustan Jami",
+    "ar": "البستان الجامع لجامع تواريخ أهل الزمان"
+  },
+  "author": {
+    "canonical": "Imad al-Din al-Katib al-Isfahani",
+    "ar": "عماد الدين الكاتب الاصفهاني"
+  },
+  "aliases": [],
+  "author_death_hijri": 597,
+  "author_death_ce": 1201,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0597CimadDinKatibIsfahani.BustanJamic.Sham19Y0016550-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0597CimadDinKatibIsfahani/0597CimadDinKatibIsfahani.BustanJamic/0597CimadDinKatibIsfahani.BustanJamic.Sham19Y0016550-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0597/0597CimadDinKatibIsfahani.BustanJamic.Sham19Y0016550-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0597CimadDinKatibIsfahani/0597CimadDinKatibIsfahani.BustanJamic/0597CimadDinKatibIsfahani.BustanJamic.Sham19Y0016550-ara1.mARkdown",
+      "size_bytes": 401247,
+      "checksum_sha256": "08160cda0009a16312fc1ec55ab7faa828f46aa488d9704f6ae7fd9b7d408fe7",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/4771001171 | عمر عبد السلام تدمري | الأولى، 1423 ه - 2002 م | المكتبة العصرية للطباعة والنشر، بيروت - لبنان"
+    }
+  ]
+}

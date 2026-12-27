@@ -1,0 +1,73 @@
+{
+  "id": "oir-006399",
+  "slug": "1195-abd-rahman-ansari-tuhfa",
+  "title": {
+    "canonical": "Tuhfa",
+    "ar": "تحفة المحبين والأصحاب"
+  },
+  "author": {
+    "canonical": "Abd Rahman Ansari",
+    "ar": "عبد الرحمن بن عبد الكريم الأنصاري المدني"
+  },
+  "aliases": [
+    "تحفة المحبين والأصحاب في معرفة ما للمدنيين من الأنساب"
+  ],
+  "author_death_hijri": 1195,
+  "author_death_ce": 1781,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1195CabdRahmanAnsari.Tuhfa.JK010276-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1195CabdRahmanAnsari/1195CabdRahmanAnsari.Tuhfa/1195CabdRahmanAnsari.Tuhfa.JK010276-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1195/1195CabdRahmanAnsari.Tuhfa.JK010276-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1195CabdRahmanAnsari/1195CabdRahmanAnsari.Tuhfa/1195CabdRahmanAnsari.Tuhfa.JK010276-ara1",
+      "size_bytes": 707539,
+      "checksum_sha256": "c86a11a2be704da1154a9e17d844ee70ff6b6b36f762e0277874c8fa7e18138b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1195CabdRahmanAnsari.Tuhfa.Shamela0030744-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1195CabdRahmanAnsari/1195CabdRahmanAnsari.Tuhfa/1195CabdRahmanAnsari.Tuhfa.Shamela0030744-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1195/1195CabdRahmanAnsari.Tuhfa.Shamela0030744-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1195CabdRahmanAnsari/1195CabdRahmanAnsari.Tuhfa/1195CabdRahmanAnsari.Tuhfa.Shamela0030744-ara1",
+      "size_bytes": 714114,
+      "checksum_sha256": "03ef59c731c06310421582f98244af57411ab1fb8830771b10f445893f4bb0b0",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد العرويسي المطوي | المكتبة العتيقة، تونس"
+    }
+  ]
+}

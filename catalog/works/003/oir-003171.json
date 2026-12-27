@@ -1,0 +1,73 @@
+{
+  "id": "oir-003171",
+  "slug": "0584-ibn-munqidh-shayzari-lubab-adab",
+  "title": {
+    "canonical": "Lubab Adab",
+    "ar": "لباب الآداب لأسامة بن منقذ"
+  },
+  "author": {
+    "canonical": "Usama ibn Munqidh",
+    "ar": "أسامة بن منقذ"
+  },
+  "aliases": [
+    "لباب الآداب"
+  ],
+  "author_death_hijri": 584,
+  "author_death_ce": 1188,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0584IbnMunqidhShayzari.LubabAdab.JK010729-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0584IbnMunqidhShayzari/0584IbnMunqidhShayzari.LubabAdab/0584IbnMunqidhShayzari.LubabAdab.JK010729-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0584/0584IbnMunqidhShayzari.LubabAdab.JK010729-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0584IbnMunqidhShayzari/0584IbnMunqidhShayzari.LubabAdab/0584IbnMunqidhShayzari.LubabAdab.JK010729-ara1",
+      "size_bytes": 692596,
+      "checksum_sha256": "115a17fd1432fe4ed2cf9f0c37c3920fffb6d2cd6cfeb0ec9e805219c60a253d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0584IbnMunqidhShayzari.LubabAdab.Shamela0010496-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0584IbnMunqidhShayzari/0584IbnMunqidhShayzari.LubabAdab/0584IbnMunqidhShayzari.LubabAdab.Shamela0010496-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0584/0584IbnMunqidhShayzari.LubabAdab.Shamela0010496-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0584IbnMunqidhShayzari/0584IbnMunqidhShayzari.LubabAdab/0584IbnMunqidhShayzari.LubabAdab.Shamela0010496-ara1",
+      "size_bytes": 777248,
+      "checksum_sha256": "563e30b927a74f439ed9e188cfa26dc40d404c8d1608d5f87b12a2c7dc3cd021",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أحمد محمد شاكر | مكتبة السنة، القاهرة"
+    }
+  ]
+}

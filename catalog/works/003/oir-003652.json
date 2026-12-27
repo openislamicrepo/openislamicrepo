@@ -1,0 +1,72 @@
+{
+  "id": "oir-003652",
+  "slug": "0643-ibn-salah-shahrazuri-fatawa",
+  "title": {
+    "canonical": "Fatawa",
+    "ar": "فتاوى ابن الصلاح"
+  },
+  "author": {
+    "canonical": "Ibn al-Salah al-Shahrazuri",
+    "ar": "ابن الصلاح الشهرزوري",
+    "tr": "İbnü's-Salâh eş-Şehrezûrî"
+  },
+  "aliases": [],
+  "author_death_hijri": 643,
+  "author_death_ce": 1245,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0643IbnSalahShahrazuri.Fatawa.JK006986-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0643IbnSalahShahrazuri/0643IbnSalahShahrazuri.Fatawa/0643IbnSalahShahrazuri.Fatawa.JK006986-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0643/0643IbnSalahShahrazuri.Fatawa.JK006986-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0643IbnSalahShahrazuri/0643IbnSalahShahrazuri.Fatawa/0643IbnSalahShahrazuri.Fatawa.JK006986-ara1",
+      "size_bytes": 1530459,
+      "checksum_sha256": "b17f8c8a1b1c34311004a38a8acc46ad3fb608adc1620deeb5f8dfa7a455cbe5",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0643IbnSalahShahrazuri.Fatawa.Shamela0006137-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0643IbnSalahShahrazuri/0643IbnSalahShahrazuri.Fatawa/0643IbnSalahShahrazuri.Fatawa.Shamela0006137-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0643/0643IbnSalahShahrazuri.Fatawa.Shamela0006137-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0643IbnSalahShahrazuri/0643IbnSalahShahrazuri.Fatawa/0643IbnSalahShahrazuri.Fatawa.Shamela0006137-ara1",
+      "size_bytes": 1542081,
+      "checksum_sha256": "d2457b1ca5d720463455df67b67fe0036cc1be786b12077812426e28422fe430",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. موفق عبد الله عبد القادر | مكتبة العلوم والحكم , عالم الكتب - بيروت"
+    }
+  ]
+}

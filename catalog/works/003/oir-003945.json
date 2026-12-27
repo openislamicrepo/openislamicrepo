@@ -1,0 +1,72 @@
+{
+  "id": "oir-003945",
+  "slug": "0686-ibn-zakariya-manbiji-lubab-fi-jam",
+  "title": {
+    "canonical": "Lubab Fi Jam",
+    "ar": "اللباب في الجمع بين السنة والكتاب"
+  },
+  "author": {
+    "canonical": "Ibn Zakariya Manbiji",
+    "ar": "الامام جمال الدين أبو محمد علي بن أبي يحيى زكريا بن مسعود الأنصاري الخزرجي المنبجي"
+  },
+  "aliases": [],
+  "author_death_hijri": 686,
+  "author_death_ce": 1287,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0686IbnZakariyaManbiji.LubabFiJamc.JK007036-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0686IbnZakariyaManbiji/0686IbnZakariyaManbiji.LubabFiJamc/0686IbnZakariyaManbiji.LubabFiJamc.JK007036-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0686/0686IbnZakariyaManbiji.LubabFiJamc.JK007036-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0686IbnZakariyaManbiji/0686IbnZakariyaManbiji.LubabFiJamc/0686IbnZakariyaManbiji.LubabFiJamc.JK007036-ara1",
+      "size_bytes": 1146013,
+      "checksum_sha256": "71bbd61dcba1da6b2d9c4c67809a546ae084b0ce302c95779b28f86e7e38c0e3",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. محمد فضل عبد العزيز المراد | سوريا / دمشق - لبنان / بيروت | 1414هـ - 1994م | دار القلم - الدار الشامية -"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0686IbnZakariyaManbiji.LubabFiJamc.Shamela0006226-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0686IbnZakariyaManbiji/0686IbnZakariyaManbiji.LubabFiJamc/0686IbnZakariyaManbiji.LubabFiJamc.Shamela0006226-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0686/0686IbnZakariyaManbiji.LubabFiJamc.Shamela0006226-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0686IbnZakariyaManbiji/0686IbnZakariyaManbiji.LubabFiJamc/0686IbnZakariyaManbiji.LubabFiJamc.Shamela0006226-ara1",
+      "size_bytes": 1102717,
+      "checksum_sha256": "1d94fb59316295468abc1c0f6b3d44379b092c68abb498c5d750368d987713b1",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. محمد فضل عبد العزيز المراد | دار القلم - الدار الشامية - سوريا / دمشق - لبنان / بيروت"
+    }
+  ]
+}

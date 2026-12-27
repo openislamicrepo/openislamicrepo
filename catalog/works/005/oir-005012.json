@@ -1,0 +1,48 @@
+{
+  "id": "oir-005012",
+  "slug": "0822-hadi-ibn-wazir-nihayat-tanwih",
+  "title": {
+    "canonical": "Nihayat Tanwih",
+    "ar": "نهاية التنويه في إزهاق التمويه"
+  },
+  "author": {
+    "canonical": "Hadi Ibn Wazir",
+    "ar": "السيد الإمام الهادي بن إبراهيم الوزير"
+  },
+  "aliases": [],
+  "author_death_hijri": 822,
+  "author_death_ce": 1419,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0822HadiIbnWazir.NihayatTanwih.Zaydiyya0000047-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0822HadiIbnWazir/0822HadiIbnWazir.NihayatTanwih/0822HadiIbnWazir.NihayatTanwih.Zaydiyya0000047-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0822/0822HadiIbnWazir.NihayatTanwih.Zaydiyya0000047-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0822HadiIbnWazir/0822HadiIbnWazir.NihayatTanwih/0822HadiIbnWazir.NihayatTanwih.Zaydiyya0000047-ara1",
+      "size_bytes": 349555,
+      "checksum_sha256": "45e3fa73125ae465b83a40f0b20a10f686373e10fcfcf9e3178997192e208b54",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

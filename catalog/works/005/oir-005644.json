@@ -1,0 +1,49 @@
+{
+  "id": "oir-005644",
+  "slug": "0921-jibrail-ibn-qilai-qissat-mar-nuhra",
+  "title": {
+    "canonical": "Qissat Mar Nuhra",
+    "ar": "قصة مار نوهرا"
+  },
+  "author": {
+    "canonical": "Ibn al-Qilai",
+    "ar": "ابن القلاعي"
+  },
+  "aliases": [],
+  "author_death_hijri": 921,
+  "author_death_ce": 1515,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0921JibrailIbnQilaci.QissatMarNuhra.PES20201020-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0921JibrailIbnQilaci/0921JibrailIbnQilaci.QissatMarNuhra/0921JibrailIbnQilaci.QissatMarNuhra.PES20201020-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0921/0921JibrailIbnQilaci.QissatMarNuhra.PES20201020-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0921JibrailIbnQilaci/0921JibrailIbnQilaci.QissatMarNuhra/0921JibrailIbnQilaci.QissatMarNuhra.PES20201020-ara1.mARkdown",
+      "size_bytes": 18530,
+      "checksum_sha256": "c74d68f1a4e71c4711dffd133d710ac898f81790c8ef09a1492f196af9c8d12c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "Manuscript"
+    }
+  ]
+}

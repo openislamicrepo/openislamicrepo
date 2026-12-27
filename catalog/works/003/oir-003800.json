@@ -1,0 +1,49 @@
+{
+  "id": "oir-003800",
+  "slug": "0665-abu-shama-mukhtasar-basmala",
+  "title": {
+    "canonical": "Mukhtasar Basmala",
+    "ar": "مختصر كتاب البسملة لأبي شامة"
+  },
+  "author": {
+    "canonical": "Abu Shama",
+    "ar": "أبو شامة"
+  },
+  "aliases": [],
+  "author_death_hijri": 665,
+  "author_death_ce": 1267,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0665AbuShama.MukhtasarBasmala.ShamAY0033591-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0665AbuShama/0665AbuShama.MukhtasarBasmala/0665AbuShama.MukhtasarBasmala.ShamAY0033591-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0665/0665AbuShama.MukhtasarBasmala.ShamAY0033591-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0665AbuShama/0665AbuShama.MukhtasarBasmala/0665AbuShama.MukhtasarBasmala.ShamAY0033591-ara1",
+      "size_bytes": 34905,
+      "checksum_sha256": "a37c64482e5e8fb07a020dbaf66555f23bfcc05009da802e05321d53a7319d8b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "علي بن أحمد الكندي المرر | الأولى 1427 - 2006 م | مؤسسة بينونة للنشر والتوزيع - أبو ظبي"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "oir-004968",
+  "slug": "0810-ibn-hadi-jawhar-shaffaf",
+  "title": {
+    "canonical": "Jawhar Shaffaf",
+    "ar": "الجوهر الشفاف الملتقط من مغاصات الكشاف"
+  },
+  "author": {
+    "canonical": "Ibn Hadi",
+    "ar": "عبد الله بن الهادي بن يحيى بن حمزة"
+  },
+  "aliases": [],
+  "author_death_hijri": 810,
+  "author_death_ce": 1407,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0810IbnHadi.JawharShaffaf.Zaydiyya0000062-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0810IbnHadi/0810IbnHadi.JawharShaffaf/0810IbnHadi.JawharShaffaf.Zaydiyya0000062-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0810/0810IbnHadi.JawharShaffaf.Zaydiyya0000062-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0810IbnHadi/0810IbnHadi.JawharShaffaf/0810IbnHadi.JawharShaffaf.Zaydiyya0000062-ara1",
+      "size_bytes": 6627179,
+      "checksum_sha256": "6e5461019b872faa439fe7ba2a5ba4342d8db86c70fcfc993cba99231d61d988",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الله عبد الله أحمد الحوثي | (مؤسسة الإمام زيد بن علي(ع) الثقافية)"
+    }
+  ]
+}

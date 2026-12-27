@@ -1,0 +1,74 @@
+{
+  "id": "oir-002365",
+  "slug": "0458-abu-yala-ibn-farra-amali",
+  "title": {
+    "canonical": "Amali",
+    "ar": "جزء فيه ستة مجالس من أمالي القاضي أبي يعلى الفراء"
+  },
+  "author": {
+    "canonical": "Ibn al-Farra",
+    "ar": "ابن الفراء"
+  },
+  "aliases": [
+    "أمالي أبي يعلى الفراء"
+  ],
+  "author_death_hijri": 458,
+  "author_death_ce": 1066,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0458AbuYaclaIbnFarra.Amali.Shamela0026579-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0458AbuYaclaIbnFarra/0458AbuYaclaIbnFarra.Amali/0458AbuYaclaIbnFarra.Amali.Shamela0026579-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0458/0458AbuYaclaIbnFarra.Amali.Shamela0026579-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0458AbuYaclaIbnFarra/0458AbuYaclaIbnFarra.Amali/0458AbuYaclaIbnFarra.Amali.Shamela0026579-ara1",
+      "size_bytes": 76023,
+      "checksum_sha256": "39e4992b6baba161814b025eb787de0bcbdcd0034637bf5de10a7772437c08a5",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد بن ناصر العجمي | دار البشائر - دار الصديق"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0458AbuYaclaIbnFarra.Amali.Shamela0029876-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0458AbuYaclaIbnFarra/0458AbuYaclaIbnFarra.Amali/0458AbuYaclaIbnFarra.Amali.Shamela0029876-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0458/0458AbuYaclaIbnFarra.Amali.Shamela0029876-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0458AbuYaclaIbnFarra/0458AbuYaclaIbnFarra.Amali/0458AbuYaclaIbnFarra.Amali.Shamela0029876-ara1",
+      "size_bytes": 19920,
+      "checksum_sha256": "f0992fc3b2514efbf33039d00927166ec3cd41d47b68e769eaff6311af3336f7",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مخطوط نشر في برنامج جوامع الكلم المجاني التابع لموقع الشبكة الإسلامية"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "oir-003981",
+  "slug": "0693-ibn-ghannam-tabir-ruya",
+  "title": {
+    "canonical": "Tabir Ruya",
+    "ar": "تعبير الرؤيا"
+  },
+  "author": {
+    "canonical": "Ibn Ghannam",
+    "ar": "ابراهيم بن يحيى"
+  },
+  "aliases": [],
+  "author_death_hijri": 693,
+  "author_death_ce": 1294,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "science",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0693IbnGhannam.TacbirRuya.JK006855-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0693IbnGhannam/0693IbnGhannam.TacbirRuya/0693IbnGhannam.TacbirRuya.JK006855-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0693/0693IbnGhannam.TacbirRuya.JK006855-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0693IbnGhannam/0693IbnGhannam.TacbirRuya/0693IbnGhannam.TacbirRuya.JK006855-ara1",
+      "size_bytes": 731644,
+      "checksum_sha256": "d2b5982aa73f0c1cfe30661ba7f6595ae83fffc7b712c230e38a90f23968101c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مكتبة الجامعة الأردنية | صورة مخطوطة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0693IbnGhannam.TacbirRuya.Shamela0010696-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0693IbnGhannam/0693IbnGhannam.TacbirRuya/0693IbnGhannam.TacbirRuya.Shamela0010696-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0693/0693IbnGhannam.TacbirRuya.Shamela0010696-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0693IbnGhannam/0693IbnGhannam.TacbirRuya/0693IbnGhannam.TacbirRuya.Shamela0010696-ara1",
+      "size_bytes": 729306,
+      "checksum_sha256": "9b8aac2f67fb3bfda94c717a387f213c14c81918c4a6eddd25f4e8949d410326",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "صورة مخطوطة - مكتبة الجامعة الأردنية"
+    }
+  ]
+}

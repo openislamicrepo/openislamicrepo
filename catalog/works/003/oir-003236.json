@@ -1,0 +1,72 @@
+{
+  "id": "oir-003236",
+  "slug": "0597-imad-din-katib-isfahani-fath-qussi",
+  "title": {
+    "canonical": "Fath Qussi",
+    "ar": "حروب صلاح الدين وفتح بيت المقدس «وهو الكتاب المسمى الفتح القسي في الفتح القدسي»"
+  },
+  "author": {
+    "canonical": "Imad al-Din al-Katib al-Isfahani",
+    "ar": "عماد الدين الكاتب الاصفهاني"
+  },
+  "aliases": [],
+  "author_death_hijri": 597,
+  "author_death_ce": 1201,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0597CimadDinKatibIsfahani.FathQussi.Sham19Y014789-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0597CimadDinKatibIsfahani/0597CimadDinKatibIsfahani.FathQussi/0597CimadDinKatibIsfahani.FathQussi.Sham19Y014789-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0597/0597CimadDinKatibIsfahani.FathQussi.Sham19Y014789-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0597CimadDinKatibIsfahani/0597CimadDinKatibIsfahani.FathQussi/0597CimadDinKatibIsfahani.FathQussi.Sham19Y014789-ara1.completed",
+      "size_bytes": 1187659,
+      "checksum_sha256": "ce341d912d4c1ed4ffbe46455bc57434a154d1f62d21bfd2fb40cff590861eb6",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/4771015713 | الأولى، 1425 ه - 2004 م | دار المنار"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0597CimadDinKatibIsfahani.FathQussi.Sham19Y0014789-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0597CimadDinKatibIsfahani/0597CimadDinKatibIsfahani.FathQussi/0597CimadDinKatibIsfahani.FathQussi.Sham19Y0014789-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0597/0597CimadDinKatibIsfahani.FathQussi.Sham19Y0014789-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0597CimadDinKatibIsfahani/0597CimadDinKatibIsfahani.FathQussi/0597CimadDinKatibIsfahani.FathQussi.Sham19Y0014789-ara1",
+      "size_bytes": 1189344,
+      "checksum_sha256": "f6534c362a5ce54205e5c0479069fe4626a8fbb77c6c378e86bfe0f6f0e038e9",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الأولى، 1425 ه - 2004 م | دار المنار"
+    }
+  ]
+}

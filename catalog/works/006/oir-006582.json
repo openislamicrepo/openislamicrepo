@@ -1,0 +1,74 @@
+{
+  "id": "oir-006582",
+  "slug": "1255-shawkani-durar-bahiyya",
+  "title": {
+    "canonical": "Durar Bahiyya",
+    "ar": "الدرر البهية في المسائل الفقهية"
+  },
+  "author": {
+    "canonical": "Shawkani",
+    "ar": "محمد بن علي بن محمد بن عبد الله الشوكاني اليمني"
+  },
+  "aliases": [
+    "الدرر البهية في المسائل الفقهية وعليه الغرر النقية"
+  ],
+  "author_death_hijri": 1255,
+  "author_death_ce": 1839,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1255Shawkani.DurarBahiyya.ShamAY0034280-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1255Shawkani/1255Shawkani.DurarBahiyya/1255Shawkani.DurarBahiyya.ShamAY0034280-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1255/1255Shawkani.DurarBahiyya.ShamAY0034280-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1255Shawkani/1255Shawkani.DurarBahiyya/1255Shawkani.DurarBahiyya.ShamAY0034280-ara1",
+      "size_bytes": 78322,
+      "checksum_sha256": "a06a22ab63960d8cff57fd4068146fd7ead558ef335507afaf2c3882d794fdbe",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد صبحي الحلاق | دار الندى - بيروت"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1255Shawkani.DurarBahiyya.ShamAY0036516-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1255Shawkani/1255Shawkani.DurarBahiyya/1255Shawkani.DurarBahiyya.ShamAY0036516-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1255/1255Shawkani.DurarBahiyya.ShamAY0036516-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1255Shawkani/1255Shawkani.DurarBahiyya/1255Shawkani.DurarBahiyya.ShamAY0036516-ara1",
+      "size_bytes": 125979,
+      "checksum_sha256": "1ff4cb3cf3fe17937474f0923e17a0f906f20f20f69d1e453cc9928a99a99e7b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد بن حسن بن عبد الله آل مبارك"
+    }
+  ]
+}

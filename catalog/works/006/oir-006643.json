@@ -1,0 +1,49 @@
+{
+  "id": "oir-006643",
+  "slug": "1281-murtada-ansari-khums",
+  "title": {
+    "canonical": "Khums",
+    "ar": "كتاب الخمس"
+  },
+  "author": {
+    "canonical": "Murtada Ansari",
+    "ar": "الشيخ الأنصاري"
+  },
+  "aliases": [],
+  "author_death_hijri": 1281,
+  "author_death_ce": 1864,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1281MurtadaAnsari.Khums.Shia000366-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1281MurtadaAnsari/1281MurtadaAnsari.Khums/1281MurtadaAnsari.Khums.Shia000366-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1281/1281MurtadaAnsari.Khums.Shia000366-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1281MurtadaAnsari/1281MurtadaAnsari.Khums/1281MurtadaAnsari.Khums.Shia000366-ara1",
+      "size_bytes": 522849,
+      "checksum_sha256": "3bea86efa250647d685e454af25e0e0a5121b1ebafd699bdc77c5f27bd7885b6",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "تحقيق : لجنة تحقيق تراث الشيخ الأعظم | جمادي الأولى 1415"
+    }
+  ]
+}

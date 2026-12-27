@@ -1,0 +1,49 @@
+{
+  "id": "oir-000939",
+  "slug": "0300-isa-ibn-yahya-abuqrat-fi-akhlat",
+  "title": {
+    "canonical": "Abuqrat Fi Akhlat",
+    "ar": "كتاب أبقراط في الأخلاط"
+  },
+  "author": {
+    "canonical": "Isa ibn Yahya",
+    "ar": "عيسى بن يحيى"
+  },
+  "aliases": [],
+  "author_death_hijri": 300,
+  "author_death_ce": 913,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "science",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0300CisaIbnYahya.AbuqratFiAkhlat.GRAR000092-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0300CisaIbnYahya/0300CisaIbnYahya.AbuqratFiAkhlat/0300CisaIbnYahya.AbuqratFiAkhlat.GRAR000092-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0300/0300CisaIbnYahya.AbuqratFiAkhlat.GRAR000092-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0300CisaIbnYahya/0300CisaIbnYahya.AbuqratFiAkhlat/0300CisaIbnYahya.AbuqratFiAkhlat.GRAR000092-ara1",
+      "size_bytes": 25910,
+      "checksum_sha256": "0ca143832a4eeda1dc1d4ad83dd45e2ed99c0b239c2892e3ab9d20c4f54746f1",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/976591135 | https://www.graeco-arabic-studies.org/single-text/text/mattock-119.html"
+    }
+  ]
+}

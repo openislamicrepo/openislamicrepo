@@ -1,0 +1,75 @@
+{
+  "id": "oir-004304",
+  "slug": "0728-ibn-taymiyya-tuhfa-iraqiyya",
+  "title": {
+    "canonical": "Tuhfa Iraqiyya",
+    "ar": "التحفة العراقية"
+  },
+  "author": {
+    "canonical": "Taqi al-Din ibn Taymiyya",
+    "ar": "تقي الدين ابن تيمية",
+    "tr": "Takıyyüddin İbn Teymiyye"
+  },
+  "aliases": [
+    "التحفة العراقية في الأعمال القلبية"
+  ],
+  "author_death_hijri": 728,
+  "author_death_ce": 1328,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tasawwuf",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0728IbnTaymiyya.TuhfaCiraqiyya.JK000075-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0728IbnTaymiyya/0728IbnTaymiyya.TuhfaCiraqiyya/0728IbnTaymiyya.TuhfaCiraqiyya.JK000075-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0728/0728IbnTaymiyya.TuhfaCiraqiyya.JK000075-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0728IbnTaymiyya/0728IbnTaymiyya.TuhfaCiraqiyya/0728IbnTaymiyya.TuhfaCiraqiyya.JK000075-ara1",
+      "size_bytes": 158985,
+      "checksum_sha256": "be3c4ab5f367794f45bf3d48980c318c39bf7412b5d2c3c41a4ad9bf30e2d728",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "القاهرة | 1399 | المطبعة السلفية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0728IbnTaymiyya.TuhfaCiraqiyya.Shamela0006827-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0728IbnTaymiyya/0728IbnTaymiyya.TuhfaCiraqiyya/0728IbnTaymiyya.TuhfaCiraqiyya.Shamela0006827-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0728/0728IbnTaymiyya.TuhfaCiraqiyya.Shamela0006827-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0728IbnTaymiyya/0728IbnTaymiyya.TuhfaCiraqiyya/0728IbnTaymiyya.TuhfaCiraqiyya.Shamela0006827-ara1",
+      "size_bytes": 159213,
+      "checksum_sha256": "96f2c4184e579414ea578e0bf8921e8553d9d1c6db906be69d62fb84110a94cc",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "المطبعة السلفية - القاهرة"
+    }
+  ]
+}

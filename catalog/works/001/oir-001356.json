@@ -1,0 +1,49 @@
+{
+  "id": "oir-001356",
+  "slug": "0351-abu-tayyib-lughawi-ibdal",
+  "title": {
+    "canonical": "Ibdal"
+  },
+  "author": {
+    "canonical": "Abu al-Tayyib al-Lughawi",
+    "ar": "أبو الطيب اللغوي"
+  },
+  "aliases": [],
+  "author_death_hijri": 351,
+  "author_death_ce": 962,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0351AbuTayyibLughawi.Ibdal.Kraken220413202144-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0351AbuTayyibLughawi/0351AbuTayyibLughawi.Ibdal/0351AbuTayyibLughawi.Ibdal.Kraken220413202144-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0351/0351AbuTayyibLughawi.Ibdal.Kraken220413202144-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0351AbuTayyibLughawi/0351AbuTayyibLughawi.Ibdal/0351AbuTayyibLughawi.Ibdal.Kraken220413202144-ara1",
+      "size_bytes": 1987667,
+      "checksum_sha256": "c34db02001d4bb328df410d3f51efae1c10bb5e6af989fabbcaa0dd5383d7630",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/58639951",
+      "uncorrected_ocr": true
+    }
+  ]
+}

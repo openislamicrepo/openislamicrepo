@@ -1,0 +1,50 @@
+{
+  "id": "oir-006230",
+  "slug": "1111-mustawfi-bafqi-jami-mufidi",
+  "title": {
+    "canonical": "Jami Mufidi",
+    "fa": "جامع مفيدي"
+  },
+  "author": {
+    "canonical": "Mustawfi Bafqi",
+    "fa": "مستوفي بافقي"
+  },
+  "aliases": [],
+  "author_death_hijri": 1111,
+  "author_death_ce": 1699,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1111MustawfiBafqi.JamicMufidi.AOCP20250214806Vols-per1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1111MustawfiBafqi/1111MustawfiBafqi.JamicMufidi/1111MustawfiBafqi.JamicMufidi.AOCP20250214806Vols-per1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1111/1111MustawfiBafqi.JamicMufidi.AOCP20250214806Vols-per1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1111MustawfiBafqi/1111MustawfiBafqi.JamicMufidi/1111MustawfiBafqi.JamicMufidi.AOCP20250214806Vols-per1",
+      "size_bytes": 2722753,
+      "checksum_sha256": "5ca9fb0ea18e566c4f2d975edf5329445f484c7ab635bcaae6a5cbb797104cac",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://search.worldcat.org/title/428439486",
+      "uncorrected_ocr": true
+    }
+  ]
+}

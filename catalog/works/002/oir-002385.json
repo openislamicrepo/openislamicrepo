@@ -1,0 +1,73 @@
+{
+  "id": "oir-002385",
+  "slug": "0458-bayhaqi-hayat-anbiya",
+  "title": {
+    "canonical": "Hayat Anbiya",
+    "ar": "حياة الأنبياء بعد وفاتهم"
+  },
+  "author": {
+    "canonical": "Ahmad ibn al-Husayn al-Bayhaqi",
+    "ar": "أحمد بن الحسين البيهقي",
+    "tr": "İmam Beyhakî"
+  },
+  "aliases": [],
+  "author_death_hijri": 458,
+  "author_death_ce": 1066,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0458Bayhaqi.HayatAnbiya.JK000949-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0458Bayhaqi/0458Bayhaqi.HayatAnbiya/0458Bayhaqi.HayatAnbiya.JK000949-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0458/0458Bayhaqi.HayatAnbiya.JK000949-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0458Bayhaqi/0458Bayhaqi.HayatAnbiya/0458Bayhaqi.HayatAnbiya.JK000949-ara1.mARkdown",
+      "size_bytes": 21276,
+      "checksum_sha256": "af02de5d7241fb333fe874b2ae0e25ee1be2d4cabce211edf9d58061e3978332",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/929499176 | الدكتور أحمد بن عطية الغامدي | المدينة المنورة | 1414هـ - 1993م | مكتبة العلوم والحكم"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0458Bayhaqi.HayatAnbiya.Shamela0013114-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0458Bayhaqi/0458Bayhaqi.HayatAnbiya/0458Bayhaqi.HayatAnbiya.Shamela0013114-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0458/0458Bayhaqi.HayatAnbiya.Shamela0013114-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0458Bayhaqi/0458Bayhaqi.HayatAnbiya/0458Bayhaqi.HayatAnbiya.Shamela0013114-ara1",
+      "size_bytes": 22087,
+      "checksum_sha256": "f2913809babab81b4be83f44ce881876b2a121f9af4e56d7e16dec51ada5ee13",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الدكتور أحمد بن عطية الغامدي | مكتبة العلوم والحكم - المدينة المنورة"
+    }
+  ]
+}

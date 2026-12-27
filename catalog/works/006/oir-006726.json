@@ -1,0 +1,48 @@
+{
+  "id": "oir-006726",
+  "slug": "1304-ahmad-faris-shidyaq-saq-ala-saq",
+  "title": {
+    "canonical": "Saq Ala Saq",
+    "ar": "الساق على الساق في ما هو الفارياق"
+  },
+  "author": {
+    "canonical": "Ahmad Faris Shidyaq",
+    "ar": "الشدياق"
+  },
+  "aliases": [],
+  "author_death_hijri": 1304,
+  "author_death_ce": 1887,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1304AhmadFarisShidyaq.SaqCalaSaq.Shamela0009693-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1304AhmadFarisShidyaq/1304AhmadFarisShidyaq.SaqCalaSaq/1304AhmadFarisShidyaq.SaqCalaSaq.Shamela0009693-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1304/1304AhmadFarisShidyaq.SaqCalaSaq.Shamela0009693-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1304AhmadFarisShidyaq/1304AhmadFarisShidyaq.SaqCalaSaq/1304AhmadFarisShidyaq.SaqCalaSaq.Shamela0009693-ara1",
+      "size_bytes": 1460372,
+      "checksum_sha256": "19a25dede819c9ac8a4f665cb87c73ae0bc145f10cb0754cc38e976b5c9e1325",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

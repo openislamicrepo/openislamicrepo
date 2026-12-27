@@ -1,0 +1,98 @@
+{
+  "id": "oir-002337",
+  "slug": "0456-ibn-hazm-jawami-sira",
+  "title": {
+    "canonical": "Jawami Sira",
+    "ar": "جوامع السيرة النبوية"
+  },
+  "author": {
+    "canonical": "Ali ibn Ahmad ibn Hazm",
+    "ar": "علي بن أحمد ابن حزم",
+    "tr": "İbn Hazm"
+  },
+  "aliases": [
+    "جوامع السيرة",
+    "جوامع السيرة وخمس رسائل أخرى لابن حزم"
+  ],
+  "author_death_hijri": 456,
+  "author_death_ce": 1064,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "sira",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0456IbnHazm.JawamicSira.Shamela0009728-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0456IbnHazm/0456IbnHazm.JawamicSira/0456IbnHazm.JawamicSira.Shamela0009728-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0456/0456IbnHazm.JawamicSira.Shamela0009728-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0456IbnHazm/0456IbnHazm.JawamicSira/0456IbnHazm.JawamicSira.Shamela0009728-ara1.completed",
+      "size_bytes": 413807,
+      "checksum_sha256": "a561d36694d2a59b82cb014633cebc292e0f33c3dec4c45e8db7ca0d69c50165",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دار الكتب العلمية - بيروت"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0456IbnHazm.JawamicSira.JK011036-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0456IbnHazm/0456IbnHazm.JawamicSira/0456IbnHazm.JawamicSira.JK011036-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0456/0456IbnHazm.JawamicSira.JK011036-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0456IbnHazm/0456IbnHazm.JawamicSira/0456IbnHazm.JawamicSira.JK011036-ara1",
+      "size_bytes": 597250,
+      "checksum_sha256": "cd10300b6aa8989034af048639e1defb688dcec2e44573167d349b6e6978f51b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0456IbnHazm.JawamicSira.Shamela0001036-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0456IbnHazm/0456IbnHazm.JawamicSira/0456IbnHazm.JawamicSira.Shamela0001036-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0456/0456IbnHazm.JawamicSira.Shamela0001036-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0456IbnHazm/0456IbnHazm.JawamicSira/0456IbnHazm.JawamicSira.Shamela0001036-ara1",
+      "size_bytes": 598465,
+      "checksum_sha256": "4fb9dc4ace8a464acf925455a5d0efdf015f211f46cba739c2931b09e0e71343",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "إحسان عباس | دار المعارف - مصر"
+    }
+  ]
+}

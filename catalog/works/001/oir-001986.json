@@ -1,0 +1,73 @@
+{
+  "id": "oir-001986",
+  "slug": "0415-ali-ibn-bishran-umawi-fawaid",
+  "title": {
+    "canonical": "Fawaid",
+    "ar": "الفوائد الحسان العوالي المنتقاة من الأمالي"
+  },
+  "author": {
+    "canonical": "Ali ibn Bishran al-Umawi",
+    "ar": "علي بن بشران الأموي"
+  },
+  "aliases": [
+    "الجزء الأول والثاني من فوائد ابن بشران عن شيوخه"
+  ],
+  "author_death_hijri": 415,
+  "author_death_ce": 1024,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0415CaliIbnBishranUmawi.Fawaid.ShamAY0032879-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0415CaliIbnBishranUmawi/0415CaliIbnBishranUmawi.Fawaid/0415CaliIbnBishranUmawi.Fawaid.ShamAY0032879-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0415/0415CaliIbnBishranUmawi.Fawaid.ShamAY0032879-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0415CaliIbnBishranUmawi/0415CaliIbnBishranUmawi.Fawaid/0415CaliIbnBishranUmawi.Fawaid.ShamAY0032879-ara1",
+      "size_bytes": 53659,
+      "checksum_sha256": "ca68d4257fb60361e08e550c331e7633482df347f662efcabea1caf48abc69a9",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0415CaliIbnBishranUmawi.Fawaid.Shamela0009383-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0415CaliIbnBishranUmawi/0415CaliIbnBishranUmawi.Fawaid/0415CaliIbnBishranUmawi.Fawaid.Shamela0009383-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0415/0415CaliIbnBishranUmawi.Fawaid.Shamela0009383-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0415CaliIbnBishranUmawi/0415CaliIbnBishranUmawi.Fawaid/0415CaliIbnBishranUmawi.Fawaid.Shamela0009383-ara1",
+      "size_bytes": 130064,
+      "checksum_sha256": "4c3fdc96399617f001136876f26a05c0b7fd63306337a551f85636c6bb915351",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "خلاف محمود عبد السميع | دار الكتب العلمية، بيروت - لبنان"
+    }
+  ]
+}

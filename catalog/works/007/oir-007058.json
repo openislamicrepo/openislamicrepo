@@ -1,0 +1,49 @@
+{
+  "id": "oir-007058",
+  "slug": "1342-mahmud-shukri-alusi-akhbar-shia",
+  "title": {
+    "canonical": "Akhbar Shia",
+    "ar": "أخبار الشيعة وأحوال رواتها"
+  },
+  "author": {
+    "canonical": "Mahmud Shukri Alusi",
+    "ar": "أبو المعالي محمود شكري بن عبد الله بن محمد بن أبي الثناء الألوسي"
+  },
+  "aliases": [],
+  "author_death_hijri": 1342,
+  "author_death_ce": 1924,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1342MahmudShukriAlusi.AkhbarShica.ShamAY0035891-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1342MahmudShukriAlusi/1342MahmudShukriAlusi.AkhbarShica/1342MahmudShukriAlusi.AkhbarShica.ShamAY0035891-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1342/1342MahmudShukriAlusi.AkhbarShica.ShamAY0035891-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1342MahmudShukriAlusi/1342MahmudShukriAlusi.AkhbarShica/1342MahmudShukriAlusi.AkhbarShica.ShamAY0035891-ara1",
+      "size_bytes": 60131,
+      "checksum_sha256": "147872d0028acdd0c39637153e6d072d025d677900a6862aa098214579aeefc1",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد مال الله"
+    }
+  ]
+}

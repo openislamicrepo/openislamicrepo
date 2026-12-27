@@ -1,0 +1,56 @@
+{
+  "id": "oir-000113",
+  "slug": "0861-ibn-al-humam-fath-al-qadir",
+  "title": {
+    "canonical": "Fath al-Qadir",
+    "ar": "فتح القدير",
+    "tr": "Fethu'l-Kadîr",
+    "en": "The Victory of the Almighty"
+  },
+  "author": {
+    "canonical": "Kamal al-Din ibn al-Humam",
+    "ar": "كمال الدين ابن الهمام",
+    "tr": "Kemâleddin İbnü'l-Hümâm"
+  },
+  "aliases": [],
+  "author_death_hijri": 861,
+  "author_death_ce": 1457,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [
+    {
+      "type": "commentary_on",
+      "target": "oir-000074"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0861IbnHumam.FathQadir.Shamela0021744-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0861IbnHumam/0861IbnHumam.FathQadir/0861IbnHumam.FathQadir.Shamela0021744-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0861/0861IbnHumam.FathQadir.Shamela0021744-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0861IbnHumam/0861IbnHumam.FathQadir/0861IbnHumam.FathQadir.Shamela0021744-ara1",
+      "size_bytes": 20275673,
+      "checksum_sha256": "6b80d73f3e40d73105f58ca0242c5dd5589b9a688161495b987d3718d19e8267",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دار الفكر"
+    }
+  ]
+}

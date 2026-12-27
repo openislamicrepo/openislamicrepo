@@ -1,0 +1,49 @@
+{
+  "id": "oir-006306",
+  "slug": "1151-shihab-din-kawkabani-tib-samar",
+  "title": {
+    "canonical": "Tib Samar",
+    "ar": "طيب السمر في أوقات السحر"
+  },
+  "author": {
+    "canonical": "Ahmad ibn Muhammad al-Kawkabani",
+    "ar": "أحمد بن محمد الكوكباني"
+  },
+  "aliases": [],
+  "author_death_hijri": 1151,
+  "author_death_ce": 1738,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1151ShihabDinKawkabani.TibSamar.AOCP20251104151-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1151ShihabDinKawkabani/1151ShihabDinKawkabani.TibSamar/1151ShihabDinKawkabani.TibSamar.AOCP20251104151-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1151/1151ShihabDinKawkabani.TibSamar.AOCP20251104151-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1151ShihabDinKawkabani/1151ShihabDinKawkabani.TibSamar/1151ShihabDinKawkabani.TibSamar.AOCP20251104151-ara1",
+      "size_bytes": 1324453,
+      "checksum_sha256": "b5bbc2a769dafe140a0f40a63fa7f15acc499b73f13f1f77a505e41054e69e71",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "uncorrected_ocr": true
+    }
+  ]
+}

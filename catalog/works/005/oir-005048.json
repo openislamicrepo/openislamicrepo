@@ -1,0 +1,49 @@
+{
+  "id": "oir-005048",
+  "slug": "0832-taqi-fasi-tarif",
+  "title": {
+    "canonical": "Tarif"
+  },
+  "author": {
+    "canonical": "al-Taqi al-Fasi",
+    "ar": "التقي الفاسي"
+  },
+  "aliases": [],
+  "author_death_hijri": 832,
+  "author_death_ce": 1429,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0832TaqiFasi.Tacrif.Kraken220824165557-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0832TaqiFasi/0832TaqiFasi.Tacrif/0832TaqiFasi.Tacrif.Kraken220824165557-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0832/0832TaqiFasi.Tacrif.Kraken220824165557-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0832TaqiFasi/0832TaqiFasi.Tacrif/0832TaqiFasi.Tacrif.Kraken220824165557-ara1",
+      "size_bytes": 878559,
+      "checksum_sha256": "c8630e86bff08198076d3305ad8492aba33c439ce36b65959aaae900b88e8fc5",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://www.worldcat.org/title/235999231",
+      "uncorrected_ocr": true
+    }
+  ]
+}

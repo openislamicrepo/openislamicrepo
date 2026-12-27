@@ -1,0 +1,50 @@
+{
+  "id": "oir-005046",
+  "slug": "0832-taqi-fasi-muqni",
+  "title": {
+    "canonical": "Al-Muqni min Akhbar al-Muluk wa-l-Khulafa wa-Wulat Makka al-Shurafa"
+  },
+  "author": {
+    "canonical": "al-Taqi al-Fasi",
+    "ar": "التقي الفاسي"
+  },
+  "aliases": [
+    "Muqni"
+  ],
+  "author_death_hijri": 832,
+  "author_death_ce": 1429,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0832TaqiFasi.Muqnic.MMS00003-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0832TaqiFasi/0832TaqiFasi.Muqnic/0832TaqiFasi.Muqnic.MMS00003-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0832/0832TaqiFasi.Muqnic.MMS00003-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0832TaqiFasi/0832TaqiFasi.Muqnic/0832TaqiFasi.Muqnic.MMS00003-ara1",
+      "size_bytes": 111185,
+      "checksum_sha256": "87c2e23358b48d9a699ca377e4a19248deb3eb1ca349485985393bbe47f46fa3",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "Muḥammad al-Tūnji | Dār al-Milāḥ lil-Ṭibā'a"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "oir-000876",
+  "slug": "0297-ibn-abi-shayba-abu-jafar-juz-fihi-masail",
+  "title": {
+    "canonical": "Juz Fihi Masail",
+    "ar": "جزء فيه مسائل أبي جعفر محمد بن عثمان بن أبي شيبة عن شيوخه في مسائل في الجرح والتعديل"
+  },
+  "author": {
+    "canonical": "Ibn Abi Shayba Abu Jafar",
+    "ar": "ابن أبي شيبة"
+  },
+  "aliases": [
+    "جزء فيه مسائل أبي جعفر محمد بن عثمان بن أبي شيبة عن شيوخه"
+  ],
+  "author_death_hijri": 297,
+  "author_death_ce": 910,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0297IbnAbiShaybaAbuJacfar.JuzFihiMasail.Shamela0026230-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0297IbnAbiShaybaAbuJacfar/0297IbnAbiShaybaAbuJacfar.JuzFihiMasail/0297IbnAbiShaybaAbuJacfar.JuzFihiMasail.Shamela0026230-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0297/0297IbnAbiShaybaAbuJacfar.JuzFihiMasail.Shamela0026230-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0297IbnAbiShaybaAbuJacfar/0297IbnAbiShaybaAbuJacfar.JuzFihiMasail/0297IbnAbiShaybaAbuJacfar.JuzFihiMasail.Shamela0026230-ara1",
+      "size_bytes": 28401,
+      "checksum_sha256": "d7dc35f93d1119f4875578117d535ef43148569b03cc2d19200783f013e7262e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عامر حسن صبري | دار البشائر الإسلامية - بيروت"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0297IbnAbiShaybaAbuJacfar.JuzFihiMasail.ShamAY0034167-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0297IbnAbiShaybaAbuJacfar/0297IbnAbiShaybaAbuJacfar.JuzFihiMasail/0297IbnAbiShaybaAbuJacfar.JuzFihiMasail.ShamAY0034167-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0297/0297IbnAbiShaybaAbuJacfar.JuzFihiMasail.ShamAY0034167-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0297IbnAbiShaybaAbuJacfar/0297IbnAbiShaybaAbuJacfar.JuzFihiMasail/0297IbnAbiShaybaAbuJacfar.JuzFihiMasail.ShamAY0034167-ara1",
+      "size_bytes": 40106,
+      "checksum_sha256": "b71f376debc6d0eaec886ce1c12aeb34c64f81f15ef8a7bffed6f3672d928534",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أبو عمر محمد بن علي الأزهري | الأولى، 1430 ه - 2009 م | الفاروق الحديثة للطباعة والنشر - القاهرة"
+    }
+  ]
+}

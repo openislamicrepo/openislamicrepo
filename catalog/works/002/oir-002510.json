@@ -1,0 +1,98 @@
+{
+  "id": "oir-002510",
+  "slug": "0468-ibn-muhammad-mihrawani-fawaid",
+  "title": {
+    "canonical": "Fawaid",
+    "ar": "الفوائد المنتخبة"
+  },
+  "author": {
+    "canonical": "Ibn Muhammad Mihrawani",
+    "ar": "الشيخ أبي القاسم يوسف بن محمد المهرواني"
+  },
+  "aliases": [
+    "الفوائد المنتخبة الصحاح والغرائب (المهروانيات)",
+    "المهروانيات = الفوائد المنتخبة الصحاح والغرائب"
+  ],
+  "author_death_hijri": 468,
+  "author_death_ce": 1076,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0468IbnMuhammadMihrawani.Fawaid.JK007015-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0468IbnMuhammadMihrawani/0468IbnMuhammadMihrawani.Fawaid/0468IbnMuhammadMihrawani.Fawaid.JK007015-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0468/0468IbnMuhammadMihrawani.Fawaid.JK007015-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0468IbnMuhammadMihrawani/0468IbnMuhammadMihrawani.Fawaid/0468IbnMuhammadMihrawani.Fawaid.JK007015-ara1",
+      "size_bytes": 265383,
+      "checksum_sha256": "f534c34e151ef770f0edae36b9603d97dede5a8769c44ca159cc3ae07470a1a7",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "خليل بن محمد العربي | السعودية / الرياض - جده | 1419هـ - 1998م | دار الراية للنشر والتوزيع"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0468IbnMuhammadMihrawani.Fawaid.ShamAY0033616-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0468IbnMuhammadMihrawani/0468IbnMuhammadMihrawani.Fawaid/0468IbnMuhammadMihrawani.Fawaid.ShamAY0033616-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0468/0468IbnMuhammadMihrawani.Fawaid.ShamAY0033616-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0468IbnMuhammadMihrawani/0468IbnMuhammadMihrawani.Fawaid/0468IbnMuhammadMihrawani.Fawaid.ShamAY0033616-ara1",
+      "size_bytes": 264731,
+      "checksum_sha256": "54bbd8ec307789df76bc62912cf36df6f5e168d06d472a0de3b758d31fae2d58",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دار الراية للنشر والتوزيع"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0468IbnMuhammadMihrawani.Fawaid.Shamela0000727-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0468IbnMuhammadMihrawani/0468IbnMuhammadMihrawani.Fawaid/0468IbnMuhammadMihrawani.Fawaid.Shamela0000727-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0468/0468IbnMuhammadMihrawani.Fawaid.Shamela0000727-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0468IbnMuhammadMihrawani/0468IbnMuhammadMihrawani.Fawaid/0468IbnMuhammadMihrawani.Fawaid.Shamela0000727-ara1",
+      "size_bytes": 734506,
+      "checksum_sha256": "f79c6feed3e56debd2e4d8ebb880e12ace8913cb21ea18451f38403aec65c032",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. سعود بن عيد بن عمير بن عامر الجربوعي | الجامعة الإسلامية بالمدينة المنورة - عمادة البحث العلمي - رقم الإصدار (41)"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "oir-007248",
+  "slug": "1357-yusuf-asif-tarikh-salatin-bani-uthman",
+  "title": {
+    "canonical": "Tarikh Salatin Bani Uthman",
+    "ar": "تاريخ سلاطين بني عثمان"
+  },
+  "author": {
+    "canonical": "Yusuf Asif",
+    "ar": "عزتلو يوسف بك آصاف"
+  },
+  "aliases": [],
+  "author_death_hijri": 1357,
+  "author_death_ce": 1938,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1357YusufAsif.TarikhSalatinBaniCuthman.Hindawi092741931-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1357YusufAsif/1357YusufAsif.TarikhSalatinBaniCuthman/1357YusufAsif.TarikhSalatinBaniCuthman.Hindawi092741931-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1357/1357YusufAsif.TarikhSalatinBaniCuthman.Hindawi092741931-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1357YusufAsif/1357YusufAsif.TarikhSalatinBaniCuthman/1357YusufAsif.TarikhSalatinBaniCuthman.Hindawi092741931-ara1",
+      "size_bytes": 284322,
+      "checksum_sha256": "4571cc19be38e09966783cf0288cc05d78c30e8e8e0528c8b9976b1d49817cdb",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

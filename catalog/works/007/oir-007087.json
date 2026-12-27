@@ -1,0 +1,48 @@
+{
+  "id": "oir-007087",
+  "slug": "1344-iliyas-abduh-qudsi-nubdha-tarikhiyya",
+  "title": {
+    "canonical": "Nubdha Tarikhiyya",
+    "ar": "نبذة تاريخية في الحِرَف الدمشقية"
+  },
+  "author": {
+    "canonical": "Iliyas Abduh Qudsi",
+    "ar": "إلياس عبده قدسي"
+  },
+  "aliases": [],
+  "author_death_hijri": 1344,
+  "author_death_ce": 1926,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1344IliyasCabduhQudsi.NubdhaTarikhiyya.Hindawi097029505-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1344IliyasCabduhQudsi/1344IliyasCabduhQudsi.NubdhaTarikhiyya/1344IliyasCabduhQudsi.NubdhaTarikhiyya.Hindawi097029505-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1344/1344IliyasCabduhQudsi.NubdhaTarikhiyya.Hindawi097029505-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1344IliyasCabduhQudsi/1344IliyasCabduhQudsi.NubdhaTarikhiyya/1344IliyasCabduhQudsi.NubdhaTarikhiyya.Hindawi097029505-ara1",
+      "size_bytes": 58861,
+      "checksum_sha256": "f8b84fcacadef3eaec6ec900a3ddd43b90a9d39c62e4f6a29d24d19124c9d35e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "oir-006349",
+  "slug": "1179-ahmad-shafii-ilam-multazam",
+  "title": {
+    "canonical": "Ilam Multazam",
+    "ar": "الإعلام الملتزم بفضيلة زمزم"
+  },
+  "author": {
+    "canonical": "Ahmad Shafii",
+    "ar": "أحمد الشافعي"
+  },
+  "aliases": [],
+  "author_death_hijri": 1179,
+  "author_death_ce": 1765,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1179AhmadShafici.IclamMultazam.Sham19Y0017806-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1179AhmadShafici/1179AhmadShafici.IclamMultazam/1179AhmadShafici.IclamMultazam.Sham19Y0017806-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1179/1179AhmadShafici.IclamMultazam.Sham19Y0017806-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1179AhmadShafici/1179AhmadShafici.IclamMultazam/1179AhmadShafici.IclamMultazam.Sham19Y0017806-ara1",
+      "size_bytes": 29596,
+      "checksum_sha256": "f6c5d3273318c23eab4e751f4cf956c135199924a6413658e5d355fe7d4e6ad8",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "رمزي سعد الدين دمشقية | الأولى، 1422 ه - 2001 م | دار البشائر الإسلامية للطباعة والنشر والتوزيع، بيروت - لبنان"
+    }
+  ]
+}

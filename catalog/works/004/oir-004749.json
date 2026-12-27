@@ -1,0 +1,72 @@
+{
+  "id": "oir-004749",
+  "slug": "0776-lisan-din-ibn-khatib-ihata",
+  "title": {
+    "canonical": "Ihata",
+    "ar": "الإحاطة في أخبار غرناطة"
+  },
+  "author": {
+    "canonical": "Lisan Din Ibn Khatib",
+    "ar": "محمد بن عبد الله بن سعيد السلماني اللوشي الأصل، الغرناطي الأندلسي، أبو عبد الله، الشهير بلسان الدين ابن الخطيب"
+  },
+  "aliases": [],
+  "author_death_hijri": 776,
+  "author_death_ce": 1374,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0776LisanDinIbnKhatib.Ihata.Shamela0011682-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0776LisanDinIbnKhatib/0776LisanDinIbnKhatib.Ihata/0776LisanDinIbnKhatib.Ihata.Shamela0011682-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0776/0776LisanDinIbnKhatib.Ihata.Shamela0011682-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0776LisanDinIbnKhatib/0776LisanDinIbnKhatib.Ihata/0776LisanDinIbnKhatib.Ihata.Shamela0011682-ara1.completed",
+      "size_bytes": 4188768,
+      "checksum_sha256": "8c37cd14c6957c84fe7b9e514ca6067cc566cffec1f6fd15e451e1a6d546c649",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/949484181 | دار الكتب العلمية، بيروت"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0776LisanDinIbnKhatib.Ihata.JK009224-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0776LisanDinIbnKhatib/0776LisanDinIbnKhatib.Ihata/0776LisanDinIbnKhatib.Ihata.JK009224-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0776/0776LisanDinIbnKhatib.Ihata.JK009224-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0776LisanDinIbnKhatib/0776LisanDinIbnKhatib.Ihata/0776LisanDinIbnKhatib.Ihata.JK009224-ara1",
+      "size_bytes": 3754953,
+      "checksum_sha256": "bb49cbccaaf09080b28e50ae7f1b81d032fdb01643a5395c02dcdd617fba3dea",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. يوسف علي طويل | لبنان / بيروت | 2003هـ - 1424هـ | دار الكتب العلمية"
+    }
+  ]
+}

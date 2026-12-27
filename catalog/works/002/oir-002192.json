@@ -1,0 +1,73 @@
+{
+  "id": "oir-002192",
+  "slug": "0438-abu-said-baradhii-tahdhib-mudawwana",
+  "title": {
+    "canonical": "Tahdhib Mudawwana",
+    "ar": "التهذيب في اختصار المدونة"
+  },
+  "author": {
+    "canonical": "Abu Said Baradhii",
+    "ar": "أبو سعيد خلف بن أبي القاسم القيرواني"
+  },
+  "aliases": [
+    "تهذيب المدونة"
+  ],
+  "author_death_hijri": 438,
+  "author_death_ce": 1047,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0438AbuSacidBaradhici.TahdhibMudawwana.Shamela0008487-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0438AbuSacidBaradhici/0438AbuSacidBaradhici.TahdhibMudawwana/0438AbuSacidBaradhici.TahdhibMudawwana.Shamela0008487-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0438/0438AbuSacidBaradhici.TahdhibMudawwana.Shamela0008487-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0438AbuSacidBaradhici/0438AbuSacidBaradhici.TahdhibMudawwana/0438AbuSacidBaradhici.TahdhibMudawwana.Shamela0008487-ara1",
+      "size_bytes": 2774791,
+      "checksum_sha256": "dd26f42cf8b6ccf9ab461179c84cd9067e66bb57a86b125aeda4021303686304",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الدكتور محمد الأمين ولد محمد سالم بن الشيخ | دار البحوث للدراسات الإسلامية وإحياء التراث، دبي"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0438AbuSacidBaradhici.TahdhibMudawwana.JK011147-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0438AbuSacidBaradhici/0438AbuSacidBaradhici.TahdhibMudawwana/0438AbuSacidBaradhici.TahdhibMudawwana.JK011147-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0438/0438AbuSacidBaradhici.TahdhibMudawwana.JK011147-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0438AbuSacidBaradhici/0438AbuSacidBaradhici.TahdhibMudawwana/0438AbuSacidBaradhici.TahdhibMudawwana.JK011147-ara1",
+      "size_bytes": 2995547,
+      "checksum_sha256": "a92e2af0b95078af7c81182d64fce273beb747ab4cbf492e01289f2b6be7316c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "oir-003436",
+  "slug": "0617-mansur-ibn-shahanshah-midmar-haqaiq",
+  "title": {
+    "canonical": "Midmar Haqaiq",
+    "ar": "مضمار الحقائق و سر الخلائق"
+  },
+  "author": {
+    "canonical": "Mansur Ibn Shahanshah",
+    "ar": "ناصر الدين، أبو المعالي المنصور محمد بن تقي الدين عمر بن شاهنشاه بن أيوب الأيوبي"
+  },
+  "aliases": [],
+  "author_death_hijri": 617,
+  "author_death_ce": 1220,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0617MansurIbnShahanshah.MidmarHaqaiq.Shamela0006708-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0617MansurIbnShahanshah/0617MansurIbnShahanshah.MidmarHaqaiq/0617MansurIbnShahanshah.MidmarHaqaiq.Shamela0006708-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0617/0617MansurIbnShahanshah.MidmarHaqaiq.Shamela0006708-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0617MansurIbnShahanshah/0617MansurIbnShahanshah.MidmarHaqaiq/0617MansurIbnShahanshah.MidmarHaqaiq.Shamela0006708-ara1.mARkdown",
+      "size_bytes": 450868,
+      "checksum_sha256": "c216d4ac52a8d19f2ac327fec887bbca120d226dcc1b3a14afe1d2fd98cbf057",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/313714910 | الدكتور حسن حبشي | عالم الكتب - القاهرة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0617MansurIbnShahanshah.MidmarHaqaiq.JK001145-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0617MansurIbnShahanshah/0617MansurIbnShahanshah.MidmarHaqaiq/0617MansurIbnShahanshah.MidmarHaqaiq.JK001145-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0617/0617MansurIbnShahanshah.MidmarHaqaiq.JK001145-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0617MansurIbnShahanshah/0617MansurIbnShahanshah.MidmarHaqaiq/0617MansurIbnShahanshah.MidmarHaqaiq.JK001145-ara1",
+      "size_bytes": 451475,
+      "checksum_sha256": "2cf91284f377678cd65fa2a6dbd35e5200557900f88e51355b9b1ef193612869",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الدكتور حسن حبشي | القاهرة | عالم الكتب"
+    }
+  ]
+}

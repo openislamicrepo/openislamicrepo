@@ -1,0 +1,96 @@
+{
+  "id": "oir-001029",
+  "slug": "0310-ibn-abbas-yazidi-amali",
+  "title": {
+    "canonical": "Amali",
+    "ar": "أمالي اليزيدي"
+  },
+  "author": {
+    "canonical": "Ibn Abbas Yazidi",
+    "ar": "اليزيدي"
+  },
+  "aliases": [
+    "الأمالي، فيها مراث و أشعار أخرى وأخبار ولغة وغيرها"
+  ],
+  "author_death_hijri": 310,
+  "author_death_ce": 922,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0310IbnCabbasYazidi.Amali.JK010748-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0310IbnCabbasYazidi/0310IbnCabbasYazidi.Amali/0310IbnCabbasYazidi.Amali.JK010748-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0310/0310IbnCabbasYazidi.Amali.JK010748-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0310IbnCabbasYazidi/0310IbnCabbasYazidi.Amali/0310IbnCabbasYazidi.Amali.JK010748-ara1",
+      "size_bytes": 204704,
+      "checksum_sha256": "a3249f5150e8db7f2a5d04727fdeb1bac6567e486e8003e7d2fa16539838686c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0310IbnCabbasYazidi.Amali.Sham19Y0008196-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0310IbnCabbasYazidi/0310IbnCabbasYazidi.Amali/0310IbnCabbasYazidi.Amali.Sham19Y0008196-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0310/0310IbnCabbasYazidi.Amali.Sham19Y0008196-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0310IbnCabbasYazidi/0310IbnCabbasYazidi.Amali/0310IbnCabbasYazidi.Amali.Sham19Y0008196-ara1",
+      "size_bytes": 208561,
+      "checksum_sha256": "eb508eeaea1f982747e8f08672e42a53207537ac1826255960d84eb6e2f05408",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الأولى، 1397 ه - 1938 م | مطبعة جمعية دائرة المعارف، حيدر آباد الدكن - الهند"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0310IbnCabbasYazidi.Amali.Shamela0008196-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0310IbnCabbasYazidi/0310IbnCabbasYazidi.Amali/0310IbnCabbasYazidi.Amali.Shamela0008196-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0310/0310IbnCabbasYazidi.Amali.Shamela0008196-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0310IbnCabbasYazidi/0310IbnCabbasYazidi.Amali/0310IbnCabbasYazidi.Amali.Shamela0008196-ara1",
+      "size_bytes": 206616,
+      "checksum_sha256": "d4eaae9444c6d3c55eb5e9075ee67354dcbaa6b5ef3fb1e0126aa48b9faf15a8",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مطبعة جمعية دائرة المعارف، حيدر آباد الدكن - الهند"
+    }
+  ]
+}

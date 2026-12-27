@@ -1,0 +1,70 @@
+{
+  "id": "oir-004896",
+  "slug": "0803-ibn-arafa-warghami-mukhtasar-fi-mantiq",
+  "title": {
+    "canonical": "Mukhtasar Fi Mantiq",
+    "ar": "المختصر في المنطق"
+  },
+  "author": {
+    "canonical": "Ibn Arafa Warghami",
+    "ar": "محمد بن محمد ابن عرفة الورغمي التونسي المالكي، أبو عبد الله"
+  },
+  "aliases": [],
+  "author_death_hijri": 803,
+  "author_death_ce": 1401,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "philosophy",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0803IbnCarafaWarghami.MukhtasarFiMantiq.JK010708-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0803IbnCarafaWarghami/0803IbnCarafaWarghami.MukhtasarFiMantiq/0803IbnCarafaWarghami.MukhtasarFiMantiq.JK010708-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0803/0803IbnCarafaWarghami.MukhtasarFiMantiq.JK010708-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0803IbnCarafaWarghami/0803IbnCarafaWarghami.MukhtasarFiMantiq/0803IbnCarafaWarghami.MukhtasarFiMantiq.JK010708-ara1",
+      "size_bytes": 174908,
+      "checksum_sha256": "3fdfada77e64dc48c421f4abba6df8df71fe2563cb254012dd882b9ca1cdcb19",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0803IbnCarafaWarghami.MukhtasarFiMantiq.Shamela0000708-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0803IbnCarafaWarghami/0803IbnCarafaWarghami.MukhtasarFiMantiq/0803IbnCarafaWarghami.MukhtasarFiMantiq.Shamela0000708-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0803/0803IbnCarafaWarghami.MukhtasarFiMantiq.Shamela0000708-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0803IbnCarafaWarghami/0803IbnCarafaWarghami.MukhtasarFiMantiq/0803IbnCarafaWarghami.MukhtasarFiMantiq.Shamela0000708-ara1",
+      "size_bytes": 175031,
+      "checksum_sha256": "3a59db839cb388106eabba91a8150723474e7424db2f706f9ed7b2dc78c08240",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

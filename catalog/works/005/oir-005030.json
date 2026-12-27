@@ -1,0 +1,96 @@
+{
+  "id": "oir-005030",
+  "slug": "0828-ibn-inaba-umdat-talib",
+  "title": {
+    "canonical": "Umdat Talib",
+    "ar": "عمدة الطالب"
+  },
+  "author": {
+    "canonical": "Ibn Inaba",
+    "ar": "ابن عنابة"
+  },
+  "aliases": [
+    "عمدة الطالب في أنساب آل أبي طالب"
+  ],
+  "author_death_hijri": 828,
+  "author_death_ce": 1425,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0828IbnCinaba.CumdatTalib.Shia001388-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0828IbnCinaba/0828IbnCinaba.CumdatTalib/0828IbnCinaba.CumdatTalib.Shia001388-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0828/0828IbnCinaba.CumdatTalib.Shia001388-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0828IbnCinaba/0828IbnCinaba.CumdatTalib/0828IbnCinaba.CumdatTalib.Shia001388-ara1.completed",
+      "size_bytes": 851664,
+      "checksum_sha256": "94cb5e4edfe077f9b7fcc88ab56499d2fbac9b3a4a6918daf662bb5941686083",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/1028996950 | تصحيح : محمد حسن آل الطالقاني | 1380- 1961 م"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0828IbnCinaba.CumdatTalib.Masaha002302-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0828IbnCinaba/0828IbnCinaba.CumdatTalib/0828IbnCinaba.CumdatTalib.Masaha002302-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0828/0828IbnCinaba.CumdatTalib.Masaha002302-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0828IbnCinaba/0828IbnCinaba.CumdatTalib/0828IbnCinaba.CumdatTalib.Masaha002302-ara1",
+      "size_bytes": 1048690,
+      "checksum_sha256": "81d1089ca73345595e2313c829e2567bf65e5568db33222512e9ac245961db5b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أنصاريان"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0828IbnCinaba.CumdatTalib.Zaydiyya0000026-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0828IbnCinaba/0828IbnCinaba.CumdatTalib/0828IbnCinaba.CumdatTalib.Zaydiyya0000026-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0828/0828IbnCinaba.CumdatTalib.Zaydiyya0000026-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0828IbnCinaba/0828IbnCinaba.CumdatTalib/0828IbnCinaba.CumdatTalib.Zaydiyya0000026-ara1",
+      "size_bytes": 1033267,
+      "checksum_sha256": "707a764e1a5a404398aa7b004c64ea1b0eb094a20f6e8f39c61e7a110e646a80",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

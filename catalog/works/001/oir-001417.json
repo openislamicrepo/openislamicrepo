@@ -1,0 +1,70 @@
+{
+  "id": "oir-001417",
+  "slug": "0360-kushajim-shair-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "ar": "ديوان كشاجم"
+  },
+  "author": {
+    "canonical": "Kushajim al-Shair",
+    "ar": "كشاجم الشاعر"
+  },
+  "aliases": [],
+  "author_death_hijri": 360,
+  "author_death_ce": 971,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0360KushajimShacir.Diwan.JK007626-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0360KushajimShacir/0360KushajimShacir.Diwan/0360KushajimShacir.Diwan.JK007626-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0360/0360KushajimShacir.Diwan.JK007626-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0360KushajimShacir/0360KushajimShacir.Diwan/0360KushajimShacir.Diwan.JK007626-ara1",
+      "size_bytes": 284858,
+      "checksum_sha256": "a02f29cb5c9561020843dc8a2dc59deb59cd45532567dd57eee797d9bf7a2f8f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0360KushajimShacir.Diwan.ShamAY0037962-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0360KushajimShacir/0360KushajimShacir.Diwan/0360KushajimShacir.Diwan.ShamAY0037962-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0360/0360KushajimShacir.Diwan.ShamAY0037962-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0360KushajimShacir/0360KushajimShacir.Diwan/0360KushajimShacir.Diwan.ShamAY0037962-ara1",
+      "size_bytes": 271168,
+      "checksum_sha256": "3d1b689d95ba49f7f5af98139fead74c477d9d0512bcf9b8d3ef3d4ac04fc57a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

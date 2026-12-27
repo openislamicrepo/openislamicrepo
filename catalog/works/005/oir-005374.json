@@ -1,0 +1,71 @@
+{
+  "id": "oir-005374",
+  "slug": "0896-abu-hamid-maqdisi-badhl-nasaih",
+  "title": {
+    "canonical": "Badhl Nasaih",
+    "ar": "بذل النصائح الشرعية فيما على السلطان وولاة الأمور وسائر الرعية"
+  },
+  "author": {
+    "canonical": "Abu Hamid al-Maqdisi",
+    "ar": "أبو حامد المقدسي"
+  },
+  "aliases": [],
+  "author_death_hijri": 896,
+  "author_death_ce": 1491,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0896AbuHamidMaqdisi.BadhlNasaih.Sham19Y0036111-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0896AbuHamidMaqdisi/0896AbuHamidMaqdisi.BadhlNasaih/0896AbuHamidMaqdisi.BadhlNasaih.Sham19Y0036111-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0896/0896AbuHamidMaqdisi.BadhlNasaih.Sham19Y0036111-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0896AbuHamidMaqdisi/0896AbuHamidMaqdisi.BadhlNasaih/0896AbuHamidMaqdisi.BadhlNasaih.Sham19Y0036111-ara1",
+      "size_bytes": 500584,
+      "checksum_sha256": "12180c5c58ab1b2fcce26770c85059239f098ebb1b1f7ce114e0c57fc359bfd1",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "سالم بن طعمه بن مطر الشمري | 1416 هـ - 1996 م | رسالة ماجستير - قسم الاحتساب - كلية الدعوة والإعلام - جامعة الإمام محمد بن سعود الإسلامية، الرياض - المملكة العربية السعودية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0896AbuHamidMaqdisi.BadhlNasaih.MMS00034-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0896AbuHamidMaqdisi/0896AbuHamidMaqdisi.BadhlNasaih/0896AbuHamidMaqdisi.BadhlNasaih.MMS00034-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0896/0896AbuHamidMaqdisi.BadhlNasaih.MMS00034-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0896AbuHamidMaqdisi/0896AbuHamidMaqdisi.BadhlNasaih/0896AbuHamidMaqdisi.BadhlNasaih.MMS00034-ara1",
+      "size_bytes": 484122,
+      "checksum_sha256": "d24986cbab4ef78c10e6e05c35eceff152bfebc27b6bd565d4fa75eda3fe68b7",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

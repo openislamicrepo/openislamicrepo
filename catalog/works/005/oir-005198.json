@@ -1,0 +1,74 @@
+{
+  "id": "oir-005198",
+  "slug": "0852-ibn-hajar-asqalani-kalam-ala-hadith-imraati",
+  "title": {
+    "canonical": "Kalam Ala Hadith Imraati",
+    "ar": "الكلام على حديث إن امرأتي لا ترد يد لامس لابن حجر"
+  },
+  "author": {
+    "canonical": "Ibn Hajar al-Asqalani",
+    "ar": "ابن حجر العسقلاني",
+    "tr": "İbn Hacer el-Askalânî"
+  },
+  "aliases": [
+    "الكلام على حديث امرأتي لا ترد يد لامس"
+  ],
+  "author_death_hijri": 852,
+  "author_death_ce": 1449,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0852IbnHajarCasqalani.KalamCalaHadithImraati.ShamAY0035242-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0852IbnHajarCasqalani/0852IbnHajarCasqalani.KalamCalaHadithImraati/0852IbnHajarCasqalani.KalamCalaHadithImraati.ShamAY0035242-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0852/0852IbnHajarCasqalani.KalamCalaHadithImraati.ShamAY0035242-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0852IbnHajarCasqalani/0852IbnHajarCasqalani.KalamCalaHadithImraati/0852IbnHajarCasqalani.KalamCalaHadithImraati.ShamAY0035242-ara1",
+      "size_bytes": 19195,
+      "checksum_sha256": "b6c06edbcf13ddf686638144f0044d2f015ddb35708494ce5c08228631e08c46",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الدكتور جميل عبد الله عويضة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0852IbnHajarCasqalani.KalamCalaHadithImraati.Shamela0011057-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0852IbnHajarCasqalani/0852IbnHajarCasqalani.KalamCalaHadithImraati/0852IbnHajarCasqalani.KalamCalaHadithImraati.Shamela0011057-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0852/0852IbnHajarCasqalani.KalamCalaHadithImraati.Shamela0011057-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0852IbnHajarCasqalani/0852IbnHajarCasqalani.KalamCalaHadithImraati/0852IbnHajarCasqalani.KalamCalaHadithImraati.Shamela0011057-ara1",
+      "size_bytes": 16953,
+      "checksum_sha256": "541d06d3ec692a7e1df2bf8cb294305e068139df0b690c7734973d11789a529a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "oir-007459",
+  "slug": "1369-muhammad-rida-uthman",
+  "title": {
+    "canonical": "Uthman",
+    "ar": "عثمان بن عفان ذو النورين"
+  },
+  "author": {
+    "canonical": "Muhammad Rida",
+    "ar": "محمد رضا"
+  },
+  "aliases": [],
+  "author_death_hijri": 1369,
+  "author_death_ce": 1950,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1369MuhammadRida.Cuthman.Shamela0000552-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1369MuhammadRida/1369MuhammadRida.Cuthman/1369MuhammadRida.Cuthman.Shamela0000552-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1369/1369MuhammadRida.Cuthman.Shamela0000552-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1369MuhammadRida/1369MuhammadRida.Cuthman/1369MuhammadRida.Cuthman.Shamela0000552-ara1",
+      "size_bytes": 477964,
+      "checksum_sha256": "9969d8aa6a2af5115822b554f369e1ee6acb4c980d66baa2ab36be0d613a489c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "oir-006483",
+  "slug": "1211-kazim-uzri-uzriyya",
+  "title": {
+    "canonical": "Uzriyya",
+    "ar": "الأزرية"
+  },
+  "author": {
+    "canonical": "Kazim Uzri",
+    "ar": "الشيخ كاظم الأزري التميمي"
+  },
+  "aliases": [],
+  "author_death_hijri": 1211,
+  "author_death_ce": 1797,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "sira",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1211KazimUzri.Uzriyya.Shia003751-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1211KazimUzri/1211KazimUzri.Uzriyya/1211KazimUzri.Uzriyya.Shia003751-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1211/1211KazimUzri.Uzriyya.Shia003751-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1211KazimUzri/1211KazimUzri.Uzriyya/1211KazimUzri.Uzriyya.Shia003751-ara1",
+      "size_bytes": 182346,
+      "checksum_sha256": "cf48e4f1c61e2d3d2a19a5f33e044db113d447f5718635d61055411676f98b2a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "تخميس : الشيخ جابر الكاظمي | 1409 - 1989 م"
+    }
+  ]
+}

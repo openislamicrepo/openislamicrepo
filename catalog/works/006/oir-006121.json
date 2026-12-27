@@ -1,0 +1,49 @@
+{
+  "id": "oir-006121",
+  "slug": "1081-khalil-kashani-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "fa": "ديوان"
+  },
+  "author": {
+    "canonical": "Khalil al-Kashani",
+    "fa": "خليل الكاشاني"
+  },
+  "aliases": [],
+  "author_death_hijri": 1081,
+  "author_death_ce": 1670,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1081KhalilKashani.Diwan.AOCP20251117052Vols-per1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1081KhalilKashani/1081KhalilKashani.Diwan/1081KhalilKashani.Diwan.AOCP20251117052Vols-per1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1081/1081KhalilKashani.Diwan.AOCP20251117052Vols-per1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1081KhalilKashani/1081KhalilKashani.Diwan/1081KhalilKashani.Diwan.AOCP20251117052Vols-per1",
+      "size_bytes": 2170456,
+      "checksum_sha256": "c4a874c2c45fb8ea43b05487a346850e1a4694b7cae80cf78c551b68e3d51ea7",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "uncorrected_ocr": true
+    }
+  ]
+}

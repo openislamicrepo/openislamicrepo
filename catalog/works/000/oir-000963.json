@@ -1,0 +1,72 @@
+{
+  "id": "oir-000963",
+  "slug": "0301-abu-bakr-faryabi-ahkam-idayn",
+  "title": {
+    "canonical": "Ahkam Idayn",
+    "ar": "أحكام العيدين"
+  },
+  "author": {
+    "canonical": "Abu Bakr Faryabi",
+    "ar": "أبو بكر جعفر بن محمد بن الحسن بن المستفاض الفريابي"
+  },
+  "aliases": [],
+  "author_death_hijri": 301,
+  "author_death_ce": 914,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0301AbuBakrFaryabi.AhkamCidayn.Shamela0008276-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0301AbuBakrFaryabi/0301AbuBakrFaryabi.AhkamCidayn/0301AbuBakrFaryabi.AhkamCidayn.Shamela0008276-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0301/0301AbuBakrFaryabi.AhkamCidayn.Shamela0008276-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0301AbuBakrFaryabi/0301AbuBakrFaryabi.AhkamCidayn/0301AbuBakrFaryabi.AhkamCidayn.Shamela0008276-ara1",
+      "size_bytes": 89719,
+      "checksum_sha256": "7a57de67e4fb81625dfbdcbcf732961b939900abc46c1f48792d3a3af79611a4",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مساعد سليمان راشد | مكتبة العلوم والحكم - المدينة المنورة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0301AbuBakrFaryabi.AhkamCidayn.JK000844-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0301AbuBakrFaryabi/0301AbuBakrFaryabi.AhkamCidayn/0301AbuBakrFaryabi.AhkamCidayn.JK000844-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0301/0301AbuBakrFaryabi.AhkamCidayn.JK000844-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0301AbuBakrFaryabi/0301AbuBakrFaryabi.AhkamCidayn/0301AbuBakrFaryabi.AhkamCidayn.JK000844-ara1",
+      "size_bytes": 91961,
+      "checksum_sha256": "33db5b10edbc3836a6e1341d4bb384d486fa2a8c67e35ee5dded37f28b9669e2",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مساعد سليمان راشد | المدينة المنورة | 1406 | مكتبة العلوم والحكم"
+    }
+  ]
+}

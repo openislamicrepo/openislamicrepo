@@ -1,0 +1,48 @@
+{
+  "id": "oir-003813",
+  "slug": "0668-ibn-abd-daim-zayn-din-muqaddasi-muntaqa-min-hadith-jassas",
+  "title": {
+    "canonical": "Muntaqa Min Hadith Jassas",
+    "ar": "منتقى من حديث الجصاص والحنائي"
+  },
+  "author": {
+    "canonical": "Ibn Abd Daim Zayn Din Muqaddasi",
+    "ar": "أحمد بن عبد الدائم بن نعمة المقدسي، أبو العباس، زين الدين الحنبلي"
+  },
+  "aliases": [],
+  "author_death_hijri": 668,
+  "author_death_ce": 1270,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0668IbnCabdDaimZaynDinMuqaddasi.MuntaqaMinHadithJassas.Shamela0021703-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0668IbnCabdDaimZaynDinMuqaddasi/0668IbnCabdDaimZaynDinMuqaddasi.MuntaqaMinHadithJassas/0668IbnCabdDaimZaynDinMuqaddasi.MuntaqaMinHadithJassas.Shamela0021703-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0668/0668IbnCabdDaimZaynDinMuqaddasi.MuntaqaMinHadithJassas.Shamela0021703-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0668IbnCabdDaimZaynDinMuqaddasi/0668IbnCabdDaimZaynDinMuqaddasi.MuntaqaMinHadithJassas/0668IbnCabdDaimZaynDinMuqaddasi.MuntaqaMinHadithJassas.Shamela0021703-ara1",
+      "size_bytes": 36890,
+      "checksum_sha256": "36432c9057d71f37354d14ac9b26412a25f3d89e5fc698b02eb89bda2066d0d6",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

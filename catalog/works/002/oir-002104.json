@@ -1,0 +1,71 @@
+{
+  "id": "oir-002104",
+  "slug": "0429-abu-mansur-thaalibi-man-ghaba-anhu-mutrib",
+  "title": {
+    "canonical": "Man Ghaba Anhu Mutrib",
+    "ar": "من غاب عنه المطرب"
+  },
+  "author": {
+    "canonical": "al-Thaalibi",
+    "ar": "الثعالبي"
+  },
+  "aliases": [],
+  "author_death_hijri": 429,
+  "author_death_ce": 1038,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0429AbuMansurThacalibi.ManGhabaCanhuMutrib.Shamela0028115-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0429AbuMansurThacalibi/0429AbuMansurThacalibi.ManGhabaCanhuMutrib/0429AbuMansurThacalibi.ManGhabaCanhuMutrib.Shamela0028115-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0429/0429AbuMansurThacalibi.ManGhabaCanhuMutrib.Shamela0028115-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0429AbuMansurThacalibi/0429AbuMansurThacalibi.ManGhabaCanhuMutrib/0429AbuMansurThacalibi.ManGhabaCanhuMutrib.Shamela0028115-ara1.mARkdown",
+      "size_bytes": 122139,
+      "checksum_sha256": "63bd38636202f8474bbc6d59b869c1374b4e267b83283885145989214a3a68c7",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/29695041 | بيروت | 1309 هـ | المطبعة الأدبية، بيروت"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0429AbuMansurThacalibi.ManGhabaCanhuMutrib.JK010591-ara2",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0429AbuMansurThacalibi/0429AbuMansurThacalibi.ManGhabaCanhuMutrib/0429AbuMansurThacalibi.ManGhabaCanhuMutrib.JK010591-ara2",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0429/0429AbuMansurThacalibi.ManGhabaCanhuMutrib.JK010591-ara2",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0429AbuMansurThacalibi/0429AbuMansurThacalibi.ManGhabaCanhuMutrib/0429AbuMansurThacalibi.ManGhabaCanhuMutrib.JK010591-ara2",
+      "size_bytes": 119051,
+      "checksum_sha256": "d956a4c95f0235eb68f76c1bf40e958105ce0f902abf6ed0e11b41d9ba50a6bc",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

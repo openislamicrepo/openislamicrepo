@@ -1,0 +1,72 @@
+{
+  "id": "oir-006787",
+  "slug": "1307-qannawji-luqtat-ajlan",
+  "title": {
+    "canonical": "Luqtat Ajlan",
+    "ar": "لقطة العجلان مما تمس إلى معرفته حاجة الإنسان"
+  },
+  "author": {
+    "canonical": "Qannawji",
+    "ar": "أبو الطيب محمد صديق خان بن حسن بن علي ابن لطف الله الحسيني البخاري القنوجي"
+  },
+  "aliases": [],
+  "author_death_hijri": 1307,
+  "author_death_ce": 1890,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "bibliography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1307Qannawji.LuqtatCajlan.Shamela0010739-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1307Qannawji/1307Qannawji.LuqtatCajlan/1307Qannawji.LuqtatCajlan.Shamela0010739-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1307/1307Qannawji.LuqtatCajlan.Shamela0010739-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1307Qannawji/1307Qannawji.LuqtatCajlan/1307Qannawji.LuqtatCajlan.Shamela0010739-ara1.completed",
+      "size_bytes": 594193,
+      "checksum_sha256": "a66eee3d69b97e694590fdf73f54eb90cb56542ca3f978a4936f60c86a6f1d11",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/4771456525 | دار الكتب العلمية - بيروت- لبنان"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1307Qannawji.LuqtatCajlan.JK001132-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1307Qannawji/1307Qannawji.LuqtatCajlan/1307Qannawji.LuqtatCajlan.JK001132-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1307/1307Qannawji.LuqtatCajlan.JK001132-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1307Qannawji/1307Qannawji.LuqtatCajlan/1307Qannawji.LuqtatCajlan.JK001132-ara1",
+      "size_bytes": 593867,
+      "checksum_sha256": "27011f5147f91b241d01d56d4916f55c6c0ffdd53abe6ff03c292e6bdccb610c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "بيروت- لبنان | 1405-1985 | دار الكتب العلمية"
+    }
+  ]
+}

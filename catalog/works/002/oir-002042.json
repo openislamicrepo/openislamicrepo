@@ -1,0 +1,48 @@
+{
+  "id": "oir-002042",
+  "slug": "0425-abu-hasan-shayzari-buldan",
+  "title": {
+    "canonical": "Buldan"
+  },
+  "author": {
+    "canonical": "Abu al-Hasan al-Shayzari",
+    "ar": "أبو الحسن الشيزري"
+  },
+  "aliases": [],
+  "author_death_hijri": 425,
+  "author_death_ce": 1034,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "science",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0425AbuHasanShayzari.Buldan.Kraken220803163310-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0425AbuHasanShayzari/0425AbuHasanShayzari.Buldan/0425AbuHasanShayzari.Buldan.Kraken220803163310-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0425/0425AbuHasanShayzari.Buldan.Kraken220803163310-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0425AbuHasanShayzari/0425AbuHasanShayzari.Buldan/0425AbuHasanShayzari.Buldan.Kraken220803163310-ara1",
+      "size_bytes": 783979,
+      "checksum_sha256": "d0044478ded2f0fa904af089c1a1e085e08aefa5b4ccc8aa0f033ceac402032d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "uncorrected_ocr": true
+    }
+  ]
+}

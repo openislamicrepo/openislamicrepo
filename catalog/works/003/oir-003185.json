@@ -1,0 +1,72 @@
+{
+  "id": "oir-003185",
+  "slug": "0588-ibn-shahr-ashub-manaqib-al-abi-talib",
+  "title": {
+    "canonical": "Manaqib Al Abi Talib",
+    "ar": "مناقب آل أبي طالب"
+  },
+  "author": {
+    "canonical": "Ibn Shahr Ashub",
+    "ar": "ابن شهر آشوب المازندراني"
+  },
+  "aliases": [],
+  "author_death_hijri": 588,
+  "author_death_ce": 1192,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0588IbnShahrAshub.ManaqibAlAbiTalib.Shia001349Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0588IbnShahrAshub/0588IbnShahrAshub.ManaqibAlAbiTalib/0588IbnShahrAshub.ManaqibAlAbiTalib.Shia001349Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0588/0588IbnShahrAshub.ManaqibAlAbiTalib.Shia001349Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0588IbnShahrAshub/0588IbnShahrAshub.ManaqibAlAbiTalib/0588IbnShahrAshub.ManaqibAlAbiTalib.Shia001349Vols-ara1",
+      "size_bytes": 4043051,
+      "checksum_sha256": "9d0236775859f62d5589e507edfc70d9f6c667894af746b05606f63ccda3c10e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "تصحيح وشرح ومقابلة : لجنة من أساتذة النجف الأشرف | 1376 - 1956 م"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0588IbnShahrAshub.ManaqibAlAbiTalib.Masaha003007Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0588IbnShahrAshub/0588IbnShahrAshub.ManaqibAlAbiTalib/0588IbnShahrAshub.ManaqibAlAbiTalib.Masaha003007Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0588/0588IbnShahrAshub.ManaqibAlAbiTalib.Masaha003007Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0588IbnShahrAshub/0588IbnShahrAshub.ManaqibAlAbiTalib/0588IbnShahrAshub.ManaqibAlAbiTalib.Masaha003007Vols-ara1",
+      "size_bytes": 4002874,
+      "checksum_sha256": "aa9de035b7b75f1d0cc72e34be1f889df9c164bd81b2176fc13860b77452a161",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مؤسسة انتشارات علامه"
+    }
+  ]
+}

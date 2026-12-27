@@ -1,0 +1,48 @@
+{
+  "id": "oir-007476",
+  "slug": "1370-salim-qabin-tarikh-al-rumanuf",
+  "title": {
+    "canonical": "Tarikh Al Rumanuf",
+    "ar": "تاريخ آل رومانوف"
+  },
+  "author": {
+    "canonical": "Salim Qabin",
+    "ar": "سليم قبعين"
+  },
+  "aliases": [],
+  "author_death_hijri": 1370,
+  "author_death_ce": 1951,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1370SalimQabcin.TarikhAlRumanuf.Hindawi084857157-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1370SalimQabcin/1370SalimQabcin.TarikhAlRumanuf/1370SalimQabcin.TarikhAlRumanuf.Hindawi084857157-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1370/1370SalimQabcin.TarikhAlRumanuf.Hindawi084857157-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1370SalimQabcin/1370SalimQabcin.TarikhAlRumanuf/1370SalimQabcin.TarikhAlRumanuf.Hindawi084857157-ara1",
+      "size_bytes": 146146,
+      "checksum_sha256": "e196530eb8d32fe1c9b676e937799f45868d1a55744d06c6d8ebf3d042ba2edc",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

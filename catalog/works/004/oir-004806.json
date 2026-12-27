@@ -1,0 +1,74 @@
+{
+  "id": "oir-004806",
+  "slug": "0791-ibn-umar-halabi-hamawi-qawaid-wa-isharat",
+  "title": {
+    "canonical": "Qawaid Wa Isharat",
+    "ar": "أصول القراءات"
+  },
+  "author": {
+    "canonical": "Ibn Umar Halabi Hamawi",
+    "ar": "أحمد بن عمر بن محمد بن أبي الرضا الحموي أبو العباس"
+  },
+  "aliases": [
+    "القواعد والإشارات في أصول القراءات"
+  ],
+  "author_death_hijri": 791,
+  "author_death_ce": 1389,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "ulum-al-quran",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0791IbnCumarHalabiHamawi.QawacidWaIsharat.JK000886-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0791IbnCumarHalabiHamawi/0791IbnCumarHalabiHamawi.QawacidWaIsharat/0791IbnCumarHalabiHamawi.QawacidWaIsharat.JK000886-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0791/0791IbnCumarHalabiHamawi.QawacidWaIsharat.JK000886-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0791IbnCumarHalabiHamawi/0791IbnCumarHalabiHamawi.QawacidWaIsharat/0791IbnCumarHalabiHamawi.QawacidWaIsharat.JK000886-ara1",
+      "size_bytes": 28871,
+      "checksum_sha256": "4576d56a43b163f28f92ef1e61a6eed8896d43a4aa0c81fe98ce1ce4cf55566f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. عبد الكريم محمد الحسن بكار | دمشق | 1406 | دار القلم"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0791IbnCumarHalabiHamawi.QawacidWaIsharat.Shamela0009597-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0791IbnCumarHalabiHamawi/0791IbnCumarHalabiHamawi.QawacidWaIsharat/0791IbnCumarHalabiHamawi.QawacidWaIsharat.Shamela0009597-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0791/0791IbnCumarHalabiHamawi.QawacidWaIsharat.Shamela0009597-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0791IbnCumarHalabiHamawi/0791IbnCumarHalabiHamawi.QawacidWaIsharat/0791IbnCumarHalabiHamawi.QawacidWaIsharat.Shamela0009597-ara1",
+      "size_bytes": 29761,
+      "checksum_sha256": "f9d6c0e901d434569ec34eebc87560cbb8eaf415064bb150d689a32a1c2bc852",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الدكتور عبد الكريم بن محمد الحسن بكار | دار القلم، دمشق"
+    }
+  ]
+}

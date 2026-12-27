@@ -1,0 +1,74 @@
+{
+  "id": "oir-000342",
+  "slug": "0219-abu-nuaym-ibn-dukayn-salat",
+  "title": {
+    "canonical": "Salat",
+    "ar": "كتاب الصلاة"
+  },
+  "author": {
+    "canonical": "Abu Nuaym Ibn Dukayn",
+    "ar": "أبي نعيم الفضل بن دكين"
+  },
+  "aliases": [
+    "الصلاة"
+  ],
+  "author_death_hijri": 219,
+  "author_death_ce": 834,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0219AbuNucaymIbnDukayn.Salat.JK009197-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0219AbuNucaymIbnDukayn/0219AbuNucaymIbnDukayn.Salat/0219AbuNucaymIbnDukayn.Salat.JK009197-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0219/0219AbuNucaymIbnDukayn.Salat.JK009197-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0219AbuNucaymIbnDukayn/0219AbuNucaymIbnDukayn.Salat/0219AbuNucaymIbnDukayn.Salat.JK009197-ara1",
+      "size_bytes": 83764,
+      "checksum_sha256": "93b2d3cdf925567164270a384d0fc619fffd15e25092e5fb242f35086c328ccf",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "صلاح بن عايض الشلاحي | المدينة / السعودية | 1417هـ - 1996م | مكتبة الغرباء الأثرية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0219AbuNucaymIbnDukayn.Salat.Shamela0009644-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0219AbuNucaymIbnDukayn/0219AbuNucaymIbnDukayn.Salat/0219AbuNucaymIbnDukayn.Salat.Shamela0009644-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0219/0219AbuNucaymIbnDukayn.Salat.Shamela0009644-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0219AbuNucaymIbnDukayn/0219AbuNucaymIbnDukayn.Salat/0219AbuNucaymIbnDukayn.Salat.Shamela0009644-ara1",
+      "size_bytes": 89421,
+      "checksum_sha256": "5d363f0ff451dca7630e7e6b6874f9c47a81ff23863767cc99ace1a7aae9bdd3",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "صلاح بن عايض الشلاحي | مكتبة الغرباء الأثرية - المدينة / السعودية"
+    }
+  ]
+}

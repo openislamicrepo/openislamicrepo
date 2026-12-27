@@ -1,0 +1,49 @@
+{
+  "id": "oir-002226",
+  "slug": "0441-ibn-muhammad-atiqi-takhrij",
+  "title": {
+    "canonical": "Takhrij",
+    "ar": "التخريج لصحيح الحديث"
+  },
+  "author": {
+    "canonical": "Ibn Muhammad Atiqi",
+    "ar": "أحمد بن محمد بن أحمد بن محمد بن منصور أبو الحسن المجهز المعروف بالعتيقي"
+  },
+  "aliases": [],
+  "author_death_hijri": 441,
+  "author_death_ce": 1049,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0441IbnMuhammadCatiqi.Takhrij.Shamela0022334-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0441IbnMuhammadCatiqi/0441IbnMuhammadCatiqi.Takhrij/0441IbnMuhammadCatiqi.Takhrij.Shamela0022334-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0441/0441IbnMuhammadCatiqi.Takhrij.Shamela0022334-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0441IbnMuhammadCatiqi/0441IbnMuhammadCatiqi.Takhrij/0441IbnMuhammadCatiqi.Takhrij.Shamela0022334-ara1",
+      "size_bytes": 50327,
+      "checksum_sha256": "c7693bc56f34894d3278a9481bfab68afcc11122047ab5bb615e8f04043cf5ec",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أبي عبد الباري رضا بوشامة الجزائري | دار بن حزم للنشر والتوزيع، الرياض"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "oir-006297",
+  "slug": "1147-abd-allah-sanani-tarikh-yaman",
+  "title": {
+    "canonical": "Tarikh Yaman",
+    "ar": "تاريخ اليمن ظلال القرن الحادي عشر الهجري- السابع عشر الميلادي/ تاريخ طبق الحلوى وصحاف المن والسلوى"
+  },
+  "author": {
+    "canonical": "Abd Allah Sanani",
+    "ar": "عبد الله بن علي بن محمد بن عبد الإله بن أحمد بن الوزير الصنعاني"
+  },
+  "aliases": [
+    "تاريخ اليمن خلال القرن الحادي عشر الهجري- السابع عشر الميلادي/ تاريخ طبق الحلوى وصحاف المن والسلوى"
+  ],
+  "author_death_hijri": 1147,
+  "author_death_ce": 1734,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1147CabdAllahSancani.TarikhYaman.JK001483-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1147CabdAllahSancani/1147CabdAllahSancani.TarikhYaman/1147CabdAllahSancani.TarikhYaman.JK001483-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1147/1147CabdAllahSancani.TarikhYaman.JK001483-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1147CabdAllahSancani/1147CabdAllahSancani.TarikhYaman/1147CabdAllahSancani.TarikhYaman.JK001483-ara1",
+      "size_bytes": 686218,
+      "checksum_sha256": "a7caaf0bfe00073b97d61de0e3aebf73e4671eb194dd2375add5f72ad058d2db",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد عبد الرحيم جازم | بيروت | 1405/ 1985م | دار المسيرة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1147CabdAllahSancani.TarikhYaman.Shamela0006640-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1147CabdAllahSancani/1147CabdAllahSancani.TarikhYaman/1147CabdAllahSancani.TarikhYaman.Shamela0006640-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1147/1147CabdAllahSancani.TarikhYaman.Shamela0006640-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1147CabdAllahSancani/1147CabdAllahSancani.TarikhYaman/1147CabdAllahSancani.TarikhYaman.Shamela0006640-ara1",
+      "size_bytes": 686536,
+      "checksum_sha256": "d70093e21aee1416a82d58a76f3bde8059264d8b2bba6b06c5c6bc15767b5414",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد عبد الرحيم جازم | دار المسيرة - بيروت"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "oir-001360",
+  "slug": "0352-ibn-ahmad-kufi-istighatha",
+  "title": {
+    "canonical": "Istighatha",
+    "ar": "الاستغاثة"
+  },
+  "author": {
+    "canonical": "Ibn Ahmad Kufi",
+    "ar": "أبو القاسم الكوفي"
+  },
+  "aliases": [],
+  "author_death_hijri": 352,
+  "author_death_ce": 963,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "sira",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0352IbnAhmadKufi.Istighatha.Shia003684Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0352IbnAhmadKufi/0352IbnAhmadKufi.Istighatha/0352IbnAhmadKufi.Istighatha.Shia003684Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0352/0352IbnAhmadKufi.Istighatha.Shia003684Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0352IbnAhmadKufi/0352IbnAhmadKufi.Istighatha/0352IbnAhmadKufi.Istighatha.Shia003684Vols-ara1",
+      "size_bytes": 367096,
+      "checksum_sha256": "fb60e4599e065e285b7dc13e601568752eb1eae441f10479e84dafcf1b634c76",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

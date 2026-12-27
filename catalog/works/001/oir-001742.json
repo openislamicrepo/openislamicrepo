@@ -1,0 +1,71 @@
+{
+  "id": "oir-001742",
+  "slug": "0392-ibn-abd-aziz-jurjani-wisata",
+  "title": {
+    "canonical": "Wisata",
+    "ar": "الوساطة بين المتنبي وخصومه"
+  },
+  "author": {
+    "canonical": "Ibn Abd Aziz Jurjani",
+    "ar": "أبو الحسن علي بن عبد العزير القاضي الجرجاني"
+  },
+  "aliases": [],
+  "author_death_hijri": 392,
+  "author_death_ce": 1002,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0392IbnCabdCazizJurjani.Wisata.JK010638-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0392IbnCabdCazizJurjani/0392IbnCabdCazizJurjani.Wisata/0392IbnCabdCazizJurjani.Wisata.JK010638-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0392/0392IbnCabdCazizJurjani.Wisata.JK010638-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0392IbnCabdCazizJurjani/0392IbnCabdCazizJurjani.Wisata/0392IbnCabdCazizJurjani.Wisata.JK010638-ara1",
+      "size_bytes": 603657,
+      "checksum_sha256": "eb98e2a2049adcdb8863d040058082820d76f82ed37d1a8ada800af72824968a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0392IbnCabdCazizJurjani.Wisata.Shamela0000489-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0392IbnCabdCazizJurjani/0392IbnCabdCazizJurjani.Wisata/0392IbnCabdCazizJurjani.Wisata.Shamela0000489-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0392/0392IbnCabdCazizJurjani.Wisata.Shamela0000489-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0392IbnCabdCazizJurjani/0392IbnCabdCazizJurjani.Wisata/0392IbnCabdCazizJurjani.Wisata.Shamela0000489-ara1",
+      "size_bytes": 609124,
+      "checksum_sha256": "c07fe430f3882589fd08f22df7f88a1bb39fabd5ee5b789b6fb75e0f8116a5a6",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد أبو الفضل إبراهيم، علي محمد البجاوي | مطبعة عيسى البابي الحلبي وشركاه"
+    }
+  ]
+}

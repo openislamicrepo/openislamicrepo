@@ -1,0 +1,48 @@
+{
+  "id": "oir-007429",
+  "slug": "1368-ibrahim-ramzi-azza-bint-khalifa",
+  "title": {
+    "canonical": "Azza Bint Khalifa",
+    "ar": "عزة بنت الخليفة: رواية تمثيلية ذات فصل واحد"
+  },
+  "author": {
+    "canonical": "Ibrahim Ramzi",
+    "ar": "إبراهيم رمزي"
+  },
+  "aliases": [],
+  "author_death_hijri": 1368,
+  "author_death_ce": 1949,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1368IbrahimRamzi.CazzaBintKhalifa.Hindawi097425906-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1368IbrahimRamzi/1368IbrahimRamzi.CazzaBintKhalifa/1368IbrahimRamzi.CazzaBintKhalifa.Hindawi097425906-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1368/1368IbrahimRamzi.CazzaBintKhalifa.Hindawi097425906-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1368IbrahimRamzi/1368IbrahimRamzi.CazzaBintKhalifa/1368IbrahimRamzi.CazzaBintKhalifa.Hindawi097425906-ara1",
+      "size_bytes": 80474,
+      "checksum_sha256": "aca2fd07de2f243c0a30591cb398a3857773cf35e5f89954a586d14b7de0875d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

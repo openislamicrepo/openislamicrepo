@@ -1,0 +1,50 @@
+{
+  "id": "oir-004805",
+  "slug": "0790-ibn-musa-gharnati-shatibi-sharh-alfiyyat-ibn-malik",
+  "title": {
+    "canonical": "Sharh Alfiyyat Ibn Malik",
+    "ar": "شرح ألفية ابن مالك للشاطبي = المقاصد الشافية"
+  },
+  "author": {
+    "canonical": "Abu Ishaq al-Shatibi",
+    "ar": "أبو إسحاق الشاطبي",
+    "tr": "Ebû İshâk eş-Şâtıbî"
+  },
+  "aliases": [],
+  "author_death_hijri": 790,
+  "author_death_ce": 1388,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "grammar",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0790IbnMusaGharnatiShatibi.SharhAlfiyyatIbnMalik.Sham19Y0020562-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0790IbnMusaGharnatiShatibi/0790IbnMusaGharnatiShatibi.SharhAlfiyyatIbnMalik/0790IbnMusaGharnatiShatibi.SharhAlfiyyatIbnMalik.Sham19Y0020562-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0790/0790IbnMusaGharnatiShatibi.SharhAlfiyyatIbnMalik.Sham19Y0020562-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0790IbnMusaGharnatiShatibi/0790IbnMusaGharnatiShatibi.SharhAlfiyyatIbnMalik/0790IbnMusaGharnatiShatibi.SharhAlfiyyatIbnMalik.Sham19Y0020562-ara1",
+      "size_bytes": 9192994,
+      "checksum_sha256": "6a6a1061420c7090dbc277d5272c3f59802a783a7dc7597b1f9e5fdeb1631933",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مجموعة محققين وهم: | الأولى، 1428 ه - 2007 م. | معهد البحوث العلمية وإحياء التراث الإسلامي بجامعة أم القرى - مكة المكرمة"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "oir-005486",
+  "slug": "0911-samhudi-khulasat-wafa",
+  "title": {
+    "canonical": "Khulasat Wafa",
+    "ar": "خلاصة الوفا بأخبار دار المصطفى"
+  },
+  "author": {
+    "canonical": "Samhudi",
+    "ar": "علي بن عبد الله بن أحمد الحسني السمهودي"
+  },
+  "aliases": [],
+  "author_death_hijri": 911,
+  "author_death_ce": 1505,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "sira",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0911Samhudi.KhulasatWafa.Shamela0031372-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0911Samhudi/0911Samhudi.KhulasatWafa/0911Samhudi.KhulasatWafa.Shamela0031372-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0911/0911Samhudi.KhulasatWafa.Shamela0031372-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0911Samhudi/0911Samhudi.KhulasatWafa/0911Samhudi.KhulasatWafa.Shamela0031372-ara1.completed",
+      "size_bytes": 1612443,
+      "checksum_sha256": "0db843203eded000262e59d70a90f33c69157b308bb8496ec8d3ed41309c62cc",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/4770178386 | د/ محمد الأمين محمد محمود أحمد الجكيني"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0911Samhudi.KhulasatWafa.JK010420-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0911Samhudi/0911Samhudi.KhulasatWafa/0911Samhudi.KhulasatWafa.JK010420-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0911/0911Samhudi.KhulasatWafa.JK010420-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0911Samhudi/0911Samhudi.KhulasatWafa/0911Samhudi.KhulasatWafa.JK010420-ara1",
+      "size_bytes": 1854965,
+      "checksum_sha256": "51dd48b7839a643f4799589878db277bd38e0bc478145069e130750fab5c425c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

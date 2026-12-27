@@ -1,0 +1,49 @@
+{
+  "id": "oir-005753",
+  "slug": "0956-ibn-umar-shams-din-safiri-majalis-waziyya",
+  "title": {
+    "canonical": "Majalis Waziyya",
+    "ar": "المجالس الوعظية في شرح أحاديث خير البرية صلى الله عليه وسلم من صحيح الإمام البخاري"
+  },
+  "author": {
+    "canonical": "Ibn Umar Shams Din Safiri",
+    "ar": "شمس الدين محمد بن عمر بن أحمد السفيري الشافعي"
+  },
+  "aliases": [],
+  "author_death_hijri": 956,
+  "author_death_ce": 1549,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith-commentary",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0956IbnCumarShamsDinSafiri.MajalisWacziyya.Shamela0009823-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0956IbnCumarShamsDinSafiri/0956IbnCumarShamsDinSafiri.MajalisWacziyya/0956IbnCumarShamsDinSafiri.MajalisWacziyya.Shamela0009823-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0956/0956IbnCumarShamsDinSafiri.MajalisWacziyya.Shamela0009823-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0956IbnCumarShamsDinSafiri/0956IbnCumarShamsDinSafiri.MajalisWacziyya/0956IbnCumarShamsDinSafiri.MajalisWacziyya.Shamela0009823-ara1",
+      "size_bytes": 1987224,
+      "checksum_sha256": "233bbd627e0b63ac6b5ca9cf794e54c06be0594263c55debfd06a4cdac8f0bdb",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أحمد فتحي عبد الرحمن | دار الكتب العلمية، بيروت - لبنان"
+    }
+  ]
+}

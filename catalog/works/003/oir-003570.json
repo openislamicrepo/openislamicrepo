@@ -1,0 +1,50 @@
+{
+  "id": "oir-003570",
+  "slug": "0636-ibn-askar-takmila",
+  "title": {
+    "canonical": "Takmila",
+    "ar": "التكملة والاتمام لكتاب التعريف والاعلام فيما أبهم من القرآن"
+  },
+  "author": {
+    "canonical": "Ibn al-Askar",
+    "ar": "ابن العسكر"
+  },
+  "aliases": [],
+  "author_death_hijri": 636,
+  "author_death_ce": 1239,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "ulum-al-quran",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0636IbnCaskar.Takmila.AOCP2023090608-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0636IbnCaskar/0636IbnCaskar.Takmila/0636IbnCaskar.Takmila.AOCP2023090608-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0636/0636IbnCaskar.Takmila.AOCP2023090608-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0636IbnCaskar/0636IbnCaskar.Takmila/0636IbnCaskar.Takmila.AOCP2023090608-ara1",
+      "size_bytes": 423094,
+      "checksum_sha256": "0102b1301bcb4245545221a93cccda0cb0b5ccad8463a9b4ed3bbffc2510b209",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://www.worldcat.org/title/4770518912",
+      "uncorrected_ocr": true
+    }
+  ]
+}

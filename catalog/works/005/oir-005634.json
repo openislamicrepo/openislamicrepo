@@ -1,0 +1,74 @@
+{
+  "id": "oir-005634",
+  "slug": "0918-bafadl-hadrami-muqaddima-hadramiyya",
+  "title": {
+    "canonical": "Muqaddima Hadramiyya",
+    "ar": "المقدمة الحضرمية"
+  },
+  "author": {
+    "canonical": "Bafadl Hadrami",
+    "ar": "الحضرمي"
+  },
+  "aliases": [
+    "المقدمة الحضرمية (مسائل التعليم)"
+  ],
+  "author_death_hijri": 918,
+  "author_death_ce": 1512,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0918BafadlHadrami.MuqaddimaHadramiyya.JK000243-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0918BafadlHadrami/0918BafadlHadrami.MuqaddimaHadramiyya/0918BafadlHadrami.MuqaddimaHadramiyya.JK000243-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0918/0918BafadlHadrami.MuqaddimaHadramiyya.JK000243-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0918BafadlHadrami/0918BafadlHadrami.MuqaddimaHadramiyya/0918BafadlHadrami.MuqaddimaHadramiyya.JK000243-ara1",
+      "size_bytes": 128499,
+      "checksum_sha256": "d9e39a9a22b834d108f6ed6f2f9b60c3f6775ceb7546c7a8e298d4604ae6e70a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "ماجد الحموي | دمشق | 1413 | الدار المتحدة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0918BafadlHadrami.MuqaddimaHadramiyya.Shamela0006125-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0918BafadlHadrami/0918BafadlHadrami.MuqaddimaHadramiyya/0918BafadlHadrami.MuqaddimaHadramiyya.Shamela0006125-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0918/0918BafadlHadrami.MuqaddimaHadramiyya.Shamela0006125-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0918BafadlHadrami/0918BafadlHadrami.MuqaddimaHadramiyya/0918BafadlHadrami.MuqaddimaHadramiyya.Shamela0006125-ara1",
+      "size_bytes": 129806,
+      "checksum_sha256": "1f2dee98e31f7a2df79c40b3f7990389e6030fd94fc4eb1a3e9d27536cb27149",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "ماجد الحموي | الدار المتحدة - دمشق"
+    }
+  ]
+}

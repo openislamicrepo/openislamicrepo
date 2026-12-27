@@ -1,0 +1,49 @@
+{
+  "id": "oir-001136",
+  "slug": "0321-ibn-durayd-azdi-mujtana",
+  "title": {
+    "canonical": "Mujtana",
+    "ar": "المجتنى"
+  },
+  "author": {
+    "canonical": "Ibn Durayd al-Azdi",
+    "ar": "ابن دريد الأزدي"
+  },
+  "aliases": [],
+  "author_death_hijri": 321,
+  "author_death_ce": 933,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0321IbnDuraydAzdi.Mujtana.Sham19Y0013665-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0321IbnDuraydAzdi/0321IbnDuraydAzdi.Mujtana/0321IbnDuraydAzdi.Mujtana.Sham19Y0013665-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0321/0321IbnDuraydAzdi.Mujtana.Sham19Y0013665-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0321IbnDuraydAzdi/0321IbnDuraydAzdi.Mujtana/0321IbnDuraydAzdi.Mujtana.Sham19Y0013665-ara1",
+      "size_bytes": 153382,
+      "checksum_sha256": "0139bde3f713a1315c5c52191567ba52c76b86d691e675f6a3f12e98036e904c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دائرة المعارف العثمانية"
+    }
+  ]
+}

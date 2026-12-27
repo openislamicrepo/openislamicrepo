@@ -1,0 +1,71 @@
+{
+  "id": "oir-006833",
+  "slug": "1317-khayr-din-alusi-jala-aynayn",
+  "title": {
+    "canonical": "Jala Aynayn",
+    "ar": "جلاء العينين في محاكمة الأحمدين"
+  },
+  "author": {
+    "canonical": "Khayr Din Alusi",
+    "ar": "نعمان بن محمود بن عبد الله، أبو البركات خير الدين، الآلوسي"
+  },
+  "aliases": [],
+  "author_death_hijri": 1317,
+  "author_death_ce": 1899,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "science",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1317KhayrDinAlusi.JalaCaynayn.Shamela0009943-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1317KhayrDinAlusi/1317KhayrDinAlusi.JalaCaynayn/1317KhayrDinAlusi.JalaCaynayn.Shamela0009943-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1317/1317KhayrDinAlusi.JalaCaynayn.Shamela0009943-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1317KhayrDinAlusi/1317KhayrDinAlusi.JalaCaynayn/1317KhayrDinAlusi.JalaCaynayn.Shamela0009943-ara1",
+      "size_bytes": 1565682,
+      "checksum_sha256": "a50b16a0fae515fba33dd1c011f3331098fa3567b3b966b08f5de759036bfd57",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "1401 هـ - 1981 م | مطبعة المدني"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1317KhayrDinAlusi.JalaCaynayn.Zaydiyya0000379-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1317KhayrDinAlusi/1317KhayrDinAlusi.JalaCaynayn/1317KhayrDinAlusi.JalaCaynayn.Zaydiyya0000379-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1317/1317KhayrDinAlusi.JalaCaynayn.Zaydiyya0000379-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1317KhayrDinAlusi/1317KhayrDinAlusi.JalaCaynayn/1317KhayrDinAlusi.JalaCaynayn.Zaydiyya0000379-ara1",
+      "size_bytes": 1606394,
+      "checksum_sha256": "386d38b592bd545f0b2e6c492376cfc0140dfe75caadf7232647068a333b5132",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

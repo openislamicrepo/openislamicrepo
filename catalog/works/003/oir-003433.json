@@ -1,0 +1,72 @@
+{
+  "id": "oir-003433",
+  "slug": "0616-muhibb-din-ukbari-tibyan-fi-irab-quran",
+  "title": {
+    "canonical": "Tibyan Fi Irab Quran",
+    "ar": "التبيان في إعراب القرآن"
+  },
+  "author": {
+    "canonical": "Muhibb al-Din al-Ukbari",
+    "ar": "محب الدين العكبري"
+  },
+  "aliases": [],
+  "author_death_hijri": 616,
+  "author_death_ce": 1219,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "grammar",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0616MuhibbDinCukbari.TibyanFiIcrabQuran.JK001420-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0616MuhibbDinCukbari/0616MuhibbDinCukbari.TibyanFiIcrabQuran/0616MuhibbDinCukbari.TibyanFiIcrabQuran.JK001420-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0616/0616MuhibbDinCukbari.TibyanFiIcrabQuran.JK001420-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0616MuhibbDinCukbari/0616MuhibbDinCukbari.TibyanFiIcrabQuran/0616MuhibbDinCukbari.TibyanFiIcrabQuran.JK001420-ara1",
+      "size_bytes": 2440560,
+      "checksum_sha256": "28521829b49edd7947e89f679b4e9afc3d3941a15e55ccbbd14e55f3cc6a6b06",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "علي محمد البجاوي | عيسى البابي الحلبي وشركاه"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0616MuhibbDinCukbari.TibyanFiIcrabQuran.Shamela0022928-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0616MuhibbDinCukbari/0616MuhibbDinCukbari.TibyanFiIcrabQuran/0616MuhibbDinCukbari.TibyanFiIcrabQuran.Shamela0022928-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0616/0616MuhibbDinCukbari.TibyanFiIcrabQuran.Shamela0022928-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0616MuhibbDinCukbari/0616MuhibbDinCukbari.TibyanFiIcrabQuran/0616MuhibbDinCukbari.TibyanFiIcrabQuran.Shamela0022928-ara1",
+      "size_bytes": 2535525,
+      "checksum_sha256": "5a6fa8cca71cea3c1592f25e18cb49ab5efe1bbfa56345dfb41f35cafcadbb50",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "علي محمد البجاوي | عيسى البابي الحلبي وشركاه"
+    }
+  ]
+}

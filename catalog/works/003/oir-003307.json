@@ -1,0 +1,48 @@
+{
+  "id": "oir-003307",
+  "slug": "0599-ibn-hasan-abdi-juz",
+  "title": {
+    "canonical": "Juz",
+    "ar": "جزء العبدي"
+  },
+  "author": {
+    "canonical": "Ibn Hasan Abdi",
+    "ar": "علي بن الحسن بن إسماعيل العبدي، من بني عبد القيس، أبو الحسن"
+  },
+  "aliases": [],
+  "author_death_hijri": 599,
+  "author_death_ce": 1203,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0599IbnHasanCabdi.Juz.Shamela0030731-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0599IbnHasanCabdi/0599IbnHasanCabdi.Juz/0599IbnHasanCabdi.Juz.Shamela0030731-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0599/0599IbnHasanCabdi.Juz.Shamela0030731-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0599IbnHasanCabdi/0599IbnHasanCabdi.Juz/0599IbnHasanCabdi.Juz.Shamela0030731-ara1",
+      "size_bytes": 57882,
+      "checksum_sha256": "44619f98ca73dc284507f51927a025f4fb15c22cba9790e996a94d34662ee581",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

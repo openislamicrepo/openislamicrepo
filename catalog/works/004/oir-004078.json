@@ -1,0 +1,49 @@
+{
+  "id": "oir-004078",
+  "slug": "0710-qutb-shirazi-fi-bayan-haja-ila-tibb",
+  "title": {
+    "canonical": "Fi Bayan Haja Ila Tibb",
+    "ar": "في بيان الحاجة"
+  },
+  "author": {
+    "canonical": "Qutb al-Din al-Shirazi",
+    "ar": "قطب الدين الشيرازي"
+  },
+  "aliases": [],
+  "author_death_hijri": 710,
+  "author_death_ce": 1310,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "science",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0710QutbShirazi.FiBayanHajaIlaTibb.AOCP20251104079-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0710QutbShirazi/0710QutbShirazi.FiBayanHajaIlaTibb/0710QutbShirazi.FiBayanHajaIlaTibb.AOCP20251104079-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0710/0710QutbShirazi.FiBayanHajaIlaTibb.AOCP20251104079-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0710QutbShirazi/0710QutbShirazi.FiBayanHajaIlaTibb/0710QutbShirazi.FiBayanHajaIlaTibb.AOCP20251104079-ara1",
+      "size_bytes": 200674,
+      "checksum_sha256": "2e9414069bebfee75da941ac31dd3101d088550657f2046472f2c7377353c62f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "uncorrected_ocr": true
+    }
+  ]
+}

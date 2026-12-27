@@ -1,0 +1,71 @@
+{
+  "id": "oir-005866",
+  "slug": "0986-ibn-ali-fattani-tadhkirat-mawduat",
+  "title": {
+    "canonical": "Tadhkirat Mawduat",
+    "ar": "تذكرة الموضوعات"
+  },
+  "author": {
+    "canonical": "Ibn Ali Fattani",
+    "ar": "جمال الدين، محمد طاهر بن علي الصديقي الهندي الفتني الكجراتي"
+  },
+  "aliases": [],
+  "author_death_hijri": 986,
+  "author_death_ce": 1578,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "science",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0986IbnCaliFattani.TadhkiratMawducat.Shamela0012738-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0986IbnCaliFattani/0986IbnCaliFattani.TadhkiratMawducat/0986IbnCaliFattani.TadhkiratMawducat.Shamela0012738-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0986/0986IbnCaliFattani.TadhkiratMawducat.Shamela0012738-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0986IbnCaliFattani/0986IbnCaliFattani.TadhkiratMawducat/0986IbnCaliFattani.TadhkiratMawducat.Shamela0012738-ara1",
+      "size_bytes": 671071,
+      "checksum_sha256": "5a7497c4b45835a20838aba22b612f571ae876202e7381140da1419ad1ac9b07",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "إدارة الطباعة المنيرية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0986IbnCaliFattani.TadhkiratMawducat.Shia002281-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0986IbnCaliFattani/0986IbnCaliFattani.TadhkiratMawducat/0986IbnCaliFattani.TadhkiratMawducat.Shia002281-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0986/0986IbnCaliFattani.TadhkiratMawducat.Shia002281-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0986IbnCaliFattani/0986IbnCaliFattani.TadhkiratMawducat/0986IbnCaliFattani.TadhkiratMawducat.Shia002281-ara1",
+      "size_bytes": 644911,
+      "checksum_sha256": "99f22907781d04b6fc5a1f949e18ecc2114add16d3874c82a1a3fb721555e47f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

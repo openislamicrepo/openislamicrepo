@@ -1,0 +1,49 @@
+{
+  "id": "oir-003549",
+  "slug": "0632-abu-hafs-suhrawardi-mashyakha",
+  "title": {
+    "canonical": "Mashyakha",
+    "ar": "مشيخة السهروردي"
+  },
+  "author": {
+    "canonical": "Abu Hafs al-Suhrawardi",
+    "ar": "أبو حفص السهراوردي"
+  },
+  "aliases": [],
+  "author_death_hijri": 632,
+  "author_death_ce": 1235,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0632AbuHafsSuhrawardi.Mashyakha.Shamela0026473-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0632AbuHafsSuhrawardi/0632AbuHafsSuhrawardi.Mashyakha/0632AbuHafsSuhrawardi.Mashyakha.Shamela0026473-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0632/0632AbuHafsSuhrawardi.Mashyakha.Shamela0026473-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0632AbuHafsSuhrawardi/0632AbuHafsSuhrawardi.Mashyakha/0632AbuHafsSuhrawardi.Mashyakha.Shamela0026473-ara1.completed",
+      "size_bytes": 56135,
+      "checksum_sha256": "2dc6bc4020a654ef84e4eaa0fea01d9a505f9061f4d1ea576a36656a0fe20762",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/862541896 | عامر حسن صبري | مؤسسة الريان [طبع ضمن مجموع فيه ثلاث من كتب المشيخات الحديثية]"
+    }
+  ]
+}

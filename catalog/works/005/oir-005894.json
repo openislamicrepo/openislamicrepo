@@ -1,0 +1,49 @@
+{
+  "id": "oir-005894",
+  "slug": "0995-ahmad-manjur-sharh-manhaj-muntakhab",
+  "title": {
+    "canonical": "Sharh Manhaj Muntakhab",
+    "ar": "شرح المنهج المنتخب إلى قواعد المذهب"
+  },
+  "author": {
+    "canonical": "Ahmad Manjur",
+    "ar": "أحمد المنجور"
+  },
+  "aliases": [],
+  "author_death_hijri": 995,
+  "author_death_ce": 1587,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0995AhmadManjur.SharhManhajMuntakhab.Sham19Y0018279-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0995AhmadManjur/0995AhmadManjur.SharhManhajMuntakhab/0995AhmadManjur.SharhManhajMuntakhab.Sham19Y0018279-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0995/0995AhmadManjur.SharhManhajMuntakhab.Sham19Y0018279-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0995AhmadManjur/0995AhmadManjur.SharhManhajMuntakhab/0995AhmadManjur.SharhManhajMuntakhab.Sham19Y0018279-ara1",
+      "size_bytes": 1213500,
+      "checksum_sha256": "2de8ffadf345e77ddff801bdd7375970647397ee060d334538a907245a67b6c9",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد الشيخ محمد الأمين | دار عبد الله الشنقيطي"
+    }
+  ]
+}

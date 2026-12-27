@@ -1,0 +1,48 @@
+{
+  "id": "oir-001984",
+  "slug": "0414-ibn-muhammad-dinawari-amali",
+  "title": {
+    "canonical": "Amali",
+    "ar": "مجلس من أمالي الشيخ الزاهد أبي بكر محمد بن الحسين ابن فنجويه الثقفي في «فضل رمضان»"
+  },
+  "author": {
+    "canonical": "Ibn Muhammad Dinawari",
+    "ar": "أبو عبد الله الحسين بن محمد بن الحسين بن عبد الله بن صالح بن شعيب بن فنجويه الثقفي، الدينوري"
+  },
+  "aliases": [],
+  "author_death_hijri": 414,
+  "author_death_ce": 1023,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0414IbnMuhammadDinawari.Amali.Shamela0003548-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0414IbnMuhammadDinawari/0414IbnMuhammadDinawari.Amali/0414IbnMuhammadDinawari.Amali.Shamela0003548-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0414/0414IbnMuhammadDinawari.Amali.Shamela0003548-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0414IbnMuhammadDinawari/0414IbnMuhammadDinawari.Amali/0414IbnMuhammadDinawari.Amali.Shamela0003548-ara1",
+      "size_bytes": 10096,
+      "checksum_sha256": "30067efad92a360372fbb2f7673bb40c6636512e352ff09ceb24957dd5606545",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

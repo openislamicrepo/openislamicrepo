@@ -1,0 +1,48 @@
+{
+  "id": "oir-007167",
+  "slug": "1349-jibran-khalil-jibran-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "ar": "ديوان خليل جبران"
+  },
+  "author": {
+    "canonical": "Jibran Khalil Jibran",
+    "ar": "جبران خليل جبران"
+  },
+  "aliases": [],
+  "author_death_hijri": 1349,
+  "author_death_ce": 1930,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1349JibranKhalilJibran.Diwan.ShamAY0037946-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1349JibranKhalilJibran/1349JibranKhalilJibran.Diwan/1349JibranKhalilJibran.Diwan.ShamAY0037946-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1349/1349JibranKhalilJibran.Diwan.ShamAY0037946-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1349JibranKhalilJibran/1349JibranKhalilJibran.Diwan/1349JibranKhalilJibran.Diwan.ShamAY0037946-ara1",
+      "size_bytes": 2120078,
+      "checksum_sha256": "a0b4242e8a08bef3db49e104fb03196629d1b129effa53520e246c3d343c6115",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

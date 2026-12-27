@@ -1,0 +1,72 @@
+{
+  "id": "oir-003987",
+  "slug": "0694-muhibb-din-tabari-khulasat-siyar",
+  "title": {
+    "canonical": "Khulasat Siyar",
+    "ar": "خلاصة سير سيد البشر"
+  },
+  "author": {
+    "canonical": "Muhibb al-Din al-Tabari",
+    "ar": "محب الدين الطبري"
+  },
+  "aliases": [],
+  "author_death_hijri": 694,
+  "author_death_ce": 1295,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "sira",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0694MuhibbDinTabari.KhulasatSiyar.JK001117-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0694MuhibbDinTabari/0694MuhibbDinTabari.KhulasatSiyar/0694MuhibbDinTabari.KhulasatSiyar.JK001117-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0694/0694MuhibbDinTabari.KhulasatSiyar.JK001117-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0694MuhibbDinTabari/0694MuhibbDinTabari.KhulasatSiyar/0694MuhibbDinTabari.KhulasatSiyar.JK001117-ara1",
+      "size_bytes": 147681,
+      "checksum_sha256": "4e384d7e79c5ae82eeb520f147802f845f5761ae4f01e3bdee2e9543aabbcea0",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "طلال بن جميل الرفاعي | مكة المكرمة - السعودية | 1418هـ - 1997م | مكتبة نزار مصطفى الباز"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0694MuhibbDinTabari.KhulasatSiyar.Shamela0006583-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0694MuhibbDinTabari/0694MuhibbDinTabari.KhulasatSiyar/0694MuhibbDinTabari.KhulasatSiyar.Shamela0006583-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0694/0694MuhibbDinTabari.KhulasatSiyar.Shamela0006583-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0694MuhibbDinTabari/0694MuhibbDinTabari.KhulasatSiyar/0694MuhibbDinTabari.KhulasatSiyar.Shamela0006583-ara1",
+      "size_bytes": 147761,
+      "checksum_sha256": "e1893e4b1fb962028d2ba63b28ff4e3b168d9f04491e415b0ad90b2074da5d87",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "طلال بن جميل الرفاعي | مكتبة نزار مصطفى الباز - مكة المكرمة - السعودية"
+    }
+  ]
+}

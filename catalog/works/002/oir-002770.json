@@ -1,0 +1,96 @@
+{
+  "id": "oir-002770",
+  "slug": "0511-ibn-manda-yahya-juz-fihi-dhikr",
+  "title": {
+    "canonical": "Juz Fihi Dhikr",
+    "ar": "جزء فيه ذكر أبى القاسم الطبراني"
+  },
+  "author": {
+    "canonical": "Ibn Manda Yahya",
+    "ar": "يحيى بن عبد الوهاب بن محمد ابن إسحاق بن محمد بن يحيى العبدي الأصبهاني، أبو زكريا، ابن منده"
+  },
+  "aliases": [
+    "جزء فيه ذكر ترجمة الطبراني",
+    "جزء ترجمة الطبراني"
+  ],
+  "author_death_hijri": 511,
+  "author_death_ce": 1117,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0511IbnMandaYahya.JuzFihiDhikr.JK000832-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0511IbnMandaYahya/0511IbnMandaYahya.JuzFihiDhikr/0511IbnMandaYahya.JuzFihiDhikr.JK000832-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0511/0511IbnMandaYahya.JuzFihiDhikr.JK000832-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0511IbnMandaYahya/0511IbnMandaYahya.JuzFihiDhikr/0511IbnMandaYahya.JuzFihiDhikr.JK000832-ara1",
+      "size_bytes": 55987,
+      "checksum_sha256": "f3d9cf39a85ed3e5364ce60bf10cec189f3bbab847e835916d6980c82e35a2ce",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0511IbnMandaYahya.JuzFihiDhikr.Shamela0006654-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0511IbnMandaYahya/0511IbnMandaYahya.JuzFihiDhikr/0511IbnMandaYahya.JuzFihiDhikr.Shamela0006654-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0511/0511IbnMandaYahya.JuzFihiDhikr.Shamela0006654-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0511IbnMandaYahya/0511IbnMandaYahya.JuzFihiDhikr/0511IbnMandaYahya.JuzFihiDhikr.Shamela0006654-ara1",
+      "size_bytes": 56337,
+      "checksum_sha256": "bb20a82326ed5fddf1f528a2d9a4af172037e6c5bd061c123e95e0090c91580c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "حمدي بن عبد المجيد السلفي | مكتبة العلوم والحكم - الموصل"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0511IbnMandaYahya.JuzFihiDhikr.Shia003153-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0511IbnMandaYahya/0511IbnMandaYahya.JuzFihiDhikr/0511IbnMandaYahya.JuzFihiDhikr.Shia003153-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0511/0511IbnMandaYahya.JuzFihiDhikr.Shia003153-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0511IbnMandaYahya/0511IbnMandaYahya.JuzFihiDhikr/0511IbnMandaYahya.JuzFihiDhikr.Shia003153-ara1",
+      "size_bytes": 56146,
+      "checksum_sha256": "d77ea0d4a51089f665cd64c1342eca5d2e5fc4cc5e657aebf5fe11fb410fffdd",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

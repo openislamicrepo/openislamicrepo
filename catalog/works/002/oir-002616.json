@@ -1,0 +1,71 @@
+{
+  "id": "oir-002616",
+  "slug": "0488-ibn-futuh-humaydi-jadhwat-muqtabis",
+  "title": {
+    "canonical": "Jadhwat Muqtabis",
+    "ar": "جذوة المقتبس في ذكر ولاة الأندلس"
+  },
+  "author": {
+    "canonical": "Ibn Futuh Humaydi",
+    "ar": "محمد بن فتوح بن عبد الله بن فتوح بن حميد الأزدي الميورقي الحميدي أبو عبد الله بن أبي نصر"
+  },
+  "aliases": [],
+  "author_death_hijri": 488,
+  "author_death_ce": 1095,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0488IbnFutuhHumaydi.JadhwatMuqtabis.Shamela0005742-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0488IbnFutuhHumaydi/0488IbnFutuhHumaydi.JadhwatMuqtabis/0488IbnFutuhHumaydi.JadhwatMuqtabis.Shamela0005742-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0488/0488IbnFutuhHumaydi.JadhwatMuqtabis.Shamela0005742-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0488IbnFutuhHumaydi/0488IbnFutuhHumaydi.JadhwatMuqtabis/0488IbnFutuhHumaydi.JadhwatMuqtabis.Shamela0005742-ara1.completed",
+      "size_bytes": 818768,
+      "checksum_sha256": "c2e29f8d192c5a08460029101c026b3fe753eb772781e8814075af85e1646c08",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/4770608395 | 1966 م | الدار المصرية للتأليف والنشر - القاهرة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0488IbnFutuhHumaydi.JadhwatMuqtabis.JK010310-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0488IbnFutuhHumaydi/0488IbnFutuhHumaydi.JadhwatMuqtabis/0488IbnFutuhHumaydi.JadhwatMuqtabis.JK010310-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0488/0488IbnFutuhHumaydi.JadhwatMuqtabis.JK010310-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0488IbnFutuhHumaydi/0488IbnFutuhHumaydi.JadhwatMuqtabis/0488IbnFutuhHumaydi.JadhwatMuqtabis.JK010310-ara1",
+      "size_bytes": 809552,
+      "checksum_sha256": "86adaa66da24cfd68ee8571e3aa98a6fc86909a58ac94ed4cc1812eeea0af3c9",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

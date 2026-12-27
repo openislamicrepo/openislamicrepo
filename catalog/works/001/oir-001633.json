@@ -1,0 +1,49 @@
+{
+  "id": "oir-001633",
+  "slug": "0381-ibn-muqri-isbahani-muntakhab-min-gharaib-malik",
+  "title": {
+    "canonical": "Muntakhab Min Gharaib Malik",
+    "ar": "المنتخب من غرائب أحاديث مالك بن أنس"
+  },
+  "author": {
+    "canonical": "Ibn Muqri Isbahani",
+    "ar": "أبو بكر محمد بن إبراهيم بن علي بن عاصم بن زاذان الأصبهاني الخازن، المشهور بابن المقرئ"
+  },
+  "aliases": [],
+  "author_death_hijri": 381,
+  "author_death_ce": 991,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0381IbnMuqriIsbahani.MuntakhabMinGharaibMalik.Shamela0026500-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0381IbnMuqriIsbahani/0381IbnMuqriIsbahani.MuntakhabMinGharaibMalik/0381IbnMuqriIsbahani.MuntakhabMinGharaibMalik.Shamela0026500-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0381/0381IbnMuqriIsbahani.MuntakhabMinGharaibMalik.Shamela0026500-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0381IbnMuqriIsbahani/0381IbnMuqriIsbahani.MuntakhabMinGharaibMalik/0381IbnMuqriIsbahani.MuntakhabMinGharaibMalik.Shamela0026500-ara1",
+      "size_bytes": 19439,
+      "checksum_sha256": "b3a5ff3491274fc14e1fbb650acd8aea12cfff6adc5d25c712cc6aea6f57ffb3",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أبو عبد الباري رضا بن خالد بو شامة الجزائري | دار ابن حزم - الرياض"
+    }
+  ]
+}

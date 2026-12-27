@@ -1,0 +1,48 @@
+{
+  "id": "oir-004523",
+  "slug": "0750-hamd-allah-mustawfi-tarikh",
+  "title": {
+    "canonical": "Tarikh"
+  },
+  "author": {
+    "canonical": "Hamd Allah Mustawfi"
+  },
+  "aliases": [],
+  "author_death_hijri": 750,
+  "author_death_ce": 1349,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0750HamdAllahMustawfi.Tarikh.AOCP20250214602-per1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0750HamdAllahMustawfi/0750HamdAllahMustawfi.Tarikh/0750HamdAllahMustawfi.Tarikh.AOCP20250214602-per1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0750/0750HamdAllahMustawfi.Tarikh.AOCP20250214602-per1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0750HamdAllahMustawfi/0750HamdAllahMustawfi.Tarikh/0750HamdAllahMustawfi.Tarikh.AOCP20250214602-per1",
+      "size_bytes": 1661063,
+      "checksum_sha256": "43a1b24fd8b9667c62417fe81221d564a884e2182be82767427b866d75ab32ef",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://search.worldcat.org/title/85201513",
+      "uncorrected_ocr": true
+    }
+  ]
+}

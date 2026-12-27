@@ -1,0 +1,48 @@
+{
+  "id": "oir-007187",
+  "slug": "1350-muhammad-tawfiq-bakri-fuhul-balagha",
+  "title": {
+    "canonical": "Fuhul Balagha",
+    "ar": "فحول البلاغة"
+  },
+  "author": {
+    "canonical": "Muhammad Tawfiq Bakri",
+    "ar": "محمد توفيق البكري"
+  },
+  "aliases": [],
+  "author_death_hijri": 1350,
+  "author_death_ce": 1931,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1350MuhammadTawfiqBakri.FuhulBalagha.Hindawi014758020-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1350MuhammadTawfiqBakri/1350MuhammadTawfiqBakri.FuhulBalagha/1350MuhammadTawfiqBakri.FuhulBalagha.Hindawi014758020-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1350/1350MuhammadTawfiqBakri.FuhulBalagha.Hindawi014758020-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1350MuhammadTawfiqBakri/1350MuhammadTawfiqBakri.FuhulBalagha/1350MuhammadTawfiqBakri.FuhulBalagha.Hindawi014758020-ara1",
+      "size_bytes": 349801,
+      "checksum_sha256": "4ca806e6916d27a68f467b14dabfb177f08832cef4732baf45cec08000f76f9f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

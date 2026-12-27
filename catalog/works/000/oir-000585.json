@@ -1,0 +1,49 @@
+{
+  "id": "oir-000585",
+  "slug": "0256-ibn-ishaq-kindi-rasail-falsafiyya",
+  "title": {
+    "canonical": "Rasail Falsafiyya"
+  },
+  "author": {
+    "canonical": "Ibn Ishaq al-Kindi",
+    "ar": "ابن اسحاق الكندي"
+  },
+  "aliases": [],
+  "author_death_hijri": 256,
+  "author_death_ce": 870,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "philosophy",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0256IbnIshaqKindi.RasailFalsafiyya.Kraken22060217014102-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0256IbnIshaqKindi/0256IbnIshaqKindi.RasailFalsafiyya/0256IbnIshaqKindi.RasailFalsafiyya.Kraken22060217014102-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0256/0256IbnIshaqKindi.RasailFalsafiyya.Kraken22060217014102-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0256IbnIshaqKindi/0256IbnIshaqKindi.RasailFalsafiyya/0256IbnIshaqKindi.RasailFalsafiyya.Kraken22060217014102-ara1",
+      "size_bytes": 1585541,
+      "checksum_sha256": "e0186623fe9f44f50c2d4cfd9d98cdae3553be5bd1527174f1000e29be131e99",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/4770967267",
+      "uncorrected_ocr": true
+    }
+  ]
+}

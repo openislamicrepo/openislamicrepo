@@ -1,0 +1,48 @@
+{
+  "id": "oir-000129",
+  "slug": "0001-harith-ibn-hilliza-muallaqa",
+  "title": {
+    "canonical": "Muallaqa",
+    "ar": "معلقة الحارث اليشكري"
+  },
+  "author": {
+    "canonical": "Harith Ibn Hilliza",
+    "ar": "الحارث بن حلزة اليشكري"
+  },
+  "aliases": [],
+  "author_death_hijri": 1,
+  "author_death_ce": 623,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0001HarithIbnHilliza.Mucallaqa.ShamAY0038524-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0001HarithIbnHilliza/0001HarithIbnHilliza.Mucallaqa/0001HarithIbnHilliza.Mucallaqa.ShamAY0038524-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0001/0001HarithIbnHilliza.Mucallaqa.ShamAY0038524-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0001HarithIbnHilliza/0001HarithIbnHilliza.Mucallaqa/0001HarithIbnHilliza.Mucallaqa.ShamAY0038524-ara1",
+      "size_bytes": 12019,
+      "checksum_sha256": "fc768c309172d63e5c9d7d6d136b79cd7a82ed0d114429eeeb0f4ced52f2b8e1",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

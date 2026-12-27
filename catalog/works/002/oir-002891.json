@@ -1,0 +1,72 @@
+{
+  "id": "oir-002891",
+  "slug": "0538-jar-allah-zamakhshari-qustas",
+  "title": {
+    "canonical": "Qustas",
+    "ar": "القسطاس في علم العروض"
+  },
+  "author": {
+    "canonical": "Mahmud ibn Umar al-Zamakhshari",
+    "ar": "محمود بن عمر الزمخشري",
+    "tr": "Zemahşerî"
+  },
+  "aliases": [],
+  "author_death_hijri": 538,
+  "author_death_ce": 1144,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0538JarAllahZamakhshari.Qustas.JK010093-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0538JarAllahZamakhshari/0538JarAllahZamakhshari.Qustas/0538JarAllahZamakhshari.Qustas.JK010093-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0538/0538JarAllahZamakhshari.Qustas.JK010093-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0538JarAllahZamakhshari/0538JarAllahZamakhshari.Qustas/0538JarAllahZamakhshari.Qustas.JK010093-ara1",
+      "size_bytes": 59509,
+      "checksum_sha256": "152f8a6a94c17327167f533f023c6a447af51110ac0f10e8384c40b3c43555c5",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0538JarAllahZamakhshari.Qustas.Shamela0000658-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0538JarAllahZamakhshari/0538JarAllahZamakhshari.Qustas/0538JarAllahZamakhshari.Qustas.Shamela0000658-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0538/0538JarAllahZamakhshari.Qustas.Shamela0000658-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0538JarAllahZamakhshari/0538JarAllahZamakhshari.Qustas/0538JarAllahZamakhshari.Qustas.Shamela0000658-ara1",
+      "size_bytes": 61348,
+      "checksum_sha256": "36b468ea38f9fd1b7081e9ac680f43ba599dfbca806867e145072d71bfeb6056",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الدكتور فخر الدين قباوة | مكتبة المعارف بيروت - لبنان"
+    }
+  ]
+}

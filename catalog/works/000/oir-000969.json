@@ -1,0 +1,72 @@
+{
+  "id": "oir-000969",
+  "slug": "0301-abu-bakr-faryabi-siyam",
+  "title": {
+    "canonical": "Siyam",
+    "ar": "الصيام"
+  },
+  "author": {
+    "canonical": "Abu Bakr Faryabi",
+    "ar": "أبو بكر جعفر بن محمد بن الحسن بن المستفاض الفريابي"
+  },
+  "aliases": [],
+  "author_death_hijri": 301,
+  "author_death_ce": 914,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0301AbuBakrFaryabi.Siyam.JK000889-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0301AbuBakrFaryabi/0301AbuBakrFaryabi.Siyam/0301AbuBakrFaryabi.Siyam.JK000889-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0301/0301AbuBakrFaryabi.Siyam.JK000889-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0301AbuBakrFaryabi/0301AbuBakrFaryabi.Siyam/0301AbuBakrFaryabi.Siyam.JK000889-ara1",
+      "size_bytes": 116911,
+      "checksum_sha256": "0639243a8434d87d24aed89928a8a8aae48b60bf65fe1dfed7c5361cd276368b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الوكيل الندوي | بومباي | 1412 | الدار السلفية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0301AbuBakrFaryabi.Siyam.Shamela0013040-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0301AbuBakrFaryabi/0301AbuBakrFaryabi.Siyam/0301AbuBakrFaryabi.Siyam.Shamela0013040-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0301/0301AbuBakrFaryabi.Siyam.Shamela0013040-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0301AbuBakrFaryabi/0301AbuBakrFaryabi.Siyam/0301AbuBakrFaryabi.Siyam.Shamela0013040-ara1",
+      "size_bytes": 89894,
+      "checksum_sha256": "89a4a9776e440c802a7e748b644ef1dd6eaf41773b9f30a5bda51869da362408",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الوكيل الندوي | الدار السلفية - بومباي"
+    }
+  ]
+}

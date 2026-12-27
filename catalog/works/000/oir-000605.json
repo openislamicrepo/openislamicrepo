@@ -1,0 +1,72 @@
+{
+  "id": "oir-000605",
+  "slug": "0259-hunayn-ibn-ishaq-jalinus-fi-amal-tashrih",
+  "title": {
+    "canonical": "Jalinus Fi Amal Tashrih",
+    "ar": "كتاب جالينوس في عمل التشريح"
+  },
+  "author": {
+    "canonical": "Hunayn ibn Ishaq",
+    "ar": "هنين بن اسحاق"
+  },
+  "aliases": [],
+  "author_death_hijri": 259,
+  "author_death_ce": 873,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "science",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0259HunaynIbnIshaq.JalinusFiCamalTashrih.GRAR000080-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0259HunaynIbnIshaq/0259HunaynIbnIshaq.JalinusFiCamalTashrih/0259HunaynIbnIshaq.JalinusFiCamalTashrih.GRAR000080-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0259/0259HunaynIbnIshaq.JalinusFiCamalTashrih.GRAR000080-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0259HunaynIbnIshaq/0259HunaynIbnIshaq.JalinusFiCamalTashrih/0259HunaynIbnIshaq.JalinusFiCamalTashrih.GRAR000080-ara1",
+      "size_bytes": 417369,
+      "checksum_sha256": "930b2aaea6153d7d7df61d6b9feebe6f5dff16913bd6ac6c48a8877dec05b121",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/314254929 | https://www.graeco-arabic-studies.org/single-text/text/garofalo-28.html"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0259HunaynIbnIshaq.JalinusFiCamalTashrih.GRAR000081-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0259HunaynIbnIshaq/0259HunaynIbnIshaq.JalinusFiCamalTashrih/0259HunaynIbnIshaq.JalinusFiCamalTashrih.GRAR000081-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0259/0259HunaynIbnIshaq.JalinusFiCamalTashrih.GRAR000081-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0259HunaynIbnIshaq/0259HunaynIbnIshaq.JalinusFiCamalTashrih/0259HunaynIbnIshaq.JalinusFiCamalTashrih.GRAR000081-ara1",
+      "size_bytes": 10513,
+      "checksum_sha256": "5ff1885f7e10b96f5733064ddc0c22299bb67cbd0fd85bd20aadd2910dc66d1e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/314254929 | https://www.graeco-arabic-studies.org/single-text/text/garofalo-27.html"
+    }
+  ]
+}

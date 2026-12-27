@@ -1,0 +1,74 @@
+{
+  "id": "oir-000268",
+  "slug": "0197-ibn-wahb-qurashi-qadar",
+  "title": {
+    "canonical": "Qadar",
+    "ar": "القدر لابن وهب"
+  },
+  "author": {
+    "canonical": "Ibn Wahb Qurashi",
+    "ar": "أبو محمد عبد الله بن وهب بن مسلم المصري القرشي"
+  },
+  "aliases": [
+    "القدر وما ورد في ذلك من الآثار"
+  ],
+  "author_death_hijri": 197,
+  "author_death_ce": 813,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0197IbnWahbQurashi.Qadar.JK000316-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0197IbnWahbQurashi/0197IbnWahbQurashi.Qadar/0197IbnWahbQurashi.Qadar.JK000316-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0197/0197IbnWahbQurashi.Qadar.JK000316-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0197IbnWahbQurashi/0197IbnWahbQurashi.Qadar/0197IbnWahbQurashi.Qadar.JK000316-ara1",
+      "size_bytes": 43713,
+      "checksum_sha256": "97b9617e0b1c99dc1f5685419d9212baee3a34575d3ea02380c58afd499dcf8d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. عبد العزيز عبد الرحمن العثيم | مكة المكرمة | 1406 | دار السلطان"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0197IbnWahbQurashi.Qadar.Shamela0005604-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0197IbnWahbQurashi/0197IbnWahbQurashi.Qadar/0197IbnWahbQurashi.Qadar.Shamela0005604-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0197/0197IbnWahbQurashi.Qadar.Shamela0005604-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0197IbnWahbQurashi/0197IbnWahbQurashi.Qadar/0197IbnWahbQurashi.Qadar.Shamela0005604-ara1",
+      "size_bytes": 40634,
+      "checksum_sha256": "015cf4c93f4cf021d65d5f258c55b5f0c0a63a25387b54dc588a28391ed417f4",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. عبد العزيز عبد الرحمن العثيم | دار السلطان - مكة المكرمة"
+    }
+  ]
+}

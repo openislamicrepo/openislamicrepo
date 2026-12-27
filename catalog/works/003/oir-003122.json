@@ -1,0 +1,74 @@
+{
+  "id": "oir-003122",
+  "slug": "0578-ibn-bashkuwal-akhbar-ibn-wahb",
+  "title": {
+    "canonical": "Akhbar Ibn Wahb",
+    "ar": "أخبار ابن وهب وفضائله"
+  },
+  "author": {
+    "canonical": "Ibn Bashkuwal",
+    "ar": "ابن بشكوال"
+  },
+  "aliases": [
+    "أخبار ابن وهب لابن بشكوال"
+  ],
+  "author_death_hijri": 578,
+  "author_death_ce": 1182,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0578IbnBashkuwal.AkhbarIbnWahb.ShamAY0033540-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0578IbnBashkuwal/0578IbnBashkuwal.AkhbarIbnWahb/0578IbnBashkuwal.AkhbarIbnWahb.ShamAY0033540-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0578/0578IbnBashkuwal.AkhbarIbnWahb.ShamAY0033540-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0578IbnBashkuwal/0578IbnBashkuwal.AkhbarIbnWahb/0578IbnBashkuwal.AkhbarIbnWahb.ShamAY0033540-ara1",
+      "size_bytes": 34492,
+      "checksum_sha256": "f47de7b56ec706cb1607172af5f1ab0a4b2b7136fe2d9c9871064288165853c0",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "قاسم علي سعد | الأولى 1429 ه - 2008 م | دار البشائر الإسلامية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0578IbnBashkuwal.AkhbarIbnWahb.ShamAY0033539-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0578IbnBashkuwal/0578IbnBashkuwal.AkhbarIbnWahb/0578IbnBashkuwal.AkhbarIbnWahb.ShamAY0033539-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0578/0578IbnBashkuwal.AkhbarIbnWahb.ShamAY0033539-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0578IbnBashkuwal/0578IbnBashkuwal.AkhbarIbnWahb/0578IbnBashkuwal.AkhbarIbnWahb.ShamAY0033539-ara1",
+      "size_bytes": 36726,
+      "checksum_sha256": "d48180924cd588d3a1fafe78f11e4bf974d452ab9841b8893c93e4854f379e5c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الدكتور عامر حسن صبري | الأولى 1428 ه - 2007 م | دار البشائر الإسلامية [طبع مع كتاب: شيوخ عبد الله بن وهب للمصنف]"
+    }
+  ]
+}

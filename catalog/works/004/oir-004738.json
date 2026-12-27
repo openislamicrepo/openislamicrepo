@@ -1,0 +1,49 @@
+{
+  "id": "oir-004738",
+  "slug": "0775-ubayd-zakani-ushshaq-namah",
+  "title": {
+    "canonical": "Ushshaq Namah",
+    "fa": "عشاقنامه"
+  },
+  "author": {
+    "canonical": "Ubayd Zakani",
+    "fa": "عبيد زاكاني"
+  },
+  "aliases": [],
+  "author_death_hijri": 775,
+  "author_death_ce": 1373,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0775CubaydZakani.CushshaqNamah.PDL00066-per1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0775CubaydZakani/0775CubaydZakani.CushshaqNamah/0775CubaydZakani.CushshaqNamah.PDL00066-per1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0775/0775CubaydZakani.CushshaqNamah.PDL00066-per1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0775CubaydZakani/0775CubaydZakani.CushshaqNamah/0775CubaydZakani.CushshaqNamah.PDL00066-per1",
+      "size_bytes": 74062,
+      "checksum_sha256": "b81d1790e529610645e84ead89f392348db44a7ee0553184a63fb723ce1e7704",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://ganjoor.net/obeyd/oshaghname/"
+    }
+  ]
+}

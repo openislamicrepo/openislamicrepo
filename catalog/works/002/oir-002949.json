@@ -1,0 +1,50 @@
+{
+  "id": "oir-002949",
+  "slug": "0550-abu-tahir-tartusi-abu-muslim-nama",
+  "title": {
+    "canonical": "Abu Muslim Nama",
+    "fa": "أبو مسلمنامه"
+  },
+  "author": {
+    "canonical": "Abu Tahir al-Tartusi",
+    "fa": "أبو طاهر الطرطوسي"
+  },
+  "aliases": [],
+  "author_death_hijri": 550,
+  "author_death_ce": 1155,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0550AbuTahirTartusi.AbuMuslimNama.AOCP20240910568-per1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0550AbuTahirTartusi/0550AbuTahirTartusi.AbuMuslimNama/0550AbuTahirTartusi.AbuMuslimNama.AOCP20240910568-per1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0550/0550AbuTahirTartusi.AbuMuslimNama.AOCP20240910568-per1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0550AbuTahirTartusi/0550AbuTahirTartusi.AbuMuslimNama/0550AbuTahirTartusi.AbuMuslimNama.AOCP20240910568-per1",
+      "size_bytes": 1467190,
+      "checksum_sha256": "a1b3d12faaf1b9b6ebfbcc97431130a4949c0a71fedb2bba99ee161be8babbdb",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://search.worldcat.org/title/49510027",
+      "uncorrected_ocr": true
+    }
+  ]
+}

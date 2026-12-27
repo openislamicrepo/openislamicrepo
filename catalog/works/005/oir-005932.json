@@ -1,0 +1,74 @@
+{
+  "id": "oir-005932",
+  "slug": "1014-mulla-ali-qari-asrar-marfua",
+  "title": {
+    "canonical": "Asrar Marfua",
+    "ar": "الأسرار المرفوعة في الأخبار الموضوعة"
+  },
+  "author": {
+    "canonical": "Mulla Ali Qari",
+    "ar": "علي بن (سلطان) محمد، أبو الحسن نور الدين الملا الهروي القاري"
+  },
+  "aliases": [
+    "الأسرار المرفوعة في الأخبار الموضوعة المعروف بالموضوعات الكبرى"
+  ],
+  "author_death_hijri": 1014,
+  "author_death_ce": 1605,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1014MullaCaliQari.AsrarMarfuca.JK001198-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1014MullaCaliQari/1014MullaCaliQari.AsrarMarfuca/1014MullaCaliQari.AsrarMarfuca.JK001198-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1014/1014MullaCaliQari.AsrarMarfuca.JK001198-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1014MullaCaliQari/1014MullaCaliQari.AsrarMarfuca/1014MullaCaliQari.AsrarMarfuca.JK001198-ara1",
+      "size_bytes": 493293,
+      "checksum_sha256": "cb0b561a0c239ce7fb645f4f8b60f24348604f446c0950defb707c1913c933dc",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد الصباغ | بيروت | 1391 هـ - 1971م | دار الأمانة / مؤسسة الرسالة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1014MullaCaliQari.AsrarMarfuca.Shamela0006056-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1014MullaCaliQari/1014MullaCaliQari.AsrarMarfuca/1014MullaCaliQari.AsrarMarfuca.Shamela0006056-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1014/1014MullaCaliQari.AsrarMarfuca.Shamela0006056-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1014MullaCaliQari/1014MullaCaliQari.AsrarMarfuca/1014MullaCaliQari.AsrarMarfuca.Shamela0006056-ara1",
+      "size_bytes": 503884,
+      "checksum_sha256": "4cbef7e2d5dc3cda609df6f3504d69af47959a3618a2f0b77977289d5efe1a27",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد الصباغ | دار الأمانة / مؤسسة الرسالة - بيروت"
+    }
+  ]
+}

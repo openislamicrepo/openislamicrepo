@@ -1,0 +1,48 @@
+{
+  "id": "oir-006843",
+  "slug": "1320-abu-khalil-qabbani-antar-ibn-shaddad",
+  "title": {
+    "canonical": "Antar Ibn Shaddad",
+    "ar": "عنتر بن شداد: تاريخية أدبية غرامية حربية تلحينية تشخيصية ذات أربعة فصول"
+  },
+  "author": {
+    "canonical": "Abu Khalil Qabbani",
+    "ar": "أحمد أبو خليل القباني"
+  },
+  "aliases": [],
+  "author_death_hijri": 1320,
+  "author_death_ce": 1902,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1320AbuKhalilQabbani.CantarIbnShaddad.Hindawi035251309-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1320AbuKhalilQabbani/1320AbuKhalilQabbani.CantarIbnShaddad/1320AbuKhalilQabbani.CantarIbnShaddad.Hindawi035251309-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1320/1320AbuKhalilQabbani.CantarIbnShaddad.Hindawi035251309-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1320AbuKhalilQabbani/1320AbuKhalilQabbani.CantarIbnShaddad/1320AbuKhalilQabbani.CantarIbnShaddad.Hindawi035251309-ara1",
+      "size_bytes": 71431,
+      "checksum_sha256": "34ec3fe3a25039a67a768cee0bc61c7cda55ae5e6f26975c044de28624cd9fd2",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

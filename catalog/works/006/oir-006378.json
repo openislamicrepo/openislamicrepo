@@ -1,0 +1,47 @@
+{
+  "id": "oir-006378",
+  "slug": "1184-ismail-majdu-fahrasa",
+  "title": {
+    "canonical": "Fahrasa"
+  },
+  "author": {
+    "canonical": "Ismail Majdu"
+  },
+  "aliases": [],
+  "author_death_hijri": 1184,
+  "author_death_ce": 1770,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1184IsmacilMajduc.Fahrasa.Kraken210622164501-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1184IsmacilMajduc/1184IsmacilMajduc.Fahrasa/1184IsmacilMajduc.Fahrasa.Kraken210622164501-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1184/1184IsmacilMajduc.Fahrasa.Kraken210622164501-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1184IsmacilMajduc/1184IsmacilMajduc.Fahrasa/1184IsmacilMajduc.Fahrasa.Kraken210622164501-ara1",
+      "size_bytes": 912384,
+      "checksum_sha256": "51951278fcd0975ea281367fa10a7ee4a06a0f89f6f016a279fa23635bc84650",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "uncorrected_ocr": true
+    }
+  ]
+}

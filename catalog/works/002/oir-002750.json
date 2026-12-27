@@ -1,0 +1,48 @@
+{
+  "id": "oir-002750",
+  "slug": "0508-nasib-abu-qasim-fawaid",
+  "title": {
+    "canonical": "Fawaid",
+    "ar": "الجزء الثالث عشر من الفوائد المنتخبة الصحاح والغرائب للنسيب"
+  },
+  "author": {
+    "canonical": "Nasib Abu Qasim",
+    "ar": "النسيب أبو القاسم علي بن إبراهيم بن العباس بن أبي الجن الحسيني"
+  },
+  "aliases": [],
+  "author_death_hijri": 508,
+  "author_death_ce": 1114,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "lexicography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0508NasibAbuQasim.Fawaid.ShamAY0032970-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0508NasibAbuQasim/0508NasibAbuQasim.Fawaid/0508NasibAbuQasim.Fawaid.ShamAY0032970-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0508/0508NasibAbuQasim.Fawaid.ShamAY0032970-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0508NasibAbuQasim/0508NasibAbuQasim.Fawaid/0508NasibAbuQasim.Fawaid.ShamAY0032970-ara1",
+      "size_bytes": 62455,
+      "checksum_sha256": "f5158ffd3e6faa114460ca53759333c1e655041244983401976594b46812b0ab",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

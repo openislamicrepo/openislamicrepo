@@ -1,0 +1,71 @@
+{
+  "id": "oir-000481",
+  "slug": "0246-qasim-rassi-madih-quran-kabir",
+  "title": {
+    "canonical": "Madih Quran Kabir",
+    "ar": "مديح القرآن الكبير"
+  },
+  "author": {
+    "canonical": "al-Qasim al-Rassi",
+    "ar": "القاسم الرسي"
+  },
+  "aliases": [],
+  "author_death_hijri": 246,
+  "author_death_ce": 860,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "ulum-al-quran",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0246QasimRassi.MadihQuranKabir.Zaydiyya0000075BK15-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0246QasimRassi/0246QasimRassi.MadihQuranKabir/0246QasimRassi.MadihQuranKabir.Zaydiyya0000075BK15-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0246/0246QasimRassi.MadihQuranKabir.Zaydiyya0000075BK15-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0246QasimRassi/0246QasimRassi.MadihQuranKabir/0246QasimRassi.MadihQuranKabir.Zaydiyya0000075BK15-ara1",
+      "size_bytes": 47273,
+      "checksum_sha256": "69bb3b9723392c56618a995c8d22cc893f673f8eefb314455d02987ee1d4e67f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0246QasimRassi.MadihQuranKabir.Rafed0003477VolsBK15-ara2",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0246QasimRassi/0246QasimRassi.MadihQuranKabir/0246QasimRassi.MadihQuranKabir.Rafed0003477VolsBK15-ara2",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0246/0246QasimRassi.MadihQuranKabir.Rafed0003477VolsBK15-ara2",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0246QasimRassi/0246QasimRassi.MadihQuranKabir/0246QasimRassi.MadihQuranKabir.Rafed0003477VolsBK15-ara2",
+      "size_bytes": 48533,
+      "checksum_sha256": "fc17eeb17c2f7f580ada71502f208c06a2ac1aac315cb5fb6c00501a36074ab5",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبدالكريم أحمد جدبان | 1 | دار الحكمة اليمانية للتجارة والتوكيلات العامة"
+    }
+  ]
+}

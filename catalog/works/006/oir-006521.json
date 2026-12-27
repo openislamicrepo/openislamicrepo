@@ -1,0 +1,74 @@
+{
+  "id": "oir-006521",
+  "slug": "1228-muhammad-amir-kabir-maliki-nukhba-bahiyya",
+  "title": {
+    "canonical": "Nukhba Bahiyya",
+    "ar": "النخبة البهية"
+  },
+  "author": {
+    "canonical": "Muhammad Amir Kabir Maliki",
+    "ar": "العلامة محمد الأمير الكبير المالكي"
+  },
+  "aliases": [
+    "النخبة البهية في الأحاديث المكذوبة على خير البرية"
+  ],
+  "author_death_hijri": 1228,
+  "author_death_ce": 1813,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1228MuhammadAmirKabirMaliki.NukhbaBahiyya.JK005011-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1228MuhammadAmirKabirMaliki/1228MuhammadAmirKabirMaliki.NukhbaBahiyya/1228MuhammadAmirKabirMaliki.NukhbaBahiyya.JK005011-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1228/1228MuhammadAmirKabirMaliki.NukhbaBahiyya.JK005011-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1228MuhammadAmirKabirMaliki/1228MuhammadAmirKabirMaliki.NukhbaBahiyya/1228MuhammadAmirKabirMaliki.NukhbaBahiyya.JK005011-ara1",
+      "size_bytes": 61638,
+      "checksum_sha256": "9b249260e2f5e2b16fea21acd0ebf0fbded67877ccd4e00c0af2f52f7a33ed31",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "زهير الشاويش | بيروت | 1409 هـ - 1988م | المكتب الإسلامي"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1228MuhammadAmirKabirMaliki.NukhbaBahiyya.Shamela0006079-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1228MuhammadAmirKabirMaliki/1228MuhammadAmirKabirMaliki.NukhbaBahiyya/1228MuhammadAmirKabirMaliki.NukhbaBahiyya.Shamela0006079-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1228/1228MuhammadAmirKabirMaliki.NukhbaBahiyya.Shamela0006079-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1228MuhammadAmirKabirMaliki/1228MuhammadAmirKabirMaliki.NukhbaBahiyya/1228MuhammadAmirKabirMaliki.NukhbaBahiyya.Shamela0006079-ara1",
+      "size_bytes": 62731,
+      "checksum_sha256": "8348cf1b717a8f04caae0149809433e85c532105e0f24255377e478f7d2e7b5e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "زهير الشاويش | المكتب الإسلامي - بيروت"
+    }
+  ]
+}

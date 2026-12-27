@@ -1,0 +1,72 @@
+{
+  "id": "oir-004144",
+  "slug": "0725-amir-khusraw-matla-anwar",
+  "title": {
+    "canonical": "Matla Anwar",
+    "fa": "مطلع الأنوار"
+  },
+  "author": {
+    "canonical": "Amir Khusraw",
+    "fa": "أمير خسرو"
+  },
+  "aliases": [],
+  "author_death_hijri": 725,
+  "author_death_ce": 1325,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0725AmirKhusraw.MatlacAnwar.PDL00060-per1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0725AmirKhusraw/0725AmirKhusraw.MatlacAnwar/0725AmirKhusraw.MatlacAnwar.PDL00060-per1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0725/0725AmirKhusraw.MatlacAnwar.PDL00060-per1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0725AmirKhusraw/0725AmirKhusraw.MatlacAnwar/0725AmirKhusraw.MatlacAnwar.PDL00060-per1",
+      "size_bytes": 31164,
+      "checksum_sha256": "ba08d1b036f2b6b8e9db5a9ebe3014f1d57b3a849af8f737d392a6672f494cbc",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://ganjoor.net/khosro/matlaolanvar/"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0725AmirKhusraw.MatlacAnwar.AOCP20251117020-per1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0725AmirKhusraw/0725AmirKhusraw.MatlacAnwar/0725AmirKhusraw.MatlacAnwar.AOCP20251117020-per1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0725/0725AmirKhusraw.MatlacAnwar.AOCP20251117020-per1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0725AmirKhusraw/0725AmirKhusraw.MatlacAnwar/0725AmirKhusraw.MatlacAnwar.AOCP20251117020-per1",
+      "size_bytes": 334395,
+      "checksum_sha256": "cbc4ca4305caa30dcc4f9399748ff83d7607ca272c665a61900c42b306740a1d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "uncorrected_ocr": true
+    }
+  ]
+}

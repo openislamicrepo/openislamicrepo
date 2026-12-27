@@ -1,0 +1,72 @@
+{
+  "id": "oir-001532",
+  "slug": "0371-ahmad-jurjani-mujam",
+  "title": {
+    "canonical": "Mujam",
+    "ar": "المعجم في أسامي شيوخ أبي بكر الإسماعيلي"
+  },
+  "author": {
+    "canonical": "Ahmad Jurjani",
+    "ar": "أبو بكر أحمد بن إبراهيم بن إسماعيل بن العباس بن مرداس الإسماعيلي الجرجاني"
+  },
+  "aliases": [],
+  "author_death_hijri": 371,
+  "author_death_ce": 982,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "lexicography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0371AhmadJurjani.Mucjam.JK000760-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0371AhmadJurjani/0371AhmadJurjani.Mucjam/0371AhmadJurjani.Mucjam.JK000760-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0371/0371AhmadJurjani.Mucjam.JK000760-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0371AhmadJurjani/0371AhmadJurjani.Mucjam/0371AhmadJurjani.Mucjam.JK000760-ara1",
+      "size_bytes": 277344,
+      "checksum_sha256": "49a382f2e75f68185025c820cfea8a7401bf64622fa4e76f3a5d515990b4cb5a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. زياد محمد منصور | المدينة المنورة | 1410 | مكتبة العلوم والحكم"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0371AhmadJurjani.Mucjam.Shamela0013176-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0371AhmadJurjani/0371AhmadJurjani.Mucjam/0371AhmadJurjani.Mucjam.Shamela0013176-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0371/0371AhmadJurjani.Mucjam.Shamela0013176-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0371AhmadJurjani/0371AhmadJurjani.Mucjam/0371AhmadJurjani.Mucjam.Shamela0013176-ara1",
+      "size_bytes": 295607,
+      "checksum_sha256": "b128fbcc1e4c77eec08b793339d3b3fd5575cfaf782395785db6017b61f27ce8",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. زياد محمد منصور | مكتبة العلوم والحكم - المدينة المنورة"
+    }
+  ]
+}

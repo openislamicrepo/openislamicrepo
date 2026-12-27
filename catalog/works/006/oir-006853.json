@@ -1,0 +1,49 @@
+{
+  "id": "oir-006853",
+  "slug": "1320-nuri-tabarsi-mustadrak-wasail",
+  "title": {
+    "canonical": "Mustadrak Wasail",
+    "ar": "مستدرك الوسائل و مستنبط المسائل"
+  },
+  "author": {
+    "canonical": "Tabrisi/Tabarsi",
+    "ar": "طبرسي/طبرسي"
+  },
+  "aliases": [],
+  "author_death_hijri": 1320,
+  "author_death_ce": 1902,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1320NuriTabarsi.MustadrakWasail.Shia001237Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1320NuriTabarsi/1320NuriTabarsi.MustadrakWasail/1320NuriTabarsi.MustadrakWasail.Shia001237Vols-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1320/1320NuriTabarsi.MustadrakWasail.Shia001237Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1320NuriTabarsi/1320NuriTabarsi.MustadrakWasail/1320NuriTabarsi.MustadrakWasail.Shia001237Vols-ara1.mARkdown",
+      "size_bytes": 14021406,
+      "checksum_sha256": "4f838a29fa6bbceb3c9173128f10f529ecd61f478402356416eca4392ede91c0",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/42023373 | مؤسسة آل البيت عليهم السلام لإحياء التراث | 1408 - 1987 م"
+    }
+  ]
+}

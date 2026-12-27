@@ -1,0 +1,49 @@
+{
+  "id": "oir-007114",
+  "slug": "1346-luis-shikhu-yasui-majani-adab",
+  "title": {
+    "canonical": "Majani Adab",
+    "ar": "مجاني الأدب في حدائق العرب"
+  },
+  "author": {
+    "canonical": "Luis Shikhu Yasui",
+    "ar": "لويس شيخو"
+  },
+  "aliases": [],
+  "author_death_hijri": 1346,
+  "author_death_ce": 1927,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1346LuisShikhuYasuci.MajaniAdab.Sham19Y0000259-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1346LuisShikhuYasuci/1346LuisShikhuYasuci.MajaniAdab/1346LuisShikhuYasuci.MajaniAdab.Sham19Y0000259-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1346/1346LuisShikhuYasuci.MajaniAdab.Sham19Y0000259-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1346LuisShikhuYasuci/1346LuisShikhuYasuci.MajaniAdab/1346LuisShikhuYasuci.MajaniAdab.Sham19Y0000259-ara1",
+      "size_bytes": 3650136,
+      "checksum_sha256": "bbc2e71434da299e8dc611d4b52dd24572b6fc4b05c08003e9e5a94babfae385",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "1913 م | مطبعة الآباء اليسوعيين، بيروت"
+    }
+  ]
+}

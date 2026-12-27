@@ -1,0 +1,49 @@
+{
+  "id": "oir-005290",
+  "slug": "0872-zahiri-zubdat-kashf",
+  "title": {
+    "canonical": "Zubdat Kashf al-Mamalik fi"
+  },
+  "author": {
+    "canonical": "Zahiri"
+  },
+  "aliases": [
+    "Zubdat Kashf"
+  ],
+  "author_death_hijri": 872,
+  "author_death_ce": 1468,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0872Zahiri.ZubdatKashf.MMS00026-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0872Zahiri/0872Zahiri.ZubdatKashf/0872Zahiri.ZubdatKashf.MMS00026-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0872/0872Zahiri.ZubdatKashf.MMS00026-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0872Zahiri/0872Zahiri.ZubdatKashf/0872Zahiri.ZubdatKashf.MMS00026-ara1",
+      "size_bytes": 340247,
+      "checksum_sha256": "8d99c9a828561ab7aeb6758aee0ab7937cfc72196cee171f94772bf8cd3e4b6a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "Khalīl al-Manṣūr | Beirut | 1997 | Dār al-Kutub al-ʿIlmīya"
+    }
+  ]
+}

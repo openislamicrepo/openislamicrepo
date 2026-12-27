@@ -1,0 +1,49 @@
+{
+  "id": "oir-003260",
+  "slug": "0597-ibn-jawzi-jami-masanid",
+  "title": {
+    "canonical": "Jami Masanid",
+    "ar": "جامع المسانيد لابن الجوزي"
+  },
+  "author": {
+    "canonical": "Ibn al-Jawzi",
+    "ar": "ابن الجوزي"
+  },
+  "aliases": [],
+  "author_death_hijri": 597,
+  "author_death_ce": 1201,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0597IbnJawzi.JamicMasanid.Sham19Y0148271-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0597IbnJawzi/0597IbnJawzi.JamicMasanid/0597IbnJawzi.JamicMasanid.Sham19Y0148271-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0597/0597IbnJawzi.JamicMasanid.Sham19Y0148271-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0597IbnJawzi/0597IbnJawzi.JamicMasanid/0597IbnJawzi.JamicMasanid.Sham19Y0148271-ara1",
+      "size_bytes": 6923842,
+      "checksum_sha256": "9a0b3355df627a7269986522d01c6bcd0b82a357b4c220b640f6fb218b4d0c9a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الدكتور علي حسين البواب | الأولى، 1426 ه - 2005 | مكتبة الرشد - الرياض"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "oir-003225",
+  "slug": "0596-ibn-kulayb-harrani-mashyakha",
+  "title": {
+    "canonical": "Mashyakha",
+    "ar": "أحاديث منتخبة من مشيخة ابن كليب"
+  },
+  "author": {
+    "canonical": "Ibn Kulayb Harrani",
+    "ar": "أبو الفرج عبد المنعم بن عبد الوهاب بن سعد بن كليب الحراني"
+  },
+  "aliases": [],
+  "author_death_hijri": 596,
+  "author_death_ce": 1200,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0596IbnKulaybHarrani.Mashyakha.ShamAY0032834-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0596IbnKulaybHarrani/0596IbnKulaybHarrani.Mashyakha/0596IbnKulaybHarrani.Mashyakha.ShamAY0032834-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0596/0596IbnKulaybHarrani.Mashyakha.ShamAY0032834-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0596IbnKulaybHarrani/0596IbnKulaybHarrani.Mashyakha/0596IbnKulaybHarrani.Mashyakha.ShamAY0032834-ara1",
+      "size_bytes": 86739,
+      "checksum_sha256": "1482851c605c7034c8fc10abc53095081c01df4c07dd4325367cb13791c992e4",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "oir-000436",
+  "slug": "0242-ibn-aslam-tusi-arbaun",
+  "title": {
+    "canonical": "Arbaun",
+    "ar": "الأربعون"
+  },
+  "author": {
+    "canonical": "Ibn Aslam Tusi",
+    "ar": "الإمام الحافظ أبي الحسن محمد بن أسلم الطوسي"
+  },
+  "aliases": [],
+  "author_death_hijri": 242,
+  "author_death_ce": 856,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0242IbnAslamTusi.Arbacun.Shamela0010620-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0242IbnAslamTusi/0242IbnAslamTusi.Arbacun/0242IbnAslamTusi.Arbacun.Shamela0010620-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0242/0242IbnAslamTusi.Arbacun.Shamela0010620-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0242IbnAslamTusi/0242IbnAslamTusi.Arbacun/0242IbnAslamTusi.Arbacun.Shamela0010620-ara1",
+      "size_bytes": 28920,
+      "checksum_sha256": "143c3bb03dc3b8b83bb2ff57c1562bd90302287cbab887636c69236ffca0fb40",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مشعل بن باني الجبرين المطيري | دار ابن حزم، بيروت - لبنان"
+    }
+  ]
+}

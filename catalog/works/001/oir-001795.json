@@ -1,0 +1,49 @@
+{
+  "id": "oir-001795",
+  "slug": "0396-ibn-umar-warraq-hadith",
+  "title": {
+    "canonical": "Hadith",
+    "ar": "من حديث البغوي وابن صاعد والهاشمي لابن زنبور الوراق"
+  },
+  "author": {
+    "canonical": "Ibn Umar Warraq",
+    "ar": "محمد بن عمر بن خلف بن زنبور البغدادي الوراق"
+  },
+  "aliases": [],
+  "author_death_hijri": 396,
+  "author_death_ce": 1006,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0396IbnCumarWarraq.Hadith.Shamela0021483-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0396IbnCumarWarraq/0396IbnCumarWarraq.Hadith/0396IbnCumarWarraq.Hadith.Shamela0021483-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0396/0396IbnCumarWarraq.Hadith.Shamela0021483-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0396IbnCumarWarraq/0396IbnCumarWarraq.Hadith/0396IbnCumarWarraq.Hadith.Shamela0021483-ara1",
+      "size_bytes": 7673,
+      "checksum_sha256": "972ce9cc17168a028665e57f6b2703d613e283e16a6494344e149dcc0107c107",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مكتبة العبيكان، السعودية"
+    }
+  ]
+}

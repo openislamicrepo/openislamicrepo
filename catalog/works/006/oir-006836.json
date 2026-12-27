@@ -1,0 +1,48 @@
+{
+  "id": "oir-006836",
+  "slug": "1318-sulayman-ibn-khalil-tarikh-qustantiniyya",
+  "title": {
+    "canonical": "Tarikh Qustantiniyya",
+    "ar": "التحفة السنية في تاريخ القسطنطينية"
+  },
+  "author": {
+    "canonical": "Sulayman Ibn Khalil",
+    "ar": "سليمان بن خليل بن بطرس بن جاويش"
+  },
+  "aliases": [],
+  "author_death_hijri": 1318,
+  "author_death_ce": 1900,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1318SulaymanIbnKhalil.TarikhQustantiniyya.Hindawi029064250-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1318SulaymanIbnKhalil/1318SulaymanIbnKhalil.TarikhQustantiniyya/1318SulaymanIbnKhalil.TarikhQustantiniyya.Hindawi029064250-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1318/1318SulaymanIbnKhalil.TarikhQustantiniyya.Hindawi029064250-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1318SulaymanIbnKhalil/1318SulaymanIbnKhalil.TarikhQustantiniyya/1318SulaymanIbnKhalil.TarikhQustantiniyya.Hindawi029064250-ara1",
+      "size_bytes": 579522,
+      "checksum_sha256": "d604fa0e8d7ff8b5420a76023bdd92f55d701dd4cf090ee9e539b3dfbcd31f8e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

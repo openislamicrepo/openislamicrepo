@@ -1,0 +1,70 @@
+{
+  "id": "oir-004037",
+  "slug": "0701-ibn-nasr-allah-jazari-maqamat",
+  "title": {
+    "canonical": "Maqamat",
+    "ar": "المقامات الزينية"
+  },
+  "author": {
+    "canonical": "Ibn Nasr Allah Jazari",
+    "ar": "ابن الصيقل الجزري"
+  },
+  "aliases": [],
+  "author_death_hijri": 701,
+  "author_death_ce": 1302,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0701IbnNasrAllahJazari.Maqamat.JK010644-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0701IbnNasrAllahJazari/0701IbnNasrAllahJazari.Maqamat/0701IbnNasrAllahJazari.Maqamat.JK010644-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0701/0701IbnNasrAllahJazari.Maqamat.JK010644-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0701IbnNasrAllahJazari/0701IbnNasrAllahJazari.Maqamat/0701IbnNasrAllahJazari.Maqamat.JK010644-ara1",
+      "size_bytes": 627476,
+      "checksum_sha256": "a263ab5ee0babb006ec6ff27ea1bf3033eb8ee1f1934622d7beb6c44951012d6",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0701IbnNasrAllahJazari.Maqamat.Shamela0000644-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0701IbnNasrAllahJazari/0701IbnNasrAllahJazari.Maqamat/0701IbnNasrAllahJazari.Maqamat.Shamela0000644-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0701/0701IbnNasrAllahJazari.Maqamat.Shamela0000644-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0701IbnNasrAllahJazari/0701IbnNasrAllahJazari.Maqamat/0701IbnNasrAllahJazari.Maqamat.Shamela0000644-ara1",
+      "size_bytes": 628159,
+      "checksum_sha256": "5443ea784cc91e7eb64f31ecf9270798f25d2ffd0817f7332a1a03ec9c87ada6",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

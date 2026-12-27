@@ -1,0 +1,48 @@
+{
+  "id": "oir-000998",
+  "slug": "0304-hasan-utrush-bisat",
+  "title": {
+    "canonical": "Bisat",
+    "ar": "كتاب البساط"
+  },
+  "author": {
+    "canonical": "Hasan Utrush",
+    "ar": "الإمام الناصرللحق الحسن بن علي الأطروش"
+  },
+  "aliases": [],
+  "author_death_hijri": 304,
+  "author_death_ce": 917,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0304HasanUtrush.Bisat.Zaydiyya0000041-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0304HasanUtrush/0304HasanUtrush.Bisat/0304HasanUtrush.Bisat.Zaydiyya0000041-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0304/0304HasanUtrush.Bisat.Zaydiyya0000041-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0304HasanUtrush/0304HasanUtrush.Bisat/0304HasanUtrush.Bisat.Zaydiyya0000041-ara1",
+      "size_bytes": 209145,
+      "checksum_sha256": "b3e1915b6cf9b64481131d834d4249a452921fa1aa5959180cd28c6995b22f60",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

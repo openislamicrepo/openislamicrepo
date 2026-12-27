@@ -1,0 +1,49 @@
+{
+  "id": "oir-005321",
+  "slug": "0880-ibn-ahmad-shams-din-asyuti-fadail-sham",
+  "title": {
+    "canonical": "Fadail Sham",
+    "ar": "كتاب فضائل الشام"
+  },
+  "author": {
+    "canonical": "Ibn Ahmad Shams Din Asyuti",
+    "ar": "شمس الدين محمد بن أحمد بن علي الأسيوطي"
+  },
+  "aliases": [],
+  "author_death_hijri": 880,
+  "author_death_ce": 1475,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0880IbnAhmadShamsDinAsyuti.FadailSham.Masaha004845BK5-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0880IbnAhmadShamsDinAsyuti/0880IbnAhmadShamsDinAsyuti.FadailSham/0880IbnAhmadShamsDinAsyuti.FadailSham.Masaha004845BK5-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0880/0880IbnAhmadShamsDinAsyuti.FadailSham.Masaha004845BK5-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0880IbnAhmadShamsDinAsyuti/0880IbnAhmadShamsDinAsyuti.FadailSham/0880IbnAhmadShamsDinAsyuti.FadailSham.Masaha004845BK5-ara1.completed",
+      "size_bytes": 102404,
+      "checksum_sha256": "6ff8132028a5920d4786f6f167bf178074fc8e2ef7f294041c179dd108f81fbc",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://www.worldcat.org/title/827861948 | عادل ابن سعد | دار الكتب العلمية"
+    }
+  ]
+}

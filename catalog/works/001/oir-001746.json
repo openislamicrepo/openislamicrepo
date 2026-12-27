@@ -1,0 +1,72 @@
+{
+  "id": "oir-001746",
+  "slug": "0392-ibn-jinni-mawsili-arud",
+  "title": {
+    "canonical": "Arud",
+    "ar": "كتاب العروض"
+  },
+  "author": {
+    "canonical": "Ibn Jinni al-Mawsili",
+    "ar": "ابن جني الموصلي"
+  },
+  "aliases": [],
+  "author_death_hijri": 392,
+  "author_death_ce": 1002,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0392IbnJinniMawsili.Carud.JK000956-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0392IbnJinniMawsili/0392IbnJinniMawsili.Carud/0392IbnJinniMawsili.Carud.JK000956-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0392/0392IbnJinniMawsili.Carud.JK000956-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0392IbnJinniMawsili/0392IbnJinniMawsili.Carud/0392IbnJinniMawsili.Carud.JK000956-ara1",
+      "size_bytes": 61818,
+      "checksum_sha256": "ce5a1652d4a858bc6a261566affc8ee87c272f5b89906e4f107946435c24457e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د أحمد فوزي الهيب | الكويت | 1407هـ 1987م | دار القلم"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0392IbnJinniMawsili.Carud.Shamela0006917-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0392IbnJinniMawsili/0392IbnJinniMawsili.Carud/0392IbnJinniMawsili.Carud.Shamela0006917-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0392/0392IbnJinniMawsili.Carud.Shamela0006917-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0392IbnJinniMawsili/0392IbnJinniMawsili.Carud/0392IbnJinniMawsili.Carud.Shamela0006917-ara1",
+      "size_bytes": 62241,
+      "checksum_sha256": "5cf81cd0154fe3fbc72b3d829c17e8bec1c0ceb71ba53dd3cc270e10746a1b7a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د أحمد فوزي الهيب | دار القلم - الكويت"
+    }
+  ]
+}

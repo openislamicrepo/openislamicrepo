@@ -1,0 +1,75 @@
+{
+  "id": "oir-005520",
+  "slug": "0911-suyuti-fadd-wia",
+  "title": {
+    "canonical": "Fadd Wia",
+    "ar": "فض الوعاء"
+  },
+  "author": {
+    "canonical": "Jalal al-Din al-Suyuti",
+    "ar": "جلال الدين السيوطي",
+    "tr": "Celâleddin es-Süyûtî"
+  },
+  "aliases": [
+    "فض الوعاء في أحاديث رفع اليدين بالدعاء"
+  ],
+  "author_death_hijri": 911,
+  "author_death_ce": 1505,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0911Suyuti.FaddWica.JK000086-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0911Suyuti/0911Suyuti.FaddWica/0911Suyuti.FaddWica.JK000086-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0911/0911Suyuti.FaddWica.JK000086-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0911Suyuti/0911Suyuti.FaddWica/0911Suyuti.FaddWica.JK000086-ara1",
+      "size_bytes": 37167,
+      "checksum_sha256": "e2371b77679fb255b0d267479e56f573f0ed44deca398014a9b70d58faf5839f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الأردن | مكتبة المنار"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0911Suyuti.FaddWica.Shamela0006262-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0911Suyuti/0911Suyuti.FaddWica/0911Suyuti.FaddWica.Shamela0006262-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0911/0911Suyuti.FaddWica.Shamela0006262-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0911Suyuti/0911Suyuti.FaddWica/0911Suyuti.FaddWica.Shamela0006262-ara1",
+      "size_bytes": 37992,
+      "checksum_sha256": "e1c9ff7065a1c26b54bbd74810a3ea6cf3642ae6085a6282e884e258a3c6c3e1",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مكتبة المنار - الأردن"
+    }
+  ]
+}

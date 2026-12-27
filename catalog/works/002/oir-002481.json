@@ -1,0 +1,73 @@
+{
+  "id": "oir-002481",
+  "slug": "0463-khatib-baghdadi-tali-talkhis-mutashabih",
+  "title": {
+    "canonical": "Tali Talkhis Mutashabih",
+    "ar": "تالي تلخيص المتشابه"
+  },
+  "author": {
+    "canonical": "al-Khatib al-Baghdadi",
+    "ar": "الخطيب البغدادي",
+    "tr": "Hatîb el-Bağdâdî"
+  },
+  "aliases": [],
+  "author_death_hijri": 463,
+  "author_death_ce": 1071,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0463KhatibBaghdadi.TaliTalkhisMutashabih.JK000617-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0463KhatibBaghdadi/0463KhatibBaghdadi.TaliTalkhisMutashabih/0463KhatibBaghdadi.TaliTalkhisMutashabih.JK000617-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0463/0463KhatibBaghdadi.TaliTalkhisMutashabih.JK000617-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0463KhatibBaghdadi/0463KhatibBaghdadi.TaliTalkhisMutashabih/0463KhatibBaghdadi.TaliTalkhisMutashabih.JK000617-ara1",
+      "size_bytes": 389762,
+      "checksum_sha256": "6eff68104c1cfce3860a218af440a1573d5878d58ddad430bfab64381d953d34",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مشهور بن حسن آل سلمان , أحمد الشقيرات | الرياض | 1417 | دار الصميعي"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0463KhatibBaghdadi.TaliTalkhisMutashabih.Shamela0006003-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0463KhatibBaghdadi/0463KhatibBaghdadi.TaliTalkhisMutashabih/0463KhatibBaghdadi.TaliTalkhisMutashabih.Shamela0006003-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0463/0463KhatibBaghdadi.TaliTalkhisMutashabih.Shamela0006003-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0463KhatibBaghdadi/0463KhatibBaghdadi.TaliTalkhisMutashabih/0463KhatibBaghdadi.TaliTalkhisMutashabih.Shamela0006003-ara1",
+      "size_bytes": 392646,
+      "checksum_sha256": "61c7c9912b6347c28c82c06da1b3ea67042dc85ca2c99c0d28a110fb1569d65f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مشهور بن حسن آل سلمان , أحمد الشقيرات | دار الصميعي - الرياض"
+    }
+  ]
+}

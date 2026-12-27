@@ -1,0 +1,48 @@
+{
+  "id": "oir-002304",
+  "slug": "0450-ibn-abi-nasr-balkhi-ahadith",
+  "title": {
+    "canonical": "Ahadith",
+    "ar": "أحاديث محمد بن أبي نصر البلخي"
+  },
+  "author": {
+    "canonical": "Ibn Abi Nasr Balkhi",
+    "ar": "محمد بن أبي نصر البلخي"
+  },
+  "aliases": [],
+  "author_death_hijri": 450,
+  "author_death_ce": 1058,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0450IbnAbiNasrBalkhi.Ahadith.ShamAY0032832-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0450IbnAbiNasrBalkhi/0450IbnAbiNasrBalkhi.Ahadith/0450IbnAbiNasrBalkhi.Ahadith.ShamAY0032832-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0450/0450IbnAbiNasrBalkhi.Ahadith.ShamAY0032832-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0450IbnAbiNasrBalkhi/0450IbnAbiNasrBalkhi.Ahadith/0450IbnAbiNasrBalkhi.Ahadith.ShamAY0032832-ara1",
+      "size_bytes": 14635,
+      "checksum_sha256": "e10ee8a8b69543fa99bc4e37400b958d7081fb0f69f89ef2905ee40a7febc13f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

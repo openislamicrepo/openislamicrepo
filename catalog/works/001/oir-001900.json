@@ -1,0 +1,49 @@
+{
+  "id": "oir-001900",
+  "slug": "0411-muayyad-ahmad-tabsira",
+  "title": {
+    "canonical": "Tabsira",
+    "ar": "التبصرة"
+  },
+  "author": {
+    "canonical": "al-Muayyad Ahmad",
+    "ar": "المؤيد أحمد"
+  },
+  "aliases": [],
+  "author_death_hijri": 411,
+  "author_death_ce": 1020,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0411MuayyadAhmad.Tabsira.Zaydiyya0000457-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0411MuayyadAhmad/0411MuayyadAhmad.Tabsira/0411MuayyadAhmad.Tabsira.Zaydiyya0000457-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0411/0411MuayyadAhmad.Tabsira.Zaydiyya0000457-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0411MuayyadAhmad/0411MuayyadAhmad.Tabsira/0411MuayyadAhmad.Tabsira.Zaydiyya0000457-ara1",
+      "size_bytes": 67849,
+      "checksum_sha256": "d8b4fd0a971a32a6ed01e00933f9d2de8a366f7648fa713a0eab4d748421b61a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبدالكريم جدبان ."
+    }
+  ]
+}

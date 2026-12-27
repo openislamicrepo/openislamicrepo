@@ -1,0 +1,73 @@
+{
+  "id": "oir-000707",
+  "slug": "0277-abu-hatim-razi-zuhd",
+  "title": {
+    "canonical": "Zuhd",
+    "ar": "الزهد"
+  },
+  "author": {
+    "canonical": "Abu Hatim Razi",
+    "ar": "محمد بن إدريس بن المنذر بن داود بن مهران الحنظلي الرازي"
+  },
+  "aliases": [
+    "الزهد لأبي حاتم الرازي"
+  ],
+  "author_death_hijri": 277,
+  "author_death_ce": 890,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tasawwuf",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0277AbuHatimRazi.Zuhd.Shamela0003525-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0277AbuHatimRazi/0277AbuHatimRazi.Zuhd/0277AbuHatimRazi.Zuhd.Shamela0003525-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0277/0277AbuHatimRazi.Zuhd.Shamela0003525-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0277AbuHatimRazi/0277AbuHatimRazi.Zuhd/0277AbuHatimRazi.Zuhd.Shamela0003525-ara1",
+      "size_bytes": 48947,
+      "checksum_sha256": "fcb1dc0b033717cc63e13332f611818d4579f2d1aa5a56014f77bd743c24622e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "منذر سليم محمود الدومي | دار أطلس للنشر والتوزيع، الرياض - السعودية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0277AbuHatimRazi.Zuhd.JK011357-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0277AbuHatimRazi/0277AbuHatimRazi.Zuhd/0277AbuHatimRazi.Zuhd.JK011357-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0277/0277AbuHatimRazi.Zuhd.JK011357-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0277AbuHatimRazi/0277AbuHatimRazi.Zuhd/0277AbuHatimRazi.Zuhd.JK011357-ara1",
+      "size_bytes": 51864,
+      "checksum_sha256": "84a32eed7647ed4b8ecf0dad179c3f2f06b51d036f0d2f27b48c62c0632b52f1",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

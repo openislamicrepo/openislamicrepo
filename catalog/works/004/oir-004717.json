@@ -1,0 +1,50 @@
+{
+  "id": "oir-004717",
+  "slug": "0774-abd-majid-tabrizi-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "fa": "ديوان"
+  },
+  "author": {
+    "canonical": "Abd al-Majid al-Tabrizi",
+    "fa": "عبد المجيد التبريزي"
+  },
+  "aliases": [],
+  "author_death_hijri": 774,
+  "author_death_ce": 1373,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0774CabdMajidTabrizi.Diwan.AOCP20251117024-per1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0774CabdMajidTabrizi/0774CabdMajidTabrizi.Diwan/0774CabdMajidTabrizi.Diwan.AOCP20251117024-per1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0774/0774CabdMajidTabrizi.Diwan.AOCP20251117024-per1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0774CabdMajidTabrizi/0774CabdMajidTabrizi.Diwan/0774CabdMajidTabrizi.Diwan.AOCP20251117024-per1",
+      "size_bytes": 522007,
+      "checksum_sha256": "dd3017581bc748d4988e495ed807ddd9be1beb909e4fe94177c48eb82e1e07b6",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://search.worldcat.org/title/1268549384",
+      "uncorrected_ocr": true
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "oir-006062",
+  "slug": "1052-abd-haqq-dihlawi-lumat-tanqih",
+  "title": {
+    "canonical": "Lumat Tanqih",
+    "ar": "لمعات التنقيح في شرح مشكاة المصابيح"
+  },
+  "author": {
+    "canonical": "Abd Haqq Dihlawi",
+    "ar": "عبد الحق بن سيف الدين بن سعد الله البخاري الدهلوي الحنفي «المولود بدهلي في الهند سنة (958 ه) والمتوفى بها سنة (1052 ه) رحمه الله تعالى»"
+  },
+  "aliases": [],
+  "author_death_hijri": 1052,
+  "author_death_ce": 1642,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith-commentary",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1052CabdHaqqDihlawi.LumcatTanqih.Sham19Y0145212-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1052CabdHaqqDihlawi/1052CabdHaqqDihlawi.LumcatTanqih/1052CabdHaqqDihlawi.LumcatTanqih.Sham19Y0145212-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1052/1052CabdHaqqDihlawi.LumcatTanqih.Sham19Y0145212-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1052CabdHaqqDihlawi/1052CabdHaqqDihlawi.LumcatTanqih/1052CabdHaqqDihlawi.LumcatTanqih.Sham19Y0145212-ara1",
+      "size_bytes": 12451905,
+      "checksum_sha256": "fd1ac62388c84b1c592c2c8b75748d232649c14cf649d98acfb2b3513a4bd3e4",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الأولى، 1435 ه - 2014 م | دار النوادر، دمشق - سوريا"
+    }
+  ]
+}

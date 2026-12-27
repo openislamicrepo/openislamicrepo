@@ -1,0 +1,74 @@
+{
+  "id": "oir-005049",
+  "slug": "0832-taqi-fasi-zuhur-muqtatafa",
+  "title": {
+    "canonical": "Al-Zuhur al-Muqtatafa min tarikh Makka al-Musharrafa",
+    "ar": "الزهور المقتطفة من تاريخ مكة المشرفة"
+  },
+  "author": {
+    "canonical": "al-Taqi al-Fasi",
+    "ar": "التقي الفاسي"
+  },
+  "aliases": [
+    "Zuhur Muqtatafa"
+  ],
+  "author_death_hijri": 832,
+  "author_death_ce": 1429,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0832TaqiFasi.ZuhurMuqtatafa.MMS00004-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0832TaqiFasi/0832TaqiFasi.ZuhurMuqtatafa/0832TaqiFasi.ZuhurMuqtatafa.MMS00004-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0832/0832TaqiFasi.ZuhurMuqtatafa.MMS00004-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0832TaqiFasi/0832TaqiFasi.ZuhurMuqtatafa/0832TaqiFasi.ZuhurMuqtatafa.MMS00004-ara1",
+      "size_bytes": 392287,
+      "checksum_sha256": "11e2204be4b7c91d0d2739b3f7f0eeb1303524abc5d451bf1fef4e0e127043c9",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "ʿUmar ʿAlī | Maktabat al-Thaqāfa al-Dīnīya"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0832TaqiFasi.ZuhurMuqtatafa.Masaha004654-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0832TaqiFasi/0832TaqiFasi.ZuhurMuqtatafa/0832TaqiFasi.ZuhurMuqtatafa.Masaha004654-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0832/0832TaqiFasi.ZuhurMuqtatafa.Masaha004654-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0832TaqiFasi/0832TaqiFasi.ZuhurMuqtatafa/0832TaqiFasi.ZuhurMuqtatafa.Masaha004654-ara1",
+      "size_bytes": 477048,
+      "checksum_sha256": "4abbc9949bb2c3e93b7d5711ec5327564f24814de8854be2201023d6acf4d408",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مكتبة نزار مصطفى الباز"
+    }
+  ]
+}

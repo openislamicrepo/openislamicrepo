@@ -1,0 +1,71 @@
+{
+  "id": "oir-001854",
+  "slug": "0403-ibn-zanjala-hujjat-qiraat",
+  "title": {
+    "canonical": "Hujjat Qiraat",
+    "ar": "حجة القراءات"
+  },
+  "author": {
+    "canonical": "Ibn Zanjala",
+    "ar": "ابن زنجلة"
+  },
+  "aliases": [],
+  "author_death_hijri": 403,
+  "author_death_ce": 1013,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "ulum-al-quran",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0403IbnZanjala.HujjatQiraat.JK000875-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0403IbnZanjala/0403IbnZanjala.HujjatQiraat/0403IbnZanjala.HujjatQiraat.JK000875-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0403/0403IbnZanjala.HujjatQiraat.JK000875-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0403IbnZanjala/0403IbnZanjala.HujjatQiraat/0403IbnZanjala.HujjatQiraat.JK000875-ara1",
+      "size_bytes": 1106367,
+      "checksum_sha256": "69e7ac967b46701c2bc7923b453de9b96508662e62e89fddaa6e14168d1deada",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0403IbnZanjala.HujjatQiraat.Shamela0005531-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0403IbnZanjala/0403IbnZanjala.HujjatQiraat/0403IbnZanjala.HujjatQiraat.Shamela0005531-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0403/0403IbnZanjala.HujjatQiraat.Shamela0005531-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0403IbnZanjala/0403IbnZanjala.HujjatQiraat/0403IbnZanjala.HujjatQiraat.Shamela0005531-ara1",
+      "size_bytes": 1065487,
+      "checksum_sha256": "5039c8611cd643141899329ea05bdac73478c037a2b3550ea15fbacab2a81f73",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دار الرسالة"
+    }
+  ]
+}

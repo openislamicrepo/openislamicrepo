@@ -1,0 +1,74 @@
+{
+  "id": "oir-003699",
+  "slug": "0650-rashid-din-dimashqi-mashyakha-baghdadiyya",
+  "title": {
+    "canonical": "Mashyakha Baghdadiyya",
+    "ar": "المشيخة البغدادية للأموي"
+  },
+  "author": {
+    "canonical": "Rashid Din Dimashqi",
+    "ar": "رشيد الدين، أبو العباس أحمد بن المفرج بن علي بن عبد العزيز بن مسلمة الدمشقي"
+  },
+  "aliases": [
+    "المشيخة البغدادية"
+  ],
+  "author_death_hijri": 650,
+  "author_death_ce": 1252,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0650RashidDinDimashqi.MashyakhaBaghdadiyya.Shamela0009389-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0650RashidDinDimashqi/0650RashidDinDimashqi.MashyakhaBaghdadiyya/0650RashidDinDimashqi.MashyakhaBaghdadiyya.Shamela0009389-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0650/0650RashidDinDimashqi.MashyakhaBaghdadiyya.Shamela0009389-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0650RashidDinDimashqi/0650RashidDinDimashqi.MashyakhaBaghdadiyya/0650RashidDinDimashqi.MashyakhaBaghdadiyya.Shamela0009389-ara1",
+      "size_bytes": 195943,
+      "checksum_sha256": "ada20e0717fff2adc978a27ac3ab868c78af0dc70ef7747f218b165c16ba76d0",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "كامران سعد الله الدلوي | دار الغرب الإسلامي، بيروت"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0650RashidDinDimashqi.MashyakhaBaghdadiyya.Shamela0026471-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0650RashidDinDimashqi/0650RashidDinDimashqi.MashyakhaBaghdadiyya/0650RashidDinDimashqi.MashyakhaBaghdadiyya.Shamela0026471-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0650/0650RashidDinDimashqi.MashyakhaBaghdadiyya.Shamela0026471-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0650RashidDinDimashqi/0650RashidDinDimashqi.MashyakhaBaghdadiyya/0650RashidDinDimashqi.MashyakhaBaghdadiyya.Shamela0026471-ara1",
+      "size_bytes": 187247,
+      "checksum_sha256": "87d87b70aa2412d300e7835f397e28a52c8cba80daf11edc7d248783c4aee722",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عامر حسن صبري | مؤسسة الريان [طبع ضمن مجموع فيه ثلاث من كتب المشيخات الحديثية]"
+    }
+  ]
+}

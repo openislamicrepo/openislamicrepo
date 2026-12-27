@@ -1,0 +1,47 @@
+{
+  "id": "oir-007018",
+  "slug": "1338-abu-muslim-bahlani-darak-muna",
+  "title": {
+    "canonical": "Darak Muna",
+    "ar": "درك المنى في تخميس سموط الثنا لأبي مسلم البهلاني"
+  },
+  "author": {
+    "canonical": "Abu Muslim Bahlani"
+  },
+  "aliases": [],
+  "author_death_hijri": 1338,
+  "author_death_ce": 1920,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1338AbuMuslimBahlani.DarakMuna.ShamIbadiyya0000651-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1338AbuMuslimBahlani/1338AbuMuslimBahlani.DarakMuna/1338AbuMuslimBahlani.DarakMuna.ShamIbadiyya0000651-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1338/1338AbuMuslimBahlani.DarakMuna.ShamIbadiyya0000651-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1338AbuMuslimBahlani/1338AbuMuslimBahlani.DarakMuna/1338AbuMuslimBahlani.DarakMuna.ShamIbadiyya0000651-ara1",
+      "size_bytes": 24485,
+      "checksum_sha256": "7c0edd02640bc265a6138f4279cca60a47cb1b3b8f1a56fa08bab1ef2636d17a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

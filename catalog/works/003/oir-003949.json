@@ -1,0 +1,72 @@
+{
+  "id": "oir-003949",
+  "slug": "0686-radi-din-astarabadhi-sharh-shafiya-ibn-hajib",
+  "title": {
+    "canonical": "Sharh Shafiya Ibn Hajib",
+    "ar": "شرح شافية ابن الحاجب"
+  },
+  "author": {
+    "canonical": "Radi Din Astarabadhi",
+    "ar": "رضي الدين الأستراباذي"
+  },
+  "aliases": [],
+  "author_death_hijri": 686,
+  "author_death_ce": 1287,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "grammar",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0686RadiDinAstarabadhi.SharhShafiyaIbnHajib.Shia003932Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0686RadiDinAstarabadhi/0686RadiDinAstarabadhi.SharhShafiyaIbnHajib/0686RadiDinAstarabadhi.SharhShafiyaIbnHajib.Shia003932Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0686/0686RadiDinAstarabadhi.SharhShafiyaIbnHajib.Shia003932Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0686RadiDinAstarabadhi/0686RadiDinAstarabadhi.SharhShafiyaIbnHajib/0686RadiDinAstarabadhi.SharhShafiyaIbnHajib.Shia003932Vols-ara1",
+      "size_bytes": 2622606,
+      "checksum_sha256": "7e5f9560f3818dba78dc8af8604c827837dcfb69f6e382425cd4f6047ba33d2c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "تحقيق وضبط وشرح : محمد نور الحسن ، محمد الزفزاف ، محمد محيي الدين عبد الحميد | 1395 - 1975 م"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0686RadiDinAstarabadhi.SharhShafiyaIbnHajib.Shamela0021567-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0686RadiDinAstarabadhi/0686RadiDinAstarabadhi.SharhShafiyaIbnHajib/0686RadiDinAstarabadhi.SharhShafiyaIbnHajib.Shamela0021567-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0686/0686RadiDinAstarabadhi.SharhShafiyaIbnHajib.Shamela0021567-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0686RadiDinAstarabadhi/0686RadiDinAstarabadhi.SharhShafiyaIbnHajib/0686RadiDinAstarabadhi.SharhShafiyaIbnHajib.Shamela0021567-ara1",
+      "size_bytes": 2637631,
+      "checksum_sha256": "86fc9b87d1bbb219aebc411a358fb1142eb0d75527b3c93c38f2250dcaa86e77",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "1395 هـ - 1975 م | دار الكتب العلمية بيروت - لبنان"
+    }
+  ]
+}

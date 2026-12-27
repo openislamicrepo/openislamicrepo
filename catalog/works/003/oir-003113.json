@@ -1,0 +1,72 @@
+{
+  "id": "oir-003113",
+  "slug": "0577-abu-barakat-anbari-bulgha-fi-farq",
+  "title": {
+    "canonical": "Bulgha Fi Farq",
+    "ar": "البلغة في الفرق بين المذكر والمؤنث"
+  },
+  "author": {
+    "canonical": "Ibn al-Anbari",
+    "ar": "ابن الأنباري"
+  },
+  "aliases": [],
+  "author_death_hijri": 577,
+  "author_death_ce": 1181,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "grammar",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0577AbuBarakatAnbari.BulghaFiFarq.JK009167-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0577AbuBarakatAnbari/0577AbuBarakatAnbari.BulghaFiFarq/0577AbuBarakatAnbari.BulghaFiFarq.JK009167-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0577/0577AbuBarakatAnbari.BulghaFiFarq.JK009167-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0577AbuBarakatAnbari/0577AbuBarakatAnbari.BulghaFiFarq/0577AbuBarakatAnbari.BulghaFiFarq.JK009167-ara1",
+      "size_bytes": 25765,
+      "checksum_sha256": "22be5d3a5193402ca7c7c266aa7c009866b8c8f74367f538ebc412d886678d11",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الدكتور رمضان عبد التواب | القاهرة - مصر | 1417 هـ _ 1996 م | مكتبة الخانجي"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0577AbuBarakatAnbari.BulghaFiFarq.Shamela0007002-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0577AbuBarakatAnbari/0577AbuBarakatAnbari.BulghaFiFarq/0577AbuBarakatAnbari.BulghaFiFarq.Shamela0007002-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0577/0577AbuBarakatAnbari.BulghaFiFarq.Shamela0007002-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0577AbuBarakatAnbari/0577AbuBarakatAnbari.BulghaFiFarq/0577AbuBarakatAnbari.BulghaFiFarq.Shamela0007002-ara1",
+      "size_bytes": 24661,
+      "checksum_sha256": "4efa42a3659d0f9bdfa2740e38a003f968c64784503b059bf15dae2b55b39332",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الدكتور رمضان عبد التواب | مكتبة الخانجي - القاهرة - مصر"
+    }
+  ]
+}

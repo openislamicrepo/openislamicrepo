@@ -1,0 +1,74 @@
+{
+  "id": "oir-001888",
+  "slug": "0410-abd-wahid-tamimi-itiqad-ibn-hanbal",
+  "title": {
+    "canonical": "Itiqad Ibn Hanbal",
+    "ar": "طبقات الحنابلة"
+  },
+  "author": {
+    "canonical": "Abd al-Wahid al-Tamimi",
+    "ar": "عبد الواحد التميمي"
+  },
+  "aliases": [
+    "اعتقاد الإمام ابن حنبل"
+  ],
+  "author_death_hijri": 410,
+  "author_death_ce": 1019,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0410CabdWahidTamimi.IctiqadIbnHanbal.JK000200-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0410CabdWahidTamimi/0410CabdWahidTamimi.IctiqadIbnHanbal/0410CabdWahidTamimi.IctiqadIbnHanbal.JK000200-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0410/0410CabdWahidTamimi.IctiqadIbnHanbal.JK000200-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0410CabdWahidTamimi/0410CabdWahidTamimi.IctiqadIbnHanbal/0410CabdWahidTamimi.IctiqadIbnHanbal.JK000200-ara1",
+      "size_bytes": 40383,
+      "checksum_sha256": "c1328d0a95ac10aabcd647daaf8467fed62f4e2def4ce1190969fc025b0370db",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد حامد الفقي | بيروت | دار المعرفة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0410CabdWahidTamimi.IctiqadIbnHanbal.ShamAY0033902-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0410CabdWahidTamimi/0410CabdWahidTamimi.IctiqadIbnHanbal/0410CabdWahidTamimi.IctiqadIbnHanbal.ShamAY0033902-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0410/0410CabdWahidTamimi.IctiqadIbnHanbal.ShamAY0033902-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0410CabdWahidTamimi/0410CabdWahidTamimi.IctiqadIbnHanbal/0410CabdWahidTamimi.IctiqadIbnHanbal.ShamAY0033902-ara1",
+      "size_bytes": 38533,
+      "checksum_sha256": "012660080fb374768d0ee7a593a0f9d02fbabef00bac4933a0073a0a7b62d01f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دار المعرفة - بيروت"
+    }
+  ]
+}

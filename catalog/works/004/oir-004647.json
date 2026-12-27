@@ -1,0 +1,48 @@
+{
+  "id": "oir-004647",
+  "slug": "0763-ibn-ali-shabanakarai-majma-ansab",
+  "title": {
+    "canonical": "Majma Ansab"
+  },
+  "author": {
+    "canonical": "Ibn Ali Shabanakarai"
+  },
+  "aliases": [],
+  "author_death_hijri": 763,
+  "author_death_ce": 1362,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0763IbnCaliShabanakarai.MajmacAnsab.AOCP20250214606-per1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0763IbnCaliShabanakarai/0763IbnCaliShabanakarai.MajmacAnsab/0763IbnCaliShabanakarai.MajmacAnsab.AOCP20250214606-per1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0763/0763IbnCaliShabanakarai.MajmacAnsab.AOCP20250214606-per1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0763IbnCaliShabanakarai/0763IbnCaliShabanakarai.MajmacAnsab/0763IbnCaliShabanakarai.MajmacAnsab.AOCP20250214606-per1",
+      "size_bytes": 1039396,
+      "checksum_sha256": "5a116cbe418ba1abed3c53c2e32dd042fa1e22db38d41e5ffd4e68fbee8c78cd",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://search.worldcat.org/title/840487760",
+      "uncorrected_ocr": true
+    }
+  ]
+}

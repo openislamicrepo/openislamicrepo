@@ -1,0 +1,72 @@
+{
+  "id": "oir-001440",
+  "slug": "0361-abu-said-kudami-mutabar",
+  "title": {
+    "canonical": "Mutabar",
+    "ar": "المعتبر1+2"
+  },
+  "author": {
+    "canonical": "Abu Said al-Kudami",
+    "ar": "أبو سعيد الكدمي"
+  },
+  "aliases": [
+    "المعتبر لأبي سعيد الكدمي"
+  ],
+  "author_death_hijri": 361,
+  "author_death_ce": 972,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0361AbuSacidKudami.Muctabar.ShamIbadiyya0000231-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0361AbuSacidKudami/0361AbuSacidKudami.Muctabar/0361AbuSacidKudami.Muctabar.ShamIbadiyya0000231-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0361/0361AbuSacidKudami.Muctabar.ShamIbadiyya0000231-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0361AbuSacidKudami/0361AbuSacidKudami.Muctabar/0361AbuSacidKudami.Muctabar.ShamIbadiyya0000231-ara1",
+      "size_bytes": 537131,
+      "checksum_sha256": "ac2edf0dec34f6e9a10a5c33ef959e0f2ed194a39bffd1ba8e4a8472a396d8cf",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0361AbuSacidKudami.Muctabar.ShamIbadiyya0000130-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0361AbuSacidKudami/0361AbuSacidKudami.Muctabar/0361AbuSacidKudami.Muctabar.ShamIbadiyya0000130-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0361/0361AbuSacidKudami.Muctabar.ShamIbadiyya0000130-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0361AbuSacidKudami/0361AbuSacidKudami.Muctabar/0361AbuSacidKudami.Muctabar.ShamIbadiyya0000130-ara1",
+      "size_bytes": 468474,
+      "checksum_sha256": "7feadccdd980b05bde80c93ec03309eb821c8014597435ca418f2ab247005591",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

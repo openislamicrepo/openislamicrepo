@@ -1,0 +1,71 @@
+{
+  "id": "oir-000478",
+  "slug": "0246-qasim-rassi-imamat-ali",
+  "title": {
+    "canonical": "Imamat Ali",
+    "ar": "امامة علي بن أبي طالب"
+  },
+  "author": {
+    "canonical": "al-Qasim al-Rassi",
+    "ar": "القاسم الرسي"
+  },
+  "aliases": [],
+  "author_death_hijri": 246,
+  "author_death_ce": 860,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0246QasimRassi.ImamatCali.Zaydiyya0000075BK21-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0246QasimRassi/0246QasimRassi.ImamatCali/0246QasimRassi.ImamatCali.Zaydiyya0000075BK21-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0246/0246QasimRassi.ImamatCali.Zaydiyya0000075BK21-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0246QasimRassi/0246QasimRassi.ImamatCali/0246QasimRassi.ImamatCali.Zaydiyya0000075BK21-ara1",
+      "size_bytes": 9534,
+      "checksum_sha256": "da70beb4760023d2f00c6972829378f384fac205912d0c2114088acecf608ad8",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0246QasimRassi.ImamatCali.Rafed0003477VolsBK22-ara2",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0246QasimRassi/0246QasimRassi.ImamatCali/0246QasimRassi.ImamatCali.Rafed0003477VolsBK22-ara2",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0246/0246QasimRassi.ImamatCali.Rafed0003477VolsBK22-ara2",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0246QasimRassi/0246QasimRassi.ImamatCali/0246QasimRassi.ImamatCali.Rafed0003477VolsBK22-ara2",
+      "size_bytes": 8628,
+      "checksum_sha256": "bb78fa870d0e01d7d7ab53d9e2fac4c8c46946992a7257344b8f024fdf4298be",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبدالكريم أحمد جدبان | 1 | دار الحكمة اليمانية للتجارة والتوكيلات العامة"
+    }
+  ]
+}

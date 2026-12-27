@@ -1,0 +1,48 @@
+{
+  "id": "oir-001296",
+  "slug": "0340-ali-ibn-isa-jisri-risalat-tawhid",
+  "title": {
+    "canonical": "Risalat Tawhid"
+  },
+  "author": {
+    "canonical": "Ali ibn Isa al-Jisri",
+    "ar": "علي بن عيسى الجسري"
+  },
+  "aliases": [],
+  "author_death_hijri": 340,
+  "author_death_ce": 951,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0340CaliIbnCisaJisri.RisalatTawhid.Kraken22021802055304-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0340CaliIbnCisaJisri/0340CaliIbnCisaJisri.RisalatTawhid/0340CaliIbnCisaJisri.RisalatTawhid.Kraken22021802055304-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0340/0340CaliIbnCisaJisri.RisalatTawhid.Kraken22021802055304-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0340CaliIbnCisaJisri/0340CaliIbnCisaJisri.RisalatTawhid/0340CaliIbnCisaJisri.RisalatTawhid.Kraken22021802055304-ara1",
+      "size_bytes": 193756,
+      "checksum_sha256": "a6dde98cd3c1f5538eb936c5303c87f64209be3281a74af3efaa23d58ee2e902",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "uncorrected_ocr": true
+    }
+  ]
+}

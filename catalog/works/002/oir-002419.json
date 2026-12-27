@@ -1,0 +1,71 @@
+{
+  "id": "oir-002419",
+  "slug": "0460-shaykh-tusi-fihrist",
+  "title": {
+    "canonical": "Fihrist",
+    "ar": "الفهرست"
+  },
+  "author": {
+    "canonical": "al-Shaykh al-Tusi",
+    "ar": "الشيخ الطوسي"
+  },
+  "aliases": [],
+  "author_death_hijri": 460,
+  "author_death_ce": 1068,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "bibliography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0460ShaykhTusi.Fihrist.Shia002934-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0460ShaykhTusi/0460ShaykhTusi.Fihrist/0460ShaykhTusi.Fihrist.Shia002934-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0460/0460ShaykhTusi.Fihrist.Shia002934-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0460ShaykhTusi/0460ShaykhTusi.Fihrist/0460ShaykhTusi.Fihrist.Shia002934-ara1.mARkdown",
+      "size_bytes": 391359,
+      "checksum_sha256": "1c4975a18ca0bae40d4c062edad05eef5a8c2c243951dcc2a9bf785415db88df",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/846355641 | الشيخ جواد القيومي | شعبان المعظم 1417"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0460ShaykhTusi.Fihrist.Zaydiyya0000284-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0460ShaykhTusi/0460ShaykhTusi.Fihrist/0460ShaykhTusi.Fihrist.Zaydiyya0000284-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0460/0460ShaykhTusi.Fihrist.Zaydiyya0000284-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0460ShaykhTusi/0460ShaykhTusi.Fihrist/0460ShaykhTusi.Fihrist.Zaydiyya0000284-ara1",
+      "size_bytes": 660671,
+      "checksum_sha256": "4e659dfe73909d6fa1ffd61455636a064c8dc2b85ced5c19088fbb96463bef15",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

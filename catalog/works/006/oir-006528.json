@@ -1,0 +1,73 @@
+{
+  "id": "oir-006528",
+  "slug": "1231-mirza-abu-qasim-qummi-qawanin-usul",
+  "title": {
+    "canonical": "Qawanin Usul",
+    "ar": "القوانين المحكمة في الاصول المتقنة"
+  },
+  "author": {
+    "canonical": "Mirza Abu Qasim Qummi",
+    "ar": "الميرزا القمي"
+  },
+  "aliases": [
+    "قوانين الأصول"
+  ],
+  "author_death_hijri": 1231,
+  "author_death_ce": 1816,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1231MirzaAbuQasimQummi.QawaninUsul.Rafed002622-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1231MirzaAbuQasimQummi/1231MirzaAbuQasimQummi.QawaninUsul/1231MirzaAbuQasimQummi.QawaninUsul.Rafed002622-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1231/1231MirzaAbuQasimQummi.QawaninUsul.Rafed002622-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1231MirzaAbuQasimQummi/1231MirzaAbuQasimQummi.QawaninUsul/1231MirzaAbuQasimQummi.QawaninUsul.Rafed002622-ara1.completed",
+      "size_bytes": 3981800,
+      "checksum_sha256": "08934eba7c91f540a377b671a69a913bb6443b136d5b0efaa8fb8e1dce4a2f3b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/751331474 | دار المحجة البيضاء، 2010"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1231MirzaAbuQasimQummi.QawaninUsul.Shia002760-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1231MirzaAbuQasimQummi/1231MirzaAbuQasimQummi.QawaninUsul/1231MirzaAbuQasimQummi.QawaninUsul.Shia002760-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1231/1231MirzaAbuQasimQummi.QawaninUsul.Shia002760-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1231MirzaAbuQasimQummi/1231MirzaAbuQasimQummi.QawaninUsul/1231MirzaAbuQasimQummi.QawaninUsul.Shia002760-ara1",
+      "size_bytes": 1643392,
+      "checksum_sha256": "fa904926de54c84b49fe91bd18a9118a8fd937133bcc13f66326d7b153390efc",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

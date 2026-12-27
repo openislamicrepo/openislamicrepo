@@ -1,0 +1,96 @@
+{
+  "id": "oir-002273",
+  "slug": "0449-abu-ala-maarri-mujiz-ahmad",
+  "title": {
+    "canonical": "Mujiz Ahmad",
+    "ar": "معجز أحمد"
+  },
+  "author": {
+    "canonical": "Abu al-Ala al-Maarri",
+    "ar": "أبو العلاء المعري"
+  },
+  "aliases": [
+    "اللامع العزيزي شرح ديوان المتنبي",
+    "معجز أحمد (شرح لديوان المتنبي)"
+  ],
+  "author_death_hijri": 449,
+  "author_death_ce": 1057,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0449AbuCalaMacarri.MucjizAhmad.JK010753-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0449AbuCalaMacarri/0449AbuCalaMacarri.MucjizAhmad/0449AbuCalaMacarri.MucjizAhmad.JK010753-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0449/0449AbuCalaMacarri.MucjizAhmad.JK010753-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0449AbuCalaMacarri/0449AbuCalaMacarri.MucjizAhmad/0449AbuCalaMacarri.MucjizAhmad.JK010753-ara1",
+      "size_bytes": 2764752,
+      "checksum_sha256": "d383f12d2269b7156ea418a98665a7529d671bb2a99e90076b173c655699ef27",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0449AbuCalaMacarri.MucjizAhmad.Sham19Y0029591-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0449AbuCalaMacarri/0449AbuCalaMacarri.MucjizAhmad/0449AbuCalaMacarri.MucjizAhmad.Sham19Y0029591-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0449/0449AbuCalaMacarri.MucjizAhmad.Sham19Y0029591-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0449AbuCalaMacarri/0449AbuCalaMacarri.MucjizAhmad/0449AbuCalaMacarri.MucjizAhmad.Sham19Y0029591-ara1",
+      "size_bytes": 2613454,
+      "checksum_sha256": "c5ddb48a95a6c6f3f010ccf69b57191e96b6f5234477b349efeb8291e3b74f47",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد سعيد المولوي | الأولى، 1429 ه - 2008 م | مركز الملك فيصل للبحوث والدراسات الإسلامية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0449AbuCalaMacarri.MucjizAhmad.Shamela0000753-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0449AbuCalaMacarri/0449AbuCalaMacarri.MucjizAhmad/0449AbuCalaMacarri.MucjizAhmad.Shamela0000753-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0449/0449AbuCalaMacarri.MucjizAhmad.Shamela0000753-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0449AbuCalaMacarri/0449AbuCalaMacarri.MucjizAhmad/0449AbuCalaMacarri.MucjizAhmad.Shamela0000753-ara1",
+      "size_bytes": 2765288,
+      "checksum_sha256": "28d18bef00b6928706864f52cc8783ed5a0c371da5b6651718b1ac2eda78f27e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

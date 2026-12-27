@@ -1,0 +1,73 @@
+{
+  "id": "oir-004244",
+  "slug": "0728-ibn-taymiyya-musawwada-fi-usul-fiqh",
+  "title": {
+    "canonical": "Musawwada Fi Usul Fiqh",
+    "ar": "المسودة في أصول الفقه"
+  },
+  "author": {
+    "canonical": "Taqi al-Din ibn Taymiyya",
+    "ar": "تقي الدين ابن تيمية",
+    "tr": "Takıyyüddin İbn Teymiyye"
+  },
+  "aliases": [],
+  "author_death_hijri": 728,
+  "author_death_ce": 1328,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0728IbnTaymiyya.MusawwadaFiUsulFiqh.JK000388-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0728IbnTaymiyya/0728IbnTaymiyya.MusawwadaFiUsulFiqh/0728IbnTaymiyya.MusawwadaFiUsulFiqh.JK000388-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0728/0728IbnTaymiyya.MusawwadaFiUsulFiqh.JK000388-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0728IbnTaymiyya/0728IbnTaymiyya.MusawwadaFiUsulFiqh/0728IbnTaymiyya.MusawwadaFiUsulFiqh.JK000388-ara1",
+      "size_bytes": 1262567,
+      "checksum_sha256": "394385a7509d2fafb1f989de13a45490a37429b32bb754cffebeb7d8c77dca81",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد محيى الدين عبد الحميد | القاهرة | المدني"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0728IbnTaymiyya.MusawwadaFiUsulFiqh.Shamela0011814-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0728IbnTaymiyya/0728IbnTaymiyya.MusawwadaFiUsulFiqh/0728IbnTaymiyya.MusawwadaFiUsulFiqh.Shamela0011814-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0728/0728IbnTaymiyya.MusawwadaFiUsulFiqh.Shamela0011814-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0728IbnTaymiyya/0728IbnTaymiyya.MusawwadaFiUsulFiqh/0728IbnTaymiyya.MusawwadaFiUsulFiqh.Shamela0011814-ara1",
+      "size_bytes": 1279372,
+      "checksum_sha256": "38b8307dbb2d492aea5dd5c7c3e05cee0828007e59c39ffd6ade6321024afa66",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد محيي الدين عبد الحميد | دار الكتاب العربي"
+    }
+  ]
+}

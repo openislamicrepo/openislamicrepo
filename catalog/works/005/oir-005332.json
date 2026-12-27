@@ -1,0 +1,72 @@
+{
+  "id": "oir-005332",
+  "slug": "0884-abu-ishaq-ibn-muflih-maqsid-arshad",
+  "title": {
+    "canonical": "Maqsid Arshad",
+    "ar": "المقصد الأرشد في ذكر أصحاب الإمام أحمد"
+  },
+  "author": {
+    "canonical": "Abu Ishaq Ibn Muflih",
+    "ar": "ابن مفلح"
+  },
+  "aliases": [],
+  "author_death_hijri": 884,
+  "author_death_ce": 1479,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0884AbuIshaqIbnMuflih.MaqsidArshad.Shamela0005890-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0884AbuIshaqIbnMuflih/0884AbuIshaqIbnMuflih.MaqsidArshad/0884AbuIshaqIbnMuflih.MaqsidArshad.Shamela0005890-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0884/0884AbuIshaqIbnMuflih.MaqsidArshad.Shamela0005890-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0884AbuIshaqIbnMuflih/0884AbuIshaqIbnMuflih.MaqsidArshad/0884AbuIshaqIbnMuflih.MaqsidArshad.Shamela0005890-ara1.completed",
+      "size_bytes": 1199163,
+      "checksum_sha256": "d0aa981824c1bdb6dae6a7c54ada1ffa042afe3a8d50fad00b79b128918ac778",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/4771452900 | د عبد الرحمن بن سليمان العثيمين | مكتبة الرشد - الرياض - السعودية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0884AbuIshaqIbnMuflih.MaqsidArshad.JK004503-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0884AbuIshaqIbnMuflih/0884AbuIshaqIbnMuflih.MaqsidArshad/0884AbuIshaqIbnMuflih.MaqsidArshad.JK004503-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0884/0884AbuIshaqIbnMuflih.MaqsidArshad.JK004503-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0884AbuIshaqIbnMuflih/0884AbuIshaqIbnMuflih.MaqsidArshad/0884AbuIshaqIbnMuflih.MaqsidArshad.JK004503-ara1",
+      "size_bytes": 1185349,
+      "checksum_sha256": "d6a4c7309f6aea2c122dfda607cb001e686184c70d21b4ab57e1812f1ac0b961",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د عبد الرحمن بن سليمان العثيمين | الرياض - السعودية | 1410هـ - 1990م | مكتبة الرشد"
+    }
+  ]
+}

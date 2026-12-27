@@ -1,0 +1,93 @@
+{
+  "id": "oir-000168",
+  "slug": "0080-layla-akhyaliyya-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "ar": "ديوان ليلى الأخيلية"
+  },
+  "author": {
+    "canonical": "Layla Akhyaliyya",
+    "ar": "ليلى الأخيلية"
+  },
+  "aliases": [],
+  "author_death_hijri": 80,
+  "author_death_ce": 699,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0080LaylaAkhyaliyya.Diwan.JK007559-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0080LaylaAkhyaliyya/0080LaylaAkhyaliyya.Diwan/0080LaylaAkhyaliyya.Diwan.JK007559-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0080/0080LaylaAkhyaliyya.Diwan.JK007559-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0080LaylaAkhyaliyya/0080LaylaAkhyaliyya.Diwan/0080LaylaAkhyaliyya.Diwan.JK007559-ara1",
+      "size_bytes": 32131,
+      "checksum_sha256": "9e1dceca477ddbcf2653ac1bf3aa7f015d826c066496efe9629f9a7c86525a03",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0080LaylaAkhyaliyya.Diwan.Sham19Y0149874-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0080LaylaAkhyaliyya/0080LaylaAkhyaliyya.Diwan/0080LaylaAkhyaliyya.Diwan.Sham19Y0149874-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0080/0080LaylaAkhyaliyya.Diwan.Sham19Y0149874-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0080LaylaAkhyaliyya/0080LaylaAkhyaliyya.Diwan/0080LaylaAkhyaliyya.Diwan.Sham19Y0149874-ara1",
+      "size_bytes": 38988,
+      "checksum_sha256": "20f72360515c4b51eda2e157f268ebb1f60333593d6c649915a48d6bcef38189",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "وزارة الثقافة والإرشاد - مديرية الثقافة العامة، العراق"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0080LaylaAkhyaliyya.Diwan.ShamAY0037836-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0080LaylaAkhyaliyya/0080LaylaAkhyaliyya.Diwan/0080LaylaAkhyaliyya.Diwan.ShamAY0037836-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0080/0080LaylaAkhyaliyya.Diwan.ShamAY0037836-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0080LaylaAkhyaliyya/0080LaylaAkhyaliyya.Diwan/0080LaylaAkhyaliyya.Diwan.ShamAY0037836-ara1",
+      "size_bytes": 30862,
+      "checksum_sha256": "200533c0d52bcee5533f2c614b4d0c84a75a1842ad2a212625a1a13f18745e3a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "oir-004618",
+  "slug": "0761-ibn-kaykaldi-alai-mukhtalitin",
+  "title": {
+    "canonical": "Mukhtalitin",
+    "ar": "المختلطين"
+  },
+  "author": {
+    "canonical": "Ibn Kaykaldi Alai",
+    "ar": "صلاح الدين أبو سعيد خليل بن كيكلدي بن عبد الله الدمشقي العلائي"
+  },
+  "aliases": [],
+  "author_death_hijri": 761,
+  "author_death_ce": 1360,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0761IbnKaykaldiCalai.Mukhtalitin.Shamela0025846-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0761IbnKaykaldiCalai/0761IbnKaykaldiCalai.Mukhtalitin/0761IbnKaykaldiCalai.Mukhtalitin.Shamela0025846-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0761/0761IbnKaykaldiCalai.Mukhtalitin.Shamela0025846-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0761IbnKaykaldiCalai/0761IbnKaykaldiCalai.Mukhtalitin/0761IbnKaykaldiCalai.Mukhtalitin.Shamela0025846-ara1.completed",
+      "size_bytes": 34225,
+      "checksum_sha256": "abe8968292c0cbeaba4d8bc86ddbe2ecd8018c7db24d78fe5c9b7ff054173a13",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/4770654917 | د. رفعت فوزي عبد المطلب، علي عبد الباسط مزيد | مكتبة الخانجي - القاهرة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0761IbnKaykaldiCalai.Mukhtalitin.JK001165-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0761IbnKaykaldiCalai/0761IbnKaykaldiCalai.Mukhtalitin/0761IbnKaykaldiCalai.Mukhtalitin.JK001165-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0761/0761IbnKaykaldiCalai.Mukhtalitin.JK001165-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0761IbnKaykaldiCalai/0761IbnKaykaldiCalai.Mukhtalitin/0761IbnKaykaldiCalai.Mukhtalitin.JK001165-ara1",
+      "size_bytes": 30578,
+      "checksum_sha256": "664ebdb45e8f46193d3bf418417fa50a04f6a81456d60dbf9adcc4a9151a4028",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د . رفعت فوزي عبد المطلب / علي عبد الباسط مزيد | القاهرة - مصر | 1417هـ - 1996م | مكتبة الخانجي"
+    }
+  ]
+}

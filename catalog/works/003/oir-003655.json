@@ -1,0 +1,73 @@
+{
+  "id": "oir-003655",
+  "slug": "0643-ibn-salah-shahrazuri-tabaqat-fuqaha",
+  "title": {
+    "canonical": "Tabaqat Fuqaha",
+    "ar": "طبقات الفقهاء الشافعية"
+  },
+  "author": {
+    "canonical": "Ibn al-Salah al-Shahrazuri",
+    "ar": "ابن الصلاح الشهرزوري",
+    "tr": "İbnü's-Salâh eş-Şehrezûrî"
+  },
+  "aliases": [],
+  "author_death_hijri": 643,
+  "author_death_ce": 1245,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0643IbnSalahShahrazuri.TabaqatFuqaha.Shamela0006741-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0643IbnSalahShahrazuri/0643IbnSalahShahrazuri.TabaqatFuqaha/0643IbnSalahShahrazuri.TabaqatFuqaha.Shamela0006741-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0643/0643IbnSalahShahrazuri.TabaqatFuqaha.Shamela0006741-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0643IbnSalahShahrazuri/0643IbnSalahShahrazuri.TabaqatFuqaha/0643IbnSalahShahrazuri.TabaqatFuqaha.Shamela0006741-ara1.mARkdown",
+      "size_bytes": 636522,
+      "checksum_sha256": "48c4fc65e62c0c90606017a3dbceae760b8d857e8cc85cc536221edf847dc660",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/4771420374 | محيي الدين علي نجيب | دار البشائر الإسلامية - بيروت"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0643IbnSalahShahrazuri.TabaqatFuqaha.JK007022-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0643IbnSalahShahrazuri/0643IbnSalahShahrazuri.TabaqatFuqaha/0643IbnSalahShahrazuri.TabaqatFuqaha.JK007022-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0643/0643IbnSalahShahrazuri.TabaqatFuqaha.JK007022-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0643IbnSalahShahrazuri/0643IbnSalahShahrazuri.TabaqatFuqaha/0643IbnSalahShahrazuri.TabaqatFuqaha.JK007022-ara1",
+      "size_bytes": 659006,
+      "checksum_sha256": "d2e071cc2468c9b581dd38b81c0fd2eb0a3e7dea3b9cd31ead58cfa1943ac4fe",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محيي الدين علي نجيب | بيروت | 1992م | دار البشائر الإسلامية"
+    }
+  ]
+}

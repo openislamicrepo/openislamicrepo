@@ -1,0 +1,48 @@
+{
+  "id": "oir-007469",
+  "slug": "1370-nabawiyya-musa-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "ar": "ديوان السيدة نبوية موسى"
+  },
+  "author": {
+    "canonical": "Nabawiyya Musa",
+    "ar": "نبوية موسى"
+  },
+  "aliases": [],
+  "author_death_hijri": 1370,
+  "author_death_ce": 1951,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1370NabawiyyaMusa.Diwan.Hindawi059424964-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1370NabawiyyaMusa/1370NabawiyyaMusa.Diwan/1370NabawiyyaMusa.Diwan.Hindawi059424964-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1370/1370NabawiyyaMusa.Diwan.Hindawi059424964-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1370NabawiyyaMusa/1370NabawiyyaMusa.Diwan/1370NabawiyyaMusa.Diwan.Hindawi059424964-ara1",
+      "size_bytes": 174514,
+      "checksum_sha256": "b547e16e1e168134eb1083eac4414eede4e63ec4313eb29f36e0e8fffbe2b42a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

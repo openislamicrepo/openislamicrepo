@@ -1,0 +1,70 @@
+{
+  "id": "oir-000317",
+  "slug": "0210-ulayya-bint-mahdi-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "ar": "ديوان علية بنت المهدي"
+  },
+  "author": {
+    "canonical": "Ulayya bint al-Mahdi",
+    "ar": "علية بنت المهدي"
+  },
+  "aliases": [],
+  "author_death_hijri": 210,
+  "author_death_ce": 825,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0210CulayyaBintMahdi.Diwan.JK007624-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0210CulayyaBintMahdi/0210CulayyaBintMahdi.Diwan/0210CulayyaBintMahdi.Diwan.JK007624-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0210/0210CulayyaBintMahdi.Diwan.JK007624-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0210CulayyaBintMahdi/0210CulayyaBintMahdi.Diwan/0210CulayyaBintMahdi.Diwan.JK007624-ara1",
+      "size_bytes": 29334,
+      "checksum_sha256": "15961fc9ce27bf25edb7f0434b5a55ab66a03dbd27e00b49de0358060fd46279",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0210CulayyaBintMahdi.Diwan.ShamAY0037900-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0210CulayyaBintMahdi/0210CulayyaBintMahdi.Diwan/0210CulayyaBintMahdi.Diwan.ShamAY0037900-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0210/0210CulayyaBintMahdi.Diwan.ShamAY0037900-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0210CulayyaBintMahdi/0210CulayyaBintMahdi.Diwan/0210CulayyaBintMahdi.Diwan.ShamAY0037900-ara1",
+      "size_bytes": 28617,
+      "checksum_sha256": "1be1bc414f5c48c6e889dbfdb70d94bee427386926e1311b3d41e95600bd7ecb",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

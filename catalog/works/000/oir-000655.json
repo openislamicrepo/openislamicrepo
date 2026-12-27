@@ -1,0 +1,48 @@
+{
+  "id": "oir-000655",
+  "slug": "0272-ibn-ishaq-fakihi-hadith-fakihi",
+  "title": {
+    "canonical": "Hadith Fakihi",
+    "ar": "حديث أبي محمد الفاكهي"
+  },
+  "author": {
+    "canonical": "Muhammad Ibn Ishaq al-Fakihi",
+    "ar": "محمد ابن اسحاق الفاكهي"
+  },
+  "aliases": [],
+  "author_death_hijri": 272,
+  "author_death_ce": 885,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0272IbnIshaqFakihi.HadithFakihi.JK011497-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0272IbnIshaqFakihi/0272IbnIshaqFakihi.HadithFakihi/0272IbnIshaqFakihi.HadithFakihi.JK011497-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0272/0272IbnIshaqFakihi.HadithFakihi.JK011497-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0272IbnIshaqFakihi/0272IbnIshaqFakihi.HadithFakihi/0272IbnIshaqFakihi.HadithFakihi.JK011497-ara1",
+      "size_bytes": 141363,
+      "checksum_sha256": "46787dc90e76d3f614d803b3930067b9b5cd82794c85fdbfa6028dd14611027a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

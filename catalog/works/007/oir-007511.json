@@ -1,0 +1,48 @@
+{
+  "id": "oir-007511",
+  "slug": "1372-kurd-ali-umara-bayan",
+  "title": {
+    "canonical": "Umara Bayan",
+    "ar": "أمراء البيان"
+  },
+  "author": {
+    "canonical": "Kurd Ali",
+    "ar": "محمد كرد علي"
+  },
+  "aliases": [],
+  "author_death_hijri": 1372,
+  "author_death_ce": 1953,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1372KurdCali.UmaraBayan.ShamAY0035859-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1372KurdCali/1372KurdCali.UmaraBayan/1372KurdCali.UmaraBayan.ShamAY0035859-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1372/1372KurdCali.UmaraBayan.ShamAY0035859-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1372KurdCali/1372KurdCali.UmaraBayan/1372KurdCali.UmaraBayan.ShamAY0035859-ara1",
+      "size_bytes": 1295120,
+      "checksum_sha256": "b48be2f04763b82647c77b8b3bc81b2bd65fbbd12e78b77492854bdbd32545aa",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

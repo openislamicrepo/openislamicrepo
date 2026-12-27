@@ -1,0 +1,72 @@
+{
+  "id": "oir-000700",
+  "slug": "0276-ibn-qutayba-dinawari-maani-kabir",
+  "title": {
+    "canonical": "Maani Kabir",
+    "ar": "المعاني الكبير في أبيات المعاني"
+  },
+  "author": {
+    "canonical": "Ibn Qutayba al-Dinawari",
+    "ar": "ابن قتيبة الدينوري",
+    "tr": "İbn Kuteybe ed-Dîneverî"
+  },
+  "aliases": [],
+  "author_death_hijri": 276,
+  "author_death_ce": 889,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0276IbnQutaybaDinawari.MacaniKabir.Shamela0025837-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0276IbnQutaybaDinawari/0276IbnQutaybaDinawari.MacaniKabir/0276IbnQutaybaDinawari.MacaniKabir.Shamela0025837-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0276/0276IbnQutaybaDinawari.MacaniKabir.Shamela0025837-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0276IbnQutaybaDinawari/0276IbnQutaybaDinawari.MacaniKabir/0276IbnQutaybaDinawari.MacaniKabir.Shamela0025837-ara1.mARkdown",
+      "size_bytes": 1686999,
+      "checksum_sha256": "36c62bdb31b33421cf4fc7ed5d564bc22ad4929c2eba55c77395021448487057",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/4771203981 | المستشرق د سالم الكرنكوي (ت 1373 هـ)، عبد الرحمن بن يحيى بن علي اليماني (1313 - 1386 هـ) | مطبعة دائرة المعارف العثمانية - حيدر آباد الدكن"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0276IbnQutaybaDinawari.MacaniKabir.JK010597-ara2",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0276IbnQutaybaDinawari/0276IbnQutaybaDinawari.MacaniKabir/0276IbnQutaybaDinawari.MacaniKabir.JK010597-ara2",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0276/0276IbnQutaybaDinawari.MacaniKabir.JK010597-ara2",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0276IbnQutaybaDinawari/0276IbnQutaybaDinawari.MacaniKabir/0276IbnQutaybaDinawari.MacaniKabir.JK010597-ara2",
+      "size_bytes": 1675043,
+      "checksum_sha256": "52a41ecbb0cb6aee3a7b6cbc7782477083426b3fb800880ab5d04139d65748cb",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

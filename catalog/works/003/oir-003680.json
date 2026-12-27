@@ -1,0 +1,48 @@
+{
+  "id": "oir-003680",
+  "slug": "0648-ibn-khalil-halabi-ahadith-subaiyyat",
+  "title": {
+    "canonical": "Ahadith Subaiyyat",
+    "ar": "الجزء الأول من الأحاديث السباعيات لمشايخ يوسف بن خليل الدمشقي"
+  },
+  "author": {
+    "canonical": "Ibn Khalil al-Halabi",
+    "ar": "ابن خليل الحلبي"
+  },
+  "aliases": [],
+  "author_death_hijri": 648,
+  "author_death_ce": 1250,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0648IbnKhalilHalabi.AhadithSubaciyyat.ShamAY0032956-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0648IbnKhalilHalabi/0648IbnKhalilHalabi.AhadithSubaciyyat/0648IbnKhalilHalabi.AhadithSubaciyyat.ShamAY0032956-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0648/0648IbnKhalilHalabi.AhadithSubaciyyat.ShamAY0032956-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0648IbnKhalilHalabi/0648IbnKhalilHalabi.AhadithSubaciyyat/0648IbnKhalilHalabi.AhadithSubaciyyat.ShamAY0032956-ara1",
+      "size_bytes": 105408,
+      "checksum_sha256": "46d2533d79434572ba72bea71adeb48a6d9929794ec68a25da4b5535f0c28799",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

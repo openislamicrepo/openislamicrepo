@@ -1,0 +1,48 @@
+{
+  "id": "oir-004584",
+  "slug": "0755-najm-din-zahdari-idah-taraddudat",
+  "title": {
+    "canonical": "Idah Taraddudat",
+    "ar": "إيضاح ترددات الشرائع"
+  },
+  "author": {
+    "canonical": "Najm Din Zahdari",
+    "ar": "نجم الدين جعفر بن زهدري الحلي"
+  },
+  "aliases": [],
+  "author_death_hijri": 755,
+  "author_death_ce": 1354,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0755NajmDinZahdari.IdahTaraddudat.Masaha001084Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0755NajmDinZahdari/0755NajmDinZahdari.IdahTaraddudat/0755NajmDinZahdari.IdahTaraddudat.Masaha001084Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0755/0755NajmDinZahdari.IdahTaraddudat.Masaha001084Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0755NajmDinZahdari/0755NajmDinZahdari.IdahTaraddudat/0755NajmDinZahdari.IdahTaraddudat.Masaha001084Vols-ara1",
+      "size_bytes": 1037052,
+      "checksum_sha256": "e9dbc26af5f248b70810db7ac39221fcd6c4afd5cdfc5f6c9b6286099a673ea6",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

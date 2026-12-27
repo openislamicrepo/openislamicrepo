@@ -1,0 +1,72 @@
+{
+  "id": "oir-005670",
+  "slug": "0927-ulaymi-uns-jalil",
+  "title": {
+    "canonical": "Uns Jalil",
+    "ar": "الأنس الجليل بتاريخ القدس والخليل"
+  },
+  "author": {
+    "canonical": "Ulaymi",
+    "ar": "مجير الدين الحنبلي العليمي"
+  },
+  "aliases": [],
+  "author_death_hijri": 927,
+  "author_death_ce": 1521,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0927Culaymi.UnsJalil.Shamela0006626-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0927Culaymi/0927Culaymi.UnsJalil/0927Culaymi.UnsJalil.Shamela0006626-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0927/0927Culaymi.UnsJalil.Shamela0006626-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0927Culaymi/0927Culaymi.UnsJalil/0927Culaymi.UnsJalil.Shamela0006626-ara1",
+      "size_bytes": 2061210,
+      "checksum_sha256": "0c240e7ce652baaf9e23326c37f5e13ab0ad85405402811fd3ba99f20b77e86b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/4770228070 | عدنان يونس عبد المجيد نباتة | مكتبة دنديس - عمان"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0927Culaymi.UnsJalil.JK003501-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0927Culaymi/0927Culaymi.UnsJalil/0927Culaymi.UnsJalil.JK003501-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0927/0927Culaymi.UnsJalil.JK003501-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0927Culaymi/0927Culaymi.UnsJalil/0927Culaymi.UnsJalil.JK003501-ara1",
+      "size_bytes": 2172596,
+      "checksum_sha256": "b045849f47d00766a7b81398a3971077dd380e6553cf411c33537833a358ae24",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عدنان يونس عبد المجيد نباتة | عمان | 1420هـ- 1999م | مكتبة دنديس"
+    }
+  ]
+}

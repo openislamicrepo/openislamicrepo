@@ -1,0 +1,49 @@
+{
+  "id": "oir-006556",
+  "slug": "1244-ahmad-naraqi-mustanad-shia",
+  "title": {
+    "canonical": "Mustanad Shia",
+    "ar": "مستند الشيعة"
+  },
+  "author": {
+    "canonical": "Ahmad Naraqi",
+    "ar": "المحقق النراقي"
+  },
+  "aliases": [],
+  "author_death_hijri": 1244,
+  "author_death_ce": 1829,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1244AhmadNaraqi.MustanadShica.Shia000298Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1244AhmadNaraqi/1244AhmadNaraqi.MustanadShica/1244AhmadNaraqi.MustanadShica.Shia000298Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1244/1244AhmadNaraqi.MustanadShica.Shia000298Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1244AhmadNaraqi/1244AhmadNaraqi.MustanadShica/1244AhmadNaraqi.MustanadShica.Shia000298Vols-ara1",
+      "size_bytes": 13661919,
+      "checksum_sha256": "7f4b4f37009dcbf1ffcd8373b3ae040b0545d780957549551a6ad4e49ebfa1c9",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مؤسسة آل البيت عليهم السلام لإحياء التراث - مشهد المقدسة | ربيع الأول 1415"
+    }
+  ]
+}

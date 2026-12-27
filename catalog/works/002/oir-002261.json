@@ -1,0 +1,49 @@
+{
+  "id": "oir-002261",
+  "slug": "0446-ibn-ali-ahwazi-mathalib",
+  "title": {
+    "canonical": "Mathalib"
+  },
+  "author": {
+    "canonical": "Ibn Ali al-Ahwazi",
+    "ar": "ابن علي الأهوازي"
+  },
+  "aliases": [],
+  "author_death_hijri": 446,
+  "author_death_ce": 1054,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0446IbnCaliAhwazi.Mathalib.AOCP2023090625-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0446IbnCaliAhwazi/0446IbnCaliAhwazi.Mathalib/0446IbnCaliAhwazi.Mathalib.AOCP2023090625-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0446/0446IbnCaliAhwazi.Mathalib.AOCP2023090625-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0446IbnCaliAhwazi/0446IbnCaliAhwazi.Mathalib/0446IbnCaliAhwazi.Mathalib.AOCP2023090625-ara1",
+      "size_bytes": 23687,
+      "checksum_sha256": "3ec45065a73c6dcb4c97e647d4e561cd8cadd60c20f704c0173c8894e6e8710a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://www.worldcat.org/title/1162866982",
+      "uncorrected_ocr": true
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "id": "oir-001407",
+  "slug": "0360-abu-bakr-ajurri-tahrim-nard",
+  "title": {
+    "canonical": "Tahrim Nard",
+    "ar": "تحريم النرد والشطرنج والملاهي"
+  },
+  "author": {
+    "canonical": "Abu Bakr al-Ajurri",
+    "ar": "أبو بكر الآجري"
+  },
+  "aliases": [
+    "تحريم النرد والشطرنج"
+  ],
+  "author_death_hijri": 360,
+  "author_death_ce": 971,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0360AbuBakrAjurri.TahrimNard.Shamela0008222-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0360AbuBakrAjurri/0360AbuBakrAjurri.TahrimNard/0360AbuBakrAjurri.TahrimNard.Shamela0008222-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0360/0360AbuBakrAjurri.TahrimNard.Shamela0008222-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0360AbuBakrAjurri/0360AbuBakrAjurri.TahrimNard/0360AbuBakrAjurri.TahrimNard.Shamela0008222-ara1",
+      "size_bytes": 54686,
+      "checksum_sha256": "ebc5151ada8e7a17184bdb43d4cb93d8c8a1fe5e49631cfc00db713d79c08c8d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد سعيد عمر إدريس"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0360AbuBakrAjurri.TahrimNard.JK011455-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0360AbuBakrAjurri/0360AbuBakrAjurri.TahrimNard/0360AbuBakrAjurri.TahrimNard.JK011455-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0360/0360AbuBakrAjurri.TahrimNard.JK011455-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0360AbuBakrAjurri/0360AbuBakrAjurri.TahrimNard/0360AbuBakrAjurri.TahrimNard.JK011455-ara1",
+      "size_bytes": 60199,
+      "checksum_sha256": "e8112c41e146c3497307a88189b00c0e6a290b0763ceb1485450a345f133bce2",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

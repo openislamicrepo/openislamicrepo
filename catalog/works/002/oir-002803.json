@@ -1,0 +1,71 @@
+{
+  "id": "oir-002803",
+  "slug": "0520-ibn-walid-turtushi-siraj-muluk",
+  "title": {
+    "canonical": "Siraj Muluk",
+    "ar": "سراج الملوك"
+  },
+  "author": {
+    "canonical": "al-Turtushi",
+    "ar": "الطرطوشي، ابن أبي رندقة (oر رندقة)"
+  },
+  "aliases": [],
+  "author_death_hijri": 520,
+  "author_death_ce": 1126,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0520IbnWalidTurtushi.SirajMuluk.Shamela0001585-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0520IbnWalidTurtushi/0520IbnWalidTurtushi.SirajMuluk/0520IbnWalidTurtushi.SirajMuluk.Shamela0001585-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0520/0520IbnWalidTurtushi.SirajMuluk.Shamela0001585-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0520IbnWalidTurtushi/0520IbnWalidTurtushi.SirajMuluk/0520IbnWalidTurtushi.SirajMuluk.Shamela0001585-ara1.mARkdown",
+      "size_bytes": 1021696,
+      "checksum_sha256": "7f0e7a5001bc9b0229cf362beb634524e4b3331bf75ab96920e1b46f24c2dd78",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/1040743564 | 1289هـ، 1872م | من أوائل المطبوعات العربية - مصر"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0520IbnWalidTurtushi.SirajMuluk.JK010572-ara2",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0520IbnWalidTurtushi/0520IbnWalidTurtushi.SirajMuluk/0520IbnWalidTurtushi.SirajMuluk.JK010572-ara2",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0520/0520IbnWalidTurtushi.SirajMuluk.JK010572-ara2",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0520IbnWalidTurtushi/0520IbnWalidTurtushi.SirajMuluk/0520IbnWalidTurtushi.SirajMuluk.JK010572-ara2",
+      "size_bytes": 1022078,
+      "checksum_sha256": "8f6b444a922fd231e47837ab207d1efbc2f3058b2d0351ccffcc92ec0b6bf522",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

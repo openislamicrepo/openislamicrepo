@@ -1,0 +1,48 @@
+{
+  "id": "oir-001499",
+  "slug": "0368-ibn-jafar-qatii-hadith",
+  "title": {
+    "canonical": "Hadith",
+    "ar": "من حديث أبي بكر القطيعي عن شيوخه"
+  },
+  "author": {
+    "canonical": "Ibn Jafar al-Qatifi",
+    "ar": "ابن جعفر القطيفي"
+  },
+  "aliases": [],
+  "author_death_hijri": 368,
+  "author_death_ce": 979,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0368IbnJacfarQatici.Hadith.ShamAY0032883-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0368IbnJacfarQatici/0368IbnJacfarQatici.Hadith/0368IbnJacfarQatici.Hadith.ShamAY0032883-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0368/0368IbnJacfarQatici.Hadith.ShamAY0032883-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0368IbnJacfarQatici/0368IbnJacfarQatici.Hadith/0368IbnJacfarQatici.Hadith.ShamAY0032883-ara1",
+      "size_bytes": 22741,
+      "checksum_sha256": "9031e06ca96e1a567776b91c3f9225fafabf6177ef650325b18b1232e11ba17a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

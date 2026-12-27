@@ -1,0 +1,71 @@
+{
+  "id": "oir-006323",
+  "slug": "1167-ibn-abd-rahman-ghazzi-diwan-islam",
+  "title": {
+    "canonical": "Diwan Islam",
+    "ar": "ديوان الإسلام"
+  },
+  "author": {
+    "canonical": "Ibn Abd Rahman Ghazzi",
+    "ar": "ابن الغزي"
+  },
+  "aliases": [],
+  "author_death_hijri": 1167,
+  "author_death_ce": 1754,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1167IbnCabdRahmanGhazzi.DiwanIslam.JK010378-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1167IbnCabdRahmanGhazzi/1167IbnCabdRahmanGhazzi.DiwanIslam/1167IbnCabdRahmanGhazzi.DiwanIslam.JK010378-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1167/1167IbnCabdRahmanGhazzi.DiwanIslam.JK010378-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1167IbnCabdRahmanGhazzi/1167IbnCabdRahmanGhazzi.DiwanIslam/1167IbnCabdRahmanGhazzi.DiwanIslam.JK010378-ara1",
+      "size_bytes": 580096,
+      "checksum_sha256": "edc2b56064f04ba71217af83c307d39c663a256087a54988ce7622036d8c936f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1167IbnCabdRahmanGhazzi.DiwanIslam.Shamela0001488-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1167IbnCabdRahmanGhazzi/1167IbnCabdRahmanGhazzi.DiwanIslam/1167IbnCabdRahmanGhazzi.DiwanIslam.Shamela0001488-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1167/1167IbnCabdRahmanGhazzi.DiwanIslam.Shamela0001488-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1167IbnCabdRahmanGhazzi/1167IbnCabdRahmanGhazzi.DiwanIslam/1167IbnCabdRahmanGhazzi.DiwanIslam.Shamela0001488-ara1",
+      "size_bytes": 601765,
+      "checksum_sha256": "b3bc33787aeb2cb7ff9db1dc3a400b30ca6b1d96d5a123a8471d059e06be2e4f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "سيد كسروي حسن | دار الكتب العلمية، بيروت - لبنان"
+    }
+  ]
+}

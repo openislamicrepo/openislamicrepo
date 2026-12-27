@@ -1,0 +1,75 @@
+{
+  "id": "oir-002091",
+  "slug": "0428-ibn-sina-siyasa",
+  "title": {
+    "canonical": "Siyasa",
+    "ar": "رسالة ضمن «مجموع في السياسة»"
+  },
+  "author": {
+    "canonical": "Abu Ali ibn Sina",
+    "ar": "أبو علي ابن سينا",
+    "tr": "İbn Sînâ"
+  },
+  "aliases": [
+    "السياسة لابن سينا"
+  ],
+  "author_death_hijri": 428,
+  "author_death_ce": 1037,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0428IbnSina.Siyasa.Shamela0007227-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0428IbnSina/0428IbnSina.Siyasa/0428IbnSina.Siyasa.Shamela0007227-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0428/0428IbnSina.Siyasa.Shamela0007227-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0428IbnSina/0428IbnSina.Siyasa/0428IbnSina.Siyasa.Shamela0007227-ara1.completed",
+      "size_bytes": 48881,
+      "checksum_sha256": "9a37781e475a61921b4056188b58fefd15b60a6a54ffc59a2ece9dc4174dac54",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/18250962 | د. فؤاد عبد المنعم أحمد | مؤسسة شباب الجامعة - الإسكندرية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0428IbnSina.Siyasa.JK001313-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0428IbnSina/0428IbnSina.Siyasa/0428IbnSina.Siyasa.JK001313-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0428/0428IbnSina.Siyasa.JK001313-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0428IbnSina/0428IbnSina.Siyasa/0428IbnSina.Siyasa.JK001313-ara1",
+      "size_bytes": 48530,
+      "checksum_sha256": "4efbb6cc51aca21735b92f7cfc9b2b72cbecbdf6cc5c865b89dae64a5d009c19",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د.فؤاد عبد المنعم أحمد | الإسكندرية | مؤسسة شباب الجامعة"
+    }
+  ]
+}

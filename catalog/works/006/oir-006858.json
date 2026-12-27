@@ -1,0 +1,48 @@
+{
+  "id": "oir-006858",
+  "slug": "1323-muhammad-abduh-nahj-balagha",
+  "title": {
+    "canonical": "Nahj Balagha"
+  },
+  "author": {
+    "canonical": "Muhammad Abduh",
+    "ar": "محمد عبده بن حسن خير الله"
+  },
+  "aliases": [],
+  "author_death_hijri": 1323,
+  "author_death_ce": 1905,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1323MuhammadCabduh.NahjBalagha.Rafed0001617Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1323MuhammadCabduh/1323MuhammadCabduh.NahjBalagha/1323MuhammadCabduh.NahjBalagha.Rafed0001617Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1323/1323MuhammadCabduh.NahjBalagha.Rafed0001617Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1323MuhammadCabduh/1323MuhammadCabduh.NahjBalagha/1323MuhammadCabduh.NahjBalagha.Rafed0001617Vols-ara1",
+      "size_bytes": 1689902,
+      "checksum_sha256": "8f23d6d89a3be170e93f92a5e4ffe8fc87ca8316ce1da66a78d767d6a0863829",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمّد محيى الدين عبد الحميد | 0"
+    }
+  ]
+}

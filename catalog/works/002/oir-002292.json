@@ -1,0 +1,73 @@
+{
+  "id": "oir-002292",
+  "slug": "0450-abu-hasan-mawardi-durar-suluk",
+  "title": {
+    "canonical": "Durar Suluk",
+    "ar": "درر السلوك في سياسة الملوك"
+  },
+  "author": {
+    "canonical": "Abu al-Hasan al-Mawardi",
+    "ar": "أبو الحسن الماوردي",
+    "tr": "İmam Mâverdî"
+  },
+  "aliases": [],
+  "author_death_hijri": 450,
+  "author_death_ce": 1058,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0450AbuHasanMawardi.DurarSuluk.JK001238-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0450AbuHasanMawardi/0450AbuHasanMawardi.DurarSuluk/0450AbuHasanMawardi.DurarSuluk.JK001238-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0450/0450AbuHasanMawardi.DurarSuluk.JK001238-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0450AbuHasanMawardi/0450AbuHasanMawardi.DurarSuluk/0450AbuHasanMawardi.DurarSuluk.JK001238-ara1",
+      "size_bytes": 81199,
+      "checksum_sha256": "b41a51fda51e96435e54adb29b64fed474fb1c292c16a4ee440286bcd9238b55",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "فؤاد عبد المنعم أحمد | الرياض | 1417هـ- 1997م | دار الوطن"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0450AbuHasanMawardi.DurarSuluk.Shamela0007242-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0450AbuHasanMawardi/0450AbuHasanMawardi.DurarSuluk/0450AbuHasanMawardi.DurarSuluk.Shamela0007242-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0450/0450AbuHasanMawardi.DurarSuluk.Shamela0007242-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0450AbuHasanMawardi/0450AbuHasanMawardi.DurarSuluk/0450AbuHasanMawardi.DurarSuluk.Shamela0007242-ara1",
+      "size_bytes": 81565,
+      "checksum_sha256": "69afc079b936be1cbd1593e76dfb7351f2b29d44a0d25e32351be1d479a8f96a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "فؤاد عبد المنعم أحمد | دار الوطن - الرياض"
+    }
+  ]
+}

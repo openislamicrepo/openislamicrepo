@@ -1,0 +1,72 @@
+{
+  "id": "oir-007508",
+  "slug": "1372-kurd-ali-majallat-muqtabas",
+  "title": {
+    "canonical": "Majallat Muqtabas",
+    "ar": "مجلة المقتبس"
+  },
+  "author": {
+    "canonical": "Kurd Ali",
+    "ar": "محمد كرد علي"
+  },
+  "aliases": [],
+  "author_death_hijri": 1372,
+  "author_death_ce": 1953,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1372KurdCali.MajallatMuqtabas.Sham19Y0026523-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1372KurdCali/1372KurdCali.MajallatMuqtabas/1372KurdCali.MajallatMuqtabas.Sham19Y0026523-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1372/1372KurdCali.MajallatMuqtabas.Sham19Y0026523-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1372KurdCali/1372KurdCali.MajallatMuqtabas/1372KurdCali.MajallatMuqtabas.Sham19Y0026523-ara1",
+      "size_bytes": 20059079,
+      "checksum_sha256": "63083e5c509b63dbe41727f729f9918209ef3d39f595ab0695c51bf44b612f36",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد بن عبد الرزاق بن محمَّد، كُرْد عَلي (المتوفى: 1372هـ)"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1372KurdCali.MajallatMuqtabas.ShamAY0000443-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1372KurdCali/1372KurdCali.MajallatMuqtabas/1372KurdCali.MajallatMuqtabas.ShamAY0000443-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1372/1372KurdCali.MajallatMuqtabas.ShamAY0000443-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1372KurdCali/1372KurdCali.MajallatMuqtabas/1372KurdCali.MajallatMuqtabas.ShamAY0000443-ara1",
+      "size_bytes": 20122031,
+      "checksum_sha256": "80e4681959f2499c0bf12101cddd19474bedb9767bed2df4f55be92a7258a6b0",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد بن عبد الرزاق بن محمَّد، كُرْد عَلي (المتوفى: 1372هـ)"
+    }
+  ]
+}

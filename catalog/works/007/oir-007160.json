@@ -1,0 +1,49 @@
+{
+  "id": "oir-007160",
+  "slug": "1349-ibrahim-marighani-dalil-hayran",
+  "title": {
+    "canonical": "Dalil Hayran",
+    "ar": "دليل الحيران على مورد الظمآن"
+  },
+  "author": {
+    "canonical": "Ibrahim Marighani",
+    "ar": "المارغني التونسي"
+  },
+  "aliases": [],
+  "author_death_hijri": 1349,
+  "author_death_ce": 1930,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "ulum-al-quran",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1349IbrahimMarighani.DalilHayran.Sham19Y0001484-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1349IbrahimMarighani/1349IbrahimMarighani.DalilHayran/1349IbrahimMarighani.DalilHayran.Sham19Y0001484-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1349/1349IbrahimMarighani.DalilHayran.Sham19Y0001484-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1349IbrahimMarighani/1349IbrahimMarighani.DalilHayran/1349IbrahimMarighani.DalilHayran.Sham19Y0001484-ara1",
+      "size_bytes": 1020605,
+      "checksum_sha256": "208826008fdddbe0ffc8548d556663f67f69b56ff07439ba916cd093902ffb0f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دار الحديث- القاهرة"
+    }
+  ]
+}

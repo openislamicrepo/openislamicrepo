@@ -1,0 +1,50 @@
+{
+  "id": "oir-005820",
+  "slug": "0974-ibn-hajar-haytami-ashraf-wasail",
+  "title": {
+    "canonical": "Ashraf Wasail",
+    "ar": "أشرف الوسائل إلى فهم الشمائل"
+  },
+  "author": {
+    "canonical": "Ibn Hajar al-Haytami",
+    "ar": "ابن حجر الهيتمي",
+    "tr": "İbn Hacer el-Heytemî"
+  },
+  "aliases": [],
+  "author_death_hijri": 974,
+  "author_death_ce": 1567,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "sira",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0974IbnHajarHaytami.AshrafWasail.Sham19Y0122255-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0974IbnHajarHaytami/0974IbnHajarHaytami.AshrafWasail/0974IbnHajarHaytami.AshrafWasail.Sham19Y0122255-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0974/0974IbnHajarHaytami.AshrafWasail.Sham19Y0122255-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0974IbnHajarHaytami/0974IbnHajarHaytami.AshrafWasail/0974IbnHajarHaytami.AshrafWasail.Sham19Y0122255-ara1",
+      "size_bytes": 1392220,
+      "checksum_sha256": "4a6342c0da33c262be276db7415d62b55bd1f6b617ee66316f4dcc960383a20b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أحمد بن فريد المزيدي | الأولى، 1419 ه - 1998 م | دار الكتب العلمية، بيروت - لبنان"
+    }
+  ]
+}

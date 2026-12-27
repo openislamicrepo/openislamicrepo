@@ -1,0 +1,71 @@
+{
+  "id": "oir-004603",
+  "slug": "0758-najm-din-tarsusi-tuhfat-turk",
+  "title": {
+    "canonical": "Tuhfat Turk",
+    "ar": "تحفة الترك فيما يجب أن يعمل في الملك"
+  },
+  "author": {
+    "canonical": "Najm al-Din Ibrahim ibn Ali al-Tarasusi",
+    "ar": "نجم الدين ابراهيم بن علي الطرسوسي"
+  },
+  "aliases": [],
+  "author_death_hijri": 758,
+  "author_death_ce": 1357,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0758NajmDinTarsusi.TuhfatTurk.Shamela0001044-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0758NajmDinTarsusi/0758NajmDinTarsusi.TuhfatTurk/0758NajmDinTarsusi.TuhfatTurk.Shamela0001044-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0758/0758NajmDinTarsusi.TuhfatTurk.Shamela0001044-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0758NajmDinTarsusi/0758NajmDinTarsusi.TuhfatTurk/0758NajmDinTarsusi.TuhfatTurk.Shamela0001044-ara1",
+      "size_bytes": 146524,
+      "checksum_sha256": "946ae3aae0f1aa774610d560019315a7e2580b2b2910bf09f21b0aef2fccbabe",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الكريم محمد مطيع الحمداوي"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0758NajmDinTarsusi.TuhfatTurk.JK011044-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0758NajmDinTarsusi/0758NajmDinTarsusi.TuhfatTurk/0758NajmDinTarsusi.TuhfatTurk.JK011044-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0758/0758NajmDinTarsusi.TuhfatTurk.JK011044-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0758NajmDinTarsusi/0758NajmDinTarsusi.TuhfatTurk/0758NajmDinTarsusi.TuhfatTurk.JK011044-ara1",
+      "size_bytes": 726907,
+      "checksum_sha256": "64912b143c0cfb16c0f63c7b1ceb4ff60ffab0bae3ded0f1a6e2eb5e20416d07",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

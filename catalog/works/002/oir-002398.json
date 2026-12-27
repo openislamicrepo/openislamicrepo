@@ -1,0 +1,75 @@
+{
+  "id": "oir-002398",
+  "slug": "0458-bayhaqi-sunan-saghir",
+  "title": {
+    "canonical": "Sunan Saghir",
+    "ar": "السنن الصغير للبيهقي"
+  },
+  "author": {
+    "canonical": "Ahmad ibn al-Husayn al-Bayhaqi",
+    "ar": "أحمد بن الحسين البيهقي",
+    "tr": "İmam Beyhakî"
+  },
+  "aliases": [
+    "المنة الكبرى شرح وتخريج السنن الصغرى"
+  ],
+  "author_death_hijri": 458,
+  "author_death_ce": 1066,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0458Bayhaqi.SunanSaghir.Shamela0012415-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0458Bayhaqi/0458Bayhaqi.SunanSaghir/0458Bayhaqi.SunanSaghir.Shamela0012415-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0458/0458Bayhaqi.SunanSaghir.Shamela0012415-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0458Bayhaqi/0458Bayhaqi.SunanSaghir/0458Bayhaqi.SunanSaghir.Shamela0012415-ara1.completed",
+      "size_bytes": 2454601,
+      "checksum_sha256": "f1a96df7e32a289b4ec7bcacc0120298f6384653dc8a1c285287af2d991d47db",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/4771234991 | عبد المعطي أمين قلعجي | جامعة الدراسات الإسلامية، كراتشي ـ باكستان"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0458Bayhaqi.SunanSaghir.ShamAY0033602-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0458Bayhaqi/0458Bayhaqi.SunanSaghir/0458Bayhaqi.SunanSaghir.ShamAY0033602-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0458/0458Bayhaqi.SunanSaghir.ShamAY0033602-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0458Bayhaqi/0458Bayhaqi.SunanSaghir/0458Bayhaqi.SunanSaghir.ShamAY0033602-ara1",
+      "size_bytes": 2539253,
+      "checksum_sha256": "a3ead22cf4a98bd1987572095975ea476035fa8183411367ce1af92a3c19ca29",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "السعودية/ الرياض | 1422ه - 2001م | مكتبة الرشد"
+    }
+  ]
+}

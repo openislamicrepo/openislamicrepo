@@ -1,0 +1,72 @@
+{
+  "id": "oir-000292",
+  "slug": "0203-yahya-ibn-adam-kharaj",
+  "title": {
+    "canonical": "Kharaj",
+    "ar": "الخراج"
+  },
+  "author": {
+    "canonical": "Yahya Ibn Adam",
+    "ar": "يحيى القرشي"
+  },
+  "aliases": [],
+  "author_death_hijri": 203,
+  "author_death_ce": 819,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0203YahyaIbnAdam.Kharaj.JK000258-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0203YahyaIbnAdam/0203YahyaIbnAdam.Kharaj/0203YahyaIbnAdam.Kharaj.JK000258-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0203/0203YahyaIbnAdam.Kharaj.JK000258-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0203YahyaIbnAdam/0203YahyaIbnAdam.Kharaj/0203YahyaIbnAdam.Kharaj.JK000258-ara1",
+      "size_bytes": 266796,
+      "checksum_sha256": "ebda75f3015ccc07336f2a5e547137fc0e0b3abf1e33a3c78767499752b11ac2",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "لاهور - باكستان | 1974 | المكتبة العلمية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0203YahyaIbnAdam.Kharaj.Shamela0026647-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0203YahyaIbnAdam/0203YahyaIbnAdam.Kharaj/0203YahyaIbnAdam.Kharaj.Shamela0026647-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0203/0203YahyaIbnAdam.Kharaj.Shamela0026647-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0203YahyaIbnAdam/0203YahyaIbnAdam.Kharaj/0203YahyaIbnAdam.Kharaj.Shamela0026647-ara1",
+      "size_bytes": 294234,
+      "checksum_sha256": "7f417307486435ec65a9b3f06078d686a2288b89464de6620b8e94581eabdd58",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "المطبعة السلفية ومكتبتها"
+    }
+  ]
+}

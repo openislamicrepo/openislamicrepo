@@ -1,0 +1,73 @@
+{
+  "id": "oir-001142",
+  "slug": "0321-tahawi-sharh-mushkil-athar",
+  "title": {
+    "canonical": "Sharh Mushkil Athar",
+    "ar": "شرح مشكل الاثار"
+  },
+  "author": {
+    "canonical": "Abu Jafar al-Tahawi",
+    "ar": "أبو جعفر الطحاوي",
+    "tr": "İmam Tahâvî"
+  },
+  "aliases": [],
+  "author_death_hijri": 321,
+  "author_death_ce": 933,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0321Tahawi.SharhMushkilAthar.JK007043-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0321Tahawi/0321Tahawi.SharhMushkilAthar/0321Tahawi.SharhMushkilAthar.JK007043-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0321/0321Tahawi.SharhMushkilAthar.JK007043-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0321Tahawi/0321Tahawi.SharhMushkilAthar/0321Tahawi.SharhMushkilAthar.JK007043-ara1",
+      "size_bytes": 7489457,
+      "checksum_sha256": "a8d60a3534af88ccdf086d209a5d3a387339559731d9f0309250bfddb070b35e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "شعيب الأرنؤوط | لبنان/ بيروت | 1408هـ - 1987م | مؤسسة الرسالة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0321Tahawi.SharhMushkilAthar.Shamela0022547-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0321Tahawi/0321Tahawi.SharhMushkilAthar/0321Tahawi.SharhMushkilAthar.Shamela0022547-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0321/0321Tahawi.SharhMushkilAthar.Shamela0022547-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0321Tahawi/0321Tahawi.SharhMushkilAthar/0321Tahawi.SharhMushkilAthar.Shamela0022547-ara1",
+      "size_bytes": 7917102,
+      "checksum_sha256": "c73689a523186c4882721cf93c468b59a3387e43144ae71bd1988ec22c73202e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "شعيب الأرنؤوط | مؤسسة الرسالة"
+    }
+  ]
+}

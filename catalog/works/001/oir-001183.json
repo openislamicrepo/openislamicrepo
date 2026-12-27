@@ -1,0 +1,48 @@
+{
+  "id": "oir-001183",
+  "slug": "0327-abu-ali-kawkabi-akhbar",
+  "title": {
+    "canonical": "Akhbar",
+    "ar": "الجزء التاسع من أخبار أبي علي الكوكبي"
+  },
+  "author": {
+    "canonical": "Abu Ali Kawkabi",
+    "ar": "أبو علي الحسين بن القاسم بن جعفر الكوكبي"
+  },
+  "aliases": [],
+  "author_death_hijri": 327,
+  "author_death_ce": 939,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0327AbuCaliKawkabi.Akhbar.ShamAY0032845-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0327AbuCaliKawkabi/0327AbuCaliKawkabi.Akhbar/0327AbuCaliKawkabi.Akhbar.ShamAY0032845-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0327/0327AbuCaliKawkabi.Akhbar.ShamAY0032845-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0327AbuCaliKawkabi/0327AbuCaliKawkabi.Akhbar/0327AbuCaliKawkabi.Akhbar.ShamAY0032845-ara1",
+      "size_bytes": 35104,
+      "checksum_sha256": "038aa1f41606992ef485312ab859f1a9024179c00a51d86c15599792cd0063a8",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

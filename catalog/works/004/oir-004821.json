@@ -1,0 +1,74 @@
+{
+  "id": "oir-004821",
+  "slug": "0793-abu-hasan-malaqi-tarikh-qudat",
+  "title": {
+    "canonical": "Tarikh Qudat",
+    "ar": "تاريخ قضاة الأندلس (المرقبة العليا فيمن يستحق القضاء والفتيا)"
+  },
+  "author": {
+    "canonical": "Abu Hasan Malaqi",
+    "ar": "النباهي"
+  },
+  "aliases": [
+    "تاريخ قضاة الأندلس"
+  ],
+  "author_death_hijri": 793,
+  "author_death_ce": 1391,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0793AbuHasanMalaqi.TarikhQudat.Shamela0004363-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0793AbuHasanMalaqi/0793AbuHasanMalaqi.TarikhQudat/0793AbuHasanMalaqi.TarikhQudat.Shamela0004363-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0793/0793AbuHasanMalaqi.TarikhQudat.Shamela0004363-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0793AbuHasanMalaqi/0793AbuHasanMalaqi.TarikhQudat/0793AbuHasanMalaqi.TarikhQudat.Shamela0004363-ara1.completed",
+      "size_bytes": 611183,
+      "checksum_sha256": "288895f06f5bf532504d9d1236c1d5356cb17c83eb8a33aeef5f5af8df04dd0d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/956964492 | لجنة إحياء التراث العربي في دار الآفاق الجديدة | دار الآفاق الجديدة - بيروت/لبنان"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0793AbuHasanMalaqi.TarikhQudat.JK009319-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0793AbuHasanMalaqi/0793AbuHasanMalaqi.TarikhQudat/0793AbuHasanMalaqi.TarikhQudat.JK009319-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0793/0793AbuHasanMalaqi.TarikhQudat.JK009319-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0793AbuHasanMalaqi/0793AbuHasanMalaqi.TarikhQudat/0793AbuHasanMalaqi.TarikhQudat.JK009319-ara1",
+      "size_bytes": 622703,
+      "checksum_sha256": "69a2b962b111d6a02514fb85bf2972cc9d2f3908f6483948f82f157f2539a965",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "لجنة إحياء التراث العربي في دار الآفاق الجديدة | بيروت/لبنان | 1403هـ -1983م | دار الآفاق الجديدة"
+    }
+  ]
+}

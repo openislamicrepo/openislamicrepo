@@ -1,0 +1,47 @@
+{
+  "id": "oir-005709",
+  "slug": "0943-khwand-mir-dastur-wuzara",
+  "title": {
+    "canonical": "Dastur Wuzara"
+  },
+  "author": {
+    "canonical": "Khwand Mir"
+  },
+  "aliases": [],
+  "author_death_hijri": 943,
+  "author_death_ce": 1536,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0943KhwandMir.DasturWuzara.AOCP100014-per1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0943KhwandMir/0943KhwandMir.DasturWuzara/0943KhwandMir.DasturWuzara.AOCP100014-per1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0943/0943KhwandMir.DasturWuzara.AOCP100014-per1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0943KhwandMir/0943KhwandMir.DasturWuzara/0943KhwandMir.DasturWuzara.AOCP100014-per1",
+      "size_bytes": 1017255,
+      "checksum_sha256": "b433b18c73c488f5c17aea8cccbdcc226a411b5ee275f6a548973805cef71ac0",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "uncorrected_ocr": true
+    }
+  ]
+}

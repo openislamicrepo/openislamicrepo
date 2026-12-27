@@ -1,0 +1,70 @@
+{
+  "id": "oir-002021",
+  "slug": "0421-ibn-darraj-qastali-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "ar": "ديوان ابن دارج القسطلي"
+  },
+  "author": {
+    "canonical": "Ibn Darraj Qastali",
+    "ar": "ابن دارج القسطلي"
+  },
+  "aliases": [],
+  "author_death_hijri": 421,
+  "author_death_ce": 1030,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0421IbnDarrajQastali.Diwan.JK007566-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0421IbnDarrajQastali/0421IbnDarrajQastali.Diwan/0421IbnDarrajQastali.Diwan.JK007566-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0421/0421IbnDarrajQastali.Diwan.JK007566-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0421IbnDarrajQastali/0421IbnDarrajQastali.Diwan/0421IbnDarrajQastali.Diwan.JK007566-ara1",
+      "size_bytes": 660349,
+      "checksum_sha256": "a0a82c8383e844c47e5f58e71866723aedf7a3535e2f5f25465544d237d2105e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0421IbnDarrajQastali.Diwan.ShamAY0037866-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0421IbnDarrajQastali/0421IbnDarrajQastali.Diwan/0421IbnDarrajQastali.Diwan.ShamAY0037866-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0421/0421IbnDarrajQastali.Diwan.ShamAY0037866-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0421IbnDarrajQastali/0421IbnDarrajQastali.Diwan/0421IbnDarrajQastali.Diwan.ShamAY0037866-ara1",
+      "size_bytes": 612001,
+      "checksum_sha256": "002c350431014379a3db58cff8e7eb9cdc75c7fb76fd31ea48d552876c40333d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

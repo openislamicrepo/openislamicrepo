@@ -1,0 +1,71 @@
+{
+  "id": "oir-002111",
+  "slug": "0429-abu-mansur-thaalibi-tamthil",
+  "title": {
+    "canonical": "Tamthil",
+    "ar": "التمثيل والمحاضرة"
+  },
+  "author": {
+    "canonical": "al-Thaalibi",
+    "ar": "الثعالبي"
+  },
+  "aliases": [],
+  "author_death_hijri": 429,
+  "author_death_ce": 1038,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0429AbuMansurThacalibi.Tamthil.Shamela0005683-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0429AbuMansurThacalibi/0429AbuMansurThacalibi.Tamthil/0429AbuMansurThacalibi.Tamthil.Shamela0005683-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0429/0429AbuMansurThacalibi.Tamthil.Shamela0005683-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0429AbuMansurThacalibi/0429AbuMansurThacalibi.Tamthil/0429AbuMansurThacalibi.Tamthil.Shamela0005683-ara1.completed",
+      "size_bytes": 490602,
+      "checksum_sha256": "a78f91fd8aa84e961b5f724ccdd12afc059199d83c788c4f92cfb9864034ff9e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الفتاح محمد الحلو | الدار العربية للكتاب"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0429AbuMansurThacalibi.Tamthil.JK010529-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0429AbuMansurThacalibi/0429AbuMansurThacalibi.Tamthil/0429AbuMansurThacalibi.Tamthil.JK010529-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0429/0429AbuMansurThacalibi.Tamthil.JK010529-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0429AbuMansurThacalibi/0429AbuMansurThacalibi.Tamthil/0429AbuMansurThacalibi.Tamthil.JK010529-ara1",
+      "size_bytes": 483643,
+      "checksum_sha256": "f27013c9ea8ef6d29a1082fa4f523d67e8a1369b5793e97d1c8ed3f5c0bf0e4e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

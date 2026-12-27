@@ -1,0 +1,50 @@
+{
+  "id": "oir-006234",
+  "slug": "1112-wahid-qazwini-abbas-nama",
+  "title": {
+    "canonical": "Abbas Nama",
+    "fa": "عباس نامه"
+  },
+  "author": {
+    "canonical": "Muhammad Tahir Wahid Qazwini",
+    "fa": "محمد طاهر وحيد قزويني"
+  },
+  "aliases": [],
+  "author_death_hijri": 1112,
+  "author_death_ce": 1700,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1112WahidQazwini.CabbasNama.AOCP20251112876-per1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1112WahidQazwini/1112WahidQazwini.CabbasNama/1112WahidQazwini.CabbasNama.AOCP20251112876-per1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1112/1112WahidQazwini.CabbasNama.AOCP20251112876-per1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1112WahidQazwini/1112WahidQazwini.CabbasNama/1112WahidQazwini.CabbasNama.AOCP20251112876-per1",
+      "size_bytes": 543166,
+      "checksum_sha256": "b5d6a849c1f9ef235d84c183a471f1c97407b1bca4445dfa9ee326bd184ec3ee",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://search.worldcat.org/title/23488907",
+      "uncorrected_ocr": true
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "id": "oir-004786",
+  "slug": "0786-shahid-awwal-alfiyya",
+  "title": {
+    "canonical": "Alfiyya",
+    "ar": "الألفية والنفلية"
+  },
+  "author": {
+    "canonical": "Shahid Awwal",
+    "ar": "الشهيد الأول"
+  },
+  "aliases": [
+    "الألفية",
+    "الألفية في فقه الصلاة اليومية"
+  ],
+  "author_death_hijri": 786,
+  "author_death_ce": 1384,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "grammar",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0786ShahidAwwal.Alfiyya.Shia000115-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0786ShahidAwwal/0786ShahidAwwal.Alfiyya/0786ShahidAwwal.Alfiyya.Shia000115-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0786/0786ShahidAwwal.Alfiyya.Shia000115-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0786ShahidAwwal/0786ShahidAwwal.Alfiyya/0786ShahidAwwal.Alfiyya.Shia000115-ara1",
+      "size_bytes": 144501,
+      "checksum_sha256": "fcbcc0ae82d77666428f099caf34bc5bd9f7c1b876130334bc971ca92ae75bc7",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مركز التحقيقات الإسلامي - علي الفاضل القائيني النجفي | رمضان 1408"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0786ShahidAwwal.Alfiyya.Masaha000630-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0786ShahidAwwal/0786ShahidAwwal.Alfiyya/0786ShahidAwwal.Alfiyya.Masaha000630-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0786/0786ShahidAwwal.Alfiyya.Masaha000630-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0786ShahidAwwal/0786ShahidAwwal.Alfiyya/0786ShahidAwwal.Alfiyya.Masaha000630-ara1",
+      "size_bytes": 201178,
+      "checksum_sha256": "3740181f00a685cdcf3774800e7ab9123c4bf92ca4c9428dead9e79abeaf7372",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0786ShahidAwwal.Alfiyya.Masaha001056-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0786ShahidAwwal/0786ShahidAwwal.Alfiyya/0786ShahidAwwal.Alfiyya.Masaha001056-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0786/0786ShahidAwwal.Alfiyya.Masaha001056-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0786ShahidAwwal/0786ShahidAwwal.Alfiyya/0786ShahidAwwal.Alfiyya.Masaha001056-ara1",
+      "size_bytes": 92432,
+      "checksum_sha256": "1897679747af79ff7f44fa6ece2ebf57f43fb670079679fd5e05e3d0e314efcb",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "oir-003506",
+  "slug": "0624-ibn-ibrahim-baha-din-maqdisi-hadith-isa-ibn-maryam",
+  "title": {
+    "canonical": "Hadith Isa Ibn Maryam",
+    "ar": "حديث عيسى بن مريم وحديث الطير مع أبي بكر وحديث الضب مع النبي"
+  },
+  "author": {
+    "canonical": "Ibn Ibrahim Baha Din Maqdisi",
+    "ar": "عبد الرحمن بن إبراهيم بن أحمد، أبو محمد بهاء الدين المقدسي"
+  },
+  "aliases": [],
+  "author_death_hijri": 624,
+  "author_death_ce": 1227,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0624IbnIbrahimBahaDinMaqdisi.HadithCisaIbnMaryam.Shamela0011492-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0624IbnIbrahimBahaDinMaqdisi/0624IbnIbrahimBahaDinMaqdisi.HadithCisaIbnMaryam/0624IbnIbrahimBahaDinMaqdisi.HadithCisaIbnMaryam.Shamela0011492-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0624/0624IbnIbrahimBahaDinMaqdisi.HadithCisaIbnMaryam.Shamela0011492-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0624IbnIbrahimBahaDinMaqdisi/0624IbnIbrahimBahaDinMaqdisi.HadithCisaIbnMaryam/0624IbnIbrahimBahaDinMaqdisi.HadithCisaIbnMaryam.Shamela0011492-ara1",
+      "size_bytes": 21211,
+      "checksum_sha256": "b9129b668181371b54135ae99c8b6b7c3ac4abd274eb266b662482fc79a4d9c7",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

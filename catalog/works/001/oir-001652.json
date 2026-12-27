@@ -1,0 +1,49 @@
+{
+  "id": "oir-001652",
+  "slug": "0384-ibn-imran-marzubani-akhbar-sayyid-himyari",
+  "title": {
+    "canonical": "Akhbar Sayyid Himyari",
+    "ar": "أخبار السيد الحميري"
+  },
+  "author": {
+    "canonical": "Ibn Imran Marzubani",
+    "ar": "أبو عبيد الله بن محمد بن عمران بن موسى المرزباني"
+  },
+  "aliases": [],
+  "author_death_hijri": 384,
+  "author_death_ce": 994,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0384IbnCimranMarzubani.AkhbarSayyidHimyari.Shia003993-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0384IbnCimranMarzubani/0384IbnCimranMarzubani.AkhbarSayyidHimyari/0384IbnCimranMarzubani.AkhbarSayyidHimyari.Shia003993-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0384/0384IbnCimranMarzubani.AkhbarSayyidHimyari.Shia003993-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0384IbnCimranMarzubani/0384IbnCimranMarzubani.AkhbarSayyidHimyari/0384IbnCimranMarzubani.AkhbarSayyidHimyari.Shia003993-ara1.completed",
+      "size_bytes": 55423,
+      "checksum_sha256": "1bc0b4f40ce1cc6b91db9422c2ebbce2ab45e52bf5682ffe17c79c0873d80e1d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/21660399 (1993 reprint) | الشيخ محمد هادي الأميني | 1413 - 1993 م"
+    }
+  ]
+}

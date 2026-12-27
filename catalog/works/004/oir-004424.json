@@ -1,0 +1,48 @@
+{
+  "id": "oir-004424",
+  "slug": "0745-abu-hayyan-gharnati-tafsir-nahr-madd",
+  "title": {
+    "canonical": "Tafsir Nahr Madd",
+    "ar": "النهر الماد"
+  },
+  "author": {
+    "canonical": "Abu Hayyan al-Gharnati",
+    "ar": "أبو حيان الغرناطي"
+  },
+  "aliases": [],
+  "author_death_hijri": 745,
+  "author_death_ce": 1344,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tafsir",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0745AbuHayyanGharnati.TafsirNahrMadd.Tafsir08090-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0745AbuHayyanGharnati/0745AbuHayyanGharnati.TafsirNahrMadd/0745AbuHayyanGharnati.TafsirNahrMadd.Tafsir08090-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0745/0745AbuHayyanGharnati.TafsirNahrMadd.Tafsir08090-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0745AbuHayyanGharnati/0745AbuHayyanGharnati.TafsirNahrMadd/0745AbuHayyanGharnati.TafsirNahrMadd.Tafsir08090-ara1",
+      "size_bytes": 5116694,
+      "checksum_sha256": "0868d0f26bc18241b253e6cb683dff9c5cbc1322e9be4f0c186c9676fe6ff764",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

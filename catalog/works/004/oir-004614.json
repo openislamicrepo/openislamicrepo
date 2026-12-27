@@ -1,0 +1,72 @@
+{
+  "id": "oir-004614",
+  "slug": "0761-ibn-kaykaldi-alai-juz-fi-tafsir-baqiyat",
+  "title": {
+    "canonical": "Juz Fi Tafsir Baqiyat",
+    "ar": "جزء في تفسير الباقيات الصالحات"
+  },
+  "author": {
+    "canonical": "Ibn Kaykaldi Alai",
+    "ar": "صلاح الدين أبو سعيد خليل بن كيكلدي بن عبد الله الدمشقي العلائي"
+  },
+  "aliases": [],
+  "author_death_hijri": 761,
+  "author_death_ce": 1360,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tafsir",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0761IbnKaykaldiCalai.JuzFiTafsirBaqiyat.JK001002-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0761IbnKaykaldiCalai/0761IbnKaykaldiCalai.JuzFiTafsirBaqiyat/0761IbnKaykaldiCalai.JuzFiTafsirBaqiyat.JK001002-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0761/0761IbnKaykaldiCalai.JuzFiTafsirBaqiyat.JK001002-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0761IbnKaykaldiCalai/0761IbnKaykaldiCalai.JuzFiTafsirBaqiyat/0761IbnKaykaldiCalai.JuzFiTafsirBaqiyat.JK001002-ara1",
+      "size_bytes": 42760,
+      "checksum_sha256": "523eb6735dd5e292035cab9f49ebc3fd0b1094e66aad44d2a8b8b374bc960eda",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "بدر الزمان محمد شفيع النيالي | المدينة المنورة | 1407هـ - 1987م | مكتبة الأيمان"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0761IbnKaykaldiCalai.JuzFiTafsirBaqiyat.Shamela0005509-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0761IbnKaykaldiCalai/0761IbnKaykaldiCalai.JuzFiTafsirBaqiyat/0761IbnKaykaldiCalai.JuzFiTafsirBaqiyat.Shamela0005509-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0761/0761IbnKaykaldiCalai.JuzFiTafsirBaqiyat.Shamela0005509-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0761IbnKaykaldiCalai/0761IbnKaykaldiCalai.JuzFiTafsirBaqiyat/0761IbnKaykaldiCalai.JuzFiTafsirBaqiyat.Shamela0005509-ara1",
+      "size_bytes": 42710,
+      "checksum_sha256": "69afc839b271c5131af13d0ac95ff567b015efac00acb509645abc9b9a2e2cbd",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "بدر الزمان محمد شفيع النيالي | مكتبة الأيمان - المدينة المنورة"
+    }
+  ]
+}

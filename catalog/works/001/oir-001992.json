@@ -1,0 +1,49 @@
+{
+  "id": "oir-001992",
+  "slug": "0415-qadi-abd-jabbar-sharh-sahib-ibn-abbad",
+  "title": {
+    "canonical": "Sharh Sahib Ibn Abbad",
+    "ar": "شرح عبد الجبار الهمذاني لكتاب مجهول العنوان من تأليف الصاحب ابن عباد"
+  },
+  "author": {
+    "canonical": "al-QadiAbd al-Jabbar",
+    "ar": "القاضيعبد الجبار"
+  },
+  "aliases": [],
+  "author_death_hijri": 415,
+  "author_death_ce": 1024,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0415QadiCabdJabbar.SharhSahibIbnCabbad.JMIHE02-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0415QadiCabdJabbar/0415QadiCabdJabbar.SharhSahibIbnCabbad/0415QadiCabdJabbar.SharhSahibIbnCabbad.JMIHE02-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0415/0415QadiCabdJabbar.SharhSahibIbnCabbad.JMIHE02-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0415QadiCabdJabbar/0415QadiCabdJabbar.SharhSahibIbnCabbad/0415QadiCabdJabbar.SharhSahibIbnCabbad.JMIHE02-ara1.mARkdown",
+      "size_bytes": 60899,
+      "checksum_sha256": "1861c18d1f21a25fec9ec1f6ba4f1ec58a5dda8bff0c683a830426d52f7048c1",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/1183959723"
+    }
+  ]
+}

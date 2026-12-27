@@ -1,0 +1,96 @@
+{
+  "id": "oir-000392",
+  "slug": "0234-abu-khaythama-nisai-ilm",
+  "title": {
+    "canonical": "Ilm",
+    "ar": "كتاب العلم"
+  },
+  "author": {
+    "canonical": "Abu Khaythama Nisai",
+    "ar": "زهير بن حرب أبو خيثمة النسائي"
+  },
+  "aliases": [
+    "العلم"
+  ],
+  "author_death_hijri": 234,
+  "author_death_ce": 849,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0234AbuKhaythamaNisai.Cilm.JK000493-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0234AbuKhaythamaNisai/0234AbuKhaythamaNisai.Cilm/0234AbuKhaythamaNisai.Cilm.JK000493-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0234/0234AbuKhaythamaNisai.Cilm.JK000493-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0234AbuKhaythamaNisai/0234AbuKhaythamaNisai.Cilm/0234AbuKhaythamaNisai.Cilm.JK000493-ara1",
+      "size_bytes": 51388,
+      "checksum_sha256": "fcb2db8969e1e37f43e749be6586bd03c5a10663b6d6a3531ff46913fe59b1ba",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد ناصر الدين الألباني | بيروت | 1403 - 1983 | المكتب الإسلامي"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0234AbuKhaythamaNisai.Cilm.Shamela0007777-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0234AbuKhaythamaNisai/0234AbuKhaythamaNisai.Cilm/0234AbuKhaythamaNisai.Cilm.Shamela0007777-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0234/0234AbuKhaythamaNisai.Cilm.Shamela0007777-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0234AbuKhaythamaNisai/0234AbuKhaythamaNisai.Cilm/0234AbuKhaythamaNisai.Cilm.Shamela0007777-ara1",
+      "size_bytes": 58339,
+      "checksum_sha256": "b32d76e191692e931af1dd2da676cbf6cc18303f3d96088ae8dae20252ec95c8",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد ناصر الدين الألباني | المكتب الإسلامي - بيروت"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0234AbuKhaythamaNisai.Cilm.Shia001903-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0234AbuKhaythamaNisai/0234AbuKhaythamaNisai.Cilm/0234AbuKhaythamaNisai.Cilm.Shia001903-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0234/0234AbuKhaythamaNisai.Cilm.Shia001903-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0234AbuKhaythamaNisai/0234AbuKhaythamaNisai.Cilm/0234AbuKhaythamaNisai.Cilm.Shia001903-ara1",
+      "size_bytes": 50210,
+      "checksum_sha256": "d1e1ef61f818526cfdc34314d5d23f1799fbd84c476963b9ec8cae94f98ed623",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

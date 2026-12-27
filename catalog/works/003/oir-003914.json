@@ -1,0 +1,49 @@
+{
+  "id": "oir-003914",
+  "slug": "0684-ibn-hazim-qartajanni-baqi-min-kitab-qawafi",
+  "title": {
+    "canonical": "Baqi Min Kitab Qawafi"
+  },
+  "author": {
+    "canonical": "Ibn Hazim al-Qartajanni",
+    "ar": "ابن حازم القرطاجني"
+  },
+  "aliases": [],
+  "author_death_hijri": 684,
+  "author_death_ce": 1285,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0684IbnHazimQartajanni.BaqiMinKitabQawafi.Kraken22021606123101-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0684IbnHazimQartajanni/0684IbnHazimQartajanni.BaqiMinKitabQawafi/0684IbnHazimQartajanni.BaqiMinKitabQawafi.Kraken22021606123101-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0684/0684IbnHazimQartajanni.BaqiMinKitabQawafi.Kraken22021606123101-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0684IbnHazimQartajanni/0684IbnHazimQartajanni.BaqiMinKitabQawafi/0684IbnHazimQartajanni.BaqiMinKitabQawafi.Kraken22021606123101-ara1",
+      "size_bytes": 73667,
+      "checksum_sha256": "6ee9a7ead435bc77e260c0bd0859a88589536e001e3b9c6d059f9603be856413",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/4770088648",
+      "uncorrected_ocr": true
+    }
+  ]
+}

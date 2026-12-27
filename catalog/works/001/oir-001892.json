@@ -1,0 +1,74 @@
+{
+  "id": "oir-001892",
+  "slug": "0410-ibn-mardawayh-manaqib-ali",
+  "title": {
+    "canonical": "Manaqib Ali",
+    "ar": "مناقب علي بن أبي طالب(ع) لابن مردويه"
+  },
+  "author": {
+    "canonical": "Ibn Mardawayh",
+    "ar": "ابن مردويه"
+  },
+  "aliases": [
+    "مناقب علي بن أبي طالب (ع) وما نزل من القرآن في علي (ع)"
+  ],
+  "author_death_hijri": 410,
+  "author_death_ce": 1019,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0410IbnMardawayh.ManaqibCali.Masaha003294-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0410IbnMardawayh/0410IbnMardawayh.ManaqibCali/0410IbnMardawayh.ManaqibCali.Masaha003294-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0410/0410IbnMardawayh.ManaqibCali.Masaha003294-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0410IbnMardawayh/0410IbnMardawayh.ManaqibCali/0410IbnMardawayh.ManaqibCali.Masaha003294-ara1",
+      "size_bytes": 395519,
+      "checksum_sha256": "f81bc66db48edf6a9d9b0ec308e967a8cd7c3ccf2071d59d98e57d06d199d70f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دار الحديث"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0410IbnMardawayh.ManaqibCali.Shia003429-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0410IbnMardawayh/0410IbnMardawayh.ManaqibCali/0410IbnMardawayh.ManaqibCali.Shia003429-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0410/0410IbnMardawayh.ManaqibCali.Shia003429-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0410IbnMardawayh/0410IbnMardawayh.ManaqibCali/0410IbnMardawayh.ManaqibCali.Shia003429-ara1",
+      "size_bytes": 982835,
+      "checksum_sha256": "9d77ac7deb91c5bcdfbaa329038e1f8b897555c3fa42b4814c4486314b873c58",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "جمعه ورتبه وقدم له : عبد الرزاق محمد حسين حرز الدين | 1424 - 1382ش"
+    }
+  ]
+}

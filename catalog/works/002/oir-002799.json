@@ -1,0 +1,49 @@
+{
+  "id": "oir-002799",
+  "slug": "0520-ibn-rushd-jadd-masail",
+  "title": {
+    "canonical": "Masail",
+    "ar": "مسائل أبي الوليد ابن رشد"
+  },
+  "author": {
+    "canonical": "Ibn Rushd Jadd",
+    "ar": "أبو الوليد محمد بن أحمد بن رشد القرطبي"
+  },
+  "aliases": [],
+  "author_death_hijri": 520,
+  "author_death_ce": 1126,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0520IbnRushdJadd.Masail.Sham19Y0014310-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0520IbnRushdJadd/0520IbnRushdJadd.Masail/0520IbnRushdJadd.Masail.Sham19Y0014310-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0520/0520IbnRushdJadd.Masail.Sham19Y0014310-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0520IbnRushdJadd/0520IbnRushdJadd.Masail/0520IbnRushdJadd.Masail.Sham19Y0014310-ara1",
+      "size_bytes": 2190249,
+      "checksum_sha256": "610d7ddb28ee844db04d2cd28983f2bc31919a7d40260c2fe36c9f40cfdd5150",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد الحبيب التجكاني | الثانية، 1414 ه - 1993 م | دار الجيل، بيروت - دار الآفاق الجديدة، المغرب"
+    }
+  ]
+}

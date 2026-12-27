@@ -1,0 +1,74 @@
+{
+  "id": "oir-003287",
+  "slug": "0597-ibn-jawzi-tabsira",
+  "title": {
+    "canonical": "Tabsira",
+    "ar": "التبصرة"
+  },
+  "author": {
+    "canonical": "Ibn al-Jawzi",
+    "ar": "ابن الجوزي"
+  },
+  "aliases": [
+    "التبصرة لابن الجوزي"
+  ],
+  "author_death_hijri": 597,
+  "author_death_ce": 1201,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tasawwuf",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0597IbnJawzi.Tabsira.JK007063-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0597IbnJawzi/0597IbnJawzi.Tabsira/0597IbnJawzi.Tabsira.JK007063-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0597/0597IbnJawzi.Tabsira.JK007063-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0597IbnJawzi/0597IbnJawzi.Tabsira/0597IbnJawzi.Tabsira.JK007063-ara1",
+      "size_bytes": 1867367,
+      "checksum_sha256": "c000c1c99e7d1a16bfe7020adc304dcc183bc103b438e1d937c2fa70bf16008b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د.مصطفى عبد الواحد | مصر - لبنان | 1390هـ - 1970م | دار الكتاب المصري - دار الكتاب اللبناني"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0597IbnJawzi.Tabsira.Shamela0026351-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0597IbnJawzi/0597IbnJawzi.Tabsira/0597IbnJawzi.Tabsira.Shamela0026351-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0597/0597IbnJawzi.Tabsira.Shamela0026351-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0597IbnJawzi/0597IbnJawzi.Tabsira/0597IbnJawzi.Tabsira.Shamela0026351-ara1",
+      "size_bytes": 1796034,
+      "checksum_sha256": "a174b46d4255b94dbee10f08963a4f9793db360eed3ba324f0d5abe59cc9a664",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دار الكتب العلمية، بيروت - لبنان"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "oir-003703",
+  "slug": "0652-ibn-taymiyya-majd-din-muharrar",
+  "title": {
+    "canonical": "Muharrar",
+    "ar": "المحرر في الفقه"
+  },
+  "author": {
+    "canonical": "Ibn Taymiyya Majd Din",
+    "ar": "عبد السلام بن عبد الله بن أبي القاسم بن تيمية الحراني"
+  },
+  "aliases": [
+    "المحرر في الفقه على مذهب الإمام أحمد بن حنبل"
+  ],
+  "author_death_hijri": 652,
+  "author_death_ce": 1254,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0652IbnTaymiyyaMajdDin.Muharrar.JK000269-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0652IbnTaymiyyaMajdDin/0652IbnTaymiyyaMajdDin.Muharrar/0652IbnTaymiyyaMajdDin.Muharrar.JK000269-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0652/0652IbnTaymiyyaMajdDin.Muharrar.JK000269-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0652IbnTaymiyyaMajdDin/0652IbnTaymiyyaMajdDin.Muharrar/0652IbnTaymiyyaMajdDin.Muharrar.JK000269-ara1",
+      "size_bytes": 978683,
+      "checksum_sha256": "68e2c261197faabd3efb541646942a9e4e031fb5569a9a04d02b888ec4c98f39",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الرياض | 1404 | مكتبة المعارف"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0652IbnTaymiyyaMajdDin.Muharrar.Shamela0007460-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0652IbnTaymiyyaMajdDin/0652IbnTaymiyyaMajdDin.Muharrar/0652IbnTaymiyyaMajdDin.Muharrar.Shamela0007460-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0652/0652IbnTaymiyyaMajdDin.Muharrar.Shamela0007460-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0652IbnTaymiyyaMajdDin/0652IbnTaymiyyaMajdDin.Muharrar/0652IbnTaymiyyaMajdDin.Muharrar.Shamela0007460-ara1",
+      "size_bytes": 989072,
+      "checksum_sha256": "342250e8900505d008dc0eb624abeae47b29b9ed91bfcf38ee3985e264be8e81",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مكتبة المعارف- الرياض"
+    }
+  ]
+}

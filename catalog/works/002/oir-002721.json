@@ -1,0 +1,74 @@
+{
+  "id": "oir-002721",
+  "slug": "0505-ghazali-sirr-alamin",
+  "title": {
+    "canonical": "Sirr Alamin",
+    "ar": "سر العالمين وكشف ما في الدارين"
+  },
+  "author": {
+    "canonical": "Abu Hamid al-Ghazali",
+    "ar": "أبو حامد الغزالي",
+    "tr": "İmam Gazzâlî"
+  },
+  "aliases": [
+    "الشامل في الصناعة الطبية"
+  ],
+  "author_death_hijri": 505,
+  "author_death_ce": 1111,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "science",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0505Ghazali.SirrCalamin.JK009402-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0505Ghazali/0505Ghazali.SirrCalamin/0505Ghazali.SirrCalamin.JK009402-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0505/0505Ghazali.SirrCalamin.JK009402-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0505Ghazali/0505Ghazali.SirrCalamin/0505Ghazali.SirrCalamin.JK009402-ara1",
+      "size_bytes": 240300,
+      "checksum_sha256": "b577e896f121be49b528d2c612d1a96cc94c68c849534891e571061374e04897",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد حسن محمد حسن إسماعيل وأحمد فريد المزيدي | بيروت / لبنان | 1424هـ 2003م | دار الكتب العلمية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0505Ghazali.SirrCalamin.JK010240-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0505Ghazali/0505Ghazali.SirrCalamin/0505Ghazali.SirrCalamin.JK010240-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0505/0505Ghazali.SirrCalamin.JK010240-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0505Ghazali/0505Ghazali.SirrCalamin/0505Ghazali.SirrCalamin.JK010240-ara1",
+      "size_bytes": 238268,
+      "checksum_sha256": "a40961ae431b53f1694d3fe4c862098e465930d9382d996e8dd8172fde6e049e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

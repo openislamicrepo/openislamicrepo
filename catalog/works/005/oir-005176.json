@@ -1,0 +1,50 @@
+{
+  "id": "oir-005176",
+  "slug": "0852-ibn-hajar-asqalani-bast-mabthuth",
+  "title": {
+    "canonical": "Bast Mabthuth",
+    "ar": "البسط المبثوث بخبر البرغوث"
+  },
+  "author": {
+    "canonical": "Ibn Hajar al-Asqalani",
+    "ar": "ابن حجر العسقلاني",
+    "tr": "İbn Hacer el-Askalânî"
+  },
+  "aliases": [],
+  "author_death_hijri": 852,
+  "author_death_ce": 1449,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0852IbnHajarCasqalani.BastMabthuth.ShamAY0034290-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0852IbnHajarCasqalani/0852IbnHajarCasqalani.BastMabthuth/0852IbnHajarCasqalani.BastMabthuth.ShamAY0034290-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0852/0852IbnHajarCasqalani.BastMabthuth.ShamAY0034290-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0852IbnHajarCasqalani/0852IbnHajarCasqalani.BastMabthuth/0852IbnHajarCasqalani.BastMabthuth.ShamAY0034290-ara1",
+      "size_bytes": 20991,
+      "checksum_sha256": "c2a821d687e76931fba5a6b188eb20ac7b9e12c2d349d15063fe09014cbf4273",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد بن أحمد معبد عبد الكريم | الأولى 1415 ه - 1995 م | دار الصميعي"
+    }
+  ]
+}

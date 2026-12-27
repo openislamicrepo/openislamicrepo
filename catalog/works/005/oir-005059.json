@@ -1,0 +1,72 @@
+{
+  "id": "oir-005059",
+  "slug": "0833-ibn-jazari-tahbir-taysir",
+  "title": {
+    "canonical": "Tahbir Taysir",
+    "ar": "تحبير التيسير في القراءات العشر"
+  },
+  "author": {
+    "canonical": "Ibn Jazari",
+    "ar": "شمس الدين أبو الخير ابن الجزري، محمد بن محمد بن يوسف"
+  },
+  "aliases": [],
+  "author_death_hijri": 833,
+  "author_death_ce": 1430,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "ulum-al-quran",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0833IbnJazari.TahbirTaysir.JK009168-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0833IbnJazari/0833IbnJazari.TahbirTaysir/0833IbnJazari.TahbirTaysir.JK009168-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0833/0833IbnJazari.TahbirTaysir.JK009168-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0833IbnJazari/0833IbnJazari.TahbirTaysir/0833IbnJazari.TahbirTaysir.JK009168-ara1",
+      "size_bytes": 511993,
+      "checksum_sha256": "1d3a8ad1648f63de14c17a418c1b97de618bee982e1951b6497a65d5b30c737b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د.أحمد محمد مفلح القضاة | الأردن / عمان | 1421هـ - 2000م | دار الفرقان"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0833IbnJazari.TahbirTaysir.Shamela0005556-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0833IbnJazari/0833IbnJazari.TahbirTaysir/0833IbnJazari.TahbirTaysir.Shamela0005556-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0833/0833IbnJazari.TahbirTaysir.Shamela0005556-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0833IbnJazari/0833IbnJazari.TahbirTaysir/0833IbnJazari.TahbirTaysir.Shamela0005556-ara1",
+      "size_bytes": 491432,
+      "checksum_sha256": "c988b0f7a8c84adc93a86534e5e10db5d78775b03e6d7d5d7623eb185c6b0dcf",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. أحمد محمد مفلح القضاة | دار الفرقان - الأردن / عمان"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "oir-000645",
+  "slug": "0265-salih-ibn-hanbal-sirat-imam",
+  "title": {
+    "canonical": "Sirat Imam",
+    "ar": "سيرة الامام أحمد بن حنبل"
+  },
+  "author": {
+    "canonical": "Salih Ibn Hanbal",
+    "ar": "لأبي الفضل صالح أحمد بن حنبل"
+  },
+  "aliases": [],
+  "author_death_hijri": 265,
+  "author_death_ce": 879,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0265SalihIbnHanbal.SiratImam.JK001102-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0265SalihIbnHanbal/0265SalihIbnHanbal.SiratImam/0265SalihIbnHanbal.SiratImam.JK001102-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0265/0265SalihIbnHanbal.SiratImam.JK001102-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0265SalihIbnHanbal/0265SalihIbnHanbal.SiratImam/0265SalihIbnHanbal.SiratImam.JK001102-ara1",
+      "size_bytes": 122065,
+      "checksum_sha256": "3abd0fef4f12e0abb2ff2f33bc9aba2c2e31649500f28897d138583f0c36c0cd",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الدكتور فؤاد عبد المنعم أحمد | الاسكندرية | 1404هـ | دار الدعوة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0265SalihIbnHanbal.SiratImam.Shamela0006655-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0265SalihIbnHanbal/0265SalihIbnHanbal.SiratImam/0265SalihIbnHanbal.SiratImam.Shamela0006655-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0265/0265SalihIbnHanbal.SiratImam.Shamela0006655-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0265SalihIbnHanbal/0265SalihIbnHanbal.SiratImam/0265SalihIbnHanbal.SiratImam.Shamela0006655-ara1",
+      "size_bytes": 123515,
+      "checksum_sha256": "04e1ccab7e6388f194c6a298e29d13da095452b3406f77440e999297c6c29406",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الدكتور فؤاد عبد المنعم أحمد | دار الدعوة - الاسكندرية"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "oir-001359",
+  "slug": "0351-ibn-qani-mujam-sahaba",
+  "title": {
+    "canonical": "Mujam Sahaba",
+    "ar": "معجم الصحابة"
+  },
+  "author": {
+    "canonical": "Ibn Qani",
+    "ar": "عبد الباقي بن قانع أبو الحسين"
+  },
+  "aliases": [],
+  "author_death_hijri": 351,
+  "author_death_ce": 962,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0351IbnQanic.MucjamSahaba.JK000725-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0351IbnQanic/0351IbnQanic.MucjamSahaba/0351IbnQanic.MucjamSahaba.JK000725-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0351/0351IbnQanic.MucjamSahaba.JK000725-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0351IbnQanic/0351IbnQanic.MucjamSahaba/0351IbnQanic.MucjamSahaba.JK000725-ara1",
+      "size_bytes": 1171553,
+      "checksum_sha256": "654fbe2d3b033c3ff4dd5995f74b78dbf8eb41d03d98c6c4d75335826ed08571",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "صلاح بن سالم المصراتي | المدينة المنورة | 1418 | مكتبة الغرباء الأثرية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0351IbnQanic.MucjamSahaba.Shamela0013178-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0351IbnQanic/0351IbnQanic.MucjamSahaba/0351IbnQanic.MucjamSahaba.Shamela0013178-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0351/0351IbnQanic.MucjamSahaba.Shamela0013178-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0351IbnQanic/0351IbnQanic.MucjamSahaba/0351IbnQanic.MucjamSahaba.Shamela0013178-ara1",
+      "size_bytes": 1256095,
+      "checksum_sha256": "e4b70e748213c961d46e173f5b39ba5008e4ef9b76e43f031bf2b08117998076",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "صلاح بن سالم المصراتي | مكتبة الغرباء الأثرية - المدينة المنورة"
+    }
+  ]
+}

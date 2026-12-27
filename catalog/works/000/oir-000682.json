@@ -1,0 +1,48 @@
+{
+  "id": "oir-000682",
+  "slug": "0275-lawwab-ibn-sallam-bid-islam",
+  "title": {
+    "canonical": "Bid Islam",
+    "ar": "بدء الإسلام وشرائع الدين للواب بن سلام"
+  },
+  "author": {
+    "canonical": "Lawwab ibn Sallam",
+    "ar": "لواب بن سلام"
+  },
+  "aliases": [],
+  "author_death_hijri": 275,
+  "author_death_ce": 888,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0275LawwabIbnSallam.BidIslam.ShamIbadiyya0000099-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0275LawwabIbnSallam/0275LawwabIbnSallam.BidIslam/0275LawwabIbnSallam.BidIslam.ShamIbadiyya0000099-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0275/0275LawwabIbnSallam.BidIslam.ShamIbadiyya0000099-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0275LawwabIbnSallam/0275LawwabIbnSallam.BidIslam/0275LawwabIbnSallam.BidIslam.ShamIbadiyya0000099-ara1",
+      "size_bytes": 133751,
+      "checksum_sha256": "f4c15eedf40f5f075ea0e1760f41144203e16bdaa8f7ea7ee41197d8e089953a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

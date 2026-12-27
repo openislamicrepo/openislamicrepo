@@ -1,0 +1,73 @@
+{
+  "id": "oir-002270",
+  "slug": "0448-sallar-ibn-abd-aziz-marasim-alawiyya",
+  "title": {
+    "canonical": "Marasim Alawiyya",
+    "ar": "المراسم العلوية و الأحكام النبوية"
+  },
+  "author": {
+    "canonical": "Sallar Ibn Abd Aziz",
+    "ar": "الفقيه سلار"
+  },
+  "aliases": [
+    "المراسم العلوية"
+  ],
+  "author_death_hijri": 448,
+  "author_death_ce": 1056,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0448SallarIbnCabdCaziz.MarasimCalawiyya.Masaha000984-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0448SallarIbnCabdCaziz/0448SallarIbnCabdCaziz.MarasimCalawiyya/0448SallarIbnCabdCaziz.MarasimCalawiyya.Masaha000984-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0448/0448SallarIbnCabdCaziz.MarasimCalawiyya.Masaha000984-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0448SallarIbnCabdCaziz/0448SallarIbnCabdCaziz.MarasimCalawiyya/0448SallarIbnCabdCaziz.MarasimCalawiyya.Masaha000984-ara1",
+      "size_bytes": 340206,
+      "checksum_sha256": "82b832a55ab0f75e1fd76a113cac29a68f75de98f2d2400cf61455fb1da760b7",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0448SallarIbnCabdCaziz.MarasimCalawiyya.Shia000024-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0448SallarIbnCabdCaziz/0448SallarIbnCabdCaziz.MarasimCalawiyya/0448SallarIbnCabdCaziz.MarasimCalawiyya.Shia000024-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0448/0448SallarIbnCabdCaziz.MarasimCalawiyya.Shia000024-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0448SallarIbnCabdCaziz/0448SallarIbnCabdCaziz.MarasimCalawiyya/0448SallarIbnCabdCaziz.MarasimCalawiyya.Shia000024-ara1",
+      "size_bytes": 417137,
+      "checksum_sha256": "54fa1cc6b2ca84f67eb2eb561e36f18628727235d94886e9373cf5ebc6829ff3",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "السيد محسن الحسيني الأميني | 1414"
+    }
+  ]
+}

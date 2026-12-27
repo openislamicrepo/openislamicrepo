@@ -1,0 +1,49 @@
+{
+  "id": "oir-004521",
+  "slug": "0750-anonymous-siraj-zulma",
+  "title": {
+    "canonical": "Siraj Zulma",
+    "ar": "سراج الظلمة في شرح حقوق أهل الذمة"
+  },
+  "author": {
+    "canonical": "Muallif majhul",
+    "ar": "مؤلف مجهول"
+  },
+  "aliases": [],
+  "author_death_hijri": 750,
+  "author_death_ce": 1349,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "science",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0750Anonymous.SirajZulma.GVDB20200219-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0750Anonymous/0750Anonymous.SirajZulma/0750Anonymous.SirajZulma.GVDB20200219-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0750/0750Anonymous.SirajZulma.GVDB20200219-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0750Anonymous/0750Anonymous.SirajZulma/0750Anonymous.SirajZulma.GVDB20200219-ara1.completed",
+      "size_bytes": 24619,
+      "checksum_sha256": "558205b9acf2ba96eb24a2140acdcfa8ae790da1c5f035469365675e4489f041",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "Manuscript"
+    }
+  ]
+}

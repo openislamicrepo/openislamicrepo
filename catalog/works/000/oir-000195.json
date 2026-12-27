@@ -1,0 +1,49 @@
+{
+  "id": "oir-000195",
+  "slug": "0128-ibn-abi-habib-misri-ahadith-yazid",
+  "title": {
+    "canonical": "Ahadith Yazid",
+    "ar": "أحاديث يزيد بن أبي حبيب المصري"
+  },
+  "author": {
+    "canonical": "Ibn Abi Habib Misri",
+    "ar": "يزيد بن أبى حبيب سويد الأزدى أبو رجاء المصرى مولى شريك بن الطفيل الأزدى"
+  },
+  "aliases": [],
+  "author_death_hijri": 128,
+  "author_death_ce": 746,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0128IbnAbiHabibMisri.AhadithYazid.Shamela0030310-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0128IbnAbiHabibMisri/0128IbnAbiHabibMisri.AhadithYazid/0128IbnAbiHabibMisri.AhadithYazid.Shamela0030310-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0128/0128IbnAbiHabibMisri.AhadithYazid.Shamela0030310-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0128IbnAbiHabibMisri/0128IbnAbiHabibMisri.AhadithYazid/0128IbnAbiHabibMisri.AhadithYazid.Shamela0030310-ara1",
+      "size_bytes": 49849,
+      "checksum_sha256": "8f0cbbab579714e1530bb7f206498abd602b7c940dbd298234d1322248b0492a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "حمزة أحمد الزين | 2004م | دار الحديث - القاهرة"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "oir-000641",
+  "slug": "0265-ali-ibn-harb-tai-juz",
+  "title": {
+    "canonical": "Juz",
+    "ar": "جزء فيه من حديث أبي الحسن علي بن حرب الطائي"
+  },
+  "author": {
+    "canonical": "Ali Ibn Harb Tai",
+    "ar": "على بن حرب بن محمد بن على الطائى، أبو الحسن الموصلى"
+  },
+  "aliases": [],
+  "author_death_hijri": 265,
+  "author_death_ce": 879,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0265CaliIbnHarbTai.Juz.ShamAY0032940-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0265CaliIbnHarbTai/0265CaliIbnHarbTai.Juz/0265CaliIbnHarbTai.Juz.ShamAY0032940-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0265/0265CaliIbnHarbTai.Juz.ShamAY0032940-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0265CaliIbnHarbTai/0265CaliIbnHarbTai.Juz/0265CaliIbnHarbTai.Juz.ShamAY0032940-ara1",
+      "size_bytes": 57624,
+      "checksum_sha256": "da7f831cdb5e4fc1204281751ec4e82c809c85b9618bb31e6627a1dda00a8c2a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

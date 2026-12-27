@@ -1,0 +1,72 @@
+{
+  "id": "oir-001635",
+  "slug": "0381-ibn-warraq-ilal-nahw",
+  "title": {
+    "canonical": "Ilal Nahw",
+    "ar": "علل النحو"
+  },
+  "author": {
+    "canonical": "Ibn al-Warraq",
+    "ar": "ابن الوراق"
+  },
+  "aliases": [],
+  "author_death_hijri": 381,
+  "author_death_ce": 991,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "grammar",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0381IbnWarraq.CilalNahw.Shamela0007003-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0381IbnWarraq/0381IbnWarraq.CilalNahw/0381IbnWarraq.CilalNahw.Shamela0007003-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0381/0381IbnWarraq.CilalNahw.Shamela0007003-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0381IbnWarraq/0381IbnWarraq.CilalNahw/0381IbnWarraq.CilalNahw.Shamela0007003-ara1.completed",
+      "size_bytes": 755551,
+      "checksum_sha256": "b6a51d15bd54ca6f8bab17a2e47b76cb8a0fef2db09b2e8e92528b732770e543",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/681195705 | محمود جاسم محمد الدرويش | مكتبة الرشد - الرياض / السعودية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0381IbnWarraq.CilalNahw.JK009173-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0381IbnWarraq/0381IbnWarraq.CilalNahw/0381IbnWarraq.CilalNahw.JK009173-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0381/0381IbnWarraq.CilalNahw.JK009173-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0381IbnWarraq/0381IbnWarraq.CilalNahw/0381IbnWarraq.CilalNahw.JK009173-ara1",
+      "size_bytes": 785138,
+      "checksum_sha256": "11b49992869758c392291f81cf8ae573581f3d18804b8c42fb9d6ffa794ce6b5",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمود جاسم محمد الدرويش | الرياض / السعودية | 1420 هـ - 1999م | مكتبة الرشد"
+    }
+  ]
+}

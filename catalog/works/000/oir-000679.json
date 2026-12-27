@@ -1,0 +1,49 @@
+{
+  "id": "oir-000679",
+  "slug": "0275-ghulam-khalil-sharh-sunna",
+  "title": {
+    "canonical": "Sharh Sunna",
+    "ar": "شرح السن"
+  },
+  "author": {
+    "canonical": "Ghulam Khalil",
+    "ar": "غلام خليل"
+  },
+  "aliases": [],
+  "author_death_hijri": 275,
+  "author_death_ce": 888,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0275GhulamKhalil.SharhSunna.AOCP20251104005-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0275GhulamKhalil/0275GhulamKhalil.SharhSunna/0275GhulamKhalil.SharhSunna.AOCP20251104005-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0275/0275GhulamKhalil.SharhSunna.AOCP20251104005-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0275GhulamKhalil/0275GhulamKhalil.SharhSunna/0275GhulamKhalil.SharhSunna.AOCP20251104005-ara1",
+      "size_bytes": 230463,
+      "checksum_sha256": "2e468467ddd708c3389d0f47ed2766d7c39077a1b0c1b38d0a89c4ca891edfff",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "uncorrected_ocr": true
+    }
+  ]
+}

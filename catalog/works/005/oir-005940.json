@@ -1,0 +1,72 @@
+{
+  "id": "oir-005940",
+  "slug": "1014-mulla-ali-qari-mawduat-sughra",
+  "title": {
+    "canonical": "Mawduat Sughra",
+    "ar": "المصنوع في معرفة الحديث الموضوع (الموضوعات الصغرى)"
+  },
+  "author": {
+    "canonical": "Mulla Ali Qari",
+    "ar": "علي بن (سلطان) محمد، أبو الحسن نور الدين الملا الهروي القاري"
+  },
+  "aliases": [],
+  "author_death_hijri": 1014,
+  "author_death_ce": 1605,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1014MullaCaliQari.MawducatSughra.JK000674-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1014MullaCaliQari/1014MullaCaliQari.MawducatSughra/1014MullaCaliQari.MawducatSughra.JK000674-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1014/1014MullaCaliQari.MawducatSughra.JK000674-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1014MullaCaliQari/1014MullaCaliQari.MawducatSughra/1014MullaCaliQari.MawducatSughra.JK000674-ara1",
+      "size_bytes": 96982,
+      "checksum_sha256": "a6b67d5835b27dc23a859fb3d9380b9568550870072e543996a18b3c5dd669f9",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الفتاح أبو غدة | بيروت | 1398 هـ | مؤسسة الرسالة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1014MullaCaliQari.MawducatSughra.Shamela0006064-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1014MullaCaliQari/1014MullaCaliQari.MawducatSughra/1014MullaCaliQari.MawducatSughra.Shamela0006064-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1014/1014MullaCaliQari.MawducatSughra.Shamela0006064-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1014MullaCaliQari/1014MullaCaliQari.MawducatSughra/1014MullaCaliQari.MawducatSughra.Shamela0006064-ara1",
+      "size_bytes": 101967,
+      "checksum_sha256": "023cc36966b3bfecdbf34a4c7b3a6814ae2e245cd62a753ec855fe2c369d2eae",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الفتاح أبو غدة | مؤسسة الرسالة - بيروت"
+    }
+  ]
+}

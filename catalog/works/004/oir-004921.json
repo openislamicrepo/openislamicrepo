@@ -1,0 +1,74 @@
+{
+  "id": "oir-004921",
+  "slug": "0804-ibn-mulaqqin-tuhfat-muhtaj",
+  "title": {
+    "canonical": "Tuhfat Muhtaj",
+    "ar": "تحفة المحتاج إلى أدلة المنهاج"
+  },
+  "author": {
+    "canonical": "Ibn Mulaqqin",
+    "ar": "ابن الملقن سراج الدين أبو حفص عمر بن علي بن أحمد الشافعي المصري"
+  },
+  "aliases": [
+    "تحفة المحتاج إلى أدلة المنهاج (على ترتيب المنهاج للنووي)"
+  ],
+  "author_death_hijri": 804,
+  "author_death_ce": 1402,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0804IbnMulaqqin.TuhfatMuhtaj.JK000271-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0804IbnMulaqqin/0804IbnMulaqqin.TuhfatMuhtaj/0804IbnMulaqqin.TuhfatMuhtaj.JK000271-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0804/0804IbnMulaqqin.TuhfatMuhtaj.JK000271-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0804IbnMulaqqin/0804IbnMulaqqin.TuhfatMuhtaj/0804IbnMulaqqin.TuhfatMuhtaj.JK000271-ara1",
+      "size_bytes": 867545,
+      "checksum_sha256": "862b97aabfac72710dc3061c80ffa0c2c909b9d3f2bd1c1094f80750e23013a3",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الله بن سعاف اللحياني | مكة المكرمة | 1406 | دار حراء"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0804IbnMulaqqin.TuhfatMuhtaj.Shamela0005911-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0804IbnMulaqqin/0804IbnMulaqqin.TuhfatMuhtaj/0804IbnMulaqqin.TuhfatMuhtaj.Shamela0005911-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0804/0804IbnMulaqqin.TuhfatMuhtaj.Shamela0005911-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0804IbnMulaqqin/0804IbnMulaqqin.TuhfatMuhtaj/0804IbnMulaqqin.TuhfatMuhtaj.Shamela0005911-ara1",
+      "size_bytes": 881521,
+      "checksum_sha256": "d533f2a982a787c4b2d70ee25e0a3827783a30498898198370c3f9c025379a95",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الله بن سعاف اللحياني | دار حراء - مكة المكرمة"
+    }
+  ]
+}

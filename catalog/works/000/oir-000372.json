@@ -1,0 +1,49 @@
+{
+  "id": "oir-000372",
+  "slug": "0228-ibn-muhammad-madaini-taazi",
+  "title": {
+    "canonical": "Taazi",
+    "ar": "التعازي"
+  },
+  "author": {
+    "canonical": "al-Madaini",
+    "ar": "المدائني"
+  },
+  "aliases": [],
+  "author_death_hijri": 228,
+  "author_death_ce": 843,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0228IbnMuhammadMadaini.Tacazi.Shamela0026863-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0228IbnMuhammadMadaini/0228IbnMuhammadMadaini.Tacazi/0228IbnMuhammadMadaini.Tacazi.Shamela0026863-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0228/0228IbnMuhammadMadaini.Tacazi.Shamela0026863-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0228IbnMuhammadMadaini/0228IbnMuhammadMadaini.Tacazi/0228IbnMuhammadMadaini.Tacazi.Shamela0026863-ara1",
+      "size_bytes": 122570,
+      "checksum_sha256": "4acb070f49fa27bd29fa5f3199bd6e1813f8369ee0ef4d2aebc887dd01e85200",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "إبراهيم صالح | دار البشائر"
+    }
+  ]
+}

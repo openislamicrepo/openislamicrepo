@@ -1,0 +1,49 @@
+{
+  "id": "oir-003405",
+  "slug": "0613-ali-ibn-zafir-akhbar-duwal-munqatia",
+  "title": {
+    "canonical": "Akhbar Duwal Munqatia"
+  },
+  "author": {
+    "canonical": "Ali ibn Zafir",
+    "ar": "علي بن ظافر"
+  },
+  "aliases": [],
+  "author_death_hijri": 613,
+  "author_death_ce": 1216,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0613CaliIbnZafir.AkhbarDuwalMunqatica.Kraken220413202840-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0613CaliIbnZafir/0613CaliIbnZafir.AkhbarDuwalMunqatica/0613CaliIbnZafir.AkhbarDuwalMunqatica.Kraken220413202840-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0613/0613CaliIbnZafir.AkhbarDuwalMunqatica.Kraken220413202840-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0613CaliIbnZafir/0613CaliIbnZafir.AkhbarDuwalMunqatica/0613CaliIbnZafir.AkhbarDuwalMunqatica.Kraken220413202840-ara1",
+      "size_bytes": 580887,
+      "checksum_sha256": "153c1754641602274245cce552cb62d30a95185d20192f78336d0daa18b5e14b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/42778705",
+      "uncorrected_ocr": true
+    }
+  ]
+}

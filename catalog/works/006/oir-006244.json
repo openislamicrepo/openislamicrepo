@@ -1,0 +1,70 @@
+{
+  "id": "oir-006244",
+  "slug": "1119-ibn-masum-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "ar": "ديوان ابن معصوم المدني"
+  },
+  "author": {
+    "canonical": "Ibn Masum",
+    "ar": "صدر الدين المدني، علي بن أحمد بن محمد معصوم الحسني الحسيني"
+  },
+  "aliases": [],
+  "author_death_hijri": 1119,
+  "author_death_ce": 1707,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1119IbnMacsum.Diwan.JK007635-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1119IbnMacsum/1119IbnMacsum.Diwan/1119IbnMacsum.Diwan.JK007635-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1119/1119IbnMacsum.Diwan.JK007635-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1119IbnMacsum/1119IbnMacsum.Diwan/1119IbnMacsum.Diwan.JK007635-ara1",
+      "size_bytes": 422802,
+      "checksum_sha256": "ddd8552a10e735dad6ca92f8180c46b23b256b461718e84a8e484c4850e29821",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1119IbnMacsum.Diwan.ShamAY0037878-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1119IbnMacsum/1119IbnMacsum.Diwan/1119IbnMacsum.Diwan.ShamAY0037878-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1119/1119IbnMacsum.Diwan.ShamAY0037878-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1119IbnMacsum/1119IbnMacsum.Diwan/1119IbnMacsum.Diwan.ShamAY0037878-ara1",
+      "size_bytes": 395797,
+      "checksum_sha256": "6f6f9cbffbca89a0223c12f718723cf69658c6a86886db56ec862d7ff3ef14e4",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

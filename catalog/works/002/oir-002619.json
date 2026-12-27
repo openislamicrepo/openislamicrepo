@@ -1,0 +1,72 @@
+{
+  "id": "oir-002619",
+  "slug": "0488-ibn-futuh-humaydi-tafsir-gharib",
+  "title": {
+    "canonical": "Tafsir Gharib",
+    "ar": "تفسير غريب ما في الصحيحين البخاري ومسلم"
+  },
+  "author": {
+    "canonical": "Ibn Futuh Humaydi",
+    "ar": "محمد بن فتوح بن عبد الله بن فتوح بن حميد الأزدي الميورقي الحميدي أبو عبد الله بن أبي نصر"
+  },
+  "aliases": [],
+  "author_death_hijri": 488,
+  "author_death_ce": 1095,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tafsir",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0488IbnFutuhHumaydi.TafsirGharib.JK001211-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0488IbnFutuhHumaydi/0488IbnFutuhHumaydi.TafsirGharib/0488IbnFutuhHumaydi.TafsirGharib.JK001211-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0488/0488IbnFutuhHumaydi.TafsirGharib.JK001211-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0488IbnFutuhHumaydi/0488IbnFutuhHumaydi.TafsirGharib/0488IbnFutuhHumaydi.TafsirGharib.JK001211-ara1",
+      "size_bytes": 800972,
+      "checksum_sha256": "c19884d6ccef3413196745ff2af06dc40e3fc45d0f15dae6280516c9727d21be",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الدكتورة : زبيدة محمد سعيد عبد العزيز | القاهرة - مصر | 1415 - 1995 | مكتبة السنة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0488IbnFutuhHumaydi.TafsirGharib.Shamela0007014-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0488IbnFutuhHumaydi/0488IbnFutuhHumaydi.TafsirGharib/0488IbnFutuhHumaydi.TafsirGharib.Shamela0007014-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0488/0488IbnFutuhHumaydi.TafsirGharib.Shamela0007014-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0488IbnFutuhHumaydi/0488IbnFutuhHumaydi.TafsirGharib/0488IbnFutuhHumaydi.TafsirGharib.Shamela0007014-ara1",
+      "size_bytes": 799140,
+      "checksum_sha256": "0f39fd5c0fd3283e81681af462f7efddc0a6508bba3f8e16f93b2ea388fc56e3",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الدكتورة: زبيدة محمد سعيد عبد العزيز | مكتبة السنة - القاهرة - مصر"
+    }
+  ]
+}

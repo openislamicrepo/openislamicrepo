@@ -1,0 +1,50 @@
+{
+  "id": "oir-005199",
+  "slug": "0852-ibn-hajar-asqalani-kashf-sitr",
+  "title": {
+    "canonical": "Kashf Sitr",
+    "ar": "كشف الستر عن حكم الصلاة بعد الوتر"
+  },
+  "author": {
+    "canonical": "Ibn Hajar al-Asqalani",
+    "ar": "ابن حجر العسقلاني",
+    "tr": "İbn Hacer el-Askalânî"
+  },
+  "aliases": [],
+  "author_death_hijri": 852,
+  "author_death_ce": 1449,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0852IbnHajarCasqalani.KashfSitr.ShamAY0034313-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0852IbnHajarCasqalani/0852IbnHajarCasqalani.KashfSitr/0852IbnHajarCasqalani.KashfSitr.ShamAY0034313-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0852/0852IbnHajarCasqalani.KashfSitr.ShamAY0034313-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0852IbnHajarCasqalani/0852IbnHajarCasqalani.KashfSitr/0852IbnHajarCasqalani.KashfSitr.ShamAY0034313-ara1",
+      "size_bytes": 53488,
+      "checksum_sha256": "f4e703a1e8a885438a167a56f3ee7cf93dbc7779d77c02ee1457112de022a1be",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "هادي بن حمد بن صالح المري | الأولى 1414 ه - 1993 م | دار ابن حزم"
+    }
+  ]
+}

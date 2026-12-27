@@ -1,0 +1,49 @@
+{
+  "id": "oir-004657",
+  "slug": "0764-safadi-ayan-asr",
+  "title": {
+    "canonical": "Ayan Asr",
+    "ar": "أعيان العصر و أعوان النصر"
+  },
+  "author": {
+    "canonical": "al-Safadi",
+    "ar": "الصفدي"
+  },
+  "aliases": [],
+  "author_death_hijri": 764,
+  "author_death_ce": 1363,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0764Safadi.AcyanCasr.Shamela0000131-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0764Safadi/0764Safadi.AcyanCasr/0764Safadi.AcyanCasr.Shamela0000131-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0764/0764Safadi.AcyanCasr.Shamela0000131-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0764Safadi/0764Safadi.AcyanCasr/0764Safadi.AcyanCasr.Shamela0000131-ara1.mARkdown",
+      "size_bytes": 6045560,
+      "checksum_sha256": "239f0a0e1d584f1ffc399e530a0771c588195c04fe9defcd28f858430d968040",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/646274301 | الدكتور علي أبو زيد، الدكتور نبيل أبو عشمة، الدكتور محمد موعد، الدكتور محمود سالم محمد | دار الفكر المعاصر، بيروت - لبنان، دار الفكر، دمشق - سوريا"
+    }
+  ]
+}

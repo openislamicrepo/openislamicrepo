@@ -1,0 +1,48 @@
+{
+  "id": "oir-002302",
+  "slug": "0450-ali-ibn-bilal-tatimmat-masabih",
+  "title": {
+    "canonical": "Tatimmat Masabih",
+    "ar": "تتمة المصابيح"
+  },
+  "author": {
+    "canonical": "Ali ibn Bilal",
+    "ar": "علي بن بلال"
+  },
+  "aliases": [],
+  "author_death_hijri": 450,
+  "author_death_ce": 1058,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0450CaliIbnBilal.TatimmatMasabih.Zaydiyya0000087BK2-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0450CaliIbnBilal/0450CaliIbnBilal.TatimmatMasabih/0450CaliIbnBilal.TatimmatMasabih.Zaydiyya0000087BK2-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0450/0450CaliIbnBilal.TatimmatMasabih.Zaydiyya0000087BK2-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0450CaliIbnBilal/0450CaliIbnBilal.TatimmatMasabih/0450CaliIbnBilal.TatimmatMasabih.Zaydiyya0000087BK2-ara1.completed",
+      "size_bytes": 340581,
+      "checksum_sha256": "b76eee2942b169aabc1dc88fb5d79cbe34248cbbe8aece0f23022786b6f66312",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

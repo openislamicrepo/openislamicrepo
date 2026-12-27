@@ -1,0 +1,70 @@
+{
+  "id": "oir-001267",
+  "slug": "0337-ibn-ishaq-zajjaji-akhbar",
+  "title": {
+    "canonical": "Akhbar",
+    "ar": "أخبار أبي القاسم الزجاجي"
+  },
+  "author": {
+    "canonical": "Ibn Ishaq al-Zajjaji",
+    "ar": "ابن اسحاق الزجاجي"
+  },
+  "aliases": [],
+  "author_death_hijri": 337,
+  "author_death_ce": 949,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0337IbnIshaqZajjaji.Akhbar.JK010666-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0337IbnIshaqZajjaji/0337IbnIshaqZajjaji.Akhbar/0337IbnIshaqZajjaji.Akhbar.JK010666-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0337/0337IbnIshaqZajjaji.Akhbar.JK010666-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0337IbnIshaqZajjaji/0337IbnIshaqZajjaji.Akhbar/0337IbnIshaqZajjaji.Akhbar.JK010666-ara1",
+      "size_bytes": 400069,
+      "checksum_sha256": "fe4e484213dd6a2757574b486e66d01d1f75ce4b28597f9fe8d12afb0586e062",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0337IbnIshaqZajjaji.Akhbar.Shamela0000666-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0337IbnIshaqZajjaji/0337IbnIshaqZajjaji.Akhbar/0337IbnIshaqZajjaji.Akhbar.Shamela0000666-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0337/0337IbnIshaqZajjaji.Akhbar.Shamela0000666-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0337IbnIshaqZajjaji/0337IbnIshaqZajjaji.Akhbar/0337IbnIshaqZajjaji.Akhbar.Shamela0000666-ara1",
+      "size_bytes": 400359,
+      "checksum_sha256": "6b3997d72daf535908e7ff79888e1dcf41957db5563c5a0dc65cbbf3aa06437c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

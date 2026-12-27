@@ -1,0 +1,74 @@
+{
+  "id": "oir-000234",
+  "slug": "0175-layth-ibn-sad-majlis-min-fawaid",
+  "title": {
+    "canonical": "Majlis Min Fawaid",
+    "ar": "فوائد الليث بن سعد"
+  },
+  "author": {
+    "canonical": "Layth Ibn Sad",
+    "ar": "أبو الحارث الليث بن سعد بن عبد الرحمن الفهمي المصري"
+  },
+  "aliases": [
+    "جزء فيه مجلس من فوائد الليث بن سعد"
+  ],
+  "author_death_hijri": 175,
+  "author_death_ce": 791,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0175LaythIbnSacd.MajlisMinFawaid.JK000863-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0175LaythIbnSacd/0175LaythIbnSacd.MajlisMinFawaid/0175LaythIbnSacd.MajlisMinFawaid.JK000863-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0175/0175LaythIbnSacd.MajlisMinFawaid.JK000863-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0175LaythIbnSacd/0175LaythIbnSacd.MajlisMinFawaid/0175LaythIbnSacd.MajlisMinFawaid.JK000863-ara1",
+      "size_bytes": 14106,
+      "checksum_sha256": "0a969c45a0958b76287d5ff6096c2a52effc203bf1a2daff1a62edf8f16d564c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد بن رزق الطرهوني | الرياض | 1407 - 1987 | دار عالم الكتب للنشر والتوزيع"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0175LaythIbnSacd.MajlisMinFawaid.Shamela0009812-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0175LaythIbnSacd/0175LaythIbnSacd.MajlisMinFawaid/0175LaythIbnSacd.MajlisMinFawaid.Shamela0009812-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0175/0175LaythIbnSacd.MajlisMinFawaid.Shamela0009812-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0175LaythIbnSacd/0175LaythIbnSacd.MajlisMinFawaid/0175LaythIbnSacd.MajlisMinFawaid.Shamela0009812-ara1",
+      "size_bytes": 15201,
+      "checksum_sha256": "ef24d715e15353dfd9d624ce1ea764721287c0d7c2d8bfc30760a4893a6749be",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الشيخ محمد بن رزق بن الطرهوني | دار عالم الكتب للنشر والتوزيع، الرياض"
+    }
+  ]
+}

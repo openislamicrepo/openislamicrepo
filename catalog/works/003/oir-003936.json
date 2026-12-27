@@ -1,0 +1,73 @@
+{
+  "id": "oir-003936",
+  "slug": "0685-ibn-yahya-sulami-iqd-durar",
+  "title": {
+    "canonical": "Iqd Durar",
+    "ar": "عقد الدرر في أخبار المنتظر"
+  },
+  "author": {
+    "canonical": "Ibn Yahya Sulami",
+    "ar": "الشافعي السلمي"
+  },
+  "aliases": [
+    "عقد الدرر في أخبار المنتظر وهو المهدي عليه السلام"
+  ],
+  "author_death_hijri": 685,
+  "author_death_ce": 1286,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0685IbnYahyaSulami.CiqdDurar.JK009214-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0685IbnYahyaSulami/0685IbnYahyaSulami.CiqdDurar/0685IbnYahyaSulami.CiqdDurar.JK009214-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0685/0685IbnYahyaSulami.CiqdDurar.JK009214-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0685IbnYahyaSulami/0685IbnYahyaSulami.CiqdDurar/0685IbnYahyaSulami.CiqdDurar.JK009214-ara1",
+      "size_bytes": 462754,
+      "checksum_sha256": "a364a093a17d02d886bc0903ce9db8f53b4b61ced1d206d3248c598301c9add8",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0685IbnYahyaSulami.CiqdDurar.Shamela0009799-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0685IbnYahyaSulami/0685IbnYahyaSulami.CiqdDurar/0685IbnYahyaSulami.CiqdDurar.Shamela0009799-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0685/0685IbnYahyaSulami.CiqdDurar.Shamela0009799-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0685IbnYahyaSulami/0685IbnYahyaSulami.CiqdDurar/0685IbnYahyaSulami.CiqdDurar.Shamela0009799-ara1",
+      "size_bytes": 434640,
+      "checksum_sha256": "7b5b19aba8e21b0a6800294702610badaca30eb62314898a6731a680e35c509b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الشيخ مهيب بن صالح بن عبد الرحمن البوريني | مكتبة المنار، الزرقاء - الأردن"
+    }
+  ]
+}

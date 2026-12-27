@@ -1,0 +1,49 @@
+{
+  "id": "oir-002798",
+  "slug": "0520-ibn-rushd-jadd-bayan-wa-tahsil",
+  "title": {
+    "canonical": "Bayan Wa Tahsil",
+    "ar": "البيان والتحصيل والشرح والتوجيه والتعليل لمسائل المستخرجة"
+  },
+  "author": {
+    "canonical": "Ibn Rushd Jadd",
+    "ar": "أبو الوليد محمد بن أحمد بن رشد القرطبي"
+  },
+  "aliases": [],
+  "author_death_hijri": 520,
+  "author_death_ce": 1126,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0520IbnRushdJadd.BayanWaTahsil.Shamela0021751-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0520IbnRushdJadd/0520IbnRushdJadd.BayanWaTahsil/0520IbnRushdJadd.BayanWaTahsil.Shamela0021751-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0520/0520IbnRushdJadd.BayanWaTahsil.Shamela0021751-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0520IbnRushdJadd/0520IbnRushdJadd.BayanWaTahsil/0520IbnRushdJadd.BayanWaTahsil.Shamela0021751-ara1",
+      "size_bytes": 21155513,
+      "checksum_sha256": "289a21542abc194239c5b5677e83500fe30276dd852b2597ba407cf5b9bc1631",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د محمد حجي وآخرون | دار الغرب الإسلامي، بيروت - لبنان"
+    }
+  ]
+}

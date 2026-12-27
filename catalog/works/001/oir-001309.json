@@ -1,0 +1,49 @@
+{
+  "id": "oir-001309",
+  "slug": "0344-ibn-sammak-fawaid",
+  "title": {
+    "canonical": "Fawaid",
+    "ar": "فوائد ابن السماك"
+  },
+  "author": {
+    "canonical": "Ibn Sammak",
+    "ar": "عثمان بن أحمد بن عبيد الله بن يزيد، أبو عمرو الدقاق، ابن السماك"
+  },
+  "aliases": [],
+  "author_death_hijri": 344,
+  "author_death_ce": 955,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0344IbnSammak.Fawaid.Shamela0029940Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0344IbnSammak/0344IbnSammak.Fawaid/0344IbnSammak.Fawaid.Shamela0029940Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0344/0344IbnSammak.Fawaid.Shamela0029940Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0344IbnSammak/0344IbnSammak.Fawaid/0344IbnSammak.Fawaid.Shamela0029940Vols-ara1",
+      "size_bytes": 186681,
+      "checksum_sha256": "c98fde7b972ec3c480990fd3c8d9f578e032dc89cabe9d360fff8ad7651dc425",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "هشام بن محمد | السعودية / الرياض | 1419هـ - 1998م | مخطوط نشر في برنامج جوامع الكلم المجاني التابع لموقع الشبكة الإسلامية | مكتبة الرشد"
+    }
+  ]
+}

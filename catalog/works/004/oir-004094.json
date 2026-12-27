@@ -1,0 +1,72 @@
+{
+  "id": "oir-004094",
+  "slug": "0711-ibn-manzur-ifriqi-surur-nafs",
+  "title": {
+    "canonical": "Surur Nafs",
+    "ar": "سرور النفس بمدارك الحواس الخمس"
+  },
+  "author": {
+    "canonical": "Muhammad ibn Mukarram ibn Manzur",
+    "ar": "محمد بن مكرم ابن منظور",
+    "tr": "İbn Manzûr"
+  },
+  "aliases": [],
+  "author_death_hijri": 711,
+  "author_death_ce": 1311,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "philosophy",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0711IbnManzurIfriqi.SururNafs.Shamela0001032-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0711IbnManzurIfriqi/0711IbnManzurIfriqi.SururNafs/0711IbnManzurIfriqi.SururNafs.Shamela0001032-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0711/0711IbnManzurIfriqi.SururNafs.Shamela0001032-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0711IbnManzurIfriqi/0711IbnManzurIfriqi.SururNafs/0711IbnManzurIfriqi.SururNafs.Shamela0001032-ara1",
+      "size_bytes": 785382,
+      "checksum_sha256": "cc8d2389aaa80f6e84df8d443dec23ddf89811e7465984adcba92d02e82d6204",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "إحسان عباس | المؤسسة العربية للدراسات والنشر - بناية برج الكارلتون - ساقية الجنزير ت: 312156 - 319586 - برقيا موكيالي - بيروت ص. ب: 11/ 5460 بيروت-لبنان"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0711IbnManzurIfriqi.SururNafs.JK011032-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0711IbnManzurIfriqi/0711IbnManzurIfriqi.SururNafs/0711IbnManzurIfriqi.SururNafs.JK011032-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0711/0711IbnManzurIfriqi.SururNafs.JK011032-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0711IbnManzurIfriqi/0711IbnManzurIfriqi.SururNafs/0711IbnManzurIfriqi.SururNafs.JK011032-ara1",
+      "size_bytes": 1022834,
+      "checksum_sha256": "a2863c4ae4ab4d9920ddf1138522a010be061d561cc3779f08a777f60ca89abb",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

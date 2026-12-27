@@ -1,0 +1,93 @@
+{
+  "id": "oir-001126",
+  "slug": "0320-ibn-muhammad-bayhaqi-mahasin",
+  "title": {
+    "canonical": "Mahasin",
+    "ar": "المحاسن والمساوى"
+  },
+  "author": {
+    "canonical": "Ibn Muhammad Bayhaqi",
+    "ar": "إبراهيم بن محمد البيهقي"
+  },
+  "aliases": [],
+  "author_death_hijri": 320,
+  "author_death_ce": 932,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tasawwuf",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0320IbnMuhammadBayhaqi.Mahasin.JK009291-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0320IbnMuhammadBayhaqi/0320IbnMuhammadBayhaqi.Mahasin/0320IbnMuhammadBayhaqi.Mahasin.JK009291-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0320/0320IbnMuhammadBayhaqi.Mahasin.JK009291-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0320IbnMuhammadBayhaqi/0320IbnMuhammadBayhaqi.Mahasin/0320IbnMuhammadBayhaqi.Mahasin.JK009291-ara1",
+      "size_bytes": 1379657,
+      "checksum_sha256": "fce734e7f82afe044cbfd065863c24526cc9bef162f7609acea2f28b6a7cd9b9",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عدنان علي | بيروت/ لبنان | 1420هـ - 1999م | دار الكتب العلمية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0320IbnMuhammadBayhaqi.Mahasin.Masaha002349-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0320IbnMuhammadBayhaqi/0320IbnMuhammadBayhaqi.Mahasin/0320IbnMuhammadBayhaqi.Mahasin.Masaha002349-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0320/0320IbnMuhammadBayhaqi.Mahasin.Masaha002349-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0320IbnMuhammadBayhaqi/0320IbnMuhammadBayhaqi.Mahasin/0320IbnMuhammadBayhaqi.Mahasin.Masaha002349-ara1",
+      "size_bytes": 1392969,
+      "checksum_sha256": "b64efb83d023335b1bbff8a00c67c61e42315926e22525c028ebe1e9c4b969c6",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0320IbnMuhammadBayhaqi.Mahasin.Shamela0000564-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0320IbnMuhammadBayhaqi/0320IbnMuhammadBayhaqi.Mahasin/0320IbnMuhammadBayhaqi.Mahasin.Shamela0000564-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0320/0320IbnMuhammadBayhaqi.Mahasin.Shamela0000564-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0320IbnMuhammadBayhaqi/0320IbnMuhammadBayhaqi.Mahasin/0320IbnMuhammadBayhaqi.Mahasin.Shamela0000564-ara1",
+      "size_bytes": 1356974,
+      "checksum_sha256": "8ab4e94fcffebb0dc71b5245513604584d554967e7a6f0f84eb593563bdd002b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

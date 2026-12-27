@@ -1,0 +1,71 @@
+{
+  "id": "oir-002606",
+  "slug": "0487-abu-ubayd-bakri-fasl-maqal",
+  "title": {
+    "canonical": "Fasl Maqal",
+    "ar": "فصل المقال في شرح كتاب الأمثال"
+  },
+  "author": {
+    "canonical": "Abu Ubayd al-Bakri",
+    "ar": "أبو عبيد البكري"
+  },
+  "aliases": [],
+  "author_death_hijri": 487,
+  "author_death_ce": 1094,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0487AbuCubaydBakri.FaslMaqal.JK000974-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0487AbuCubaydBakri/0487AbuCubaydBakri.FaslMaqal/0487AbuCubaydBakri.FaslMaqal.JK000974-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0487/0487AbuCubaydBakri.FaslMaqal.JK000974-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0487AbuCubaydBakri/0487AbuCubaydBakri.FaslMaqal/0487AbuCubaydBakri.FaslMaqal.JK000974-ara1",
+      "size_bytes": 753462,
+      "checksum_sha256": "2f78edb5007f80a85ca833b323ab3fb9523ca4d39d9eebb627833ca1b4dbc846",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0487AbuCubaydBakri.FaslMaqal.Shamela0001025-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0487AbuCubaydBakri/0487AbuCubaydBakri.FaslMaqal/0487AbuCubaydBakri.FaslMaqal.Shamela0001025-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0487/0487AbuCubaydBakri.FaslMaqal.Shamela0001025-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0487AbuCubaydBakri/0487AbuCubaydBakri.FaslMaqal/0487AbuCubaydBakri.FaslMaqal.Shamela0001025-ara1",
+      "size_bytes": 789850,
+      "checksum_sha256": "791f3036ec984e0b0858fa4ec63c2b28e781d50d80268db3358be1d261aec1ba",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "إحسان عباس | مؤسسة الرسالة، بيروت -لبنان"
+    }
+  ]
+}

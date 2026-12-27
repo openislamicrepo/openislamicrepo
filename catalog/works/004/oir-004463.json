@@ -1,0 +1,50 @@
+{
+  "id": "oir-004463",
+  "slug": "0748-dhahabi-muhadhdhab",
+  "title": {
+    "canonical": "Muhadhdhab",
+    "ar": "المهذب في اختصار السنن الكبير"
+  },
+  "author": {
+    "canonical": "Shams al-Din al-Dhahabi",
+    "ar": "شمس الدين الذهبي",
+    "tr": "Şemseddin ez-Zehebî"
+  },
+  "aliases": [],
+  "author_death_hijri": 748,
+  "author_death_ce": 1348,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0748Dhahabi.Muhadhdhab.Sham19Y0146127-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0748Dhahabi/0748Dhahabi.Muhadhdhab/0748Dhahabi.Muhadhdhab.Sham19Y0146127-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0748/0748Dhahabi.Muhadhdhab.Sham19Y0146127-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0748Dhahabi/0748Dhahabi.Muhadhdhab/0748Dhahabi.Muhadhdhab.Sham19Y0146127-ara1",
+      "size_bytes": 10708971,
+      "checksum_sha256": "0b88082c56ad0a8f808a796031d34d671b8254f89b564ccd61d9c0f595cd2b79",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دار المشكاة للبحث العلمي، بإشراف أبي تميم ياسر بن إبراهيم | الأولى، 1422 ه - 2001 م | دار الوطن للنشر"
+    }
+  ]
+}

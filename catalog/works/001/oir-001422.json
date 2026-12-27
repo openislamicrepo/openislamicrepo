@@ -1,0 +1,98 @@
+{
+  "id": "oir-001422",
+  "slug": "0360-tabarani-awail",
+  "title": {
+    "canonical": "Awail",
+    "ar": "الأوائل للطبراني"
+  },
+  "author": {
+    "canonical": "Sulayman ibn Ahmad al-Tabarani",
+    "ar": "سليمان بن أحمد الطبراني",
+    "tr": "İmam Taberânî"
+  },
+  "aliases": [
+    "كتاب الأوائل"
+  ],
+  "author_death_hijri": 360,
+  "author_death_ce": 971,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0360Tabarani.Awail.JK000862-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0360Tabarani/0360Tabarani.Awail/0360Tabarani.Awail.JK000862-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0360/0360Tabarani.Awail.JK000862-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0360Tabarani/0360Tabarani.Awail/0360Tabarani.Awail.JK000862-ara1",
+      "size_bytes": 48730,
+      "checksum_sha256": "b12a28a511b5ba4f7ac30198536a10273f6cee0d73497ef0cfb93d0818359783",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد شكور بن محمود الحاجي أمرير | بيروت | 1403 | مؤسسة الرسالة , دار الفرقان"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0360Tabarani.Awail.Shamela0013002-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0360Tabarani/0360Tabarani.Awail/0360Tabarani.Awail.Shamela0013002-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0360/0360Tabarani.Awail.Shamela0013002-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0360Tabarani/0360Tabarani.Awail/0360Tabarani.Awail.Shamela0013002-ara1",
+      "size_bytes": 52924,
+      "checksum_sha256": "c4d61ab42be041506124904e91dc93d7035415d925de15ad720d481bf306b70c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد شكور بن محمود الحاجي أمرير | مؤسسة الرسالة , دار الفرقان - بيروت"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0360Tabarani.Awail.Shia002066-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0360Tabarani/0360Tabarani.Awail/0360Tabarani.Awail.Shia002066-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0360/0360Tabarani.Awail.Shia002066-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0360Tabarani/0360Tabarani.Awail/0360Tabarani.Awail.Shia002066-ara1",
+      "size_bytes": 160526,
+      "checksum_sha256": "96cc3ea74de462da7b2c85c6958d1683b174f2c2af4c3d05830e760127bcc022",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد شكور بن محمود الحاجي أمرير | 1403"
+    }
+  ]
+}

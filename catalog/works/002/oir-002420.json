@@ -1,0 +1,95 @@
+{
+  "id": "oir-002420",
+  "slug": "0460-shaykh-tusi-ghayba",
+  "title": {
+    "canonical": "Ghayba",
+    "ar": "الغيبة"
+  },
+  "author": {
+    "canonical": "al-Shaykh al-Tusi",
+    "ar": "الشيخ الطوسي"
+  },
+  "aliases": [
+    "الغيبة(الطوسي)"
+  ],
+  "author_death_hijri": 460,
+  "author_death_ce": 1068,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0460ShaykhTusi.Ghayba.Masaha002069Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0460ShaykhTusi/0460ShaykhTusi.Ghayba/0460ShaykhTusi.Ghayba.Masaha002069Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0460/0460ShaykhTusi.Ghayba.Masaha002069Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0460ShaykhTusi/0460ShaykhTusi.Ghayba/0460ShaykhTusi.Ghayba.Masaha002069Vols-ara1",
+      "size_bytes": 736611,
+      "checksum_sha256": "679db06287d0fad0459bf2b40446bf74ede2f53ebe6900ef65bd7e04a5fc3ad9",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0460ShaykhTusi.Ghayba.Shia001335-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0460ShaykhTusi/0460ShaykhTusi.Ghayba/0460ShaykhTusi.Ghayba.Shia001335-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0460/0460ShaykhTusi.Ghayba.Shia001335-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0460ShaykhTusi/0460ShaykhTusi.Ghayba/0460ShaykhTusi.Ghayba.Shia001335-ara1",
+      "size_bytes": 1342394,
+      "checksum_sha256": "a246b54fa036972e9fb9ee82f3035a4102dfa444217f1148234672013b48ecab",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الشيخ عباد الله الطهراني ، الشيخ علي أحمد ناصح | شعبان 1411"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0460ShaykhTusi.Ghayba.Zaydiyya0000283-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0460ShaykhTusi/0460ShaykhTusi.Ghayba/0460ShaykhTusi.Ghayba.Zaydiyya0000283-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0460/0460ShaykhTusi.Ghayba.Zaydiyya0000283-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0460ShaykhTusi/0460ShaykhTusi.Ghayba/0460ShaykhTusi.Ghayba.Zaydiyya0000283-ara1",
+      "size_bytes": 1267682,
+      "checksum_sha256": "84a0ed1850ccae6e00efdc522241c7aa35d7bb71c1b0159894b26c27860335c8",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

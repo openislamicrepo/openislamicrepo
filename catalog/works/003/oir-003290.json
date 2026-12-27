@@ -1,0 +1,73 @@
+{
+  "id": "oir-003290",
+  "slug": "0597-ibn-jawzi-tadhkirat-arib",
+  "title": {
+    "canonical": "Tadhkirat Arib",
+    "ar": "تذكرة الأريب في تفسير الغريب"
+  },
+  "author": {
+    "canonical": "Ibn al-Jawzi",
+    "ar": "ابن الجوزي"
+  },
+  "aliases": [
+    "تذكرة الأريب في تفسير الغريب (غريب القرآن الكريم)"
+  ],
+  "author_death_hijri": 597,
+  "author_death_ce": 1201,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tafsir",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0597IbnJawzi.TadhkiratArib.JK000704-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0597IbnJawzi/0597IbnJawzi.TadhkiratArib/0597IbnJawzi.TadhkiratArib.JK000704-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0597/0597IbnJawzi.TadhkiratArib.JK000704-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0597IbnJawzi/0597IbnJawzi.TadhkiratArib/0597IbnJawzi.TadhkiratArib.JK000704-ara1",
+      "size_bytes": 538207,
+      "checksum_sha256": "e12939d8b99a9d0048bea50a8a42d70298858ac7f086293e4350c8b614b3f4eb",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0597IbnJawzi.TadhkiratArib.Shamela0010450-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0597IbnJawzi/0597IbnJawzi.TadhkiratArib/0597IbnJawzi.TadhkiratArib.Shamela0010450-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0597/0597IbnJawzi.TadhkiratArib.Shamela0010450-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0597IbnJawzi/0597IbnJawzi.TadhkiratArib/0597IbnJawzi.TadhkiratArib.Shamela0010450-ara1",
+      "size_bytes": 507389,
+      "checksum_sha256": "ab5de425f2646bd6ec1b99c5041f2f2a622a022983565b05cd31e77322c27b0b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "طارق فتحي السيد | دار الكتب العلمية، بيروت - لبنان"
+    }
+  ]
+}

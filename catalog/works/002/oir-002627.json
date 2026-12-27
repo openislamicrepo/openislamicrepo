@@ -1,0 +1,72 @@
+{
+  "id": "oir-002627",
+  "slug": "0489-ibn-muhammad-samani-qawati-adilla",
+  "title": {
+    "canonical": "Qawati Adilla",
+    "ar": "قواطع الأدلة في الأصول"
+  },
+  "author": {
+    "canonical": "Ibn Muhammad Samani",
+    "ar": "أبو المظفر، منصور بن محمد بن عبد الجبار ابن أحمد المروزى السمعاني التميمي الحنفي ثم الشافعي"
+  },
+  "aliases": [],
+  "author_death_hijri": 489,
+  "author_death_ce": 1096,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0489IbnMuhammadSamcani.QawaticAdilla.JK001304-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0489IbnMuhammadSamcani/0489IbnMuhammadSamcani.QawaticAdilla/0489IbnMuhammadSamcani.QawaticAdilla.JK001304-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0489/0489IbnMuhammadSamcani.QawaticAdilla.JK001304-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0489IbnMuhammadSamcani/0489IbnMuhammadSamcani.QawaticAdilla/0489IbnMuhammadSamcani.QawaticAdilla.JK001304-ara1",
+      "size_bytes": 2499919,
+      "checksum_sha256": "a5f6ad963af8c7b71f0d2022614ff853058391827b8dbb04242d54bc1121e735",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد حسن محمد حسن إسماعيل الشافعي | بيروت | 1418هـ- 1997م | دار الكتب العلمية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0489IbnMuhammadSamcani.QawaticAdilla.Shamela0012049-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0489IbnMuhammadSamcani/0489IbnMuhammadSamcani.QawaticAdilla/0489IbnMuhammadSamcani.QawaticAdilla.Shamela0012049-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0489/0489IbnMuhammadSamcani.QawaticAdilla.Shamela0012049-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0489IbnMuhammadSamcani/0489IbnMuhammadSamcani.QawaticAdilla/0489IbnMuhammadSamcani.QawaticAdilla.Shamela0012049-ara1",
+      "size_bytes": 2509385,
+      "checksum_sha256": "eb890ce54662ccbdcc25cbc9c2798c1c44e3bac09d134e57b15880a5de7caac3",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد حسن محمد حسن اسماعيل الشافعي | دار الكتب العلمية، بيروت، لبنان"
+    }
+  ]
+}

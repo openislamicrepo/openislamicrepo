@@ -1,0 +1,75 @@
+{
+  "id": "oir-005509",
+  "slug": "0911-suyuti-uqud-zabarjad",
+  "title": {
+    "canonical": "Uqud Zabarjad",
+    "ar": "عقود الزبرجد على مسند الإمام أحمد"
+  },
+  "author": {
+    "canonical": "Jalal al-Din al-Suyuti",
+    "ar": "جلال الدين السيوطي",
+    "tr": "Celâleddin es-Süyûtî"
+  },
+  "aliases": [
+    "عقود الزبرجد على مسند الإمام أحمد في إعراب الحديث"
+  ],
+  "author_death_hijri": 911,
+  "author_death_ce": 1505,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith-commentary",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0911Suyuti.CuqudZabarjad.Sham19Y0014299-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0911Suyuti/0911Suyuti.CuqudZabarjad/0911Suyuti.CuqudZabarjad.Sham19Y0014299-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0911/0911Suyuti.CuqudZabarjad.Sham19Y0014299-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0911Suyuti/0911Suyuti.CuqudZabarjad/0911Suyuti.CuqudZabarjad.Sham19Y0014299-ara1",
+      "size_bytes": 2028932,
+      "checksum_sha256": "85ee47da5449de97609b636aae7da77a1b4cfec8d2f9bffbbde0b9a1b865743c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "1414 ه - 1994 م | دار الجيل، بيروت - لبنان"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0911Suyuti.CuqudZabarjad.Shamela0023077-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0911Suyuti/0911Suyuti.CuqudZabarjad/0911Suyuti.CuqudZabarjad.Shamela0023077-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0911/0911Suyuti.CuqudZabarjad.Shamela0023077-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0911Suyuti/0911Suyuti.CuqudZabarjad/0911Suyuti.CuqudZabarjad.Shamela0023077-ara1",
+      "size_bytes": 307672,
+      "checksum_sha256": "aba8edb1c8cf9fdedd825a1129b8f12d3a446435b5caa7be1d953a9084b01e96",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "حسن موسى الشاعر | مجلة الجامعة الإسلامية بالمدينة المنورة"
+    }
+  ]
+}

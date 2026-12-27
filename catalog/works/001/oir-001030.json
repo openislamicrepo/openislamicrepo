@@ -1,0 +1,49 @@
+{
+  "id": "oir-001030",
+  "slug": "0310-ibn-ali-madaini-fawaid",
+  "title": {
+    "canonical": "Fawaid",
+    "ar": "فوائد أبي علي أحمد بن علي بن شعيب المدائني"
+  },
+  "author": {
+    "canonical": "Ibn Ali Madaini",
+    "ar": "أبو علي أحمد بن علي بن شعيب المدائني"
+  },
+  "aliases": [],
+  "author_death_hijri": 310,
+  "author_death_ce": 922,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0310IbnCaliMadaini.Fawaid.Shamela0029713-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0310IbnCaliMadaini/0310IbnCaliMadaini.Fawaid/0310IbnCaliMadaini.Fawaid.Shamela0029713-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0310/0310IbnCaliMadaini.Fawaid.Shamela0029713-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0310IbnCaliMadaini/0310IbnCaliMadaini.Fawaid/0310IbnCaliMadaini.Fawaid.Shamela0029713-ara1",
+      "size_bytes": 40098,
+      "checksum_sha256": "f590762e8270e86c52b03e3dc8b983aa1a92ad1a8ca13afd796faeea1f3a6c23",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مخطوط نشر في برنامج جوامع الكلم المجاني التابع لموقع الشبكة الإسلامية"
+    }
+  ]
+}

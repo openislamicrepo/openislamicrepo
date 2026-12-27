@@ -1,0 +1,49 @@
+{
+  "id": "oir-002802",
+  "slug": "0520-ibn-walid-turtushi-hawadith",
+  "title": {
+    "canonical": "Hawadith",
+    "ar": "الحوادث والبدع"
+  },
+  "author": {
+    "canonical": "al-Turtushi",
+    "ar": "الطرطوشي، ابن أبي رندقة (oر رندقة)"
+  },
+  "aliases": [],
+  "author_death_hijri": 520,
+  "author_death_ce": 1126,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0520IbnWalidTurtushi.Hawadith.Shamela0008590-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0520IbnWalidTurtushi/0520IbnWalidTurtushi.Hawadith/0520IbnWalidTurtushi.Hawadith.Shamela0008590-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0520/0520IbnWalidTurtushi.Hawadith.Shamela0008590-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0520IbnWalidTurtushi/0520IbnWalidTurtushi.Hawadith/0520IbnWalidTurtushi.Hawadith.Shamela0008590-ara1.completed",
+      "size_bytes": 212854,
+      "checksum_sha256": "0614fb4602d048b87a96dea5ee55bf14de9e8a6f96f28fc5e1b8fd119a48ec07",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/777191189 | علي بن حسن الحلبي | دار ابن الجوزي"
+    }
+  ]
+}

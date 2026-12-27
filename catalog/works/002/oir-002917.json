@@ -1,0 +1,74 @@
+{
+  "id": "oir-002917",
+  "slug": "0543-ibn-arabi-ishbili-mahsul",
+  "title": {
+    "canonical": "Mahsul",
+    "ar": "المحصول لابن العربي"
+  },
+  "author": {
+    "canonical": "Ibn Arabi Ishbili",
+    "ar": "القاضي محمد بن عبد الله أبو بكر بن العربي المعافري الاشبيلي المالكي"
+  },
+  "aliases": [
+    "المحصول في أصول الفقه"
+  ],
+  "author_death_hijri": 543,
+  "author_death_ce": 1148,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0543IbnCarabiIshbili.Mahsul.JK006901-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0543IbnCarabiIshbili/0543IbnCarabiIshbili.Mahsul/0543IbnCarabiIshbili.Mahsul.JK006901-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0543/0543IbnCarabiIshbili.Mahsul.JK006901-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0543IbnCarabiIshbili/0543IbnCarabiIshbili.Mahsul/0543IbnCarabiIshbili.Mahsul.JK006901-ara1",
+      "size_bytes": 212926,
+      "checksum_sha256": "13912ddc650242c74ea0489eec7f0bd7e9c4aa493204ad9f6fc8cf2dfe0f3bb7",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "حسين علي اليدري - سعيد فودة | عمان | 1420هـ - 1999 | دار البيارق"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0543IbnCarabiIshbili.Mahsul.Shamela0006281-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0543IbnCarabiIshbili/0543IbnCarabiIshbili.Mahsul/0543IbnCarabiIshbili.Mahsul.Shamela0006281-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0543/0543IbnCarabiIshbili.Mahsul.Shamela0006281-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0543IbnCarabiIshbili/0543IbnCarabiIshbili.Mahsul/0543IbnCarabiIshbili.Mahsul.Shamela0006281-ara1",
+      "size_bytes": 213676,
+      "checksum_sha256": "cb69175886cc0a07fee34689e06e482314852173afa6d4f468bfcf32f610fa11",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "حسين علي اليدري - سعيد فودة | دار البيارق - عمان"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "oir-006171",
+  "slug": "1097-ibn-qaid-risalat-ayy-mushaddada",
+  "title": {
+    "canonical": "&quot;&quot",
+    "ar": "رسالة أي المشددة"
+  },
+  "author": {
+    "canonical": "Ibn Qaid",
+    "ar": "عثمان بن أحمد بن سعيد النجدي الشهير بابن قائد"
+  },
+  "aliases": [
+    "Risalat Ayy Mushaddada"
+  ],
+  "author_death_hijri": 1097,
+  "author_death_ce": 1686,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "grammar",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1097IbnQaid.RisalatAyyMushaddada.JK001185-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1097IbnQaid/1097IbnQaid.RisalatAyyMushaddada/1097IbnQaid.RisalatAyyMushaddada.JK001185-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1097/1097IbnQaid.RisalatAyyMushaddada.JK001185-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1097IbnQaid/1097IbnQaid.RisalatAyyMushaddada/1097IbnQaid.RisalatAyyMushaddada.JK001185-ara1",
+      "size_bytes": 22738,
+      "checksum_sha256": "3935df7fe965a9ddbe4e598eb21a4d0ff7ecb46d0cbe050db71c6e189fa9652a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د عبد الفتاح الحموز | الأردن | 1406هـ 1986م | دار عمار / دار الفيحاء"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1097IbnQaid.RisalatAyyMushaddada.Shamela0006990-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1097IbnQaid/1097IbnQaid.RisalatAyyMushaddada/1097IbnQaid.RisalatAyyMushaddada.Shamela0006990-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1097/1097IbnQaid.RisalatAyyMushaddada.Shamela0006990-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1097IbnQaid/1097IbnQaid.RisalatAyyMushaddada/1097IbnQaid.RisalatAyyMushaddada.Shamela0006990-ara1",
+      "size_bytes": 22804,
+      "checksum_sha256": "d0edfc2c87ac4631d4883e84e8672252be2d2e902e6b7e137b89100f13e4a21c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د عبد الفتاح الحموز | دار عمار / دار الفيحاء - الأردن"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "oir-003232",
+  "slug": "0596-nizami-sharaf-namah",
+  "title": {
+    "canonical": "Sharaf Namah",
+    "fa": "شرفنامه"
+  },
+  "author": {
+    "canonical": "Nizami Ganjawi",
+    "fa": "نظامي گنجوي"
+  },
+  "aliases": [],
+  "author_death_hijri": 596,
+  "author_death_ce": 1200,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0596Nizami.SharafNamah.PDL00026-per1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0596Nizami/0596Nizami.SharafNamah/0596Nizami.SharafNamah.PDL00026-per1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0596/0596Nizami.SharafNamah.PDL00026-per1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0596Nizami/0596Nizami.SharafNamah/0596Nizami.SharafNamah.PDL00026-per1",
+      "size_bytes": 696486,
+      "checksum_sha256": "4d28fb5c568add5b6443c8d32a05be981d0a9064d5020908240bf8c836b8e813",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://ganjoor.net/nezami/sharafname/"
+    }
+  ]
+}

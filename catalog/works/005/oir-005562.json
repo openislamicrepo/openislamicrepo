@@ -1,0 +1,73 @@
+{
+  "id": "oir-005562",
+  "slug": "0911-suyuti-miftah-janna",
+  "title": {
+    "canonical": "Miftah Janna",
+    "ar": "مفتاح الجنة في الاحتجاج بالسنة"
+  },
+  "author": {
+    "canonical": "Jalal al-Din al-Suyuti",
+    "ar": "جلال الدين السيوطي",
+    "tr": "Celâleddin es-Süyûtî"
+  },
+  "aliases": [],
+  "author_death_hijri": 911,
+  "author_death_ce": 1505,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0911Suyuti.MiftahJanna.JK000250-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0911Suyuti/0911Suyuti.MiftahJanna/0911Suyuti.MiftahJanna.JK000250-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0911/0911Suyuti.MiftahJanna.JK000250-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0911Suyuti/0911Suyuti.MiftahJanna/0911Suyuti.MiftahJanna.JK000250-ara1",
+      "size_bytes": 134102,
+      "checksum_sha256": "6de3a1f999fdb8da60d4693ad6b52fc2a34ea0f4d0e4de6692740b027f13aa84",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "المدينة المنورة | 1399 | الجامعة الإسلامية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0911Suyuti.MiftahJanna.Shamela0004864-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0911Suyuti/0911Suyuti.MiftahJanna/0911Suyuti.MiftahJanna.Shamela0004864-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0911/0911Suyuti.MiftahJanna.Shamela0004864-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0911Suyuti/0911Suyuti.MiftahJanna/0911Suyuti.MiftahJanna.Shamela0004864-ara1",
+      "size_bytes": 139283,
+      "checksum_sha256": "cce164be0011244fd232baea2b9ae3d245d560036eb265c34dde172c389a1a34",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الجامعة الإسلامية، المدينة المنورة"
+    }
+  ]
+}

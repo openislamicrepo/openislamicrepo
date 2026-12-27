@@ -1,0 +1,74 @@
+{
+  "id": "oir-006403",
+  "slug": "1200-abd-nabi-ahmad-nagari-dustur-ulama",
+  "title": {
+    "canonical": "Dustur Ulama",
+    "ar": "دستور العلماء أو جامع العلوم في اصطلاحات الفنون"
+  },
+  "author": {
+    "canonical": "Abd Nabi Ahmad Nagari",
+    "ar": "القاضي عبد النبي بن عبد الرسول الأحمد نكري"
+  },
+  "aliases": [
+    "دستور العلماء = جامع العلوم في اصطلاحات الفنون"
+  ],
+  "author_death_hijri": 1200,
+  "author_death_ce": 1786,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1200CabdNabiAhmadNagari.DusturCulama.JK009149-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1200CabdNabiAhmadNagari/1200CabdNabiAhmadNagari.DusturCulama/1200CabdNabiAhmadNagari.DusturCulama.JK009149-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1200/1200CabdNabiAhmadNagari.DusturCulama.JK009149-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1200CabdNabiAhmadNagari/1200CabdNabiAhmadNagari.DusturCulama/1200CabdNabiAhmadNagari.DusturCulama.JK009149-ara1",
+      "size_bytes": 3665657,
+      "checksum_sha256": "42828afb2e7f4aec5d7059d4d16d962cee54599bd058aef6c8a2bc046d3d39a7",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عرب عباراته الفارسية: حسن هاني فحص | لبنان / بيروت | 1421هـ - 2000م | دار الكتب العلمية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1200CabdNabiAhmadNagari.DusturCulama.Shamela0007038-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1200CabdNabiAhmadNagari/1200CabdNabiAhmadNagari.DusturCulama/1200CabdNabiAhmadNagari.DusturCulama.Shamela0007038-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1200/1200CabdNabiAhmadNagari.DusturCulama.Shamela0007038-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1200CabdNabiAhmadNagari/1200CabdNabiAhmadNagari.DusturCulama/1200CabdNabiAhmadNagari.DusturCulama.Shamela0007038-ara1",
+      "size_bytes": 3602596,
+      "checksum_sha256": "d855ffefa2ce39b10fcc6bbfe92d93c109971b8b4cc01316304e04d017f33622",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دار الكتب العلمية - لبنان / بيروت"
+    }
+  ]
+}

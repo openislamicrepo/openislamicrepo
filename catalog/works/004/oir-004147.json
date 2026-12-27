@@ -1,0 +1,49 @@
+{
+  "id": "oir-004147",
+  "slug": "0725-baybars-mansuri-mukhtar-akhbar",
+  "title": {
+    "canonical": "Mukhtar Akhbar",
+    "ar": "مختار الأخبار"
+  },
+  "author": {
+    "canonical": "Baybars al-Mansuri al-Amir al-Dawadar",
+    "ar": "بيبرس المنصوري الأمير الدوادار"
+  },
+  "aliases": [],
+  "author_death_hijri": 725,
+  "author_death_ce": 1325,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0725BaybarsMansuri.MukhtarAkhbar.GVDB20210106-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0725BaybarsMansuri/0725BaybarsMansuri.MukhtarAkhbar/0725BaybarsMansuri.MukhtarAkhbar.GVDB20210106-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0725/0725BaybarsMansuri.MukhtarAkhbar.GVDB20210106-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0725BaybarsMansuri/0725BaybarsMansuri.MukhtarAkhbar/0725BaybarsMansuri.MukhtarAkhbar.GVDB20210106-ara1.completed",
+      "size_bytes": 416733,
+      "checksum_sha256": "abefe3bdcf990b83d02c547699de10970d330ea613e20bfedd988e1c1c5d0cc0",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/741097889"
+    }
+  ]
+}

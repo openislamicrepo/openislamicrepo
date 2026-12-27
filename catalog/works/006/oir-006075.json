@@ -1,0 +1,72 @@
+{
+  "id": "oir-006075",
+  "slug": "1060-ibn-qaysar-sirat-nasir-ibn-murshid",
+  "title": {
+    "canonical": "Sirat Nasir Ibn Murshid",
+    "ar": "سيرة ابن قيصر"
+  },
+  "author": {
+    "canonical": "Ibn Qaysar",
+    "ar": "ابن قيصر"
+  },
+  "aliases": [
+    "سيرة ناصر بن مرشد لعبد الله بن خلفان"
+  ],
+  "author_death_hijri": 1060,
+  "author_death_ce": 1650,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1060IbnQaysar.SiratNasirIbnMurshid.ShamIbadiyya0000116-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1060IbnQaysar/1060IbnQaysar.SiratNasirIbnMurshid/1060IbnQaysar.SiratNasirIbnMurshid.ShamIbadiyya0000116-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1060/1060IbnQaysar.SiratNasirIbnMurshid.ShamIbadiyya0000116-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1060IbnQaysar/1060IbnQaysar.SiratNasirIbnMurshid/1060IbnQaysar.SiratNasirIbnMurshid.ShamIbadiyya0000116-ara1",
+      "size_bytes": 118899,
+      "checksum_sha256": "b3007e5258b3ef6d3e9db235e4c5e2377cd8b4f13e4d720c5b81f4c57e12b12a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1060IbnQaysar.SiratNasirIbnMurshid.ShamIbadiyya0000174-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1060IbnQaysar/1060IbnQaysar.SiratNasirIbnMurshid/1060IbnQaysar.SiratNasirIbnMurshid.ShamIbadiyya0000174-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1060/1060IbnQaysar.SiratNasirIbnMurshid.ShamIbadiyya0000174-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1060IbnQaysar/1060IbnQaysar.SiratNasirIbnMurshid/1060IbnQaysar.SiratNasirIbnMurshid.ShamIbadiyya0000174-ara1",
+      "size_bytes": 128893,
+      "checksum_sha256": "a0c5c40a3e281f8e7d91723051a5f26cc8b86a6324890a348ac70b0305331d6a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

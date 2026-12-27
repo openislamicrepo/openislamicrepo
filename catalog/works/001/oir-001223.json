@@ -1,0 +1,49 @@
+{
+  "id": "oir-001223",
+  "slug": "0330-ibn-muhammad-khashshab-juz",
+  "title": {
+    "canonical": "Juz",
+    "ar": "جزء فيه أحاديث أبي حامد أحمد بن محمد بن يحيى بن بلال النيسابوري الخشاب"
+  },
+  "author": {
+    "canonical": "Ibn Muhammad Khashshab",
+    "ar": "أبو حامد أحمد بن محمد بن يحيى بن بلال النيسابوري المعروف بالخشاب"
+  },
+  "aliases": [],
+  "author_death_hijri": 330,
+  "author_death_ce": 942,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0330IbnMuhammadKhashshab.Juz.Shamela0026553-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0330IbnMuhammadKhashshab/0330IbnMuhammadKhashshab.Juz/0330IbnMuhammadKhashshab.Juz.Shamela0026553-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0330/0330IbnMuhammadKhashshab.Juz.Shamela0026553-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0330IbnMuhammadKhashshab/0330IbnMuhammadKhashshab.Juz/0330IbnMuhammadKhashshab.Juz.Shamela0026553-ara1",
+      "size_bytes": 18530,
+      "checksum_sha256": "2ac3b1299e47b83d9b97a0590185d21436fa3411ae990794b2a75cbc58226603",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أبو عبد الأعلى خالد بن محمد بن عثمان | الفاروق الحديثة للطباعة والنشر [طبع ضمن مجموع فيه ستة أجزاء حديثية]"
+    }
+  ]
+}

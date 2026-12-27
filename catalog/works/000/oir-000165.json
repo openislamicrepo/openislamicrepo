@@ -1,0 +1,73 @@
+{
+  "id": "oir-000165",
+  "slug": "0068-abd-allah-ibn-abbas-gharib-quran",
+  "title": {
+    "canonical": "Gharib Quran",
+    "ar": "غريب القرآن في شعر العرب ((مسائل نافع بن الأزرق لعبد الله بن عباس - رضي الله عنه وعن أبيه))"
+  },
+  "author": {
+    "canonical": "Abd Allah Ibn Abbas",
+    "ar": "عن الصحابي عبد الله بن عباس بن عبد المطلب القرشي الهاشمي، أبو العباس - رضي الله عنهما"
+  },
+  "aliases": [
+    "مسائل نافع بن الأزرق"
+  ],
+  "author_death_hijri": 68,
+  "author_death_ce": 688,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "ulum-al-quran",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0068CabdAllahIbnCabbas.GharibQuran.Shamela0023622-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0068CabdAllahIbnCabbas/0068CabdAllahIbnCabbas.GharibQuran/0068CabdAllahIbnCabbas.GharibQuran.Shamela0023622-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0068/0068CabdAllahIbnCabbas.GharibQuran.Shamela0023622-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0068CabdAllahIbnCabbas/0068CabdAllahIbnCabbas.GharibQuran/0068CabdAllahIbnCabbas.GharibQuran.Shamela0023622-ara1",
+      "size_bytes": 128215,
+      "checksum_sha256": "8c88443786a5d706b148a6a757ae58a58154c1502ea9125da1cf9a91ec8f09f1",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0068CabdAllahIbnCabbas.GharibQuran.Zaydiyya0000300-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0068CabdAllahIbnCabbas/0068CabdAllahIbnCabbas.GharibQuran/0068CabdAllahIbnCabbas.GharibQuran.Zaydiyya0000300-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0068/0068CabdAllahIbnCabbas.GharibQuran.Zaydiyya0000300-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0068CabdAllahIbnCabbas/0068CabdAllahIbnCabbas.GharibQuran/0068CabdAllahIbnCabbas.GharibQuran.Zaydiyya0000300-ara1",
+      "size_bytes": 286631,
+      "checksum_sha256": "30225e266331d556c37512f4eca47161af692a8e3b01171a8d048907d00fef85",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبدالكريم جدبان."
+    }
+  ]
+}

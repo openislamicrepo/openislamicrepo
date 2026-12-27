@@ -1,0 +1,73 @@
+{
+  "id": "oir-000320",
+  "slug": "0211-abd-razzaq-sanani-amali-fi-athar",
+  "title": {
+    "canonical": "Amali Fi Athar",
+    "ar": "الأمالي في آثار الصحابة للحافظ الصنعاني"
+  },
+  "author": {
+    "canonical": "Abd al-Razzaq al-Sanani",
+    "ar": "عبد الرزاق الصنعاني",
+    "tr": "Abdürrezzâk es-San'ânî"
+  },
+  "aliases": [],
+  "author_death_hijri": 211,
+  "author_death_ce": 827,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0211CabdRazzaqSancani.AmaliFiAthar.JK000687-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0211CabdRazzaqSancani/0211CabdRazzaqSancani.AmaliFiAthar/0211CabdRazzaqSancani.AmaliFiAthar.JK000687-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0211/0211CabdRazzaqSancani.AmaliFiAthar.JK000687-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0211CabdRazzaqSancani/0211CabdRazzaqSancani.AmaliFiAthar/0211CabdRazzaqSancani.AmaliFiAthar.JK000687-ara1",
+      "size_bytes": 103025,
+      "checksum_sha256": "04f3e99aecbef0ec4b8c4fea8e0e581a1035293d93f47ea86090ded6fc2c49af",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مجدي السيد إبراهيم | القاهرة | مكتبة القرآن"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0211CabdRazzaqSancani.AmaliFiAthar.Shamela0025782-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0211CabdRazzaqSancani/0211CabdRazzaqSancani.AmaliFiAthar/0211CabdRazzaqSancani.AmaliFiAthar.Shamela0025782-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0211/0211CabdRazzaqSancani.AmaliFiAthar.Shamela0025782-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0211CabdRazzaqSancani/0211CabdRazzaqSancani.AmaliFiAthar/0211CabdRazzaqSancani.AmaliFiAthar.Shamela0025782-ara1",
+      "size_bytes": 112461,
+      "checksum_sha256": "aa699a5eb9356c5b491e4f159a0032fee5be516b53d9daabe6f176ab73e1069a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مجدي السيد إبراهيم | مكتبة القرآن - القاهرة"
+    }
+  ]
+}

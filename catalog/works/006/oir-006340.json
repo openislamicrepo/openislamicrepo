@@ -1,0 +1,70 @@
+{
+  "id": "oir-006340",
+  "slug": "1175-ahmad-budayri-hawadith-dimashq",
+  "title": {
+    "canonical": "Hawadith Dimashq",
+    "ar": "حوادث دمشق اليومية"
+  },
+  "author": {
+    "canonical": "Ahmad Budayri",
+    "ar": "البديري الحلاق"
+  },
+  "aliases": [],
+  "author_death_hijri": 1175,
+  "author_death_ce": 1762,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1175AhmadBudayri.HawadithDimashq.JK010404-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1175AhmadBudayri/1175AhmadBudayri.HawadithDimashq/1175AhmadBudayri.HawadithDimashq.JK010404-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1175/1175AhmadBudayri.HawadithDimashq.JK010404-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1175AhmadBudayri/1175AhmadBudayri.HawadithDimashq/1175AhmadBudayri.HawadithDimashq.JK010404-ara1.completed",
+      "size_bytes": 335016,
+      "checksum_sha256": "6f996b50082fb86d02f97176d06cb06078f57008153804d1c2f546c2df0264e3",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1175AhmadBudayri.HawadithDimashq.Shamela0000404-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1175AhmadBudayri/1175AhmadBudayri.HawadithDimashq/1175AhmadBudayri.HawadithDimashq.Shamela0000404-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1175/1175AhmadBudayri.HawadithDimashq.Shamela0000404-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1175AhmadBudayri/1175AhmadBudayri.HawadithDimashq/1175AhmadBudayri.HawadithDimashq.Shamela0000404-ara1",
+      "size_bytes": 335453,
+      "checksum_sha256": "53f4d35a700c6cac71b286851e715a271f01cfaf8c7b73c16f299712506119b6",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

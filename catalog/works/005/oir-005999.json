@@ -1,0 +1,72 @@
+{
+  "id": "oir-005999",
+  "slug": "1031-abd-rauf-munawi-yawaqit-wa-durar",
+  "title": {
+    "canonical": "Yawaqit Wa Durar",
+    "ar": "اليواقيت والدرر في شرح نخبة ابن حجر"
+  },
+  "author": {
+    "canonical": "Abd Rauf Munawi",
+    "ar": "زين الدين محمد المدعو بعبد الرؤوف بن تاج العارفين بن علي بن زين العابدين الحدادي ثم المناوي القاهري"
+  },
+  "aliases": [],
+  "author_death_hijri": 1031,
+  "author_death_ce": 1622,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1031CabdRaufMunawi.YawaqitWaDurar.JK006973-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1031CabdRaufMunawi/1031CabdRaufMunawi.YawaqitWaDurar/1031CabdRaufMunawi.YawaqitWaDurar.JK006973-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1031/1031CabdRaufMunawi.YawaqitWaDurar.JK006973-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1031CabdRaufMunawi/1031CabdRaufMunawi.YawaqitWaDurar/1031CabdRaufMunawi.YawaqitWaDurar.JK006973-ara1",
+      "size_bytes": 660929,
+      "checksum_sha256": "2bfbcece8b027a33582533dd5e4df51f705b63879a25f8e8253bf6cfc6056e3b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "المرتضي الزين أحمد | الرياض | 1999م | مكتبة الرشد"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1031CabdRaufMunawi.YawaqitWaDurar.Shamela0005979-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1031CabdRaufMunawi/1031CabdRaufMunawi.YawaqitWaDurar/1031CabdRaufMunawi.YawaqitWaDurar.Shamela0005979-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1031/1031CabdRaufMunawi.YawaqitWaDurar.Shamela0005979-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1031CabdRaufMunawi/1031CabdRaufMunawi.YawaqitWaDurar/1031CabdRaufMunawi.YawaqitWaDurar.Shamela0005979-ara1",
+      "size_bytes": 703181,
+      "checksum_sha256": "58ba3f82509e313ae36f05b3722dac5bd65a328ad1fdc30933a391513996598b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "المرتضي الزين أحمد | مكتبة الرشد - الرياض"
+    }
+  ]
+}

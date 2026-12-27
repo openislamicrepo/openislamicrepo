@@ -1,0 +1,49 @@
+{
+  "id": "oir-002170",
+  "slug": "0434-multiple-druze-rasail-hikma-b",
+  "title": {
+    "canonical": "Rasail Hikma B",
+    "ar": "رسائل الحكمة 41111"
+  },
+  "author": {
+    "canonical": "Muallifun Duruz mutaaddidun",
+    "ar": "مؤلفون دروز متعددون"
+  },
+  "aliases": [],
+  "author_death_hijri": 434,
+  "author_death_ce": 1043,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "philosophy",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0434MultipleDruze.RasailHikmaB.LMN20251118-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0434MultipleDruze/0434MultipleDruze.RasailHikmaB/0434MultipleDruze.RasailHikmaB.LMN20251118-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0434/0434MultipleDruze.RasailHikmaB.LMN20251118-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0434MultipleDruze/0434MultipleDruze.RasailHikmaB/0434MultipleDruze.RasailHikmaB.LMN20251118-ara1",
+      "size_bytes": 1115670,
+      "checksum_sha256": "a87af61d60de996f6b08ed9b02eacdbcec3a96c6c0717e24c67497f418cef09b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "uncorrected_ocr": true
+    }
+  ]
+}

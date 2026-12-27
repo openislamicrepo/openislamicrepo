@@ -1,0 +1,73 @@
+{
+  "id": "oir-003862",
+  "slug": "0676-ibn-hasan-muhaqqiq-hilli-maarij-usul",
+  "title": {
+    "canonical": "Maarij Usul",
+    "ar": "معارج الأصول"
+  },
+  "author": {
+    "canonical": "Ibn al-Hasan al-Muhaqqiq al-Hilli",
+    "ar": "ابن الحسن المحققق الحلي"
+  },
+  "aliases": [
+    "الاجتهاد و التقليد (معارج الأصول)"
+  ],
+  "author_death_hijri": 676,
+  "author_death_ce": 1277,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0676IbnHasanMuhaqqiqHilli.MacarijUsul.Shia002753-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0676IbnHasanMuhaqqiqHilli/0676IbnHasanMuhaqqiqHilli.MacarijUsul/0676IbnHasanMuhaqqiqHilli.MacarijUsul.Shia002753-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0676/0676IbnHasanMuhaqqiqHilli.MacarijUsul.Shia002753-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0676IbnHasanMuhaqqiqHilli/0676IbnHasanMuhaqqiqHilli.MacarijUsul/0676IbnHasanMuhaqqiqHilli.MacarijUsul.Shia002753-ara1",
+      "size_bytes": 274769,
+      "checksum_sha256": "a3710aef9976fe88f2e9701d6a80b340574712462c8bd11cef9123577915c100",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "إعداد : محمد حسين الرضوي | 1403"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0676IbnHasanMuhaqqiqHilli.MacarijUsul.Masaha001011-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0676IbnHasanMuhaqqiqHilli/0676IbnHasanMuhaqqiqHilli.MacarijUsul/0676IbnHasanMuhaqqiqHilli.MacarijUsul.Masaha001011-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0676/0676IbnHasanMuhaqqiqHilli.MacarijUsul.Masaha001011-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0676IbnHasanMuhaqqiqHilli/0676IbnHasanMuhaqqiqHilli.MacarijUsul/0676IbnHasanMuhaqqiqHilli.MacarijUsul.Masaha001011-ara1",
+      "size_bytes": 88247,
+      "checksum_sha256": "746fb592107373a889cf2d69dff1391533fc461a40212bc20fefefe3bd3b6295",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "oir-001656",
+  "slug": "0384-muhassin-tanukhi-faraj-bada-shidda",
+  "title": {
+    "canonical": "Faraj Bada Shidda",
+    "ar": "الفرج بعد الشدة للتنوخي"
+  },
+  "author": {
+    "canonical": "al-Qadi al-Tanukhi",
+    "ar": "القاضي التنوخي"
+  },
+  "aliases": [
+    "الفرج بعد الشدة"
+  ],
+  "author_death_hijri": 384,
+  "author_death_ce": 994,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0384MuhassinTanukhi.FarajBacdaShidda.Shamela0012828-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0384MuhassinTanukhi/0384MuhassinTanukhi.FarajBacdaShidda/0384MuhassinTanukhi.FarajBacdaShidda.Shamela0012828-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0384/0384MuhassinTanukhi.FarajBacdaShidda.Shamela0012828-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0384MuhassinTanukhi/0384MuhassinTanukhi.FarajBacdaShidda/0384MuhassinTanukhi.FarajBacdaShidda.Shamela0012828-ara1.completed",
+      "size_bytes": 2051536,
+      "checksum_sha256": "1c49127dff900aa68468570c2dacd988a1cc45151fa9b06f090eb7307d5b54b3",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/949527474 | عبود الشالجى | 1398 هـ - 1978 م | دار صادر، بيروت"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0384MuhassinTanukhi.FarajBacdaShidda.Shia001282Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0384MuhassinTanukhi/0384MuhassinTanukhi.FarajBacdaShidda/0384MuhassinTanukhi.FarajBacdaShidda.Shia001282Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0384/0384MuhassinTanukhi.FarajBacdaShidda.Shia001282Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0384MuhassinTanukhi/0384MuhassinTanukhi.FarajBacdaShidda/0384MuhassinTanukhi.FarajBacdaShidda.Shia001282Vols-ara1",
+      "size_bytes": 1317438,
+      "checksum_sha256": "ac0c4945550056fdd44da3e0cfd9093ac0346404f5704c48edef0e76fb27a9a0",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "1364ش"
+    }
+  ]
+}

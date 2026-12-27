@@ -1,0 +1,50 @@
+{
+  "id": "oir-004727",
+  "slug": "0774-ibn-kathir-shuab-iman",
+  "title": {
+    "canonical": "Shuab Iman",
+    "ar": "شعب الإيمان لابن كثير"
+  },
+  "author": {
+    "canonical": "Ismail ibn Umar ibn Kathir",
+    "ar": "إسماعيل بن عمر ابن كثير",
+    "tr": "İbn Kesîr"
+  },
+  "aliases": [],
+  "author_death_hijri": 774,
+  "author_death_ce": 1373,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0774IbnKathir.ShucabIman.ShamAY0034307-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0774IbnKathir/0774IbnKathir.ShucabIman/0774IbnKathir.ShucabIman.ShamAY0034307-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0774/0774IbnKathir.ShucabIman.ShamAY0034307-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0774IbnKathir/0774IbnKathir.ShucabIman/0774IbnKathir.ShucabIman.ShamAY0034307-ara1",
+      "size_bytes": 22356,
+      "checksum_sha256": "984cccddeae2b4106400b86e726f2f26d8be5cdceec2eff04c7bb68c548e2971",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الدكتور وليد بن محمد بن عبد الله العلي | الأولى 1426 ه - 2005 م | دار البشائر الإسلامية [ضمن سلسلة لقاء العشر الأواخر (69)]"
+    }
+  ]
+}

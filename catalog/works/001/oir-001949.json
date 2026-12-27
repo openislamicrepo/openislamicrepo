@@ -1,0 +1,49 @@
+{
+  "id": "oir-001949",
+  "slug": "0413-shaykh-mufid-masail-saghaniyya",
+  "title": {
+    "canonical": "Masail Saghaniyya",
+    "ar": "المسائل الصاغانية"
+  },
+  "author": {
+    "canonical": "Shaykh Mufid",
+    "ar": "الشيخ المفيد"
+  },
+  "aliases": [],
+  "author_death_hijri": 413,
+  "author_death_ce": 1022,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0413ShaykhMufid.MasailSaghaniyya.Shia000008-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0413ShaykhMufid/0413ShaykhMufid.MasailSaghaniyya/0413ShaykhMufid.MasailSaghaniyya.Shia000008-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0413/0413ShaykhMufid.MasailSaghaniyya.Shia000008-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0413ShaykhMufid/0413ShaykhMufid.MasailSaghaniyya/0413ShaykhMufid.MasailSaghaniyya.Shia000008-ara1",
+      "size_bytes": 160085,
+      "checksum_sha256": "7d45b4545efefc2e783c92f1d094e8af1d6ce94c1b76f35b19f56808a95b7f96",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "السيد محمد القاضي | 1414 - 1993 م"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "oir-007044",
+  "slug": "1340-farah-antun-ibn-shab",
+  "title": {
+    "canonical": "Ibn Shab",
+    "ar": "ابن الشعب"
+  },
+  "author": {
+    "canonical": "Farah Antun",
+    "ar": "فرح أنطون"
+  },
+  "aliases": [],
+  "author_death_hijri": 1340,
+  "author_death_ce": 1922,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1340FarahAntun.IbnShacb.Hindawi015917424-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1340FarahAntun/1340FarahAntun.IbnShacb/1340FarahAntun.IbnShacb.Hindawi015917424-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1340/1340FarahAntun.IbnShacb.Hindawi015917424-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1340FarahAntun/1340FarahAntun.IbnShacb/1340FarahAntun.IbnShacb.Hindawi015917424-ara1",
+      "size_bytes": 163162,
+      "checksum_sha256": "79619771a4811ca4854d5cd69e1d7a6640e9289f24c13eea711e375e76515b5f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

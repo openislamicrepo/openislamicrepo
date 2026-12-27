@@ -1,0 +1,74 @@
+{
+  "id": "oir-004627",
+  "slug": "0761-jamal-din-ibn-hisham-mabahith-murdiyya",
+  "title": {
+    "canonical": "Mabahith Murdiyya",
+    "ar": "رسالة المباحث المرضية"
+  },
+  "author": {
+    "canonical": "Jamal Din Ibn Hisham",
+    "ar": "عبد الله بن يوسف بن أحمد بن عبد الله ابن يوسف، أبو محمد، جمال الدين، ابن هشام"
+  },
+  "aliases": [
+    "المباحث المرضية المتعلقة بـ (من) الشرطية"
+  ],
+  "author_death_hijri": 761,
+  "author_death_ce": 1360,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "grammar",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0761JamalDinIbnHisham.MabahithMurdiyya.JK001142-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0761JamalDinIbnHisham/0761JamalDinIbnHisham.MabahithMurdiyya/0761JamalDinIbnHisham.MabahithMurdiyya.JK001142-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0761/0761JamalDinIbnHisham.MabahithMurdiyya.JK001142-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0761JamalDinIbnHisham/0761JamalDinIbnHisham.MabahithMurdiyya/0761JamalDinIbnHisham.MabahithMurdiyya.JK001142-ara1",
+      "size_bytes": 55112,
+      "checksum_sha256": "f818764a653a8ecb01cd6a6a9aa31f830d309c75df0e9039f03a7b9092767a0d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الدكتور مازن المبارك | دمشق / بيروت | 1408هـ - 1987م | دار ابن كثير"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0761JamalDinIbnHisham.MabahithMurdiyya.Shamela0006991-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0761JamalDinIbnHisham/0761JamalDinIbnHisham.MabahithMurdiyya/0761JamalDinIbnHisham.MabahithMurdiyya.Shamela0006991-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0761/0761JamalDinIbnHisham.MabahithMurdiyya.Shamela0006991-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0761JamalDinIbnHisham/0761JamalDinIbnHisham.MabahithMurdiyya/0761JamalDinIbnHisham.MabahithMurdiyya.Shamela0006991-ara1",
+      "size_bytes": 55017,
+      "checksum_sha256": "3cdcb97a991aaf4abb6f00b64174259bea57569b2fb370681e1fb02ef0d4dac2",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الدكتور مازن المبارك | دار ابن كثير - دمشق / بيروت"
+    }
+  ]
+}

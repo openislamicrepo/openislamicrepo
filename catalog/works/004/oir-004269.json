@@ -1,0 +1,97 @@
+{
+  "id": "oir-004269",
+  "slug": "0728-ibn-taymiyya-ras-husayn",
+  "title": {
+    "canonical": "Ras Husayn",
+    "ar": "رأس الحسين (ع)"
+  },
+  "author": {
+    "canonical": "Taqi al-Din ibn Taymiyya",
+    "ar": "تقي الدين ابن تيمية",
+    "tr": "Takıyyüddin İbn Teymiyye"
+  },
+  "aliases": [
+    "رأس الحسين"
+  ],
+  "author_death_hijri": 728,
+  "author_death_ce": 1328,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0728IbnTaymiyya.RasHusayn.Shia003713-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0728IbnTaymiyya/0728IbnTaymiyya.RasHusayn/0728IbnTaymiyya.RasHusayn.Shia003713-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0728/0728IbnTaymiyya.RasHusayn.Shia003713-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0728IbnTaymiyya/0728IbnTaymiyya.RasHusayn/0728IbnTaymiyya.RasHusayn.Shia003713-ara1",
+      "size_bytes": 67070,
+      "checksum_sha256": "21c70e8256b0c6c2c7d03a08876a3a65371d7e148934065b79192235f7ec9987",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الدكتور السيد الجميلي | 1406 - 1985 م"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0728IbnTaymiyya.RasHusayn.JK010892-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0728IbnTaymiyya/0728IbnTaymiyya.RasHusayn/0728IbnTaymiyya.RasHusayn.JK010892-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0728/0728IbnTaymiyya.RasHusayn.JK010892-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0728IbnTaymiyya/0728IbnTaymiyya.RasHusayn/0728IbnTaymiyya.RasHusayn.JK010892-ara1",
+      "size_bytes": 100504,
+      "checksum_sha256": "41ca8700daf7b387ae132ea089714308c7a72d987169e0e387833058666663e1",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0728IbnTaymiyya.RasHusayn.Shamela0000892-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0728IbnTaymiyya/0728IbnTaymiyya.RasHusayn/0728IbnTaymiyya.RasHusayn.Shamela0000892-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0728/0728IbnTaymiyya.RasHusayn.Shamela0000892-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0728IbnTaymiyya/0728IbnTaymiyya.RasHusayn/0728IbnTaymiyya.RasHusayn.Shamela0000892-ara1",
+      "size_bytes": 75411,
+      "checksum_sha256": "289da7d4533f1949e28c355bfa2df8bd52ad24325b364deb4b47336fb52f4b4e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الدكتور السيد الجميلي"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "oir-003129",
+  "slug": "0578-ibn-bashkuwal-sila",
+  "title": {
+    "canonical": "Sila",
+    "ar": "الصلة في تاريخ أإمة الأندلس و علمائهم و محدثيهم و فقهائهم و أدبائهم"
+  },
+  "author": {
+    "canonical": "Ibn Bashkuwal",
+    "ar": "ابن بشكوال"
+  },
+  "aliases": [],
+  "author_death_hijri": 578,
+  "author_death_ce": 1182,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0578IbnBashkuwal.Sila.Shamela0022788-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0578IbnBashkuwal/0578IbnBashkuwal.Sila/0578IbnBashkuwal.Sila.Shamela0022788-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0578/0578IbnBashkuwal.Sila.Shamela0022788-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0578IbnBashkuwal/0578IbnBashkuwal.Sila/0578IbnBashkuwal.Sila.Shamela0022788-ara1.mARkdown",
+      "size_bytes": 1387836,
+      "checksum_sha256": "18184cabd64675c500453a191453ce3f4b0943ee02b3139510480a1719c22bfa",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://worldcat.org/en/title/4770584509 | مكتبة الخانجي"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0578IbnBashkuwal.Sila.JK010268-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0578IbnBashkuwal/0578IbnBashkuwal.Sila/0578IbnBashkuwal.Sila.JK010268-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0578/0578IbnBashkuwal.Sila.JK010268-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0578IbnBashkuwal/0578IbnBashkuwal.Sila/0578IbnBashkuwal.Sila.JK010268-ara1",
+      "size_bytes": 1343175,
+      "checksum_sha256": "84be152ffcf977b738102b2b52066718a195fcc4d11ce926d2989f7521fa7f2c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

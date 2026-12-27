@@ -1,0 +1,73 @@
+{
+  "id": "oir-004793",
+  "slug": "0786-shahid-awwal-mazar",
+  "title": {
+    "canonical": "Mazar",
+    "ar": "المزار"
+  },
+  "author": {
+    "canonical": "Shahid Awwal",
+    "ar": "الشهيد الأول"
+  },
+  "aliases": [
+    "المزار (للشهيد الأول)"
+  ],
+  "author_death_hijri": 786,
+  "author_death_ce": 1384,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0786ShahidAwwal.Mazar.Shia001386-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0786ShahidAwwal/0786ShahidAwwal.Mazar/0786ShahidAwwal.Mazar.Shia001386-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0786/0786ShahidAwwal.Mazar.Shia001386-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0786ShahidAwwal/0786ShahidAwwal.Mazar/0786ShahidAwwal.Mazar.Shia001386-ara1",
+      "size_bytes": 298100,
+      "checksum_sha256": "3ec5420e2d5852a2581bc3768ca5307469812eb443dd22e34a1385a363feabec",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مدرسة الإمام المهدي (ع) | ذي الحجة 1410"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0786ShahidAwwal.Mazar.Masaha001074-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0786ShahidAwwal/0786ShahidAwwal.Mazar/0786ShahidAwwal.Mazar.Masaha001074-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0786/0786ShahidAwwal.Mazar.Masaha001074-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0786ShahidAwwal/0786ShahidAwwal.Mazar/0786ShahidAwwal.Mazar.Masaha001074-ara1",
+      "size_bytes": 328744,
+      "checksum_sha256": "aa695901a7fbb2ae276f46acd36f5d3457cecd0b08e9bee67509c0f7071c612a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

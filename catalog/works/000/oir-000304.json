@@ -1,0 +1,71 @@
+{
+  "id": "oir-000304",
+  "slug": "0206-abu-amr-shaybani-jim",
+  "title": {
+    "canonical": "Jim",
+    "ar": "الجيم"
+  },
+  "author": {
+    "canonical": "Abu Amr Shaybani",
+    "ar": "أبو عمرو الشيباني"
+  },
+  "aliases": [],
+  "author_death_hijri": 206,
+  "author_death_ce": 821,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0206AbuCamrShaybani.Jim.JK010107-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0206AbuCamrShaybani/0206AbuCamrShaybani.Jim/0206AbuCamrShaybani.Jim.JK010107-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0206/0206AbuCamrShaybani.Jim.JK010107-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0206AbuCamrShaybani/0206AbuCamrShaybani.Jim/0206AbuCamrShaybani.Jim.JK010107-ara1",
+      "size_bytes": 1250727,
+      "checksum_sha256": "2998a3694c19e37a22d971d96e075a6c13b76c3ac9677dfb4d6ab42277c974fa",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0206AbuCamrShaybani.Jim.Shamela0007302-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0206AbuCamrShaybani/0206AbuCamrShaybani.Jim/0206AbuCamrShaybani.Jim.Shamela0007302-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0206/0206AbuCamrShaybani.Jim.Shamela0007302-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0206AbuCamrShaybani/0206AbuCamrShaybani.Jim/0206AbuCamrShaybani.Jim.Shamela0007302-ara1",
+      "size_bytes": 1261278,
+      "checksum_sha256": "166fcd326d56bb52d480241e613300956e8b6cae921627fb7dab6088335eb5e5",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "إبراهيم الأبياري | 1394 هـ - 1974 م | الهيئة العامة لشئون المطابع الأميرية، القاهرة"
+    }
+  ]
+}

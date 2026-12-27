@@ -1,0 +1,72 @@
+{
+  "id": "oir-001050",
+  "slug": "0311-ibn-sari-zajjaj-tafsir-asma-allah",
+  "title": {
+    "canonical": "Tafsir Asma Allah",
+    "ar": "تفسير أسماء الله الحسنى"
+  },
+  "author": {
+    "canonical": "Ibn Sari Zajjaj",
+    "ar": "إبراهيم بن السري بن سهل، أبو إسحاق الزجاج"
+  },
+  "aliases": [],
+  "author_death_hijri": 311,
+  "author_death_ce": 923,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0311IbnSariZajjaj.TafsirAsmaAllah.JK000959-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0311IbnSariZajjaj/0311IbnSariZajjaj.TafsirAsmaAllah/0311IbnSariZajjaj.TafsirAsmaAllah.JK000959-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0311/0311IbnSariZajjaj.TafsirAsmaAllah.JK000959-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0311IbnSariZajjaj/0311IbnSariZajjaj.TafsirAsmaAllah/0311IbnSariZajjaj.TafsirAsmaAllah.JK000959-ara1",
+      "size_bytes": 54175,
+      "checksum_sha256": "e28905a36a95116a0fccdea1c55eb8952c1daa293f00bc332f64947a21c6cf51",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أحمد يوسف الدقاق | دار الثقافة العربية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0311IbnSariZajjaj.TafsirAsmaAllah.Shamela0006468-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0311IbnSariZajjaj/0311IbnSariZajjaj.TafsirAsmaAllah/0311IbnSariZajjaj.TafsirAsmaAllah.Shamela0006468-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0311/0311IbnSariZajjaj.TafsirAsmaAllah.Shamela0006468-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0311IbnSariZajjaj/0311IbnSariZajjaj.TafsirAsmaAllah/0311IbnSariZajjaj.TafsirAsmaAllah.Shamela0006468-ara1",
+      "size_bytes": 54608,
+      "checksum_sha256": "1ec3f6ec214bf157062c886aa501b15c1b78c163f1325267406255bc49b66e11",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أحمد يوسف الدقاق | دار الثقافة العربية"
+    }
+  ]
+}

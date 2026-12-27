@@ -1,0 +1,72 @@
+{
+  "id": "oir-003298",
+  "slug": "0597-ibn-jawzi-thibat-inda-mamat",
+  "title": {
+    "canonical": "Thibat Inda Mamat",
+    "ar": "الثبات عند الممات"
+  },
+  "author": {
+    "canonical": "Ibn al-Jawzi",
+    "ar": "ابن الجوزي"
+  },
+  "aliases": [],
+  "author_death_hijri": 597,
+  "author_death_ce": 1201,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tasawwuf",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0597IbnJawzi.ThibatCindaMamat.JK000841-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0597IbnJawzi/0597IbnJawzi.ThibatCindaMamat/0597IbnJawzi.ThibatCindaMamat.JK000841-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0597/0597IbnJawzi.ThibatCindaMamat.JK000841-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0597IbnJawzi/0597IbnJawzi.ThibatCindaMamat/0597IbnJawzi.ThibatCindaMamat.JK000841-ara1",
+      "size_bytes": 193247,
+      "checksum_sha256": "a5d594b918b9dd34885b2ecd982aaa969bd9907b1777ee171d55eeb04e531ba5",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الله الليثي الأنصاري | بيروت | 1406 | مؤسسة الكتب الثقافية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0597IbnJawzi.ThibatCindaMamat.Shamela0006789-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0597IbnJawzi/0597IbnJawzi.ThibatCindaMamat/0597IbnJawzi.ThibatCindaMamat.Shamela0006789-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0597/0597IbnJawzi.ThibatCindaMamat.Shamela0006789-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0597IbnJawzi/0597IbnJawzi.ThibatCindaMamat/0597IbnJawzi.ThibatCindaMamat.Shamela0006789-ara1",
+      "size_bytes": 194331,
+      "checksum_sha256": "45e9593ca7edfadfd3d57f9f800c67a211b68e505432dbbe7e9b34cbd48f17e3",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الله الليثي الأنصاري | مؤسسة الكتب الثقافية - بيروت"
+    }
+  ]
+}

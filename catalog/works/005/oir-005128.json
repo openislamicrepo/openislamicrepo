@@ -1,0 +1,74 @@
+{
+  "id": "oir-005128",
+  "slug": "0843-ibn-ismail-jadhbati-durra-gharra",
+  "title": {
+    "canonical": "Durra Gharra",
+    "ar": "الدرة الغراء"
+  },
+  "author": {
+    "canonical": "Ibn Ismail Jadhbati",
+    "ar": "محمود بن إسماعيل بن إبراهيم الجذبتي"
+  },
+  "aliases": [
+    "الدرة الغراء في نصيحة السلاطين والقضاة والأمراء"
+  ],
+  "author_death_hijri": 843,
+  "author_death_ce": 1439,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0843IbnIsmacilJadhbati.DurraGharra.JK007010-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0843IbnIsmacilJadhbati/0843IbnIsmacilJadhbati.DurraGharra/0843IbnIsmacilJadhbati.DurraGharra.JK007010-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0843/0843IbnIsmacilJadhbati.DurraGharra.JK007010-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0843IbnIsmacilJadhbati/0843IbnIsmacilJadhbati.DurraGharra/0843IbnIsmacilJadhbati.DurraGharra.JK007010-ara1",
+      "size_bytes": 414910,
+      "checksum_sha256": "679049361ccef03550b04595e7956851e21389bc9fbe39c0d87041070da4355a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الرياض | 1417هـ- 1996م | مكتبة نزار مصطفى الباز"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0843IbnIsmacilJadhbati.DurraGharra.Shamela0009683-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0843IbnIsmacilJadhbati/0843IbnIsmacilJadhbati.DurraGharra/0843IbnIsmacilJadhbati.DurraGharra.Shamela0009683-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0843/0843IbnIsmacilJadhbati.DurraGharra.Shamela0009683-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0843IbnIsmacilJadhbati/0843IbnIsmacilJadhbati.DurraGharra/0843IbnIsmacilJadhbati.DurraGharra.Shamela0009683-ara1",
+      "size_bytes": 400971,
+      "checksum_sha256": "380398a36eda464c13475323dd14bc447e57820f48ab18179dbb80f7d0584fe3",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مكتبة نزار مصطفى الباز - الرياض"
+    }
+  ]
+}

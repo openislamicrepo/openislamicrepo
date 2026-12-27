@@ -1,0 +1,50 @@
+{
+  "id": "oir-001809",
+  "slug": "0398-maslama-majriti-taliq-ala-batlamiyus-fi-tastih",
+  "title": {
+    "canonical": "Taaliq li-Maslama ibn Ahmad al-Andalusi ala Kitab Batlamiyus fi tastih basit al-Kurat"
+  },
+  "author": {
+    "canonical": "Maslama al-Majriti",
+    "ar": "مسلمة المجريطي"
+  },
+  "aliases": [
+    "Taliq Ala Batlamiyus Fi Tastih"
+  ],
+  "author_death_hijri": 398,
+  "author_death_ce": 1008,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0398MaslamaMajriti.TacliqCalaBatlamiyusFiTastih.PAL065900960-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0398MaslamaMajriti/0398MaslamaMajriti.TacliqCalaBatlamiyusFiTastih/0398MaslamaMajriti.TacliqCalaBatlamiyusFiTastih.PAL065900960-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0398/0398MaslamaMajriti.TacliqCalaBatlamiyusFiTastih.PAL065900960-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0398MaslamaMajriti/0398MaslamaMajriti.TacliqCalaBatlamiyusFiTastih/0398MaslamaMajriti.TacliqCalaBatlamiyusFiTastih.PAL065900960-ara1.completed",
+      "size_bytes": 24552,
+      "checksum_sha256": "b4f98f8ff395279d80a7f6f06d7f497c94c37513fe8559ef7f4406636f7df1c5",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://ptolemaeus.badw.de/ms/659/960/transcription/1 | Paris BnF ar. 4821"
+    }
+  ]
+}

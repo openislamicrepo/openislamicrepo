@@ -1,0 +1,93 @@
+{
+  "id": "oir-000818",
+  "slug": "0285-ibn-yazid-mubarrad-nasab-adnan",
+  "title": {
+    "canonical": "Nasab Adnan",
+    "ar": "نسب عدنان و قحطان"
+  },
+  "author": {
+    "canonical": "Ibn Yazid al-Mubarrad",
+    "ar": "ابن يزيد المبرد"
+  },
+  "aliases": [],
+  "author_death_hijri": 285,
+  "author_death_ce": 898,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0285IbnYazidMubarrad.NasabCadnan.Shamela0028170-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0285IbnYazidMubarrad/0285IbnYazidMubarrad.NasabCadnan/0285IbnYazidMubarrad.NasabCadnan.Shamela0028170-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0285/0285IbnYazidMubarrad.NasabCadnan.Shamela0028170-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0285IbnYazidMubarrad/0285IbnYazidMubarrad.NasabCadnan/0285IbnYazidMubarrad.NasabCadnan.Shamela0028170-ara1.mARkdown",
+      "size_bytes": 39685,
+      "checksum_sha256": "1c972f8b4dafff087d589377a5a202d4107d03969956f73eb2a0811c9f87ffb5",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/33985336 | عبد العزيز الميمنى الراجكوتى | 1354 هـ - 1936 م | مطبعة لجنة التأليف والترجمة والنشر - الهند"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0285IbnYazidMubarrad.NasabCadnan.JK010488-ara2",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0285IbnYazidMubarrad/0285IbnYazidMubarrad.NasabCadnan/0285IbnYazidMubarrad.NasabCadnan.JK010488-ara2",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0285/0285IbnYazidMubarrad.NasabCadnan.JK010488-ara2",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0285IbnYazidMubarrad/0285IbnYazidMubarrad.NasabCadnan/0285IbnYazidMubarrad.NasabCadnan.JK010488-ara2",
+      "size_bytes": 39357,
+      "checksum_sha256": "afa61428c5b1a59e87a57731bdf6c2b356edc3aed92043907431b98e5a5a90a8",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0285IbnYazidMubarrad.NasabCadnan.ShamIbadiyya0000179-ara2",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0285IbnYazidMubarrad/0285IbnYazidMubarrad.NasabCadnan/0285IbnYazidMubarrad.NasabCadnan.ShamIbadiyya0000179-ara2",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0285/0285IbnYazidMubarrad.NasabCadnan.ShamIbadiyya0000179-ara2",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0285IbnYazidMubarrad/0285IbnYazidMubarrad.NasabCadnan/0285IbnYazidMubarrad.NasabCadnan.ShamIbadiyya0000179-ara2",
+      "size_bytes": 43038,
+      "checksum_sha256": "f85082edd1d3ab79403fedfb0bbe26a7abde9263a04123c6bf7f7d90cf401cc4",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

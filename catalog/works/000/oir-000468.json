@@ -1,0 +1,72 @@
+{
+  "id": "oir-000468",
+  "slug": "0246-ibn-umar-duri-juz-fihi-qiraat",
+  "title": {
+    "canonical": "Juz Fihi Qiraat",
+    "ar": "جزء فيه قراءات النبي صلى الله عليه وسلم"
+  },
+  "author": {
+    "canonical": "Ibn Umar Duri",
+    "ar": "حفص بن عمر الدوري"
+  },
+  "aliases": [],
+  "author_death_hijri": 246,
+  "author_death_ce": 860,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0246IbnCumarDuri.JuzFihiQiraat.JK001122-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0246IbnCumarDuri/0246IbnCumarDuri.JuzFihiQiraat/0246IbnCumarDuri.JuzFihiQiraat.JK001122-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0246/0246IbnCumarDuri.JuzFihiQiraat.JK001122-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0246IbnCumarDuri/0246IbnCumarDuri.JuzFihiQiraat/0246IbnCumarDuri.JuzFihiQiraat.JK001122-ara1",
+      "size_bytes": 62090,
+      "checksum_sha256": "411503216a4fe7befe9075159a38304e3ad0e383871e356cb3e946640484543f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "حكمت بشير ياسين | المدينة المنورة - السعودية | 1408هـ - 1988م | مكتبة الدار"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0246IbnCumarDuri.JuzFihiQiraat.Shamela0013106-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0246IbnCumarDuri/0246IbnCumarDuri.JuzFihiQiraat/0246IbnCumarDuri.JuzFihiQiraat.Shamela0013106-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0246/0246IbnCumarDuri.JuzFihiQiraat.Shamela0013106-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0246IbnCumarDuri/0246IbnCumarDuri.JuzFihiQiraat/0246IbnCumarDuri.JuzFihiQiraat.Shamela0013106-ara1",
+      "size_bytes": 61904,
+      "checksum_sha256": "343ca656f2e8f6134283ced9d4d262136dbefa87b0b5c88d038b9f6268baffce",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "حكمت بشير ياسين | مكتبة الدار - المدينة المنورة - السعودية"
+    }
+  ]
+}

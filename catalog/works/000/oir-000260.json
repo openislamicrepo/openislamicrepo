@@ -1,0 +1,74 @@
+{
+  "id": "oir-000260",
+  "slug": "0195-ibn-fudayl-dabbi-dua",
+  "title": {
+    "canonical": "Dua",
+    "ar": "الدعاء لابن فضيل"
+  },
+  "author": {
+    "canonical": "Ibn Fudayl Dabbi",
+    "ar": "أبو عبد الرحمن محمد بن فضيل بن غزوان الضبي"
+  },
+  "aliases": [
+    "الدعاء"
+  ],
+  "author_death_hijri": 195,
+  "author_death_ce": 811,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tasawwuf",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0195IbnFudaylDabbi.Duca.JK001416-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0195IbnFudaylDabbi/0195IbnFudaylDabbi.Duca/0195IbnFudaylDabbi.Duca.JK001416-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0195/0195IbnFudaylDabbi.Duca.JK001416-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0195IbnFudaylDabbi/0195IbnFudaylDabbi.Duca/0195IbnFudaylDabbi.Duca.JK001416-ara1",
+      "size_bytes": 95697,
+      "checksum_sha256": "883366d799152dbd7b0760c7510a5b14c0ee15c23602ee60e12a1fb0ada8e615",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د عبد العزيز بن سليمان بن إبراهيم البعيمي | الرياض | 1419هـ - 1999م | مكتبة الرشد"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0195IbnFudaylDabbi.Duca.Shamela0023102-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0195IbnFudaylDabbi/0195IbnFudaylDabbi.Duca/0195IbnFudaylDabbi.Duca.Shamela0023102-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0195/0195IbnFudaylDabbi.Duca.Shamela0023102-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0195IbnFudaylDabbi/0195IbnFudaylDabbi.Duca/0195IbnFudaylDabbi.Duca.Shamela0023102-ara1",
+      "size_bytes": 104089,
+      "checksum_sha256": "ff88c3f73eb6160ab1028a284874cada6d168e910d75278c4236f1145c072bd9",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د عبد العزيز بن سليمان بن إبراهيم البعيمي | مكتبة الرشد - الرياض"
+    }
+  ]
+}

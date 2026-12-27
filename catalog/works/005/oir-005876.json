@@ -1,0 +1,49 @@
+{
+  "id": "oir-005876",
+  "slug": "0990-qutb-din-nahrawani-tarikh-madina",
+  "title": {
+    "canonical": "Tarikh Madina",
+    "ar": "تاريخ المدينة"
+  },
+  "author": {
+    "canonical": "Qutb Din Nahrawani",
+    "ar": "محمد بن أحمد النهرواني"
+  },
+  "aliases": [],
+  "author_death_hijri": 990,
+  "author_death_ce": 1582,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0990QutbDinNahrawani.TarikhMadina.ShamAY0038409-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0990QutbDinNahrawani/0990QutbDinNahrawani.TarikhMadina/0990QutbDinNahrawani.TarikhMadina.ShamAY0038409-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0990/0990QutbDinNahrawani.TarikhMadina.ShamAY0038409-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0990QutbDinNahrawani/0990QutbDinNahrawani.TarikhMadina/0990QutbDinNahrawani.TarikhMadina.ShamAY0038409-ara1",
+      "size_bytes": 381629,
+      "checksum_sha256": "fea41bc625f3b91b8aca46fb34e32083117379b3058c03b78f4f80758a828b27",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مكتبة الثقافة الدينية"
+    }
+  ]
+}

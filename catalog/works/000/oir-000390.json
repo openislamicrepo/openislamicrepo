@@ -1,0 +1,74 @@
+{
+  "id": "oir-000390",
+  "slug": "0233-yahya-ibn-main-min-kalam-fi-rijal",
+  "title": {
+    "canonical": "Min Kalam Fi Rijal",
+    "ar": "من كلام أبي زكريا يحيى بن معين في الرجال (رواية طهمان)"
+  },
+  "author": {
+    "canonical": "Yahya Ibn Main",
+    "ar": "أبو زكريا يحيى بن معين بن عون بن زياد بن بسطام بن عبد الرحمن المري بالولاء، البغدادي"
+  },
+  "aliases": [
+    "!من كلام أبي زكريا يحيى بن معين في الرجال"
+  ],
+  "author_death_hijri": 233,
+  "author_death_ce": 848,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "rijal",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0233YahyaIbnMacin.MinKalamFiRijal.Shamela0005954-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0233YahyaIbnMacin/0233YahyaIbnMacin.MinKalamFiRijal/0233YahyaIbnMacin.MinKalamFiRijal.Shamela0005954-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0233/0233YahyaIbnMacin.MinKalamFiRijal.Shamela0005954-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0233YahyaIbnMacin/0233YahyaIbnMacin.MinKalamFiRijal/0233YahyaIbnMacin.MinKalamFiRijal.Shamela0005954-ara1.completed",
+      "size_bytes": 50607,
+      "checksum_sha256": "9cc275eb3d4ea912c048ac9d45ae54755e47870a064a654fe1bcf7f9cb10c83c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/18956351 | د. أحمد محمد نور سيف | دار المأمون للتراث - دمشق"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0233YahyaIbnMacin.MinKalamFiRijal.JK000716-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0233YahyaIbnMacin/0233YahyaIbnMacin.MinKalamFiRijal/0233YahyaIbnMacin.MinKalamFiRijal.JK000716-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0233/0233YahyaIbnMacin.MinKalamFiRijal.JK000716-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0233YahyaIbnMacin/0233YahyaIbnMacin.MinKalamFiRijal/0233YahyaIbnMacin.MinKalamFiRijal.JK000716-ara1",
+      "size_bytes": 46823,
+      "checksum_sha256": "4d81e819e94b5d8c2b91a7c4e42da875e6a07c31d366ee8d93482e940aa1293f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. أحمد محمد نور سيف | دمشق | 1400 | دار المأمون للتراث"
+    }
+  ]
+}

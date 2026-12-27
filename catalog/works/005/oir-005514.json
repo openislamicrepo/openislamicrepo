@@ -1,0 +1,74 @@
+{
+  "id": "oir-005514",
+  "slug": "0911-suyuti-dhamm-maks",
+  "title": {
+    "canonical": "Dhamm Maks",
+    "ar": "جزء في ذم المكس"
+  },
+  "author": {
+    "canonical": "Jalal al-Din al-Suyuti",
+    "ar": "جلال الدين السيوطي",
+    "tr": "Celâleddin es-Süyûtî"
+  },
+  "aliases": [
+    "ذم المكس"
+  ],
+  "author_death_hijri": 911,
+  "author_death_ce": 1505,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0911Suyuti.DhammMaks.ShamAY0035239-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0911Suyuti/0911Suyuti.DhammMaks/0911Suyuti.DhammMaks.ShamAY0035239-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0911/0911Suyuti.DhammMaks.ShamAY0035239-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0911Suyuti/0911Suyuti.DhammMaks/0911Suyuti.DhammMaks.ShamAY0035239-ara1",
+      "size_bytes": 14024,
+      "checksum_sha256": "c18af8559480225eebedeb650a8cb6a7fc944f8bc65f6b279379894a4652faab",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0911Suyuti.DhammMaks.Shamela0036041-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0911Suyuti/0911Suyuti.DhammMaks/0911Suyuti.DhammMaks.Shamela0036041-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0911/0911Suyuti.DhammMaks.Shamela0036041-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0911Suyuti/0911Suyuti.DhammMaks/0911Suyuti.DhammMaks.Shamela0036041-ara1",
+      "size_bytes": 33313,
+      "checksum_sha256": "fe14ffe8c401ffff2a4ad07ee8338c0c9b9737c5ce26b476b2e2ca26c82e8b24",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مجدي فتحي السيد | دار الصحابة للتراث، مصر"
+    }
+  ]
+}

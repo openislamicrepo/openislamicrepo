@@ -1,0 +1,49 @@
+{
+  "id": "oir-006755",
+  "slug": "1304-abd-hayy-laknawi-taliq-mumajjad",
+  "title": {
+    "canonical": "Taliq Mumajjad",
+    "ar": "التعليق الممجد على موطأ محمد (شرح لموطأ مالك برواية محمد بن الحسن)"
+  },
+  "author": {
+    "canonical": "Abd Hayy Laknawi",
+    "ar": "محمد عبد الحي بن محمد عبد الحليم الأنصاري اللكنوي الهندي، أبو الحسنات"
+  },
+  "aliases": [],
+  "author_death_hijri": 1304,
+  "author_death_ce": 1887,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith-commentary",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1304CabdHayyLaknawi.TacliqMumajjad.Shamela0009804-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1304CabdHayyLaknawi/1304CabdHayyLaknawi.TacliqMumajjad/1304CabdHayyLaknawi.TacliqMumajjad.Shamela0009804-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1304/1304CabdHayyLaknawi.TacliqMumajjad.Shamela0009804-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1304CabdHayyLaknawi/1304CabdHayyLaknawi.TacliqMumajjad/1304CabdHayyLaknawi.TacliqMumajjad.Shamela0009804-ara1",
+      "size_bytes": 1060520,
+      "checksum_sha256": "866e9f5025874be6d5655ff79418d37bc9afb54ee52ef8001a672b7dedb1bffb",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "تقي الدين الندوي أستاذ الحديث الشريف بجامعة الإمارات العربية المتحدة | دار القلم، دمشق"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "oir-003547",
+  "slug": "0631-sayf-din-amidi-kashf-tamwihat",
+  "title": {
+    "canonical": "Kashf Tamwihat",
+    "ar": "كشف التمويهات في شرح الرازي على الاشارات وال تنبيهات"
+  },
+  "author": {
+    "canonical": "Sayf al-Din al-Amidi",
+    "ar": "سيف الدين الآمدي"
+  },
+  "aliases": [],
+  "author_death_hijri": 631,
+  "author_death_ce": 1234,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0631SayfDinAmidi.KashfTamwihat.AOCP20251104065-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0631SayfDinAmidi/0631SayfDinAmidi.KashfTamwihat/0631SayfDinAmidi.KashfTamwihat.AOCP20251104065-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0631/0631SayfDinAmidi.KashfTamwihat.AOCP20251104065-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0631SayfDinAmidi/0631SayfDinAmidi.KashfTamwihat/0631SayfDinAmidi.KashfTamwihat.AOCP20251104065-ara1",
+      "size_bytes": 895280,
+      "checksum_sha256": "0babcf0db414dd7b0715e65e613e25809b3559a881356eb07a86a0f232cc9715",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "uncorrected_ocr": true
+    }
+  ]
+}

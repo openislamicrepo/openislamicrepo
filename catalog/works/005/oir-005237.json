@@ -1,0 +1,75 @@
+{
+  "id": "oir-005237",
+  "slug": "0852-ibn-hajar-asqalani-wuquf-ala-mawquf",
+  "title": {
+    "canonical": "Wuquf Ala Mawquf",
+    "ar": "الوقوف على الموقوف"
+  },
+  "author": {
+    "canonical": "Ibn Hajar al-Asqalani",
+    "ar": "ابن حجر العسقلاني",
+    "tr": "İbn Hacer el-Askalânî"
+  },
+  "aliases": [
+    "الوقوف على الموقوف على صحيح مسلم"
+  ],
+  "author_death_hijri": 852,
+  "author_death_ce": 1449,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0852IbnHajarCasqalani.WuqufCalaMawquf.JK000609-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0852IbnHajarCasqalani/0852IbnHajarCasqalani.WuqufCalaMawquf/0852IbnHajarCasqalani.WuqufCalaMawquf.JK000609-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0852/0852IbnHajarCasqalani.WuqufCalaMawquf.JK000609-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0852IbnHajarCasqalani/0852IbnHajarCasqalani.WuqufCalaMawquf/0852IbnHajarCasqalani.WuqufCalaMawquf.JK000609-ara1",
+      "size_bytes": 108403,
+      "checksum_sha256": "9ef474c651fb944a04e54a985d256340897b59e81768fb8660c09ac96b8af56c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبدالله الليثي الأنصاري | بيروت | 1406 | مؤسسة الكتب الثقافية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0852IbnHajarCasqalani.WuqufCalaMawquf.Shamela0005993-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0852IbnHajarCasqalani/0852IbnHajarCasqalani.WuqufCalaMawquf/0852IbnHajarCasqalani.WuqufCalaMawquf.Shamela0005993-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0852/0852IbnHajarCasqalani.WuqufCalaMawquf.Shamela0005993-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0852IbnHajarCasqalani/0852IbnHajarCasqalani.WuqufCalaMawquf/0852IbnHajarCasqalani.WuqufCalaMawquf.Shamela0005993-ara1",
+      "size_bytes": 110143,
+      "checksum_sha256": "c8cfe709b9334ad070ed032f63acb5e6873603f049f99bd706ebb44c6b699540",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الله الليثي الأنصاري | مؤسسة الكتب الثقافية - بيروت"
+    }
+  ]
+}

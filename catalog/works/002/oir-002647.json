@@ -1,0 +1,47 @@
+{
+  "id": "oir-002647",
+  "slug": "0494-hakim-jushami-tahdhib-fi-tafsir",
+  "title": {
+    "canonical": "Tahdhib Fi Tafsir"
+  },
+  "author": {
+    "canonical": "al-Hakim al-Jushami",
+    "ar": "الحاكم الجشمي"
+  },
+  "aliases": [],
+  "author_death_hijri": 494,
+  "author_death_ce": 1101,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tafsir",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0494HakimJushami.TahdhibFiTafsir.Meshkat0014420-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0494HakimJushami/0494HakimJushami.TahdhibFiTafsir/0494HakimJushami.TahdhibFiTafsir.Meshkat0014420-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0494/0494HakimJushami.TahdhibFiTafsir.Meshkat0014420-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0494HakimJushami/0494HakimJushami.TahdhibFiTafsir/0494HakimJushami.TahdhibFiTafsir.Meshkat0014420-ara1",
+      "size_bytes": 15349134,
+      "checksum_sha256": "0c4af4cada13797d3d5aa16b14cd1a0867fb0b48a4ae00bef70a3a8209f661ae",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

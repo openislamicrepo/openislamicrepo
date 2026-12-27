@@ -1,0 +1,72 @@
+{
+  "id": "oir-003968",
+  "slug": "0691-ibn-yusuf-labli-fihrist",
+  "title": {
+    "canonical": "Fihrist",
+    "ar": "فهرسة اللبلي"
+  },
+  "author": {
+    "canonical": "Ibn Yusuf Labli",
+    "ar": "أحمد بن يوسف بن يعقوب بن علي الفهري"
+  },
+  "aliases": [],
+  "author_death_hijri": 691,
+  "author_death_ce": 1292,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "bibliography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0691IbnYusufLabli.Fihrist.JK001087-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0691IbnYusufLabli/0691IbnYusufLabli.Fihrist/0691IbnYusufLabli.Fihrist.JK001087-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0691/0691IbnYusufLabli.Fihrist.JK001087-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0691IbnYusufLabli/0691IbnYusufLabli.Fihrist/0691IbnYusufLabli.Fihrist.JK001087-ara1",
+      "size_bytes": 166810,
+      "checksum_sha256": "70018e16b6961632c0441558e18882ca3226b56f4126746a14a90f57fffdd29f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "ياسين يوسف بن عياش/ عواد عبد ربه أبو زينة | بيروت/لبنان | 1408هـ/ 1988م | دار الغرب الاسلامية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0691IbnYusufLabli.Fihrist.Shamela0010731-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0691IbnYusufLabli/0691IbnYusufLabli.Fihrist/0691IbnYusufLabli.Fihrist.Shamela0010731-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0691/0691IbnYusufLabli.Fihrist.Shamela0010731-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0691IbnYusufLabli/0691IbnYusufLabli.Fihrist/0691IbnYusufLabli.Fihrist.Shamela0010731-ara1",
+      "size_bytes": 167261,
+      "checksum_sha256": "591b634699fcc680163fb38138f624eed1b49d82a20b02522f43c3fcd580a0cb",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "ياسين يوسف بن عياش/ عواد عبد ربه أبو زينة | دار الغرب الاسلامية - بيروت/لبنان"
+    }
+  ]
+}

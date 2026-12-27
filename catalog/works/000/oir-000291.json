@@ -1,0 +1,49 @@
+{
+  "id": "oir-000291",
+  "slug": "0203-ibn-sulayman-ghazi-musnad-rida",
+  "title": {
+    "canonical": "Musnad Rida",
+    "ar": "مسند الرضا (ع)"
+  },
+  "author": {
+    "canonical": "Ibn Sulayman Ghazi",
+    "ar": "داود بن سليمان الغازي"
+  },
+  "aliases": [],
+  "author_death_hijri": 203,
+  "author_death_ce": 819,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0203IbnSulaymanGhazi.MusnadRida.Shia001268-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0203IbnSulaymanGhazi/0203IbnSulaymanGhazi.MusnadRida/0203IbnSulaymanGhazi.MusnadRida.Shia001268-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0203/0203IbnSulaymanGhazi.MusnadRida.Shia001268-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0203IbnSulaymanGhazi/0203IbnSulaymanGhazi.MusnadRida/0203IbnSulaymanGhazi.MusnadRida.Shia001268-ara1",
+      "size_bytes": 14518,
+      "checksum_sha256": "ba08ccc6718959fed9a0e682cf8b02fc187c3dc4ac8492754c8578e8570774c5",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://www.worldcat.org/title/784526249 | محمد جواد الحسيني الجلالي | 1418"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "oir-001128",
+  "slug": "0321-abu-jafar-tahawi-mukhtasar",
+  "title": {
+    "canonical": "Mukhtasar"
+  },
+  "author": {
+    "canonical": "Abu Jafar al-Tahawi",
+    "ar": "أبو جعفر الطحاوي"
+  },
+  "aliases": [],
+  "author_death_hijri": 321,
+  "author_death_ce": 933,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0321AbuJacfarTahawi.Mukhtasar.Kraken210826162339-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0321AbuJacfarTahawi/0321AbuJacfarTahawi.Mukhtasar/0321AbuJacfarTahawi.Mukhtasar.Kraken210826162339-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0321/0321AbuJacfarTahawi.Mukhtasar.Kraken210826162339-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0321AbuJacfarTahawi/0321AbuJacfarTahawi.Mukhtasar/0321AbuJacfarTahawi.Mukhtasar.Kraken210826162339-ara1",
+      "size_bytes": 1549002,
+      "checksum_sha256": "e768edbdabe7d024effd8989c67a110708e77871ddcd04fd0dafe50b4d9bf180",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/49680632",
+      "uncorrected_ocr": true
+    }
+  ]
+}

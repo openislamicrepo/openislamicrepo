@@ -1,0 +1,49 @@
+{
+  "id": "oir-002979",
+  "slug": "0561-abd-qadir-jilani-adab-suluk",
+  "title": {
+    "canonical": "Adab Suluk"
+  },
+  "author": {
+    "canonical": "Abd al-Qadir al-Jilani",
+    "ar": "عبد القادر الجيلاني"
+  },
+  "aliases": [],
+  "author_death_hijri": 561,
+  "author_death_ce": 1166,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0561CabdQadirJilani.AdabSuluk.EScr20120913-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0561CabdQadirJilani/0561CabdQadirJilani.AdabSuluk/0561CabdQadirJilani.AdabSuluk.EScr20120913-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0561/0561CabdQadirJilani.AdabSuluk.EScr20120913-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0561CabdQadirJilani/0561CabdQadirJilani.AdabSuluk/0561CabdQadirJilani.AdabSuluk.EScr20120913-ara1",
+      "size_bytes": 271785,
+      "checksum_sha256": "01094ae7a14069f3ccfbfad41b2facd1972d1f8ce5eb0bd9d765cc2a9352215c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/37327867",
+      "uncorrected_ocr": true
+    }
+  ]
+}

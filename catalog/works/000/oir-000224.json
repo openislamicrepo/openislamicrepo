@@ -1,0 +1,71 @@
+{
+  "id": "oir-000224",
+  "slug": "0168-ibn-tahman-mashyakha",
+  "title": {
+    "canonical": "Mashyakha",
+    "ar": "مشيخة ابن طهمان"
+  },
+  "author": {
+    "canonical": "Ibn Tahman",
+    "ar": "ابن طهمان"
+  },
+  "aliases": [],
+  "author_death_hijri": 168,
+  "author_death_ce": 785,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0168IbnTahman.Mashyakha.JK000625-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0168IbnTahman/0168IbnTahman.Mashyakha/0168IbnTahman.Mashyakha.JK000625-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0168/0168IbnTahman.Mashyakha.JK000625-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0168IbnTahman/0168IbnTahman.Mashyakha/0168IbnTahman.Mashyakha.JK000625-ara1",
+      "size_bytes": 89825,
+      "checksum_sha256": "38b09c8829f98866756d0aa79210ccc2ac190c17ba7471aec7ab0bd306319ea1",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0168IbnTahman.Mashyakha.Shamela0024831-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0168IbnTahman/0168IbnTahman.Mashyakha/0168IbnTahman.Mashyakha.Shamela0024831-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0168/0168IbnTahman.Mashyakha.Shamela0024831-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0168IbnTahman/0168IbnTahman.Mashyakha/0168IbnTahman.Mashyakha.Shamela0024831-ara1",
+      "size_bytes": 100291,
+      "checksum_sha256": "b25a2ea72af8eb10f48e272f0e20a911a419f3019b98c63360e2f2b9e40ca8ce",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد طاهر مالك | 1403 هـ - 1983 م | مجمع اللغة العربية - دمشق"
+    }
+  ]
+}

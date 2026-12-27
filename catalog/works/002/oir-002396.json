@@ -1,0 +1,50 @@
+{
+  "id": "oir-002396",
+  "slug": "0458-bayhaqi-risala-ila-juwayni",
+  "title": {
+    "canonical": "Risala Ila Juwayni",
+    "ar": "رسالة الإمام أبي بكر البيهقي إلى الإمام أبي محمد الجويني"
+  },
+  "author": {
+    "canonical": "Ahmad ibn al-Husayn al-Bayhaqi",
+    "ar": "أحمد بن الحسين البيهقي",
+    "tr": "İmam Beyhakî"
+  },
+  "aliases": [],
+  "author_death_hijri": 458,
+  "author_death_ce": 1066,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0458Bayhaqi.RisalaIlaJuwayni.Shamela0027089-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0458Bayhaqi/0458Bayhaqi.RisalaIlaJuwayni/0458Bayhaqi.RisalaIlaJuwayni.Shamela0027089-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0458/0458Bayhaqi.RisalaIlaJuwayni.Shamela0027089-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0458Bayhaqi/0458Bayhaqi.RisalaIlaJuwayni/0458Bayhaqi.RisalaIlaJuwayni.Shamela0027089-ara1.completed",
+      "size_bytes": 47471,
+      "checksum_sha256": "6cd18a071a7589948c7ad3c1c53a70b824828bf0a28a634100fc8fe83a1f9603",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/4770489421 | أبو عبيد الله فراس بن خليل مشعل | دار البشائر الإسلامية"
+    }
+  ]
+}

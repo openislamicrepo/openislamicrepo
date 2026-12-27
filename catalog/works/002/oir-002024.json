@@ -1,0 +1,96 @@
+{
+  "id": "oir-002024",
+  "slug": "0421-ibn-muhammad-marzuqi-azmina-wa-amkina",
+  "title": {
+    "canonical": "Azmina Wa Amkina",
+    "ar": "الأزمنة والأمكنة"
+  },
+  "author": {
+    "canonical": "Ibn Muhammad Marzuqi",
+    "ar": "المرزوقي"
+  },
+  "aliases": [
+    "كتاب الأزمنة والأمكنة"
+  ],
+  "author_death_hijri": 421,
+  "author_death_ce": 1030,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0421IbnMuhammadMarzuqi.AzminaWaAmkina.Shamela0011469-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0421IbnMuhammadMarzuqi/0421IbnMuhammadMarzuqi.AzminaWaAmkina/0421IbnMuhammadMarzuqi.AzminaWaAmkina.Shamela0011469-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0421/0421IbnMuhammadMarzuqi.AzminaWaAmkina.Shamela0011469-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0421IbnMuhammadMarzuqi/0421IbnMuhammadMarzuqi.AzminaWaAmkina/0421IbnMuhammadMarzuqi.AzminaWaAmkina.Shamela0011469-ara1.completed",
+      "size_bytes": 1645893,
+      "checksum_sha256": "7d8a6f5bdae4835d1d8283e710cce06d3a2f89289cfb186a91191478d97b464e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/1003103192 | دار الكتب العلمية، بيروت"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0421IbnMuhammadMarzuqi.AzminaWaAmkina.JK010461-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0421IbnMuhammadMarzuqi/0421IbnMuhammadMarzuqi.AzminaWaAmkina/0421IbnMuhammadMarzuqi.AzminaWaAmkina.JK010461-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0421/0421IbnMuhammadMarzuqi.AzminaWaAmkina.JK010461-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0421IbnMuhammadMarzuqi/0421IbnMuhammadMarzuqi.AzminaWaAmkina/0421IbnMuhammadMarzuqi.AzminaWaAmkina.JK010461-ara1",
+      "size_bytes": 1587907,
+      "checksum_sha256": "1383a2caaf649abcc977c70467ed5dfd4ac20ebc246ff5810aafd878e34f3357",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0421IbnMuhammadMarzuqi.AzminaWaAmkina.Masaha004122-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0421IbnMuhammadMarzuqi/0421IbnMuhammadMarzuqi.AzminaWaAmkina/0421IbnMuhammadMarzuqi.AzminaWaAmkina.Masaha004122-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0421/0421IbnMuhammadMarzuqi.AzminaWaAmkina.Masaha004122-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0421IbnMuhammadMarzuqi/0421IbnMuhammadMarzuqi.AzminaWaAmkina/0421IbnMuhammadMarzuqi.AzminaWaAmkina.Masaha004122-ara1",
+      "size_bytes": 1688289,
+      "checksum_sha256": "d9e1f3f48d14bb0d93224c25fa2cadbec7cfbc1747a0a43226213e03febe4132",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "خليل منصور | دار الكتب العلمية"
+    }
+  ]
+}

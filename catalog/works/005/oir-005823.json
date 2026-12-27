@@ -1,0 +1,98 @@
+{
+  "id": "oir-005823",
+  "slug": "0974-ibn-hajar-haytami-fatawa-hadithiyya",
+  "title": {
+    "canonical": "Fatawa Hadithiyya",
+    "ar": "الفتاوى الحديثية"
+  },
+  "author": {
+    "canonical": "Ibn Hajar al-Haytami",
+    "ar": "ابن حجر الهيتمي",
+    "tr": "İbn Hacer el-Heytemî"
+  },
+  "aliases": [
+    "الفتاوى الحديثية لابن حجر الهيتمي"
+  ],
+  "author_death_hijri": 974,
+  "author_death_ce": 1567,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0974IbnHajarHaytami.FatawaHadithiyya.JK009273-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0974IbnHajarHaytami/0974IbnHajarHaytami.FatawaHadithiyya/0974IbnHajarHaytami.FatawaHadithiyya.JK009273-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0974/0974IbnHajarHaytami.FatawaHadithiyya.JK009273-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0974IbnHajarHaytami/0974IbnHajarHaytami.FatawaHadithiyya/0974IbnHajarHaytami.FatawaHadithiyya.JK009273-ara1",
+      "size_bytes": 1653218,
+      "checksum_sha256": "7d68fc35b77ea1bd531ea8d628db97f619d31be08b9799cc689daaa069037bc7",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "لا يوجد | لا يوجد | لا يوجد | دار الفكر"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0974IbnHajarHaytami.FatawaHadithiyya.ShamAY0034350-ara2",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0974IbnHajarHaytami/0974IbnHajarHaytami.FatawaHadithiyya/0974IbnHajarHaytami.FatawaHadithiyya.ShamAY0034350-ara2",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0974/0974IbnHajarHaytami.FatawaHadithiyya.ShamAY0034350-ara2",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0974IbnHajarHaytami/0974IbnHajarHaytami.FatawaHadithiyya/0974IbnHajarHaytami.FatawaHadithiyya.ShamAY0034350-ara2",
+      "size_bytes": 1660991,
+      "checksum_sha256": "7f0b1ee5bd290cc93db16af45f3b18d9d25a34182ae51f01c2b6ad25655cb907",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مصطفى الحلبي الطبعة الثانية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0974IbnHajarHaytami.FatawaHadithiyya.Shamela0001922-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0974IbnHajarHaytami/0974IbnHajarHaytami.FatawaHadithiyya/0974IbnHajarHaytami.FatawaHadithiyya.Shamela0001922-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0974/0974IbnHajarHaytami.FatawaHadithiyya.Shamela0001922-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0974IbnHajarHaytami/0974IbnHajarHaytami.FatawaHadithiyya/0974IbnHajarHaytami.FatawaHadithiyya.Shamela0001922-ara1",
+      "size_bytes": 1605730,
+      "checksum_sha256": "64d26fd80c292dd1375084690349bcc7ade853a21ee44bcb724c9d99149ce277",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "لا يوجد | دار الفكر - لا يوجد"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "oir-005022",
+  "slug": "0826-ibn-iraqi-tahrir-fatawa",
+  "title": {
+    "canonical": "Tahrir Fatawa",
+    "ar": "تحرير الفتاوى على «التنبيه» و «المنهاج» و «الحاوي» المسمى (النكت على المختصرات الثلاث)"
+  },
+  "author": {
+    "canonical": "Ibn al-Iraqi",
+    "ar": "ابن العراقي"
+  },
+  "aliases": [],
+  "author_death_hijri": 826,
+  "author_death_ce": 1423,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0826IbnCiraqi.TahrirFatawa.Sham19Y0127671-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0826IbnCiraqi/0826IbnCiraqi.TahrirFatawa/0826IbnCiraqi.TahrirFatawa.Sham19Y0127671-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0826/0826IbnCiraqi.TahrirFatawa.Sham19Y0127671-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0826IbnCiraqi/0826IbnCiraqi.TahrirFatawa/0826IbnCiraqi.TahrirFatawa.Sham19Y0127671-ara1",
+      "size_bytes": 7243121,
+      "checksum_sha256": "88755d90cbff8620018665bb44837f92c56459b54d439a1850eec53cbfe96b92",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الرحمن فهمي محمد الزواوي | الأولى، 1432 ه - 2011 م | دار المنهاج للنشر والتوزيع، جدة - المملكة العربية السعودية"
+    }
+  ]
+}

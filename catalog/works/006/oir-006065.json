@@ -1,0 +1,50 @@
+{
+  "id": "oir-006065",
+  "slug": "1053-muhammad-qasim-firishta-tarikh",
+  "title": {
+    "canonical": "Tarikh",
+    "fa": "تاريخ"
+  },
+  "author": {
+    "canonical": "Firishta Muhammad Qasim Hindu Shah Astarabadi",
+    "fa": "فرشت محمد قاسم هندو شاه أستربادي"
+  },
+  "aliases": [],
+  "author_death_hijri": 1053,
+  "author_death_ce": 1643,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1053MuhammadQasimFirishta.Tarikh.AOCP20250217771Vols-per1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1053MuhammadQasimFirishta/1053MuhammadQasimFirishta.Tarikh/1053MuhammadQasimFirishta.Tarikh.AOCP20250217771Vols-per1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1053/1053MuhammadQasimFirishta.Tarikh.AOCP20250217771Vols-per1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1053MuhammadQasimFirishta/1053MuhammadQasimFirishta.Tarikh/1053MuhammadQasimFirishta.Tarikh.AOCP20250217771Vols-per1",
+      "size_bytes": 6596830,
+      "checksum_sha256": "4267e15edd429bf1fff50ba4b7247cbd4cb8a7ee3a8e6a9065e721f8bf12d712",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://search.worldcat.org/title/567503677",
+      "uncorrected_ocr": true
+    }
+  ]
+}

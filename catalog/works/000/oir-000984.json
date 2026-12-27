@@ -1,0 +1,73 @@
+{
+  "id": "oir-000984",
+  "slug": "0303-nasai-fadail-quran",
+  "title": {
+    "canonical": "Fadail Quran",
+    "ar": "فضائل القرآن"
+  },
+  "author": {
+    "canonical": "Ahmad ibn Shuayb al-Nasai",
+    "ar": "أحمد بن شعيب النسائي",
+    "tr": "İmam Nesâî"
+  },
+  "aliases": [],
+  "author_death_hijri": 303,
+  "author_death_ce": 915,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "ulum-al-quran",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0303Nasai.FadailQuran.JK001079-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0303Nasai/0303Nasai.FadailQuran/0303Nasai.FadailQuran.JK001079-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0303/0303Nasai.FadailQuran.JK001079-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0303Nasai/0303Nasai.FadailQuran/0303Nasai.FadailQuran.JK001079-ara1",
+      "size_bytes": 79172,
+      "checksum_sha256": "835d48a0138b910aff8e006378770a14c878125ce1f981c8d28b00a6b2e9ef04",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د فاروق حمادة | بيروت / الدار البيضاء | 1413هـ - 1992م | دار إحياء العلوم / دار الثقافة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0303Nasai.FadailQuran.Shamela0005507-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0303Nasai/0303Nasai.FadailQuran/0303Nasai.FadailQuran.Shamela0005507-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0303/0303Nasai.FadailQuran.Shamela0005507-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0303Nasai/0303Nasai.FadailQuran/0303Nasai.FadailQuran.Shamela0005507-ara1",
+      "size_bytes": 81195,
+      "checksum_sha256": "8c5ba7b07bf7581f874fbcc3d296bb38fb3beea85707ba67a07c30b54a0339de",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. فاروق حمادة | دار إحياء العلوم / دار الثقافة - بيروت / الدار البيضاء"
+    }
+  ]
+}

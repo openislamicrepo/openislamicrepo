@@ -1,0 +1,49 @@
+{
+  "id": "oir-004600",
+  "slug": "0756-taqi-din-subki-wasiyya",
+  "title": {
+    "canonical": "Wasiyya",
+    "ar": "وصية تقي الدين السبكي لولده محمد"
+  },
+  "author": {
+    "canonical": "Taqi al-Din al-Subki",
+    "ar": "تقي الدين السبكي"
+  },
+  "aliases": [],
+  "author_death_hijri": 756,
+  "author_death_ce": 1355,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tasawwuf",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0756TaqiDinSubki.Wasiyya.Sham19Y0017660-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0756TaqiDinSubki/0756TaqiDinSubki.Wasiyya/0756TaqiDinSubki.Wasiyya.Sham19Y0017660-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0756/0756TaqiDinSubki.Wasiyya.Sham19Y0017660-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0756TaqiDinSubki/0756TaqiDinSubki.Wasiyya/0756TaqiDinSubki.Wasiyya.Sham19Y0017660-ara1",
+      "size_bytes": 11921,
+      "checksum_sha256": "34f5e859ff01bb4c0fd46e0bdd59e592c0d65a588f7d4de12d074fb6dde2f4d1",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الأولى، 1421 ه - 2000 م | دار البشائر الإسلامية للطباعة والنشر والتوزيع، بيروت - لبنان"
+    }
+  ]
+}

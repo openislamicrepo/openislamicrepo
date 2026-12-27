@@ -1,0 +1,48 @@
+{
+  "id": "oir-003820",
+  "slug": "0670-ahmad-darjini-tabaqat-mashayikh-bi-maghrib",
+  "title": {
+    "canonical": "Tabaqat Mashayikh Bi Maghrib",
+    "ar": "طبقات المشايخ بالمغرب لأبي العباس الدرجيني"
+  },
+  "author": {
+    "canonical": "Ahmad al-Darjini",
+    "ar": "أحمد الدرجيني"
+  },
+  "aliases": [],
+  "author_death_hijri": 670,
+  "author_death_ce": 1272,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0670AhmadDarjini.TabaqatMashayikhBiMaghrib.ShamIbadiyya0000107-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0670AhmadDarjini/0670AhmadDarjini.TabaqatMashayikhBiMaghrib/0670AhmadDarjini.TabaqatMashayikhBiMaghrib.ShamIbadiyya0000107-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0670/0670AhmadDarjini.TabaqatMashayikhBiMaghrib.ShamIbadiyya0000107-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0670AhmadDarjini/0670AhmadDarjini.TabaqatMashayikhBiMaghrib/0670AhmadDarjini.TabaqatMashayikhBiMaghrib.ShamIbadiyya0000107-ara1",
+      "size_bytes": 936239,
+      "checksum_sha256": "1c4b6a9c3cd00cfc3c1d23b70ca3d83be7b4a2a4e3c01c85c58f8d159f8117e2",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

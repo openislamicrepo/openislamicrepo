@@ -1,0 +1,73 @@
+{
+  "id": "oir-001333",
+  "slug": "0348-ibn-salman-najjad-hadith",
+  "title": {
+    "canonical": "Hadith",
+    "ar": "المنتقى من حديث النجاد عن شيوخه"
+  },
+  "author": {
+    "canonical": "Ibn Salman al-Najjad",
+    "ar": "ابن سلمان النجاد"
+  },
+  "aliases": [
+    "جزء من حديث أبي بكر النجاد"
+  ],
+  "author_death_hijri": 348,
+  "author_death_ce": 959,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0348IbnSalmanNajjad.Hadith.ShamAY0032891-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0348IbnSalmanNajjad/0348IbnSalmanNajjad.Hadith/0348IbnSalmanNajjad.Hadith.ShamAY0032891-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0348/0348IbnSalmanNajjad.Hadith.ShamAY0032891-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0348IbnSalmanNajjad/0348IbnSalmanNajjad.Hadith/0348IbnSalmanNajjad.Hadith.ShamAY0032891-ara1",
+      "size_bytes": 82110,
+      "checksum_sha256": "b3b5c714d0cd0dcaadd1b5916226e8e24cf2f314d3b65bcefe563d127ddf0799",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0348IbnSalmanNajjad.Hadith.Shamela0029866-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0348IbnSalmanNajjad/0348IbnSalmanNajjad.Hadith/0348IbnSalmanNajjad.Hadith.Shamela0029866-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0348/0348IbnSalmanNajjad.Hadith.Shamela0029866-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0348IbnSalmanNajjad/0348IbnSalmanNajjad.Hadith/0348IbnSalmanNajjad.Hadith.Shamela0029866-ara1",
+      "size_bytes": 45832,
+      "checksum_sha256": "723fb945544b99bcc031dc44ad0acc0c31abd36b515d1078a4b57461dd8b635c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مخطوط نشر في برنامج جوامع الكلم المجاني التابع لموقع الشبكة الإسلامية"
+    }
+  ]
+}

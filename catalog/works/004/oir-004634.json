@@ -1,0 +1,74 @@
+{
+  "id": "oir-004634",
+  "slug": "0761-jamal-din-ibn-hisham-sharh-shudhur-dhahab",
+  "title": {
+    "canonical": "Sharh Shudhur Dhahab",
+    "ar": "شذور الذهب في معرفة كلام العرب"
+  },
+  "author": {
+    "canonical": "Jamal Din Ibn Hisham",
+    "ar": "عبد الله بن يوسف بن أحمد بن عبد الله ابن يوسف، أبو محمد، جمال الدين، ابن هشام"
+  },
+  "aliases": [
+    "شرح شذور الذهب في معرفة كلام العرب"
+  ],
+  "author_death_hijri": 761,
+  "author_death_ce": 1360,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "grammar",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0761JamalDinIbnHisham.SharhShudhurDhahab.JK001231-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0761JamalDinIbnHisham/0761JamalDinIbnHisham.SharhShudhurDhahab/0761JamalDinIbnHisham.SharhShudhurDhahab.JK001231-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0761/0761JamalDinIbnHisham.SharhShudhurDhahab.JK001231-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0761JamalDinIbnHisham/0761JamalDinIbnHisham.SharhShudhurDhahab/0761JamalDinIbnHisham.SharhShudhurDhahab.JK001231-ara1",
+      "size_bytes": 439225,
+      "checksum_sha256": "b50e42955b6583e7c35ae04a301ffe9447a57acece9cbff7fe588f12c7a1a531",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الغني الدقر | سوريا | 1404هـ 1984م | الشركة المتحدة للتوزيع"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0761JamalDinIbnHisham.SharhShudhurDhahab.Shamela0006969-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0761JamalDinIbnHisham/0761JamalDinIbnHisham.SharhShudhurDhahab/0761JamalDinIbnHisham.SharhShudhurDhahab.Shamela0006969-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0761/0761JamalDinIbnHisham.SharhShudhurDhahab.Shamela0006969-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0761JamalDinIbnHisham/0761JamalDinIbnHisham.SharhShudhurDhahab/0761JamalDinIbnHisham.SharhShudhurDhahab.Shamela0006969-ara1",
+      "size_bytes": 433258,
+      "checksum_sha256": "2117427620b19bc72fcee0abe6b87625f15461167047d40c82971a947f9f04cd",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الغني الدقر | الشركة المتحدة للتوزيع - سوريا"
+    }
+  ]
+}

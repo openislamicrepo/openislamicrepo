@@ -1,0 +1,92 @@
+{
+  "id": "oir-005305",
+  "slug": "0877-ibn-miftah-sharh-azhar",
+  "title": {
+    "canonical": "Sharh Azhar",
+    "ar": "شرح الأزهار"
+  },
+  "author": {
+    "canonical": "Ibn Miftah",
+    "ar": "ابن مفتاح"
+  },
+  "aliases": [],
+  "author_death_hijri": 877,
+  "author_death_ce": 1472,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0877IbnMiftah.SharhAzhar.Zaydiyya0000275BK1-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0877IbnMiftah/0877IbnMiftah.SharhAzhar/0877IbnMiftah.SharhAzhar.Zaydiyya0000275BK1-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0877/0877IbnMiftah.SharhAzhar.Zaydiyya0000275BK1-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0877IbnMiftah/0877IbnMiftah.SharhAzhar/0877IbnMiftah.SharhAzhar.Zaydiyya0000275BK1-ara1.mARkdown",
+      "size_bytes": 3666455,
+      "checksum_sha256": "22e35ba0e14efffad3c78b97233a74ea93791b26f8ee803748153b7b7a5cfc52",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0877IbnMiftah.SharhAzhar.Shia000814VolsBK2-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0877IbnMiftah/0877IbnMiftah.SharhAzhar/0877IbnMiftah.SharhAzhar.Shia000814VolsBK2-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0877/0877IbnMiftah.SharhAzhar.Shia000814VolsBK2-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0877IbnMiftah/0877IbnMiftah.SharhAzhar/0877IbnMiftah.SharhAzhar.Shia000814VolsBK2-ara1",
+      "size_bytes": 3651000,
+      "checksum_sha256": "890fa3919ea3b8171e666ed2993388cc5eedfed9c9a957806e712c0653a9bc10",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0877IbnMiftah.SharhAzhar.Zaydiyya0000570BK1-ara2",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0877IbnMiftah/0877IbnMiftah.SharhAzhar/0877IbnMiftah.SharhAzhar.Zaydiyya0000570BK1-ara2",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0877/0877IbnMiftah.SharhAzhar.Zaydiyya0000570BK1-ara2",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0877IbnMiftah/0877IbnMiftah.SharhAzhar/0877IbnMiftah.SharhAzhar.Zaydiyya0000570BK1-ara2",
+      "size_bytes": 3927776,
+      "checksum_sha256": "e3cea2225302a4d4f80448957798954e68bf99ab0826d9ceb0830f44867f3cfa",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

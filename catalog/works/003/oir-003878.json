@@ -1,0 +1,97 @@
+{
+  "id": "oir-003878",
+  "slug": "0676-nawawi-majmu",
+  "title": {
+    "canonical": "Majmu",
+    "ar": "المجموع"
+  },
+  "author": {
+    "canonical": "Yahya ibn Sharaf al-Nawawi",
+    "ar": "يحيى بن شرف النووي",
+    "tr": "İmam Nevevî"
+  },
+  "aliases": [
+    "المجموع شرح المهذب ((مع تكملة السبكي والمطيعي))"
+  ],
+  "author_death_hijri": 676,
+  "author_death_ce": 1277,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0676Nawawi.Majmuc.JK000913-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0676Nawawi/0676Nawawi.Majmuc/0676Nawawi.Majmuc.JK000913-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0676/0676Nawawi.Majmuc.JK000913-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0676Nawawi/0676Nawawi.Majmuc/0676Nawawi.Majmuc.JK000913-ara1",
+      "size_bytes": 13395822,
+      "checksum_sha256": "bc2af614576e952e9d03549ce6ce761492a14981ae100b6898ea12434e8eeedb",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "بيروت | 1997م | دار الفكر"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0676Nawawi.Majmuc.Shamela0002186-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0676Nawawi/0676Nawawi.Majmuc/0676Nawawi.Majmuc.Shamela0002186-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0676/0676Nawawi.Majmuc.Shamela0002186-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0676Nawawi/0676Nawawi.Majmuc/0676Nawawi.Majmuc.Shamela0002186-ara1",
+      "size_bytes": 27020543,
+      "checksum_sha256": "3055d4a9c399b1f572c8efdb42141922405d1e8282de5c227292a5432c218863",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دار الفكر"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0676Nawawi.Majmuc.Shia000841Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0676Nawawi/0676Nawawi.Majmuc/0676Nawawi.Majmuc.Shia000841Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0676/0676Nawawi.Majmuc.Shia000841Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0676Nawawi/0676Nawawi.Majmuc/0676Nawawi.Majmuc.Shia000841Vols-ara1",
+      "size_bytes": 27098140,
+      "checksum_sha256": "b1722cc5a2e16fa80451ea876dd70b04041919f2458f354bb4fd0e9f4b8192b0",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

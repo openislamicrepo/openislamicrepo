@@ -1,0 +1,72 @@
+{
+  "id": "oir-000775",
+  "slug": "0281-ibn-abi-dunya-qubur",
+  "title": {
+    "canonical": "Qubur",
+    "ar": "كتاب القبور"
+  },
+  "author": {
+    "canonical": "Ibn Abi al-Dunya",
+    "ar": "ابن أبي الدنيا"
+  },
+  "aliases": [],
+  "author_death_hijri": 281,
+  "author_death_ce": 894,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0281IbnAbiDunya.Qubur.Shamela0010628-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0281IbnAbiDunya/0281IbnAbiDunya.Qubur/0281IbnAbiDunya.Qubur.Shamela0010628-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0281/0281IbnAbiDunya.Qubur.Shamela0010628-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0281IbnAbiDunya/0281IbnAbiDunya.Qubur/0281IbnAbiDunya.Qubur.Shamela0010628-ara1.mARkdown",
+      "size_bytes": 165318,
+      "checksum_sha256": "f956e89e75a93687c1dc5b77278162c607b7be14d301f703ea0db9bd82412ad4",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/4770558965 | طارق محمد سكلوع العمود | مكتبة الغرباء الأثرية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0281IbnAbiDunya.Qubur.ShamAY0038162-ara2",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0281IbnAbiDunya/0281IbnAbiDunya.Qubur/0281IbnAbiDunya.Qubur.ShamAY0038162-ara2",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0281/0281IbnAbiDunya.Qubur.ShamAY0038162-ara2",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0281IbnAbiDunya/0281IbnAbiDunya.Qubur/0281IbnAbiDunya.Qubur.ShamAY0038162-ara2",
+      "size_bytes": 169677,
+      "checksum_sha256": "fa4aad7b55fa0634445acd46a3162500e12442451e5945c8bccac17f494d764c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "فاضل بن خلف الحمادة الرقي | الأولى، 1433 ه - 2012 م | دار أطلس الخضراء - الرياض"
+    }
+  ]
+}

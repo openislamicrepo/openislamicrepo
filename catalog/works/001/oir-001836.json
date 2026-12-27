@@ -1,0 +1,72 @@
+{
+  "id": "oir-001836",
+  "slug": "0400-ibn-tahir-maqdisi-bad-wa-tarikh",
+  "title": {
+    "canonical": "Bad Wa Tarikh",
+    "ar": "البدء والتاريخ"
+  },
+  "author": {
+    "canonical": "Ibn Tahir Maqdisi",
+    "ar": "ابن طاهر المقدسي"
+  },
+  "aliases": [],
+  "author_death_hijri": 400,
+  "author_death_ce": 1010,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0400IbnTahirMaqdisi.BadWaTarikh.Shamela0012318-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0400IbnTahirMaqdisi/0400IbnTahirMaqdisi.BadWaTarikh/0400IbnTahirMaqdisi.BadWaTarikh.Shamela0012318-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0400/0400IbnTahirMaqdisi.BadWaTarikh.Shamela0012318-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0400IbnTahirMaqdisi/0400IbnTahirMaqdisi.BadWaTarikh/0400IbnTahirMaqdisi.BadWaTarikh.Shamela0012318-ara1.completed",
+      "size_bytes": 1870945,
+      "checksum_sha256": "3fa5eeeaa02ffdf5fdcf425ce804ab2ea9069c9e248a0f86cc6c93d5954355aa",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/918861813 | مكتبة الثقافة الدينية، بور سعيد"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0400IbnTahirMaqdisi.BadWaTarikh.JK001289-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0400IbnTahirMaqdisi/0400IbnTahirMaqdisi.BadWaTarikh/0400IbnTahirMaqdisi.BadWaTarikh.JK001289-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0400/0400IbnTahirMaqdisi.BadWaTarikh.JK001289-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0400IbnTahirMaqdisi/0400IbnTahirMaqdisi.BadWaTarikh/0400IbnTahirMaqdisi.BadWaTarikh.JK001289-ara1",
+      "size_bytes": 1852961,
+      "checksum_sha256": "19a91c131998e98f300eaf8bcec45983e92c6cd49e7eb232aa6d64e187a66153",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "بورسعيد | مكتبة الثقافة الدينية"
+    }
+  ]
+}

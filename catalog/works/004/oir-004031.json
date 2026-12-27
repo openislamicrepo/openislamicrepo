@@ -1,0 +1,49 @@
+{
+  "id": "oir-004031",
+  "slug": "0700-ibn-yusuf-ibn-jabar-nahj-iman",
+  "title": {
+    "canonical": "Nahj Iman",
+    "ar": "نهج الإيمان"
+  },
+  "author": {
+    "canonical": "Ibn Yusuf Ibn Jabar",
+    "ar": "ابن جبر"
+  },
+  "aliases": [],
+  "author_death_hijri": 700,
+  "author_death_ce": 1301,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "sira",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0700IbnYusufIbnJabar.NahjIman.Shia003710-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0700IbnYusufIbnJabar/0700IbnYusufIbnJabar.NahjIman/0700IbnYusufIbnJabar.NahjIman.Shia003710-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0700/0700IbnYusufIbnJabar.NahjIman.Shia003710-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0700IbnYusufIbnJabar/0700IbnYusufIbnJabar.NahjIman/0700IbnYusufIbnJabar.NahjIman.Shia003710-ara1",
+      "size_bytes": 1061779,
+      "checksum_sha256": "51bda35e4ed75a87ecf8fc5d031f312ddcd99ded76c0d4ceddc8e175f0a363aa",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "السيد أحمد الحسيني | 1418"
+    }
+  ]
+}

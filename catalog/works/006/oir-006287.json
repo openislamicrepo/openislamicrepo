@@ -1,0 +1,70 @@
+{
+  "id": "oir-006287",
+  "slug": "1143-abd-ghani-nabulusi-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "ar": "ديوان عبد الغني النابلسي"
+  },
+  "author": {
+    "canonical": "Abd al-Ghani ibn Ismail al-Nabulusi",
+    "ar": "عبد الغني بن اسماعيل النابلسي"
+  },
+  "aliases": [],
+  "author_death_hijri": 1143,
+  "author_death_ce": 1731,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1143CabdGhaniNabulusi.Diwan.JK007641-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1143CabdGhaniNabulusi/1143CabdGhaniNabulusi.Diwan/1143CabdGhaniNabulusi.Diwan.JK007641-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1143/1143CabdGhaniNabulusi.Diwan.JK007641-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1143CabdGhaniNabulusi/1143CabdGhaniNabulusi.Diwan/1143CabdGhaniNabulusi.Diwan.JK007641-ara1",
+      "size_bytes": 1308949,
+      "checksum_sha256": "72cb2e85bbbed744b397ca1a171dc9b35c9514560542863cd7041f5702511a17",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1143CabdGhaniNabulusi.Diwan.ShamAY0037955-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1143CabdGhaniNabulusi/1143CabdGhaniNabulusi.Diwan/1143CabdGhaniNabulusi.Diwan.ShamAY0037955-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1143/1143CabdGhaniNabulusi.Diwan.ShamAY0037955-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1143CabdGhaniNabulusi/1143CabdGhaniNabulusi.Diwan/1143CabdGhaniNabulusi.Diwan.ShamAY0037955-ara1",
+      "size_bytes": 1208970,
+      "checksum_sha256": "587ed3782a4cc813fe2c919753969a27b7e156a9bc8e1e91dbb4d3cb150305e0",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

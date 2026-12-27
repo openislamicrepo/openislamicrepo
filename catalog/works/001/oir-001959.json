@@ -1,0 +1,73 @@
+{
+  "id": "oir-001959",
+  "slug": "0413-shaykh-mufid-nukat-itiqadiyya",
+  "title": {
+    "canonical": "Nukat Itiqadiyya",
+    "ar": "النكت الإعتقادية"
+  },
+  "author": {
+    "canonical": "Shaykh Mufid",
+    "ar": "الشيخ المفيد"
+  },
+  "aliases": [
+    "الاعتقادات"
+  ],
+  "author_death_hijri": 413,
+  "author_death_ce": 1022,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0413ShaykhMufid.NukatIctiqadiyya.Shia001308-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0413ShaykhMufid/0413ShaykhMufid.NukatIctiqadiyya/0413ShaykhMufid.NukatIctiqadiyya.Shia001308-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0413/0413ShaykhMufid.NukatIctiqadiyya.Shia001308-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0413ShaykhMufid/0413ShaykhMufid.NukatIctiqadiyya/0413ShaykhMufid.NukatIctiqadiyya.Shia001308-ara1",
+      "size_bytes": 42707,
+      "checksum_sha256": "49853fbb8ec6c7b092e901927a90e70df2ac9734594ddf9145f6416f2de15f33",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "رضا المختاري | 1414 - 1993 م"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0413ShaykhMufid.NukatIctiqadiyya.Zaydiyya0000308-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0413ShaykhMufid/0413ShaykhMufid.NukatIctiqadiyya/0413ShaykhMufid.NukatIctiqadiyya.Zaydiyya0000308-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0413/0413ShaykhMufid.NukatIctiqadiyya.Zaydiyya0000308-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0413ShaykhMufid/0413ShaykhMufid.NukatIctiqadiyya/0413ShaykhMufid.NukatIctiqadiyya.Zaydiyya0000308-ara1",
+      "size_bytes": 71913,
+      "checksum_sha256": "4804418318af74e66da508fb5acbb58d43c3a5acdbcfd99c6b8c89ea0d70025b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

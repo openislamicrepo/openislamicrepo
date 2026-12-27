@@ -1,0 +1,74 @@
+{
+  "id": "oir-001072",
+  "slug": "0315-ibn-fayd-ghassani-akhbar-wa-hikayat",
+  "title": {
+    "canonical": "Akhbar Wa Hikayat",
+    "ar": "أخبار وحكايات"
+  },
+  "author": {
+    "canonical": "Ibn Fayd Ghassani",
+    "ar": "أبو الحسن الغساني"
+  },
+  "aliases": [
+    "أخبار وحكايات لأبي الحسن الغساني"
+  ],
+  "author_death_hijri": 315,
+  "author_death_ce": 927,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0315IbnFaydGhassani.AkhbarWaHikayat.JK000523-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0315IbnFaydGhassani/0315IbnFaydGhassani.AkhbarWaHikayat/0315IbnFaydGhassani.AkhbarWaHikayat.JK000523-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0315/0315IbnFaydGhassani.AkhbarWaHikayat.JK000523-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0315IbnFaydGhassani/0315IbnFaydGhassani.AkhbarWaHikayat/0315IbnFaydGhassani.AkhbarWaHikayat.JK000523-ara1.completed",
+      "size_bytes": 74074,
+      "checksum_sha256": "27904e755fe9f2d0cadd9eb24421a5af5990b4456d1322e35963fd8a15e6c3a9",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/1003114574"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0315IbnFaydGhassani.AkhbarWaHikayat.Shamela0005650-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0315IbnFaydGhassani/0315IbnFaydGhassani.AkhbarWaHikayat/0315IbnFaydGhassani.AkhbarWaHikayat.Shamela0005650-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0315/0315IbnFaydGhassani.AkhbarWaHikayat.Shamela0005650-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0315IbnFaydGhassani/0315IbnFaydGhassani.AkhbarWaHikayat/0315IbnFaydGhassani.AkhbarWaHikayat.Shamela0005650-ara1",
+      "size_bytes": 75199,
+      "checksum_sha256": "97b459d5c947ebeec0c846f079a034afa6adcbbfe93624c17c5b08bdff3860c5",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "إبراهيم صالح | دار البشائر - بيروت"
+    }
+  ]
+}

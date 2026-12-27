@@ -1,0 +1,72 @@
+{
+  "id": "oir-000922",
+  "slug": "0298-ishaq-ibn-hunayn-aristu-fi-ibara",
+  "title": {
+    "canonical": "Aristu Fi Ibara",
+    "ar": "كتاب أرسطو في العبارة"
+  },
+  "author": {
+    "canonical": "Ishaq ibn Hunayn",
+    "ar": "اسحاق بن حنين"
+  },
+  "aliases": [],
+  "author_death_hijri": 298,
+  "author_death_ce": 911,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "philosophy",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0298IshaqIbnHunayn.AristuFiCibara.GRAR000012-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0298IshaqIbnHunayn/0298IshaqIbnHunayn.AristuFiCibara/0298IshaqIbnHunayn.AristuFiCibara.GRAR000012-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0298/0298IshaqIbnHunayn.AristuFiCibara.GRAR000012-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0298IshaqIbnHunayn/0298IshaqIbnHunayn.AristuFiCibara/0298IshaqIbnHunayn.AristuFiCibara.GRAR000012-ara1",
+      "size_bytes": 72357,
+      "checksum_sha256": "ae428ba562dff9ec8aabc927da6f5ed3070e72afd2755313bece6e98c221fbe5",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://www.graeco-arabic-studies.org/single- text/text/badawi-58.html | http://www.worldcat.org/oclc/4770825165"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0298IshaqIbnHunayn.AristuFiCibara.GRAR000025-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0298IshaqIbnHunayn/0298IshaqIbnHunayn.AristuFiCibara/0298IshaqIbnHunayn.AristuFiCibara.GRAR000025-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0298/0298IshaqIbnHunayn.AristuFiCibara.GRAR000025-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0298IshaqIbnHunayn/0298IshaqIbnHunayn.AristuFiCibara/0298IshaqIbnHunayn.AristuFiCibara.GRAR000025-ara1",
+      "size_bytes": 69683,
+      "checksum_sha256": "e8deaabf8109fd5c4d2f56eea6789e87fd3ee5c29aa1d77f7a3fe4b106d6f7b2",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://www.graeco-arabic-studies.org/single- text/text/pollak-59.html | http://www.worldcat.org/oclc/313495318"
+    }
+  ]
+}

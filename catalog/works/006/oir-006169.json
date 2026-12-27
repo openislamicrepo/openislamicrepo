@@ -1,0 +1,72 @@
+{
+  "id": "oir-006169",
+  "slug": "1097-ali-ibn-salah-ibn-ali-tabari-kafil",
+  "title": {
+    "canonical": "Kafil",
+    "ar": "الكافل -للطبري-(333 )"
+  },
+  "author": {
+    "canonical": "Ali Ibn Salah Ibn Ali Tabari"
+  },
+  "aliases": [
+    "شفاء غليل السائل عما تحمله الكافل"
+  ],
+  "author_death_hijri": 1097,
+  "author_death_ce": 1686,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1097CaliIbnSalahIbnCaliTabari.Kafil.Zaydiyya0000176-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1097CaliIbnSalahIbnCaliTabari/1097CaliIbnSalahIbnCaliTabari.Kafil/1097CaliIbnSalahIbnCaliTabari.Kafil.Zaydiyya0000176-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1097/1097CaliIbnSalahIbnCaliTabari.Kafil.Zaydiyya0000176-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1097CaliIbnSalahIbnCaliTabari/1097CaliIbnSalahIbnCaliTabari.Kafil/1097CaliIbnSalahIbnCaliTabari.Kafil.Zaydiyya0000176-ara1",
+      "size_bytes": 976665,
+      "checksum_sha256": "b4f36ade1a3c5968bd1aabd197ff9a40db5ce20d0c58f9c99fc4befc95622402",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1097CaliIbnSalahIbnCaliTabari.Kafil.Zaydiyya0000407-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1097CaliIbnSalahIbnCaliTabari/1097CaliIbnSalahIbnCaliTabari.Kafil/1097CaliIbnSalahIbnCaliTabari.Kafil.Zaydiyya0000407-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1097/1097CaliIbnSalahIbnCaliTabari.Kafil.Zaydiyya0000407-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1097CaliIbnSalahIbnCaliTabari/1097CaliIbnSalahIbnCaliTabari.Kafil/1097CaliIbnSalahIbnCaliTabari.Kafil.Zaydiyya0000407-ara1",
+      "size_bytes": 1618711,
+      "checksum_sha256": "aceeced72ed6e8b6a0ab5e1e738781687e342855c952bb77c1d3d67166ce4caf",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "(مؤسسة الإمام زيد بن علي(ع) الثقافية)"
+    }
+  ]
+}

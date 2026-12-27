@@ -1,0 +1,49 @@
+{
+  "id": "oir-005016",
+  "slug": "0825-makki-husayni-bahr-maani",
+  "title": {
+    "canonical": "Bahr Maani",
+    "fa": "بحر المعاني"
+  },
+  "author": {
+    "canonical": "al-Makki al-Husayni",
+    "fa": "المكي الحسيني"
+  },
+  "aliases": [],
+  "author_death_hijri": 825,
+  "author_death_ce": 1422,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0825MakkiHusayni.BahrMacani.AOCP20251117027-per1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0825MakkiHusayni/0825MakkiHusayni.BahrMacani/0825MakkiHusayni.BahrMacani.AOCP20251117027-per1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0825/0825MakkiHusayni.BahrMacani.AOCP20251117027-per1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0825MakkiHusayni/0825MakkiHusayni.BahrMacani/0825MakkiHusayni.BahrMacani.AOCP20251117027-per1",
+      "size_bytes": 887129,
+      "checksum_sha256": "2b281d9a13f91988fb81d39860a8a6f94d543ca11ca7b5763de57b7f467a933f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "uncorrected_ocr": true
+    }
+  ]
+}

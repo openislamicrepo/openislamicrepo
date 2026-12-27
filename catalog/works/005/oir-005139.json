@@ -1,0 +1,71 @@
+{
+  "id": "oir-005139",
+  "slug": "0845-maqrizi-bayan",
+  "title": {
+    "canonical": "Bayan",
+    "ar": "البيان والإعراب عما بأرض مصر من الأعراب"
+  },
+  "author": {
+    "canonical": "al-Maqrizi",
+    "ar": "المقريزي"
+  },
+  "aliases": [],
+  "author_death_hijri": 845,
+  "author_death_ce": 1441,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0845Maqrizi.Bayan.JK010319-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0845Maqrizi/0845Maqrizi.Bayan/0845Maqrizi.Bayan.JK010319-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0845/0845Maqrizi.Bayan.JK010319-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0845Maqrizi/0845Maqrizi.Bayan/0845Maqrizi.Bayan.JK010319-ara1",
+      "size_bytes": 318696,
+      "checksum_sha256": "07edda1251a5af12c734121cf5bb7dd253e8692cad66612e10855a99584ffde1",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0845Maqrizi.Bayan.Shamela0009226-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0845Maqrizi/0845Maqrizi.Bayan/0845Maqrizi.Bayan.Shamela0009226-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0845/0845Maqrizi.Bayan.Shamela0009226-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0845Maqrizi/0845Maqrizi.Bayan/0845Maqrizi.Bayan.Shamela0009226-ara1",
+      "size_bytes": 320066,
+      "checksum_sha256": "c4fba67b277df34d7fdf33d744c6aaf6eec39f48076a4567f6b65c1ae7212992",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "فردناد واسطون فيلد Ferdinand Wüstenfeld ( مستشرق ألماني)"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "oir-004472",
+  "slug": "0748-dhahabi-nubdha",
+  "title": {
+    "canonical": "Nubdha",
+    "ar": "نبذة من سيرة شيخ الاسلام تقي الدين ابن تيمية"
+  },
+  "author": {
+    "canonical": "Shams al-Din al-Dhahabi",
+    "ar": "شمس الدين الذهبي",
+    "tr": "Şemseddin ez-Zehebî"
+  },
+  "aliases": [],
+  "author_death_hijri": 748,
+  "author_death_ce": 1348,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0748Dhahabi.Nubdha.LMN20201019-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0748Dhahabi/0748Dhahabi.Nubdha/0748Dhahabi.Nubdha.LMN20201019-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0748/0748Dhahabi.Nubdha.LMN20201019-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0748Dhahabi/0748Dhahabi.Nubdha/0748Dhahabi.Nubdha.LMN20201019-ara1.mARkdown",
+      "size_bytes": 21712,
+      "checksum_sha256": "784e0e0c998e37e610588556bd93fef6b8d9033bb7cfcafaf70ee66884da3790",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.jstor.org/stable/4145798"
+    }
+  ]
+}

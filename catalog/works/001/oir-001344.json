@@ -1,0 +1,48 @@
+{
+  "id": "oir-001344",
+  "slug": "0350-ibn-abi-jarrah-hadith",
+  "title": {
+    "canonical": "Hadith",
+    "ar": "من حديث أبي عبد الله محمد بن علي ابن أبي الجراح"
+  },
+  "author": {
+    "canonical": "Ibn Abi al-Jarrah",
+    "ar": "ابن أبي الجراح"
+  },
+  "aliases": [],
+  "author_death_hijri": 350,
+  "author_death_ce": 961,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0350IbnAbiJarrah.Hadith.ShamAY0032812-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0350IbnAbiJarrah/0350IbnAbiJarrah.Hadith/0350IbnAbiJarrah.Hadith.ShamAY0032812-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0350/0350IbnAbiJarrah.Hadith.ShamAY0032812-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0350IbnAbiJarrah/0350IbnAbiJarrah.Hadith/0350IbnAbiJarrah.Hadith.ShamAY0032812-ara1",
+      "size_bytes": 4585,
+      "checksum_sha256": "b9aa95dc484081a642a4ada908cd4f0931925ae405eb6450423f1d45d18108b5",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

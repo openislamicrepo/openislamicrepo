@@ -1,0 +1,73 @@
+{
+  "id": "oir-000056",
+  "slug": "0430-ibn-al-haytham-kitab-al-manazir",
+  "title": {
+    "canonical": "Kitab al-Manazir",
+    "ar": "كتاب المناظر",
+    "tr": "Kitâbü'l-Menâzır",
+    "en": "The Book of Optics"
+  },
+  "author": {
+    "canonical": "al-Hasan ibn al-Haytham",
+    "ar": "الحسن بن الهيثم",
+    "tr": "İbnü'l-Heysem"
+  },
+  "aliases": [],
+  "author_death_hijri": 430,
+  "author_death_ce": 1040,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "science",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0430IbnHaytham.Manazir.ALCorpus00006-ara2",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0430IbnHaytham/0430IbnHaytham.Manazir/0430IbnHaytham.Manazir.ALCorpus00006-ara2",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0430/0430IbnHaytham.Manazir.ALCorpus00006-ara2",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0430IbnHaytham/0430IbnHaytham.Manazir/0430IbnHaytham.Manazir.ALCorpus00006-ara2",
+      "size_bytes": 1382449,
+      "checksum_sha256": "b236c7970d2d6025e99aace04ba53c15f7cdfd999c5986ffddf3772666bfad34",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/427233911"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0430IbnHaytham.Manazir.ShamAY0035933-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0430IbnHaytham/0430IbnHaytham.Manazir/0430IbnHaytham.Manazir.ShamAY0035933-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0430/0430IbnHaytham.Manazir.ShamAY0035933-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0430IbnHaytham/0430IbnHaytham.Manazir/0430IbnHaytham.Manazir.ShamAY0035933-ara1",
+      "size_bytes": 1416111,
+      "checksum_sha256": "c7bcc261f7125dac5eb1b661578d53fc25f9d3d50d7077a77502323587fecf0f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

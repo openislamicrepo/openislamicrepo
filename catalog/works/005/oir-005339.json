@@ -1,0 +1,74 @@
+{
+  "id": "oir-005339",
+  "slug": "0885-burhan-din-biqai-masra-tasawwuf",
+  "title": {
+    "canonical": "Masra Tasawwuf",
+    "ar": "مصرع التصوف"
+  },
+  "author": {
+    "canonical": "Burhan al-Din al-Biqai",
+    "ar": "برهان الدين البقاعي"
+  },
+  "aliases": [
+    "مصرع التصوف وهو كتابان: تنبيه الغبي إلى تكفير ابن عربي، وتحذير العباد من أهل العناد ببدعة الاتحاد"
+  ],
+  "author_death_hijri": 885,
+  "author_death_ce": 1480,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tasawwuf",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0885BurhanDinBiqaci.MasracTasawwuf.JK000066-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0885BurhanDinBiqaci/0885BurhanDinBiqaci.MasracTasawwuf/0885BurhanDinBiqaci.MasracTasawwuf.JK000066-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0885/0885BurhanDinBiqaci.MasracTasawwuf.JK000066-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0885BurhanDinBiqaci/0885BurhanDinBiqaci.MasracTasawwuf/0885BurhanDinBiqaci.MasracTasawwuf.JK000066-ara1",
+      "size_bytes": 309323,
+      "checksum_sha256": "38bc578778399da07a63328f251cfa6351af0cf2f52d5bf745922079a752516a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الرحمن الوكيل | مكة المكرمة | 1400 - 1980 | عباس أحمد الباز"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0885BurhanDinBiqaci.MasracTasawwuf.Shamela0008317-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0885BurhanDinBiqaci/0885BurhanDinBiqaci.MasracTasawwuf/0885BurhanDinBiqaci.MasracTasawwuf.Shamela0008317-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0885/0885BurhanDinBiqaci.MasracTasawwuf.Shamela0008317-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0885BurhanDinBiqaci/0885BurhanDinBiqaci.MasracTasawwuf/0885BurhanDinBiqaci.MasracTasawwuf.Shamela0008317-ara1",
+      "size_bytes": 369925,
+      "checksum_sha256": "ccb15789866f082903dfbb1130a835a11066eaeadb9bccdd8785dd03b7410f3d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبدالرحمن الوكيل | عباس أحمد الباز - مكة المكرمة"
+    }
+  ]
+}

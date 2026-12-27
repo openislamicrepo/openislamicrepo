@@ -1,0 +1,48 @@
+{
+  "id": "oir-000589",
+  "slug": "0257-abu-hiffan-mihzami-akhbar-abi-nuwas",
+  "title": {
+    "canonical": "Akhbar Abi Nuwas",
+    "ar": "أخبار أبي نواس"
+  },
+  "author": {
+    "canonical": "Abu Hiffan Mihzami",
+    "ar": "عبد الله بن أحمد بن حرب المهزمي العبدي، أبو هفان"
+  },
+  "aliases": [],
+  "author_death_hijri": 257,
+  "author_death_ce": 871,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0257AbuHiffanMihzami.AkhbarAbiNuwas.Shamela0005369-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0257AbuHiffanMihzami/0257AbuHiffanMihzami.AkhbarAbiNuwas/0257AbuHiffanMihzami.AkhbarAbiNuwas.Shamela0005369-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0257/0257AbuHiffanMihzami.AkhbarAbiNuwas.Shamela0005369-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0257AbuHiffanMihzami/0257AbuHiffanMihzami.AkhbarAbiNuwas/0257AbuHiffanMihzami.AkhbarAbiNuwas.Shamela0005369-ara1",
+      "size_bytes": 127316,
+      "checksum_sha256": "38ede8111bc9c58e164302ed9708e04ef0054c17549b1968832d5aa5bfe82b8a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "oir-002719",
+  "slug": "0505-ghazali-radd-jamil",
+  "title": {
+    "canonical": "Radd Jamil",
+    "ar": "الرد الجميل لإلهية عيسى بصريح الإنجيل"
+  },
+  "author": {
+    "canonical": "Abu Hamid al-Ghazali",
+    "ar": "أبو حامد الغزالي",
+    "tr": "İmam Gazzâlî"
+  },
+  "aliases": [],
+  "author_death_hijri": 505,
+  "author_death_ce": 1111,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0505Ghazali.RaddJamil.ShamAY0033896-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0505Ghazali/0505Ghazali.RaddJamil/0505Ghazali.RaddJamil.ShamAY0033896-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0505/0505Ghazali.RaddJamil.ShamAY0033896-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0505Ghazali/0505Ghazali.RaddJamil/0505Ghazali.RaddJamil.ShamAY0033896-ara1",
+      "size_bytes": 136080,
+      "checksum_sha256": "c03fc08e729e179068fe2b36e08ecc9f29b6956c851af5553359b755a3215b4d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الأولى/ 1420 ه | المكتبة العصرية - بيروت"
+    }
+  ]
+}

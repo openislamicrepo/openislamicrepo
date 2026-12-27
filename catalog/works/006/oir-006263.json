@@ -1,0 +1,47 @@
+{
+  "id": "oir-006263",
+  "slug": "1125-bashir-fazari-riyad-adib",
+  "title": {
+    "canonical": "Riyad Adib",
+    "ar": "رياض الأديب لبشير الفزاري تحقيق يوسف أمبوعلي - ب تخرج"
+  },
+  "author": {
+    "canonical": "Bashir Fazari"
+  },
+  "aliases": [],
+  "author_death_hijri": 1125,
+  "author_death_ce": 1713,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1125BashirFazari.RiyadAdib.ShamIbadiyya0000886-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1125BashirFazari/1125BashirFazari.RiyadAdib/1125BashirFazari.RiyadAdib.ShamIbadiyya0000886-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1125/1125BashirFazari.RiyadAdib.ShamIbadiyya0000886-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1125BashirFazari/1125BashirFazari.RiyadAdib/1125BashirFazari.RiyadAdib.ShamIbadiyya0000886-ara1",
+      "size_bytes": 45284,
+      "checksum_sha256": "1535f4386b1ee88ae6f310797866f0101813f716a42db07272cf0ff9b948a199",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

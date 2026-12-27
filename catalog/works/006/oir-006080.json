@@ -1,0 +1,74 @@
+{
+  "id": "oir-006080",
+  "slug": "1061-ibn-mulla-farrukh-rumi-qawl-sadid",
+  "title": {
+    "canonical": "Qawl Sadid",
+    "ar": "القول السديد"
+  },
+  "author": {
+    "canonical": "Ibn Mulla Farrukh Rumi",
+    "ar": "محمد بن عبد العظيم المكي الرومي الموري الحنفي"
+  },
+  "aliases": [
+    "القول السديد في بعض مسائل الاجتهاد والتقليد"
+  ],
+  "author_death_hijri": 1061,
+  "author_death_ce": 1651,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1061IbnMullaFarrukhRumi.QawlSadid.JK000890-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1061IbnMullaFarrukhRumi/1061IbnMullaFarrukhRumi.QawlSadid/1061IbnMullaFarrukhRumi.QawlSadid.JK000890-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1061/1061IbnMullaFarrukhRumi.QawlSadid.JK000890-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1061IbnMullaFarrukhRumi/1061IbnMullaFarrukhRumi.QawlSadid/1061IbnMullaFarrukhRumi.QawlSadid.JK000890-ara1",
+      "size_bytes": 70502,
+      "checksum_sha256": "b20c0f1c114528c3de3813fb128b6a489415f1b612762c607ce1af906bf20d52",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "جاسم مهلهل الياسين , عدنان سالم الرومي | الكويت | 1988 | دار الدعوة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1061IbnMullaFarrukhRumi.QawlSadid.Shamela0006354-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1061IbnMullaFarrukhRumi/1061IbnMullaFarrukhRumi.QawlSadid/1061IbnMullaFarrukhRumi.QawlSadid.Shamela0006354-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1061/1061IbnMullaFarrukhRumi.QawlSadid.Shamela0006354-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1061IbnMullaFarrukhRumi/1061IbnMullaFarrukhRumi.QawlSadid/1061IbnMullaFarrukhRumi.QawlSadid.Shamela0006354-ara1",
+      "size_bytes": 70714,
+      "checksum_sha256": "fa813d16b4f812468a630123b63499ca9efaf70e7be2beabdb3171140a4eae1d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "جاسم مهلهل الياسين , عدنان سالم الرومي | دار الدعوة - الكويت"
+    }
+  ]
+}

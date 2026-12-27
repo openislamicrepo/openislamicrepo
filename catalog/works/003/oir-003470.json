@@ -1,0 +1,50 @@
+{
+  "id": "oir-003470",
+  "slug": "0620-ibn-qudama-maqdisi-umdat-hazim",
+  "title": {
+    "canonical": "Umdat Hazim",
+    "ar": "عمدة الحازم في الزوائد على مختصر أبي القاسم"
+  },
+  "author": {
+    "canonical": "Muwaffaq al-Din ibn Qudama al-Maqdisi",
+    "ar": "موفق الدين ابن قدامة المقدسي",
+    "tr": "Muvaffakuddin İbn Kudâme"
+  },
+  "aliases": [],
+  "author_death_hijri": 620,
+  "author_death_ce": 1223,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0620IbnQudamaMaqdisi.CumdatHazim.Sham19Y0014207-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0620IbnQudamaMaqdisi/0620IbnQudamaMaqdisi.CumdatHazim/0620IbnQudamaMaqdisi.CumdatHazim.Sham19Y0014207-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0620/0620IbnQudamaMaqdisi.CumdatHazim.Sham19Y0014207-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0620IbnQudamaMaqdisi/0620IbnQudamaMaqdisi.CumdatHazim/0620IbnQudamaMaqdisi.CumdatHazim.Sham19Y0014207-ara1",
+      "size_bytes": 652411,
+      "checksum_sha256": "db248b358e2cec2a4b781c8f1a9f10099560f6a5cdeaf53e6a1dfae984d5e4ed",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الأولى، 1428 ه - 2007 م | وزارة الأوقاف والشؤون الإسلامية، قطر"
+    }
+  ]
+}

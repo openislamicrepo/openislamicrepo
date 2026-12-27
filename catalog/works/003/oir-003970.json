@@ -1,0 +1,50 @@
+{
+  "id": "oir-003970",
+  "slug": "0691-sadi-shirazi-bustan",
+  "title": {
+    "canonical": "Bustan",
+    "fa": "بستان"
+  },
+  "author": {
+    "canonical": "Sadi Shirazi",
+    "fa": "سعدی شیرازی",
+    "tr": "Sa'dî-i Şîrâzî"
+  },
+  "aliases": [],
+  "author_death_hijri": 691,
+  "author_death_ce": 1292,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0691SacdiShirazi.Bustan.PDL00051-per1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0691SacdiShirazi/0691SacdiShirazi.Bustan/0691SacdiShirazi.Bustan.PDL00051-per1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0691/0691SacdiShirazi.Bustan.PDL00051-per1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0691SacdiShirazi/0691SacdiShirazi.Bustan/0691SacdiShirazi.Bustan.PDL00051-per1",
+      "size_bytes": 414550,
+      "checksum_sha256": "2fba9484799e0fa90c9ae1a37f2c16403684bc4437a8953080e8df36d1c264a3",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://ganjoor.net/saadi/boostan/"
+    }
+  ]
+}

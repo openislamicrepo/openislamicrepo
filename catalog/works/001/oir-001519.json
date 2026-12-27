@@ -1,0 +1,93 @@
+{
+  "id": "oir-001519",
+  "slug": "0370-abu-qasim-amidi-muwazana",
+  "title": {
+    "canonical": "Muwazana",
+    "ar": "الموازنة بين شعر أبي تمام و البحتري"
+  },
+  "author": {
+    "canonical": "al-Amidi",
+    "ar": "الآمدي"
+  },
+  "aliases": [],
+  "author_death_hijri": 370,
+  "author_death_ce": 981,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0370AbuQasimAmidi.Muwazana.Sham19Y0026183-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0370AbuQasimAmidi/0370AbuQasimAmidi.Muwazana/0370AbuQasimAmidi.Muwazana.Sham19Y0026183-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0370/0370AbuQasimAmidi.Muwazana.Sham19Y0026183-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0370AbuQasimAmidi/0370AbuQasimAmidi.Muwazana/0370AbuQasimAmidi.Muwazana.Sham19Y0026183-ara1.mARkdown",
+      "size_bytes": 1930685,
+      "checksum_sha256": "74602ff63ade935245022d058156529d726d65ceb0e5185b4d6e13acc5cd33a0",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/646274415 | مكتبة الخانجي - الطبعة الأولى، 1994 م"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0370AbuQasimAmidi.Muwazana.JK010617-ara2",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0370AbuQasimAmidi/0370AbuQasimAmidi.Muwazana/0370AbuQasimAmidi.Muwazana.JK010617-ara2",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0370/0370AbuQasimAmidi.Muwazana.JK010617-ara2",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0370AbuQasimAmidi/0370AbuQasimAmidi.Muwazana/0370AbuQasimAmidi.Muwazana.JK010617-ara2",
+      "size_bytes": 600504,
+      "checksum_sha256": "405b2e316b6b77cea7da2ab045a795437c0ab4860a17377b5471cd26c6d1a94e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0370AbuQasimAmidi.Muwazana.Shamela0026183-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0370AbuQasimAmidi/0370AbuQasimAmidi.Muwazana/0370AbuQasimAmidi.Muwazana.Shamela0026183-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0370/0370AbuQasimAmidi.Muwazana.Shamela0026183-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0370AbuQasimAmidi/0370AbuQasimAmidi.Muwazana/0370AbuQasimAmidi.Muwazana.Shamela0026183-ara1",
+      "size_bytes": 611240,
+      "checksum_sha256": "8d118d717efe6224176ea1b99d784d69d2bc46086c32e66a1fc96abfb51a5daa",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

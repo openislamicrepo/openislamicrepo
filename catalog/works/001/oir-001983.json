@@ -1,0 +1,49 @@
+{
+  "id": "oir-001983",
+  "slug": "0414-ibn-hasan-ghadairi-juz",
+  "title": {
+    "canonical": "Juz",
+    "ar": "جزء فيه أحاديث أبي عبد الله الحسين بن الحسن الغضائري"
+  },
+  "author": {
+    "canonical": "Ibn Hasan Ghadairi",
+    "ar": "أبو عبد الله الحسين بن الحسن بن محمد بن حلبس المخزومي، الغضائري، البغدادي"
+  },
+  "aliases": [],
+  "author_death_hijri": 414,
+  "author_death_ce": 1023,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0414IbnHasanGhadairi.Juz.Shamela0026395-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0414IbnHasanGhadairi/0414IbnHasanGhadairi.Juz/0414IbnHasanGhadairi.Juz.Shamela0026395-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0414/0414IbnHasanGhadairi.Juz.Shamela0026395-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0414IbnHasanGhadairi/0414IbnHasanGhadairi.Juz/0414IbnHasanGhadairi.Juz.Shamela0026395-ara1",
+      "size_bytes": 33946,
+      "checksum_sha256": "da2138d0ba6c3c88ce3d590e38d0995a5f701eccd0a15d8850ed13e7f7341cb5",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أبي عبد الله حمزة الجزائري | الدار الأثرية [ضمن مجموع كتاب سلوك طريق السلف وستة أجزاء أخرى]"
+    }
+  ]
+}

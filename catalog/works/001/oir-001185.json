@@ -1,0 +1,72 @@
+{
+  "id": "oir-001185",
+  "slug": "0327-ibn-abi-hatim-razi-bayan-khata-bukhari",
+  "title": {
+    "canonical": "Bayan Khata Bukhari",
+    "ar": "بيان خطأ البخاري"
+  },
+  "author": {
+    "canonical": "Ibn Abi Hatim al-Razi",
+    "ar": "ابن أبي حاتم الرازي",
+    "tr": "İbn Ebî Hâtim er-Râzî"
+  },
+  "aliases": [],
+  "author_death_hijri": 327,
+  "author_death_ce": 938,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "rijal",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0327IbnAbiHatimRazi.BayanKhataBukhari.Shamela0001076-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0327IbnAbiHatimRazi/0327IbnAbiHatimRazi.BayanKhataBukhari/0327IbnAbiHatimRazi.BayanKhataBukhari.Shamela0001076-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0327/0327IbnAbiHatimRazi.BayanKhataBukhari.Shamela0001076-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0327IbnAbiHatimRazi/0327IbnAbiHatimRazi.BayanKhataBukhari/0327IbnAbiHatimRazi.BayanKhataBukhari.Shamela0001076-ara1",
+      "size_bytes": 202077,
+      "checksum_sha256": "02b1ebb8440f31826b6c683c810080e0f514cc5f030feb245107e391e79d6cc3",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الرحمن بن يحيى المعلمى اليماني (صحح عن النسخة القديمة الوحيدة المحفوظة في مكتبة أحمد الثالث باستانبول [رقم 624]) | دائرة المعارف العثمانية بحيدر آباد الدكن"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0327IbnAbiHatimRazi.BayanKhataBukhari.Shia003091-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0327IbnAbiHatimRazi/0327IbnAbiHatimRazi.BayanKhataBukhari/0327IbnAbiHatimRazi.BayanKhataBukhari.Shia003091-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0327/0327IbnAbiHatimRazi.BayanKhataBukhari.Shia003091-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0327IbnAbiHatimRazi/0327IbnAbiHatimRazi.BayanKhataBukhari/0327IbnAbiHatimRazi.BayanKhataBukhari.Shia003091-ara1",
+      "size_bytes": 389058,
+      "checksum_sha256": "da4039ecfd716e6e1664cd2b4a1cddb80e034890f4600d6d070a7883efe7e2e2",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

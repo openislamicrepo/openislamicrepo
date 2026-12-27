@@ -1,0 +1,72 @@
+{
+  "id": "oir-005416",
+  "slug": "0902-sakhawi-jawahir-wa-durar",
+  "title": {
+    "canonical": "Jawahir Wa Durar",
+    "ar": "الجواهر والدرر في ترجمة شيخ الإسلام ابن حجر"
+  },
+  "author": {
+    "canonical": "al-Sakhawi",
+    "ar": "السخاوي"
+  },
+  "aliases": [],
+  "author_death_hijri": 902,
+  "author_death_ce": 1497,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0902Sakhawi.JawahirWaDurar.Sham19Y0017372-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0902Sakhawi/0902Sakhawi.JawahirWaDurar/0902Sakhawi.JawahirWaDurar.Sham19Y0017372-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0902/0902Sakhawi.JawahirWaDurar.Sham19Y0017372-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0902Sakhawi/0902Sakhawi.JawahirWaDurar/0902Sakhawi.JawahirWaDurar.Sham19Y0017372-ara1",
+      "size_bytes": 2396389,
+      "checksum_sha256": "df77d92c7814f25b4a6896b356c52f32541f47ebb9621e056db13d1c283be52c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "إبراهيم باجس عبد المجيد | الأولى، 1419 ه - 1999 م | دار ابن حزم للطباعة والنشر والتوزيع، بيروت - لبنان"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0902Sakhawi.JawahirWaDurar.ShamAY0032249-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0902Sakhawi/0902Sakhawi.JawahirWaDurar/0902Sakhawi.JawahirWaDurar.ShamAY0032249-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0902/0902Sakhawi.JawahirWaDurar.ShamAY0032249-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0902Sakhawi/0902Sakhawi.JawahirWaDurar/0902Sakhawi.JawahirWaDurar.ShamAY0032249-ara1",
+      "size_bytes": 2761361,
+      "checksum_sha256": "4a4cc203f97175092ad9f570058bac9faa248dba44fb21a3bb5fa1fc6a8b8f89",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "إبراهيم باجس عبد المجيد | الأولى، 1419 هـ - 1999 م | دار ابن حزم للطباعة والنشر والتوزيع، بيروت - لبنان"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "oir-004681",
+  "slug": "0768-ibn-nubata-shair-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "ar": "ديوان ابن نباتة المصري"
+  },
+  "author": {
+    "canonical": "Ibn Nubata Shair",
+    "ar": "ابن نباتة المصري"
+  },
+  "aliases": [],
+  "author_death_hijri": 768,
+  "author_death_ce": 1367,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0768IbnNubataShacir.Diwan.JK007636-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0768IbnNubataShacir/0768IbnNubataShacir.Diwan/0768IbnNubataShacir.Diwan.JK007636-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0768/0768IbnNubataShacir.Diwan.JK007636-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0768IbnNubataShacir/0768IbnNubataShacir.Diwan/0768IbnNubataShacir.Diwan.JK007636-ara1",
+      "size_bytes": 1506423,
+      "checksum_sha256": "10ac9268370aa1cae45cd12e513e7b64e590cf4559ddd854f62e1283d1fed601",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0768IbnNubataShacir.Diwan.Sham19Y0148538-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0768IbnNubataShacir/0768IbnNubataShacir.Diwan/0768IbnNubataShacir.Diwan.Sham19Y0148538-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0768/0768IbnNubataShacir.Diwan.Sham19Y0148538-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0768IbnNubataShacir/0768IbnNubataShacir.Diwan/0768IbnNubataShacir.Diwan.Sham19Y0148538-ara1",
+      "size_bytes": 1343223,
+      "checksum_sha256": "bbc37e6e87ab884f6e09e9c9bccb32745822fd13ec7b1103546461e00385f2c7",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "بدون | دار إحياء التراث العربي، بيروت - لبنان"
+    }
+  ]
+}

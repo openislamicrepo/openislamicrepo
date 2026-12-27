@@ -1,0 +1,98 @@
+{
+  "id": "oir-003978",
+  "slug": "0692-taqi-din-isirdi-fadail-kitab-jami",
+  "title": {
+    "canonical": "Fadail Kitab Jami",
+    "ar": "فضائل الكتاب الجامع"
+  },
+  "author": {
+    "canonical": "Taqi Din Isirdi",
+    "ar": "عبيد بن محمد الإسعردي"
+  },
+  "aliases": [
+    "فضائل الكتاب الجامع لأبي عيسى الترمذي",
+    "فضائل سنن الترمذي"
+  ],
+  "author_death_hijri": 692,
+  "author_death_ce": 1293,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0692TaqiDinIscirdi.FadailKitabJamic.JK000648-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0692TaqiDinIscirdi/0692TaqiDinIscirdi.FadailKitabJamic/0692TaqiDinIscirdi.FadailKitabJamic.JK000648-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0692/0692TaqiDinIscirdi.FadailKitabJamic.JK000648-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0692TaqiDinIscirdi/0692TaqiDinIscirdi.FadailKitabJamic/0692TaqiDinIscirdi.FadailKitabJamic.JK000648-ara1",
+      "size_bytes": 47550,
+      "checksum_sha256": "26cb625c18f6167dada2a06751eea404948293e1c04ec43bf6e0b8ebe498f135",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "صبحي السامرائي | بيروت | 1409 | عالم الكتب , مكتبة النهضة العربية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0692TaqiDinIscirdi.FadailKitabJamic.Shamela0006028-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0692TaqiDinIscirdi/0692TaqiDinIscirdi.FadailKitabJamic/0692TaqiDinIscirdi.FadailKitabJamic.Shamela0006028-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0692/0692TaqiDinIscirdi.FadailKitabJamic.Shamela0006028-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0692TaqiDinIscirdi/0692TaqiDinIscirdi.FadailKitabJamic/0692TaqiDinIscirdi.FadailKitabJamic.Shamela0006028-ara1",
+      "size_bytes": 47529,
+      "checksum_sha256": "98f9515d8b2158f9bb1b45892ee721d7acb955ef83e9601140437cbbca57ac8e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "السيد صبحي السامرائي | عالم الكتب , مكتبة النهضة العربية - بيروت"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0692TaqiDinIscirdi.FadailKitabJamic.Shia002209-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0692TaqiDinIscirdi/0692TaqiDinIscirdi.FadailKitabJamic/0692TaqiDinIscirdi.FadailKitabJamic.Shia002209-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0692/0692TaqiDinIscirdi.FadailKitabJamic.Shia002209-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0692TaqiDinIscirdi/0692TaqiDinIscirdi.FadailKitabJamic/0692TaqiDinIscirdi.FadailKitabJamic.Shia002209-ara1",
+      "size_bytes": 47199,
+      "checksum_sha256": "eeff2d9fc0abe037f560233378c7e712637b225e9ebc1d228cc7f2572b10909a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "صبحي السامرائي | 1409"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "oir-002558",
+  "slug": "0476-abu-ishaq-shirazi-tabsira-fi-usul-fiqh",
+  "title": {
+    "canonical": "Tabsira Fi Usul Fiqh",
+    "ar": "التبصرة في أصول الفقه"
+  },
+  "author": {
+    "canonical": "al-Shirazi",
+    "ar": "الشيرازي"
+  },
+  "aliases": [],
+  "author_death_hijri": 476,
+  "author_death_ce": 1083,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0476AbuIshaqShirazi.TabsiraFiUsulFiqh.JK000214-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0476AbuIshaqShirazi/0476AbuIshaqShirazi.TabsiraFiUsulFiqh/0476AbuIshaqShirazi.TabsiraFiUsulFiqh.JK000214-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0476/0476AbuIshaqShirazi.TabsiraFiUsulFiqh.JK000214-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0476AbuIshaqShirazi/0476AbuIshaqShirazi.TabsiraFiUsulFiqh/0476AbuIshaqShirazi.TabsiraFiUsulFiqh.JK000214-ara1",
+      "size_bytes": 711722,
+      "checksum_sha256": "8acfbddc9464e7b0fef93ba13a95f15411d936bbe1673001cdb50ec26b73254b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. محمد حسن هيتو | دمشق | 1403 | دار الفكر"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0476AbuIshaqShirazi.TabsiraFiUsulFiqh.Shamela0025787-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0476AbuIshaqShirazi/0476AbuIshaqShirazi.TabsiraFiUsulFiqh/0476AbuIshaqShirazi.TabsiraFiUsulFiqh.Shamela0025787-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0476/0476AbuIshaqShirazi.TabsiraFiUsulFiqh.Shamela0025787-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0476AbuIshaqShirazi/0476AbuIshaqShirazi.TabsiraFiUsulFiqh/0476AbuIshaqShirazi.TabsiraFiUsulFiqh.Shamela0025787-ara1",
+      "size_bytes": 711721,
+      "checksum_sha256": "52be6884370cafd0adf3cdc04fd49b6b504245c90fb124c4419c65cb49184507",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. محمد حسن هيتو | دار الفكر - دمشق"
+    }
+  ]
+}

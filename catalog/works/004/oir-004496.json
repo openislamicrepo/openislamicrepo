@@ -1,0 +1,49 @@
+{
+  "id": "oir-004496",
+  "slug": "0749-abu-thana-isbahani-bayan-mukhtasar",
+  "title": {
+    "canonical": "Bayan Mukhtasar",
+    "ar": "بيان المختصر شرح مختصر ابن الحاجب"
+  },
+  "author": {
+    "canonical": "Abu Thana Isbahani",
+    "ar": "محمود بن عبد الرحمن (أبي القاسم) ابن أحمد بن محمد، أبو الثناء، شمس الدين الأصفهاني"
+  },
+  "aliases": [],
+  "author_death_hijri": 749,
+  "author_death_ce": 1348,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0749AbuThanaIsbahani.BayanMukhtasar.Shamela0008156-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0749AbuThanaIsbahani/0749AbuThanaIsbahani.BayanMukhtasar/0749AbuThanaIsbahani.BayanMukhtasar.Shamela0008156-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0749/0749AbuThanaIsbahani.BayanMukhtasar.Shamela0008156-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0749AbuThanaIsbahani/0749AbuThanaIsbahani.BayanMukhtasar/0749AbuThanaIsbahani.BayanMukhtasar.Shamela0008156-ara1",
+      "size_bytes": 2406741,
+      "checksum_sha256": "cb3ef9189e3433cf2fdd2c8ddfe06faf42f05e44dbe9c470163c16f15d5a17bb",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد مظهر بقا | دار المدني، السعودية"
+    }
+  ]
+}

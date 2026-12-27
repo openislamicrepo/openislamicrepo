@@ -1,0 +1,74 @@
+{
+  "id": "oir-001240",
+  "slug": "0333-ibn-muhammad-madini-juz",
+  "title": {
+    "canonical": "Juz",
+    "ar": "جزء فيه قول النبي صلى الله عليه وسلم \"نضر الله امرءا سمع مقالتي فأداها\""
+  },
+  "author": {
+    "canonical": "Ibn Muhammad Madini",
+    "ar": "أبو عمرو المديني"
+  },
+  "aliases": [
+    "جزء فيه قول النبي صلى الله عليه وسلم «نضر الله امرأ سمع مقالتي فأداها»"
+  ],
+  "author_death_hijri": 333,
+  "author_death_ce": 945,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0333IbnMuhammadMadini.Juz.JK001438-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0333IbnMuhammadMadini/0333IbnMuhammadMadini.Juz/0333IbnMuhammadMadini.Juz.JK001438-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0333/0333IbnMuhammadMadini.Juz.JK001438-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0333IbnMuhammadMadini/0333IbnMuhammadMadini.Juz/0333IbnMuhammadMadini.Juz.JK001438-ara1.completed",
+      "size_bytes": 36652,
+      "checksum_sha256": "d3c0d55267c40e2dbbe5652406ace869d5da77a74a45e176713d411ab1a3efba",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/122738703 | بدر بن عبد الله البدر | بيروت - لبنان | 1415هـ - 1994م | دار ابن حزم"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0333IbnMuhammadMadini.Juz.Shamela0013111-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0333IbnMuhammadMadini/0333IbnMuhammadMadini.Juz/0333IbnMuhammadMadini.Juz.Shamela0013111-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0333/0333IbnMuhammadMadini.Juz.Shamela0013111-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0333IbnMuhammadMadini/0333IbnMuhammadMadini.Juz/0333IbnMuhammadMadini.Juz.Shamela0013111-ara1",
+      "size_bytes": 38473,
+      "checksum_sha256": "2551dad4fe5e07b2f0865b3269342864b169759a8e65d9ee96329ea9eb6fe788",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "بدر بن عبد الله البدر | دار ابن حزم - بيروت"
+    }
+  ]
+}

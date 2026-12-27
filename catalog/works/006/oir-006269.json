@@ -1,0 +1,49 @@
+{
+  "id": "oir-006269",
+  "slug": "1127-khayr-din-ibn-ilyas-falah-fallah",
+  "title": {
+    "canonical": "Falah Fallah",
+    "ar": "كتاب الفلاح الفلاح"
+  },
+  "author": {
+    "canonical": "Khayr al-Din Ibn Ilyas",
+    "ar": "خير الدين ابن اليس"
+  },
+  "aliases": [],
+  "author_death_hijri": 1127,
+  "author_death_ce": 1715,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1127KhayrDinIbnIlyas.FalahFallah.Filaha003-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1127KhayrDinIbnIlyas/1127KhayrDinIbnIlyas.FalahFallah/1127KhayrDinIbnIlyas.FalahFallah.Filaha003-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1127/1127KhayrDinIbnIlyas.FalahFallah.Filaha003-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1127KhayrDinIbnIlyas/1127KhayrDinIbnIlyas.FalahFallah/1127KhayrDinIbnIlyas.FalahFallah.Filaha003-ara1.mARkdown",
+      "size_bytes": 358278,
+      "checksum_sha256": "04151871359175382e790d73c0895745ffb171ab00e4dcc34d192885c390a4bf",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "Digital transcription at http://filaha.org/FalahAlFalahArabicTranscription.html"
+    }
+  ]
+}

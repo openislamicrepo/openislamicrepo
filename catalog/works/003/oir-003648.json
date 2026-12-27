@@ -1,0 +1,74 @@
+{
+  "id": "oir-003648",
+  "slug": "0643-ibn-najjar-radd-ala-khatib-baghdadi",
+  "title": {
+    "canonical": "Radd Ala Khatib Baghdadi",
+    "ar": "تاريخ بغداد وذيوله"
+  },
+  "author": {
+    "canonical": "Ibn Najjar",
+    "ar": "ابن نجار"
+  },
+  "aliases": [
+    "الرد على أبي بكر الخطيب البغدادي"
+  ],
+  "author_death_hijri": 643,
+  "author_death_ce": 1245,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "rijal",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0643IbnNajjar.RaddCalaKhatibBaghdadi.Shamela0023764BK5-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0643IbnNajjar/0643IbnNajjar.RaddCalaKhatibBaghdadi/0643IbnNajjar.RaddCalaKhatibBaghdadi.Shamela0023764BK5-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0643/0643IbnNajjar.RaddCalaKhatibBaghdadi.Shamela0023764BK5-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0643IbnNajjar/0643IbnNajjar.RaddCalaKhatibBaghdadi/0643IbnNajjar.RaddCalaKhatibBaghdadi.Shamela0023764BK5-ara1.completed",
+      "size_bytes": 461326,
+      "checksum_sha256": "ce589092c253b6a9f10c5cdc02652ff0013fff6f4c6bb97afaa8d32cd6cdc7fe",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/4770621272 | مصطفى عبد القادر عطا | دار الكتب العلمية - بيروت"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0643IbnNajjar.RaddCalaKhatibBaghdadi.Shia003235-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0643IbnNajjar/0643IbnNajjar.RaddCalaKhatibBaghdadi/0643IbnNajjar.RaddCalaKhatibBaghdadi.Shia003235-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0643/0643IbnNajjar.RaddCalaKhatibBaghdadi.Shia003235-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0643IbnNajjar/0643IbnNajjar.RaddCalaKhatibBaghdadi/0643IbnNajjar.RaddCalaKhatibBaghdadi.Shia003235-ara1",
+      "size_bytes": 460247,
+      "checksum_sha256": "c5d4dab4a9005b06c88fcbc18fdd564c5192fbf4e55a6a6e030c4fb8a356c6ca",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دراسة وتحقيق : مصطفى عبد القادر يحيى | 1417 - 1997 م"
+    }
+  ]
+}

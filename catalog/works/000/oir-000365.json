@@ -1,0 +1,49 @@
+{
+  "id": "oir-000365",
+  "slug": "0224-qasim-ibn-sallam-tuhur",
+  "title": {
+    "canonical": "Tuhur",
+    "ar": "الطهور للقاسم بن سلام"
+  },
+  "author": {
+    "canonical": "al-Qasim ibn Sallam",
+    "ar": "القاسم بن سلام"
+  },
+  "aliases": [],
+  "author_death_hijri": 224,
+  "author_death_ce": 839,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0224QasimIbnSallam.Tuhur.Shamela0000262-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0224QasimIbnSallam/0224QasimIbnSallam.Tuhur/0224QasimIbnSallam.Tuhur.Shamela0000262-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0224/0224QasimIbnSallam.Tuhur.Shamela0000262-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0224QasimIbnSallam/0224QasimIbnSallam.Tuhur/0224QasimIbnSallam.Tuhur.Shamela0000262-ara1",
+      "size_bytes": 253238,
+      "checksum_sha256": "c05cdb4b065ede7426ee75715733131c6657524f2e8fdc1e759f9295eaf6256e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مكتبة الصحابة، جدة - الشرفية، مكتبة التابعين، سليم الأول - الزيتون"
+    }
+  ]
+}

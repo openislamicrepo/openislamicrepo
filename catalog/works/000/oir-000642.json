@@ -1,0 +1,49 @@
+{
+  "id": "oir-000642",
+  "slug": "0265-sadan-ibn-nasr-awwal-min-hadith-sadan",
+  "title": {
+    "canonical": "Awwal Min Hadith Sadan",
+    "ar": "الأول من حديث سعدان بن نصر بن منصور البزاز أبي عثمان"
+  },
+  "author": {
+    "canonical": "Sadan Ibn Nasr",
+    "ar": "أبو عثمان سعدان بن نصر بن منصور المخرمي"
+  },
+  "aliases": [],
+  "author_death_hijri": 265,
+  "author_death_ce": 879,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0265SacdanIbnNasr.AwwalMinHadithSacdan.ShamAY0035246-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0265SacdanIbnNasr/0265SacdanIbnNasr.AwwalMinHadithSacdan/0265SacdanIbnNasr.AwwalMinHadithSacdan.ShamAY0035246-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0265/0265SacdanIbnNasr.AwwalMinHadithSacdan.ShamAY0035246-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0265SacdanIbnNasr/0265SacdanIbnNasr.AwwalMinHadithSacdan/0265SacdanIbnNasr.AwwalMinHadithSacdan.ShamAY0035246-ara1",
+      "size_bytes": 72810,
+      "checksum_sha256": "bb42aaadf3ce7922c362ab8027a972d576dd13269c36935457e35a5a0ba96e63",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أبي يوسف سيد بن محمد حافظ"
+    }
+  ]
+}

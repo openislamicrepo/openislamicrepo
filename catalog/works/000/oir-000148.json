@@ -1,0 +1,48 @@
+{
+  "id": "oir-000148",
+  "slug": "0007-maymun-ibn-qays-asha-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "ar": "ديوان الأعشى"
+  },
+  "author": {
+    "canonical": "Maymun Ibn Qays Asha",
+    "ar": "الأعشى"
+  },
+  "aliases": [],
+  "author_death_hijri": 7,
+  "author_death_ce": 628,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0007MaymunIbnQaysAcsha.Diwan.JK007503-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0007MaymunIbnQaysAcsha/0007MaymunIbnQaysAcsha.Diwan/0007MaymunIbnQaysAcsha.Diwan.JK007503-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0007/0007MaymunIbnQaysAcsha.Diwan.JK007503-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0007MaymunIbnQaysAcsha/0007MaymunIbnQaysAcsha.Diwan/0007MaymunIbnQaysAcsha.Diwan.JK007503-ara1.completed",
+      "size_bytes": 217458,
+      "checksum_sha256": "9c16c59dcd1d3733207c06890b859141de2a79dbc987e3b5e9c3f33b1a0947ca",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

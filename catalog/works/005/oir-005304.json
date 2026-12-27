@@ -1,0 +1,74 @@
+{
+  "id": "oir-005304",
+  "slug": "0877-ali-nabati-amili-sirat-mustaqim",
+  "title": {
+    "canonical": "Sirat Mustaqim",
+    "ar": "الصراط المستقيم"
+  },
+  "author": {
+    "canonical": "Ali Nabati Amili",
+    "ar": "الشيخ علي النباطي"
+  },
+  "aliases": [
+    "الصراط المستقيم إلى مستحقي التقديم"
+  ],
+  "author_death_hijri": 877,
+  "author_death_ce": 1472,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0877CaliNabatiCamili.SiratMustaqim.Shia001392Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0877CaliNabatiCamili/0877CaliNabatiCamili.SiratMustaqim/0877CaliNabatiCamili.SiratMustaqim.Shia001392Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0877/0877CaliNabatiCamili.SiratMustaqim.Shia001392Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0877CaliNabatiCamili/0877CaliNabatiCamili.SiratMustaqim/0877CaliNabatiCamili.SiratMustaqim.Shia001392Vols-ara1",
+      "size_bytes": 2303702,
+      "checksum_sha256": "e75c40e21b6142ca2af880e6c17b0f389d1f450611d6f923785fc7504d4824b5",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "تصحيح وتعليق : محمد الباقر البهبودي | 1384"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0877CaliNabatiCamili.SiratMustaqim.Masaha002048Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0877CaliNabatiCamili/0877CaliNabatiCamili.SiratMustaqim/0877CaliNabatiCamili.SiratMustaqim.Masaha002048Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0877/0877CaliNabatiCamili.SiratMustaqim.Masaha002048Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0877CaliNabatiCamili/0877CaliNabatiCamili.SiratMustaqim/0877CaliNabatiCamili.SiratMustaqim.Masaha002048Vols-ara1",
+      "size_bytes": 2139493,
+      "checksum_sha256": "8f4db32d941b3af73034562b9e32d2ef9833c3fac2fb58e0fb5588b17f781041",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "المكتبة الحيدرية"
+    }
+  ]
+}

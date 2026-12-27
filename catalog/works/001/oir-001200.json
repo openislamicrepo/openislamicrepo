@@ -1,0 +1,72 @@
+{
+  "id": "oir-001200",
+  "slug": "0328-ibn-abd-rabbih-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "ar": "ديوان ابن عبد ربه"
+  },
+  "author": {
+    "canonical": "Ibn Abd Rabbih",
+    "ar": "ابن عبد ربه"
+  },
+  "aliases": [
+    "ديوان ابن عبد ربه الأندلسي"
+  ],
+  "author_death_hijri": 328,
+  "author_death_ce": 940,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0328IbnCabdRabbih.Diwan.JK007571-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0328IbnCabdRabbih/0328IbnCabdRabbih.Diwan/0328IbnCabdRabbih.Diwan.JK007571-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0328/0328IbnCabdRabbih.Diwan.JK007571-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0328IbnCabdRabbih/0328IbnCabdRabbih.Diwan/0328IbnCabdRabbih.Diwan.JK007571-ara1.completed",
+      "size_bytes": 188829,
+      "checksum_sha256": "7af54b2d1723835ad38e0d3b69788382d105aeb17c65d6a5ffeee356a8c6f7c6",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0328IbnCabdRabbih.Diwan.ShamAY0037874-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0328IbnCabdRabbih/0328IbnCabdRabbih.Diwan/0328IbnCabdRabbih.Diwan.ShamAY0037874-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0328/0328IbnCabdRabbih.Diwan.ShamAY0037874-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0328IbnCabdRabbih/0328IbnCabdRabbih.Diwan/0328IbnCabdRabbih.Diwan.ShamAY0037874-ara1",
+      "size_bytes": 181410,
+      "checksum_sha256": "aa62edcd647ace82026dfe71c05de6cc4b796a1b76dbbdfc74307ff85074d82b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

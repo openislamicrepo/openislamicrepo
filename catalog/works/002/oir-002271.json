@@ -1,0 +1,72 @@
+{
+  "id": "oir-002271",
+  "slug": "0449-abu-ala-maarri-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "ar": "ديوان أبو العلاء المعري"
+  },
+  "author": {
+    "canonical": "Abu al-Ala al-Maarri",
+    "ar": "أبو العلاء المعري"
+  },
+  "aliases": [
+    "ديوان أبي العلاء المعري"
+  ],
+  "author_death_hijri": 449,
+  "author_death_ce": 1057,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0449AbuCalaMacarri.Diwan.JK007580-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0449AbuCalaMacarri/0449AbuCalaMacarri.Diwan/0449AbuCalaMacarri.Diwan.JK007580-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0449/0449AbuCalaMacarri.Diwan.JK007580-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0449AbuCalaMacarri/0449AbuCalaMacarri.Diwan/0449AbuCalaMacarri.Diwan.JK007580-ara1",
+      "size_bytes": 1160570,
+      "checksum_sha256": "94d9bfa749f6aebd06be7bc3b47a207579fd2146acd19aed7a23dff9a7c6fbf3",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0449AbuCalaMacarri.Diwan.ShamAY0037816-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0449AbuCalaMacarri/0449AbuCalaMacarri.Diwan/0449AbuCalaMacarri.Diwan.ShamAY0037816-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0449/0449AbuCalaMacarri.Diwan.ShamAY0037816-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0449AbuCalaMacarri/0449AbuCalaMacarri.Diwan/0449AbuCalaMacarri.Diwan.ShamAY0037816-ara1",
+      "size_bytes": 1132645,
+      "checksum_sha256": "1676068305e794b4b1ee2fb427add433e61901b444620745b8e033c7adb498db",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

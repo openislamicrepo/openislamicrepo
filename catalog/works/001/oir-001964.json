@@ -1,0 +1,73 @@
+{
+  "id": "oir-001964",
+  "slug": "0413-shaykh-mufid-risalat-muta",
+  "title": {
+    "canonical": "Risalat Muta",
+    "ar": "المتعة (للشيخ المفيد)"
+  },
+  "author": {
+    "canonical": "Shaykh Mufid",
+    "ar": "الشيخ المفيد"
+  },
+  "aliases": [
+    "رسالة المتعة"
+  ],
+  "author_death_hijri": 413,
+  "author_death_ce": 1022,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0413ShaykhMufid.RisalatMutca.Masaha000983-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0413ShaykhMufid/0413ShaykhMufid.RisalatMutca/0413ShaykhMufid.RisalatMutca.Masaha000983-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0413/0413ShaykhMufid.RisalatMutca.Masaha000983-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0413ShaykhMufid/0413ShaykhMufid.RisalatMutca/0413ShaykhMufid.RisalatMutca.Masaha000983-ara1",
+      "size_bytes": 15516,
+      "checksum_sha256": "6159ba76f373bf75f9551136087825c2ac8984ee3b54ecb0076b3a20b003f6bd",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0413ShaykhMufid.RisalatMutca.Shia000015-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0413ShaykhMufid/0413ShaykhMufid.RisalatMutca/0413ShaykhMufid.RisalatMutca.Shia000015-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0413/0413ShaykhMufid.RisalatMutca.Shia000015-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0413ShaykhMufid/0413ShaykhMufid.RisalatMutca/0413ShaykhMufid.RisalatMutca.Shia000015-ara1",
+      "size_bytes": 24543,
+      "checksum_sha256": "07e325285a8e1769a1767ae04e514a244075d32c1558f70301240da693411c0d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "1414 - 1993 م"
+    }
+  ]
+}

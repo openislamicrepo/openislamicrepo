@@ -1,0 +1,73 @@
+{
+  "id": "oir-003675",
+  "slug": "0646-ibn-qifti-muhammadun",
+  "title": {
+    "canonical": "Muhammadun",
+    "ar": "المحمدون من الشعراء وأشعارهم"
+  },
+  "author": {
+    "canonical": "Ibn al-Qifti",
+    "ar": "ابن القفطي"
+  },
+  "aliases": [
+    "المحمدون من الشعراء"
+  ],
+  "author_death_hijri": 646,
+  "author_death_ce": 1248,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0646IbnQifti.Muhammadun.Shamela0013031-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0646IbnQifti/0646IbnQifti.Muhammadun/0646IbnQifti.Muhammadun.Shamela0013031-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0646/0646IbnQifti.Muhammadun.Shamela0013031-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0646IbnQifti/0646IbnQifti.Muhammadun/0646IbnQifti.Muhammadun.Shamela0013031-ara1.completed",
+      "size_bytes": 568319,
+      "checksum_sha256": "11c4d43e7173f48ebf82ece28c2c55819193d02beaa4ad4879e85dff96f6f1a9",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/827864559 | حسن معمري | 1390 هـ - 1970 م | دار اليمامة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0646IbnQifti.Muhammadun.JK010323-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0646IbnQifti/0646IbnQifti.Muhammadun/0646IbnQifti.Muhammadun.JK010323-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0646/0646IbnQifti.Muhammadun.JK010323-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0646IbnQifti/0646IbnQifti.Muhammadun/0646IbnQifti.Muhammadun.JK010323-ara1",
+      "size_bytes": 562841,
+      "checksum_sha256": "1541d87c84d1e8c68740760fc89cc1720676b5c688c1a3e72f226ff7b1765725",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

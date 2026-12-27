@@ -1,0 +1,49 @@
+{
+  "id": "oir-000235",
+  "slug": "0179-malik-ibn-anas-risala-ila-harun",
+  "title": {
+    "canonical": "Risala Ila Harun",
+    "ar": "رسالة إمام دار الهجرة مالك بن أنس إلى هارون الرشيد"
+  },
+  "author": {
+    "canonical": "Malik ibn Anas",
+    "ar": "مالك بن أنس",
+    "tr": "İmam Mâlik b. Enes"
+  },
+  "aliases": [],
+  "author_death_hijri": 179,
+  "author_death_ce": 795,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tasawwuf",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0179MalikIbnAnas.RisalaIlaHarun.ShamAY0034816-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0179MalikIbnAnas/0179MalikIbnAnas.RisalaIlaHarun/0179MalikIbnAnas.RisalaIlaHarun.ShamAY0034816-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0179/0179MalikIbnAnas.RisalaIlaHarun.ShamAY0034816-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0179MalikIbnAnas/0179MalikIbnAnas.RisalaIlaHarun/0179MalikIbnAnas.RisalaIlaHarun.ShamAY0034816-ara1",
+      "size_bytes": 73592,
+      "checksum_sha256": "4cce778bc032be4ade04a91066c5b5c91bb511dae806aca117ae8a5c60cc3291",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

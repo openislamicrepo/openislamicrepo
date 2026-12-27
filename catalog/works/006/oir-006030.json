@@ -1,0 +1,50 @@
+{
+  "id": "oir-006030",
+  "slug": "1037-shifai-isfahani-akhlaq-shifai",
+  "title": {
+    "canonical": "Akhlaq Shifai",
+    "fa": "أخلاق"
+  },
+  "author": {
+    "canonical": "Shifai Isfahani",
+    "fa": "شفائي اصفهاني"
+  },
+  "aliases": [],
+  "author_death_hijri": 1037,
+  "author_death_ce": 1628,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1037ShifaiIsfahani.AkhlaqShifai.AOCP20251117048-per1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1037ShifaiIsfahani/1037ShifaiIsfahani.AkhlaqShifai/1037ShifaiIsfahani.AkhlaqShifai.AOCP20251117048-per1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1037/1037ShifaiIsfahani.AkhlaqShifai.AOCP20251117048-per1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1037ShifaiIsfahani/1037ShifaiIsfahani.AkhlaqShifai/1037ShifaiIsfahani.AkhlaqShifai.AOCP20251117048-per1",
+      "size_bytes": 400888,
+      "checksum_sha256": "bf100e9d1797ec1d9c14d288621894b59030c51c51ceada67208f099613317d3",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://search.worldcat.org/title/913117219",
+      "uncorrected_ocr": true
+    }
+  ]
+}

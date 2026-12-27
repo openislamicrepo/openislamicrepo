@@ -1,0 +1,49 @@
+{
+  "id": "oir-003933",
+  "slug": "0685-ibn-said-maghribi-muqtataf",
+  "title": {
+    "canonical": "Muqtataf",
+    "ar": "المقتطف من أزاهر الطرف"
+  },
+  "author": {
+    "canonical": "Ibn Said al-Maghribi",
+    "ar": "ابن سعيد المغربي"
+  },
+  "aliases": [],
+  "author_death_hijri": 685,
+  "author_death_ce": 1286,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0685IbnSacidMaghribi.Muqtataf.Shamela0009100-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0685IbnSacidMaghribi/0685IbnSacidMaghribi.Muqtataf/0685IbnSacidMaghribi.Muqtataf.Shamela0009100-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0685/0685IbnSacidMaghribi.Muqtataf.Shamela0009100-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0685IbnSacidMaghribi/0685IbnSacidMaghribi.Muqtataf/0685IbnSacidMaghribi.Muqtataf.Shamela0009100-ara1",
+      "size_bytes": 310643,
+      "checksum_sha256": "838da459e85c913c159f03bdbf40e3cf8bdb04712c085c67974eabf9268acba6",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "1425 هـ | شركة أمل، القاهرة"
+    }
+  ]
+}

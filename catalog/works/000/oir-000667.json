@@ -1,0 +1,49 @@
+{
+  "id": "oir-000667",
+  "slug": "0274-ahmad-barqi-rijal",
+  "title": {
+    "canonical": "Rijal",
+    "ar": "رجال البرقي- الطبقات‌"
+  },
+  "author": {
+    "canonical": "Ahmad Barqi",
+    "ar": "أحمد بن محمد بن خالد البرقي"
+  },
+  "aliases": [],
+  "author_death_hijri": 274,
+  "author_death_ce": 887,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0274AhmadBarqi.Rijal.Masaha003535-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0274AhmadBarqi/0274AhmadBarqi.Rijal/0274AhmadBarqi.Rijal.Masaha003535-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0274/0274AhmadBarqi.Rijal.Masaha003535-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0274AhmadBarqi/0274AhmadBarqi.Rijal/0274AhmadBarqi.Rijal.Masaha003535-ara1",
+      "size_bytes": 112523,
+      "checksum_sha256": "ed13abac694d0a41e8dd476924158c7db460fae9d59e89e90d729996132cebd2",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "منشورات جامعة طهران"
+    }
+  ]
+}

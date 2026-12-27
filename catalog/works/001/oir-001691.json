@@ -1,0 +1,72 @@
+{
+  "id": "oir-001691",
+  "slug": "0385-ibn-shahin-targhib-fi-fadail-amal",
+  "title": {
+    "canonical": "Targhib Fi Fadail Amal",
+    "ar": "الترغيب في فضائل الأعمال وثواب ذلك"
+  },
+  "author": {
+    "canonical": "Ibn Shahin",
+    "ar": "ابن شاهين"
+  },
+  "aliases": [],
+  "author_death_hijri": 385,
+  "author_death_ce": 995,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0385IbnShahin.TarghibFiFadailAcmal.ShamAY0034002-ara2",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0385IbnShahin/0385IbnShahin.TarghibFiFadailAcmal/0385IbnShahin.TarghibFiFadailAcmal.ShamAY0034002-ara2",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0385/0385IbnShahin.TarghibFiFadailAcmal.ShamAY0034002-ara2",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0385IbnShahin/0385IbnShahin.TarghibFiFadailAcmal/0385IbnShahin.TarghibFiFadailAcmal.ShamAY0034002-ara2",
+      "size_bytes": 371529,
+      "checksum_sha256": "43ede9d2324f984a88d2b8e42c11aa23e8810e0ba6d60c99c279f281db589087",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "طه أحمد مصلح الوعيل | الأولى، 1415 هـ - 1995 م | دار ابن الجوزي - الدمام"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0385IbnShahin.TarghibFiFadailAcmal.Shamela0008209-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0385IbnShahin/0385IbnShahin.TarghibFiFadailAcmal/0385IbnShahin.TarghibFiFadailAcmal.Shamela0008209-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0385/0385IbnShahin.TarghibFiFadailAcmal.Shamela0008209-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0385IbnShahin/0385IbnShahin.TarghibFiFadailAcmal/0385IbnShahin.TarghibFiFadailAcmal.Shamela0008209-ara1",
+      "size_bytes": 375740,
+      "checksum_sha256": "c371202932882c10b0bc18e67315842a676c8e959b4a02e97913eddabc23e29b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد حسن محمد حسن إسماعيل | دار الكتب العلمية، بيروت - لبنان"
+    }
+  ]
+}

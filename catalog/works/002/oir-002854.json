@@ -1,0 +1,49 @@
+{
+  "id": "oir-002854",
+  "slug": "0535-qadi-maristan-mashyakha",
+  "title": {
+    "canonical": "Mashyakha",
+    "ar": "أحاديث الشيوخ الثقات"
+  },
+  "author": {
+    "canonical": "Qadi al-Maristan",
+    "ar": "قاضي المارستان"
+  },
+  "aliases": [],
+  "author_death_hijri": 535,
+  "author_death_ce": 1141,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0535QadiMaristan.Mashyakha.Shamela0026542-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0535QadiMaristan/0535QadiMaristan.Mashyakha/0535QadiMaristan.Mashyakha.Shamela0026542-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0535/0535QadiMaristan.Mashyakha.Shamela0026542-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0535QadiMaristan/0535QadiMaristan.Mashyakha/0535QadiMaristan.Mashyakha.Shamela0026542-ara1.mARkdown",
+      "size_bytes": 633558,
+      "checksum_sha256": "439ed22674e7cb773e14baeb045f7ce8387e9267b6e3e92f38d511e47d488775",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/48977592 | الشريف حاتم بن عارف العوني | دار عالم الفوائد للنشر والتوزيع"
+    }
+  ]
+}

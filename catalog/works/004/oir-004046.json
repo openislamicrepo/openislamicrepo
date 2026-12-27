@@ -1,0 +1,98 @@
+{
+  "id": "oir-004046",
+  "slug": "0703-ibn-abd-malik-marrakushi-dhayl-wa-takmila",
+  "title": {
+    "canonical": "Dhayl Wa Takmila",
+    "ar": "الذيل والتكملة لكتابي الموصول والصلة"
+  },
+  "author": {
+    "canonical": "Ibn Abd Malik Marrakushi",
+    "ar": "محمد بن عبد الملك الأنصاري"
+  },
+  "aliases": [
+    "السفر الخامس من كتاب الذيل",
+    "السفر الخامس من كتاب الذيل والتكملة لكتابي الموصول والصلة"
+  ],
+  "author_death_hijri": 703,
+  "author_death_ce": 1304,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0703IbnCabdMalikMarrakushi.DhaylWaTakmila.Sham19Y0017056-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0703IbnCabdMalikMarrakushi/0703IbnCabdMalikMarrakushi.DhaylWaTakmila/0703IbnCabdMalikMarrakushi.DhaylWaTakmila.Sham19Y0017056-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0703/0703IbnCabdMalikMarrakushi.DhaylWaTakmila.Sham19Y0017056-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0703IbnCabdMalikMarrakushi/0703IbnCabdMalikMarrakushi.DhaylWaTakmila/0703IbnCabdMalikMarrakushi.DhaylWaTakmila.Sham19Y0017056-ara1",
+      "size_bytes": 5312892,
+      "checksum_sha256": "739f06744a396df42e7f4223a9a97906ce613c6f41aabc51e29e6c48df2364ee",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الأولى، 2012 م | دار الغرب الإسلامي، تونس"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0703IbnCabdMalikMarrakushi.DhaylWaTakmila.JK011030-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0703IbnCabdMalikMarrakushi/0703IbnCabdMalikMarrakushi.DhaylWaTakmila/0703IbnCabdMalikMarrakushi.DhaylWaTakmila.JK011030-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0703/0703IbnCabdMalikMarrakushi.DhaylWaTakmila.JK011030-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0703IbnCabdMalikMarrakushi/0703IbnCabdMalikMarrakushi.DhaylWaTakmila/0703IbnCabdMalikMarrakushi.DhaylWaTakmila.JK011030-ara1",
+      "size_bytes": 1280805,
+      "checksum_sha256": "e485ff82cb5b14957b5564a8f91d2a513b6855361d34a1891aa2182bfa65eacb",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/745177171"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0703IbnCabdMalikMarrakushi.DhaylWaTakmila.Shamela0001030-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0703IbnCabdMalikMarrakushi/0703IbnCabdMalikMarrakushi.DhaylWaTakmila/0703IbnCabdMalikMarrakushi.DhaylWaTakmila.Shamela0001030-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0703/0703IbnCabdMalikMarrakushi.DhaylWaTakmila.Shamela0001030-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0703IbnCabdMalikMarrakushi/0703IbnCabdMalikMarrakushi.DhaylWaTakmila/0703IbnCabdMalikMarrakushi.DhaylWaTakmila.Shamela0001030-ara1.completed",
+      "size_bytes": 1085550,
+      "checksum_sha256": "09eda01562e1481bb617977c0fceae713671592b8de6053bd6d4577b47ebc2e9",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "إحسان عباس | بيروت - لبنان | 1965 | دار الثقافة"
+    }
+  ]
+}

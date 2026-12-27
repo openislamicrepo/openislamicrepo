@@ -1,0 +1,49 @@
+{
+  "id": "oir-000329",
+  "slug": "0215-abu-zayd-ansari-nawadir-fi-lugha",
+  "title": {
+    "canonical": "Nawadir Fi Lugha",
+    "ar": "النوادر في اللغة لأبي زيد الأنصاري"
+  },
+  "author": {
+    "canonical": "Abu Zayd Ansari",
+    "ar": "أبو زيد الأنصاري"
+  },
+  "aliases": [],
+  "author_death_hijri": 215,
+  "author_death_ce": 830,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "lexicography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0215AbuZaydAnsari.NawadirFiLugha.Sham19Y0133417-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0215AbuZaydAnsari/0215AbuZaydAnsari.NawadirFiLugha/0215AbuZaydAnsari.NawadirFiLugha.Sham19Y0133417-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0215/0215AbuZaydAnsari.NawadirFiLugha.Sham19Y0133417-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0215AbuZaydAnsari/0215AbuZaydAnsari.NawadirFiLugha/0215AbuZaydAnsari.NawadirFiLugha.Sham19Y0133417-ara1",
+      "size_bytes": 452374,
+      "checksum_sha256": "08be6f909f2bb175e356eebc445e8c54fe9ab09e31a0fac5c3f46322beff601a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الأولى، 1401 ه - 1981 م | دار الشروق"
+    }
+  ]
+}

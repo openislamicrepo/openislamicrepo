@@ -1,0 +1,49 @@
+{
+  "id": "oir-000581",
+  "slug": "0256-ibn-ishaq-kindi-fi-aql",
+  "title": {
+    "canonical": "Fi Aql",
+    "ar": "رسالة في العقل"
+  },
+  "author": {
+    "canonical": "Ibn Ishaq al-Kindi",
+    "ar": "ابن اسحاق الكندي"
+  },
+  "aliases": [],
+  "author_death_hijri": 256,
+  "author_death_ce": 870,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "philosophy",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0256IbnIshaqKindi.FiCaql.ALCorpus00008-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0256IbnIshaqKindi/0256IbnIshaqKindi.FiCaql/0256IbnIshaqKindi.FiCaql.ALCorpus00008-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0256/0256IbnIshaqKindi.FiCaql.ALCorpus00008-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0256IbnIshaqKindi/0256IbnIshaqKindi.FiCaql/0256IbnIshaqKindi.FiCaql.ALCorpus00008-ara1",
+      "size_bytes": 7355,
+      "checksum_sha256": "9a94a7d23994c3f90c1a7b27dcd0726d6fd8e8047cea91eadf669bf170ad2f77",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/716773307"
+    }
+  ]
+}

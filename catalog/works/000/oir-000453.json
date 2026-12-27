@@ -1,0 +1,98 @@
+{
+  "id": "oir-000453",
+  "slug": "0245-luwayn-missisi-juz-hadith",
+  "title": {
+    "canonical": "Juz Hadith",
+    "ar": "حديث المصيصي لوين"
+  },
+  "author": {
+    "canonical": "Luwayn Missisi",
+    "ar": "أبو جعفر محمد بن سليمان بن حبيب بن جبير الأسدي المصيصي المعروف بـ لوين"
+  },
+  "aliases": [
+    "جزء فيه حديث المصيصي لوين",
+    "حديث لوين المصيصي"
+  ],
+  "author_death_hijri": 245,
+  "author_death_ce": 859,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0245LuwaynMissisi.JuzHadith.JK001186-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0245LuwaynMissisi/0245LuwaynMissisi.JuzHadith/0245LuwaynMissisi.JuzHadith.JK001186-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0245/0245LuwaynMissisi.JuzHadith.JK001186-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0245LuwaynMissisi/0245LuwaynMissisi.JuzHadith/0245LuwaynMissisi.JuzHadith.JK001186-ara1",
+      "size_bytes": 79014,
+      "checksum_sha256": "8077db904d2945ae007ec3a62e84dbb1c05548d8463619703ffd9eb22783f66e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أبو عبد الرحمن مسعد بن عبد الحميد السعدني | الرياض | 1418هـ - 1997م | أضواء السلف"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0245LuwaynMissisi.JuzHadith.Shamela0001459-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0245LuwaynMissisi/0245LuwaynMissisi.JuzHadith/0245LuwaynMissisi.JuzHadith.Shamela0001459-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0245/0245LuwaynMissisi.JuzHadith.Shamela0001459-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0245LuwaynMissisi/0245LuwaynMissisi.JuzHadith/0245LuwaynMissisi.JuzHadith.Shamela0001459-ara1",
+      "size_bytes": 69653,
+      "checksum_sha256": "b028427bb56de6f9a912614dff88b0a08db04ca5617d2807c1e90aaa15919cdd",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أبو عبد الرحمن مسعد بن عبد الحميد السعدني | أضواء السلف - الرياض"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0245LuwaynMissisi.JuzHadith.Shamela0029848-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0245LuwaynMissisi/0245LuwaynMissisi.JuzHadith/0245LuwaynMissisi.JuzHadith.Shamela0029848-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0245/0245LuwaynMissisi.JuzHadith.Shamela0029848-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0245LuwaynMissisi/0245LuwaynMissisi.JuzHadith/0245LuwaynMissisi.JuzHadith.Shamela0029848-ara1",
+      "size_bytes": 18584,
+      "checksum_sha256": "da2b41260e9411a2664e53bd7632d9861e50b24cf0a15c8817fa02b1c67883f4",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مخطوط نشر في برنامج جوامع الكلم المجاني التابع لموقع الشبكة الإسلامية"
+    }
+  ]
+}

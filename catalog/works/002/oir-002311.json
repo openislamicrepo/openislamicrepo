@@ -1,0 +1,49 @@
+{
+  "id": "oir-002311",
+  "slug": "0450-qadi-labbad-radd-ala-shafii",
+  "title": {
+    "canonical": "Radd Ala Shafii",
+    "ar": "الرد على الشافعي"
+  },
+  "author": {
+    "canonical": "Abd Allah Ibn al-Labbad",
+    "ar": "عبد الله ابن اللباد"
+  },
+  "aliases": [],
+  "author_death_hijri": 450,
+  "author_death_ce": 1058,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0450QadiLabbad.RaddCalaShafici.Sham19Y0018261-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0450QadiLabbad/0450QadiLabbad.RaddCalaShafici/0450QadiLabbad.RaddCalaShafici.Sham19Y0018261-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0450/0450QadiLabbad.RaddCalaShafici.Sham19Y0018261-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0450QadiLabbad/0450QadiLabbad.RaddCalaShafici/0450QadiLabbad.RaddCalaShafici.Sham19Y0018261-ara1",
+      "size_bytes": 113927,
+      "checksum_sha256": "0008db0a10ddb55f96795e4b18efc1e189d3dafc86d57e4d95cf7d5e72dbbef8",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الأولى، 1406 ه - 1986 م. | دار العرب للطباعة - تونس"
+    }
+  ]
+}

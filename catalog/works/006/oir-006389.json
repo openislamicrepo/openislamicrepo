@@ -1,0 +1,74 @@
+{
+  "id": "oir-006389",
+  "slug": "1189-ali-adawi-hashiyat-adawi",
+  "title": {
+    "canonical": "Hashiyat Adawi",
+    "ar": "حاشية العدوي"
+  },
+  "author": {
+    "canonical": "Ali Adawi",
+    "ar": "العدوي"
+  },
+  "aliases": [
+    "حاشية العدوي على شرح كفاية الطالب الرباني"
+  ],
+  "author_death_hijri": 1189,
+  "author_death_ce": 1775,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1189CaliCadawi.HashiyatCadawi.JK000198-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1189CaliCadawi/1189CaliCadawi.HashiyatCadawi/1189CaliCadawi.HashiyatCadawi.JK000198-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1189/1189CaliCadawi.HashiyatCadawi.JK000198-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1189CaliCadawi/1189CaliCadawi.HashiyatCadawi/1189CaliCadawi.HashiyatCadawi.JK000198-ara1",
+      "size_bytes": 4587559,
+      "checksum_sha256": "6cc5b4b5d0bc20005913bc9347e2f077acb8eebbb42f839eac73118344356b7f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "يوسف الشيخ محمد البقاعي | بيروت | 1412 | دار الفكر"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1189CaliCadawi.HashiyatCadawi.Shamela0021597-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1189CaliCadawi/1189CaliCadawi.HashiyatCadawi/1189CaliCadawi.HashiyatCadawi.Shamela0021597-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1189/1189CaliCadawi.HashiyatCadawi.Shamela0021597-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1189CaliCadawi/1189CaliCadawi.HashiyatCadawi/1189CaliCadawi.HashiyatCadawi.Shamela0021597-ara1",
+      "size_bytes": 6306739,
+      "checksum_sha256": "12c21f265748946261c8ca35d78d96ad8bc854a7605a8b512a64e7d1d52a9549",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "يوسف الشيخ محمد البقاعي | 1414هـ - 1994م | دار الفكر - بيروت"
+    }
+  ]
+}

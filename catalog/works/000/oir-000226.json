@@ -1,0 +1,72 @@
+{
+  "id": "oir-000226",
+  "slug": "0168-mufaddal-dabbi-mufaddaliyyat",
+  "title": {
+    "canonical": "Mufaddaliyyat",
+    "ar": "المفضليات"
+  },
+  "author": {
+    "canonical": "Mufaddal Dabbi",
+    "ar": "المفضل بن محمد بن يعلى بن سالم الضبي"
+  },
+  "aliases": [],
+  "author_death_hijri": 168,
+  "author_death_ce": 785,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0168MufaddalDabbi.Mufaddaliyyat.Shamela0006904-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0168MufaddalDabbi/0168MufaddalDabbi.Mufaddaliyyat/0168MufaddalDabbi.Mufaddaliyyat.Shamela0006904-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0168/0168MufaddalDabbi.Mufaddaliyyat.Shamela0006904-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0168MufaddalDabbi/0168MufaddalDabbi.Mufaddaliyyat/0168MufaddalDabbi.Mufaddaliyyat.Shamela0006904-ara1.completed",
+      "size_bytes": 298281,
+      "checksum_sha256": "608cffc83b11a133bb130afc3bbda589ea48e08caad18a0181cf7a060dcdb48c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/1006317987 | أحمد محمد شاكر و عبد السلام محمد هارون | دار المعارف - القاهرة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0168MufaddalDabbi.Mufaddaliyyat.JK006911-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0168MufaddalDabbi/0168MufaddalDabbi.Mufaddaliyyat/0168MufaddalDabbi.Mufaddaliyyat.JK006911-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0168/0168MufaddalDabbi.Mufaddaliyyat.JK006911-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0168MufaddalDabbi/0168MufaddalDabbi.Mufaddaliyyat/0168MufaddalDabbi.Mufaddaliyyat.JK006911-ara1",
+      "size_bytes": 295851,
+      "checksum_sha256": "683f926fe3ae940db2984332ddfadc5e810fd870341adafcc5ce9e73b74e4078",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أحمد محمد شاكر و عبد السلام محمد هارون | بيروت"
+    }
+  ]
+}

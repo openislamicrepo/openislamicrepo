@@ -1,0 +1,49 @@
+{
+  "id": "oir-001278",
+  "slug": "0338-abu-jafar-nahhas-umdat-kuttab",
+  "title": {
+    "canonical": "Umdat Kuttab",
+    "ar": "عمدة الكتاب"
+  },
+  "author": {
+    "canonical": "Abu Jafar Nahhas",
+    "ar": "أبو جعفر النحاس أحمد بن محمد بن إسماعيل بن يونس المرادي النحوي"
+  },
+  "aliases": [],
+  "author_death_hijri": 338,
+  "author_death_ce": 950,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "grammar",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0338AbuJacfarNahhas.CumdatKuttab.Shamela0026803-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0338AbuJacfarNahhas/0338AbuJacfarNahhas.CumdatKuttab/0338AbuJacfarNahhas.CumdatKuttab.Shamela0026803-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0338/0338AbuJacfarNahhas.CumdatKuttab.Shamela0026803-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0338AbuJacfarNahhas/0338AbuJacfarNahhas.CumdatKuttab/0338AbuJacfarNahhas.CumdatKuttab.Shamela0026803-ara1",
+      "size_bytes": 674859,
+      "checksum_sha256": "665d361638142a1af2b80704c1d2461dd1952d14a63a69e3aeec3527169e2b23",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "بسام عبد الوهاب الجابي | دار ابن حزم - الجفان والجابي للطباعة والنشر"
+    }
+  ]
+}

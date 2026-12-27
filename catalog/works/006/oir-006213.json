@@ -1,0 +1,49 @@
+{
+  "id": "oir-006213",
+  "slug": "1107-hashim-bahrani-hilyat-abrar",
+  "title": {
+    "canonical": "Hilyat Abrar",
+    "ar": "حلية الأبرار"
+  },
+  "author": {
+    "canonical": "Hashim Bahrani",
+    "ar": "السيد هاشم البحراني"
+  },
+  "aliases": [],
+  "author_death_hijri": 1107,
+  "author_death_ce": 1696,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1107HashimBahrani.HilyatAbrar.Shia001421Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1107HashimBahrani/1107HashimBahrani.HilyatAbrar/1107HashimBahrani.HilyatAbrar.Shia001421Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1107/1107HashimBahrani.HilyatAbrar.Shia001421Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1107HashimBahrani/1107HashimBahrani.HilyatAbrar/1107HashimBahrani.HilyatAbrar.Shia001421Vols-ara1",
+      "size_bytes": 1443156,
+      "checksum_sha256": "307acb1ce2b92f8d2d761ac711f47586272aa7016e5d85a6514eef6aa0de97de",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الشيخ غلام رضا مولانا البروجردي | 1411"
+    }
+  ]
+}

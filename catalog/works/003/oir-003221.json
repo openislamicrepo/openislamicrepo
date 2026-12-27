@@ -1,0 +1,73 @@
+{
+  "id": "oir-003221",
+  "slug": "0595-ibn-rushd-hafid-talkhis-shir-li-aristutalis",
+  "title": {
+    "canonical": "Talkhis Shir Li Aristutalis",
+    "ar": "كتاب الشعر"
+  },
+  "author": {
+    "canonical": "Ibn Rushd al-Hafid (Averroes)",
+    "ar": "ابن رشد الحفيد",
+    "tr": "İbn Rüşd"
+  },
+  "aliases": [],
+  "author_death_hijri": 595,
+  "author_death_ce": 1198,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0595IbnRushdHafid.TalkhisShicrLiAristutalis.GRAR000032-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0595IbnRushdHafid/0595IbnRushdHafid.TalkhisShicrLiAristutalis/0595IbnRushdHafid.TalkhisShicrLiAristutalis.GRAR000032-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0595/0595IbnRushdHafid.TalkhisShicrLiAristutalis.GRAR000032-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0595IbnRushdHafid/0595IbnRushdHafid.TalkhisShicrLiAristutalis/0595IbnRushdHafid.TalkhisShicrLiAristutalis.GRAR000032-ara1",
+      "size_bytes": 114529,
+      "checksum_sha256": "6dbabfba894ee836c0c4bab52d7b75e2b0b4c7e9d653f793a469dc5cad5426ad",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://www.graeco-arabic-studies.org/single- text/text/badawi-42.html | http://www.worldcat.org/oclc/1039069199"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0595IbnRushdHafid.TalkhisShicrLiAristutalis.ShamAY0033797-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0595IbnRushdHafid/0595IbnRushdHafid.TalkhisShicrLiAristutalis/0595IbnRushdHafid.TalkhisShicrLiAristutalis.ShamAY0033797-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0595/0595IbnRushdHafid.TalkhisShicrLiAristutalis.ShamAY0033797-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0595IbnRushdHafid/0595IbnRushdHafid.TalkhisShicrLiAristutalis/0595IbnRushdHafid.TalkhisShicrLiAristutalis.ShamAY0033797-ara1",
+      "size_bytes": 251047,
+      "checksum_sha256": "63a0df5c6270fb7c41bd952ca13d5ecd39f9b800f6db8b7363c1d58f0ff97b93",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الدكتور بترورث وهريد | الهيئة المصرية - القاهره"
+    }
+  ]
+}

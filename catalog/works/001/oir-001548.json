@@ -1,0 +1,73 @@
+{
+  "id": "oir-001548",
+  "slug": "0375-abu-hafs-zayyat-juz",
+  "title": {
+    "canonical": "Juz",
+    "ar": "من حديث أبي حفص ابن الزيات"
+  },
+  "author": {
+    "canonical": "Abu Hafs Zayyat",
+    "ar": "أبو حفص الزيات"
+  },
+  "aliases": [
+    "جزء فيه أحاديث أبي حفص الزيات"
+  ],
+  "author_death_hijri": 375,
+  "author_death_ce": 985,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0375AbuHafsZayyat.Juz.ShamAY0032808-ara2",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0375AbuHafsZayyat/0375AbuHafsZayyat.Juz/0375AbuHafsZayyat.Juz.ShamAY0032808-ara2",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0375/0375AbuHafsZayyat.Juz.ShamAY0032808-ara2",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0375AbuHafsZayyat/0375AbuHafsZayyat.Juz/0375AbuHafsZayyat.Juz.ShamAY0032808-ara2",
+      "size_bytes": 21566,
+      "checksum_sha256": "616bac6326bffa10f81451fa3c8d96ce415af7caad84fb248437276b3d17ee78",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0375AbuHafsZayyat.Juz.ShamAY0033597-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0375AbuHafsZayyat/0375AbuHafsZayyat.Juz/0375AbuHafsZayyat.Juz.ShamAY0033597-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0375/0375AbuHafsZayyat.Juz.ShamAY0033597-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0375AbuHafsZayyat/0375AbuHafsZayyat.Juz/0375AbuHafsZayyat.Juz.ShamAY0033597-ara1",
+      "size_bytes": 30654,
+      "checksum_sha256": "157148723e24ea85949e3660d2cbdf4e41ecfc3ad9e4a542a9bef563679c5fd3",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أبو عبد الأعلى خالد بن محمد بن عثمان المصري | الأولى | مكتبة أولاد الشيخ للتراث"
+    }
+  ]
+}

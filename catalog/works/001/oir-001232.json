@@ -1,0 +1,49 @@
+{
+  "id": "oir-001232",
+  "slug": "0332-ibn-wallad-tamimi-maqsur-wa-mamdud",
+  "title": {
+    "canonical": "Maqsur Wa Mamdud",
+    "ar": "المقصور والممدود لابن ولاد"
+  },
+  "author": {
+    "canonical": "Ibn Wallad Tamimi",
+    "ar": "ابن ولاد"
+  },
+  "aliases": [],
+  "author_death_hijri": 332,
+  "author_death_ce": 944,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "lexicography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0332IbnWalladTamimi.MaqsurWaMamdud.Sham19Y0014565-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0332IbnWalladTamimi/0332IbnWalladTamimi.MaqsurWaMamdud/0332IbnWalladTamimi.MaqsurWaMamdud.Sham19Y0014565-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0332/0332IbnWalladTamimi.MaqsurWaMamdud.Sham19Y0014565-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0332IbnWalladTamimi/0332IbnWalladTamimi.MaqsurWaMamdud/0332IbnWalladTamimi.MaqsurWaMamdud.Sham19Y0014565-ara1",
+      "size_bytes": 266822,
+      "checksum_sha256": "428c6610388dd3414c89e8d27a30f7ce5f0a5e55315742471ac23f7bf895dcb3",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "بولس برونله | مطبعة ليدن، 1900 م"
+    }
+  ]
+}

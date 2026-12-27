@@ -1,0 +1,49 @@
+{
+  "id": "oir-000343",
+  "slug": "0219-ibn-muslim-basri-ahadith",
+  "title": {
+    "canonical": "Ahadith",
+    "ar": "أحاديث عفان بن مسلم"
+  },
+  "author": {
+    "canonical": "Ibn Muslim Basri",
+    "ar": "عفان بن مسلم بن عبد الله الباهلى، أبو عثمان الصفار البصرى، مولى عزرة بن ثابت الأنصارى"
+  },
+  "aliases": [],
+  "author_death_hijri": 219,
+  "author_death_ce": 834,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0219IbnMuslimBasri.Ahadith.Shamela0030305-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0219IbnMuslimBasri/0219IbnMuslimBasri.Ahadith/0219IbnMuslimBasri.Ahadith.Shamela0030305-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0219/0219IbnMuslimBasri.Ahadith.Shamela0030305-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0219IbnMuslimBasri/0219IbnMuslimBasri.Ahadith/0219IbnMuslimBasri.Ahadith.Shamela0030305-ara1",
+      "size_bytes": 197388,
+      "checksum_sha256": "00344af809decfe5303857875e3ff0e3ef557865fdbc2c7574f593a61cc3daa9",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "حمزة أحمد الزين | 2004م | دار الحديث - القاهرة"
+    }
+  ]
+}

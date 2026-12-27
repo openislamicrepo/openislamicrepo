@@ -1,0 +1,75 @@
+{
+  "id": "oir-004563",
+  "slug": "0751-ibn-qayyim-jawziyya-naqd-manqul",
+  "title": {
+    "canonical": "Naqd Manqul",
+    "ar": "نقد المنقول"
+  },
+  "author": {
+    "canonical": "Ibn Qayyim al-Jawziyya",
+    "ar": "ابن قيم الجوزية",
+    "tr": "İbn Kayyim el-Cevziyye"
+  },
+  "aliases": [
+    "نقد المنقول والمحك المميز بين المردود والمقبول"
+  ],
+  "author_death_hijri": 751,
+  "author_death_ce": 1350,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0751IbnQayyimJawziyya.NaqdManqul.JK000096-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0751IbnQayyimJawziyya/0751IbnQayyimJawziyya.NaqdManqul/0751IbnQayyimJawziyya.NaqdManqul.JK000096-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0751/0751IbnQayyimJawziyya.NaqdManqul.JK000096-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0751IbnQayyimJawziyya/0751IbnQayyimJawziyya.NaqdManqul/0751IbnQayyimJawziyya.NaqdManqul.JK000096-ara1",
+      "size_bytes": 92201,
+      "checksum_sha256": "72ced10116b930a40104cf866eb82463845aa34d93142b6d72a480e72e689095",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "حسن السماعي سويدان | بيروت | 1411 - 1990 | دار القادري"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0751IbnQayyimJawziyya.NaqdManqul.ShamAY0034407-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0751IbnQayyimJawziyya/0751IbnQayyimJawziyya.NaqdManqul/0751IbnQayyimJawziyya.NaqdManqul.ShamAY0034407-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0751/0751IbnQayyimJawziyya.NaqdManqul.ShamAY0034407-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0751IbnQayyimJawziyya/0751IbnQayyimJawziyya.NaqdManqul/0751IbnQayyimJawziyya.NaqdManqul.ShamAY0034407-ara1",
+      "size_bytes": 101275,
+      "checksum_sha256": "345036750815d509cb5b1dc64f1e86cd2cc7343b936c3d8d177dd52261cf1a1a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "حسن السماعي سويدان | دار القادري - بيروت"
+    }
+  ]
+}

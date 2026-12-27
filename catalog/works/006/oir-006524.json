@@ -1,0 +1,50 @@
+{
+  "id": "oir-006524",
+  "slug": "1231-abu-hasan-qazwini-fawaid-safawiyya",
+  "title": {
+    "canonical": "Fawaid Safawiyya",
+    "fa": "فوائد الصفويه"
+  },
+  "author": {
+    "canonical": "Abu al-Hasan ibn Ibrahim Qazwini",
+    "fa": "أبو الحسن بن ابراهيم قزويني"
+  },
+  "aliases": [],
+  "author_death_hijri": 1231,
+  "author_death_ce": 1816,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1231AbuHasanQazwini.FawaidSafawiyya.AOCP20250214849-per1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1231AbuHasanQazwini/1231AbuHasanQazwini.FawaidSafawiyya/1231AbuHasanQazwini.FawaidSafawiyya.AOCP20250214849-per1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1231/1231AbuHasanQazwini.FawaidSafawiyya.AOCP20250214849-per1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1231AbuHasanQazwini/1231AbuHasanQazwini.FawaidSafawiyya/1231AbuHasanQazwini.FawaidSafawiyya.AOCP20250214849-per1",
+      "size_bytes": 443131,
+      "checksum_sha256": "cf7d9d1e02f0b8ded375ccda1e7edf89b01c8f2e6be26bee624486e89e283226",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://search.worldcat.org/title/427337615",
+      "uncorrected_ocr": true
+    }
+  ]
+}

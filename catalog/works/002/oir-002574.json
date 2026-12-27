@@ -1,0 +1,72 @@
+{
+  "id": "oir-002574",
+  "slug": "0478-imam-haramayn-juwayni-waraqat",
+  "title": {
+    "canonical": "Waraqat",
+    "ar": "الورقات"
+  },
+  "author": {
+    "canonical": "Imam al-Haramayn al-Juwayni",
+    "ar": "امام الحرمين الجويني"
+  },
+  "aliases": [],
+  "author_death_hijri": 478,
+  "author_death_ce": 1085,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0478ImamHaramaynJuwayni.Waraqat.JK000308-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0478ImamHaramaynJuwayni/0478ImamHaramaynJuwayni.Waraqat/0478ImamHaramaynJuwayni.Waraqat.JK000308-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0478/0478ImamHaramaynJuwayni.Waraqat.JK000308-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0478ImamHaramaynJuwayni/0478ImamHaramaynJuwayni.Waraqat/0478ImamHaramaynJuwayni.Waraqat.JK000308-ara1",
+      "size_bytes": 18157,
+      "checksum_sha256": "9639cb45d7b75ea85056c9748c7266e6cc0b8e8d7afdda6c24a1b6ca08bd0183",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. عبد اللطيف محمد العبد"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0478ImamHaramaynJuwayni.Waraqat.Shamela0006297-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0478ImamHaramaynJuwayni/0478ImamHaramaynJuwayni.Waraqat/0478ImamHaramaynJuwayni.Waraqat.Shamela0006297-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0478/0478ImamHaramaynJuwayni.Waraqat.Shamela0006297-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0478ImamHaramaynJuwayni/0478ImamHaramaynJuwayni.Waraqat/0478ImamHaramaynJuwayni.Waraqat.Shamela0006297-ara1",
+      "size_bytes": 18390,
+      "checksum_sha256": "1d7f55f4193d849e4d385d2f3359ddb3e500b08e41ed9940102a8d861118e68e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. عبد اللطيف محمد العبد"
+    }
+  ]
+}

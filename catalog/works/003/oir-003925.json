@@ -1,0 +1,72 @@
+{
+  "id": "oir-003925",
+  "slug": "0684-shihab-din-qarafi-umniyya",
+  "title": {
+    "canonical": "Umniyya",
+    "ar": "الأمنية في إدراك النية"
+  },
+  "author": {
+    "canonical": "Shihab Din Qarafi",
+    "ar": "أبو العباس شهاب الدين أحمد بن إدريس بن عبد الرحمن المالكي الشهير بالقرافي"
+  },
+  "aliases": [],
+  "author_death_hijri": 684,
+  "author_death_ce": 1285,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0684ShihabDinQarafi.Umniyya.JK001208-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0684ShihabDinQarafi/0684ShihabDinQarafi.Umniyya/0684ShihabDinQarafi.Umniyya.JK001208-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0684/0684ShihabDinQarafi.Umniyya.JK001208-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0684ShihabDinQarafi/0684ShihabDinQarafi.Umniyya/0684ShihabDinQarafi.Umniyya.JK001208-ara1",
+      "size_bytes": 114769,
+      "checksum_sha256": "6271a34955b44be49579608e09b04fd7112ed4604baff3f57f5721fd9cdc7deb",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "بيروت | 1404هـ - 1984م. | دار الكتب العلمية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0684ShihabDinQarafi.Umniyya.Shamela0006245-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0684ShihabDinQarafi/0684ShihabDinQarafi.Umniyya/0684ShihabDinQarafi.Umniyya.Shamela0006245-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0684/0684ShihabDinQarafi.Umniyya.Shamela0006245-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0684ShihabDinQarafi/0684ShihabDinQarafi.Umniyya/0684ShihabDinQarafi.Umniyya.Shamela0006245-ara1",
+      "size_bytes": 115199,
+      "checksum_sha256": "bd3b32b323f04270bb4f3d5f814b9a7a54e384269dc42c9c673c2313ba50c0d6",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دار الكتب العلمية - بيروت"
+    }
+  ]
+}

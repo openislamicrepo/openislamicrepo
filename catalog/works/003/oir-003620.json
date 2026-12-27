@@ -1,0 +1,72 @@
+{
+  "id": "oir-003620",
+  "slug": "0643-diya-din-maqdisi-juz-awham",
+  "title": {
+    "canonical": "Juz Awham",
+    "ar": "جزء الأوهام في المشايخ النبل"
+  },
+  "author": {
+    "canonical": "Diya al-Din al-Maqdisi",
+    "ar": "ضياء الدين المقدسي"
+  },
+  "aliases": [],
+  "author_death_hijri": 643,
+  "author_death_ce": 1245,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0643DiyaDinMaqdisi.JuzAwham.Shamela0005799-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0643DiyaDinMaqdisi/0643DiyaDinMaqdisi.JuzAwham/0643DiyaDinMaqdisi.JuzAwham.Shamela0005799-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0643/0643DiyaDinMaqdisi.JuzAwham.Shamela0005799-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0643DiyaDinMaqdisi/0643DiyaDinMaqdisi.JuzAwham/0643DiyaDinMaqdisi.JuzAwham.Shamela0005799-ara1.completed",
+      "size_bytes": 17290,
+      "checksum_sha256": "18623c57482d29a0ddf52bc20dd5a85afb7e1c272042a3af60d57afe8c927a61",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/122814308 | بدر بن محمد العماش | دار البخاري - المدينة - السعودية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0643DiyaDinMaqdisi.JuzAwham.JK001005-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0643DiyaDinMaqdisi/0643DiyaDinMaqdisi.JuzAwham/0643DiyaDinMaqdisi.JuzAwham.JK001005-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0643/0643DiyaDinMaqdisi.JuzAwham.JK001005-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0643DiyaDinMaqdisi/0643DiyaDinMaqdisi.JuzAwham/0643DiyaDinMaqdisi.JuzAwham.JK001005-ara1",
+      "size_bytes": 17138,
+      "checksum_sha256": "cb1749698c233740e7e61a4412258af3a9ae75ec809abbd33743bc4b2940d0e0",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "بدر بن محمد العماش | المدينة - السعودية | 1413هـ - 1992م | دار البخاري"
+    }
+  ]
+}

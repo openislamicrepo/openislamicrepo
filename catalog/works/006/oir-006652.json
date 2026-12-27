@@ -1,0 +1,49 @@
+{
+  "id": "oir-006652",
+  "slug": "1281-murtada-ansari-wasaya",
+  "title": {
+    "canonical": "Wasaya",
+    "ar": "الوصايا والمواريث"
+  },
+  "author": {
+    "canonical": "Murtada Ansari",
+    "ar": "الشيخ الأنصاري"
+  },
+  "aliases": [],
+  "author_death_hijri": 1281,
+  "author_death_ce": 1864,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1281MurtadaAnsari.Wasaya.Shia000364-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1281MurtadaAnsari/1281MurtadaAnsari.Wasaya/1281MurtadaAnsari.Wasaya.Shia000364-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1281/1281MurtadaAnsari.Wasaya.Shia000364-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1281MurtadaAnsari/1281MurtadaAnsari.Wasaya/1281MurtadaAnsari.Wasaya.Shia000364-ara1",
+      "size_bytes": 285990,
+      "checksum_sha256": "7b43c9a714ae373631ad825f1c4a1e94e84b3e608b4c561c77df982de0b72b00",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "تحقيق : لجنة تحقيق تراث الشيخ الأعظم | ربيع الأول 1415"
+    }
+  ]
+}

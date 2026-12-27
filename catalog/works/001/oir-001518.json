@@ -1,0 +1,73 @@
+{
+  "id": "oir-001518",
+  "slug": "0370-abu-qasim-amidi-mutalif-wa-mukhtalif",
+  "title": {
+    "canonical": "Mutalif Wa Mukhtalif",
+    "ar": "المؤتلف والمختلف في أسماء الشعراء وكناهم وألقابهم وأنسابهم وبعض شعرهم"
+  },
+  "author": {
+    "canonical": "al-Amidi",
+    "ar": "الآمدي"
+  },
+  "aliases": [
+    "المؤتلف و المختلف في أسماء الشعراء"
+  ],
+  "author_death_hijri": 370,
+  "author_death_ce": 981,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0370AbuQasimAmidi.MutalifWaMukhtalif.Shamela0010913-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0370AbuQasimAmidi/0370AbuQasimAmidi.MutalifWaMukhtalif/0370AbuQasimAmidi.MutalifWaMukhtalif.Shamela0010913-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0370/0370AbuQasimAmidi.MutalifWaMukhtalif.Shamela0010913-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0370AbuQasimAmidi/0370AbuQasimAmidi.MutalifWaMukhtalif/0370AbuQasimAmidi.MutalifWaMukhtalif.Shamela0010913-ara1.completed",
+      "size_bytes": 477597,
+      "checksum_sha256": "7486d9ce48b152e11ff962226991b593f2739825796bf83f9c55134bddad8b2b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/4771183454 | الأستاذ الدكتور ف. كرنكو | دار الجيل، بيروت"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0370AbuQasimAmidi.MutalifWaMukhtalif.JK010675-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0370AbuQasimAmidi/0370AbuQasimAmidi.MutalifWaMukhtalif/0370AbuQasimAmidi.MutalifWaMukhtalif.JK010675-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0370/0370AbuQasimAmidi.MutalifWaMukhtalif.JK010675-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0370AbuQasimAmidi/0370AbuQasimAmidi.MutalifWaMukhtalif/0370AbuQasimAmidi.MutalifWaMukhtalif.JK010675-ara1",
+      "size_bytes": 479010,
+      "checksum_sha256": "2c460fae51aed51f9567fa33dd48f75821ece7624133ee3274ff288ad8c0df14",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

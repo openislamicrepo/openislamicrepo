@@ -1,0 +1,72 @@
+{
+  "id": "oir-001406",
+  "slug": "0360-abu-bakr-ajurri-sharia",
+  "title": {
+    "canonical": "Sharia",
+    "ar": "الشريعة"
+  },
+  "author": {
+    "canonical": "Abu Bakr al-Ajurri",
+    "ar": "أبو بكر الآجري"
+  },
+  "aliases": [],
+  "author_death_hijri": 360,
+  "author_death_ce": 971,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0360AbuBakrAjurri.Sharica.JK009158-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0360AbuBakrAjurri/0360AbuBakrAjurri.Sharica/0360AbuBakrAjurri.Sharica.JK009158-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0360/0360AbuBakrAjurri.Sharica.JK009158-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0360AbuBakrAjurri/0360AbuBakrAjurri.Sharica/0360AbuBakrAjurri.Sharica.JK009158-ara1",
+      "size_bytes": 2273367,
+      "checksum_sha256": "d1a33763ffce375a84333403e61c8b6758090cedd79b0b812ad89aa75e490349",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الدكتور عبد الله بن عمر بن سليمان الدميجي | الرياض / السعودية | 1420 هـ - 1999 م | دار الوطن"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0360AbuBakrAjurri.Sharica.Shamela0013035-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0360AbuBakrAjurri/0360AbuBakrAjurri.Sharica/0360AbuBakrAjurri.Sharica.Shamela0013035-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0360/0360AbuBakrAjurri.Sharica.Shamela0013035-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0360AbuBakrAjurri/0360AbuBakrAjurri.Sharica/0360AbuBakrAjurri.Sharica.Shamela0013035-ara1",
+      "size_bytes": 2278027,
+      "checksum_sha256": "5d69a5c97125be602e543b2ac9d5e9553a133db7df93d6ec5b2c6bbb690d5a2f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الدكتور عبد الله بن عمر بن سليمان الدميجي | دار الوطن - الرياض / السعودية"
+    }
+  ]
+}

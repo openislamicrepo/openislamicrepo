@@ -1,0 +1,73 @@
+{
+  "id": "oir-002185",
+  "slug": "0436-sharif-murtada-shafi-fi-imama",
+  "title": {
+    "canonical": "Shafi Fi Imama",
+    "ar": "الشافي في الامامة"
+  },
+  "author": {
+    "canonical": "al-Sharif al-Murtada",
+    "ar": "الشريف المرتضى"
+  },
+  "aliases": [
+    "كتاب الشافي في الإمامة"
+  ],
+  "author_death_hijri": 436,
+  "author_death_ce": 1045,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0436SharifMurtada.ShafiFiImama.Shia003996Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0436SharifMurtada/0436SharifMurtada.ShafiFiImama/0436SharifMurtada.ShafiFiImama.Shia003996Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0436/0436SharifMurtada.ShafiFiImama.Shia003996Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0436SharifMurtada/0436SharifMurtada.ShafiFiImama/0436SharifMurtada.ShafiFiImama.Shia003996Vols-ara1",
+      "size_bytes": 2614229,
+      "checksum_sha256": "09a5b8ea36f15545b0af51668d1f42c522bc0dee820857f9e3bb682c4d9ec5d2",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "1410"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0436SharifMurtada.ShafiFiImama.Zaydiyya0000119-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0436SharifMurtada/0436SharifMurtada.ShafiFiImama/0436SharifMurtada.ShafiFiImama.Zaydiyya0000119-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0436/0436SharifMurtada.ShafiFiImama.Zaydiyya0000119-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0436SharifMurtada/0436SharifMurtada.ShafiFiImama/0436SharifMurtada.ShafiFiImama.Zaydiyya0000119-ara1",
+      "size_bytes": 3110328,
+      "checksum_sha256": "078467faa0f7041774655d2fafe3c1996751c8d7d0ac7ddf5e8e72fc1110a547",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

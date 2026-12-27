@@ -1,0 +1,49 @@
+{
+  "id": "oir-003498",
+  "slug": "0623-abu-qasim-rafii-durrat-dar",
+  "title": {
+    "canonical": "Durrat Dar",
+    "ar": "درة الضرع لحديث أم زرع"
+  },
+  "author": {
+    "canonical": "Abu al-Qasim al-Rafii",
+    "ar": "أبو القاسم الرافعي"
+  },
+  "aliases": [],
+  "author_death_hijri": 623,
+  "author_death_ce": 1226,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith-commentary",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0623AbuQasimRafici.DurratDarc.Sham19Y0014102-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0623AbuQasimRafici/0623AbuQasimRafici.DurratDarc/0623AbuQasimRafici.DurratDarc.Sham19Y0014102-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0623/0623AbuQasimRafici.DurratDarc.Sham19Y0014102-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0623AbuQasimRafici/0623AbuQasimRafici.DurratDarc/0623AbuQasimRafici.DurratDarc.Sham19Y0014102-ara1",
+      "size_bytes": 51578,
+      "checksum_sha256": "e13fb048faf625dda88ef1d8f7dcd41d0b153d0229d43ecaea91d8879d80ff7b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الأولى، 1411 ه - 1991 م | دار ابن حزم للطباعة والنشر والتوزيع، بيروت - لبنان"
+    }
+  ]
+}

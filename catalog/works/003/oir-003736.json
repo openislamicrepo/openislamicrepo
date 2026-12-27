@@ -1,0 +1,70 @@
+{
+  "id": "oir-003736",
+  "slug": "0657-ibn-ibrahim-irbili-mudhakara-fi-alqab",
+  "title": {
+    "canonical": "Mudhakara Fi Alqab",
+    "ar": "المذاكرة في ألقاب الشعراء"
+  },
+  "author": {
+    "canonical": "Ibn Ibrahim Irbili",
+    "ar": "النشابي الإربلي"
+  },
+  "aliases": [],
+  "author_death_hijri": 657,
+  "author_death_ce": 1259,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0657IbnIbrahimIrbili.MudhakaraFiAlqab.JK010746-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0657IbnIbrahimIrbili/0657IbnIbrahimIrbili.MudhakaraFiAlqab/0657IbnIbrahimIrbili.MudhakaraFiAlqab.JK010746-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0657/0657IbnIbrahimIrbili.MudhakaraFiAlqab.JK010746-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0657IbnIbrahimIrbili/0657IbnIbrahimIrbili.MudhakaraFiAlqab/0657IbnIbrahimIrbili.MudhakaraFiAlqab.JK010746-ara1",
+      "size_bytes": 346601,
+      "checksum_sha256": "310b60f0364eafae76bae3b54250fe53592e77471081059821b9b1620a8996f9",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0657IbnIbrahimIrbili.MudhakaraFiAlqab.Shamela0000746-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0657IbnIbrahimIrbili/0657IbnIbrahimIrbili.MudhakaraFiAlqab/0657IbnIbrahimIrbili.MudhakaraFiAlqab.Shamela0000746-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0657/0657IbnIbrahimIrbili.MudhakaraFiAlqab.Shamela0000746-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0657IbnIbrahimIrbili/0657IbnIbrahimIrbili.MudhakaraFiAlqab/0657IbnIbrahimIrbili.MudhakaraFiAlqab.Shamela0000746-ara1",
+      "size_bytes": 347032,
+      "checksum_sha256": "ce95a62e0facc176875dd7903caa72dfa0f8a2b2d19d1975021d913ea28b306f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

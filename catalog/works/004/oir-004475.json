@@ -1,0 +1,73 @@
+{
+  "id": "oir-004475",
+  "slug": "0748-dhahabi-ruwat-thiqat",
+  "title": {
+    "canonical": "Ruwat Thiqat",
+    "ar": "الرواة الثقات المتكلم فيهم بما لا يوجب ردهم"
+  },
+  "author": {
+    "canonical": "Shams al-Din al-Dhahabi",
+    "ar": "شمس الدين الذهبي",
+    "tr": "Şemseddin ez-Zehebî"
+  },
+  "aliases": [],
+  "author_death_hijri": 748,
+  "author_death_ce": 1348,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "rijal",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0748Dhahabi.RuwatThiqat.JK001220-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0748Dhahabi/0748Dhahabi.RuwatThiqat/0748Dhahabi.RuwatThiqat.JK001220-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0748/0748Dhahabi.RuwatThiqat.JK001220-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0748Dhahabi/0748Dhahabi.RuwatThiqat/0748Dhahabi.RuwatThiqat.JK001220-ara1",
+      "size_bytes": 31364,
+      "checksum_sha256": "be466758b80be60288a5b46b09ed9bce3455ff74da097a1f766c48de38957d81",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد إبراهيم الموصلي | بيروت - لبنان | 1412هـ - 1992م | دار البشائر الإسلامية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0748Dhahabi.RuwatThiqat.Shamela0005817-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0748Dhahabi/0748Dhahabi.RuwatThiqat/0748Dhahabi.RuwatThiqat.Shamela0005817-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0748/0748Dhahabi.RuwatThiqat.Shamela0005817-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0748Dhahabi/0748Dhahabi.RuwatThiqat/0748Dhahabi.RuwatThiqat.Shamela0005817-ara1",
+      "size_bytes": 31061,
+      "checksum_sha256": "2fd055d59caec3b215a1bd405e9c08d8709aafb5c0767cb6e7374bd969577ebe",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد إبراهيم الموصلي | دار البشائر الإسلامية - بيروت - لبنان"
+    }
+  ]
+}

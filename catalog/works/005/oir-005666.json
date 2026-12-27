@@ -1,0 +1,74 @@
+{
+  "id": "oir-005666",
+  "slug": "0926-zakariyya-ansari-manhaj-tullab",
+  "title": {
+    "canonical": "Manhaj Tullab",
+    "ar": "منهج الطلاب"
+  },
+  "author": {
+    "canonical": "Zakariya al-Ansari",
+    "ar": "زكريا الأنصاري"
+  },
+  "aliases": [
+    "منهج الطلاب في فقه الإمام الشافعي رضي الله عنه"
+  ],
+  "author_death_hijri": 926,
+  "author_death_ce": 1520,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0926ZakariyyaAnsari.ManhajTullab.JK000304-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0926ZakariyyaAnsari/0926ZakariyyaAnsari.ManhajTullab/0926ZakariyyaAnsari.ManhajTullab.JK000304-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0926/0926ZakariyyaAnsari.ManhajTullab.JK000304-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0926ZakariyyaAnsari/0926ZakariyyaAnsari.ManhajTullab/0926ZakariyyaAnsari.ManhajTullab.JK000304-ara1",
+      "size_bytes": 424531,
+      "checksum_sha256": "dd54a0c04c97ca724034cddb90996cda8103424c5f0c1da4a230153212a0d577",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "بيروت | 1418 | دار الكتب العلمية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0926ZakariyyaAnsari.ManhajTullab.Shamela0012100-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0926ZakariyyaAnsari/0926ZakariyyaAnsari.ManhajTullab/0926ZakariyyaAnsari.ManhajTullab.Shamela0012100-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0926/0926ZakariyyaAnsari.ManhajTullab.Shamela0012100-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0926ZakariyyaAnsari/0926ZakariyyaAnsari.ManhajTullab/0926ZakariyyaAnsari.ManhajTullab.Shamela0012100-ara1",
+      "size_bytes": 425905,
+      "checksum_sha256": "ad98e34a40959cf4368c6f89bf383748cd2c10256d0da5a143f9caab0d6204c5",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "صلاح بن محمد بن عويضة | دار الكتب العلمية -بيروت"
+    }
+  ]
+}

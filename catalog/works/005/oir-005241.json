@@ -1,0 +1,70 @@
+{
+  "id": "oir-005241",
+  "slug": "0854-ibn-arabshah-ajaib-maqdur",
+  "title": {
+    "canonical": "Ajaib Maqdur",
+    "ar": "عجائب المقدور في أخبار تيمور"
+  },
+  "author": {
+    "canonical": "Ibn Arabshah",
+    "ar": "ابن عربشاه"
+  },
+  "aliases": [],
+  "author_death_hijri": 854,
+  "author_death_ce": 1450,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0854IbnCarabshah.CajaibMaqdur.JK010338-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0854IbnCarabshah/0854IbnCarabshah.CajaibMaqdur/0854IbnCarabshah.CajaibMaqdur.JK010338-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0854/0854IbnCarabshah.CajaibMaqdur.JK010338-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0854IbnCarabshah/0854IbnCarabshah.CajaibMaqdur/0854IbnCarabshah.CajaibMaqdur.JK010338-ara1",
+      "size_bytes": 751937,
+      "checksum_sha256": "687efa56416c94a605988f0e40b0298a60965ba367818f9c4319af7f9ebc28fc",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0854IbnCarabshah.CajaibMaqdur.Shamela0012417-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0854IbnCarabshah/0854IbnCarabshah.CajaibMaqdur/0854IbnCarabshah.CajaibMaqdur.Shamela0012417-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0854/0854IbnCarabshah.CajaibMaqdur.Shamela0012417-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0854IbnCarabshah/0854IbnCarabshah.CajaibMaqdur/0854IbnCarabshah.CajaibMaqdur.Shamela0012417-ara1",
+      "size_bytes": 758623,
+      "checksum_sha256": "1a39470ce46d3a2833034aad3406ea8155ad5b77e03246936c4789b3f799fdc2",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "id": "oir-001268",
+  "slug": "0337-ibn-ishaq-zajjaji-amali",
+  "title": {
+    "canonical": "Amali",
+    "ar": "أمالي الزجاجي"
+  },
+  "author": {
+    "canonical": "Ibn Ishaq al-Zajjaji",
+    "ar": "ابن اسحاق الزجاجي"
+  },
+  "aliases": [
+    "الأمالي"
+  ],
+  "author_death_hijri": 337,
+  "author_death_ce": 949,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "grammar",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0337IbnIshaqZajjaji.Amali.JK010522-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0337IbnIshaqZajjaji/0337IbnIshaqZajjaji.Amali/0337IbnIshaqZajjaji.Amali.JK010522-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0337/0337IbnIshaqZajjaji.Amali.JK010522-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0337IbnIshaqZajjaji/0337IbnIshaqZajjaji.Amali/0337IbnIshaqZajjaji.Amali.JK010522-ara1",
+      "size_bytes": 232931,
+      "checksum_sha256": "a62d8c01d55225716da66c5fc9bf6c159dc2653158e0e5842ef1de8c5611e9df",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0337IbnIshaqZajjaji.Amali.Shamela0001336-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0337IbnIshaqZajjaji/0337IbnIshaqZajjaji.Amali/0337IbnIshaqZajjaji.Amali.Shamela0001336-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0337/0337IbnIshaqZajjaji.Amali.Shamela0001336-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0337IbnIshaqZajjaji/0337IbnIshaqZajjaji.Amali/0337IbnIshaqZajjaji.Amali.Shamela0001336-ara1",
+      "size_bytes": 276020,
+      "checksum_sha256": "f0bbffb87799b8ac2d6814edbef0717ab7890527b6fbbb10156d0bb78bd9267f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد السلام هارون | دار الجيل - بيروت"
+    }
+  ]
+}

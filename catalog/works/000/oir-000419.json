@@ -1,0 +1,73 @@
+{
+  "id": "oir-000419",
+  "slug": "0240-ibn-yahya-kinani-hida",
+  "title": {
+    "canonical": "Hida",
+    "ar": "الحيدة والاعتذار في الرد على من قال بخلق القرآن"
+  },
+  "author": {
+    "canonical": "Ibn Yahya Kinani",
+    "ar": "عبد العزيز بن يحيى الكناني"
+  },
+  "aliases": [
+    "الحيدة والاعتذار"
+  ],
+  "author_death_hijri": 240,
+  "author_death_ce": 854,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0240IbnYahyaKinani.Hida.Shamela0007610-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0240IbnYahyaKinani/0240IbnYahyaKinani.Hida/0240IbnYahyaKinani.Hida.Shamela0007610-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0240/0240IbnYahyaKinani.Hida.Shamela0007610-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0240IbnYahyaKinani/0240IbnYahyaKinani.Hida/0240IbnYahyaKinani.Hida.Shamela0007610-ara1",
+      "size_bytes": 191251,
+      "checksum_sha256": "c8519757259cf68256607326071663700c60e86c1fc68ea0a52ec026728da3f8",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "علي بن محمد بن ناصر الفقهي | مكتبة العلوم والحكم، المدينة المنورة، المملكة العربية السعودية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0240IbnYahyaKinani.Hida.JK012049-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0240IbnYahyaKinani/0240IbnYahyaKinani.Hida/0240IbnYahyaKinani.Hida.JK012049-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0240/0240IbnYahyaKinani.Hida.JK012049-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0240IbnYahyaKinani/0240IbnYahyaKinani.Hida/0240IbnYahyaKinani.Hida.JK012049-ara1",
+      "size_bytes": 84866,
+      "checksum_sha256": "8598dbfd04e17dab4030fa19dd82c29f069fd4b6ebb85638489ab5632acd8cb6",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

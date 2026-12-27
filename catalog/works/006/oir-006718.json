@@ -1,0 +1,48 @@
+{
+  "id": "oir-006718",
+  "slug": "1301-adib-ishaq-andromak",
+  "title": {
+    "canonical": "Andromak",
+    "ar": "أندروماك: مسرحية تشخيصية ذات خمسة فصول"
+  },
+  "author": {
+    "canonical": "Adib Ishaq",
+    "ar": "أديب إسحق"
+  },
+  "aliases": [],
+  "author_death_hijri": 1301,
+  "author_death_ce": 1884,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1301AdibIshaq.Andromak.Hindawi094742841-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1301AdibIshaq/1301AdibIshaq.Andromak/1301AdibIshaq.Andromak.Hindawi094742841-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1301/1301AdibIshaq.Andromak.Hindawi094742841-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1301AdibIshaq/1301AdibIshaq.Andromak/1301AdibIshaq.Andromak.Hindawi094742841-ara1",
+      "size_bytes": 88892,
+      "checksum_sha256": "4f21d478d9c0868a6d749875e0ee71a4541c02f4a889e0b8150325dd16e3115c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

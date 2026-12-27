@@ -1,0 +1,74 @@
+{
+  "id": "oir-006373",
+  "slug": "1182-ibn-ismail-sanani-thamarat-nazar",
+  "title": {
+    "canonical": "Thamarat Nazar",
+    "ar": "ثمرات النظر"
+  },
+  "author": {
+    "canonical": "Ibn Ismail Sanani",
+    "ar": "محمد بن إسماعيل بن صلاح بن محمد الحسني، الكحلاني ثم الصنعاني، أبو إبراهيم، عز الدين"
+  },
+  "aliases": [
+    "ثمرات النظر في علم الأثر"
+  ],
+  "author_death_hijri": 1182,
+  "author_death_ce": 1768,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1182IbnIsmacilSancani.ThamaratNazar.JK000988-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1182IbnIsmacilSancani/1182IbnIsmacilSancani.ThamaratNazar/1182IbnIsmacilSancani.ThamaratNazar.JK000988-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1182/1182IbnIsmacilSancani.ThamaratNazar.JK000988-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1182IbnIsmacilSancani/1182IbnIsmacilSancani.ThamaratNazar/1182IbnIsmacilSancani.ThamaratNazar.JK000988-ara1",
+      "size_bytes": 120499,
+      "checksum_sha256": "d114332b29a730c309b4994707e6e4c466c19cc4b97e43be6173bf5c86f78e55",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "رائد بن صبري بن أبي علفة | الرياض - السعودية | 1417هـ - 1996م | دار العاصمة للنشر والتوزيع"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1182IbnIsmacilSancani.ThamaratNazar.Shamela0005983-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1182IbnIsmacilSancani/1182IbnIsmacilSancani.ThamaratNazar/1182IbnIsmacilSancani.ThamaratNazar.Shamela0005983-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1182/1182IbnIsmacilSancani.ThamaratNazar.Shamela0005983-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1182IbnIsmacilSancani/1182IbnIsmacilSancani.ThamaratNazar/1182IbnIsmacilSancani.ThamaratNazar.Shamela0005983-ara1",
+      "size_bytes": 120548,
+      "checksum_sha256": "88d63678cba756c7443473bebbec9fd8f94cd1277ced5e183b25504d99210140",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "رائد بن صبري بن أبي علفة | دار العاصمة للنشر والتوزيع - الرياض - السعودية"
+    }
+  ]
+}

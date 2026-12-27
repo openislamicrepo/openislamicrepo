@@ -1,0 +1,97 @@
+{
+  "id": "oir-006206",
+  "slug": "1104-ibn-hasan-hurr-amili-wasail-shia",
+  "title": {
+    "canonical": "Wasail Shia",
+    "ar": "وسائل الشيعة (الإسلامية)"
+  },
+  "author": {
+    "canonical": "Ibn Hasan Hurr Amili",
+    "ar": "الحر العاملي"
+  },
+  "aliases": [
+    "وسائل الشيعة (آل البيت)"
+  ],
+  "author_death_hijri": 1104,
+  "author_death_ce": 1693,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1104IbnHasanHurrCamili.WasailShica.Shia001217Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1104IbnHasanHurrCamili/1104IbnHasanHurrCamili.WasailShica/1104IbnHasanHurrCamili.WasailShica.Shia001217Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1104/1104IbnHasanHurrCamili.WasailShica.Shia001217Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1104IbnHasanHurrCamili/1104IbnHasanHurrCamili.WasailShica/1104IbnHasanHurrCamili.WasailShica.Shia001217Vols-ara1",
+      "size_bytes": 21815257,
+      "checksum_sha256": "1cdd4d036082603ba7b432304fe0ec3ed163be934469d94b46df5bfd23c740b8",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "تحقيق وتصحيح وتذييل : الشيخ عبد الرحيم الرباني الشيرازي | 1403 - 1983 م"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1104IbnHasanHurrCamili.WasailShica.Shia001187Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1104IbnHasanHurrCamili/1104IbnHasanHurrCamili.WasailShica/1104IbnHasanHurrCamili.WasailShica.Shia001187Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1104/1104IbnHasanHurrCamili.WasailShica.Shia001187Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1104IbnHasanHurrCamili/1104IbnHasanHurrCamili.WasailShica/1104IbnHasanHurrCamili.WasailShica.Shia001187Vols-ara1",
+      "size_bytes": 34219098,
+      "checksum_sha256": "8379540f1e93b3e410e5e38c31769e6fd62b4841a08c1d7b038633984f45a9be",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مؤسسة آل البيت عليهم السلام لإحياء التراث | 1414"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1104IbnHasanHurrCamili.WasailShica.Zaydiyya0000248-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1104IbnHasanHurrCamili/1104IbnHasanHurrCamili.WasailShica/1104IbnHasanHurrCamili.WasailShica.Zaydiyya0000248-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1104/1104IbnHasanHurrCamili.WasailShica.Zaydiyya0000248-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1104IbnHasanHurrCamili/1104IbnHasanHurrCamili.WasailShica/1104IbnHasanHurrCamili.WasailShica.Zaydiyya0000248-ara1",
+      "size_bytes": 29300959,
+      "checksum_sha256": "5d7db50444cae13baca9728555a2ba8f58e69108e7c258b6d73d885592b68cfd",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "تحقيق مؤسسة آل البيت عليهم السلام لإحياء التراث"
+    }
+  ]
+}

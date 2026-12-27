@@ -1,0 +1,71 @@
+{
+  "id": "oir-006650",
+  "slug": "1281-murtada-ansari-tahara",
+  "title": {
+    "canonical": "Tahara",
+    "ar": "كتاب الطهارة"
+  },
+  "author": {
+    "canonical": "Murtada Ansari",
+    "ar": "الشيخ الأنصاري"
+  },
+  "aliases": [],
+  "author_death_hijri": 1281,
+  "author_death_ce": 1864,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1281MurtadaAnsari.Tahara.Shia000372Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1281MurtadaAnsari/1281MurtadaAnsari.Tahara/1281MurtadaAnsari.Tahara.Shia000372Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1281/1281MurtadaAnsari.Tahara.Shia000372Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1281MurtadaAnsari/1281MurtadaAnsari.Tahara/1281MurtadaAnsari.Tahara.Shia000372Vols-ara1",
+      "size_bytes": 1691037,
+      "checksum_sha256": "fa38bbecfac08df52c85e9355053dadb5756867e9d1b7e53365d10a98432d3db",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "تحقيق : لجنة تحقيق تراث الشيخ الأعظم | 1415"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1281MurtadaAnsari.Tahara.Shia000374Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1281MurtadaAnsari/1281MurtadaAnsari.Tahara/1281MurtadaAnsari.Tahara.Shia000374Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1281/1281MurtadaAnsari.Tahara.Shia000374Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1281MurtadaAnsari/1281MurtadaAnsari.Tahara/1281MurtadaAnsari.Tahara.Shia000374Vols-ara1",
+      "size_bytes": 5342728,
+      "checksum_sha256": "93c644e515741e6e379e8794c9299fe2c2c4417e72b61dffb6098aa5eb1d3be1",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

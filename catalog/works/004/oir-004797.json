@@ -1,0 +1,49 @@
+{
+  "id": "oir-004797",
+  "slug": "0786-shams-din-kirmani-kawakib",
+  "title": {
+    "canonical": "Kawakib",
+    "ar": "الكواكب الدراري في شرح صحيح البخاري"
+  },
+  "author": {
+    "canonical": "Shams Din Kirmani",
+    "ar": "الكرماني، شمس الدين"
+  },
+  "aliases": [],
+  "author_death_hijri": 786,
+  "author_death_ce": 1384,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith-commentary",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0786ShamsDinKirmani.Kawakib.Sham19Y0013605-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0786ShamsDinKirmani/0786ShamsDinKirmani.Kawakib/0786ShamsDinKirmani.Kawakib.Sham19Y0013605-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0786/0786ShamsDinKirmani.Kawakib.Sham19Y0013605-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0786ShamsDinKirmani/0786ShamsDinKirmani.Kawakib/0786ShamsDinKirmani.Kawakib.Sham19Y0013605-ara1",
+      "size_bytes": 14823444,
+      "checksum_sha256": "b7e1714ef2a35539aa9da2a30c8945d099c09ece475eac7ca309de9cfa004ca6",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دار إحياء التراث العربي، بيروت-لبنان"
+    }
+  ]
+}

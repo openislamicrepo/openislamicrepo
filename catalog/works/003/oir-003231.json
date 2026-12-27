@@ -1,0 +1,49 @@
+{
+  "id": "oir-003231",
+  "slug": "0596-nizami-makhzan-asrar",
+  "title": {
+    "canonical": "Makhzan Asrar",
+    "fa": "مخزن الأسرار"
+  },
+  "author": {
+    "canonical": "Nizami Ganjawi",
+    "fa": "نظامي گنجوي"
+  },
+  "aliases": [],
+  "author_death_hijri": 596,
+  "author_death_ce": 1200,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0596Nizami.MakhzanAsrar.PDL00025-per1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0596Nizami/0596Nizami.MakhzanAsrar/0596Nizami.MakhzanAsrar.PDL00025-per1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0596/0596Nizami.MakhzanAsrar.PDL00025-per1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0596Nizami/0596Nizami.MakhzanAsrar/0596Nizami.MakhzanAsrar.PDL00025-per1",
+      "size_bytes": 221158,
+      "checksum_sha256": "5981fe4021b9a52b058ef28cb0e7a5b44df7ea3655a730ec5420ca41c3f9cf63",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://ganjoor.net/nezami/makhzanolasrar/"
+    }
+  ]
+}

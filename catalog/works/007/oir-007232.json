@@ -1,0 +1,49 @@
+{
+  "id": "oir-007232",
+  "slug": "1356-mustafa-sadiq-rafii-tarikh-adab-arab",
+  "title": {
+    "canonical": "Tarikh Adab Arab",
+    "ar": "تاريخ آداب العرب"
+  },
+  "author": {
+    "canonical": "Mustafa Sadiq Rafii",
+    "ar": "مصطفى صادق بن عبد الرزاق بن سعيد بن أحمد بن عبد القادر الرافعي"
+  },
+  "aliases": [],
+  "author_death_hijri": 1356,
+  "author_death_ce": 1937,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1356MustafaSadiqRafici.TarikhAdabCarab.Shamela0010548-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1356MustafaSadiqRafici/1356MustafaSadiqRafici.TarikhAdabCarab/1356MustafaSadiqRafici.TarikhAdabCarab.Shamela0010548-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1356/1356MustafaSadiqRafici.TarikhAdabCarab.Shamela0010548-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1356MustafaSadiqRafici/1356MustafaSadiqRafici.TarikhAdabCarab/1356MustafaSadiqRafici.TarikhAdabCarab.Shamela0010548-ara1",
+      "size_bytes": 2533934,
+      "checksum_sha256": "372da3ee34e69df9fe2c3823fbac68f40dee0dd946299449cebd5c7ecaefde40",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دار الكتاب العربي"
+    }
+  ]
+}

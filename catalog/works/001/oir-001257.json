@@ -1,0 +1,49 @@
+{
+  "id": "oir-001257",
+  "slug": "0335-suli-akhbar-shuara",
+  "title": {
+    "canonical": "Akhbar Shuara",
+    "ar": "كتاب الأوراق"
+  },
+  "author": {
+    "canonical": "al-Suli",
+    "ar": "الصولي"
+  },
+  "aliases": [],
+  "author_death_hijri": 335,
+  "author_death_ce": 947,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0335Suli.AkhbarShucara.Shamela0010532BK1-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0335Suli/0335Suli.AkhbarShucara/0335Suli.AkhbarShucara.Shamela0010532BK1-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0335/0335Suli.AkhbarShucara.Shamela0010532BK1-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0335Suli/0335Suli.AkhbarShucara/0335Suli.AkhbarShucara.Shamela0010532BK1-ara1.completed",
+      "size_bytes": 432417,
+      "checksum_sha256": "3b1be6309f7881fe40afd7787cf1062ad9247a1afa235c3af89412d52a3ef677",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://worldcat.org/title/956981856 | 1425 هـ | شركة أمل، القاهرة"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "id": "oir-000401",
+  "slug": "0235-ibn-abi-shayba-musnad",
+  "title": {
+    "canonical": "Musnad",
+    "ar": "مسند ابن أبي شيبة"
+  },
+  "author": {
+    "canonical": "Abu Bakr ibn Abi Shayba",
+    "ar": "أبو بكر بن أبي شيبة",
+    "tr": "İbn Ebî Şeybe"
+  },
+  "aliases": [],
+  "author_death_hijri": 235,
+  "author_death_ce": 849,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0235IbnAbiShayba.Musnad.JK007049-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0235IbnAbiShayba/0235IbnAbiShayba.Musnad/0235IbnAbiShayba.Musnad.JK007049-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0235/0235IbnAbiShayba.Musnad.JK007049-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0235IbnAbiShayba/0235IbnAbiShayba.Musnad/0235IbnAbiShayba.Musnad.JK007049-ara1",
+      "size_bytes": 665278,
+      "checksum_sha256": "037297eb8c625daf19890b6e8dff27eca6019816b68cc5ecd1f521eb9a0d30ce",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عادل بن يوسف العزازي و أحمد بن فريد المزيدي | الرياض | 1997م | دار الوطن"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0235IbnAbiShayba.Musnad.Shamela0013155-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0235IbnAbiShayba/0235IbnAbiShayba.Musnad/0235IbnAbiShayba.Musnad.Shamela0013155-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0235/0235IbnAbiShayba.Musnad.Shamela0013155-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0235IbnAbiShayba/0235IbnAbiShayba.Musnad/0235IbnAbiShayba.Musnad.Shamela0013155-ara1",
+      "size_bytes": 620976,
+      "checksum_sha256": "83733a9e31ec48bf5d3bcee0819540fc3b354400a90eeb944af247d86ef553b8",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عادل بن يوسف العزازي و أحمد بن فريد المزيدي | دار الوطن - الرياض"
+    }
+  ]
+}

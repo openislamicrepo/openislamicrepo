@@ -1,0 +1,48 @@
+{
+  "id": "oir-004808",
+  "slug": "0792-abu-sakin-amir-shammakhi-matn-diyanat",
+  "title": {
+    "canonical": "Matn Diyanat",
+    "ar": "متن الديانات لعامر الشماخي"
+  },
+  "author": {
+    "canonical": "Abu Sakin Amir al-Shammakhi",
+    "ar": "أبو سكين عامر الشماخي"
+  },
+  "aliases": [],
+  "author_death_hijri": 792,
+  "author_death_ce": 1390,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0792AbuSakinCamirShammakhi.MatnDiyanat.ShamIbadiyya0000056-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0792AbuSakinCamirShammakhi/0792AbuSakinCamirShammakhi.MatnDiyanat/0792AbuSakinCamirShammakhi.MatnDiyanat.ShamIbadiyya0000056-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0792/0792AbuSakinCamirShammakhi.MatnDiyanat.ShamIbadiyya0000056-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0792AbuSakinCamirShammakhi/0792AbuSakinCamirShammakhi.MatnDiyanat/0792AbuSakinCamirShammakhi.MatnDiyanat.ShamIbadiyya0000056-ara1",
+      "size_bytes": 9487,
+      "checksum_sha256": "6b7b747f359fdd7e58f0082327c9469892d788767860a8da9fbb28ebcd4bff3b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

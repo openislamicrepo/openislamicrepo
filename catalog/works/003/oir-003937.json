@@ -1,0 +1,49 @@
+{
+  "id": "oir-003937",
+  "slug": "0685-nasir-din-baydawi-matn-minhaj-wusul",
+  "title": {
+    "canonical": "Matn Minhaj Wusul",
+    "ar": "متن منهاج الوصول إلى علم الأصول"
+  },
+  "author": {
+    "canonical": "Nasir al-Din al-Baydawi",
+    "ar": "ناصر الدين البيضاوي",
+    "tr": "Kâdî Beyzâvî"
+  },
+  "aliases": [],
+  "author_death_hijri": 685,
+  "author_death_ce": 1286,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0685NasirDinBaydawi.MatnMinhajWusul.ShamAY0037597-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0685NasirDinBaydawi/0685NasirDinBaydawi.MatnMinhajWusul/0685NasirDinBaydawi.MatnMinhajWusul.ShamAY0037597-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0685/0685NasirDinBaydawi.MatnMinhajWusul.ShamAY0037597-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0685NasirDinBaydawi/0685NasirDinBaydawi.MatnMinhajWusul/0685NasirDinBaydawi.MatnMinhajWusul.ShamAY0037597-ara1",
+      "size_bytes": 149552,
+      "checksum_sha256": "a38aab7f2dada81d97fc03982a57e91c9866ac6138bfb0ef10c5414f5ed92257",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

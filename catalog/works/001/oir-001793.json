@@ -1,0 +1,73 @@
+{
+  "id": "oir-001793",
+  "slug": "0395-ibn-manda-muhammad-tawhid",
+  "title": {
+    "canonical": "Tawhid",
+    "ar": "التوحيد ومعرفة أسماء الله عز وجل وصفاته على الاتفاق والتفرد لابن منده"
+  },
+  "author": {
+    "canonical": "Ibn Manda Muhammad",
+    "ar": "أبو عبد الله محمد بن إسحاق بن محمد بن يحيى بن منده العبدي"
+  },
+  "aliases": [
+    "التوحيد لابن منده"
+  ],
+  "author_death_hijri": 395,
+  "author_death_ce": 1005,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0395IbnMandaMuhammad.Tawhid.Shamela0008210-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0395IbnMandaMuhammad/0395IbnMandaMuhammad.Tawhid/0395IbnMandaMuhammad.Tawhid.Shamela0008210-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0395/0395IbnMandaMuhammad.Tawhid.Shamela0008210-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0395IbnMandaMuhammad/0395IbnMandaMuhammad.Tawhid/0395IbnMandaMuhammad.Tawhid.Shamela0008210-ara1",
+      "size_bytes": 387757,
+      "checksum_sha256": "bdbfb2bb68545a328674283e28873d6f57804e477571abb40425b72eb6480f67",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الدكتور علي بن محمد ناصر الفقيهي الأستاذ المشارك في قسم الدراسات العليا بالجامعة الإسلامية بالمدينة المنورة | مكتبة العلوم والحكم، المدينة المنورة، دار العلوم والحكم، سوريا"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0395IbnMandaMuhammad.Tawhid.JK011329-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0395IbnMandaMuhammad/0395IbnMandaMuhammad.Tawhid/0395IbnMandaMuhammad.Tawhid.JK011329-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0395/0395IbnMandaMuhammad.Tawhid.JK011329-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0395IbnMandaMuhammad/0395IbnMandaMuhammad.Tawhid/0395IbnMandaMuhammad.Tawhid.JK011329-ara1",
+      "size_bytes": 402311,
+      "checksum_sha256": "880735ae230dffb0a7c0b47221d935228e944b0064fbbd7651f4ecded687befc",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

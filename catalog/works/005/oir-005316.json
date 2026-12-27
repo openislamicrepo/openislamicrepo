@@ -1,0 +1,72 @@
+{
+  "id": "oir-005316",
+  "slug": "0879-ibn-qutlubugha-taj-tarajim",
+  "title": {
+    "canonical": "Taj Tarajim",
+    "ar": "تاج التراجم"
+  },
+  "author": {
+    "canonical": "Ibn Qutlubugha",
+    "ar": "ابن قطلوبغا"
+  },
+  "aliases": [],
+  "author_death_hijri": 879,
+  "author_death_ce": 1474,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0879IbnQutlubugha.TajTarajim.Shamela0010925-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0879IbnQutlubugha/0879IbnQutlubugha.TajTarajim/0879IbnQutlubugha.TajTarajim.Shamela0010925-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0879/0879IbnQutlubugha.TajTarajim.Shamela0010925-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0879IbnQutlubugha/0879IbnQutlubugha.TajTarajim/0879IbnQutlubugha.TajTarajim.Shamela0010925-ara1.mARkdown",
+      "size_bytes": 254177,
+      "checksum_sha256": "875ba168e67292c7900daa875148caca7545483364249293b9e108c49f18f8e7",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/745209930 | محمد خير رمضان يوسف | دار القلم - دمشق"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0879IbnQutlubugha.TajTarajim.JK009243-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0879IbnQutlubugha/0879IbnQutlubugha.TajTarajim/0879IbnQutlubugha.TajTarajim.JK009243-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0879/0879IbnQutlubugha.TajTarajim.JK009243-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0879IbnQutlubugha/0879IbnQutlubugha.TajTarajim/0879IbnQutlubugha.TajTarajim.JK009243-ara1",
+      "size_bytes": 246710,
+      "checksum_sha256": "900afd0d19d5854e3304dc9661cc5d963d9c969cbd7eb2fe0a758b0c335ad71f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد خير رمضان يوسف | دمشق / سوريا | 1413هـ- 1992م | دار القلم"
+    }
+  ]
+}

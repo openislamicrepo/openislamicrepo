@@ -1,0 +1,49 @@
+{
+  "id": "oir-000229",
+  "slug": "0170-rabi-ibn-habib-azdi-jami-sahih",
+  "title": {
+    "canonical": "Jami Sahih",
+    "ar": "الجامع الصحيح مسند الإمام الربيع بن حبيب"
+  },
+  "author": {
+    "canonical": "Rabi Ibn Habib Azdi",
+    "ar": "الربيع بن حبيب بن عمر الأزدي البصري"
+  },
+  "aliases": [],
+  "author_death_hijri": 170,
+  "author_death_ce": 787,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0170RabicIbnHabibAzdi.JamicSahih.ShamIbadiyya0000155-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0170RabicIbnHabibAzdi/0170RabicIbnHabibAzdi.JamicSahih/0170RabicIbnHabibAzdi.JamicSahih.ShamIbadiyya0000155-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0170/0170RabicIbnHabibAzdi.JamicSahih.ShamIbadiyya0000155-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0170RabicIbnHabibAzdi/0170RabicIbnHabibAzdi.JamicSahih/0170RabicIbnHabibAzdi.JamicSahih.ShamIbadiyya0000155-ara1",
+      "size_bytes": 481681,
+      "checksum_sha256": "074e0b137e7056feda4a6786d0ee272fa5bbb342e58589f8083303b470548b08",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دار الفتح للطباعة والنشر، بيروت، ومكتبة الاستقامة، روي، مسقط- سلطنة عمان"
+    }
+  ]
+}

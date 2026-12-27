@@ -1,0 +1,49 @@
+{
+  "id": "oir-000825",
+  "slug": "0286-abu-said-kharraz-kitab-sidq",
+  "title": {
+    "canonical": "Kitab Sidq",
+    "ar": "كتاب الصدق"
+  },
+  "author": {
+    "canonical": "Ahmad ibn Isa al-Kharraz",
+    "ar": "أحمد بن عيسى الخراز"
+  },
+  "aliases": [],
+  "author_death_hijri": 286,
+  "author_death_ce": 899,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0286AbuSacidKharraz.KitabSidq.AOCP20251104006-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0286AbuSacidKharraz/0286AbuSacidKharraz.KitabSidq/0286AbuSacidKharraz.KitabSidq.AOCP20251104006-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0286/0286AbuSacidKharraz.KitabSidq.AOCP20251104006-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0286AbuSacidKharraz/0286AbuSacidKharraz.KitabSidq/0286AbuSacidKharraz.KitabSidq.AOCP20251104006-ara1",
+      "size_bytes": 137921,
+      "checksum_sha256": "f6ce7eee3cca408837ff47651e52fa00c868dc00f8c8b513632aac70439d7357",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "uncorrected_ocr": true
+    }
+  ]
+}

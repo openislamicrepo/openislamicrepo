@@ -1,0 +1,49 @@
+{
+  "id": "oir-000962",
+  "slug": "0300-qusta-ibn-luqa-ibsiqlaus-fi-matali",
+  "title": {
+    "canonical": "Ibsiqlaus Fi Matali",
+    "ar": "كتاب فلوطارخس في الأراء الطبيعية اللتي تقول بها الحكماء"
+  },
+  "author": {
+    "canonical": "Qusta ibn Luqa",
+    "ar": "قسطا بن لوقا"
+  },
+  "aliases": [],
+  "author_death_hijri": 300,
+  "author_death_ce": 913,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "science",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0300QustaIbnLuqa.IbsiqlausFiMatalic.GRAR000055-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0300QustaIbnLuqa/0300QustaIbnLuqa.IbsiqlausFiMatalic/0300QustaIbnLuqa.IbsiqlausFiMatalic.GRAR000055-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0300/0300QustaIbnLuqa.IbsiqlausFiMatalic.GRAR000055-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0300QustaIbnLuqa/0300QustaIbnLuqa.IbsiqlausFiMatalic/0300QustaIbnLuqa.IbsiqlausFiMatalic.GRAR000055-ara1",
+      "size_bytes": 18655,
+      "checksum_sha256": "0aabc12331e5b445dc6318281b4ea655bdf3817baa20518b0c38165636681eca",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/246227108 | https://www.graeco-arabic-studies.org/single-text/text/de-falco-86.html"
+    }
+  ]
+}

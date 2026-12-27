@@ -1,0 +1,70 @@
+{
+  "id": "oir-005736",
+  "slug": "0953-ibn-tulun-fass-khawatim",
+  "title": {
+    "canonical": "Fass Khawatim",
+    "ar": "فص الخواتم فيما قيل في الولائم"
+  },
+  "author": {
+    "canonical": "Ibn Tulun",
+    "ar": "ابن طولون"
+  },
+  "aliases": [],
+  "author_death_hijri": 953,
+  "author_death_ce": 1546,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0953IbnTulun.FassKhawatim.JK010656-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0953IbnTulun/0953IbnTulun.FassKhawatim/0953IbnTulun.FassKhawatim.JK010656-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0953/0953IbnTulun.FassKhawatim.JK010656-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0953IbnTulun/0953IbnTulun.FassKhawatim/0953IbnTulun.FassKhawatim.JK010656-ara1",
+      "size_bytes": 159073,
+      "checksum_sha256": "aaa2aa4faaa4bd662a7fb973d0817eda51688feab72d005fd7589f966c2a79c9",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0953IbnTulun.FassKhawatim.Shamela0000656-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0953IbnTulun/0953IbnTulun.FassKhawatim/0953IbnTulun.FassKhawatim.Shamela0000656-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0953/0953IbnTulun.FassKhawatim.Shamela0000656-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0953IbnTulun/0953IbnTulun.FassKhawatim/0953IbnTulun.FassKhawatim.Shamela0000656-ara1",
+      "size_bytes": 159507,
+      "checksum_sha256": "7f1526a1a236d71180cd95f182dbbbcdccc1e41b0f13211054d7c9b90408f17e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

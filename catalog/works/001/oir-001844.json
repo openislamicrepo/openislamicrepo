@@ -1,0 +1,49 @@
+{
+  "id": "oir-001844",
+  "slug": "0401-ibn-sabur-zayyat-tibb-aimma",
+  "title": {
+    "canonical": "Tibb Aimma",
+    "ar": "طب الأئمة"
+  },
+  "author": {
+    "canonical": "Ibn Sabur Zayyat",
+    "ar": "ابن سابور الزيات"
+  },
+  "aliases": [],
+  "author_death_hijri": 401,
+  "author_death_ce": 1011,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "science",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0401IbnSaburZayyat.TibbAimma.Shia001288-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0401IbnSaburZayyat/0401IbnSaburZayyat.TibbAimma/0401IbnSaburZayyat.TibbAimma.Shia001288-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0401/0401IbnSaburZayyat.TibbAimma.Shia001288-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0401IbnSaburZayyat/0401IbnSaburZayyat.TibbAimma/0401IbnSaburZayyat.TibbAimma.Shia001288-ara1",
+      "size_bytes": 305353,
+      "checksum_sha256": "97b6940e44ccb8d95f1979c4e3ff4a7f615e29758598e2f75dfafcc45f98e665",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "1411 - 1370 ش"
+    }
+  ]
+}

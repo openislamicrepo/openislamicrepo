@@ -1,0 +1,48 @@
+{
+  "id": "oir-006800",
+  "slug": "1310-ali-mubarak-hayati",
+  "title": {
+    "canonical": "Hayati",
+    "ar": "حياتي"
+  },
+  "author": {
+    "canonical": "Ali Mubarak",
+    "ar": "علي مبارك"
+  },
+  "aliases": [],
+  "author_death_hijri": 1310,
+  "author_death_ce": 1893,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1310CaliMubarak.Hayati.Hindawi090971751-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1310CaliMubarak/1310CaliMubarak.Hayati/1310CaliMubarak.Hayati.Hindawi090971751-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1310/1310CaliMubarak.Hayati.Hindawi090971751-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1310CaliMubarak/1310CaliMubarak.Hayati/1310CaliMubarak.Hayati.Hindawi090971751-ara1",
+      "size_bytes": 169107,
+      "checksum_sha256": "8eee3d398d0a78cb5abd1ee6f8ef2766951462d90d8ad37ad18e18b9c8fc9ec1",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

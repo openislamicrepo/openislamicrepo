@@ -1,0 +1,74 @@
+{
+  "id": "oir-002177",
+  "slug": "0436-sharif-murtada-dharia",
+  "title": {
+    "canonical": "Dharia",
+    "ar": "الذريعة إلى أصول الشريعة"
+  },
+  "author": {
+    "canonical": "al-Sharif al-Murtada",
+    "ar": "الشريف المرتضى"
+  },
+  "aliases": [
+    "الذريعة (أصول فقه)"
+  ],
+  "author_death_hijri": 436,
+  "author_death_ce": 1045,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0436SharifMurtada.Dharica.Masaha003448Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0436SharifMurtada/0436SharifMurtada.Dharica/0436SharifMurtada.Dharica.Masaha003448Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0436/0436SharifMurtada.Dharica.Masaha003448Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0436SharifMurtada/0436SharifMurtada.Dharica/0436SharifMurtada.Dharica.Masaha003448Vols-ara1",
+      "size_bytes": 1060235,
+      "checksum_sha256": "90488a1a16c4072351b6a56f80c4a2f774c8e99a9c244fb507cc1eae8d1ac591",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "جامعة طهران، مؤسسة النشر والطباعة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0436SharifMurtada.Dharica.Shia002746Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0436SharifMurtada/0436SharifMurtada.Dharica/0436SharifMurtada.Dharica.Shia002746Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0436/0436SharifMurtada.Dharica.Shia002746Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0436SharifMurtada/0436SharifMurtada.Dharica/0436SharifMurtada.Dharica.Shia002746Vols-ara1",
+      "size_bytes": 1126317,
+      "checksum_sha256": "086ca0da44f00246a6bcdd0479e4be4bbd6b66921bacbb001e57e27e85758bd9",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "تصحيح وتقديم وتعليق : أبو القاسم گرجي | 1346 ش"
+    }
+  ]
+}

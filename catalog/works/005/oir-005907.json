@@ -1,0 +1,72 @@
+{
+  "id": "oir-005907",
+  "slug": "1004-shams-din-ramli-nihayat-muhtaj",
+  "title": {
+    "canonical": "Nihayat Muhtaj",
+    "ar": "نهاية المحتاج إلى شرح المنهاج"
+  },
+  "author": {
+    "canonical": "Shams Din Ramli",
+    "ar": "شمس الدين محمد بن أبي العباس أحمد بن حمزة شهاب الدين الرملي"
+  },
+  "aliases": [],
+  "author_death_hijri": 1004,
+  "author_death_ce": 1596,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1004ShamsDinRamli.NihayatMuhtaj.JK007135-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1004ShamsDinRamli/1004ShamsDinRamli.NihayatMuhtaj/1004ShamsDinRamli.NihayatMuhtaj.JK007135-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1004/1004ShamsDinRamli.NihayatMuhtaj.JK007135-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1004ShamsDinRamli/1004ShamsDinRamli.NihayatMuhtaj/1004ShamsDinRamli.NihayatMuhtaj.JK007135-ara1",
+      "size_bytes": 9548886,
+      "checksum_sha256": "0f1f53a444770acec5a56450af8ff1faee5aef9fc8738da66fb72ee6fb8c94cc",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "بيروت | 1404هـ - 1984م. | دار الفكر للطباعة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1004ShamsDinRamli.NihayatMuhtaj.Shamela0003565-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1004ShamsDinRamli/1004ShamsDinRamli.NihayatMuhtaj/1004ShamsDinRamli.NihayatMuhtaj.Shamela0003565-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1004/1004ShamsDinRamli.NihayatMuhtaj.Shamela0003565-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1004ShamsDinRamli/1004ShamsDinRamli.NihayatMuhtaj/1004ShamsDinRamli.NihayatMuhtaj.Shamela0003565-ara1",
+      "size_bytes": 22294315,
+      "checksum_sha256": "1e45953acc92149450f1e0b59fb3cba0bee1d721abab80072b6c208ffb46c0c7",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دار الفكر، بيروت"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "oir-004079",
+  "slug": "0711-hussam-din-sighnaqi-kafi",
+  "title": {
+    "canonical": "Kafi",
+    "ar": "الكافي شرح البزودي"
+  },
+  "author": {
+    "canonical": "Hussam Din Sighnaqi",
+    "ar": "الحسين بن علي بن حجاج بن علي، حسام الدين السغناقي"
+  },
+  "aliases": [],
+  "author_death_hijri": 711,
+  "author_death_ce": 1311,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0711HussamDinSighnaqi.Kafi.Sham19Y0016526-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0711HussamDinSighnaqi/0711HussamDinSighnaqi.Kafi/0711HussamDinSighnaqi.Kafi.Sham19Y0016526-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0711/0711HussamDinSighnaqi.Kafi.Sham19Y0016526-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0711HussamDinSighnaqi/0711HussamDinSighnaqi.Kafi/0711HussamDinSighnaqi.Kafi.Sham19Y0016526-ara1",
+      "size_bytes": 2976710,
+      "checksum_sha256": "129b23c49d085226d97eae8e693b76d3817ea0e871be615851f922b23c2a5cf3",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "فخر الدين سيد محمد قانت (رسالة دكتوراه) | الأولى، 1422 ه - 2001 م | مكتبة الرشد للنشر والتوزيع"
+    }
+  ]
+}

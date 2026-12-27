@@ -1,0 +1,48 @@
+{
+  "id": "oir-005851",
+  "slug": "0979-shihab-din-tibi-mufid-fi-tajrid",
+  "title": {
+    "canonical": "Mufid Fi Tajrid",
+    "ar": "منظومة: \"المفيد في التجويد\""
+  },
+  "author": {
+    "canonical": "Shihab Din Tibi",
+    "ar": "شهاب الدين الطيبي"
+  },
+  "aliases": [],
+  "author_death_hijri": 979,
+  "author_death_ce": 1571,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "ulum-al-quran",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0979ShihabDinTibi.MufidFiTajrid.ShamAY0036792-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0979ShihabDinTibi/0979ShihabDinTibi.MufidFiTajrid/0979ShihabDinTibi.MufidFiTajrid.ShamAY0036792-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0979/0979ShihabDinTibi.MufidFiTajrid.ShamAY0036792-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0979ShihabDinTibi/0979ShihabDinTibi.MufidFiTajrid/0979ShihabDinTibi.MufidFiTajrid.ShamAY0036792-ara1",
+      "size_bytes": 30769,
+      "checksum_sha256": "1dc288e40eb5d01456994ad646e3651f98ed744d1d6b61aefb4948aaffe56def",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

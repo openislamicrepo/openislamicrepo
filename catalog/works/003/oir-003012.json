@@ -1,0 +1,95 @@
+{
+  "id": "oir-003012",
+  "slug": "0566-mutawakkil-ahmad-usul-ahkam",
+  "title": {
+    "canonical": "Usul Ahkam",
+    "ar": "الأصول المراجع"
+  },
+  "author": {
+    "canonical": "al-Mutawakkil Ahmad",
+    "ar": "المتوكل أحمد"
+  },
+  "aliases": [
+    "أصول الأحكام في الحلال والحرام"
+  ],
+  "author_death_hijri": 566,
+  "author_death_ce": 1171,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0566MutawakkilAhmad.UsulAhkam.Zaydiyya0000390Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0566MutawakkilAhmad/0566MutawakkilAhmad.UsulAhkam/0566MutawakkilAhmad.UsulAhkam.Zaydiyya0000390Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0566/0566MutawakkilAhmad.UsulAhkam.Zaydiyya0000390Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0566MutawakkilAhmad/0566MutawakkilAhmad.UsulAhkam/0566MutawakkilAhmad.UsulAhkam.Zaydiyya0000390Vols-ara1",
+      "size_bytes": 1930138,
+      "checksum_sha256": "406d3cbb199ea084c48514df01667cb8f7b2eb2996feb07e3d92ef4c2e9a158a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0566MutawakkilAhmad.UsulAhkam.Zaydiyya0000010-ara2",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0566MutawakkilAhmad/0566MutawakkilAhmad.UsulAhkam/0566MutawakkilAhmad.UsulAhkam.Zaydiyya0000010-ara2",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0566/0566MutawakkilAhmad.UsulAhkam.Zaydiyya0000010-ara2",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0566MutawakkilAhmad/0566MutawakkilAhmad.UsulAhkam/0566MutawakkilAhmad.UsulAhkam.Zaydiyya0000010-ara2",
+      "size_bytes": 2898339,
+      "checksum_sha256": "54d42d87c0b57dff217e9f7707627c0b44f0b3a1b3ca2c0b2e605d87b9a6c756",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مؤسسة الإمام زيد بن علي(ع)الثقافية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0566MutawakkilAhmad.UsulAhkam.Zaydiyya0000357-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0566MutawakkilAhmad/0566MutawakkilAhmad.UsulAhkam/0566MutawakkilAhmad.UsulAhkam.Zaydiyya0000357-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0566/0566MutawakkilAhmad.UsulAhkam.Zaydiyya0000357-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0566MutawakkilAhmad/0566MutawakkilAhmad.UsulAhkam/0566MutawakkilAhmad.UsulAhkam.Zaydiyya0000357-ara1",
+      "size_bytes": 2875392,
+      "checksum_sha256": "aa5f13b6fde158f0a6ddfd44f2edae9c8f5ce7de5503764849c1153e3bd62dcb",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

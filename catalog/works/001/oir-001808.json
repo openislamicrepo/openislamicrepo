@@ -1,0 +1,50 @@
+{
+  "id": "oir-001808",
+  "slug": "0398-maslama-majriti-fasl-laysa-min-kitab",
+  "title": {
+    "canonical": "Fasl laysa min al-Kitab min kalam Maslama ibn Ahmad"
+  },
+  "author": {
+    "canonical": "Maslama al-Majriti",
+    "ar": "مسلمة المجريطي"
+  },
+  "aliases": [
+    "Fasl Laysa Min Kitab"
+  ],
+  "author_death_hijri": 398,
+  "author_death_ce": 1008,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0398MaslamaMajriti.FaslLaysaMinKitab.PAL065900968-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0398MaslamaMajriti/0398MaslamaMajriti.FaslLaysaMinKitab/0398MaslamaMajriti.FaslLaysaMinKitab.PAL065900968-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0398/0398MaslamaMajriti.FaslLaysaMinKitab.PAL065900968-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0398MaslamaMajriti/0398MaslamaMajriti.FaslLaysaMinKitab/0398MaslamaMajriti.FaslLaysaMinKitab.PAL065900968-ara1.completed",
+      "size_bytes": 22634,
+      "checksum_sha256": "fb86375c5e9f86b8e3cb4f024a780977016c661d12e57616945d95fde24f663a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://ptolemaeus.badw.de/ms/659/968/transcription/1 | Paris BnF ar. 4821"
+    }
+  ]
+}

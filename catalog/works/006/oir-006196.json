@@ -1,0 +1,70 @@
+{
+  "id": "oir-006196",
+  "slug": "1102-nur-din-yusi-muhadarat-fi-lugha",
+  "title": {
+    "canonical": "Muhadarat Fi Lugha",
+    "ar": "المحاضرات في اللغة و الأدب"
+  },
+  "author": {
+    "canonical": "Nur Din Yusi",
+    "ar": "الحسن بن مسعود بن محمد، أبو علي، نور الدين اليوسي"
+  },
+  "aliases": [],
+  "author_death_hijri": 1102,
+  "author_death_ce": 1691,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1102NurDinYusi.MuhadaratFiLugha.JK010473-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1102NurDinYusi/1102NurDinYusi.MuhadaratFiLugha/1102NurDinYusi.MuhadaratFiLugha.JK010473-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1102/1102NurDinYusi.MuhadaratFiLugha.JK010473-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1102NurDinYusi/1102NurDinYusi.MuhadaratFiLugha/1102NurDinYusi.MuhadaratFiLugha.JK010473-ara1",
+      "size_bytes": 761133,
+      "checksum_sha256": "0dd3858b26516ff113bc9fb6d546dba84b6c040ce9411c83cdba6684972b6108",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1102NurDinYusi.MuhadaratFiLugha.Shamela0000473-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1102NurDinYusi/1102NurDinYusi.MuhadaratFiLugha/1102NurDinYusi.MuhadaratFiLugha.Shamela0000473-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1102/1102NurDinYusi.MuhadaratFiLugha.Shamela0000473-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1102NurDinYusi/1102NurDinYusi.MuhadaratFiLugha/1102NurDinYusi.MuhadaratFiLugha.Shamela0000473-ara1",
+      "size_bytes": 761980,
+      "checksum_sha256": "3c5797e95b654132196f8a68776166b004006108a4d3ada2025c16e5d695ea0c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

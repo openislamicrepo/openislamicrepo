@@ -1,0 +1,72 @@
+{
+  "id": "oir-000443",
+  "slug": "0243-harith-muhasibi-risalat-mustarshidin",
+  "title": {
+    "canonical": "Risalat Mustarshidin",
+    "ar": "رسالة المسترشدين"
+  },
+  "author": {
+    "canonical": "al-Harith al-Muhasibi",
+    "ar": "الحارث المحاسبي"
+  },
+  "aliases": [],
+  "author_death_hijri": 243,
+  "author_death_ce": 857,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tasawwuf",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0243HarithMuhasibi.RisalatMustarshidin.JK001219-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0243HarithMuhasibi/0243HarithMuhasibi.RisalatMustarshidin/0243HarithMuhasibi.RisalatMustarshidin.JK001219-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0243/0243HarithMuhasibi.RisalatMustarshidin.JK001219-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0243HarithMuhasibi/0243HarithMuhasibi.RisalatMustarshidin/0243HarithMuhasibi.RisalatMustarshidin.JK001219-ara1",
+      "size_bytes": 50837,
+      "checksum_sha256": "5a2748b702481a5c220761a4baf16d95df821e0bb864289ab719e147e0bb63a7",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الفتاح أبو غدة | حلب - سوريا | 1391 - 1971 | مكتب المطبوعات الإسلامية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0243HarithMuhasibi.RisalatMustarshidin.Shamela0006871-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0243HarithMuhasibi/0243HarithMuhasibi.RisalatMustarshidin/0243HarithMuhasibi.RisalatMustarshidin.Shamela0006871-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0243/0243HarithMuhasibi.RisalatMustarshidin.Shamela0006871-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0243HarithMuhasibi/0243HarithMuhasibi.RisalatMustarshidin/0243HarithMuhasibi.RisalatMustarshidin.Shamela0006871-ara1",
+      "size_bytes": 50953,
+      "checksum_sha256": "5038a951555a979bfed452cd10e6451434a99f35cd805a76007470af929ebcfe",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الفتاح أبو غدة | مكتب المطبوعات الإسلامية - حلب - سوريا"
+    }
+  ]
+}

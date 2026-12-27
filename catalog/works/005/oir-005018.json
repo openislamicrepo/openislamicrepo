@@ -1,0 +1,49 @@
+{
+  "id": "oir-005018",
+  "slug": "0826-ibn-iraqi-juz",
+  "title": {
+    "canonical": "Juz",
+    "ar": "جزء منتقى من حديث الحافظ العراقي"
+  },
+  "author": {
+    "canonical": "Ibn al-Iraqi",
+    "ar": "ابن العراقي"
+  },
+  "aliases": [],
+  "author_death_hijri": 826,
+  "author_death_ce": 1423,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0826IbnCiraqi.Juz.ShamAY0035240-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0826IbnCiraqi/0826IbnCiraqi.Juz/0826IbnCiraqi.Juz.ShamAY0035240-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0826/0826IbnCiraqi.Juz.ShamAY0035240-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0826IbnCiraqi/0826IbnCiraqi.Juz/0826IbnCiraqi.Juz.ShamAY0035240-ara1",
+      "size_bytes": 33707,
+      "checksum_sha256": "6038b8d65ed2f554c4d6b1654147daf3bf9cbe3a9b9662fc7daeb0052e2ef63d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "حمدي السلفي"
+    }
+  ]
+}

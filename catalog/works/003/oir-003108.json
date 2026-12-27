@@ -1,0 +1,98 @@
+{
+  "id": "oir-003108",
+  "slug": "0576-abu-tahir-silafi-sualat",
+  "title": {
+    "canonical": "Sualat",
+    "ar": "سؤالات الحافظ السلفي"
+  },
+  "author": {
+    "canonical": "Abu Tahir al-Silafi",
+    "ar": "أبو طاهر السلفي"
+  },
+  "aliases": [
+    "سؤالات أبي طاهر السلفي أبا الكرم خميس بن علي الحوزي",
+    "سؤالات الحافظ السلفي لخميس الحوزي عن جماعة من أهل واسط"
+  ],
+  "author_death_hijri": 576,
+  "author_death_ce": 1180,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0576AbuTahirSilafi.Sualat.JK000610-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0576AbuTahirSilafi/0576AbuTahirSilafi.Sualat/0576AbuTahirSilafi.Sualat.JK000610-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0576/0576AbuTahirSilafi.Sualat.JK000610-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0576AbuTahirSilafi/0576AbuTahirSilafi.Sualat/0576AbuTahirSilafi.Sualat.JK000610-ara1",
+      "size_bytes": 82216,
+      "checksum_sha256": "1c76b57f5fab8a8063fb524b16e9f84f6ab6862d06430c5ea73695dd7a69f684",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مطاع الطرابيثي | دمشق | 1403 | دار الفكر"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0576AbuTahirSilafi.Sualat.ShamAY0034164-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0576AbuTahirSilafi/0576AbuTahirSilafi.Sualat/0576AbuTahirSilafi.Sualat.ShamAY0034164-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0576/0576AbuTahirSilafi.Sualat.ShamAY0034164-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0576AbuTahirSilafi/0576AbuTahirSilafi.Sualat/0576AbuTahirSilafi.Sualat.ShamAY0034164-ara1",
+      "size_bytes": 96576,
+      "checksum_sha256": "b044768d7dca027d87448523a401d3495d58ebaac97866bacc9243a013b8cb21",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أبو عمر محمد بن علي الأزهري | الأولى، 1431 ه - 2010 م | الفاروق الحديثة للطباعة والنشر- القاهرة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0576AbuTahirSilafi.Sualat.Shamela0026209-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0576AbuTahirSilafi/0576AbuTahirSilafi.Sualat/0576AbuTahirSilafi.Sualat.Shamela0026209-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0576/0576AbuTahirSilafi.Sualat.Shamela0026209-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0576AbuTahirSilafi/0576AbuTahirSilafi.Sualat/0576AbuTahirSilafi.Sualat.Shamela0026209-ara1",
+      "size_bytes": 82699,
+      "checksum_sha256": "2cb8517e41b5c568462ea92d482de5ae7dd0d2a64e15a55bed2cbc973ab51aed",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مطاع الطرابيشي | دار الفكر - دمشق"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "oir-000570",
+  "slug": "0255-jahiz-taj-fi-akhlaq",
+  "title": {
+    "canonical": "Taj Fi Akhlaq",
+    "ar": "كتاب التاج في اخلاق الملوك"
+  },
+  "author": {
+    "canonical": "Amr ibn Bahr al-Jahiz",
+    "ar": "عمرو بن بحر الجاحظ",
+    "tr": "Câhiz"
+  },
+  "aliases": [],
+  "author_death_hijri": 255,
+  "author_death_ce": 869,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0255Jahiz.TajFiAkhlaq.Shamela0022623-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0255Jahiz/0255Jahiz.TajFiAkhlaq/0255Jahiz.TajFiAkhlaq.Shamela0022623-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0255/0255Jahiz.TajFiAkhlaq.Shamela0022623-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0255Jahiz/0255Jahiz.TajFiAkhlaq/0255Jahiz.TajFiAkhlaq.Shamela0022623-ara1.mARkdown",
+      "size_bytes": 245833,
+      "checksum_sha256": "5626e47a2b32ab4d1f4ed50617eb0711b7b7ceed893065e76c3642a24a9736d0",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/4770973858 | أحمد زكي باشا | المطبعة الأميرية - القاهرة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0255Jahiz.TajFiAkhlaq.JK010587-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0255Jahiz/0255Jahiz.TajFiAkhlaq/0255Jahiz.TajFiAkhlaq.JK010587-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0255/0255Jahiz.TajFiAkhlaq.JK010587-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0255Jahiz/0255Jahiz.TajFiAkhlaq/0255Jahiz.TajFiAkhlaq.JK010587-ara1",
+      "size_bytes": 243235,
+      "checksum_sha256": "3f1444ebff191cc94bfde68f82f09d64d671a3838facf91869f911e1d72e7e6a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

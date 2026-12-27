@@ -1,0 +1,49 @@
+{
+  "id": "oir-004145",
+  "slug": "0725-anonymous-diwan-hudhaliyyin",
+  "title": {
+    "canonical": "Diwan Hudhaliyyin",
+    "ar": "ديوان الهذليين"
+  },
+  "author": {
+    "canonical": "Anonymous",
+    "ar": "مجموعة من المؤلفين"
+  },
+  "aliases": [],
+  "author_death_hijri": 725,
+  "author_death_ce": 1325,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0725Anonymous.DiwanHudhaliyyin.Sham19Y0017904-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0725Anonymous/0725Anonymous.DiwanHudhaliyyin/0725Anonymous.DiwanHudhaliyyin.Sham19Y0017904-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0725/0725Anonymous.DiwanHudhaliyyin.Sham19Y0017904-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0725Anonymous/0725Anonymous.DiwanHudhaliyyin/0725Anonymous.DiwanHudhaliyyin.Sham19Y0017904-ara1",
+      "size_bytes": 740067,
+      "checksum_sha256": "19fe4d2789f382a6a04f664e5dd936438488eb4a9b9c401b05d762be2ba0cb87",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "1385 ه - 1965 م | الدار القومية للطباعة والنشر، القاهرة - جمهورية مصر العربية"
+    }
+  ]
+}

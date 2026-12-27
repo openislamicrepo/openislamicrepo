@@ -1,0 +1,49 @@
+{
+  "id": "oir-002442",
+  "slug": "0463-ibn-abd-barr-bahjat-majalis",
+  "title": {
+    "canonical": "Bahjat Majalis",
+    "ar": "بهجة المجالس وأنس المجالس"
+  },
+  "author": {
+    "canonical": "Yusuf ibn Abd al-Barr",
+    "ar": "يوسف ابن عبد البر",
+    "tr": "İbn Abdülber en-Nemerî"
+  },
+  "aliases": [],
+  "author_death_hijri": 463,
+  "author_death_ce": 1071,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tasawwuf",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0463IbnCabdBarr.BahjatMajalis.Shamela0000558-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0463IbnCabdBarr/0463IbnCabdBarr.BahjatMajalis/0463IbnCabdBarr.BahjatMajalis.Shamela0000558-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0463/0463IbnCabdBarr.BahjatMajalis.Shamela0000558-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0463IbnCabdBarr/0463IbnCabdBarr.BahjatMajalis/0463IbnCabdBarr.BahjatMajalis.Shamela0000558-ara1",
+      "size_bytes": 1329566,
+      "checksum_sha256": "23167bee938eabd62d37e923bc8d1dd9d8cd152da884ec920181def425efa261",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

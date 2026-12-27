@@ -1,0 +1,72 @@
+{
+  "id": "oir-005010",
+  "slug": "0821-qalqashandi-subh-asha",
+  "title": {
+    "canonical": "Subh Asha",
+    "ar": "صبح الأعشى في صناعة الانشاء"
+  },
+  "author": {
+    "canonical": "al-Qalqashandi",
+    "ar": "القلقشندي، الفزاريو الشافعي"
+  },
+  "aliases": [],
+  "author_death_hijri": 821,
+  "author_death_ce": 1418,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0821Qalqashandi.SubhAcsha.Shamela0009429-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0821Qalqashandi/0821Qalqashandi.SubhAcsha/0821Qalqashandi.SubhAcsha.Shamela0009429-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0821/0821Qalqashandi.SubhAcsha.Shamela0009429-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0821Qalqashandi/0821Qalqashandi.SubhAcsha/0821Qalqashandi.SubhAcsha.Shamela0009429-ara1.mARkdown",
+      "size_bytes": 14615830,
+      "checksum_sha256": "b8a2cc2425f46eae01a59af882ae7c3c925a504f8e1b086726d54409e7293368",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/913831574 | دار الكتب العلمية، بيروت"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0821Qalqashandi.SubhAcsha.JK000958-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0821Qalqashandi/0821Qalqashandi.SubhAcsha/0821Qalqashandi.SubhAcsha.JK000958-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0821/0821Qalqashandi.SubhAcsha.JK000958-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0821Qalqashandi/0821Qalqashandi.SubhAcsha/0821Qalqashandi.SubhAcsha.JK000958-ara1",
+      "size_bytes": 14129746,
+      "checksum_sha256": "75e4a9c118074daba33324d3551ef027d479e55f67bcc996e1febb1e68e3967d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد القادر زكار | دمشق | 1981 | وزارة الثقافة"
+    }
+  ]
+}

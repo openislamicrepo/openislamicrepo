@@ -1,0 +1,74 @@
+{
+  "id": "oir-003924",
+  "slug": "0684-shihab-din-qarafi-sharh-tanqih",
+  "title": {
+    "canonical": "Sharh Tanqih",
+    "ar": "شرح تنقيح الفصول"
+  },
+  "author": {
+    "canonical": "Shihab Din Qarafi",
+    "ar": "أبو العباس شهاب الدين أحمد بن إدريس بن عبد الرحمن المالكي الشهير بالقرافي"
+  },
+  "aliases": [
+    "جزء من شرح تنقيح الفصول في علم الأصول"
+  ],
+  "author_death_hijri": 684,
+  "author_death_ce": 1285,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0684ShihabDinQarafi.SharhTanqih.Shamela0021813-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0684ShihabDinQarafi/0684ShihabDinQarafi.SharhTanqih/0684ShihabDinQarafi.SharhTanqih.Shamela0021813-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0684/0684ShihabDinQarafi.SharhTanqih.Shamela0021813-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0684ShihabDinQarafi/0684ShihabDinQarafi.SharhTanqih/0684ShihabDinQarafi.SharhTanqih.Shamela0021813-ara1",
+      "size_bytes": 1196394,
+      "checksum_sha256": "f57b76a119beb34da1fe87dafa756bfbb1c7bb2f377a4b70aa72618193bb9a44",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "طه عبد الرؤوف سعد | شركة الطباعة الفنية المتحدة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0684ShihabDinQarafi.SharhTanqih.Shamela0009879-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0684ShihabDinQarafi/0684ShihabDinQarafi.SharhTanqih/0684ShihabDinQarafi.SharhTanqih.Shamela0009879-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0684/0684ShihabDinQarafi.SharhTanqih.Shamela0009879-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0684ShihabDinQarafi/0684ShihabDinQarafi.SharhTanqih/0684ShihabDinQarafi.SharhTanqih.Shamela0009879-ara1",
+      "size_bytes": 996303,
+      "checksum_sha256": "77691f6a4bda87ef833cdf303ee84375b44fae76d0b7f989c7c34d088544a705",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "1421 هـ - 2000 م | رسالة علمية، كلية الشريعة - جامعة أم القرى"
+    }
+  ]
+}

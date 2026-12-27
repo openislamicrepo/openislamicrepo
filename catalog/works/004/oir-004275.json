@@ -1,0 +1,50 @@
+{
+  "id": "oir-004275",
+  "slug": "0728-ibn-taymiyya-risala-fi-dukhul-janna",
+  "title": {
+    "canonical": "Risala Fi Dukhul Janna",
+    "ar": "رسالة في دخول الجنة"
+  },
+  "author": {
+    "canonical": "Taqi al-Din ibn Taymiyya",
+    "ar": "تقي الدين ابن تيمية",
+    "tr": "Takıyyüddin İbn Teymiyye"
+  },
+  "aliases": [],
+  "author_death_hijri": 728,
+  "author_death_ce": 1328,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0728IbnTaymiyya.RisalaFiDukhulJanna.JK000858-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0728IbnTaymiyya/0728IbnTaymiyya.RisalaFiDukhulJanna/0728IbnTaymiyya.RisalaFiDukhulJanna.JK000858-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0728/0728IbnTaymiyya.RisalaFiDukhulJanna.JK000858-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0728IbnTaymiyya/0728IbnTaymiyya.RisalaFiDukhulJanna/0728IbnTaymiyya.RisalaFiDukhulJanna.JK000858-ara1",
+      "size_bytes": 14547,
+      "checksum_sha256": "15ca39dc0db25a4db5d6fca2427a4db984d8d0ee0eec48c8d6563f37f468f092",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الرياض | 1410هـ | الإدارة العامة للطبع والترجمة"
+    }
+  ]
+}

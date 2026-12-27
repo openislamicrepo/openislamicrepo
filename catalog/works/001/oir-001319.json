@@ -1,0 +1,73 @@
+{
+  "id": "oir-001319",
+  "slug": "0346-ibn-faris-isbahani-juz",
+  "title": {
+    "canonical": "Juz",
+    "ar": "جزء ابن فارس"
+  },
+  "author": {
+    "canonical": "Ibn Faris Isbahani",
+    "ar": "ابن فارس الأصبهاني"
+  },
+  "aliases": [
+    "جزء فيه ما انتخبه الطبراني لابنه أبي ذر على ابن فارس"
+  ],
+  "author_death_hijri": 346,
+  "author_death_ce": 957,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0346IbnFarisIsbahani.Juz.ShamAY0035224-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0346IbnFarisIsbahani/0346IbnFarisIsbahani.Juz/0346IbnFarisIsbahani.Juz.ShamAY0035224-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0346/0346IbnFarisIsbahani.Juz.ShamAY0035224-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0346IbnFarisIsbahani/0346IbnFarisIsbahani.Juz/0346IbnFarisIsbahani.Juz.ShamAY0035224-ara1",
+      "size_bytes": 16765,
+      "checksum_sha256": "8adde2e2e01d7e85751fbdb0c27ab13e03b4c99231115d248b9b6b50c4dc99db",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "نبيل سعد الدين جرار"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0346IbnFarisIsbahani.Juz.ShamAY0038123-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0346IbnFarisIsbahani/0346IbnFarisIsbahani.Juz/0346IbnFarisIsbahani.Juz.ShamAY0038123-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0346/0346IbnFarisIsbahani.Juz.ShamAY0038123-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0346IbnFarisIsbahani/0346IbnFarisIsbahani.Juz/0346IbnFarisIsbahani.Juz.ShamAY0038123-ara1",
+      "size_bytes": 48807,
+      "checksum_sha256": "2119cb38b3b36da8ac36735649c755d381c1199a890f9baab34da1df1686c88b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

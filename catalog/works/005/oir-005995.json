@@ -1,0 +1,72 @@
+{
+  "id": "oir-005995",
+  "slug": "1031-abd-rauf-munawi-sayyidat-nisa",
+  "title": {
+    "canonical": "Sayyidat Nisa",
+    "ar": "سيدة نساء أهل الجنة فاطمة الزهراء"
+  },
+  "author": {
+    "canonical": "Abd Rauf Munawi",
+    "ar": "زين الدين محمد المدعو بعبد الرؤوف بن تاج العارفين بن علي بن زين العابدين الحدادي ثم المناوي القاهري"
+  },
+  "aliases": [],
+  "author_death_hijri": 1031,
+  "author_death_ce": 1622,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "sira",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1031CabdRaufMunawi.SayyidatNisa.JK009332-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1031CabdRaufMunawi/1031CabdRaufMunawi.SayyidatNisa/1031CabdRaufMunawi.SayyidatNisa.JK009332-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1031/1031CabdRaufMunawi.SayyidatNisa.JK009332-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1031CabdRaufMunawi/1031CabdRaufMunawi.SayyidatNisa/1031CabdRaufMunawi.SayyidatNisa.JK009332-ara1",
+      "size_bytes": 90298,
+      "checksum_sha256": "c5494823278788c3632fa01c18e7c1396bc3917bff8bf3f6d267f05dde4adb10",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "علي أحمد عبد العال الطهطاوي | بيروت/ لبنان | 1423هـ - 2002م | دار الكتب العلمية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1031CabdRaufMunawi.SayyidatNisa.Shamela0012731-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1031CabdRaufMunawi/1031CabdRaufMunawi.SayyidatNisa/1031CabdRaufMunawi.SayyidatNisa.Shamela0012731-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1031/1031CabdRaufMunawi.SayyidatNisa.Shamela0012731-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1031CabdRaufMunawi/1031CabdRaufMunawi.SayyidatNisa/1031CabdRaufMunawi.SayyidatNisa.Shamela0012731-ara1",
+      "size_bytes": 89771,
+      "checksum_sha256": "d54a154c20c31baca069658162ed0de333c223fe35614c452965c25d73b3afba",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد اللطيف عاشور | مكتبة القرآن للطبع والنشر والتوزيع، القاهرة"
+    }
+  ]
+}

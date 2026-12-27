@@ -1,0 +1,71 @@
+{
+  "id": "oir-001363",
+  "slug": "0353-abu-abbas-hasani-masabih",
+  "title": {
+    "canonical": "Masabih",
+    "ar": "كتاب المصابيح من أخبار المصطفى والمرتضى"
+  },
+  "author": {
+    "canonical": "Abu al-Abbas al-Hasani",
+    "ar": "أبو العباس الحسني"
+  },
+  "aliases": [],
+  "author_death_hijri": 353,
+  "author_death_ce": 964,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0353AbuCabbasHasani.Masabih.Zaydiyya0000087BK1-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0353AbuCabbasHasani/0353AbuCabbasHasani.Masabih/0353AbuCabbasHasani.Masabih.Zaydiyya0000087BK1-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0353/0353AbuCabbasHasani.Masabih.Zaydiyya0000087BK1-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0353AbuCabbasHasani/0353AbuCabbasHasani.Masabih/0353AbuCabbasHasani.Masabih.Zaydiyya0000087BK1-ara1.completed",
+      "size_bytes": 462458,
+      "checksum_sha256": "c9d2f174145742dab0c3751d678abaca194a59701ce8a53685afd68d06e98aac",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0353AbuCabbasHasani.Masabih.Shamela0117366BK2-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0353AbuCabbasHasani/0353AbuCabbasHasani.Masabih/0353AbuCabbasHasani.Masabih.Shamela0117366BK2-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0353/0353AbuCabbasHasani.Masabih.Shamela0117366BK2-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0353AbuCabbasHasani/0353AbuCabbasHasani.Masabih/0353AbuCabbasHasani.Masabih.Shamela0117366BK2-ara1",
+      "size_bytes": 87037,
+      "checksum_sha256": "78f6f686db75f11285042b463894d0b63d1593b438160cb2aa9a4e0077e86e3b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/929485260 | د ماهر جرار | دار الغرب الإسلامي، بيروت"
+    }
+  ]
+}

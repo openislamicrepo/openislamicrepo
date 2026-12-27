@@ -1,0 +1,74 @@
+{
+  "id": "oir-001815",
+  "slug": "0399-ibn-abi-zamanayn-ilbiri-riyad-janna",
+  "title": {
+    "canonical": "Riyad Janna",
+    "ar": "أصول السنة، ومعه رياض الجنة بتخريج أصول السنة"
+  },
+  "author": {
+    "canonical": "Ibn Abi Zamanayn Ilbiri",
+    "ar": "ابن أبي زمنين"
+  },
+  "aliases": [
+    "رياض الجنة بتخريج أصول السنة"
+  ],
+  "author_death_hijri": 399,
+  "author_death_ce": 1009,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0399IbnAbiZamanaynIlbiri.RiyadJanna.Shamela0009698-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0399IbnAbiZamanaynIlbiri/0399IbnAbiZamanaynIlbiri.RiyadJanna/0399IbnAbiZamanaynIlbiri.RiyadJanna.Shamela0009698-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0399/0399IbnAbiZamanaynIlbiri.RiyadJanna.Shamela0009698-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0399IbnAbiZamanaynIlbiri/0399IbnAbiZamanaynIlbiri.RiyadJanna/0399IbnAbiZamanaynIlbiri.RiyadJanna.Shamela0009698-ara1",
+      "size_bytes": 185607,
+      "checksum_sha256": "1cabee48529d5b245c7e7aa06b79eb7dc78754906535319d02f855a0442b615e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الله بن محمد عبد الرحيم بن حسين البخاري | مكتبة الغرباء الأثرية، المدينة النبوية - المملكة العربية السعودية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0399IbnAbiZamanaynIlbiri.RiyadJanna.JK009194-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0399IbnAbiZamanaynIlbiri/0399IbnAbiZamanaynIlbiri.RiyadJanna/0399IbnAbiZamanaynIlbiri.RiyadJanna.JK009194-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0399/0399IbnAbiZamanaynIlbiri.RiyadJanna.JK009194-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0399IbnAbiZamanaynIlbiri/0399IbnAbiZamanaynIlbiri.RiyadJanna/0399IbnAbiZamanaynIlbiri.RiyadJanna.JK009194-ara1",
+      "size_bytes": 191283,
+      "checksum_sha256": "99cfc310025030ac3e03bb046f275acf31f67052f92e8013bc49e77231af7548",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الله بن محمد عبد الرحيم بن حسين البخاري | المدينة المنورة / السعودية | 1415 هـ | مكتبة الغرباء الأثرية"
+    }
+  ]
+}

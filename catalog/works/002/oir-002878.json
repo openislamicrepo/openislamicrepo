@@ -1,0 +1,74 @@
+{
+  "id": "oir-002878",
+  "slug": "0537-najm-din-abu-hafs-nasafi-qand",
+  "title": {
+    "canonical": "Qand",
+    "ar": "القند في ذكر أخبار سمرقند"
+  },
+  "author": {
+    "canonical": "Najm Din Abu Hafs Nasafi",
+    "ar": "النسفي، أبو حفص"
+  },
+  "aliases": [
+    "القند في ذكر علماء سمرقند"
+  ],
+  "author_death_hijri": 537,
+  "author_death_ce": 1143,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0537NajmDinAbuHafsNasafi.Qand.ShamAY0034644-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0537NajmDinAbuHafsNasafi/0537NajmDinAbuHafsNasafi.Qand/0537NajmDinAbuHafsNasafi.Qand.ShamAY0034644-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0537/0537NajmDinAbuHafsNasafi.Qand.ShamAY0034644-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0537NajmDinAbuHafsNasafi/0537NajmDinAbuHafsNasafi.Qand/0537NajmDinAbuHafsNasafi.Qand.ShamAY0034644-ara1",
+      "size_bytes": 1523028,
+      "checksum_sha256": "fac2eaddacc6e8388b1f21d9d731db6d655efebd3ec2464edc0e8f390d66da0c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "يوسف الهادي | آينه ميراث (مرآة التراث) - طهران"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0537NajmDinAbuHafsNasafi.Qand.ShamAY0037124-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0537NajmDinAbuHafsNasafi/0537NajmDinAbuHafsNasafi.Qand/0537NajmDinAbuHafsNasafi.Qand.ShamAY0037124-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0537/0537NajmDinAbuHafsNasafi.Qand.ShamAY0037124-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0537NajmDinAbuHafsNasafi/0537NajmDinAbuHafsNasafi.Qand/0537NajmDinAbuHafsNasafi.Qand.ShamAY0037124-ara1",
+      "size_bytes": 95893,
+      "checksum_sha256": "6afba6749d660f43dff5dc9113fb3a8ebb6ffceb62f238e10e08d7c8ad843c49",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "يوسف الهادي | طبع بإيران (1420ه - 1999م)"
+    }
+  ]
+}

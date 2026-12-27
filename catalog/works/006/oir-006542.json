@@ -1,0 +1,49 @@
+{
+  "id": "oir-006542",
+  "slug": "1240-uthman-ibn-jami-fawaid-muntakhabat",
+  "title": {
+    "canonical": "Fawaid Muntakhabat",
+    "ar": "الفوائد المنتخبات في شرح أخصر المختصرات"
+  },
+  "author": {
+    "canonical": "Uthman Ibn Jami",
+    "ar": "عثمان ابن جامع"
+  },
+  "aliases": [],
+  "author_death_hijri": 1240,
+  "author_death_ce": 1825,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1240CuthmanIbnJamic.FawaidMuntakhabat.Sham19Y0013785-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1240CuthmanIbnJamic/1240CuthmanIbnJamic.FawaidMuntakhabat/1240CuthmanIbnJamic.FawaidMuntakhabat.Sham19Y0013785-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1240/1240CuthmanIbnJamic.FawaidMuntakhabat.Sham19Y0013785-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1240CuthmanIbnJamic/1240CuthmanIbnJamic.FawaidMuntakhabat/1240CuthmanIbnJamic.FawaidMuntakhabat.Sham19Y0013785-ara1",
+      "size_bytes": 2956188,
+      "checksum_sha256": "e72959839769b6f4fba875f3cf41137d47341f31a5c1ab3fec02240e80088287",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد السلام بن برجس آل عبد الكريم (ج 1، 2)، عبد الله بن محمد بن ناصر البشر (ج 3، 4) | الأولى، 1424 ه - 2003 م | مؤسسة الرسالة للطباعة والنشر والتوزيع، بيروت - لبنان"
+    }
+  ]
+}

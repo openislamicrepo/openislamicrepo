@@ -1,0 +1,74 @@
+{
+  "id": "oir-001252",
+  "slug": "0335-ibn-qass-fawaid-hadith-abi-umayr",
+  "title": {
+    "canonical": "Fawaid Hadith Abi Umayr",
+    "ar": "جزء فيه فوائد حديث أبي عمير"
+  },
+  "author": {
+    "canonical": "Ibn al-Qass",
+    "ar": "ابن القاص"
+  },
+  "aliases": [
+    "فوائد حديث أبي عمير"
+  ],
+  "author_death_hijri": 335,
+  "author_death_ce": 947,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0335IbnQass.FawaidHadithAbiCumayr.JK001092-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0335IbnQass/0335IbnQass.FawaidHadithAbiCumayr/0335IbnQass.FawaidHadithAbiCumayr.JK001092-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0335/0335IbnQass.FawaidHadithAbiCumayr.JK001092-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0335IbnQass/0335IbnQass.FawaidHadithAbiCumayr/0335IbnQass.FawaidHadithAbiCumayr.JK001092-ara1",
+      "size_bytes": 25203,
+      "checksum_sha256": "bf93a9b089dae0f9305085dc74479685ed7a6fc63cc29c3721daab24b2c76701",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "صابر أحمد البطاوي | القاهرة | 1413هـ - 1992م | مكتبة السنة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0335IbnQass.FawaidHadithAbiCumayr.Shamela0013148-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0335IbnQass/0335IbnQass.FawaidHadithAbiCumayr/0335IbnQass.FawaidHadithAbiCumayr.Shamela0013148-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0335/0335IbnQass.FawaidHadithAbiCumayr.Shamela0013148-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0335IbnQass/0335IbnQass.FawaidHadithAbiCumayr/0335IbnQass.FawaidHadithAbiCumayr.Shamela0013148-ara1",
+      "size_bytes": 26037,
+      "checksum_sha256": "1105a9f2eea5db0638557c081b5fb495cddf205fcef0b96dd154a065dd03a0cf",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "صابر أحمد البطاوي | مكتبة السنة - القاهرة"
+    }
+  ]
+}

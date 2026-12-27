@@ -1,0 +1,72 @@
+{
+  "id": "oir-005783",
+  "slug": "0965-shahid-thani-masalik-afham",
+  "title": {
+    "canonical": "Masalik Afham",
+    "ar": "مسالك الأفهام الى تنقيح شرائع الاسلام"
+  },
+  "author": {
+    "canonical": "Shahid Thani",
+    "ar": "الشهيد الثاني"
+  },
+  "aliases": [],
+  "author_death_hijri": 965,
+  "author_death_ce": 1558,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "geography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0965ShahidThani.MasalikAfham.Shia000163VolsBK2-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0965ShahidThani/0965ShahidThani.MasalikAfham/0965ShahidThani.MasalikAfham.Shia000163VolsBK2-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0965/0965ShahidThani.MasalikAfham.Shia000163VolsBK2-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0965ShahidThani/0965ShahidThani.MasalikAfham/0965ShahidThani.MasalikAfham.Shia000163VolsBK2-ara1",
+      "size_bytes": 18096112,
+      "checksum_sha256": "9884076f067d633cebc0aea65470f29fac10e61b2e4e77d051c8104cb90d2035",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مؤسسة المعارف الإسلامية | 1413"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0965ShahidThani.MasalikAfham.Masaha001193Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0965ShahidThani/0965ShahidThani.MasalikAfham/0965ShahidThani.MasalikAfham.Masaha001193Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0965/0965ShahidThani.MasalikAfham.Masaha001193Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0965ShahidThani/0965ShahidThani.MasalikAfham/0965ShahidThani.MasalikAfham.Masaha001193Vols-ara1",
+      "size_bytes": 17002594,
+      "checksum_sha256": "f4a01bde7b4fda32c74630bc345baa81fd2ab3dc5a9ca9a50ea84dae223db732",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مؤسسة المعارف الاسلامية"
+    }
+  ]
+}

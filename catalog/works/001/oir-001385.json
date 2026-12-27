@@ -1,0 +1,73 @@
+{
+  "id": "oir-001385",
+  "slug": "0356-abu-ali-qali-nawadir",
+  "title": {
+    "canonical": "Nawadir",
+    "ar": "الأمالي في لغة العرب"
+  },
+  "author": {
+    "canonical": "Abu Ali al-Qali",
+    "ar": "أبو علي القالي"
+  },
+  "aliases": [],
+  "author_death_hijri": 356,
+  "author_death_ce": 967,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0356AbuCaliQali.Nawadir.JK000919BK3-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0356AbuCaliQali/0356AbuCaliQali.Nawadir/0356AbuCaliQali.Nawadir.JK000919BK3-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0356/0356AbuCaliQali.Nawadir.JK000919BK3-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0356AbuCaliQali/0356AbuCaliQali.Nawadir/0356AbuCaliQali.Nawadir.JK000919BK3-ara1",
+      "size_bytes": 170972,
+      "checksum_sha256": "15bfe6839a02caad91f06ace6c3f55ed316ffa3d39ff5cf2faac27b018f2a8fb",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "بيروت | 1398هـ 1978م | دار الكتب العلمية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0356AbuCaliQali.Nawadir.Kraken22021606120800BK3-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0356AbuCaliQali/0356AbuCaliQali.Nawadir/0356AbuCaliQali.Nawadir.Kraken22021606120800BK3-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0356/0356AbuCaliQali.Nawadir.Kraken22021606120800BK3-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0356AbuCaliQali/0356AbuCaliQali.Nawadir/0356AbuCaliQali.Nawadir.Kraken22021606120800BK3-ara1",
+      "size_bytes": 196604,
+      "checksum_sha256": "fbd54b02a64be36c613a7143bbb8da8caf4ec50a0969e0403dc9f72784d9db48",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/1148790590",
+      "uncorrected_ocr": true
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "oir-007098",
+  "slug": "1345-jurj-tannus-nawadir-hafiz-najib",
+  "title": {
+    "canonical": "Nawadir Hafiz Najib",
+    "ar": "نوادر حافظ نجيب"
+  },
+  "author": {
+    "canonical": "Jurj Tannus",
+    "ar": "جورج طنوس"
+  },
+  "aliases": [],
+  "author_death_hijri": 1345,
+  "author_death_ce": 1927,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1345JurjTannus.NawadirHafizNajib.Hindawi096241536-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1345JurjTannus/1345JurjTannus.NawadirHafizNajib/1345JurjTannus.NawadirHafizNajib.Hindawi096241536-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1345/1345JurjTannus.NawadirHafizNajib.Hindawi096241536-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1345JurjTannus/1345JurjTannus.NawadirHafizNajib/1345JurjTannus.NawadirHafizNajib.Hindawi096241536-ara1",
+      "size_bytes": 153848,
+      "checksum_sha256": "d4295ed4b00bb21521c7c29b24158def7f813f0d88978e6c4d5869e84d55ebfd",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

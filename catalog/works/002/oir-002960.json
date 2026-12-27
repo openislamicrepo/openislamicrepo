@@ -1,0 +1,49 @@
+{
+  "id": "oir-002960",
+  "slug": "0550-saqati-maliqi-adab-hisba",
+  "title": {
+    "canonical": "Adab Hisba",
+    "ar": "آداب الحسبة"
+  },
+  "author": {
+    "canonical": "Saqati Maliqi",
+    "ar": "السقطي المالقي"
+  },
+  "aliases": [],
+  "author_death_hijri": 550,
+  "author_death_ce": 1155,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0550SaqatiMaliqi.AdabHisba.Sham19Y0036129-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0550SaqatiMaliqi/0550SaqatiMaliqi.AdabHisba/0550SaqatiMaliqi.AdabHisba.Sham19Y0036129-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0550/0550SaqatiMaliqi.AdabHisba.Sham19Y0036129-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0550SaqatiMaliqi/0550SaqatiMaliqi.AdabHisba/0550SaqatiMaliqi.AdabHisba.Sham19Y0036129-ara1",
+      "size_bytes": 173224,
+      "checksum_sha256": "3a87bc5006472d8b4b5f407e9261fae852d451c0b776a5acb7f48721dbcaeda6",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "ليفي بروفنسال - كولان | 1931 | مطبعة إرنست لورو - باريس"
+    }
+  ]
+}

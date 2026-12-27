@@ -1,0 +1,98 @@
+{
+  "id": "oir-004219",
+  "slug": "0728-ibn-taymiyya-iqtida-sirat",
+  "title": {
+    "canonical": "Iqtida Sirat",
+    "ar": "اقتضاء الصراط المستقيم مخالفة أصحاب الجحيم"
+  },
+  "author": {
+    "canonical": "Taqi al-Din ibn Taymiyya",
+    "ar": "تقي الدين ابن تيمية",
+    "tr": "Takıyyüddin İbn Teymiyye"
+  },
+  "aliases": [
+    "اقتضاء الصراط المستقيم لمخالفة أصحاب الجحيم"
+  ],
+  "author_death_hijri": 728,
+  "author_death_ce": 1328,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0728IbnTaymiyya.IqtidaSirat.JK000367-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0728IbnTaymiyya/0728IbnTaymiyya.IqtidaSirat/0728IbnTaymiyya.IqtidaSirat.JK000367-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0728/0728IbnTaymiyya.IqtidaSirat.JK000367-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0728IbnTaymiyya/0728IbnTaymiyya.IqtidaSirat/0728IbnTaymiyya.IqtidaSirat.JK000367-ara1",
+      "size_bytes": 1108681,
+      "checksum_sha256": "2d1bf87804aa65fe5579152b2cff532810d9a971e7757d38f887bee11b9a7333",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد حامد الفقي | القاهرة | 1369 | مطبعة السنة المحمدية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0728IbnTaymiyya.IqtidaSirat.ShamAY0034358-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0728IbnTaymiyya/0728IbnTaymiyya.IqtidaSirat/0728IbnTaymiyya.IqtidaSirat.ShamAY0034358-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0728/0728IbnTaymiyya.IqtidaSirat.ShamAY0034358-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0728IbnTaymiyya/0728IbnTaymiyya.IqtidaSirat/0728IbnTaymiyya.IqtidaSirat.ShamAY0034358-ara1",
+      "size_bytes": 1109515,
+      "checksum_sha256": "b57a487be60e8deff9bf00bfdcdd50d68a9e030ccaffa96b7a812d1382024ec4",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد حامد الفقي | مطبعة السنة المحمدية - القاهرة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0728IbnTaymiyya.IqtidaSirat.Shamela0011620-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0728IbnTaymiyya/0728IbnTaymiyya.IqtidaSirat/0728IbnTaymiyya.IqtidaSirat.Shamela0011620-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0728/0728IbnTaymiyya.IqtidaSirat.Shamela0011620-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0728IbnTaymiyya/0728IbnTaymiyya.IqtidaSirat/0728IbnTaymiyya.IqtidaSirat.Shamela0011620-ara1",
+      "size_bytes": 1316449,
+      "checksum_sha256": "07a474921f82741a34ac377a3769ce7061c44cf9259cfdbbbe91740105edb709",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "ناصر عبد الكريم العقل | دار عالم الكتب، بيروت، لبنان"
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "id": "oir-001175",
+  "slug": "0325-ibn-sahl-razi-akhbar-fakhkh",
+  "title": {
+    "canonical": "Akhbar Fakhkh",
+    "ar": "أخبار فخ وخبر يحيي بن عبد الله وأخيه إدريس بن عبد الله (انتشار الحركة الزيدية في اليمن والمغرب والديلم)"
+  },
+  "author": {
+    "canonical": "Ibn Sahl Razi",
+    "ar": "أحمد بن سهل الرازي"
+  },
+  "aliases": [
+    "أخبار فخ ويحيى بن عبد الله"
+  ],
+  "author_death_hijri": 325,
+  "author_death_ce": 937,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0325IbnSahlRazi.AkhbarFakhkh.Shamela0117366BK1-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0325IbnSahlRazi/0325IbnSahlRazi.AkhbarFakhkh/0325IbnSahlRazi.AkhbarFakhkh.Shamela0117366BK1-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0325/0325IbnSahlRazi.AkhbarFakhkh.Shamela0117366BK1-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0325IbnSahlRazi/0325IbnSahlRazi.AkhbarFakhkh/0325IbnSahlRazi.AkhbarFakhkh.Shamela0117366BK1-ara1.completed",
+      "size_bytes": 193103,
+      "checksum_sha256": "3516c0081795ba95dfc31e983d8ad4a9e77898a1b54d4030e025e7ca1c62c47b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/929485260 | د ماهر جرار | دار الغرب الإسلامي، بيروت"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0325IbnSahlRazi.AkhbarFakhkh.Sham19Y0117366-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0325IbnSahlRazi/0325IbnSahlRazi.AkhbarFakhkh/0325IbnSahlRazi.AkhbarFakhkh.Sham19Y0117366-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0325/0325IbnSahlRazi.AkhbarFakhkh.Sham19Y0117366-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0325IbnSahlRazi/0325IbnSahlRazi.AkhbarFakhkh/0325IbnSahlRazi.AkhbarFakhkh.Sham19Y0117366-ara1",
+      "size_bytes": 778201,
+      "checksum_sha256": "55efed5f6833d783512f27f91076bbd7d944085b3dbed54c72c35be3bc888d93",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د ماهر جرار | الأولى، 1995 م | دار الغرب الإسلامي، بيروت"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0325IbnSahlRazi.AkhbarFakhkh.Zaydiyya0000089-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0325IbnSahlRazi/0325IbnSahlRazi.AkhbarFakhkh/0325IbnSahlRazi.AkhbarFakhkh.Zaydiyya0000089-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0325/0325IbnSahlRazi.AkhbarFakhkh.Zaydiyya0000089-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0325IbnSahlRazi/0325IbnSahlRazi.AkhbarFakhkh/0325IbnSahlRazi.AkhbarFakhkh.Zaydiyya0000089-ara1",
+      "size_bytes": 237456,
+      "checksum_sha256": "a59e8381d8c214ca311c8fb3a4f1ed8ad6c01584ea65529c82c9cf47f8423568",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

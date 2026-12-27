@@ -1,0 +1,98 @@
+{
+  "id": "oir-002138",
+  "slug": "0430-abu-nuaym-isbahani-musnad-abi-hanifa",
+  "title": {
+    "canonical": "Musnad Abi Hanifa",
+    "ar": "مسند الإمام أبي حنيفة"
+  },
+  "author": {
+    "canonical": "al-Isbahani",
+    "ar": "الاصبهاني"
+  },
+  "aliases": [
+    "مسند الإمام أبي حنيفة رواية أبي نعيم",
+    "مسند أبي حنيفة"
+  ],
+  "author_death_hijri": 430,
+  "author_death_ce": 1039,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0430AbuNucaymIsbahani.MusnadAbiHanifa.JK000736-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0430AbuNucaymIsbahani/0430AbuNucaymIsbahani.MusnadAbiHanifa/0430AbuNucaymIsbahani.MusnadAbiHanifa.JK000736-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0430/0430AbuNucaymIsbahani.MusnadAbiHanifa.JK000736-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0430AbuNucaymIsbahani/0430AbuNucaymIsbahani.MusnadAbiHanifa/0430AbuNucaymIsbahani.MusnadAbiHanifa.JK000736-ara1",
+      "size_bytes": 392933,
+      "checksum_sha256": "e024e3eb68dcb218fb9969a7aa87296075adab9709822bba799394a56e3685a9",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "نظر محمد الفاريابي | الرياض | 1415 | مكتبة الكوثر"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0430AbuNucaymIsbahani.MusnadAbiHanifa.Shamela0006721-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0430AbuNucaymIsbahani/0430AbuNucaymIsbahani.MusnadAbiHanifa/0430AbuNucaymIsbahani.MusnadAbiHanifa.Shamela0006721-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0430/0430AbuNucaymIsbahani.MusnadAbiHanifa.Shamela0006721-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0430AbuNucaymIsbahani/0430AbuNucaymIsbahani.MusnadAbiHanifa/0430AbuNucaymIsbahani.MusnadAbiHanifa.Shamela0006721-ara1",
+      "size_bytes": 418161,
+      "checksum_sha256": "d0b6c3d6bbe71e521791161c10d65b3b680abc53e529dcf04fe89fb4217f7fa8",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "نظر محمد الفاريابي | مكتبة الكوثر - الرياض"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0430AbuNucaymIsbahani.MusnadAbiHanifa.Shia002099-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0430AbuNucaymIsbahani/0430AbuNucaymIsbahani.MusnadAbiHanifa/0430AbuNucaymIsbahani.MusnadAbiHanifa.Shia002099-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0430/0430AbuNucaymIsbahani.MusnadAbiHanifa.Shia002099-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0430AbuNucaymIsbahani/0430AbuNucaymIsbahani.MusnadAbiHanifa/0430AbuNucaymIsbahani.MusnadAbiHanifa.Shia002099-ara1",
+      "size_bytes": 426056,
+      "checksum_sha256": "36ec115fd3ce3ec6564bd66c8d11067f29d6b8eeda0be159138d9ce21c3e0e10",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "نظر محمد الفاريابي | 1415 - 1994 م"
+    }
+  ]
+}

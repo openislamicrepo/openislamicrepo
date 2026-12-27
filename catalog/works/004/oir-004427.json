@@ -1,0 +1,71 @@
+{
+  "id": "oir-004427",
+  "slug": "0745-muayyad-yahya-ibn-hamza-alawi-atwaq-hamama",
+  "title": {
+    "canonical": "Atwaq Hamama",
+    "ar": "أطواق الحمامة في حمل الصحابة على السلامة"
+  },
+  "author": {
+    "canonical": "Yahya ibn Hamza al-Alawi",
+    "ar": "يحيى بن حمز العلوي، المؤيد بالله"
+  },
+  "aliases": [],
+  "author_death_hijri": 745,
+  "author_death_ce": 1344,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0745MuayyadYahyaIbnHamzaCalawi.AtwaqHamama.Shamela0012791-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0745MuayyadYahyaIbnHamzaCalawi/0745MuayyadYahyaIbnHamzaCalawi.AtwaqHamama/0745MuayyadYahyaIbnHamzaCalawi.AtwaqHamama.Shamela0012791-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0745/0745MuayyadYahyaIbnHamzaCalawi.AtwaqHamama.Shamela0012791-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0745MuayyadYahyaIbnHamzaCalawi/0745MuayyadYahyaIbnHamzaCalawi.AtwaqHamama/0745MuayyadYahyaIbnHamzaCalawi.AtwaqHamama.Shamela0012791-ara1",
+      "size_bytes": 25776,
+      "checksum_sha256": "8b30d0ffdd09cd7bcd149e8c4ab70d992110592f71df6f97d4281752aecac0ce",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مصطفى البغدادي"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0745MuayyadYahyaIbnHamzaCalawi.AtwaqHamama.ShamAY0001057-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0745MuayyadYahyaIbnHamzaCalawi/0745MuayyadYahyaIbnHamzaCalawi.AtwaqHamama/0745MuayyadYahyaIbnHamzaCalawi.AtwaqHamama.ShamAY0001057-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0745/0745MuayyadYahyaIbnHamzaCalawi.AtwaqHamama.ShamAY0001057-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0745MuayyadYahyaIbnHamzaCalawi/0745MuayyadYahyaIbnHamzaCalawi.AtwaqHamama/0745MuayyadYahyaIbnHamzaCalawi.AtwaqHamama.ShamAY0001057-ara1",
+      "size_bytes": 28963,
+      "checksum_sha256": "f593a7c4ec48453a2681f64c5ab8f2232b0094c48462e399b4f835645a2a2774",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

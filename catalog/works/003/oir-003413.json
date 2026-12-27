@@ -1,0 +1,72 @@
+{
+  "id": "oir-003413",
+  "slug": "0614-mansur-abd-allah-safwat-ikhtiyar",
+  "title": {
+    "canonical": "Safwat Ikhtiyar",
+    "ar": "صفوة الاختيار في أصول الفقه"
+  },
+  "author": {
+    "canonical": "al-Mansur Abd Allah",
+    "ar": "المنصور عبد الله"
+  },
+  "aliases": [
+    "صفوة الإختيار"
+  ],
+  "author_death_hijri": 614,
+  "author_death_ce": 1217,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0614MansurCabdAllah.SafwatIkhtiyar.Zaydiyya0000005-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0614MansurCabdAllah/0614MansurCabdAllah.SafwatIkhtiyar/0614MansurCabdAllah.SafwatIkhtiyar.Zaydiyya0000005-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0614/0614MansurCabdAllah.SafwatIkhtiyar.Zaydiyya0000005-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0614MansurCabdAllah/0614MansurCabdAllah.SafwatIkhtiyar/0614MansurCabdAllah.SafwatIkhtiyar.Zaydiyya0000005-ara1",
+      "size_bytes": 872422,
+      "checksum_sha256": "7080cba519b58acde8deab82cfa0d92ce7cb0847d562717d85ed97eb5e494759",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0614MansurCabdAllah.SafwatIkhtiyar.Zaydiyya0000372-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0614MansurCabdAllah/0614MansurCabdAllah.SafwatIkhtiyar/0614MansurCabdAllah.SafwatIkhtiyar.Zaydiyya0000372-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0614/0614MansurCabdAllah.SafwatIkhtiyar.Zaydiyya0000372-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0614MansurCabdAllah/0614MansurCabdAllah.SafwatIkhtiyar/0614MansurCabdAllah.SafwatIkhtiyar.Zaydiyya0000372-ara1",
+      "size_bytes": 803252,
+      "checksum_sha256": "00252a061e74c3eea2080c7179caeb31809f00e2e9e596d496b46a107bd32b3e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

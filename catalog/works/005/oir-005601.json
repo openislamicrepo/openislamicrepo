@@ -1,0 +1,73 @@
+{
+  "id": "oir-005601",
+  "slug": "0911-suyuti-tadhkirat-mutasi",
+  "title": {
+    "canonical": "Tadhkirat Mutasi",
+    "ar": "تذكرة المؤتسي فيمن حدث ونسي"
+  },
+  "author": {
+    "canonical": "Jalal al-Din al-Suyuti",
+    "ar": "جلال الدين السيوطي",
+    "tr": "Celâleddin es-Süyûtî"
+  },
+  "aliases": [],
+  "author_death_hijri": 911,
+  "author_death_ce": 1505,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0911Suyuti.TadhkiratMutasi.JK000684-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0911Suyuti/0911Suyuti.TadhkiratMutasi/0911Suyuti.TadhkiratMutasi.JK000684-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0911/0911Suyuti.TadhkiratMutasi.JK000684-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0911Suyuti/0911Suyuti.TadhkiratMutasi/0911Suyuti.TadhkiratMutasi.JK000684-ara1",
+      "size_bytes": 18702,
+      "checksum_sha256": "a5a37b30398936134ef277215d9981fcbb8e30e5d443438ddbe61eb33dcf4d8d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "صبحي البدري السامرائي | الكويت | 1404 | الدار السلفية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0911Suyuti.TadhkiratMutasi.Shamela0006021-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0911Suyuti/0911Suyuti.TadhkiratMutasi/0911Suyuti.TadhkiratMutasi.Shamela0006021-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0911/0911Suyuti.TadhkiratMutasi.Shamela0006021-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0911Suyuti/0911Suyuti.TadhkiratMutasi/0911Suyuti.TadhkiratMutasi.Shamela0006021-ara1",
+      "size_bytes": 18727,
+      "checksum_sha256": "0368c5845920ca36d1d0abd6bfcdd05a48dbb8ed01946b9c99bd895b724d3bf1",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "صبحي البدري السامرائي | الدار السلفية - الكويت"
+    }
+  ]
+}

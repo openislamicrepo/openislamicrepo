@@ -1,0 +1,73 @@
+{
+  "id": "oir-000346",
+  "slug": "0220-abu-jafar-iskafi-miyar-wa-muwazana",
+  "title": {
+    "canonical": "Miyar Wa Muwazana",
+    "ar": "المعيار والموازنة"
+  },
+  "author": {
+    "canonical": "Abu Jafar Iskafi",
+    "ar": "جعفر بن محمد الإسكافي"
+  },
+  "aliases": [
+    "المعيار و الموازنة في فضائل الإمام أمير المؤمنين علي بن أبي طالب(ع)"
+  ],
+  "author_death_hijri": 220,
+  "author_death_ce": 835,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0220AbuJacfarIskafi.MicyarWaMuwazana.Shia001900-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0220AbuJacfarIskafi/0220AbuJacfarIskafi.MicyarWaMuwazana/0220AbuJacfarIskafi.MicyarWaMuwazana.Shia001900-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0220/0220AbuJacfarIskafi.MicyarWaMuwazana.Shia001900-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0220AbuJacfarIskafi/0220AbuJacfarIskafi.MicyarWaMuwazana/0220AbuJacfarIskafi.MicyarWaMuwazana.Shia001900-ara1",
+      "size_bytes": 462399,
+      "checksum_sha256": "ac2cdb1c8355c8d930c4393028eff06063a37312c540b318044413fc341fe177",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الشيخ محمد باقر المحمودي | 1402 - 1981 م"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0220AbuJacfarIskafi.MicyarWaMuwazana.Masaha002874-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0220AbuJacfarIskafi/0220AbuJacfarIskafi.MicyarWaMuwazana/0220AbuJacfarIskafi.MicyarWaMuwazana.Masaha002874-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0220/0220AbuJacfarIskafi.MicyarWaMuwazana.Masaha002874-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0220AbuJacfarIskafi/0220AbuJacfarIskafi.MicyarWaMuwazana/0220AbuJacfarIskafi.MicyarWaMuwazana.Masaha002874-ara1",
+      "size_bytes": 770438,
+      "checksum_sha256": "d7da7b6b2fde07105faf69acbfde143882f59e2258b9ec91c56da1f3912d504d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "oir-005348",
+  "slug": "0885-ibn-fahd-mujam-shuyukh",
+  "title": {
+    "canonical": "Mujam al-Shuyukh"
+  },
+  "author": {
+    "canonical": "Ibn Fahd",
+    "ar": "عمر بن فهد الهاشمي المكي"
+  },
+  "aliases": [
+    "Mujam Shuyukh"
+  ],
+  "author_death_hijri": 885,
+  "author_death_ce": 1480,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0885IbnFahd.MucjamShuyukh.MMS00033-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0885IbnFahd/0885IbnFahd.MucjamShuyukh/0885IbnFahd.MucjamShuyukh.MMS00033-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0885/0885IbnFahd.MucjamShuyukh.MMS00033-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0885IbnFahd/0885IbnFahd.MucjamShuyukh/0885IbnFahd.MucjamShuyukh.MMS00033-ara1.completed",
+      "size_bytes": 905169,
+      "checksum_sha256": "eda7f95b0140f015fe8de2cbff5692a9d5421329e66749a8d3af6d2f8187c148",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://worldcat.org/en/title/71018464 | al-Jāsir, Ḥamad; al-Zāhī Muḥammad | Manshūrāt Dār al-Yamāma li-l-Baḥth wa-l-Tarjama wa-l-Nashr"
+    }
+  ]
+}

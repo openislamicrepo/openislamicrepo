@@ -1,0 +1,72 @@
+{
+  "id": "oir-001745",
+  "slug": "0392-ibn-jinni-mawsili-alfaz-mahmuza",
+  "title": {
+    "canonical": "Alfaz Mahmuza",
+    "ar": "الألفاظ المهموزة"
+  },
+  "author": {
+    "canonical": "Ibn Jinni al-Mawsili",
+    "ar": "ابن جني الموصلي"
+  },
+  "aliases": [],
+  "author_death_hijri": 392,
+  "author_death_ce": 1002,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "grammar",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0392IbnJinniMawsili.AlfazMahmuza.JK001497-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0392IbnJinniMawsili/0392IbnJinniMawsili.AlfazMahmuza/0392IbnJinniMawsili.AlfazMahmuza.JK001497-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0392/0392IbnJinniMawsili.AlfazMahmuza.JK001497-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0392IbnJinniMawsili/0392IbnJinniMawsili.AlfazMahmuza/0392IbnJinniMawsili.AlfazMahmuza.JK001497-ara1",
+      "size_bytes": 14475,
+      "checksum_sha256": "9202bf261577407ce6b4e3f4fa2dd0d6285f3cbaa395d7e372dfee9183015bf6",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مازن المبارك | دمشق | 1409هـ 1988م | دار الفكر"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0392IbnJinniMawsili.AlfazMahmuza.Shamela0006979-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0392IbnJinniMawsili/0392IbnJinniMawsili.AlfazMahmuza/0392IbnJinniMawsili.AlfazMahmuza.Shamela0006979-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0392/0392IbnJinniMawsili.AlfazMahmuza.Shamela0006979-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0392IbnJinniMawsili/0392IbnJinniMawsili.AlfazMahmuza/0392IbnJinniMawsili.AlfazMahmuza.Shamela0006979-ara1",
+      "size_bytes": 14607,
+      "checksum_sha256": "856f06082378db420d5b7dfd549d3a8c8e77f4ee5760e69fe783479cfe55efa3",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مازن المبارك | دار الفكر - دمشق"
+    }
+  ]
+}

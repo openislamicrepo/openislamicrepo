@@ -1,0 +1,72 @@
+{
+  "id": "oir-005861",
+  "slug": "0984-badr-din-ghazzi-murah-fi-muzah",
+  "title": {
+    "canonical": "Murah Fi Muzah",
+    "ar": "المراح في المزاح"
+  },
+  "author": {
+    "canonical": "Badr Din Ghazzi",
+    "ar": "محمد بن محمد بن محمد الغزي العامري الدمشقي، أبو البركات، بدر الدين ابن رضي الدين"
+  },
+  "aliases": [],
+  "author_death_hijri": 984,
+  "author_death_ce": 1576,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0984BadrDinGhazzi.MurahFiMuzah.JK009317-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0984BadrDinGhazzi/0984BadrDinGhazzi.MurahFiMuzah/0984BadrDinGhazzi.MurahFiMuzah.JK009317-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0984/0984BadrDinGhazzi.MurahFiMuzah.JK009317-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0984BadrDinGhazzi/0984BadrDinGhazzi.MurahFiMuzah/0984BadrDinGhazzi.MurahFiMuzah.JK009317-ara1",
+      "size_bytes": 81478,
+      "checksum_sha256": "b0b68d7ad6bab0e96864e513250991bf5c7658787eb6925c9061ca6da75f1334",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "بسام عبد الوهاب الجابي | بيروت | 1418هـ 1977م | دار ابن حزم"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0984BadrDinGhazzi.MurahFiMuzah.Shamela0004126-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0984BadrDinGhazzi/0984BadrDinGhazzi.MurahFiMuzah/0984BadrDinGhazzi.MurahFiMuzah.Shamela0004126-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0984/0984BadrDinGhazzi.MurahFiMuzah.Shamela0004126-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0984BadrDinGhazzi/0984BadrDinGhazzi.MurahFiMuzah/0984BadrDinGhazzi.MurahFiMuzah.Shamela0004126-ara1",
+      "size_bytes": 80584,
+      "checksum_sha256": "34c62e0bae0cdd7dc2ca0f0aa6f16aff025ced939f24e34469e03209f8697436",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "بسام عبد الوهاب الجابي | دار ابن حزم - بيروت"
+    }
+  ]
+}

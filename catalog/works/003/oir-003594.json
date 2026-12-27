@@ -1,0 +1,49 @@
+{
+  "id": "oir-003594",
+  "slug": "0642-ibn-abi-dam-adab-qada",
+  "title": {
+    "canonical": "Adab Qada"
+  },
+  "author": {
+    "canonical": "Ibn Abi al-Dam",
+    "ar": "ابن أبي الدم"
+  },
+  "aliases": [],
+  "author_death_hijri": 642,
+  "author_death_ce": 1244,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0642IbnAbiDam.AdabQada.Kraken220413202953-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0642IbnAbiDam/0642IbnAbiDam.AdabQada/0642IbnAbiDam.AdabQada.Kraken220413202953-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0642/0642IbnAbiDam.AdabQada.Kraken220413202953-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0642IbnAbiDam/0642IbnAbiDam.AdabQada/0642IbnAbiDam.AdabQada.Kraken220413202953-ara1",
+      "size_bytes": 1791270,
+      "checksum_sha256": "a277831c19c8dba29fbd259c582384d0380270eb238adc43a908559770339571",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/715077589",
+      "uncorrected_ocr": true
+    }
+  ]
+}

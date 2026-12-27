@@ -1,0 +1,49 @@
+{
+  "id": "oir-000849",
+  "slug": "0290-mufaddal-ibn-salama-fakhir",
+  "title": {
+    "canonical": "Fakhir",
+    "ar": "الفاخر"
+  },
+  "author": {
+    "canonical": "Mufaddal Ibn Salama",
+    "ar": "المفضل بن سلمة بن عاصم، أبو طالب"
+  },
+  "aliases": [],
+  "author_death_hijri": 290,
+  "author_death_ce": 903,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0290MufaddalIbnSalama.Fakhir.Shamela0009236-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0290MufaddalIbnSalama/0290MufaddalIbnSalama.Fakhir/0290MufaddalIbnSalama.Fakhir.Shamela0009236-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0290/0290MufaddalIbnSalama.Fakhir.Shamela0009236-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0290MufaddalIbnSalama/0290MufaddalIbnSalama.Fakhir/0290MufaddalIbnSalama.Fakhir.Shamela0009236-ara1",
+      "size_bytes": 488485,
+      "checksum_sha256": "856044afab5b60cf42d7ce7844c8ce2380accca720884ade5c211d4f697554e0",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد العليم الطحاوي | دار إحياء الكتب العربية، عيسى البابي الحلبي"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "oir-005258",
+  "slug": "0855-badr-din-ayni-sayf-muhannad",
+  "title": {
+    "canonical": "al-Sayf al-Muhannad fi sirat al-Malik al-Muayyad"
+  },
+  "author": {
+    "canonical": "Badr al-Din al-Ayni",
+    "ar": "بدر الدين العيني"
+  },
+  "aliases": [
+    "Sayf Muhannad"
+  ],
+  "author_death_hijri": 855,
+  "author_death_ce": 1451,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0855BadrDinCayni.SayfMuhannad.MMS00024-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0855BadrDinCayni/0855BadrDinCayni.SayfMuhannad/0855BadrDinCayni.SayfMuhannad.MMS00024-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0855/0855BadrDinCayni.SayfMuhannad.MMS00024-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0855BadrDinCayni/0855BadrDinCayni.SayfMuhannad/0855BadrDinCayni.SayfMuhannad.MMS00024-ara1",
+      "size_bytes": 480671,
+      "checksum_sha256": "78779142aafdc48b64ed342b44e88a5ad5c5e8a629e7b977e6ffcf421b0acf83",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "Fahīm Muḥammad Shaltūt | al-Hayʾa al-ʿāmma li-quṣur al-thaqāfa"
+    }
+  ]
+}

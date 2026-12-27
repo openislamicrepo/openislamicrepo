@@ -1,0 +1,72 @@
+{
+  "id": "oir-003760",
+  "slug": "0660-sultan-ulama-izz-din-dimashqi-fawaid-fi-ikhtisar-maqasid",
+  "title": {
+    "canonical": "Fawaid Fi Ikhtisar Maqasid",
+    "ar": "الفوائد في اختصار المقاصد"
+  },
+  "author": {
+    "canonical": "Sultan al-Ulama Izz al-Din al-Dimashqi",
+    "ar": "سلطان العلماء عز الدين الدمشقي"
+  },
+  "aliases": [],
+  "author_death_hijri": 660,
+  "author_death_ce": 1262,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0660SultanCulamaCizzDinDimashqi.FawaidFiIkhtisarMaqasid.JK000260-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0660SultanCulamaCizzDinDimashqi/0660SultanCulamaCizzDinDimashqi.FawaidFiIkhtisarMaqasid/0660SultanCulamaCizzDinDimashqi.FawaidFiIkhtisarMaqasid.JK000260-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0660/0660SultanCulamaCizzDinDimashqi.FawaidFiIkhtisarMaqasid.JK000260-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0660SultanCulamaCizzDinDimashqi/0660SultanCulamaCizzDinDimashqi.FawaidFiIkhtisarMaqasid/0660SultanCulamaCizzDinDimashqi.FawaidFiIkhtisarMaqasid.JK000260-ara1",
+      "size_bytes": 146839,
+      "checksum_sha256": "7f861859eb98d489530636beabf24a300b12303a74d04f5c9308f384de563b3b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "إياد خالد الطباع | دمشق | 1416 | دار الفكر المعاصر , دار الفكر"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0660SultanCulamaCizzDinDimashqi.FawaidFiIkhtisarMaqasid.Shamela0006291-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0660SultanCulamaCizzDinDimashqi/0660SultanCulamaCizzDinDimashqi.FawaidFiIkhtisarMaqasid/0660SultanCulamaCizzDinDimashqi.FawaidFiIkhtisarMaqasid.Shamela0006291-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0660/0660SultanCulamaCizzDinDimashqi.FawaidFiIkhtisarMaqasid.Shamela0006291-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0660SultanCulamaCizzDinDimashqi/0660SultanCulamaCizzDinDimashqi.FawaidFiIkhtisarMaqasid/0660SultanCulamaCizzDinDimashqi.FawaidFiIkhtisarMaqasid.Shamela0006291-ara1",
+      "size_bytes": 147166,
+      "checksum_sha256": "59c9a969b5414d58fae342194ccff521fa67d9a61d45bb70c85d47591305f6b0",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "إياد خالد الطباع | دار الفكر المعاصر , دار الفكر - دمشق"
+    }
+  ]
+}

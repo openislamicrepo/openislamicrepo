@@ -1,0 +1,74 @@
+{
+  "id": "oir-003807",
+  "slug": "0666-ibn-abi-bakr-zayn-din-razi-tuhfat-muluk",
+  "title": {
+    "canonical": "Tuhfat Muluk",
+    "ar": "تحفة الملوك"
+  },
+  "author": {
+    "canonical": "Ibn Abi Bakr Zayn Din Razi",
+    "ar": "زين الدين أبو عبد الله محمد بن أبي بكر بن عبد القادر الحنفي الرازي"
+  },
+  "aliases": [
+    "تحفة الملوك (في فقه مذهب الإمام أبي حنيفة النعمان)"
+  ],
+  "author_death_hijri": 666,
+  "author_death_ce": 1268,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0666IbnAbiBakrZaynDinRazi.TuhfatMuluk.JK000114-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0666IbnAbiBakrZaynDinRazi/0666IbnAbiBakrZaynDinRazi.TuhfatMuluk/0666IbnAbiBakrZaynDinRazi.TuhfatMuluk.JK000114-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0666/0666IbnAbiBakrZaynDinRazi.TuhfatMuluk.JK000114-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0666IbnAbiBakrZaynDinRazi/0666IbnAbiBakrZaynDinRazi.TuhfatMuluk/0666IbnAbiBakrZaynDinRazi.TuhfatMuluk.JK000114-ara1",
+      "size_bytes": 146922,
+      "checksum_sha256": "00226cd1c5600fae7785a630912aa18db1ca201e5ea8abc565a6542c696e51d8",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. عبد الله نذير أحمد | بيروت | 1417 | دار البشائر الإسلامية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0666IbnAbiBakrZaynDinRazi.TuhfatMuluk.Shamela0006173-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0666IbnAbiBakrZaynDinRazi/0666IbnAbiBakrZaynDinRazi.TuhfatMuluk/0666IbnAbiBakrZaynDinRazi.TuhfatMuluk.Shamela0006173-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0666/0666IbnAbiBakrZaynDinRazi.TuhfatMuluk.Shamela0006173-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0666IbnAbiBakrZaynDinRazi/0666IbnAbiBakrZaynDinRazi.TuhfatMuluk/0666IbnAbiBakrZaynDinRazi.TuhfatMuluk.Shamela0006173-ara1",
+      "size_bytes": 152454,
+      "checksum_sha256": "53d9e50580afd43a96eae6f94d61093e77be5b24034d330d48e43bb385b938f2",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. عبد الله نذير أحمد | دار البشائر الإسلامية - بيروت"
+    }
+  ]
+}

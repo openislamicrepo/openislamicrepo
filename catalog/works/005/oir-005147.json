@@ -1,0 +1,72 @@
+{
+  "id": "oir-005147",
+  "slug": "0845-maqrizi-ittiaz-hunafa",
+  "title": {
+    "canonical": "Ittiaz Hunafa",
+    "ar": "إتعاظ الحنفا بأخبار الأإمة الفاطميين الخلفا"
+  },
+  "author": {
+    "canonical": "al-Maqrizi",
+    "ar": "المقريزي"
+  },
+  "aliases": [],
+  "author_death_hijri": 845,
+  "author_death_ce": 1441,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0845Maqrizi.ItticazHunafa.Shamela0000176-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0845Maqrizi/0845Maqrizi.ItticazHunafa/0845Maqrizi.ItticazHunafa.Shamela0000176-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0845/0845Maqrizi.ItticazHunafa.Shamela0000176-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0845Maqrizi/0845Maqrizi.ItticazHunafa/0845Maqrizi.ItticazHunafa.Shamela0000176-ara1.mARkdown",
+      "size_bytes": 1879579,
+      "checksum_sha256": "cb2b6c6cd6b30dfd8485c0b86836ba21f5dfa7ee3381f45ccdf6f559e8be85df",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/4770979874 | المجلس الأعلى للشئون الإسلامية - لجنة إحياء التراث الإسلامي"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0845Maqrizi.ItticazHunafa.JK009215-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0845Maqrizi/0845Maqrizi.ItticazHunafa/0845Maqrizi.ItticazHunafa.JK009215-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0845/0845Maqrizi.ItticazHunafa.JK009215-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0845Maqrizi/0845Maqrizi.ItticazHunafa/0845Maqrizi.ItticazHunafa.JK009215-ara1",
+      "size_bytes": 1906651,
+      "checksum_sha256": "41b4d596f26ed5e1f9887678d184628344b963b09ad7a966b2ced357b819edc6",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. جمال الدين الشيال | مصر | 1416هـ - 1996م | وزارة الأوقاف"
+    }
+  ]
+}

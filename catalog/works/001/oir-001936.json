@@ -1,0 +1,96 @@
+{
+  "id": "oir-001936",
+  "slug": "0413-shaykh-mufid-hikayat",
+  "title": {
+    "canonical": "Hikayat",
+    "ar": "الحكايات في مخالفات المعتزلة من العدلية والفرق بينهم وبين الشيعة الإمامية"
+  },
+  "author": {
+    "canonical": "Shaykh Mufid",
+    "ar": "الشيخ المفيد"
+  },
+  "aliases": [
+    "الحكايات"
+  ],
+  "author_death_hijri": 413,
+  "author_death_ce": 1022,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0413ShaykhMufid.Hikayat.Masaha004544-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0413ShaykhMufid/0413ShaykhMufid.Hikayat/0413ShaykhMufid.Hikayat.Masaha004544-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0413/0413ShaykhMufid.Hikayat.Masaha004544-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0413ShaykhMufid/0413ShaykhMufid.Hikayat/0413ShaykhMufid.Hikayat.Masaha004544-ara1",
+      "size_bytes": 30713,
+      "checksum_sha256": "0bcab5e4be534c798417d25039710b0a65c9cb03a4d444042157a25c915d1265",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مؤتمر الشيخ المفيد | مؤتمر الشيخ المفيد"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0413ShaykhMufid.Hikayat.Shia001301-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0413ShaykhMufid/0413ShaykhMufid.Hikayat/0413ShaykhMufid.Hikayat.Shia001301-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0413/0413ShaykhMufid.Hikayat.Shia001301-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0413ShaykhMufid/0413ShaykhMufid.Hikayat/0413ShaykhMufid.Hikayat.Shia001301-ara1",
+      "size_bytes": 147632,
+      "checksum_sha256": "fc2c06d0ac077e6e02416cbba861b32e284f2b00316db829e754714722aa4533",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "السيد محمد رضا الحسيني الجلالي | 1414 - 1993 م"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0413ShaykhMufid.Hikayat.Zaydiyya0000317-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0413ShaykhMufid/0413ShaykhMufid.Hikayat/0413ShaykhMufid.Hikayat.Zaydiyya0000317-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0413/0413ShaykhMufid.Hikayat.Zaydiyya0000317-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0413ShaykhMufid/0413ShaykhMufid.Hikayat/0413ShaykhMufid.Hikayat.Zaydiyya0000317-ara1",
+      "size_bytes": 143445,
+      "checksum_sha256": "d540f4367176833725c61fac64b7e388a8bc26bb960223eb62a44fb39f103ed2",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

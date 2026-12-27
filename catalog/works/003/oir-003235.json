@@ -1,0 +1,70 @@
+{
+  "id": "oir-003235",
+  "slug": "0597-imad-din-katib-isfahani-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "ar": "ديوان عماد الدين الأصبهاني"
+  },
+  "author": {
+    "canonical": "Imad al-Din al-Katib al-Isfahani",
+    "ar": "عماد الدين الكاتب الاصفهاني"
+  },
+  "aliases": [],
+  "author_death_hijri": 597,
+  "author_death_ce": 1201,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0597CimadDinKatibIsfahani.Diwan.JK007625-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0597CimadDinKatibIsfahani/0597CimadDinKatibIsfahani.Diwan/0597CimadDinKatibIsfahani.Diwan.JK007625-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0597/0597CimadDinKatibIsfahani.Diwan.JK007625-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0597CimadDinKatibIsfahani/0597CimadDinKatibIsfahani.Diwan/0597CimadDinKatibIsfahani.Diwan.JK007625-ara1",
+      "size_bytes": 379500,
+      "checksum_sha256": "824bbe4e6d995e442669d344ce1cb5b754e844d57d1b1a82868f0c149bacb299",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0597CimadDinKatibIsfahani.Diwan.ShamAY0037901-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0597CimadDinKatibIsfahani/0597CimadDinKatibIsfahani.Diwan/0597CimadDinKatibIsfahani.Diwan.ShamAY0037901-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0597/0597CimadDinKatibIsfahani.Diwan.ShamAY0037901-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0597CimadDinKatibIsfahani/0597CimadDinKatibIsfahani.Diwan/0597CimadDinKatibIsfahani.Diwan.ShamAY0037901-ara1",
+      "size_bytes": 349944,
+      "checksum_sha256": "632a19355b20f85cf7ec911fa0cdb337a8b896e0b177a75788f0688cae02176d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

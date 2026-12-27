@@ -1,0 +1,49 @@
+{
+  "id": "oir-003464",
+  "slug": "0619-najib-din-samarqandi-usul-tarkib-adwiya",
+  "title": {
+    "canonical": "Usul Tarkib Adwiya",
+    "ar": "أصول تركيب الأدوية"
+  },
+  "author": {
+    "canonical": "Najib al-Din al-Samarqandi",
+    "ar": "نجيب الدين السمرقندي"
+  },
+  "aliases": [],
+  "author_death_hijri": 619,
+  "author_death_ce": 1222,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "science",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0619NajibDinSamarqandi.UsulTarkibAdwiya.AOCP20251104060-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0619NajibDinSamarqandi/0619NajibDinSamarqandi.UsulTarkibAdwiya/0619NajibDinSamarqandi.UsulTarkibAdwiya.AOCP20251104060-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0619/0619NajibDinSamarqandi.UsulTarkibAdwiya.AOCP20251104060-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0619NajibDinSamarqandi/0619NajibDinSamarqandi.UsulTarkibAdwiya/0619NajibDinSamarqandi.UsulTarkibAdwiya.AOCP20251104060-ara1",
+      "size_bytes": 221295,
+      "checksum_sha256": "0be52106a9d0ddee6af0213472bc7ddf16f14575b1981ed995103d0337981e4b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "uncorrected_ocr": true
+    }
+  ]
+}

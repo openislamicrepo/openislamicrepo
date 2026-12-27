@@ -1,0 +1,71 @@
+{
+  "id": "oir-006666",
+  "slug": "1285-ibn-hasan-al-shaykh-iman",
+  "title": {
+    "canonical": "Iman",
+    "ar": "الإيمان والرد على أهل البدع"
+  },
+  "author": {
+    "canonical": "Ibn Hasan Al Shaykh",
+    "ar": "عبد الرحمن بن حسن بن محمد بن عبد الوهاب بن سليمان التميمي"
+  },
+  "aliases": [],
+  "author_death_hijri": 1285,
+  "author_death_ce": 1868,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1285IbnHasanAlShaykh.Iman.Shamela0009841-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1285IbnHasanAlShaykh/1285IbnHasanAlShaykh.Iman/1285IbnHasanAlShaykh.Iman.Shamela0009841-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1285/1285IbnHasanAlShaykh.Iman.Shamela0009841-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1285IbnHasanAlShaykh/1285IbnHasanAlShaykh.Iman/1285IbnHasanAlShaykh.Iman.Shamela0009841-ara1",
+      "size_bytes": 327320,
+      "checksum_sha256": "458e2215722b87e6564c4bb8622313b58a2bbf40ed047d11e0ece15c0b0c785b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دار العاصمة، الرياض، المملكة العربية السعودية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1285IbnHasanAlShaykh.Iman.JK012057-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1285IbnHasanAlShaykh/1285IbnHasanAlShaykh.Iman/1285IbnHasanAlShaykh.Iman.JK012057-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1285/1285IbnHasanAlShaykh.Iman.JK012057-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1285IbnHasanAlShaykh/1285IbnHasanAlShaykh.Iman/1285IbnHasanAlShaykh.Iman.JK012057-ara1",
+      "size_bytes": 57005,
+      "checksum_sha256": "b3501870b98d9a2338a4c6b80519f5cfbc95822f20c37c655827811be98cba0d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

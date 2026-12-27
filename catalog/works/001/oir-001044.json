@@ -1,0 +1,48 @@
+{
+  "id": "oir-001044",
+  "slug": "0311-ibn-bajir-bajiri-jami-musnad",
+  "title": {
+    "canonical": "Jami Musnad",
+    "ar": "مستخرج البجيري على الجامع الصحيح للبخاري"
+  },
+  "author": {
+    "canonical": "Ibn Bajir Bajiri",
+    "ar": "أبو حفص عمر بن محمد بن بجير البجيري (311 ه)"
+  },
+  "aliases": [],
+  "author_death_hijri": 311,
+  "author_death_ce": 923,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0311IbnBajirBajiri.JamicMusnad.ShamAY0038638-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0311IbnBajirBajiri/0311IbnBajirBajiri.JamicMusnad/0311IbnBajirBajiri.JamicMusnad.ShamAY0038638-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0311/0311IbnBajirBajiri.JamicMusnad.ShamAY0038638-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0311IbnBajirBajiri/0311IbnBajirBajiri.JamicMusnad/0311IbnBajirBajiri.JamicMusnad.ShamAY0038638-ara1",
+      "size_bytes": 768966,
+      "checksum_sha256": "5d896eb3649b4715ae2760f120c65192bf717fbd1d64c24e2ac1db44d5c99254",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "oir-002236",
+  "slug": "0444-abu-amr-dani-ilm-hadith",
+  "title": {
+    "canonical": "Ilm Hadith",
+    "ar": "كتاب في علم الحديث للداني"
+  },
+  "author": {
+    "canonical": "Abu Amr Dani",
+    "ar": "عثمان بن سعيد بن عثمان بن عمر أبو عمرو الداني"
+  },
+  "aliases": [],
+  "author_death_hijri": 444,
+  "author_death_ce": 1052,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0444AbuCamrDani.CilmHadith.ShamAY0034012-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0444AbuCamrDani/0444AbuCamrDani.CilmHadith/0444AbuCamrDani.CilmHadith.ShamAY0034012-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0444/0444AbuCamrDani.CilmHadith.ShamAY0034012-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0444AbuCamrDani/0444AbuCamrDani.CilmHadith/0444AbuCamrDani.CilmHadith.ShamAY0034012-ara1",
+      "size_bytes": 55546,
+      "checksum_sha256": "061940e95d3cd92347d483d418e3e1385f3ef6f1c3892923bb679d856f29b42e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "علي بن أحمد الكندي المرر | الأولى 1427 ه - 2006 م | مؤسسة بينونة للنشر والتوزيع - أبوظبي"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0444AbuCamrDani.CilmHadith.Shamela0030386-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0444AbuCamrDani/0444AbuCamrDani.CilmHadith/0444AbuCamrDani.CilmHadith.Shamela0030386-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0444/0444AbuCamrDani.CilmHadith.Shamela0030386-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0444AbuCamrDani/0444AbuCamrDani.CilmHadith/0444AbuCamrDani.CilmHadith.Shamela0030386-ara1",
+      "size_bytes": 55109,
+      "checksum_sha256": "8781ec04ad1bbcfb2a1019f1cb18f3bbe0cb21f18630a9a4457f45aaebe3cd13",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مخطوط نشر في برنامج جوامع الكلم المجاني التابع لموقع الشبكة الإسلامية"
+    }
+  ]
+}

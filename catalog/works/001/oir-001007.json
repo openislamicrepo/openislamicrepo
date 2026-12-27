@@ -1,0 +1,49 @@
+{
+  "id": "oir-001007",
+  "slug": "0305-ibn-zakariya-mutarriz-fawaid",
+  "title": {
+    "canonical": "Fawaid",
+    "ar": "فوائد أبي بكر القاسم المطرز وأماليه"
+  },
+  "author": {
+    "canonical": "Ibn Zakariya Mutarriz",
+    "ar": "أبو بكر القاسم بن زكريا بن يحيى البغدادي"
+  },
+  "aliases": [],
+  "author_death_hijri": 305,
+  "author_death_ce": 917,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0305IbnZakariyaMutarriz.Fawaid.Shamela0009563-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0305IbnZakariyaMutarriz/0305IbnZakariyaMutarriz.Fawaid/0305IbnZakariyaMutarriz.Fawaid.Shamela0009563-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0305/0305IbnZakariyaMutarriz.Fawaid.Shamela0009563-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0305IbnZakariyaMutarriz/0305IbnZakariyaMutarriz.Fawaid/0305IbnZakariyaMutarriz.Fawaid.Shamela0009563-ara1",
+      "size_bytes": 69976,
+      "checksum_sha256": "cabbda76dd7af77e77a70d54e06a5623902fbf7873da70a4b33476e6a9a12bb4",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "ناصر بن محمد المنيع | دارالوطن للنش والتوزيع"
+    }
+  ]
+}

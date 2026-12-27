@@ -1,0 +1,72 @@
+{
+  "id": "oir-005428",
+  "slug": "0905-basrawi-tarikh",
+  "title": {
+    "canonical": "Tarikh",
+    "ar": "تاريخ البصروي"
+  },
+  "author": {
+    "canonical": "Basrawi",
+    "ar": "البصروي"
+  },
+  "aliases": [],
+  "author_death_hijri": 905,
+  "author_death_ce": 1500,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0905Basrawi.Tarikh.Shamela0006637-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0905Basrawi/0905Basrawi.Tarikh/0905Basrawi.Tarikh.Shamela0006637-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0905/0905Basrawi.Tarikh.Shamela0006637-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0905Basrawi/0905Basrawi.Tarikh/0905Basrawi.Tarikh.Shamela0006637-ara1.completed",
+      "size_bytes": 406101,
+      "checksum_sha256": "27fa55595cacf716db4367923d908a2a8131e2057afe18781c024a2883af461e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/4771119663 | أكرم حسن العلبي | دار المأمون للتراث - دمشق"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0905Basrawi.Tarikh.JK000400-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0905Basrawi/0905Basrawi.Tarikh/0905Basrawi.Tarikh.JK000400-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0905/0905Basrawi.Tarikh.JK000400-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0905Basrawi/0905Basrawi.Tarikh/0905Basrawi.Tarikh.JK000400-ara1",
+      "size_bytes": 405558,
+      "checksum_sha256": "79d20b32c817db19da34c1440036a76a54e74a34340a8c4c1426c9352d3e50f2",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أكرم حسن العلبي | دمشق | 1408 | دار المأمون للتراث"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "oir-004476",
+  "slug": "0748-dhahabi-tadhhib-tahdhib",
+  "title": {
+    "canonical": "Tadhhib Tahdhib",
+    "ar": "تذهيب تهذيب الكمال في أسماء الرجال"
+  },
+  "author": {
+    "canonical": "Shams al-Din al-Dhahabi",
+    "ar": "شمس الدين الذهبي",
+    "tr": "Şemseddin ez-Zehebî"
+  },
+  "aliases": [],
+  "author_death_hijri": 748,
+  "author_death_ce": 1348,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "rijal",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0748Dhahabi.TadhhibTahdhib.Sham19Y0149213-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0748Dhahabi/0748Dhahabi.TadhhibTahdhib/0748Dhahabi.TadhhibTahdhib.Sham19Y0149213-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0748/0748Dhahabi.TadhhibTahdhib.Sham19Y0149213-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0748Dhahabi/0748Dhahabi.TadhhibTahdhib/0748Dhahabi.TadhhibTahdhib.Sham19Y0149213-ara1.completed",
+      "size_bytes": 7010626,
+      "checksum_sha256": "62676cbfa60c4a91eb1ccdb6b5c213cc176719c571404978e43300771adc7199",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://worldcat.org/en/title/236040720 | غنيم عباس غنيم - مجدي السيد أمين | الفاروق الحديثة للطباعة والنشر"
+    }
+  ]
+}

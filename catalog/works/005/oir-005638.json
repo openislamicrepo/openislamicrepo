@@ -1,0 +1,74 @@
+{
+  "id": "oir-005638",
+  "slug": "0919-ibn-ghazi-miknasi-taallul-bi-rusum-isnad",
+  "title": {
+    "canonical": "Taallul Bi Rusum Isnad",
+    "ar": "ثبت أبي جعفر أحمد بن علي البلوي الوادي أشي"
+  },
+  "author": {
+    "canonical": "Ibn Ghazi Miknasi",
+    "ar": "أبو جعفر أحمد بن علي البلوي الوادي آشي"
+  },
+  "aliases": [
+    "ثبت أبي جعفر أحمد بن علي"
+  ],
+  "author_death_hijri": 919,
+  "author_death_ce": 1513,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "bibliography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0919IbnGhaziMiknasi.TacallulBiRusumIsnad.Shamela0010736BK2-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0919IbnGhaziMiknasi/0919IbnGhaziMiknasi.TacallulBiRusumIsnad/0919IbnGhaziMiknasi.TacallulBiRusumIsnad.Shamela0010736BK2-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0919/0919IbnGhaziMiknasi.TacallulBiRusumIsnad.Shamela0010736BK2-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0919IbnGhaziMiknasi/0919IbnGhaziMiknasi.TacallulBiRusumIsnad/0919IbnGhaziMiknasi.TacallulBiRusumIsnad.Shamela0010736BK2-ara1.mARkdown",
+      "size_bytes": 36765,
+      "checksum_sha256": "7893d774cd60ca6567d185b3d12b1d1e67b084907bc5bd9af7f37a619f35789d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/4770110924 | عبد الله العمراني | دار الغرب الاسلامي - بيروت/ لبنان"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0919IbnGhaziMiknasi.TacallulBiRusumIsnad.JK001251BK2-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0919IbnGhaziMiknasi/0919IbnGhaziMiknasi.TacallulBiRusumIsnad/0919IbnGhaziMiknasi.TacallulBiRusumIsnad.JK001251BK2-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0919/0919IbnGhaziMiknasi.TacallulBiRusumIsnad.JK001251BK2-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0919IbnGhaziMiknasi/0919IbnGhaziMiknasi.TacallulBiRusumIsnad/0919IbnGhaziMiknasi.TacallulBiRusumIsnad.JK001251BK2-ara1",
+      "size_bytes": 88231,
+      "checksum_sha256": "98458f4b6272cefc1368b62b00a5121bd0727f15dc2ed9f457924e70fa03220e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الله العمراني | بيروت/ لبنان | 1403هـ | دار الغرب الاسلامي"
+    }
+  ]
+}

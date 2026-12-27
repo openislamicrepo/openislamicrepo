@@ -1,0 +1,98 @@
+{
+  "id": "oir-000542",
+  "slug": "0255-jahiz-maad-wa-maash",
+  "title": {
+    "canonical": "Maad Wa Maash",
+    "ar": "رسائل الجاحظ"
+  },
+  "author": {
+    "canonical": "Amr ibn Bahr al-Jahiz",
+    "ar": "عمرو بن بحر الجاحظ",
+    "tr": "Câhiz"
+  },
+  "aliases": [
+    "الرسائل السياسية"
+  ],
+  "author_death_hijri": 255,
+  "author_death_ce": 869,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0255Jahiz.MacadWaMacash.Shamela0010428BK4-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0255Jahiz/0255Jahiz.MacadWaMacash/0255Jahiz.MacadWaMacash.Shamela0010428BK4-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0255/0255Jahiz.MacadWaMacash.Shamela0010428BK4-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0255Jahiz/0255Jahiz.MacadWaMacash/0255Jahiz.MacadWaMacash.Shamela0010428BK4-ara1.mARkdown",
+      "size_bytes": 65408,
+      "checksum_sha256": "343df658443183c5b24b529b78fa6bdfaa5decdffdaf4e745263b161e9ee0489",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/14187964 | عبد السلام محمد هارون | 1384 ه - 1964 م | مكتبة الخانجي، القاهرة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0255Jahiz.MacadWaMacash.Shamela0010428BK33-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0255Jahiz/0255Jahiz.MacadWaMacash/0255Jahiz.MacadWaMacash.Shamela0010428BK33-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0255/0255Jahiz.MacadWaMacash.Shamela0010428BK33-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0255Jahiz/0255Jahiz.MacadWaMacash/0255Jahiz.MacadWaMacash.Shamela0010428BK33-ara1.mARkdown",
+      "size_bytes": 15623,
+      "checksum_sha256": "2d0de75f0929e050aa8d11140f8273030bcee38913fb0d14d0c394d328df57ec",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/14187964 | عبد السلام محمد هارون | 1384 ه - 1964 م | مكتبة الخانجي، القاهرة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0255Jahiz.MacadWaMacash.Shamela0010709BK1-ara2",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0255Jahiz/0255Jahiz.MacadWaMacash/0255Jahiz.MacadWaMacash.Shamela0010709BK1-ara2.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0255/0255Jahiz.MacadWaMacash.Shamela0010709BK1-ara2",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0255Jahiz/0255Jahiz.MacadWaMacash/0255Jahiz.MacadWaMacash.Shamela0010709BK1-ara2.mARkdown",
+      "size_bytes": 66052,
+      "checksum_sha256": "b0f8aff4b72f7c392e729aca325a0cb1a87cb513cfb74adb2e9b7d3656755fdf",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/241398908 | دار ومكتبة الهلال، بيروت"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "oir-004471",
+  "slug": "0748-dhahabi-mustamlah",
+  "title": {
+    "canonical": "Mustamlah",
+    "ar": "المستملح من كتاب التكملة"
+  },
+  "author": {
+    "canonical": "Shams al-Din al-Dhahabi",
+    "ar": "شمس الدين الذهبي",
+    "tr": "Şemseddin ez-Zehebî"
+  },
+  "aliases": [],
+  "author_death_hijri": 748,
+  "author_death_ce": 1348,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0748Dhahabi.Mustamlah.ShamAY0034658-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0748Dhahabi/0748Dhahabi.Mustamlah/0748Dhahabi.Mustamlah.ShamAY0034658-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0748/0748Dhahabi.Mustamlah.ShamAY0034658-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0748Dhahabi/0748Dhahabi.Mustamlah/0748Dhahabi.Mustamlah.ShamAY0034658-ara1.completed",
+      "size_bytes": 642709,
+      "checksum_sha256": "3613960054d5537ee1c33fd747a6e255b3d2183507f44a32430aca2926215676",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://worldcat.org/en/title/1238007015 | د. بشار عواد معروف | الأولى، 1429ه - 2008م | دار الغرب الإسلامي - تونس"
+    }
+  ]
+}

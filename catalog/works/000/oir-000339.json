@@ -1,0 +1,74 @@
+{
+  "id": "oir-000339",
+  "slug": "0216-ibn-qurayb-asmai-sha",
+  "title": {
+    "canonical": "Sha",
+    "ar": "كتاب الشاء"
+  },
+  "author": {
+    "canonical": "al-Asmai",
+    "ar": "الأصمعي"
+  },
+  "aliases": [
+    "الشاء"
+  ],
+  "author_death_hijri": 216,
+  "author_death_ce": 831,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0216IbnQuraybAsmaci.Sha.JK009217-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0216IbnQuraybAsmaci/0216IbnQuraybAsmaci.Sha/0216IbnQuraybAsmaci.Sha.JK009217-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0216/0216IbnQuraybAsmaci.Sha.JK009217-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0216IbnQuraybAsmaci/0216IbnQuraybAsmaci.Sha/0216IbnQuraybAsmaci.Sha.JK009217-ara1",
+      "size_bytes": 24211,
+      "checksum_sha256": "e69d20dee5a9803f894ffb13184f58b582ad2dbcb2e1b4555d00e8fff8ab222a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "حققه وعلق عليه وقدم له / الدكتور صبيح التميمي | لبنان / بيروت | 1407هـ - 1987م | دار أسامة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0216IbnQuraybAsmaci.Sha.Shamela0008826-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0216IbnQuraybAsmaci/0216IbnQuraybAsmaci.Sha/0216IbnQuraybAsmaci.Sha.Shamela0008826-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0216/0216IbnQuraybAsmaci.Sha.Shamela0008826-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0216IbnQuraybAsmaci/0216IbnQuraybAsmaci.Sha/0216IbnQuraybAsmaci.Sha.Shamela0008826-ara1",
+      "size_bytes": 23627,
+      "checksum_sha256": "abda845abf400bd688658ac3c925f9be0cbe73acd1d89da9c77365c4b6a0a444",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الدكتور صبيح التميمي | دار أسامة - لبنان / بيروت"
+    }
+  ]
+}

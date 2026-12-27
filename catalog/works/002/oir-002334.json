@@ -1,0 +1,73 @@
+{
+  "id": "oir-002334",
+  "slug": "0456-ibn-hazm-hajjat-wida",
+  "title": {
+    "canonical": "Hajjat Wida",
+    "ar": "حجة الوداع"
+  },
+  "author": {
+    "canonical": "Ali ibn Ahmad ibn Hazm",
+    "ar": "علي بن أحمد ابن حزم",
+    "tr": "İbn Hazm"
+  },
+  "aliases": [],
+  "author_death_hijri": 456,
+  "author_death_ce": 1064,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0456IbnHazm.HajjatWidac.JK001284-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0456IbnHazm/0456IbnHazm.HajjatWidac/0456IbnHazm.HajjatWidac.JK001284-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0456/0456IbnHazm.HajjatWidac.JK001284-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0456IbnHazm/0456IbnHazm.HajjatWidac/0456IbnHazm.HajjatWidac.JK001284-ara1",
+      "size_bytes": 698720,
+      "checksum_sha256": "761a9bb900961d3a6295e3426b2210f40c57a5b80ea2ecb80ef54fe3e4fa6667",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أبو صهيب الكرمي | الرياض | 1998 | بيت الأفكار الدولية للنشر والتوزيع"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0456IbnHazm.HajjatWidac.Shamela0013109-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0456IbnHazm/0456IbnHazm.HajjatWidac/0456IbnHazm.HajjatWidac.Shamela0013109-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0456/0456IbnHazm.HajjatWidac.Shamela0013109-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0456IbnHazm/0456IbnHazm.HajjatWidac/0456IbnHazm.HajjatWidac.Shamela0013109-ara1",
+      "size_bytes": 720596,
+      "checksum_sha256": "6a2939ab10645ef85a9bf641f348170f6a7a3b2277b115fe1d6b4fa54e16169e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أبو صهيب الكرمي | بيت الأفكار الدولية للنشر والتوزيع - الرياض"
+    }
+  ]
+}

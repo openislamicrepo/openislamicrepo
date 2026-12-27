@@ -1,0 +1,48 @@
+{
+  "id": "oir-001838",
+  "slug": "0400-pseudo-farabi-uyun-masail",
+  "title": {
+    "canonical": "Uyun Masail",
+    "ar": "عيون المسائل"
+  },
+  "author": {
+    "canonical": "Abu Nasr al-Farabi",
+    "ar": "أبو نصر الفرابي"
+  },
+  "aliases": [],
+  "author_death_hijri": 400,
+  "author_death_ce": 1010,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0400PseudoFarabi.CuyunMasail.ALCorpus00033-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0400PseudoFarabi/0400PseudoFarabi.CuyunMasail/0400PseudoFarabi.CuyunMasail.ALCorpus00033-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0400/0400PseudoFarabi.CuyunMasail.ALCorpus00033-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0400PseudoFarabi/0400PseudoFarabi.CuyunMasail/0400PseudoFarabi.CuyunMasail.ALCorpus00033-ara1",
+      "size_bytes": 7134,
+      "checksum_sha256": "b75b1d833cb5f959dbc20ea6760f9a986b63291209b3351a424293ae4ce16dac",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

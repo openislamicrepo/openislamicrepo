@@ -1,0 +1,71 @@
+{
+  "id": "oir-006506",
+  "slug": "1225-ibn-nasir-najdi-fawakih-idhab",
+  "title": {
+    "canonical": "Fawakih Idhab",
+    "ar": "الفواكه العذاب في الرد على من لم يحكم السنة والكتاب"
+  },
+  "author": {
+    "canonical": "Ibn Nasir Najdi",
+    "ar": "حمد بن ناصر بن عثمان بن معمر النجدي التميمي الحنبلي"
+  },
+  "aliases": [],
+  "author_death_hijri": 1225,
+  "author_death_ce": 1810,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1225IbnNasirNajdi.FawakihCidhab.JK010001-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1225IbnNasirNajdi/1225IbnNasirNajdi.FawakihCidhab/1225IbnNasirNajdi.FawakihCidhab.JK010001-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1225/1225IbnNasirNajdi.FawakihCidhab.JK010001-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1225IbnNasirNajdi/1225IbnNasirNajdi.FawakihCidhab/1225IbnNasirNajdi.FawakihCidhab.JK010001-ara1",
+      "size_bytes": 12556344,
+      "checksum_sha256": "00f80d9ebdca37caa1df9d738abf6b5b464e7f5c06b06393e9e9d62ae594bec7",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1225IbnNasirNajdi.FawakihCidhab.Shamela0000001-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1225IbnNasirNajdi/1225IbnNasirNajdi.FawakihCidhab/1225IbnNasirNajdi.FawakihCidhab.Shamela0000001-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1225/1225IbnNasirNajdi.FawakihCidhab.Shamela0000001-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1225IbnNasirNajdi/1225IbnNasirNajdi.FawakihCidhab/1225IbnNasirNajdi.FawakihCidhab.Shamela0000001-ara1",
+      "size_bytes": 147595,
+      "checksum_sha256": "4ff976dfbadd7cf946eae1d4214e273305755d05c751fb1ba075a4245fe186a9",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد السلام بن برجس بن ناصر آل عبد الكريم | دار العاصمة"
+    }
+  ]
+}

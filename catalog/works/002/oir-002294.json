@@ -1,0 +1,71 @@
+{
+  "id": "oir-002294",
+  "slug": "0450-abu-hasan-mawardi-iqna-fi-fiqh",
+  "title": {
+    "canonical": "Iqna Fi Fiqh",
+    "ar": "الإقناع في الفقه الشافعي"
+  },
+  "author": {
+    "canonical": "Abu al-Hasan al-Mawardi",
+    "ar": "أبو الحسن الماوردي",
+    "tr": "İmam Mâverdî"
+  },
+  "aliases": [],
+  "author_death_hijri": 450,
+  "author_death_ce": 1058,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0450AbuHasanMawardi.IqnacFiFiqh.JK000290-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0450AbuHasanMawardi/0450AbuHasanMawardi.IqnacFiFiqh/0450AbuHasanMawardi.IqnacFiFiqh.JK000290-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0450/0450AbuHasanMawardi.IqnacFiFiqh.JK000290-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0450AbuHasanMawardi/0450AbuHasanMawardi.IqnacFiFiqh/0450AbuHasanMawardi.IqnacFiFiqh.JK000290-ara1",
+      "size_bytes": 263212,
+      "checksum_sha256": "e3ae6890179db2171c0a02cd4896a9eee43c4b3363b72f9f3c7ab0643f62e8a3",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0450AbuHasanMawardi.IqnacFiFiqh.Shamela0006120-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0450AbuHasanMawardi/0450AbuHasanMawardi.IqnacFiFiqh/0450AbuHasanMawardi.IqnacFiFiqh.Shamela0006120-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0450/0450AbuHasanMawardi.IqnacFiFiqh.Shamela0006120-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0450AbuHasanMawardi/0450AbuHasanMawardi.IqnacFiFiqh/0450AbuHasanMawardi.IqnacFiFiqh.Shamela0006120-ara1",
+      "size_bytes": 263479,
+      "checksum_sha256": "fd43778b405c918e681d630cde9cd3f5bbacc5b70911b1298a2ee01a15b4d3fa",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

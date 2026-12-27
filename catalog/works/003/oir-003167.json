@@ -1,0 +1,49 @@
+{
+  "id": "oir-003167",
+  "slug": "0584-hasan-rassas-mukhtasar-fi-ithbat-arad",
+  "title": {
+    "canonical": "Mukhtasar Fi Ithbat Arad",
+    "ar": "مختصر في اثبات الأعراض"
+  },
+  "author": {
+    "canonical": "al-Hasan al-Rassas",
+    "ar": "الحسن الرصاص"
+  },
+  "aliases": [],
+  "author_death_hijri": 584,
+  "author_death_ce": 1188,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0584HasanRassas.MukhtasarFiIthbatAcrad.JT002-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0584HasanRassas/0584HasanRassas.MukhtasarFiIthbatAcrad/0584HasanRassas.MukhtasarFiIthbatAcrad.JT002-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0584/0584HasanRassas.MukhtasarFiIthbatAcrad.JT002-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0584HasanRassas/0584HasanRassas.MukhtasarFiIthbatAcrad/0584HasanRassas.MukhtasarFiIthbatAcrad.JT002-ara1.mARkdown",
+      "size_bytes": 19150,
+      "checksum_sha256": "8ed1b89261ab8c08dc7d60366de0c376f6413c28e259057b99fffb362b8b75a1",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://doi.org/10.1163/24682470-12340025"
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "id": "oir-004901",
+  "slug": "0803-ibn-lahham-ala-din-bali-qawaid",
+  "title": {
+    "canonical": "Qawaid",
+    "ar": "القواعد والفوائد الأصولية"
+  },
+  "author": {
+    "canonical": "Ibn Lahham Ala Din Bali",
+    "ar": "ابن اللحام، علاء الدين أبو الحسن علي بن محمد بن عباس البعلي الدمشقي الحنبلي"
+  },
+  "aliases": [
+    "القواعد والفوائد الأصولية - ت: الفقي",
+    "القواعد والفوائد الأصولية ومايتبعها من الأحكام الفرعية"
+  ],
+  "author_death_hijri": 803,
+  "author_death_ce": 1401,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0803IbnLahhamCalaDinBacli.Qawacid.JK000879-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0803IbnLahhamCalaDinBacli/0803IbnLahhamCalaDinBacli.Qawacid/0803IbnLahhamCalaDinBacli.Qawacid.JK000879-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0803/0803IbnLahhamCalaDinBacli.Qawacid.JK000879-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0803IbnLahhamCalaDinBacli/0803IbnLahhamCalaDinBacli.Qawacid/0803IbnLahhamCalaDinBacli.Qawacid.JK000879-ara1",
+      "size_bytes": 710935,
+      "checksum_sha256": "f8d0b41d8c56f7ac57e829db8695d3703183b1e2d562f14164c9c6bd72c20e5a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد حامد الفقي | القاهرة | 1375 - 1956 | مطبعة السنة المحمدية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0803IbnLahhamCalaDinBacli.Qawacid.ShamAY0034193-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0803IbnLahhamCalaDinBacli/0803IbnLahhamCalaDinBacli.Qawacid/0803IbnLahhamCalaDinBacli.Qawacid.ShamAY0034193-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0803/0803IbnLahhamCalaDinBacli.Qawacid.ShamAY0034193-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0803IbnLahhamCalaDinBacli/0803IbnLahhamCalaDinBacli.Qawacid/0803IbnLahhamCalaDinBacli.Qawacid.ShamAY0034193-ara1",
+      "size_bytes": 712056,
+      "checksum_sha256": "f41472be6691133755ac3e6b4993b544b465b35db137d717d39d470e4d04298e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد حامد الفقي | مطبعة السنة المحمدية - القاهرة، 1375 - 1956"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0803IbnLahhamCalaDinBacli.Qawacid.Shamela0008526-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0803IbnLahhamCalaDinBacli/0803IbnLahhamCalaDinBacli.Qawacid/0803IbnLahhamCalaDinBacli.Qawacid.Shamela0008526-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0803/0803IbnLahhamCalaDinBacli.Qawacid.Shamela0008526-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0803IbnLahhamCalaDinBacli/0803IbnLahhamCalaDinBacli.Qawacid/0803IbnLahhamCalaDinBacli.Qawacid.Shamela0008526-ara1",
+      "size_bytes": 722414,
+      "checksum_sha256": "d1efbaa04ca15696f92db87137381a77415ca7b3dde39e105d8e503cdcc706b0",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الكريم الفضيلي | المكتبة العصرية"
+    }
+  ]
+}

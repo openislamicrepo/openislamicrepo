@@ -1,0 +1,98 @@
+{
+  "id": "oir-001093",
+  "slug": "0317-ibn-ammar-shahid-ilal-ahadith",
+  "title": {
+    "canonical": "Ilal Ahadith",
+    "ar": "علل الحديث في كتاب الصحيح"
+  },
+  "author": {
+    "canonical": "Ibn Ammar Shahid",
+    "ar": "أبو الفضل محمد بن أبي الحسين أحمد بن محمد بن عمار بن محمد بن حازم بن المعلى بن الجارود الجارودي، الهروي، الشهيد"
+  },
+  "aliases": [
+    "علل أحاديث صحيح مسلم بن الحجاج القشيري",
+    "علل الأحاديث في كتاب الصحيح المسلم بن الحجاج"
+  ],
+  "author_death_hijri": 317,
+  "author_death_ce": 929,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0317IbnCammarShahid.CilalAhadith.JK001029-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0317IbnCammarShahid/0317IbnCammarShahid.CilalAhadith/0317IbnCammarShahid.CilalAhadith.JK001029-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0317/0317IbnCammarShahid.CilalAhadith.JK001029-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0317IbnCammarShahid/0317IbnCammarShahid.CilalAhadith/0317IbnCammarShahid.CilalAhadith.JK001029-ara1",
+      "size_bytes": 37532,
+      "checksum_sha256": "ba3be716444c426dd1818cd59d0d21435d7b303f5abcc08f6014c9ae4ff53fab",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "علي بن حسن الحلبي | الرياض | 1412هـ- 1991م | دار الهجرة للنشر والتوزيع"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0317IbnCammarShahid.CilalAhadith.ShamAY0034174-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0317IbnCammarShahid/0317IbnCammarShahid.CilalAhadith/0317IbnCammarShahid.CilalAhadith.ShamAY0034174-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0317/0317IbnCammarShahid.CilalAhadith.ShamAY0034174-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0317IbnCammarShahid/0317IbnCammarShahid.CilalAhadith/0317IbnCammarShahid.CilalAhadith.ShamAY0034174-ara1",
+      "size_bytes": 57825,
+      "checksum_sha256": "034f5528f64c73f4efdb146f02eed00a963ee3e3ba947e6a2fb354b455511364",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أبو عمر محمد بن علي الأزهري | الأولى، 1433 ه - 2012 م | الفاروق الحديثة للطباعة والنشر - القاهرة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0317IbnCammarShahid.CilalAhadith.Shamela0006049-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0317IbnCammarShahid/0317IbnCammarShahid.CilalAhadith/0317IbnCammarShahid.CilalAhadith.Shamela0006049-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0317/0317IbnCammarShahid.CilalAhadith.Shamela0006049-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0317IbnCammarShahid/0317IbnCammarShahid.CilalAhadith/0317IbnCammarShahid.CilalAhadith.Shamela0006049-ara1",
+      "size_bytes": 37679,
+      "checksum_sha256": "a6c922649a8ce0b653a2e472eac79e2eb58b2db0dfa8f3176796ddb9448dd0a3",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "علي بن حسن الحلبي | دار الهجرة للنشر والتوزيع - الرياض"
+    }
+  ]
+}

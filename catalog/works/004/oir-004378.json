@@ -1,0 +1,73 @@
+{
+  "id": "oir-004378",
+  "slug": "0739-safi-din-hanbali-qawaid-usul",
+  "title": {
+    "canonical": "Qawaid Usul",
+    "ar": "قواعد الأصول ومعاقد الفصول مختصر تحقيق الأمل في علمي الأصول والجدل"
+  },
+  "author": {
+    "canonical": "Safi Din Hanbali",
+    "ar": "عبد المؤمن بن عبد الحق، ابن شمائل القطيعي البغدادي، الحنبلي، صفي الدين"
+  },
+  "aliases": [
+    "قواعد الأصول ومعاقد الفصول"
+  ],
+  "author_death_hijri": 739,
+  "author_death_ce": 1339,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0739SafiDinHanbali.QawacidUsul.Sham19Y0147662-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0739SafiDinHanbali/0739SafiDinHanbali.QawacidUsul/0739SafiDinHanbali.QawacidUsul.Sham19Y0147662-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0739/0739SafiDinHanbali.QawacidUsul.Sham19Y0147662-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0739SafiDinHanbali/0739SafiDinHanbali.QawacidUsul/0739SafiDinHanbali.QawacidUsul.Sham19Y0147662-ara1",
+      "size_bytes": 82901,
+      "checksum_sha256": "035fdba9373c8ddbef48ca849133d84aee53913d096dad18a7f5a935d9a5d8aa",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. أنس بن عادل اليتامى، د. عبد العزيز بن عدنان العيدان | الأولى، 1439 ه - 2018 م | دار الركائز للنشر والتوزيع - الكويت، دار أطلس الخضراء للنشر والتوزيع، الرياض - المملكة العربية السعودية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0739SafiDinHanbali.QawacidUsul.ShamAY0037576-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0739SafiDinHanbali/0739SafiDinHanbali.QawacidUsul/0739SafiDinHanbali.QawacidUsul.ShamAY0037576-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0739/0739SafiDinHanbali.QawacidUsul.ShamAY0037576-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0739SafiDinHanbali/0739SafiDinHanbali.QawacidUsul/0739SafiDinHanbali.QawacidUsul.ShamAY0037576-ara1",
+      "size_bytes": 77782,
+      "checksum_sha256": "9bb66a00742d3a6c1f6b71d66b747c508b579306fd1fc27283622e5fee34426e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

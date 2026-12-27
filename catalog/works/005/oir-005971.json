@@ -1,0 +1,48 @@
+{
+  "id": "oir-005971",
+  "slug": "1029-qasim-ibn-muhammad-imam-hatf-anf-afak",
+  "title": {
+    "canonical": "Hatf Anf Afak",
+    "ar": "كتاب حتف أنف الآفك"
+  },
+  "author": {
+    "canonical": "al-Mansur bi-Allah al-Qasim",
+    "ar": "المنصور بالله القاسم"
+  },
+  "aliases": [],
+  "author_death_hijri": 1029,
+  "author_death_ce": 1620,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1029QasimIbnMuhammadImam.HatfAnfAfak.Zaydiyya0000338-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1029QasimIbnMuhammadImam/1029QasimIbnMuhammadImam.HatfAnfAfak/1029QasimIbnMuhammadImam.HatfAnfAfak.Zaydiyya0000338-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1029/1029QasimIbnMuhammadImam.HatfAnfAfak.Zaydiyya0000338-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1029QasimIbnMuhammadImam/1029QasimIbnMuhammadImam.HatfAnfAfak/1029QasimIbnMuhammadImam.HatfAnfAfak.Zaydiyya0000338-ara1",
+      "size_bytes": 154446,
+      "checksum_sha256": "38be3ddfd7ead1188a4d3555616188bddb223c4feb43e1ae0540ee4dbf4a34db",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

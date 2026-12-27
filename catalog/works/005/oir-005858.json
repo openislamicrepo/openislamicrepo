@@ -1,0 +1,71 @@
+{
+  "id": "oir-005858",
+  "slug": "0984-badr-din-ghazzi-adab-ishra",
+  "title": {
+    "canonical": "Adab Ishra",
+    "ar": "آداب العشرة وذكر الصحبة والأخوة"
+  },
+  "author": {
+    "canonical": "Badr Din Ghazzi",
+    "ar": "محمد بن محمد بن محمد الغزي العامري الدمشقي، أبو البركات، بدر الدين ابن رضي الدين"
+  },
+  "aliases": [],
+  "author_death_hijri": 984,
+  "author_death_ce": 1576,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tasawwuf",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0984BadrDinGhazzi.AdabCishra.JK010253-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0984BadrDinGhazzi/0984BadrDinGhazzi.AdabCishra/0984BadrDinGhazzi.AdabCishra.JK010253-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0984/0984BadrDinGhazzi.AdabCishra.JK010253-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0984BadrDinGhazzi/0984BadrDinGhazzi.AdabCishra/0984BadrDinGhazzi.AdabCishra.JK010253-ara1",
+      "size_bytes": 57320,
+      "checksum_sha256": "37f64c6e4b7982a7db0d1b0114792d00740f723e96e6bdaf7dade465146debd6",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0984BadrDinGhazzi.AdabCishra.Shamela0008186-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0984BadrDinGhazzi/0984BadrDinGhazzi.AdabCishra/0984BadrDinGhazzi.AdabCishra.Shamela0008186-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0984/0984BadrDinGhazzi.AdabCishra.Shamela0008186-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0984BadrDinGhazzi/0984BadrDinGhazzi.AdabCishra/0984BadrDinGhazzi.AdabCishra.Shamela0008186-ara1",
+      "size_bytes": 58954,
+      "checksum_sha256": "95f1c5279b454d1e6b3616534ecc861a61d9fa4367609d6efed59b6904f2fe80",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الدكتور عمر موسى باشا | 1388 هـ - 1968 م | مطبوعات مجمع اللغة العربية بدمشق"
+    }
+  ]
+}

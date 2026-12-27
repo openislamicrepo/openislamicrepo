@@ -1,0 +1,73 @@
+{
+  "id": "oir-001179",
+  "slug": "0327-abu-bakr-kharaiti-itilal-qulub",
+  "title": {
+    "canonical": "Itilal Qulub",
+    "ar": "اعتلال القلوب للخرائطي"
+  },
+  "author": {
+    "canonical": "Abu Bakr al-Kharaiti",
+    "ar": "أبو بكر الخرائطي"
+  },
+  "aliases": [
+    "اعتلال القلوب"
+  ],
+  "author_death_hijri": 327,
+  "author_death_ce": 939,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tasawwuf",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0327AbuBakrKharaiti.IctilalQulub.Shamela0001304-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0327AbuBakrKharaiti/0327AbuBakrKharaiti.IctilalQulub/0327AbuBakrKharaiti.IctilalQulub.Shamela0001304-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0327/0327AbuBakrKharaiti.IctilalQulub.Shamela0001304-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0327AbuBakrKharaiti/0327AbuBakrKharaiti.IctilalQulub/0327AbuBakrKharaiti.IctilalQulub.Shamela0001304-ara1",
+      "size_bytes": 631590,
+      "checksum_sha256": "6afe252e66a0bb5baa059efecb6c6168abd1efb14efb37e42c36b263eabfabb7",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "حمدي الدمرداش | نزار مصطفى الباز، مكة المكرمة-الرياض"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0327AbuBakrKharaiti.IctilalQulub.JK011273-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0327AbuBakrKharaiti/0327AbuBakrKharaiti.IctilalQulub/0327AbuBakrKharaiti.IctilalQulub.JK011273-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0327/0327AbuBakrKharaiti.IctilalQulub.JK011273-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0327AbuBakrKharaiti/0327AbuBakrKharaiti.IctilalQulub/0327AbuBakrKharaiti.IctilalQulub.JK011273-ara1",
+      "size_bytes": 639916,
+      "checksum_sha256": "c5e05df3f3a6bac480409feed12e6b560b2c50a4f087984de0f838bcf5a7ff44",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

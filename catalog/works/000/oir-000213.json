@@ -1,0 +1,72 @@
+{
+  "id": "oir-000213",
+  "slug": "0150-salih-ibn-jinah-lakhmi-adab-murua",
+  "title": {
+    "canonical": "Adab Murua",
+    "ar": "الأدب والمروءة"
+  },
+  "author": {
+    "canonical": "Salih Ibn Jinah Lakhmi",
+    "ar": "صالح بن جناح"
+  },
+  "aliases": [],
+  "author_death_hijri": 150,
+  "author_death_ce": 767,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0150SalihIbnJinahLakhmi.AdabMurua.Sham19Y0017869-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0150SalihIbnJinahLakhmi/0150SalihIbnJinahLakhmi.AdabMurua/0150SalihIbnJinahLakhmi.AdabMurua.Sham19Y0017869-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0150/0150SalihIbnJinahLakhmi.AdabMurua.Sham19Y0017869-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0150SalihIbnJinahLakhmi/0150SalihIbnJinahLakhmi.AdabMurua/0150SalihIbnJinahLakhmi.AdabMurua.Sham19Y0017869-ara1",
+      "size_bytes": 39692,
+      "checksum_sha256": "7f0eabb3f4bb809429cfbdd58087b488b27cf1f2c70debdf7ccbe8b1a99ae49a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الأولى، 1412 ه - 1992 م | دار الصحابة للتراث، طنطا - جمهورية مصر العربية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0150SalihIbnJinahLakhmi.AdabMurua.ShamAY0038879-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0150SalihIbnJinahLakhmi/0150SalihIbnJinahLakhmi.AdabMurua/0150SalihIbnJinahLakhmi.AdabMurua.ShamAY0038879-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0150/0150SalihIbnJinahLakhmi.AdabMurua.ShamAY0038879-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0150SalihIbnJinahLakhmi/0150SalihIbnJinahLakhmi.AdabMurua/0150SalihIbnJinahLakhmi.AdabMurua.ShamAY0038879-ara1",
+      "size_bytes": 61282,
+      "checksum_sha256": "fba48e4ef4237317c8a0dd147ccf92a77c6b0af132c298dc6e38df2abe078f7f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الأولى، 1412 ه - 1992 م | دار الصحابة للتراث، طنطا - جمهورية مصر العربية"
+    }
+  ]
+}

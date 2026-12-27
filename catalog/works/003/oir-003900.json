@@ -1,0 +1,49 @@
+{
+  "id": "oir-003900",
+  "slug": "0681-ibn-iyyaz-nahwi-sharh-tarif",
+  "title": {
+    "canonical": "Sharh Tarif",
+    "ar": "شرح التعريف بضروري التصريف"
+  },
+  "author": {
+    "canonical": "Ibn Iyyaz Nahwi",
+    "ar": "ابن إياز النحوي"
+  },
+  "aliases": [],
+  "author_death_hijri": 681,
+  "author_death_ce": 1282,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "grammar",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0681IbnIyyazNahwi.SharhTacrif.Sham19Y0018277-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0681IbnIyyazNahwi/0681IbnIyyazNahwi.SharhTacrif/0681IbnIyyazNahwi.SharhTacrif.Sham19Y0018277-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0681/0681IbnIyyazNahwi.SharhTacrif.Sham19Y0018277-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0681IbnIyyazNahwi/0681IbnIyyazNahwi.SharhTacrif/0681IbnIyyazNahwi.SharhTacrif.Sham19Y0018277-ara1",
+      "size_bytes": 271725,
+      "checksum_sha256": "ed2a602c661b0bb7028c2d93dfff7aee4a23886f9e3d56445bcfd42b130de5fc",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الأولى، 1422 ه - 2002 م. | دار الفكر للطباعة والنشر والتوزيع - الأردن"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "oir-002968",
+  "slug": "0557-ibn-abd-allah-kindi-jawhar-muqtasar",
+  "title": {
+    "canonical": "Jawhar Muqtasar",
+    "ar": "الجوهر المقتصر لأبي بكر أحمد بن عبد الله الكندي"
+  },
+  "author": {
+    "canonical": "Ibn Abd Allah al-Kindi",
+    "ar": "ابن عبد الله الكندي"
+  },
+  "aliases": [],
+  "author_death_hijri": 557,
+  "author_death_ce": 1162,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0557IbnCabdAllahKindi.JawharMuqtasar.ShamIbadiyya0000475-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0557IbnCabdAllahKindi/0557IbnCabdAllahKindi.JawharMuqtasar/0557IbnCabdAllahKindi.JawharMuqtasar.ShamIbadiyya0000475-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0557/0557IbnCabdAllahKindi.JawharMuqtasar.ShamIbadiyya0000475-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0557IbnCabdAllahKindi/0557IbnCabdAllahKindi.JawharMuqtasar/0557IbnCabdAllahKindi.JawharMuqtasar.ShamIbadiyya0000475-ara1",
+      "size_bytes": 241929,
+      "checksum_sha256": "dba4086ba320c75153dee7cbce63f172517160ec3ab1778ebf17a7d56b16f736",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

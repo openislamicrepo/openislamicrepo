@@ -1,0 +1,73 @@
+{
+  "id": "oir-000237",
+  "slug": "0180-ibn-jafar-ansari-hadith-ismail",
+  "title": {
+    "canonical": "Hadith Ismail",
+    "ar": "حديث علي بن حجر السعدي عن إسماعيل بن جعفر المدني"
+  },
+  "author": {
+    "canonical": "Ibn Jafar Ansari",
+    "ar": "أبو إسحاق إسماعيل بن جعفر بن أبي كثير الأنصاري الزرقي المدني"
+  },
+  "aliases": [
+    "حديث إسماعيل بن جعفر"
+  ],
+  "author_death_hijri": 180,
+  "author_death_ce": 796,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0180IbnJacfarAnsari.HadithIsmacil.Shamela0021544-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0180IbnJacfarAnsari/0180IbnJacfarAnsari.HadithIsmacil/0180IbnJacfarAnsari.HadithIsmacil.Shamela0021544-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0180/0180IbnJacfarAnsari.HadithIsmacil.Shamela0021544-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0180IbnJacfarAnsari/0180IbnJacfarAnsari.HadithIsmacil/0180IbnJacfarAnsari.HadithIsmacil.Shamela0021544-ara1",
+      "size_bytes": 250490,
+      "checksum_sha256": "627ef8fbcc374e31b85de73c8060c0dc5a21b9878de9061060b8b525affaee31",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عمر بن رفود بن رفيد السفياني | مكتبة الرشد للنشر والتوزيع، الرياض - شركة الرياض للنشر والتوزيع"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0180IbnJacfarAnsari.HadithIsmacil.JK011499-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0180IbnJacfarAnsari/0180IbnJacfarAnsari.HadithIsmacil/0180IbnJacfarAnsari.HadithIsmacil.JK011499-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0180/0180IbnJacfarAnsari.HadithIsmacil.JK011499-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0180IbnJacfarAnsari/0180IbnJacfarAnsari.HadithIsmacil/0180IbnJacfarAnsari.HadithIsmacil.JK011499-ara1",
+      "size_bytes": 269841,
+      "checksum_sha256": "cf26610c20d1261f52951c93ac88834abdbf88d6f155a01b1e55b842ae3cfc63",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "oir-001751",
+  "slug": "0392-ibn-jinni-mawsili-luma-fi-arabiyya",
+  "title": {
+    "canonical": "Luma Fi Arabiyya",
+    "ar": "اللمع"
+  },
+  "author": {
+    "canonical": "Ibn Jinni al-Mawsili",
+    "ar": "ابن جني الموصلي"
+  },
+  "aliases": [
+    "اللمع في العربية"
+  ],
+  "author_death_hijri": 392,
+  "author_death_ce": 1002,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "grammar",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0392IbnJinniMawsili.LumacFiCarabiyya.JK001134-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0392IbnJinniMawsili/0392IbnJinniMawsili.LumacFiCarabiyya/0392IbnJinniMawsili.LumacFiCarabiyya.JK001134-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0392/0392IbnJinniMawsili.LumacFiCarabiyya.JK001134-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0392IbnJinniMawsili/0392IbnJinniMawsili.LumacFiCarabiyya/0392IbnJinniMawsili.LumacFiCarabiyya.JK001134-ara1",
+      "size_bytes": 181597,
+      "checksum_sha256": "1b9efc747d655c61adbf383134c00b9c48dc4e68fb1917750d73f702b6271de4",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "فائز فارس | الكويت | دار الكتب الثقافية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0392IbnJinniMawsili.LumacFiCarabiyya.Shamela0006987-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0392IbnJinniMawsili/0392IbnJinniMawsili.LumacFiCarabiyya/0392IbnJinniMawsili.LumacFiCarabiyya.Shamela0006987-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0392/0392IbnJinniMawsili.LumacFiCarabiyya.Shamela0006987-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0392IbnJinniMawsili/0392IbnJinniMawsili.LumacFiCarabiyya/0392IbnJinniMawsili.LumacFiCarabiyya.Shamela0006987-ara1",
+      "size_bytes": 182643,
+      "checksum_sha256": "d9d3f58d9e9eb2f16ded810ee526f75f36d2231a40a68334812364aab90377ef",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "فائز فارس | دار الكتب الثقافية - الكويت"
+    }
+  ]
+}

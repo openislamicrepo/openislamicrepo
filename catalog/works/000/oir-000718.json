@@ -1,0 +1,72 @@
+{
+  "id": "oir-000718",
+  "slug": "0280-abu-abbas-birti-musnad-ibn-awf",
+  "title": {
+    "canonical": "Musnad Ibn Awf",
+    "ar": "مسند عبد الرحمن بن عوف"
+  },
+  "author": {
+    "canonical": "Abu Abbas Birti",
+    "ar": "أحمد بن محمد بن عيسى البرتي"
+  },
+  "aliases": [],
+  "author_death_hijri": 280,
+  "author_death_ce": 893,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0280AbuCabbasBirti.MusnadIbnCawf.JK000575-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0280AbuCabbasBirti/0280AbuCabbasBirti.MusnadIbnCawf/0280AbuCabbasBirti.MusnadIbnCawf.JK000575-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0280/0280AbuCabbasBirti.MusnadIbnCawf.JK000575-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0280AbuCabbasBirti/0280AbuCabbasBirti.MusnadIbnCawf/0280AbuCabbasBirti.MusnadIbnCawf.JK000575-ara1",
+      "size_bytes": 39374,
+      "checksum_sha256": "a853486c32858a27954a11872fd1f6e950087665f3faa2bce67bba1e60b535f5",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "صلاح بن عايض الشلاحي | بيروت | 1414 | دار ابن حزم"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0280AbuCabbasBirti.MusnadIbnCawf.Shamela0013168-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0280AbuCabbasBirti/0280AbuCabbasBirti.MusnadIbnCawf/0280AbuCabbasBirti.MusnadIbnCawf.Shamela0013168-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0280/0280AbuCabbasBirti.MusnadIbnCawf.Shamela0013168-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0280AbuCabbasBirti/0280AbuCabbasBirti.MusnadIbnCawf/0280AbuCabbasBirti.MusnadIbnCawf.Shamela0013168-ara1",
+      "size_bytes": 40996,
+      "checksum_sha256": "f042b109d7681a7f11100f90d5bd75e24d40f3862a3f4f66f46db23132ab332f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "صلاح بن عايض الشلاحي | دار ابن حزم - بيروت"
+    }
+  ]
+}

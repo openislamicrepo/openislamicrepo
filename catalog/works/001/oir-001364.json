@@ -1,0 +1,48 @@
+{
+  "id": "oir-001364",
+  "slug": "0353-ibn-abi-aqab-hamadani-fawaid",
+  "title": {
+    "canonical": "Fawaid",
+    "ar": "الجزء الأول من فوائد أبي القاسم ابن أبي العقب الهمداني"
+  },
+  "author": {
+    "canonical": "Ibn Abi al-Aqab al-Hamadani",
+    "ar": "ابن أبي العقب الهمداني"
+  },
+  "aliases": [],
+  "author_death_hijri": 353,
+  "author_death_ce": 964,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0353IbnAbiCaqabHamadani.Fawaid.ShamAY0032749-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0353IbnAbiCaqabHamadani/0353IbnAbiCaqabHamadani.Fawaid/0353IbnAbiCaqabHamadani.Fawaid.ShamAY0032749-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0353/0353IbnAbiCaqabHamadani.Fawaid.ShamAY0032749-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0353IbnAbiCaqabHamadani/0353IbnAbiCaqabHamadani.Fawaid/0353IbnAbiCaqabHamadani.Fawaid.ShamAY0032749-ara1",
+      "size_bytes": 65080,
+      "checksum_sha256": "6aeb1df9acf34ed270a3a794647b8f194b25446c396bb085396a7d8f54837c01",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

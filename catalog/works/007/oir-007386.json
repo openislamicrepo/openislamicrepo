@@ -1,0 +1,48 @@
+{
+  "id": "oir-007386",
+  "slug": "1367-ahmad-muta-tarikh-yaman-islami",
+  "title": {
+    "canonical": "Tarikh Yaman Islami"
+  },
+  "author": {
+    "canonical": "Ahmad Muta",
+    "ar": "أحمد بن أحمد بن محمّد المطاع"
+  },
+  "aliases": [],
+  "author_death_hijri": 1367,
+  "author_death_ce": 1948,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1367AhmadMutac.TarikhYamanIslami.Rafed0002171-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1367AhmadMutac/1367AhmadMutac.TarikhYamanIslami/1367AhmadMutac.TarikhYamanIslami.Rafed0002171-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1367/1367AhmadMutac.TarikhYamanIslami.Rafed0002171-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1367AhmadMutac/1367AhmadMutac.TarikhYamanIslami/1367AhmadMutac.TarikhYamanIslami.Rafed0002171-ara1.completed",
+      "size_bytes": 689155,
+      "checksum_sha256": "84c949d7da78683be73251a87a036debde73372669be459a158d2a4b6775a020",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://worldcat.org/en/title/949939834 | عبد الله محمّد الحبشي | 1 | شركة دار التنوير للطباعة والنشر"
+    }
+  ]
+}

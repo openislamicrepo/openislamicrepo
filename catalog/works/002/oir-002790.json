@@ -1,0 +1,72 @@
+{
+  "id": "oir-002790",
+  "slug": "0516-ibn-ali-hariri-durrat-ghawwas",
+  "title": {
+    "canonical": "Durrat Ghawwas",
+    "ar": "درة الغواص في أوهام الخواص"
+  },
+  "author": {
+    "canonical": "Ibn Ali Hariri",
+    "ar": "القاسم بن علي الحريري"
+  },
+  "aliases": [],
+  "author_death_hijri": 516,
+  "author_death_ce": 1122,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "lexicography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0516IbnCaliHariri.DurratGhawwas.JK001016-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0516IbnCaliHariri/0516IbnCaliHariri.DurratGhawwas/0516IbnCaliHariri.DurratGhawwas.JK001016-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0516/0516IbnCaliHariri.DurratGhawwas.JK001016-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0516IbnCaliHariri/0516IbnCaliHariri.DurratGhawwas/0516IbnCaliHariri.DurratGhawwas.JK001016-ara1",
+      "size_bytes": 473582,
+      "checksum_sha256": "1891ca96c9cd6bed93d86b4bf1ac3fe131a4b8c259b8682b37ab0e4f3982f04f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عرفات مطرجي | بيروت | 1418/1998هـ | مؤسسة الكتب الثقافية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0516IbnCaliHariri.DurratGhawwas.Shamela0006920-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0516IbnCaliHariri/0516IbnCaliHariri.DurratGhawwas/0516IbnCaliHariri.DurratGhawwas.Shamela0006920-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0516/0516IbnCaliHariri.DurratGhawwas.Shamela0006920-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0516IbnCaliHariri/0516IbnCaliHariri.DurratGhawwas/0516IbnCaliHariri.DurratGhawwas.Shamela0006920-ara1",
+      "size_bytes": 463862,
+      "checksum_sha256": "8afd3e84c9251efd085eafbe8599e12f7430d0421fc44638e9109072edeced28",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عرفات مطرجي | مؤسسة الكتب الثقافية - بيروت"
+    }
+  ]
+}

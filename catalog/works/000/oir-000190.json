@@ -1,0 +1,72 @@
+{
+  "id": "oir-000190",
+  "slug": "0122-zayd-ibn-ali-tafsir-gharib-quran",
+  "title": {
+    "canonical": "Tafsir Gharib Quran",
+    "ar": "تفسير غريب القرآن للإمام زيد"
+  },
+  "author": {
+    "canonical": "Zayd Ibn Ali",
+    "ar": "زيد بن علي بن الحسين بن علي بن أبي طالب"
+  },
+  "aliases": [
+    "غريب القرآن"
+  ],
+  "author_death_hijri": 122,
+  "author_death_ce": 740,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tafsir",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0122ZaydIbnCali.TafsirGharibQuran.Zaydiyya0000297-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0122ZaydIbnCali/0122ZaydIbnCali.TafsirGharibQuran/0122ZaydIbnCali.TafsirGharibQuran.Zaydiyya0000297-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0122/0122ZaydIbnCali.TafsirGharibQuran.Zaydiyya0000297-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0122ZaydIbnCali/0122ZaydIbnCali.TafsirGharibQuran/0122ZaydIbnCali.TafsirGharibQuran.Zaydiyya0000297-ara1",
+      "size_bytes": 442220,
+      "checksum_sha256": "f8f325cb350734081897111274edb78bbe08463d6a19313344ae3e7db4366b2b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0122ZaydIbnCali.TafsirGharibQuran.Tafsir05089-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0122ZaydIbnCali/0122ZaydIbnCali.TafsirGharibQuran/0122ZaydIbnCali.TafsirGharibQuran.Tafsir05089-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0122/0122ZaydIbnCali.TafsirGharibQuran.Tafsir05089-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0122ZaydIbnCali/0122ZaydIbnCali.TafsirGharibQuran/0122ZaydIbnCali.TafsirGharibQuran.Tafsir05089-ara1",
+      "size_bytes": 458590,
+      "checksum_sha256": "d488e6bb8136b45276e83817105249b23e2a0a131bcf29c11df6560643ceb465",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

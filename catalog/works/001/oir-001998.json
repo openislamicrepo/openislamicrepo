@@ -1,0 +1,49 @@
+{
+  "id": "oir-001998",
+  "slug": "0416-ibn-tahhan-tarikh-ulama-ahl-misr",
+  "title": {
+    "canonical": "Tarikh Ulama Ahl Misr",
+    "ar": "تاريخ علماء أهل مصر"
+  },
+  "author": {
+    "canonical": "Ibn Tahhan",
+    "ar": "ابن الطحان"
+  },
+  "aliases": [],
+  "author_death_hijri": 416,
+  "author_death_ce": 1025,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0416IbnTahhan.TarikhCulamaAhlMisr.Sham19Y0130963-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0416IbnTahhan/0416IbnTahhan.TarikhCulamaAhlMisr/0416IbnTahhan.TarikhCulamaAhlMisr.Sham19Y0130963-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0416/0416IbnTahhan.TarikhCulamaAhlMisr.Sham19Y0130963-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0416IbnTahhan/0416IbnTahhan.TarikhCulamaAhlMisr/0416IbnTahhan.TarikhCulamaAhlMisr.Sham19Y0130963-ara1.completed",
+      "size_bytes": 125857,
+      "checksum_sha256": "130175b8d4c57737e1394bacfa4a6db0e06e20bd61687a72bfeb8563ad9fa072",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://worldcat.org/en/title/4771052846 | أبو عبد الله محمود بن محمد الحداد (1374 ه -؟ ) | الأولى، 1408 ه | دار العاصمة، الرياض - المملكة العربية السعودية"
+    }
+  ]
+}

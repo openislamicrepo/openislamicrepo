@@ -1,0 +1,48 @@
+{
+  "id": "oir-006817",
+  "slug": "1315-muhammad-uthman-jalal-shaykh-matluf",
+  "title": {
+    "canonical": "Shaykh Matluf",
+    "ar": "الشيخ متلوف"
+  },
+  "author": {
+    "canonical": "Muhammad Uthman Jalal",
+    "ar": "محمد عثمان جلال"
+  },
+  "aliases": [],
+  "author_death_hijri": 1315,
+  "author_death_ce": 1897,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1315MuhammadCuthmanJalal.ShaykhMatluf.Hindawi053624727-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1315MuhammadCuthmanJalal/1315MuhammadCuthmanJalal.ShaykhMatluf/1315MuhammadCuthmanJalal.ShaykhMatluf.Hindawi053624727-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1315/1315MuhammadCuthmanJalal.ShaykhMatluf.Hindawi053624727-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1315MuhammadCuthmanJalal/1315MuhammadCuthmanJalal.ShaykhMatluf/1315MuhammadCuthmanJalal.ShaykhMatluf.Hindawi053624727-ara1",
+      "size_bytes": 126197,
+      "checksum_sha256": "799e8a7555ae7fa46aeb90d8e788daf3a8134210ecc1861c67ea4425e9140164",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

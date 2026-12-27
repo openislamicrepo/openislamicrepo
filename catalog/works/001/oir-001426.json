@@ -1,0 +1,50 @@
+{
+  "id": "oir-001426",
+  "slug": "0360-tabarani-hadith-dabb",
+  "title": {
+    "canonical": "Hadith Dabb",
+    "ar": "حديث الضب الذي تكلم بين يدي النبي للطبراني"
+  },
+  "author": {
+    "canonical": "Sulayman ibn Ahmad al-Tabarani",
+    "ar": "سليمان بن أحمد الطبراني",
+    "tr": "İmam Taberânî"
+  },
+  "aliases": [],
+  "author_death_hijri": 360,
+  "author_death_ce": 971,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0360Tabarani.HadithDabb.Shamela0028925-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0360Tabarani/0360Tabarani.HadithDabb/0360Tabarani.HadithDabb.Shamela0028925-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0360/0360Tabarani.HadithDabb.Shamela0028925-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0360Tabarani/0360Tabarani.HadithDabb/0360Tabarani.HadithDabb.Shamela0028925-ara1",
+      "size_bytes": 14143,
+      "checksum_sha256": "d4926649ae93656bfd230f40ac7d02feb6e778681c8356fe3b2fdf97eb31fd04",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الله ضيف الله العامري | دار الريان - دبي"
+    }
+  ]
+}

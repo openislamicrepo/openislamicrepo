@@ -1,0 +1,70 @@
+{
+  "id": "oir-001255",
+  "slug": "0335-suli-akhbar-abi-tammam",
+  "title": {
+    "canonical": "Akhbar Abi Tammam",
+    "ar": "أخبار أبي تمام"
+  },
+  "author": {
+    "canonical": "al-Suli",
+    "ar": "الصولي"
+  },
+  "aliases": [],
+  "author_death_hijri": 335,
+  "author_death_ce": 947,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0335Suli.AkhbarAbiTammam.Shamela0000515-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0335Suli/0335Suli.AkhbarAbiTammam/0335Suli.AkhbarAbiTammam.Shamela0000515-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0335/0335Suli.AkhbarAbiTammam.Shamela0000515-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0335Suli/0335Suli.AkhbarAbiTammam/0335Suli.AkhbarAbiTammam.Shamela0000515-ara1.completed",
+      "size_bytes": 201248,
+      "checksum_sha256": "ad90a4b7607de1ed2a822b75715c3187c34d8a9737e2490d17aaf7fe7a6d99e2",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0335Suli.AkhbarAbiTammam.JK010515-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0335Suli/0335Suli.AkhbarAbiTammam/0335Suli.AkhbarAbiTammam.JK010515-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0335/0335Suli.AkhbarAbiTammam.JK010515-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0335Suli/0335Suli.AkhbarAbiTammam/0335Suli.AkhbarAbiTammam.JK010515-ara1",
+      "size_bytes": 201044,
+      "checksum_sha256": "0981ec814ddcfe124220fffbb86267f0550e2f2a0f0d54b470048e91a187bd29",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

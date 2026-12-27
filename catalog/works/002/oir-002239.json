@@ -1,0 +1,72 @@
+{
+  "id": "oir-002239",
+  "slug": "0444-abu-amr-dani-muhkam-fi-naqt-masahif",
+  "title": {
+    "canonical": "Muhkam Fi Naqt Masahif",
+    "ar": "المحكم في نقط المصاحف"
+  },
+  "author": {
+    "canonical": "Abu Amr Dani",
+    "ar": "عثمان بن سعيد بن عثمان بن عمر أبو عمرو الداني"
+  },
+  "aliases": [],
+  "author_death_hijri": 444,
+  "author_death_ce": 1052,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "ulum-al-quran",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0444AbuCamrDani.MuhkamFiNaqtMasahif.JK000438-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0444AbuCamrDani/0444AbuCamrDani.MuhkamFiNaqtMasahif/0444AbuCamrDani.MuhkamFiNaqtMasahif.JK000438-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0444/0444AbuCamrDani.MuhkamFiNaqtMasahif.JK000438-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0444AbuCamrDani/0444AbuCamrDani.MuhkamFiNaqtMasahif/0444AbuCamrDani.MuhkamFiNaqtMasahif.JK000438-ara1",
+      "size_bytes": 336078,
+      "checksum_sha256": "209de4c626fcd69be4931137b0ff00af69820b05aeb7ba2266fd8e21c5c25e9b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. عزة حسن | دمشق | 1407 | دار الفكر"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0444AbuCamrDani.MuhkamFiNaqtMasahif.Shamela0005552-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0444AbuCamrDani/0444AbuCamrDani.MuhkamFiNaqtMasahif/0444AbuCamrDani.MuhkamFiNaqtMasahif.Shamela0005552-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0444/0444AbuCamrDani.MuhkamFiNaqtMasahif.Shamela0005552-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0444AbuCamrDani/0444AbuCamrDani.MuhkamFiNaqtMasahif/0444AbuCamrDani.MuhkamFiNaqtMasahif.Shamela0005552-ara1",
+      "size_bytes": 332960,
+      "checksum_sha256": "9f36f3849ab79fab047bed00869643ba854902c43cde47c0d1dfccdd14d9b055",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. عزة حسن | دار الفكر - دمشق"
+    }
+  ]
+}

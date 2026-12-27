@@ -1,0 +1,97 @@
+{
+  "id": "oir-004676",
+  "slug": "0767-izz-din-ibn-jamaa-mukhtasar-kabir",
+  "title": {
+    "canonical": "Mukhtasar Kabir",
+    "ar": "المختصر الكبير في سيرة الرسول صلى الله عليه وسلم"
+  },
+  "author": {
+    "canonical": "Izz Din Ibn Jamaa",
+    "ar": "عز الدين بن جماعة الكتاني"
+  },
+  "aliases": [
+    "المختصر الكبير في سيرة النبي محمد"
+  ],
+  "author_death_hijri": 767,
+  "author_death_ce": 1366,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "sira",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0767CizzDinIbnJamaca.MukhtasarKabir.JK007037-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0767CizzDinIbnJamaca/0767CizzDinIbnJamaca.MukhtasarKabir/0767CizzDinIbnJamaca.MukhtasarKabir.JK007037-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0767/0767CizzDinIbnJamaca.MukhtasarKabir.JK007037-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0767CizzDinIbnJamaca/0767CizzDinIbnJamaca.MukhtasarKabir/0767CizzDinIbnJamaca.MukhtasarKabir.JK007037-ara1",
+      "size_bytes": 209345,
+      "checksum_sha256": "69ef2424e808d900cab91c4be3dcc47d9213ad1159d844f2df43b05488b6d57a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "سامي مكي العاني | عمان | 1993م | دار البشير"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0767CizzDinIbnJamaca.MukhtasarKabir.Masaha002867-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0767CizzDinIbnJamaca/0767CizzDinIbnJamaca.MukhtasarKabir/0767CizzDinIbnJamaca.MukhtasarKabir.Masaha002867-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0767/0767CizzDinIbnJamaca.MukhtasarKabir.Masaha002867-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0767CizzDinIbnJamaca/0767CizzDinIbnJamaca.MukhtasarKabir/0767CizzDinIbnJamaca.MukhtasarKabir.Masaha002867-ara1",
+      "size_bytes": 563755,
+      "checksum_sha256": "adcf215ef123f42461778eff07a5793b7a7b2bd18c2dd03b12d8dbec55088bbb",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الدار الثقافية للنشر"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0767CizzDinIbnJamaca.MukhtasarKabir.Shamela0006593-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0767CizzDinIbnJamaca/0767CizzDinIbnJamaca.MukhtasarKabir/0767CizzDinIbnJamaca.MukhtasarKabir.Shamela0006593-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0767/0767CizzDinIbnJamaca.MukhtasarKabir.Shamela0006593-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0767CizzDinIbnJamaca/0767CizzDinIbnJamaca.MukhtasarKabir/0767CizzDinIbnJamaca.MukhtasarKabir.Shamela0006593-ara1",
+      "size_bytes": 201714,
+      "checksum_sha256": "303f15ce0ca96838c99ab2cefe2cb84583254c34c5dcadcd60abe9b726be1723",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "سامي مكي العاني | دار البشير - عمان"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "oir-006449",
+  "slug": "1206-ibn-abd-wahhab-mansik-hajj",
+  "title": {
+    "canonical": "Mansik Hajj",
+    "ar": "منسك الحج"
+  },
+  "author": {
+    "canonical": "Ibn Abd Wahhab",
+    "ar": "محمد بن عبد الوهاب بن سليمان التميمي النجدي"
+  },
+  "aliases": [],
+  "author_death_hijri": 1206,
+  "author_death_ce": 1792,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1206IbnCabdWahhab.MansikHajj.Shamela0012092-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1206IbnCabdWahhab/1206IbnCabdWahhab.MansikHajj/1206IbnCabdWahhab.MansikHajj.Shamela0012092-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1206/1206IbnCabdWahhab.MansikHajj.Shamela0012092-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1206IbnCabdWahhab/1206IbnCabdWahhab.MansikHajj/1206IbnCabdWahhab.MansikHajj.Shamela0012092-ara1",
+      "size_bytes": 19313,
+      "checksum_sha256": "9f8145ab3f944a58e088ece753252e7d951c919574fa0767214661e10701e519",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "بندر بن نافع العبدلي | دار الوطن للنشر"
+    }
+  ]
+}

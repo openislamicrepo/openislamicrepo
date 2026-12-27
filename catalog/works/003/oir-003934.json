@@ -1,0 +1,70 @@
+{
+  "id": "oir-003934",
+  "slug": "0685-ibn-said-maghribi-murqisat-wa-mutribat",
+  "title": {
+    "canonical": "Murqisat Wa Mutribat",
+    "ar": "المرقصات و المطربات"
+  },
+  "author": {
+    "canonical": "Ibn Said al-Maghribi",
+    "ar": "ابن سعيد المغربي"
+  },
+  "aliases": [],
+  "author_death_hijri": 685,
+  "author_death_ce": 1286,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0685IbnSacidMaghribi.MurqisatWaMutribat.JK010665-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0685IbnSacidMaghribi/0685IbnSacidMaghribi.MurqisatWaMutribat/0685IbnSacidMaghribi.MurqisatWaMutribat.JK010665-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0685/0685IbnSacidMaghribi.MurqisatWaMutribat.JK010665-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0685IbnSacidMaghribi/0685IbnSacidMaghribi.MurqisatWaMutribat/0685IbnSacidMaghribi.MurqisatWaMutribat.JK010665-ara1",
+      "size_bytes": 573391,
+      "checksum_sha256": "cbe03f13133c4ef4960044310b8eb906b5610853e57c79b7db2d76cf3e99bab3",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0685IbnSacidMaghribi.MurqisatWaMutribat.Shamela0000665-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0685IbnSacidMaghribi/0685IbnSacidMaghribi.MurqisatWaMutribat/0685IbnSacidMaghribi.MurqisatWaMutribat.Shamela0000665-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0685/0685IbnSacidMaghribi.MurqisatWaMutribat.Shamela0000665-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0685IbnSacidMaghribi/0685IbnSacidMaghribi.MurqisatWaMutribat/0685IbnSacidMaghribi.MurqisatWaMutribat.Shamela0000665-ara1",
+      "size_bytes": 573465,
+      "checksum_sha256": "d2a36fcf0538b2c7ca38ccc6ddbcd821a05ec8182b567f96b456bf70c73c563a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "oir-007221",
+  "slug": "1356-henri-lammens-mudhakkarat-jughrafiyya",
+  "title": {
+    "canonical": "Mudhakkarat Jughrafiyya",
+    "ar": "المذكرات الجغرافية في الأقطار السورية"
+  },
+  "author": {
+    "canonical": "Henri Lammens",
+    "ar": "هنري لامنس"
+  },
+  "aliases": [],
+  "author_death_hijri": 1356,
+  "author_death_ce": 1937,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1356HenriLammens.MudhakkaratJughrafiyya.Hindawi047908694-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1356HenriLammens/1356HenriLammens.MudhakkaratJughrafiyya/1356HenriLammens.MudhakkaratJughrafiyya.Hindawi047908694-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1356/1356HenriLammens.MudhakkaratJughrafiyya.Hindawi047908694-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1356HenriLammens/1356HenriLammens.MudhakkaratJughrafiyya/1356HenriLammens.MudhakkaratJughrafiyya.Hindawi047908694-ara1",
+      "size_bytes": 182728,
+      "checksum_sha256": "998c0524d122e7818a73cd58e4f95fb41a0ba874aa77b102c1c35505fef93c4c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

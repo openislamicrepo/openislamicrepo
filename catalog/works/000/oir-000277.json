@@ -1,0 +1,48 @@
+{
+  "id": "oir-000277",
+  "slug": "0200-abu-ghanim-khurasani-mudawwana-sughra",
+  "title": {
+    "canonical": "Mudawwana Sughra",
+    "ar": "المدونة الصغرى لأبي غانم الخراساني ج1"
+  },
+  "author": {
+    "canonical": "Abu Ghanim al-Khurasani",
+    "ar": "أبو غانم الخراساني"
+  },
+  "aliases": [],
+  "author_death_hijri": 200,
+  "author_death_ce": 816,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0200AbuGhanimKhurasani.MudawwanaSughra.ShamIbadiyya0000772-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0200AbuGhanimKhurasani/0200AbuGhanimKhurasani.MudawwanaSughra/0200AbuGhanimKhurasani.MudawwanaSughra.ShamIbadiyya0000772-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0200/0200AbuGhanimKhurasani.MudawwanaSughra.ShamIbadiyya0000772-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0200AbuGhanimKhurasani/0200AbuGhanimKhurasani.MudawwanaSughra/0200AbuGhanimKhurasani.MudawwanaSughra.ShamIbadiyya0000772-ara1",
+      "size_bytes": 207668,
+      "checksum_sha256": "e534a8a52a25a386d523663d8d22f5b0a0a29832280a5bbb03269cc9d5e88c1c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "oir-004165",
+  "slug": "0726-allama-hilli-minhaj-karama",
+  "title": {
+    "canonical": "Minhaj Karama",
+    "ar": "منهاج الكرامة"
+  },
+  "author": {
+    "canonical": "al-Allama al-Hilli",
+    "ar": "العلامة الحلي"
+  },
+  "aliases": [],
+  "author_death_hijri": 726,
+  "author_death_ce": 1326,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0726CallamaHilli.MinhajKarama.Shia004019-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0726CallamaHilli/0726CallamaHilli.MinhajKarama/0726CallamaHilli.MinhajKarama.Shia004019-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0726/0726CallamaHilli.MinhajKarama.Shia004019-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0726CallamaHilli/0726CallamaHilli.MinhajKarama/0726CallamaHilli.MinhajKarama.Shia004019-ara1",
+      "size_bytes": 263203,
+      "checksum_sha256": "dbd4eb563b83e2300d1c8c0ab9b4118a10a21cdfca65c0c6b59a2ed04183e20f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الرحيم مبارك | 1379 ش"
+    }
+  ]
+}

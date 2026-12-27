@@ -1,0 +1,74 @@
+{
+  "id": "oir-006193",
+  "slug": "1101-ibn-abd-allah-kharshi-sharh-mukhtasar-sayyidi-khalil",
+  "title": {
+    "canonical": "Sharh Mukhtasar Sayyidi Khalil",
+    "ar": "الخرشي على مختصر سيدي خليل"
+  },
+  "author": {
+    "canonical": "Ibn Abd Allah Kharshi",
+    "ar": "الخرشي"
+  },
+  "aliases": [
+    "شرح مختصر خليل للخرشي"
+  ],
+  "author_death_hijri": 1101,
+  "author_death_ce": 1690,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1101IbnCabdAllahKharshi.SharhMukhtasarSayyidiKhalil.JK005201-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1101IbnCabdAllahKharshi/1101IbnCabdAllahKharshi.SharhMukhtasarSayyidiKhalil/1101IbnCabdAllahKharshi.SharhMukhtasarSayyidiKhalil.JK005201-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1101/1101IbnCabdAllahKharshi.SharhMukhtasarSayyidiKhalil.JK005201-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1101IbnCabdAllahKharshi/1101IbnCabdAllahKharshi.SharhMukhtasarSayyidiKhalil/1101IbnCabdAllahKharshi.SharhMukhtasarSayyidiKhalil.JK005201-ara1",
+      "size_bytes": 8491453,
+      "checksum_sha256": "aa557f94d7db760be51d1b93c834c925e17dd0f2572987dc353b70159bc06809",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "بيروت | دار الفكر للطباعة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1101IbnCabdAllahKharshi.SharhMukhtasarSayyidiKhalil.Shamela0000091-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1101IbnCabdAllahKharshi/1101IbnCabdAllahKharshi.SharhMukhtasarSayyidiKhalil/1101IbnCabdAllahKharshi.SharhMukhtasarSayyidiKhalil.Shamela0000091-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1101/1101IbnCabdAllahKharshi.SharhMukhtasarSayyidiKhalil.Shamela0000091-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1101IbnCabdAllahKharshi/1101IbnCabdAllahKharshi.SharhMukhtasarSayyidiKhalil/1101IbnCabdAllahKharshi.SharhMukhtasarSayyidiKhalil.Shamela0000091-ara1",
+      "size_bytes": 18772384,
+      "checksum_sha256": "08b634ea8570865481ff8d198e77f50ade6ea38888aa4f888c6fcb992cd92435",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دار الفكر للطباعة - بيروت"
+    }
+  ]
+}

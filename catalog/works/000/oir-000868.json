@@ -1,0 +1,49 @@
+{
+  "id": "oir-000868",
+  "slug": "0295-abu-jafar-tirmidhi-tafsir-bi-riwayat-abi-jafar",
+  "title": {
+    "canonical": "Tafsir Bi Riwayat Abi Jafar",
+    "ar": "الجزء فيه تفسير القرآن ليحيى بن يمان ونافع بن أبي نعيم القارئ ومسلم بن خالد الزنجي وعطاء الخراساني برواية أبي جعفر الترمذي"
+  },
+  "author": {
+    "canonical": "Abu Jafar Tirmidhi",
+    "ar": "أبو جعفر الترمذي محمد بن أحمد بن نصر الشافعي الترمذي الرملي الفقيه"
+  },
+  "aliases": [],
+  "author_death_hijri": 295,
+  "author_death_ce": 908,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tafsir",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0295AbuJacfarTirmidhi.TafsirBiRiwayatAbiJacfar.Shamela0026470-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0295AbuJacfarTirmidhi/0295AbuJacfarTirmidhi.TafsirBiRiwayatAbiJacfar/0295AbuJacfarTirmidhi.TafsirBiRiwayatAbiJacfar.Shamela0026470-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0295/0295AbuJacfarTirmidhi.TafsirBiRiwayatAbiJacfar.Shamela0026470-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0295AbuJacfarTirmidhi/0295AbuJacfarTirmidhi.TafsirBiRiwayatAbiJacfar/0295AbuJacfarTirmidhi.TafsirBiRiwayatAbiJacfar.Shamela0026470-ara1",
+      "size_bytes": 84405,
+      "checksum_sha256": "75d7f6e7a1c194ef101dd825f1c7800de8fd5492877f35e30f0d604439539aa6",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "حكمت بشير ياسين | مكتبة الدار بالمدينة المنورة"
+    }
+  ]
+}

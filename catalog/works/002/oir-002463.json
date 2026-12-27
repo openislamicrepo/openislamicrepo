@@ -1,0 +1,73 @@
+{
+  "id": "oir-002463",
+  "slug": "0463-khatib-baghdadi-faqih-wa-mutafaqqih",
+  "title": {
+    "canonical": "Faqih Wa Mutafaqqih",
+    "ar": "الفقيه والمتفقه"
+  },
+  "author": {
+    "canonical": "al-Khatib al-Baghdadi",
+    "ar": "الخطيب البغدادي",
+    "tr": "Hatîb el-Bağdâdî"
+  },
+  "aliases": [],
+  "author_death_hijri": 463,
+  "author_death_ce": 1071,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0463KhatibBaghdadi.FaqihWaMutafaqqih.JK007078-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0463KhatibBaghdadi/0463KhatibBaghdadi.FaqihWaMutafaqqih/0463KhatibBaghdadi.FaqihWaMutafaqqih.JK007078-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0463/0463KhatibBaghdadi.FaqihWaMutafaqqih.JK007078-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0463KhatibBaghdadi/0463KhatibBaghdadi.FaqihWaMutafaqqih/0463KhatibBaghdadi.FaqihWaMutafaqqih.JK007078-ara1",
+      "size_bytes": 1223807,
+      "checksum_sha256": "4c0980326acb11f05358e6b21cc80b095d98142a556ba332684146f42185689a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أبو عبد الرحمن عادل بن يوسف الغرازي | السعودية | 1421هـ | دار ابن الجوزي"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0463KhatibBaghdadi.FaqihWaMutafaqqih.Shamela0013048-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0463KhatibBaghdadi/0463KhatibBaghdadi.FaqihWaMutafaqqih/0463KhatibBaghdadi.FaqihWaMutafaqqih.Shamela0013048-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0463/0463KhatibBaghdadi.FaqihWaMutafaqqih.Shamela0013048-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0463KhatibBaghdadi/0463KhatibBaghdadi.FaqihWaMutafaqqih/0463KhatibBaghdadi.FaqihWaMutafaqqih.Shamela0013048-ara1",
+      "size_bytes": 1233637,
+      "checksum_sha256": "e37e3b0db349ede536c820723b8e7b6f1ef0842aebea510c6e812a7236c4f5db",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أبو عبد الرحمن عادل بن يوسف الغرازي | دار ابن الجوزي - السعودية"
+    }
+  ]
+}

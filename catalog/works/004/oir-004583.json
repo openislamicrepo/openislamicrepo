@@ -1,0 +1,49 @@
+{
+  "id": "oir-004583",
+  "slug": "0755-abu-fath-samiri-kitab-tarikh",
+  "title": {
+    "canonical": "Kitab Tarikh"
+  },
+  "author": {
+    "canonical": "Abu al-Fath al-Samiri",
+    "ar": "أبو الفتح السامري"
+  },
+  "aliases": [],
+  "author_death_hijri": 755,
+  "author_death_ce": 1354,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0755AbuFathSamiri.KitabTarikh.Kraken22041303081701-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0755AbuFathSamiri/0755AbuFathSamiri.KitabTarikh/0755AbuFathSamiri.KitabTarikh.Kraken22041303081701-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0755/0755AbuFathSamiri.KitabTarikh.Kraken22041303081701-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0755AbuFathSamiri/0755AbuFathSamiri.KitabTarikh/0755AbuFathSamiri.KitabTarikh.Kraken22041303081701-ara1",
+      "size_bytes": 377945,
+      "checksum_sha256": "988c3c155806a781af12f35f8a96af2cbb602ef31e7721dfe162b55a2eb24af9",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/978492457",
+      "uncorrected_ocr": true
+    }
+  ]
+}

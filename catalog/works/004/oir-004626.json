@@ -1,0 +1,72 @@
+{
+  "id": "oir-004626",
+  "slug": "0761-jamal-din-ibn-hisham-itirad-shart",
+  "title": {
+    "canonical": "Itirad Shart",
+    "ar": "اعتراض الشرط على الشرط"
+  },
+  "author": {
+    "canonical": "Jamal Din Ibn Hisham",
+    "ar": "عبد الله بن يوسف بن أحمد بن عبد الله ابن يوسف، أبو محمد، جمال الدين، ابن هشام"
+  },
+  "aliases": [],
+  "author_death_hijri": 761,
+  "author_death_ce": 1360,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "grammar",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0761JamalDinIbnHisham.IctiradShart.JK001023-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0761JamalDinIbnHisham/0761JamalDinIbnHisham.IctiradShart/0761JamalDinIbnHisham.IctiradShart.JK001023-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0761/0761JamalDinIbnHisham.IctiradShart.JK001023-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0761JamalDinIbnHisham/0761JamalDinIbnHisham.IctiradShart/0761JamalDinIbnHisham.IctiradShart.JK001023-ara1",
+      "size_bytes": 23942,
+      "checksum_sha256": "a56549cbba9153cc425713a746498788246d8b3ce3f4a3b8105bde82b470e0e6",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د . عبد الفتاح الحموز | الأردن | 1406هـ 1986م | دار عمار"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0761JamalDinIbnHisham.IctiradShart.Shamela0006978-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0761JamalDinIbnHisham/0761JamalDinIbnHisham.IctiradShart/0761JamalDinIbnHisham.IctiradShart.Shamela0006978-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0761/0761JamalDinIbnHisham.IctiradShart.Shamela0006978-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0761JamalDinIbnHisham/0761JamalDinIbnHisham.IctiradShart/0761JamalDinIbnHisham.IctiradShart.Shamela0006978-ara1",
+      "size_bytes": 23548,
+      "checksum_sha256": "91cfcbccf3d35303874c58583e9902a4b7ab6fae7ca96f1c2e53688455a13464",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. عبد الفتاح الحموز | دار عمار - الأردن"
+    }
+  ]
+}

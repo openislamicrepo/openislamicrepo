@@ -1,0 +1,73 @@
+{
+  "id": "oir-001334",
+  "slug": "0348-ibn-salman-najjad-musnad-umar-ibn-khattab",
+  "title": {
+    "canonical": "Musnad Umar Ibn Khattab",
+    "ar": "مسند عمر بن الخطاب"
+  },
+  "author": {
+    "canonical": "Ibn Salman al-Najjad",
+    "ar": "ابن سلمان النجاد"
+  },
+  "aliases": [
+    "مسند عمر بن الخطاب لابن النجاد"
+  ],
+  "author_death_hijri": 348,
+  "author_death_ce": 959,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0348IbnSalmanNajjad.MusnadCumarIbnKhattab.Shamela0013171-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0348IbnSalmanNajjad/0348IbnSalmanNajjad.MusnadCumarIbnKhattab/0348IbnSalmanNajjad.MusnadCumarIbnKhattab.Shamela0013171-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0348/0348IbnSalmanNajjad.MusnadCumarIbnKhattab.Shamela0013171-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0348IbnSalmanNajjad/0348IbnSalmanNajjad.MusnadCumarIbnKhattab/0348IbnSalmanNajjad.MusnadCumarIbnKhattab.Shamela0013171-ara1",
+      "size_bytes": 46393,
+      "checksum_sha256": "3c096e5ee8d843818fde5441ef518d5a23e146475b4076c2dbb1e87e71a04a31",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محفوظ الرحمن زين الله | مكتبة العلوم والحكم - المدينة المنورة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0348IbnSalmanNajjad.MusnadCumarIbnKhattab.JK011624-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0348IbnSalmanNajjad/0348IbnSalmanNajjad.MusnadCumarIbnKhattab/0348IbnSalmanNajjad.MusnadCumarIbnKhattab.JK011624-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0348/0348IbnSalmanNajjad.MusnadCumarIbnKhattab.JK011624-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0348IbnSalmanNajjad/0348IbnSalmanNajjad.MusnadCumarIbnKhattab/0348IbnSalmanNajjad.MusnadCumarIbnKhattab.JK011624-ara1",
+      "size_bytes": 48753,
+      "checksum_sha256": "3798b9c8a2f437a19c4d3ed2fae822fa1c5fcd5d0156cef6bbc5ede6fd7494c6",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "id": "oir-006540",
+  "slug": "1237-jabarti-ajaib-athar",
+  "title": {
+    "canonical": "Ajaib Athar",
+    "ar": "عجائب الآثار"
+  },
+  "author": {
+    "canonical": "Jabarti",
+    "ar": "عبد الرحمن بن حسن الجبرتي"
+  },
+  "aliases": [
+    "تاريخ عجائب الآثار في التراجم والأخبار"
+  ],
+  "author_death_hijri": 1237,
+  "author_death_ce": 1822,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1237Jabarti.CajaibAthar.JK000394-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1237Jabarti/1237Jabarti.CajaibAthar/1237Jabarti.CajaibAthar.JK000394-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1237/1237Jabarti.CajaibAthar.JK000394-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1237Jabarti/1237Jabarti.CajaibAthar/1237Jabarti.CajaibAthar.JK000394-ara1.completed",
+      "size_bytes": 5335224,
+      "checksum_sha256": "04e3266a28eeddf3a706011633355ce42b7e67e2c0fde6ce3a621bbf1704e551",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/4770300209 | بيروت | دار الجيل"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1237Jabarti.CajaibAthar.Shamela0011998-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1237Jabarti/1237Jabarti.CajaibAthar/1237Jabarti.CajaibAthar.Shamela0011998-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1237/1237Jabarti.CajaibAthar.Shamela0011998-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1237Jabarti/1237Jabarti.CajaibAthar/1237Jabarti.CajaibAthar.Shamela0011998-ara1",
+      "size_bytes": 5380112,
+      "checksum_sha256": "83408c1d2a37767f73ae1ce7592fcaabf38772cc49224522cabc7e8eeb128ffd",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دار الجيل بيروت"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1237Jabarti.CajaibAthar.Shia003630Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1237Jabarti/1237Jabarti.CajaibAthar/1237Jabarti.CajaibAthar.Shia003630Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1237/1237Jabarti.CajaibAthar.Shia003630Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1237Jabarti/1237Jabarti.CajaibAthar/1237Jabarti.CajaibAthar.Shia003630Vols-ara1",
+      "size_bytes": 5324250,
+      "checksum_sha256": "ac4996f18ca114e7b5421770d39092c1968a1e892ff74697f9a633e4eb88879d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

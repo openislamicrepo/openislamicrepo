@@ -1,0 +1,74 @@
+{
+  "id": "oir-005947",
+  "slug": "1014-mulla-ali-qari-sharh-nukhbat-fikr",
+  "title": {
+    "canonical": "Sharh Nukhbat Fikr",
+    "ar": "شرح نخبة الفكر للقاري"
+  },
+  "author": {
+    "canonical": "Mulla Ali Qari",
+    "ar": "علي بن (سلطان) محمد، أبو الحسن نور الدين الملا الهروي القاري"
+  },
+  "aliases": [
+    "شرح نخبة الفكر في مصطلحات أهل الأثر"
+  ],
+  "author_death_hijri": 1014,
+  "author_death_ce": 1605,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1014MullaCaliQari.SharhNukhbatFikr.JK007030-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1014MullaCaliQari/1014MullaCaliQari.SharhNukhbatFikr/1014MullaCaliQari.SharhNukhbatFikr.JK007030-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1014/1014MullaCaliQari.SharhNukhbatFikr.JK007030-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1014MullaCaliQari/1014MullaCaliQari.SharhNukhbatFikr/1014MullaCaliQari.SharhNukhbatFikr.JK007030-ara1",
+      "size_bytes": 1184642,
+      "checksum_sha256": "5a318a2cffd3b6b2b46f6f93ffe4f4d8acfb6fb03ce01cb26eb275c579151aa9",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "قدم له: الشيخ عبد الفتح أبو غدة، حققه وعلق عليه: محمد نزار تميم وهيثم نزار تميم | لبنان / بيروت | بدون | دار الأرقم"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1014MullaCaliQari.SharhNukhbatFikr.Shamela0005989-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1014MullaCaliQari/1014MullaCaliQari.SharhNukhbatFikr/1014MullaCaliQari.SharhNukhbatFikr.Shamela0005989-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1014/1014MullaCaliQari.SharhNukhbatFikr.Shamela0005989-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1014MullaCaliQari/1014MullaCaliQari.SharhNukhbatFikr/1014MullaCaliQari.SharhNukhbatFikr.Shamela0005989-ara1",
+      "size_bytes": 1137166,
+      "checksum_sha256": "c09356ed318c6828d648ed9ba86ac1f038fce4214933aa7eca3fdecbb304bd42",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "قدم له: الشيخ عبد الفتح أبو غدة، حققه وعلق عليه: محمد نزار تميم وهيثم نزار تميم | دار الأرقم - لبنان / بيروت"
+    }
+  ]
+}

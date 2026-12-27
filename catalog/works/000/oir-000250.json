@@ -1,0 +1,49 @@
+{
+  "id": "oir-000250",
+  "slug": "0188-ibn-muhammad-fazari-siyar",
+  "title": {
+    "canonical": "Siyar",
+    "ar": "السير لأبي إسحاق الفزاري"
+  },
+  "author": {
+    "canonical": "Ibn Muhammad Fazari",
+    "ar": "أبو إسحاق إبراهيم بن محمد بن الحارث بن أسماء بن خارجة بن حصن الفزاري"
+  },
+  "aliases": [],
+  "author_death_hijri": 188,
+  "author_death_ce": 804,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "sira",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0188IbnMuhammadFazari.Siyar.Shamela0029344-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0188IbnMuhammadFazari/0188IbnMuhammadFazari.Siyar/0188IbnMuhammadFazari.Siyar.Shamela0029344-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0188/0188IbnMuhammadFazari.Siyar.Shamela0029344-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0188IbnMuhammadFazari/0188IbnMuhammadFazari.Siyar/0188IbnMuhammadFazari.Siyar.Shamela0029344-ara1",
+      "size_bytes": 220986,
+      "checksum_sha256": "19ee21521e4a8d2903c589646cb49e70b081ad235a2e1fb5e6393e1e39cc4629",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "فاروق حمادة | مؤسسة الرسالة - بيروت"
+    }
+  ]
+}

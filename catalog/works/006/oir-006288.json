@@ -1,0 +1,48 @@
+{
+  "id": "oir-006288",
+  "slug": "1143-abd-ghani-nabulusi-jawhar-kulli",
+  "title": {
+    "canonical": "Jawhar Kulli",
+    "ar": "الجوهر الكلي شرح عمدة المصلي"
+  },
+  "author": {
+    "canonical": "Abd al-Ghani ibn Ismail al-Nabulusi",
+    "ar": "عبد الغني بن اسماعيل النابلسي"
+  },
+  "aliases": [],
+  "author_death_hijri": 1143,
+  "author_death_ce": 1731,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1143CabdGhaniNabulusi.JawharKulli.ShamAY0036552-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1143CabdGhaniNabulusi/1143CabdGhaniNabulusi.JawharKulli/1143CabdGhaniNabulusi.JawharKulli.ShamAY0036552-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1143/1143CabdGhaniNabulusi.JawharKulli.ShamAY0036552-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1143CabdGhaniNabulusi/1143CabdGhaniNabulusi.JawharKulli/1143CabdGhaniNabulusi.JawharKulli.ShamAY0036552-ara1",
+      "size_bytes": 145149,
+      "checksum_sha256": "8b58711f7da30ddab7a0ddabb9c44a6d2eb71a36426a1565e861b9005f1ead43",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

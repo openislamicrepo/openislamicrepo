@@ -1,0 +1,72 @@
+{
+  "id": "oir-002904",
+  "slug": "0541-ibn-atiyya-andalusi-fahrasa",
+  "title": {
+    "canonical": "Fahrasa",
+    "ar": "فهرسة ابن عطية"
+  },
+  "author": {
+    "canonical": "Ibn Atiyya Andalusi",
+    "ar": "أبو محمد عبد الحق بن غالب بن عبد الرحمن بن تمام بن عطية الأندلسي المحاربي"
+  },
+  "aliases": [],
+  "author_death_hijri": 541,
+  "author_death_ce": 1146,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "bibliography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0541IbnCatiyyaAndalusi.Fahrasa.Shamela0010728-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0541IbnCatiyyaAndalusi/0541IbnCatiyyaAndalusi.Fahrasa/0541IbnCatiyyaAndalusi.Fahrasa.Shamela0010728-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0541/0541IbnCatiyyaAndalusi.Fahrasa.Shamela0010728-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0541IbnCatiyyaAndalusi/0541IbnCatiyyaAndalusi.Fahrasa/0541IbnCatiyyaAndalusi.Fahrasa.Shamela0010728-ara1.completed",
+      "size_bytes": 124199,
+      "checksum_sha256": "92619a81b308882596e5df9360aae193b49276a4679a33e9875ec8a0ad9d6a74",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/1109468693 | محمد أبو الأجفان/ محمد الزاهي | دار الغرب الاسلامي - بيروت/ لبنان"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0541IbnCatiyyaAndalusi.Fahrasa.JK001007-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0541IbnCatiyyaAndalusi/0541IbnCatiyyaAndalusi.Fahrasa/0541IbnCatiyyaAndalusi.Fahrasa.JK001007-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0541/0541IbnCatiyyaAndalusi.Fahrasa.JK001007-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0541IbnCatiyyaAndalusi/0541IbnCatiyyaAndalusi.Fahrasa/0541IbnCatiyyaAndalusi.Fahrasa.JK001007-ara1",
+      "size_bytes": 123899,
+      "checksum_sha256": "2a84f450a269ad945a804ddd774122a5b34dcde43a6f4fe2fb612d2a72eedcab",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد أبو الاجفان/ محمد الزاهي | بيروت/ لبنان | 1983 | دار الغرب الاسلامي"
+    }
+  ]
+}

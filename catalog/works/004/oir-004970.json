@@ -1,0 +1,49 @@
+{
+  "id": "oir-004970",
+  "slug": "0813-qattan-asqalani-fawaid",
+  "title": {
+    "canonical": "Fawaid",
+    "ar": "الجزء الأول من فوائد محمد بن أحمد بن محمد بن عمرو بن شاكر القطان عن شيوخه"
+  },
+  "author": {
+    "canonical": "Qattan Asqalani",
+    "ar": "محمد بن علي القطان العسقلاني"
+  },
+  "aliases": [],
+  "author_death_hijri": 813,
+  "author_death_ce": 1410,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0813QattanCasqalani.Fawaid.ShamAY0033584-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0813QattanCasqalani/0813QattanCasqalani.Fawaid/0813QattanCasqalani.Fawaid.ShamAY0033584-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0813/0813QattanCasqalani.Fawaid.ShamAY0033584-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0813QattanCasqalani/0813QattanCasqalani.Fawaid/0813QattanCasqalani.Fawaid.ShamAY0033584-ara1",
+      "size_bytes": 42635,
+      "checksum_sha256": "4ebab38a9f5e69d30d16a93a1e668410aa1c7c6b7d6caa665903fa4990a4abe1",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "سعود بن عبد الله بن بردي الديحاني | الأولى ، 2006 م | دار العاصمة [طبع مع جزء من فوائد الطامذي]"
+    }
+  ]
+}

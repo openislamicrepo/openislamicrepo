@@ -1,0 +1,74 @@
+{
+  "id": "oir-001831",
+  "slug": "0400-ibn-jarir-tabari-saghir-mustarshid",
+  "title": {
+    "canonical": "Mustarshid",
+    "ar": "المسترشد في الإمامة"
+  },
+  "author": {
+    "canonical": "Ibn Jarir Tabari Saghir",
+    "ar": "محمد بن جرير الطبري ( الشيعي)"
+  },
+  "aliases": [
+    "المسترشد"
+  ],
+  "author_death_hijri": 400,
+  "author_death_ce": 1010,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0400IbnJarirTabariSaghir.Mustarshid.Masaha002862-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0400IbnJarirTabariSaghir/0400IbnJarirTabariSaghir.Mustarshid/0400IbnJarirTabariSaghir.Mustarshid.Masaha002862-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0400/0400IbnJarirTabariSaghir.Mustarshid.Masaha002862-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0400IbnJarirTabariSaghir/0400IbnJarirTabariSaghir.Mustarshid/0400IbnJarirTabariSaghir.Mustarshid.Masaha002862-ara1",
+      "size_bytes": 523209,
+      "checksum_sha256": "f21755f8bf67b587d191b39f8264dd47c5982dd67d31c93fc44af5eb7c92c27d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "كوشانپور"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0400IbnJarirTabariSaghir.Mustarshid.Shia001285-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0400IbnJarirTabariSaghir/0400IbnJarirTabariSaghir.Mustarshid/0400IbnJarirTabariSaghir.Mustarshid.Shia001285-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0400/0400IbnJarirTabariSaghir.Mustarshid.Shia001285-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0400IbnJarirTabariSaghir/0400IbnJarirTabariSaghir.Mustarshid/0400IbnJarirTabariSaghir.Mustarshid.Shia001285-ara1",
+      "size_bytes": 1429528,
+      "checksum_sha256": "093f2d17fb22ed85f631a2ec9ee67621fe13f25136e4abbdd110132b2d7c4293",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الشيخ أحمد المحمودي | 1415"
+    }
+  ]
+}

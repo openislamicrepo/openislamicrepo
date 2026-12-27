@@ -1,0 +1,72 @@
+{
+  "id": "oir-005739",
+  "slug": "0953-ibn-tulun-mufakaha-khillan",
+  "title": {
+    "canonical": "Mufakaha Khillan",
+    "ar": "مفاكهة الخلان في حوادث الزمان"
+  },
+  "author": {
+    "canonical": "Ibn Tulun",
+    "ar": "ابن طولون"
+  },
+  "aliases": [],
+  "author_death_hijri": 953,
+  "author_death_ce": 1546,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0953IbnTulun.MufakahaKhillan.Shamela0026578-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0953IbnTulun/0953IbnTulun.MufakahaKhillan/0953IbnTulun.MufakahaKhillan.Shamela0026578-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0953/0953IbnTulun.MufakahaKhillan.Shamela0026578-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0953IbnTulun/0953IbnTulun.MufakahaKhillan/0953IbnTulun.MufakahaKhillan.Shamela0026578-ara1.completed",
+      "size_bytes": 1326025,
+      "checksum_sha256": "96a7bd1b102f5b47ba21d97efc801c9af458298a9f1cc1e4363cf475e871d00d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/40850754 | دار الكتب العلمية، بيروت - لبنان"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0953IbnTulun.MufakahaKhillan.JK009290-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0953IbnTulun/0953IbnTulun.MufakahaKhillan/0953IbnTulun.MufakahaKhillan.JK009290-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0953/0953IbnTulun.MufakahaKhillan.JK009290-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0953IbnTulun/0953IbnTulun.MufakahaKhillan/0953IbnTulun.MufakahaKhillan.JK009290-ara1",
+      "size_bytes": 1344870,
+      "checksum_sha256": "ad28a177018171b6e4649d5dc76c94d853c7a7339d2ff4c6b1df9724bd9af2b1",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "خليل المنصور | بيروت/ لبنان | 1418هـ - 1998م | درا الكتب العلمية"
+    }
+  ]
+}

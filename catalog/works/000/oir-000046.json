@@ -1,0 +1,50 @@
+{
+  "id": "oir-000046",
+  "slug": "0346-masudi-muruj-al-dhahab",
+  "title": {
+    "canonical": "Muruj al-Dhahab",
+    "ar": "مروج الذهب ومعادن الجوهر",
+    "tr": "Mürûcü'z-Zeheb",
+    "en": "The Meadows of Gold"
+  },
+  "author": {
+    "canonical": "Ali ibn al-Husayn al-Masudi",
+    "ar": "علي بن الحسين المسعودي",
+    "tr": "Mes'ûdî"
+  },
+  "aliases": [],
+  "author_death_hijri": 346,
+  "author_death_ce": 956,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0346Mascudi.MurujDhahab.JK010344-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0346Mascudi/0346Mascudi.MurujDhahab/0346Mascudi.MurujDhahab.JK010344-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0346/0346Mascudi.MurujDhahab.JK010344-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0346Mascudi/0346Mascudi.MurujDhahab/0346Mascudi.MurujDhahab.JK010344-ara1.completed",
+      "size_bytes": 3791444,
+      "checksum_sha256": "3e2ac3330c66ea44e8d40bccf6e952d043c15d99b71e703d3b6bcc38476a0605",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

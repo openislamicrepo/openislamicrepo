@@ -1,0 +1,72 @@
+{
+  "id": "oir-001028",
+  "slug": "0310-ibn-ahmad-dulabi-kuna-wa-asma",
+  "title": {
+    "canonical": "Kuna Wa Asma",
+    "ar": "الكنى والأسماء"
+  },
+  "author": {
+    "canonical": "Ibn Ahmad Dulabi",
+    "ar": "أبو بشر محمد بن أحمد بن حماد بن سعيد بن مسلم الأنصاري الدولابي الرازي"
+  },
+  "aliases": [],
+  "author_death_hijri": 310,
+  "author_death_ce": 922,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0310IbnAhmadDulabi.KunaWaAsma.JK007016-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0310IbnAhmadDulabi/0310IbnAhmadDulabi.KunaWaAsma/0310IbnAhmadDulabi.KunaWaAsma.JK007016-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0310/0310IbnAhmadDulabi.KunaWaAsma.JK007016-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0310IbnAhmadDulabi/0310IbnAhmadDulabi.KunaWaAsma/0310IbnAhmadDulabi.KunaWaAsma.JK007016-ara1.completed",
+      "size_bytes": 1780026,
+      "checksum_sha256": "1d4ee1732892ee3c76de0afe1ff2f04b51158e819935ea4684aba202124ad8db",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/929661039 | أبو قتيبة نظر محمد الفاريابي | بيروت/ لبنان | 1421 هـ - 2000م | دار ابن حزم"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0310IbnAhmadDulabi.KunaWaAsma.Shamela0013056-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0310IbnAhmadDulabi/0310IbnAhmadDulabi.KunaWaAsma/0310IbnAhmadDulabi.KunaWaAsma.Shamela0013056-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0310/0310IbnAhmadDulabi.KunaWaAsma.Shamela0013056-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0310IbnAhmadDulabi/0310IbnAhmadDulabi.KunaWaAsma/0310IbnAhmadDulabi.KunaWaAsma.Shamela0013056-ara1",
+      "size_bytes": 1728960,
+      "checksum_sha256": "82f257bd0c6f4e5734c1720e60ce812b1b90ed2b7664de909290fededa6be4f6",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أبو قتيبة نظر محمد الفاريابي | دار ابن حزم - بيروت/ لبنان"
+    }
+  ]
+}

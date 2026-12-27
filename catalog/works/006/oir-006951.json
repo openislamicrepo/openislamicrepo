@@ -1,0 +1,74 @@
+{
+  "id": "oir-006951",
+  "slug": "1332-ibn-muhammad-jamal-din-qasimi-qawaid-tahdith",
+  "title": {
+    "canonical": "Qawaid Tahdith",
+    "ar": "قواعد التحديث من فنون مصطلح الحديث"
+  },
+  "author": {
+    "canonical": "Ibn Muhammad Jamal Din Qasimi",
+    "ar": "محمد جمال الدين بن محمد سعيد بن قاسم الحلاق القاسمي"
+  },
+  "aliases": [
+    "قواعد التحديث"
+  ],
+  "author_death_hijri": 1332,
+  "author_death_ce": 1914,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1332IbnMuhammadJamalDinQasimi.QawacidTahdith.Shamela0009993-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1332IbnMuhammadJamalDinQasimi/1332IbnMuhammadJamalDinQasimi.QawacidTahdith/1332IbnMuhammadJamalDinQasimi.QawacidTahdith.Shamela0009993-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1332/1332IbnMuhammadJamalDinQasimi.QawacidTahdith.Shamela0009993-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1332IbnMuhammadJamalDinQasimi/1332IbnMuhammadJamalDinQasimi.QawacidTahdith/1332IbnMuhammadJamalDinQasimi.QawacidTahdith.Shamela0009993-ara1",
+      "size_bytes": 1001901,
+      "checksum_sha256": "cd79c256e4f308c6e32de5091075941b8852c635dee98659c4ce3590afbca93d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دار الكتب العلمية -بيروت-لبنان"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1332IbnMuhammadJamalDinQasimi.QawacidTahdith.JK006677-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1332IbnMuhammadJamalDinQasimi/1332IbnMuhammadJamalDinQasimi.QawacidTahdith/1332IbnMuhammadJamalDinQasimi.QawacidTahdith.JK006677-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1332/1332IbnMuhammadJamalDinQasimi.QawacidTahdith.JK006677-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1332IbnMuhammadJamalDinQasimi/1332IbnMuhammadJamalDinQasimi.QawacidTahdith/1332IbnMuhammadJamalDinQasimi.QawacidTahdith.JK006677-ara1",
+      "size_bytes": 994280,
+      "checksum_sha256": "514fe1892fa735ea5707bff3e772fec3d2ec5138ef7fb6d10031ef7305edb56a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "بيروت | 1399هـ - 1979م | دار الكتب العلمية"
+    }
+  ]
+}

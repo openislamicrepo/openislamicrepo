@@ -1,0 +1,49 @@
+{
+  "id": "oir-006628",
+  "slug": "1272-hasan-baytar-irshad-ibad",
+  "title": {
+    "canonical": "Irshad Ibad",
+    "ar": "إرشاد العباد في فضل الجهاد"
+  },
+  "author": {
+    "canonical": "Hasan Baytar",
+    "ar": "حسن بن إبراهيم بن حسن بن محمد"
+  },
+  "aliases": [],
+  "author_death_hijri": 1272,
+  "author_death_ce": 1856,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1272HasanBaytar.IrshadCibad.Sham19Y0017796-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1272HasanBaytar/1272HasanBaytar.IrshadCibad/1272HasanBaytar.IrshadCibad.Sham19Y0017796-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1272/1272HasanBaytar.IrshadCibad.Sham19Y0017796-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1272HasanBaytar/1272HasanBaytar.IrshadCibad/1272HasanBaytar.IrshadCibad.Sham19Y0017796-ara1",
+      "size_bytes": 46769,
+      "checksum_sha256": "cfd34696cbe549526238f8634696bd9f1d25d9344c6a97657bcb58bf26116631",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الأولى، 1421 ه - 2000 م | دار البشائر الإسلامية للطباعة والنشر والتوزيع، بيروت - لبنان"
+    }
+  ]
+}

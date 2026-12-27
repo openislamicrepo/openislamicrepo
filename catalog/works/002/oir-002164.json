@@ -1,0 +1,48 @@
+{
+  "id": "oir-002164",
+  "slug": "0433-abu-sad-nasruyi-amali",
+  "title": {
+    "canonical": "Amali",
+    "ar": "من أمالي أبي سعد عبد الرحمن بن حمدان النصرويي"
+  },
+  "author": {
+    "canonical": "Abu Sad al-Nasruyi",
+    "ar": "أبو سعد النصرويي"
+  },
+  "aliases": [],
+  "author_death_hijri": 433,
+  "author_death_ce": 1042,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0433AbuSacdNasruyi.Amali.ShamAY0032799-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0433AbuSacdNasruyi/0433AbuSacdNasruyi.Amali/0433AbuSacdNasruyi.Amali.ShamAY0032799-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0433/0433AbuSacdNasruyi.Amali.ShamAY0032799-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0433AbuSacdNasruyi/0433AbuSacdNasruyi.Amali/0433AbuSacdNasruyi.Amali.ShamAY0032799-ara1",
+      "size_bytes": 78749,
+      "checksum_sha256": "7c96d9038681d021494102e2c3d4f09ff4828c59747f2c9d92615e77c3b2e538",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

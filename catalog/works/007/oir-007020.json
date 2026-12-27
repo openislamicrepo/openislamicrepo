@@ -1,0 +1,47 @@
+{
+  "id": "oir-007020",
+  "slug": "1338-abu-muslim-bahlani-nithar-jawhar",
+  "title": {
+    "canonical": "Nithar Jawhar",
+    "ar": "نثار الجوهر لأبي مسلم البهلاني تحقيق العبودي"
+  },
+  "author": {
+    "canonical": "Abu Muslim Bahlani"
+  },
+  "aliases": [],
+  "author_death_hijri": 1338,
+  "author_death_ce": 1920,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1338AbuMuslimBahlani.NitharJawhar.ShamIbadiyya0000446-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1338AbuMuslimBahlani/1338AbuMuslimBahlani.NitharJawhar/1338AbuMuslimBahlani.NitharJawhar.ShamIbadiyya0000446-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1338/1338AbuMuslimBahlani.NitharJawhar.ShamIbadiyya0000446-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1338AbuMuslimBahlani/1338AbuMuslimBahlani.NitharJawhar/1338AbuMuslimBahlani.NitharJawhar.ShamIbadiyya0000446-ara1",
+      "size_bytes": 295691,
+      "checksum_sha256": "522cb5000d19a5469299df576ad1294f1d88540c8aa8c7bfa68e20a6093239ff",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

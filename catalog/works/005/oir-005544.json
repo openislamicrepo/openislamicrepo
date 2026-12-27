@@ -1,0 +1,50 @@
+{
+  "id": "oir-005544",
+  "slug": "0911-suyuti-jami-kabir",
+  "title": {
+    "canonical": "Jami Kabir",
+    "ar": "جمع الجوامع المعروف ب «الجامع الكبير»"
+  },
+  "author": {
+    "canonical": "Jalal al-Din al-Suyuti",
+    "ar": "جلال الدين السيوطي",
+    "tr": "Celâleddin es-Süyûtî"
+  },
+  "aliases": [],
+  "author_death_hijri": 911,
+  "author_death_ce": 1505,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0911Suyuti.JamicKabir.Sham19Y0127677-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0911Suyuti/0911Suyuti.JamicKabir/0911Suyuti.JamicKabir.Sham19Y0127677-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0911/0911Suyuti.JamicKabir.Sham19Y0127677-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0911Suyuti/0911Suyuti.JamicKabir/0911Suyuti.JamicKabir.Sham19Y0127677-ara1",
+      "size_bytes": 17408474,
+      "checksum_sha256": "e8f607de9e40a1394b4a6032d303862e83d951296d0b9f4969f977a063b471e4",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مختار إبراهيم الهائج - عبد الحميد محمد ندا - حسن عيسى عبد الظاهر | الثانية، 1426 ه - 2005 م | الأزهر الشريف، القاهرة - جمهورية مصر العربية"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "oir-002661",
+  "slug": "0498-ibn-muhammad-abu-bakr-isbahani-juz",
+  "title": {
+    "canonical": "Juz",
+    "ar": "جزء فيه أحاديث ابن حيان"
+  },
+  "author": {
+    "canonical": "Ibn Muhammad Abu Bakr Isbahani",
+    "ar": "ابن مردويه"
+  },
+  "aliases": [
+    "جزء فيه أحاديث أبي عبد الله بن محمد بن جعفر بن حيان المعروف بأبي الشيخ الأصبهاني"
+  ],
+  "author_death_hijri": 498,
+  "author_death_ce": 1105,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0498IbnMuhammadAbuBakrIsbahani.Juz.JK000572-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0498IbnMuhammadAbuBakrIsbahani/0498IbnMuhammadAbuBakrIsbahani.Juz/0498IbnMuhammadAbuBakrIsbahani.Juz.JK000572-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0498/0498IbnMuhammadAbuBakrIsbahani.Juz.JK000572-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0498IbnMuhammadAbuBakrIsbahani/0498IbnMuhammadAbuBakrIsbahani.Juz/0498IbnMuhammadAbuBakrIsbahani.Juz.JK000572-ara1",
+      "size_bytes": 69738,
+      "checksum_sha256": "cbe3daeb87dd9e13be8aafcac174654037e8b93f6425da4252895c85e317b419",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "بدر بن عبد الله البدر | الرياض | 1414 | مكتبة الرشد"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0498IbnMuhammadAbuBakrIsbahani.Juz.Shamela0013105-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0498IbnMuhammadAbuBakrIsbahani/0498IbnMuhammadAbuBakrIsbahani.Juz/0498IbnMuhammadAbuBakrIsbahani.Juz.Shamela0013105-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0498/0498IbnMuhammadAbuBakrIsbahani.Juz.Shamela0013105-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0498IbnMuhammadAbuBakrIsbahani/0498IbnMuhammadAbuBakrIsbahani.Juz/0498IbnMuhammadAbuBakrIsbahani.Juz.Shamela0013105-ara1",
+      "size_bytes": 73503,
+      "checksum_sha256": "b16af973a6675bfd76ade667eb4ff1f4c0f11de2ffd14ea9860c3ca43b123342",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "بدر بن عبد الله البدر | مكتبة الرشد - الرياض"
+    }
+  ]
+}

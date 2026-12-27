@@ -1,0 +1,74 @@
+{
+  "id": "oir-002064",
+  "slug": "0427-sahmi-sualat",
+  "title": {
+    "canonical": "Sualat",
+    "ar": "سؤالات حمزة بن يوسف السهمي لأبي الحسن الدارقطني"
+  },
+  "author": {
+    "canonical": "al-Sahmi",
+    "ar": "السهمي"
+  },
+  "aliases": [
+    "سؤالات حمزة بن يوسف السهمي"
+  ],
+  "author_death_hijri": 427,
+  "author_death_ce": 1036,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0427Sahmi.Sualat.ShamAY0034166-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0427Sahmi/0427Sahmi.Sualat/0427Sahmi.Sualat.ShamAY0034166-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0427/0427Sahmi.Sualat.ShamAY0034166-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0427Sahmi/0427Sahmi.Sualat/0427Sahmi.Sualat.ShamAY0034166-ara1",
+      "size_bytes": 129761,
+      "checksum_sha256": "0aca382605e063083a8f6481d04547389330e00d77a42c67add905cfd2150f4f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أبو عمر محمد بن علي الأزهري | الأولى، 1427 ه - 2006 م | الفاروق الحديثة للطباعة والنشر - القاهرة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0427Sahmi.Sualat.Shamela0002491-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0427Sahmi/0427Sahmi.Sualat/0427Sahmi.Sualat.Shamela0002491-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0427/0427Sahmi.Sualat.Shamela0002491-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0427Sahmi/0427Sahmi.Sualat/0427Sahmi.Sualat.Shamela0002491-ara1",
+      "size_bytes": 240594,
+      "checksum_sha256": "7b0fb1dfd7d327464e5d08ec9c1e93725a9208b6533f08fae8c41b6254bd9aa3",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "موفق بن عبد الله بن عبدالقادر | مكتبة المعارف - الرياض"
+    }
+  ]
+}

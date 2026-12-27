@@ -1,0 +1,72 @@
+{
+  "id": "oir-003302",
+  "slug": "0597-ibn-jawzi-ziraf-wa-mutamajinin",
+  "title": {
+    "canonical": "Ziraf Wa Mutamajinin",
+    "ar": "أخبارالظراف والمتماجنين"
+  },
+  "author": {
+    "canonical": "Ibn al-Jawzi",
+    "ar": "ابن الجوزي"
+  },
+  "aliases": [],
+  "author_death_hijri": 597,
+  "author_death_ce": 1201,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0597IbnJawzi.ZirafWaMutamajinin.JK007056-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0597IbnJawzi/0597IbnJawzi.ZirafWaMutamajinin/0597IbnJawzi.ZirafWaMutamajinin.JK007056-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0597/0597IbnJawzi.ZirafWaMutamajinin.JK007056-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0597IbnJawzi/0597IbnJawzi.ZirafWaMutamajinin/0597IbnJawzi.ZirafWaMutamajinin.JK007056-ara1",
+      "size_bytes": 186755,
+      "checksum_sha256": "93e055c4fdc1c50c046e13d02ef076a5435b60f10ed7dcb202b213a78b8a9a67",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "بسام عبد الوهاب الجاني | بيروت | 1997م | دار ابن حزم"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0597IbnJawzi.ZirafWaMutamajinin.Shamela0006952-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0597IbnJawzi/0597IbnJawzi.ZirafWaMutamajinin/0597IbnJawzi.ZirafWaMutamajinin.Shamela0006952-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0597/0597IbnJawzi.ZirafWaMutamajinin.Shamela0006952-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0597IbnJawzi/0597IbnJawzi.ZirafWaMutamajinin/0597IbnJawzi.ZirafWaMutamajinin.Shamela0006952-ara1",
+      "size_bytes": 180964,
+      "checksum_sha256": "592b1ae1a6ae117a70285bb77c3550bd0112f58e2a2cdbf9a8f2efb991b5997c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "بسام عبد الوهاب الجاني | دار ابن حزم - بيروت"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "oir-003183",
+  "slug": "0588-ibn-mamun-akhbar-misr",
+  "title": {
+    "canonical": "Akhbar Misr"
+  },
+  "author": {
+    "canonical": "Ibn al-Mamun",
+    "ar": "ابن المأمون"
+  },
+  "aliases": [],
+  "author_death_hijri": 588,
+  "author_death_ce": 1192,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0588IbnMamun.AkhbarMisr.Kraken22030819563700-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0588IbnMamun/0588IbnMamun.AkhbarMisr/0588IbnMamun.AkhbarMisr.Kraken22030819563700-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0588/0588IbnMamun.AkhbarMisr.Kraken22030819563700-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0588IbnMamun/0588IbnMamun.AkhbarMisr/0588IbnMamun.AkhbarMisr.Kraken22030819563700-ara1",
+      "size_bytes": 400782,
+      "checksum_sha256": "8b94e1ed581a69f31fd53a45583245ad0afe19a1e8db5b007846ac5c9741690b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/4771082676",
+      "uncorrected_ocr": true
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "oir-004014",
+  "slug": "0699-ibn-abd-rahman-ibn-murahhal-matn-muwattat-fasih",
+  "title": {
+    "canonical": "Matn Muwattat Fasih",
+    "ar": "متن موطأة الفصيح نظم فصيح ثعلب"
+  },
+  "author": {
+    "canonical": "Ibn Abd Rahman Ibn Murahhal",
+    "ar": "ابن المرحل"
+  },
+  "aliases": [],
+  "author_death_hijri": 699,
+  "author_death_ce": 1300,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "lexicography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0699IbnCabdRahmanIbnMurahhal.MatnMuwattatFasih.ShamAY0000687-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0699IbnCabdRahmanIbnMurahhal/0699IbnCabdRahmanIbnMurahhal.MatnMuwattatFasih/0699IbnCabdRahmanIbnMurahhal.MatnMuwattatFasih.ShamAY0000687-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0699/0699IbnCabdRahmanIbnMurahhal.MatnMuwattatFasih.ShamAY0000687-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0699IbnCabdRahmanIbnMurahhal/0699IbnCabdRahmanIbnMurahhal.MatnMuwattatFasih/0699IbnCabdRahmanIbnMurahhal.MatnMuwattatFasih.ShamAY0000687-ara1",
+      "size_bytes": 129032,
+      "checksum_sha256": "288f574c2e185680e29ea03b7a3290ef34a10756ab459c9aceb98d3a2a430991",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الأولى، 1424 ه - 2003 م | دار الذخائر للنشر والتوزيع - الرياض"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0699IbnCabdRahmanIbnMurahhal.MatnMuwattatFasih.Shamela0037482-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0699IbnCabdRahmanIbnMurahhal/0699IbnCabdRahmanIbnMurahhal.MatnMuwattatFasih/0699IbnCabdRahmanIbnMurahhal.MatnMuwattatFasih.Shamela0037482-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0699/0699IbnCabdRahmanIbnMurahhal.MatnMuwattatFasih.Shamela0037482-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0699IbnCabdRahmanIbnMurahhal/0699IbnCabdRahmanIbnMurahhal.MatnMuwattatFasih/0699IbnCabdRahmanIbnMurahhal.MatnMuwattatFasih.Shamela0037482-ara1",
+      "size_bytes": 123320,
+      "checksum_sha256": "a216c1072e09eea128ef62be54fba56158454af2d34ba64c9145e784f7888fda",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الله بن محمد (سفيان) الحكمي | دار الذخائر للنشر والتوزيع - الرياض"
+    }
+  ]
+}

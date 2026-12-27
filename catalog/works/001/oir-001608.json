@@ -1,0 +1,95 @@
+{
+  "id": "oir-001608",
+  "slug": "0381-ibn-babawayh-saduq-ilal-sharai",
+  "title": {
+    "canonical": "Ilal Sharai",
+    "ar": "علل الشرائع"
+  },
+  "author": {
+    "canonical": "Ibn Babawayh",
+    "ar": "ابن بابويه، الشيخ الصدوق"
+  },
+  "aliases": [
+    "علل - الشرايع للشيخ الصدوق"
+  ],
+  "author_death_hijri": 381,
+  "author_death_ce": 991,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0381IbnBabawayhSaduq.CilalSharaic.Shia001140Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0381IbnBabawayhSaduq/0381IbnBabawayhSaduq.CilalSharaic/0381IbnBabawayhSaduq.CilalSharaic.Shia001140Vols-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0381/0381IbnBabawayhSaduq.CilalSharaic.Shia001140Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0381IbnBabawayhSaduq/0381IbnBabawayhSaduq.CilalSharaic/0381IbnBabawayhSaduq.CilalSharaic.Shia001140Vols-ara1.completed",
+      "size_bytes": 1702648,
+      "checksum_sha256": "582c34ef79ac63ae164c0d3fd19f04b3392103d0a0246a5cacca0d674ac1103b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/1035733350 | تقديم : السيد محمد صادق بحر العلوم | 1385 - 1966 م"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0381IbnBabawayhSaduq.CilalSharaic.Zaydiyya0000192-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0381IbnBabawayhSaduq/0381IbnBabawayhSaduq.CilalSharaic/0381IbnBabawayhSaduq.CilalSharaic.Zaydiyya0000192-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0381/0381IbnBabawayhSaduq.CilalSharaic.Zaydiyya0000192-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0381IbnBabawayhSaduq/0381IbnBabawayhSaduq.CilalSharaic/0381IbnBabawayhSaduq.CilalSharaic.Zaydiyya0000192-ara1",
+      "size_bytes": 1710620,
+      "checksum_sha256": "d8f48869aba94e0be04ba0033063f457eca7f6a4624fae3dcb152e415253340a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0381IbnBabawayhSaduq.CilalSharaic.Zaydiyya0000332-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0381IbnBabawayhSaduq/0381IbnBabawayhSaduq.CilalSharaic/0381IbnBabawayhSaduq.CilalSharaic.Zaydiyya0000332-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0381/0381IbnBabawayhSaduq.CilalSharaic.Zaydiyya0000332-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0381IbnBabawayhSaduq/0381IbnBabawayhSaduq.CilalSharaic/0381IbnBabawayhSaduq.CilalSharaic.Zaydiyya0000332-ara1",
+      "size_bytes": 1770941,
+      "checksum_sha256": "a7bf07d55e51a888777ba0d5617719c4e7fbe28061bc1c3d236977fdf423fbc9",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

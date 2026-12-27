@@ -1,0 +1,48 @@
+{
+  "id": "oir-003856",
+  "slug": "0673-ibn-mahalli-nahwi-tuhfat-mala",
+  "title": {
+    "canonical": "Tuhfat Mala",
+    "ar": "تحفة الملا في مواضع كلا"
+  },
+  "author": {
+    "canonical": "Ibn Mahalli Nahwi",
+    "ar": "أبو بكر محمد بن علي النحوي المعروف بابن المحلي"
+  },
+  "aliases": [],
+  "author_death_hijri": 673,
+  "author_death_ce": 1275,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "grammar",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0673IbnMahalliNahwi.TuhfatMala.ShamAY0037056-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0673IbnMahalliNahwi/0673IbnMahalliNahwi.TuhfatMala/0673IbnMahalliNahwi.TuhfatMala.ShamAY0037056-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0673/0673IbnMahalliNahwi.TuhfatMala.ShamAY0037056-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0673IbnMahalliNahwi/0673IbnMahalliNahwi.TuhfatMala/0673IbnMahalliNahwi.TuhfatMala.ShamAY0037056-ara1",
+      "size_bytes": 33809,
+      "checksum_sha256": "be539da051e89e327a9aaa0f0dfa462ce0b7aa6275cbc75c3e5acd77a757be1c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

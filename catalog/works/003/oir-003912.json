@@ -1,0 +1,72 @@
+{
+  "id": "oir-003912",
+  "slug": "0683-ibn-munayyir-mutawari",
+  "title": {
+    "canonical": "Mutawari",
+    "ar": "المتواري علي تراجم أبواب البخاري"
+  },
+  "author": {
+    "canonical": "Ibn Munayyir",
+    "ar": "ابن المنير الإسكندري"
+  },
+  "aliases": [],
+  "author_death_hijri": 683,
+  "author_death_ce": 1284,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0683IbnMunayyir.Mutawari.Shamela0005772-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0683IbnMunayyir/0683IbnMunayyir.Mutawari/0683IbnMunayyir.Mutawari.Shamela0005772-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0683/0683IbnMunayyir.Mutawari.Shamela0005772-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0683IbnMunayyir/0683IbnMunayyir.Mutawari/0683IbnMunayyir.Mutawari.Shamela0005772-ara1",
+      "size_bytes": 623794,
+      "checksum_sha256": "8665a275a2bf143244b9512eb3b04a9a4659549ae4c3b6f3718b021d3928aa45",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "صلاح الدين مقبول أحمد | مكتبة المعلا - الكويت"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0683IbnMunayyir.Mutawari.JK007017-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0683IbnMunayyir/0683IbnMunayyir.Mutawari/0683IbnMunayyir.Mutawari.JK007017-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0683/0683IbnMunayyir.Mutawari.JK007017-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0683IbnMunayyir/0683IbnMunayyir.Mutawari/0683IbnMunayyir.Mutawari.JK007017-ara1",
+      "size_bytes": 645492,
+      "checksum_sha256": "c98a5c8d7f0d1331d9997ac38b4f7eeeb8f274a4be11301700f02c9a73d29c69",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "صلاح الدين مقبول أحمد | الكويت | 1407هـ - 1987م | مكتبة المعلا"
+    }
+  ]
+}

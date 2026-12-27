@@ -1,0 +1,95 @@
+{
+  "id": "oir-006768",
+  "slug": "1304-haydar-ibn-sulayman-hilli-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "ar": "ديوان حيدر بن سليمان الحلي"
+  },
+  "author": {
+    "canonical": "Haydar Ibn Sulayman Hilli",
+    "ar": "حيدر بن سليمان بن داود الحلي الحسيني"
+  },
+  "aliases": [
+    "ديوان السيد حيدر الحلي"
+  ],
+  "author_death_hijri": 1304,
+  "author_death_ce": 1887,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1304HaydarIbnSulaymanHilli.Diwan.ShamAY0037945-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1304HaydarIbnSulaymanHilli/1304HaydarIbnSulaymanHilli.Diwan/1304HaydarIbnSulaymanHilli.Diwan.ShamAY0037945-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1304/1304HaydarIbnSulaymanHilli.Diwan.ShamAY0037945-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1304HaydarIbnSulaymanHilli/1304HaydarIbnSulaymanHilli.Diwan/1304HaydarIbnSulaymanHilli.Diwan.ShamAY0037945-ara1",
+      "size_bytes": 749014,
+      "checksum_sha256": "72cf98b51f434816614c8d5c21fbd823ee621ad959c5166f29f728ea70391733",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1304HaydarIbnSulaymanHilli.Diwan.JK007638-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1304HaydarIbnSulaymanHilli/1304HaydarIbnSulaymanHilli.Diwan/1304HaydarIbnSulaymanHilli.Diwan.JK007638-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1304/1304HaydarIbnSulaymanHilli.Diwan.JK007638-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1304HaydarIbnSulaymanHilli/1304HaydarIbnSulaymanHilli.Diwan/1304HaydarIbnSulaymanHilli.Diwan.JK007638-ara1",
+      "size_bytes": 809414,
+      "checksum_sha256": "3f6b656f51b183769dd2e6c7b7e118df9a07a83c41f1235f7a150dcd76585488",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1304HaydarIbnSulaymanHilli.Diwan.Shia004662Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1304HaydarIbnSulaymanHilli/1304HaydarIbnSulaymanHilli.Diwan/1304HaydarIbnSulaymanHilli.Diwan.Shia004662Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1304/1304HaydarIbnSulaymanHilli.Diwan.Shia004662Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1304HaydarIbnSulaymanHilli/1304HaydarIbnSulaymanHilli.Diwan/1304HaydarIbnSulaymanHilli.Diwan.Shia004662Vols-ara1",
+      "size_bytes": 950719,
+      "checksum_sha256": "565685459d0a06bab8f08b0f146a35c3cdf36b73f04bd17b178392631791ae17",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "علي الخاقاني"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "oir-007175",
+  "slug": "1350-ahmad-affandi-hasan-lubb-tarikh-amm",
+  "title": {
+    "canonical": "Lubb Tarikh Amm",
+    "ar": "لب التاريخ العام فيما صدر من غابر الأعوام"
+  },
+  "author": {
+    "canonical": "Ahmad Affandi Hasan",
+    "ar": "أحمد حسن"
+  },
+  "aliases": [],
+  "author_death_hijri": 1350,
+  "author_death_ce": 1931,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1350AhmadAffandiHasan.LubbTarikhCamm.Hindawi080605046-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1350AhmadAffandiHasan/1350AhmadAffandiHasan.LubbTarikhCamm/1350AhmadAffandiHasan.LubbTarikhCamm.Hindawi080605046-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1350/1350AhmadAffandiHasan.LubbTarikhCamm.Hindawi080605046-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1350AhmadAffandiHasan/1350AhmadAffandiHasan.LubbTarikhCamm/1350AhmadAffandiHasan.LubbTarikhCamm.Hindawi080605046-ara1",
+      "size_bytes": 101664,
+      "checksum_sha256": "5d71e51158143352807ac1ced3a42ac5bb60fe0264901107a9f9cade732c617e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

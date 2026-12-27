@@ -1,0 +1,72 @@
+{
+  "id": "oir-006974",
+  "slug": "1332-qutb-atfayyish-hamayan-zad",
+  "title": {
+    "canonical": "Hamayan Zad",
+    "ar": "هميان الزاد - إباضي"
+  },
+  "author": {
+    "canonical": "Qutb Atfayyish",
+    "ar": "اطفيش"
+  },
+  "aliases": [
+    "هميان الزاد إلى دار المعاد"
+  ],
+  "author_death_hijri": 1332,
+  "author_death_ce": 1914,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tafsir",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1332QutbAtfayyish.HamayanZad.ShamIbadiyya0000050-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1332QutbAtfayyish/1332QutbAtfayyish.HamayanZad/1332QutbAtfayyish.HamayanZad.ShamIbadiyya0000050-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1332/1332QutbAtfayyish.HamayanZad.ShamIbadiyya0000050-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1332QutbAtfayyish/1332QutbAtfayyish.HamayanZad/1332QutbAtfayyish.HamayanZad.ShamIbadiyya0000050-ara1",
+      "size_bytes": 18985218,
+      "checksum_sha256": "499309b2e85039aa1351f56cca12eed5219032b09197d16b426f231cd6b0fc13",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1332QutbAtfayyish.HamayanZad.Tafsir06049-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1332QutbAtfayyish/1332QutbAtfayyish.HamayanZad/1332QutbAtfayyish.HamayanZad.Tafsir06049-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1332/1332QutbAtfayyish.HamayanZad.Tafsir06049-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1332QutbAtfayyish/1332QutbAtfayyish.HamayanZad/1332QutbAtfayyish.HamayanZad.Tafsir06049-ara1",
+      "size_bytes": 20325111,
+      "checksum_sha256": "b3dca5364c28aa96ec0ade98ddccf2b3105fef009768b32ca179f28880a43832",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

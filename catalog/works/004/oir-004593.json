@@ -1,0 +1,71 @@
+{
+  "id": "oir-004593",
+  "slug": "0756-taqi-din-subki-ibraz-hikam",
+  "title": {
+    "canonical": "Ibraz Hikam",
+    "ar": "إبراز الحكم من حديث رفع القلم"
+  },
+  "author": {
+    "canonical": "Taqi al-Din al-Subki",
+    "ar": "تقي الدين السبكي"
+  },
+  "aliases": [],
+  "author_death_hijri": 756,
+  "author_death_ce": 1355,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith-commentary",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0756TaqiDinSubki.IbrazHikam.JK010223-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0756TaqiDinSubki/0756TaqiDinSubki.IbrazHikam/0756TaqiDinSubki.IbrazHikam.JK010223-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0756/0756TaqiDinSubki.IbrazHikam.JK010223-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0756TaqiDinSubki/0756TaqiDinSubki.IbrazHikam/0756TaqiDinSubki.IbrazHikam.JK010223-ara1",
+      "size_bytes": 123915,
+      "checksum_sha256": "757bb772e6528b5ab5472157b3f61066a15316e7d389057d712ff2f6c94f115a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0756TaqiDinSubki.IbrazHikam.Shamela0008466-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0756TaqiDinSubki/0756TaqiDinSubki.IbrazHikam/0756TaqiDinSubki.IbrazHikam.Shamela0008466-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0756/0756TaqiDinSubki.IbrazHikam.Shamela0008466-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0756TaqiDinSubki/0756TaqiDinSubki.IbrazHikam/0756TaqiDinSubki.IbrazHikam.Shamela0008466-ara1",
+      "size_bytes": 125091,
+      "checksum_sha256": "b567489465ca6e1513b892e541a01fc735a875e4b621f0bed05029fdb9dc046c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "كيلاني محمد خليفة | دار البشائر الإسلامية للطباعة والنشر والتوزيع، بيروت - لبنان"
+    }
+  ]
+}

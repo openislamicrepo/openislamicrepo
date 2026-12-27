@@ -1,0 +1,48 @@
+{
+  "id": "oir-001347",
+  "slug": "0350-ibn-jahham-tawil",
+  "title": {
+    "canonical": "Tawil",
+    "ar": "تأويل ما نزل من القرآن الكريم في النبي وآله"
+  },
+  "author": {
+    "canonical": "Ibn Jahham",
+    "ar": "الماهيار البزّاز"
+  },
+  "aliases": [],
+  "author_death_hijri": 350,
+  "author_death_ce": 961,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "ulum-al-quran",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0350IbnJahham.Tawil.Masaha000221-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0350IbnJahham/0350IbnJahham.Tawil/0350IbnJahham.Tawil.Masaha000221-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0350/0350IbnJahham.Tawil.Masaha000221-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0350IbnJahham/0350IbnJahham.Tawil/0350IbnJahham.Tawil.Masaha000221-ara1",
+      "size_bytes": 539534,
+      "checksum_sha256": "f771dae784ac0bdbe497e50eae22e5c1e841c5ed8f9cb1210cb08a4126cf4da6",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

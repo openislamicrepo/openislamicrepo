@@ -1,0 +1,73 @@
+{
+  "id": "oir-002475",
+  "slug": "0463-khatib-baghdadi-muwaddih-awham",
+  "title": {
+    "canonical": "Muwaddih Awham",
+    "ar": "موضح أوهام الجمع والتفريق"
+  },
+  "author": {
+    "canonical": "al-Khatib al-Baghdadi",
+    "ar": "الخطيب البغدادي",
+    "tr": "Hatîb el-Bağdâdî"
+  },
+  "aliases": [],
+  "author_death_hijri": 463,
+  "author_death_ce": 1071,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0463KhatibBaghdadi.MuwaddihAwham.JK000776-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0463KhatibBaghdadi/0463KhatibBaghdadi.MuwaddihAwham/0463KhatibBaghdadi.MuwaddihAwham.JK000776-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0463/0463KhatibBaghdadi.MuwaddihAwham.JK000776-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0463KhatibBaghdadi/0463KhatibBaghdadi.MuwaddihAwham/0463KhatibBaghdadi.MuwaddihAwham.JK000776-ara1",
+      "size_bytes": 1895037,
+      "checksum_sha256": "7c3e1550cf83a78f8ccbb6312df13ddb9de15a68a27d0ce16e5e942a0e5b8212",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. عبد المعطي أمين قلعجي | بيروت | 1407 | دار المعرفة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0463KhatibBaghdadi.MuwaddihAwham.Shamela0006025-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0463KhatibBaghdadi/0463KhatibBaghdadi.MuwaddihAwham/0463KhatibBaghdadi.MuwaddihAwham.Shamela0006025-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0463/0463KhatibBaghdadi.MuwaddihAwham.Shamela0006025-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0463KhatibBaghdadi/0463KhatibBaghdadi.MuwaddihAwham/0463KhatibBaghdadi.MuwaddihAwham.Shamela0006025-ara1",
+      "size_bytes": 1901418,
+      "checksum_sha256": "5317cef6030b04034796551c2b61067ba8ad62ddf3a7d8c6980d61e9c218ef32",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. عبد المعطي أمين قلعجي | دار المعرفة - بيروت"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "oir-006391",
+  "slug": "1190-ahmad-damanhuri-lubb-masun",
+  "title": {
+    "canonical": "Lubb Masun",
+    "ar": "اللب المصون شرح الجوهر المكنون في علم البيان"
+  },
+  "author": {
+    "canonical": "Ahmad Damanhuri",
+    "ar": "أحمد الدمنهوري"
+  },
+  "aliases": [],
+  "author_death_hijri": 1190,
+  "author_death_ce": 1776,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1190AhmadDamanhuri.LubbMasun.ShamAY0034541-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1190AhmadDamanhuri/1190AhmadDamanhuri.LubbMasun/1190AhmadDamanhuri.LubbMasun.ShamAY0034541-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1190/1190AhmadDamanhuri.LubbMasun.ShamAY0034541-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1190AhmadDamanhuri/1190AhmadDamanhuri.LubbMasun/1190AhmadDamanhuri.LubbMasun.ShamAY0034541-ara1",
+      "size_bytes": 311553,
+      "checksum_sha256": "af7cee41ddaef498ca24dbe09fd6139b7e6ab0c88f7595934365d78e912e135d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

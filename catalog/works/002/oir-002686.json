@@ -1,0 +1,49 @@
+{
+  "id": "oir-002686",
+  "slug": "0500-mahsati-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "fa": "ديوان"
+  },
+  "author": {
+    "canonical": "Mahsati",
+    "fa": "مهست"
+  },
+  "aliases": [],
+  "author_death_hijri": 500,
+  "author_death_ce": 1107,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0500Mahsati.Diwan.PDL00012-per1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0500Mahsati/0500Mahsati.Diwan/0500Mahsati.Diwan.PDL00012-per1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0500/0500Mahsati.Diwan.PDL00012-per1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0500Mahsati/0500Mahsati.Diwan/0500Mahsati.Diwan.PDL00012-per1",
+      "size_bytes": 48106,
+      "checksum_sha256": "20ed71f6d2a740c4b29b81108f738949669bccae381905b80d6733f100cba5e3",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://ganjoor.net/mahsati/divan/"
+    }
+  ]
+}

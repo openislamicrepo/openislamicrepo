@@ -1,0 +1,73 @@
+{
+  "id": "oir-005555",
+  "slug": "0911-suyuti-luma-fi-khasais-juma",
+  "title": {
+    "canonical": "Luma Fi Khasais Juma",
+    "ar": "اللمعة في خصائص الجمعة"
+  },
+  "author": {
+    "canonical": "Jalal al-Din al-Suyuti",
+    "ar": "جلال الدين السيوطي",
+    "tr": "Celâleddin es-Süyûtî"
+  },
+  "aliases": [],
+  "author_death_hijri": 911,
+  "author_death_ce": 1505,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0911Suyuti.LumcaFiKhasaisJumca.JK000263-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0911Suyuti/0911Suyuti.LumcaFiKhasaisJumca/0911Suyuti.LumcaFiKhasaisJumca.JK000263-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0911/0911Suyuti.LumcaFiKhasaisJumca.JK000263-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0911Suyuti/0911Suyuti.LumcaFiKhasaisJumca/0911Suyuti.LumcaFiKhasaisJumca.JK000263-ara1",
+      "size_bytes": 192547,
+      "checksum_sha256": "d47e8b06084fc2b9d757666c6c5baa38a4bdff7fbe08cd13b27cf4134e60a15e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد السعيد بسيوني زغلول | بيروت | 1405هـ -1985م | دار الكتب العلمية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0911Suyuti.LumcaFiKhasaisJumca.Shamela0010747-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0911Suyuti/0911Suyuti.LumcaFiKhasaisJumca/0911Suyuti.LumcaFiKhasaisJumca.Shamela0010747-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0911/0911Suyuti.LumcaFiKhasaisJumca.Shamela0010747-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0911Suyuti/0911Suyuti.LumcaFiKhasaisJumca/0911Suyuti.LumcaFiKhasaisJumca.Shamela0010747-ara1",
+      "size_bytes": 265423,
+      "checksum_sha256": "622a17e6b9e1291c6806c239ce799d5ae5a1537f163b255a7030066277c55abb",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دار الكتب العلمية"
+    }
+  ]
+}

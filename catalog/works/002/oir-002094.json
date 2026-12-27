@@ -1,0 +1,70 @@
+{
+  "id": "oir-002094",
+  "slug": "0428-mihyar-daylami-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "ar": "ديوان مهيار الديلمي"
+  },
+  "author": {
+    "canonical": "Mihyar Daylami",
+    "ar": "مهيار الديلمي"
+  },
+  "aliases": [],
+  "author_death_hijri": 428,
+  "author_death_ce": 1037,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0428MihyarDaylami.Diwan.JK007630-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0428MihyarDaylami/0428MihyarDaylami.Diwan/0428MihyarDaylami.Diwan.JK007630-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0428/0428MihyarDaylami.Diwan.JK007630-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0428MihyarDaylami/0428MihyarDaylami.Diwan/0428MihyarDaylami.Diwan.JK007630-ara1",
+      "size_bytes": 2228483,
+      "checksum_sha256": "e67fcd39307db101a4bd69b74d8c1fa551d9a465009caab5796cd029af8b0de9",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0428MihyarDaylami.Diwan.ShamAY0037863-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0428MihyarDaylami/0428MihyarDaylami.Diwan/0428MihyarDaylami.Diwan.ShamAY0037863-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0428/0428MihyarDaylami.Diwan.ShamAY0037863-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0428MihyarDaylami/0428MihyarDaylami.Diwan/0428MihyarDaylami.Diwan.ShamAY0037863-ara1",
+      "size_bytes": 2088969,
+      "checksum_sha256": "d4304436e45b3a81902242e23942ce538e151864f992dabb4b6f10b400d5cc87",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

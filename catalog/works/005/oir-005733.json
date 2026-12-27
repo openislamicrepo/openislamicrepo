@@ -1,0 +1,72 @@
+{
+  "id": "oir-005733",
+  "slug": "0953-ibn-tulun-ahadith-mia",
+  "title": {
+    "canonical": "Ahadith Mia",
+    "ar": "الأحاديث المائة المشتملة على مائة نسبة إلى الصنائع"
+  },
+  "author": {
+    "canonical": "Ibn Tulun",
+    "ar": "ابن طولون"
+  },
+  "aliases": [],
+  "author_death_hijri": 953,
+  "author_death_ce": 1546,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0953IbnTulun.AhadithMia.JK000846-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0953IbnTulun/0953IbnTulun.AhadithMia/0953IbnTulun.AhadithMia.JK000846-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0953/0953IbnTulun.AhadithMia.JK000846-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0953IbnTulun/0953IbnTulun.AhadithMia/0953IbnTulun.AhadithMia.JK000846-ara1",
+      "size_bytes": 114253,
+      "checksum_sha256": "1de5aad13a89a6cb93561279fdce04f5fc209ac63169b1887e4bfdbda94f8e5b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مسعد عبد الحميد السعدني | دار الطلائع"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0953IbnTulun.AhadithMia.Shamela0005640-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0953IbnTulun/0953IbnTulun.AhadithMia/0953IbnTulun.AhadithMia.Shamela0005640-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0953/0953IbnTulun.AhadithMia.Shamela0005640-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0953IbnTulun/0953IbnTulun.AhadithMia/0953IbnTulun.AhadithMia.Shamela0005640-ara1",
+      "size_bytes": 115714,
+      "checksum_sha256": "5f9a9b7a99505db59a203f9c889e28832cbc995ad824845e2d0ccc4714940cdf",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مسعد عبد الحميد السعدني | دار الطلائع"
+    }
+  ]
+}

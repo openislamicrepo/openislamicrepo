@@ -1,0 +1,73 @@
+{
+  "id": "oir-000421",
+  "slug": "0241-ibn-hanbal-asami-wa-kuna",
+  "title": {
+    "canonical": "Asami Wa Kuna",
+    "ar": "الأسامي والكنى"
+  },
+  "author": {
+    "canonical": "Ahmad ibn Hanbal",
+    "ar": "أحمد بن حنبل",
+    "tr": "İmam Ahmed b. Hanbel"
+  },
+  "aliases": [],
+  "author_death_hijri": 241,
+  "author_death_ce": 855,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0241IbnHanbal.AsamiWaKuna.JK000525-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0241IbnHanbal/0241IbnHanbal.AsamiWaKuna/0241IbnHanbal.AsamiWaKuna.JK000525-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0241/0241IbnHanbal.AsamiWaKuna.JK000525-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0241IbnHanbal/0241IbnHanbal.AsamiWaKuna/0241IbnHanbal.AsamiWaKuna.JK000525-ara1.mARkdown",
+      "size_bytes": 50214,
+      "checksum_sha256": "a3650b8f2c505fb6561e978b2b75cf7c18c188bfe033d887fdf97c9e851e17b1",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/33213634 | عبدالله بن يوسف الجديع | الكويت | 1406 - 1985 | مكتبة دار الأقصى"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0241IbnHanbal.AsamiWaKuna.Shamela0005780-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0241IbnHanbal/0241IbnHanbal.AsamiWaKuna/0241IbnHanbal.AsamiWaKuna.Shamela0005780-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0241/0241IbnHanbal.AsamiWaKuna.Shamela0005780-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0241IbnHanbal/0241IbnHanbal.AsamiWaKuna/0241IbnHanbal.AsamiWaKuna.Shamela0005780-ara1",
+      "size_bytes": 54356,
+      "checksum_sha256": "c7de7d85da3a91dd44758b4c96aac20df0c934e494eb3f801a298a1211d16c11",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الله بن يوسف الجديع | مكتبة دار الأقصى - الكويت"
+    }
+  ]
+}

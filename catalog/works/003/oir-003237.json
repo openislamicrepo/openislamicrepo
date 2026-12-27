@@ -1,0 +1,72 @@
+{
+  "id": "oir-003237",
+  "slug": "0597-imad-din-katib-isfahani-kharidat-qasr",
+  "title": {
+    "canonical": "Kharidat Qasr",
+    "ar": "خريدة القصر و جريدة العصر"
+  },
+  "author": {
+    "canonical": "Imad al-Din al-Katib al-Isfahani",
+    "ar": "عماد الدين الكاتب الاصفهاني"
+  },
+  "aliases": [],
+  "author_death_hijri": 597,
+  "author_death_ce": 1201,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0597CimadDinKatibIsfahani.KharidatQasr.JK009370Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0597CimadDinKatibIsfahani/0597CimadDinKatibIsfahani.KharidatQasr/0597CimadDinKatibIsfahani.KharidatQasr.JK009370Vols-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0597/0597CimadDinKatibIsfahani.KharidatQasr.JK009370Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0597CimadDinKatibIsfahani/0597CimadDinKatibIsfahani.KharidatQasr/0597CimadDinKatibIsfahani.KharidatQasr.JK009370Vols-ara1.mARkdown",
+      "size_bytes": 7138284,
+      "checksum_sha256": "ec433de499980d4ae4cc1ba954b4851aaafb3b5220a737816a2db4e3632c85cd",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/16662394 | محمد يهجة الأشربي | د. محمد عدنان آل طعمة | د. محمد عدنان آل طعمة | العراق | طهران /إيران | طهران / إيران | 1375 هـ /1955 م | 1999م | 1999م | المجمع العلمي العراقي | مرآة التراث | مرآة التراث"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0597CimadDinKatibIsfahani.KharidatQasr.Shamela0012815Vols-ara2",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0597CimadDinKatibIsfahani/0597CimadDinKatibIsfahani.KharidatQasr/0597CimadDinKatibIsfahani.KharidatQasr.Shamela0012815Vols-ara2",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0597/0597CimadDinKatibIsfahani.KharidatQasr.Shamela0012815Vols-ara2",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0597CimadDinKatibIsfahani/0597CimadDinKatibIsfahani.KharidatQasr/0597CimadDinKatibIsfahani.KharidatQasr.Shamela0012815Vols-ara2",
+      "size_bytes": 4988061,
+      "checksum_sha256": "f60809c22303b89b144f8def54e8204957cf80d2e8c9ac0560c667157148eddf",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد بهجة الأثري | محمد بهجة الأثري | مطبعة المجمع العلمي العراقي | الجمهورية العراقية - وزارة الإعلام - مديرية الثقافة العامة - سلسلة كتب التراث (24)"
+    }
+  ]
+}

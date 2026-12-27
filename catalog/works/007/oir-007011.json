@@ -1,0 +1,48 @@
+{
+  "id": "oir-007011",
+  "slug": "1337-abd-qadir-majlisi-nuzhat-afkar",
+  "title": {
+    "canonical": "Nuzhat Afkar",
+    "ar": "نزهة الأفكار في شرح قرة الأبصار"
+  },
+  "author": {
+    "canonical": "Abd Qadir Majlisi",
+    "ar": "عبد القادر المجلسي"
+  },
+  "aliases": [],
+  "author_death_hijri": 1337,
+  "author_death_ce": 1919,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "sira",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1337CabdQadirMajlisi.NuzhatAfkar.Sham19Y0145166-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1337CabdQadirMajlisi/1337CabdQadirMajlisi.NuzhatAfkar/1337CabdQadirMajlisi.NuzhatAfkar.Sham19Y0145166-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1337/1337CabdQadirMajlisi.NuzhatAfkar.Sham19Y0145166-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1337CabdQadirMajlisi/1337CabdQadirMajlisi.NuzhatAfkar/1337CabdQadirMajlisi.NuzhatAfkar.Sham19Y0145166-ara1",
+      "size_bytes": 2595281,
+      "checksum_sha256": "e9394d1c7daf46fdcce278d06d8fcdef733461143b2f659eae546c7a3a4c246b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

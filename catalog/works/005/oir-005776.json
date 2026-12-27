@@ -1,0 +1,49 @@
+{
+  "id": "oir-005776",
+  "slug": "0965-shahid-thani-haqaiq-iman",
+  "title": {
+    "canonical": "Haqaiq Iman",
+    "ar": "حقائق الإيمان"
+  },
+  "author": {
+    "canonical": "Shahid Thani",
+    "ar": "الشهيد الثاني"
+  },
+  "aliases": [],
+  "author_death_hijri": 965,
+  "author_death_ce": 1558,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0965ShahidThani.HaqaiqIman.Shia004025-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0965ShahidThani/0965ShahidThani.HaqaiqIman/0965ShahidThani.HaqaiqIman.Shia004025-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0965/0965ShahidThani.HaqaiqIman.Shia004025-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0965ShahidThani/0965ShahidThani.HaqaiqIman/0965ShahidThani.HaqaiqIman.Shia004025-ara1",
+      "size_bytes": 441442,
+      "checksum_sha256": "f949737f62ea3129eea4acd81ad9cb22274a7fd73058a0eacbdd1fb83cc0a018",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "تحقيق : السيد مهدي الرجائي / إشراف : السيد محمود المرعشي | 1409"
+    }
+  ]
+}

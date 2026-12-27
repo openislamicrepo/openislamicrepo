@@ -1,0 +1,49 @@
+{
+  "id": "oir-005889",
+  "slug": "0993-ibn-falah-shaybani-risala-fi-kharaj",
+  "title": {
+    "canonical": "Risala Fi Kharaj",
+    "ar": "رسالة في الخراج"
+  },
+  "author": {
+    "canonical": "Ibn Falah Shaybani",
+    "ar": "الشيباني"
+  },
+  "aliases": [],
+  "author_death_hijri": 993,
+  "author_death_ce": 1585,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0993IbnFalahShaybani.RisalaFiKharaj.Shia000179-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0993IbnFalahShaybani/0993IbnFalahShaybani.RisalaFiKharaj/0993IbnFalahShaybani.RisalaFiKharaj.Shia000179-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0993/0993IbnFalahShaybani.RisalaFiKharaj.Shia000179-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0993IbnFalahShaybani/0993IbnFalahShaybani.RisalaFiKharaj/0993IbnFalahShaybani.RisalaFiKharaj.Shia000179-ara1",
+      "size_bytes": 53693,
+      "checksum_sha256": "ed8dd051a581827a1154438cc409150106c122df1d54f3742d94a167d84271f8",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مؤسسة النشر الإسلامي | جمادي الثانية 1413"
+    }
+  ]
+}

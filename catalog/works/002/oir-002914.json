@@ -1,0 +1,97 @@
+{
+  "id": "oir-002914",
+  "slug": "0543-ibn-arabi-ishbili-ahkam-quran",
+  "title": {
+    "canonical": "Ahkam Quran",
+    "ar": "أحكام القرآن لابن العربي"
+  },
+  "author": {
+    "canonical": "Ibn Arabi Ishbili",
+    "ar": "القاضي محمد بن عبد الله أبو بكر بن العربي المعافري الاشبيلي المالكي"
+  },
+  "aliases": [
+    "أحكام القرآن"
+  ],
+  "author_death_hijri": 543,
+  "author_death_ce": 1148,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "ulum-al-quran",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0543IbnCarabiIshbili.AhkamQuran.JK000917-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0543IbnCarabiIshbili/0543IbnCarabiIshbili.AhkamQuran/0543IbnCarabiIshbili.AhkamQuran.JK000917-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0543/0543IbnCarabiIshbili.AhkamQuran.JK000917-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0543IbnCarabiIshbili/0543IbnCarabiIshbili.AhkamQuran/0543IbnCarabiIshbili.AhkamQuran.JK000917-ara1.completed",
+      "size_bytes": 4828436,
+      "checksum_sha256": "7c9580e1e6efc3997a6db0e10df6564bf61a42bdb604b8e8e7a9363881fcada5",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/956780469 | محمد عبد القادر عطا | لبنان | دار الفكر للطباعة والنشر"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0543IbnCarabiIshbili.AhkamQuran.Shamela0001464-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0543IbnCarabiIshbili/0543IbnCarabiIshbili.AhkamQuran/0543IbnCarabiIshbili.AhkamQuran.Shamela0001464-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0543/0543IbnCarabiIshbili.AhkamQuran.Shamela0001464-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0543IbnCarabiIshbili/0543IbnCarabiIshbili.AhkamQuran/0543IbnCarabiIshbili.AhkamQuran.Shamela0001464-ara1",
+      "size_bytes": 5233299,
+      "checksum_sha256": "d64c471a87d2887ba8d741772cbbdf7216636ebb921547224e9cab914ba8df39",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دار الكتب العلمية، بيروت - لبنان"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0543IbnCarabiIshbili.AhkamQuran.Shia002561Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0543IbnCarabiIshbili/0543IbnCarabiIshbili.AhkamQuran/0543IbnCarabiIshbili.AhkamQuran.Shia002561Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0543/0543IbnCarabiIshbili.AhkamQuran.Shia002561Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0543IbnCarabiIshbili/0543IbnCarabiIshbili.AhkamQuran/0543IbnCarabiIshbili.AhkamQuran.Shia002561Vols-ara1",
+      "size_bytes": 4751449,
+      "checksum_sha256": "42ac72a76177e9c04a58a90d6ba7f627e7fe7117b98fd0736bb881247306f492",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد عبد القادر عطا"
+    }
+  ]
+}

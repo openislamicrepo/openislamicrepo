@@ -1,0 +1,49 @@
+{
+  "id": "oir-002874",
+  "slug": "0536-sadr-shahid-sharh-adab-qadi",
+  "title": {
+    "canonical": "Sharh Adab Qadi",
+    "ar": "شرح «أدب القاضي للخصاف» للصدر الشهيد ت سرحان"
+  },
+  "author": {
+    "canonical": "Sadr Shahid",
+    "ar": "برهان الأئمة حسام الدين عمر بن عبد العزيز بن مازة البخاري المعروف بالصدر الشهيد"
+  },
+  "aliases": [],
+  "author_death_hijri": 536,
+  "author_death_ce": 1142,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0536SadrShahid.SharhAdabQadi.Sham19Y0150967-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0536SadrShahid/0536SadrShahid.SharhAdabQadi/0536SadrShahid.SharhAdabQadi.Sham19Y0150967-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0536/0536SadrShahid.SharhAdabQadi.Sham19Y0150967-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0536SadrShahid/0536SadrShahid.SharhAdabQadi/0536SadrShahid.SharhAdabQadi.Sham19Y0150967-ara1",
+      "size_bytes": 1708889,
+      "checksum_sha256": "2ca520b123906ba7a336a8d80fe7ca34bbf9c0fbdf58a9541a1fe09c3eeea037",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محيي هلال السرحان | الأولى (ج 1، 2) 1397 ه - 1977 م (ج 3، 4) 1398 ه - 1978 م | (ج 1 - 3) مطبعة الارشاد، بغداد - العراق، ج 4 الدار العربية للطباعة، بغداد - العراق"
+    }
+  ]
+}

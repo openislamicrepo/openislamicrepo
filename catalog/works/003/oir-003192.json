@@ -1,0 +1,98 @@
+{
+  "id": "oir-003192",
+  "slug": "0590-ibn-firruh-shatibi-hirz-amani",
+  "title": {
+    "canonical": "Hirz Amani",
+    "ar": "حرز الأماني"
+  },
+  "author": {
+    "canonical": "Ibn Firruh Shatibi",
+    "ar": "ابن فيرة الشاطبي"
+  },
+  "aliases": [
+    "متن الشاطبية = حرز الأماني - الكتاب النفيس",
+    "متن الشاطبية = حرز الأماني ووجه التهاني في القراءات السبع"
+  ],
+  "author_death_hijri": 590,
+  "author_death_ce": 1194,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "ulum-al-quran",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0590IbnFirruhShatibi.HirzAmani.JK000450-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0590IbnFirruhShatibi/0590IbnFirruhShatibi.HirzAmani/0590IbnFirruhShatibi.HirzAmani.JK000450-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0590/0590IbnFirruhShatibi.HirzAmani.JK000450-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0590IbnFirruhShatibi/0590IbnFirruhShatibi.HirzAmani/0590IbnFirruhShatibi.HirzAmani.JK000450-ara1",
+      "size_bytes": 125402,
+      "checksum_sha256": "a86feebbec01a9fd8abbd19cb7b796e89aa7cbdd5adf5b111d68c9e68c3d918c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "بيروت | 1407 | دار الكتاب النفيس"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0590IbnFirruhShatibi.HirzAmani.ShamAY0034095-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0590IbnFirruhShatibi/0590IbnFirruhShatibi.HirzAmani/0590IbnFirruhShatibi.HirzAmani.ShamAY0034095-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0590/0590IbnFirruhShatibi.HirzAmani.ShamAY0034095-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0590IbnFirruhShatibi/0590IbnFirruhShatibi.HirzAmani/0590IbnFirruhShatibi.HirzAmani.ShamAY0034095-ara1",
+      "size_bytes": 133890,
+      "checksum_sha256": "63c382af0bcdd277f4bc0958ff996e163913e137ab27025282de07da246a280c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دار الكتاب النفيس - بيروت"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0590IbnFirruhShatibi.HirzAmani.Shamela0007754-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0590IbnFirruhShatibi/0590IbnFirruhShatibi.HirzAmani/0590IbnFirruhShatibi.HirzAmani.Shamela0007754-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0590/0590IbnFirruhShatibi.HirzAmani.Shamela0007754-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0590IbnFirruhShatibi/0590IbnFirruhShatibi.HirzAmani/0590IbnFirruhShatibi.HirzAmani.Shamela0007754-ara1",
+      "size_bytes": 156554,
+      "checksum_sha256": "18effcb23198d65fdc9868eb86eb02089aa744cbfc3b284a08f66a6a50cc31ee",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد تميم الزعبي | مكتبة دار الهدى ودار الغوثاني للدراسات القرآنية"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "oir-001117",
+  "slug": "0320-hakim-tirmidhi-amthal",
+  "title": {
+    "canonical": "Amthal",
+    "ar": "الأمثال من الكتاب والسنة"
+  },
+  "author": {
+    "canonical": "al-Hakim al-Tirmidhi",
+    "ar": "الحكيم الترمذي"
+  },
+  "aliases": [],
+  "author_death_hijri": 320,
+  "author_death_ce": 932,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0320HakimTirmidhi.Amthal.JK000947-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0320HakimTirmidhi/0320HakimTirmidhi.Amthal/0320HakimTirmidhi.Amthal.JK000947-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0320/0320HakimTirmidhi.Amthal.JK000947-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0320HakimTirmidhi/0320HakimTirmidhi.Amthal/0320HakimTirmidhi.Amthal.JK000947-ara1",
+      "size_bytes": 467257,
+      "checksum_sha256": "79871962deed96afed0fa7579975a08d0ba074334d0010d9b0116d777faf53ac",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د . السيد الجميلي | بيروت - دمشق | دار ابن زيدون / دار أسامة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0320HakimTirmidhi.Amthal.Shamela0006893-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0320HakimTirmidhi/0320HakimTirmidhi.Amthal/0320HakimTirmidhi.Amthal.Shamela0006893-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0320/0320HakimTirmidhi.Amthal.Shamela0006893-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0320HakimTirmidhi/0320HakimTirmidhi.Amthal/0320HakimTirmidhi.Amthal.Shamela0006893-ara1",
+      "size_bytes": 466926,
+      "checksum_sha256": "68494ca4de698a36fe7b7061ac1a055b5cc6b9e18f8cb2dbb7f695ee36eb1ea7",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. السيد الجميلي | دار ابن زيدون / دار أسامة - بيروت - دمشق"
+    }
+  ]
+}

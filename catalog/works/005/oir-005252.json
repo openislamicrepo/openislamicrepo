@@ -1,0 +1,96 @@
+{
+  "id": "oir-005252",
+  "slug": "0855-badr-din-ayni-umdat-qari",
+  "title": {
+    "canonical": "Umdat Qari",
+    "ar": "عمدة القاري شرح صحيح البخاري"
+  },
+  "author": {
+    "canonical": "Badr al-Din al-Ayni",
+    "ar": "بدر الدين العيني"
+  },
+  "aliases": [
+    "عمدة القاري"
+  ],
+  "author_death_hijri": 855,
+  "author_death_ce": 1451,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith-commentary",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0855BadrDinCayni.CumdatQari.Shamela0005756-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0855BadrDinCayni/0855BadrDinCayni.CumdatQari/0855BadrDinCayni.CumdatQari.Shamela0005756-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0855/0855BadrDinCayni.CumdatQari.Shamela0005756-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0855BadrDinCayni/0855BadrDinCayni.CumdatQari/0855BadrDinCayni.CumdatQari.Shamela0005756-ara1.completed",
+      "size_bytes": 45093969,
+      "checksum_sha256": "7886d64c02c7c06b0e59ee69292cb3fa66ba279e79f36cb7ce9236df920592e9",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/1103863835 | دار إحياء التراث العربي - بيروت"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0855BadrDinCayni.CumdatQari.JK006804-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0855BadrDinCayni/0855BadrDinCayni.CumdatQari/0855BadrDinCayni.CumdatQari.JK006804-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0855/0855BadrDinCayni.CumdatQari.JK006804-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0855BadrDinCayni/0855BadrDinCayni.CumdatQari/0855BadrDinCayni.CumdatQari.JK006804-ara1",
+      "size_bytes": 45888922,
+      "checksum_sha256": "2375fea3239cb475bfe96ff6a97be79d4d3d3c5a76377058133a895d3963b9a3",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "بيروت | دار إحياء التراث العربي"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0855BadrDinCayni.CumdatQari.Shia001806Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0855BadrDinCayni/0855BadrDinCayni.CumdatQari/0855BadrDinCayni.CumdatQari.Shia001806Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0855/0855BadrDinCayni.CumdatQari.Shia001806Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0855BadrDinCayni/0855BadrDinCayni.CumdatQari/0855BadrDinCayni.CumdatQari.Shia001806Vols-ara1",
+      "size_bytes": 44847486,
+      "checksum_sha256": "6f05d4d8eba1f85810a31709fc439e9aaab37d7b73abce2125cebfe3ebf3d4cd",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

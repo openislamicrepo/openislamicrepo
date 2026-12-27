@@ -1,0 +1,49 @@
+{
+  "id": "oir-002076",
+  "slug": "0428-ibn-sina-hidaya-fi-mantiq",
+  "title": {
+    "canonical": "Hidaya Fi Mantiq"
+  },
+  "author": {
+    "canonical": "Abu Ali ibn Sina",
+    "ar": "أبو علي ابن سينا",
+    "tr": "İbn Sînâ"
+  },
+  "aliases": [],
+  "author_death_hijri": 428,
+  "author_death_ce": 1037,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "philosophy",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0428IbnSina.HidayaFiMantiq.AOCP20251104023Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0428IbnSina/0428IbnSina.HidayaFiMantiq/0428IbnSina.HidayaFiMantiq.AOCP20251104023Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0428/0428IbnSina.HidayaFiMantiq.AOCP20251104023Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0428IbnSina/0428IbnSina.HidayaFiMantiq/0428IbnSina.HidayaFiMantiq.AOCP20251104023Vols-ara1",
+      "size_bytes": 4258305,
+      "checksum_sha256": "9b18bb88df60b4d875b21ea9f8b5c7fde870a1c1d5941a6025c32223e1f9d7d9",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "uncorrected_ocr": true
+    }
+  ]
+}

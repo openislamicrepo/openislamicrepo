@@ -1,0 +1,73 @@
+{
+  "id": "oir-000402",
+  "slug": "0235-ibn-yunus-baghdadi-qada",
+  "title": {
+    "canonical": "Qada",
+    "ar": "كتاب القضاء لسريج بن يونس"
+  },
+  "author": {
+    "canonical": "Ibn Yunus Baghdadi",
+    "ar": "أبو الحارث سريج بن يونس بن إبراهيم البغدادي"
+  },
+  "aliases": [
+    "القضاء"
+  ],
+  "author_death_hijri": 235,
+  "author_death_ce": 850,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0235IbnYunusBaghdadi.Qada.Shamela0008219-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0235IbnYunusBaghdadi/0235IbnYunusBaghdadi.Qada/0235IbnYunusBaghdadi.Qada.Shamela0008219-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0235/0235IbnYunusBaghdadi.Qada.Shamela0008219-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0235IbnYunusBaghdadi/0235IbnYunusBaghdadi.Qada/0235IbnYunusBaghdadi.Qada.Shamela0008219-ara1",
+      "size_bytes": 37852,
+      "checksum_sha256": "48208355647136321f59c6f32814e12a0a4b385db6b0e5eb4a6e866dd2e27382",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الدكتور عامر حسن صبري | دار البشائر الإسلامية، بيروت - لبنان"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0235IbnYunusBaghdadi.Qada.JK011413-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0235IbnYunusBaghdadi/0235IbnYunusBaghdadi.Qada/0235IbnYunusBaghdadi.Qada.JK011413-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0235/0235IbnYunusBaghdadi.Qada.JK011413-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0235IbnYunusBaghdadi/0235IbnYunusBaghdadi.Qada/0235IbnYunusBaghdadi.Qada.JK011413-ara1",
+      "size_bytes": 42380,
+      "checksum_sha256": "29914d53b06ebd0d565f770c61a1bebadd5bb02c7f81df7c5f0f888322c51282",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

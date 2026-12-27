@@ -1,0 +1,49 @@
+{
+  "id": "oir-000593",
+  "slug": "0258-ahmad-ibn-furat-juz-ahadith",
+  "title": {
+    "canonical": "Juz Ahadith",
+    "ar": "جزء فيه أحاديث منتقاة من جزء أبي مسعود أحمد بن الفرات، انتقاء العلائي"
+  },
+  "author": {
+    "canonical": "Ahmad Ibn Furat",
+    "ar": "أحمد بن الفرات بن خالد الضبي الرازي، أبو مسعود"
+  },
+  "aliases": [],
+  "author_death_hijri": 258,
+  "author_death_ce": 872,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0258AhmadIbnFurat.JuzAhadith.Shamela0026504-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0258AhmadIbnFurat/0258AhmadIbnFurat.JuzAhadith/0258AhmadIbnFurat.JuzAhadith.Shamela0026504-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0258/0258AhmadIbnFurat.JuzAhadith.Shamela0026504-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0258AhmadIbnFurat/0258AhmadIbnFurat.JuzAhadith/0258AhmadIbnFurat.JuzAhadith.Shamela0026504-ara1",
+      "size_bytes": 8433,
+      "checksum_sha256": "80efbbd9d3400dbc77eaa82f3cd7549df2da363f477e2053b50c6547687ed2c1",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أبو عمار عبد الله بن ضيف الله العامري الشمراني | دار الريان. الإمارات - الفجيرة [طبع مع عوالي ابن الفرات انتقاء الذهبي]"
+    }
+  ]
+}

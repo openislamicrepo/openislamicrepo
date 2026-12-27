@@ -1,0 +1,73 @@
+{
+  "id": "oir-006965",
+  "slug": "1332-nur-din-salimi-maarij-amal",
+  "title": {
+    "canonical": "Maarij Amal",
+    "ar": "معارج الآمال لنور الدين السالمي- حسب الكتب"
+  },
+  "author": {
+    "canonical": "Nur Din Salimi",
+    "ar": "نور الدين أبو محمد عبد الله بن حميد السالمي"
+  },
+  "aliases": [
+    "معارج الآمال لنور الدين السالمي- موافق للمطبوع"
+  ],
+  "author_death_hijri": 1332,
+  "author_death_ce": 1914,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1332NurDinSalimi.MacarijAmal.ShamIbadiyya0000229-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1332NurDinSalimi/1332NurDinSalimi.MacarijAmal/1332NurDinSalimi.MacarijAmal.ShamIbadiyya0000229-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1332/1332NurDinSalimi.MacarijAmal.ShamIbadiyya0000229-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1332NurDinSalimi/1332NurDinSalimi.MacarijAmal/1332NurDinSalimi.MacarijAmal.ShamIbadiyya0000229-ara1",
+      "size_bytes": 8412635,
+      "checksum_sha256": "7c9ac52f829c7a34ab3e7adb0bac441ce53c7c5859f0dbc08903ffaeb001ccde",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1332NurDinSalimi.MacarijAmal.ShamIbadiyya0000975-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1332NurDinSalimi/1332NurDinSalimi.MacarijAmal/1332NurDinSalimi.MacarijAmal.ShamIbadiyya0000975-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1332/1332NurDinSalimi.MacarijAmal.ShamIbadiyya0000975-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1332NurDinSalimi/1332NurDinSalimi.MacarijAmal/1332NurDinSalimi.MacarijAmal.ShamIbadiyya0000975-ara1",
+      "size_bytes": 8584726,
+      "checksum_sha256": "b090ef94c6245d7749b08c2a620086cfd704150e1a4817e25c33de321fa03429",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد محمود إسماعيل | سلطنة عمان | الأولى | 1403 - 1404ه/1983 - 1984م | وزارة التراث القومي والثقافة"
+    }
+  ]
+}

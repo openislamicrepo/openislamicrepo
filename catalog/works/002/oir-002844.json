@@ -1,0 +1,49 @@
+{
+  "id": "oir-002844",
+  "slug": "0532-ibn-abada-dani-ima",
+  "title": {
+    "canonical": "Ima",
+    "ar": "الإيماء إلى أطراف أحاديث كتاب الموطأ"
+  },
+  "author": {
+    "canonical": "Ibn Abada Dani",
+    "ar": "أبو العباس أحمد بن طاهر الداني الأندلسي"
+  },
+  "aliases": [],
+  "author_death_hijri": 532,
+  "author_death_ce": 1138,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0532IbnCabadaDani.Ima.Sham19Y0127660-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0532IbnCabadaDani/0532IbnCabadaDani.Ima/0532IbnCabadaDani.Ima.Sham19Y0127660-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0532/0532IbnCabadaDani.Ima.Sham19Y0127660-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0532IbnCabadaDani/0532IbnCabadaDani.Ima/0532IbnCabadaDani.Ima.Sham19Y0127660-ara1",
+      "size_bytes": 5751876,
+      "checksum_sha256": "12c7c6c717c937a01b0271caa391f4748a462a198017d824ae6e21169f5925d1",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أبو عبد الباري رضا بو شامة الجزائري | الأولى، 1424 ه - 2003 م | مكتبة المعارف للنشر والتوزيع، الرياض - المملكة العربية السعودية"
+    }
+  ]
+}

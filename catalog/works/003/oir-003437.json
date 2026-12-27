@@ -1,0 +1,49 @@
+{
+  "id": "oir-003437",
+  "slug": "0617-radi-din-tusi-arbauna",
+  "title": {
+    "canonical": "Arbauna",
+    "ar": "كتاب الأربعين عن المشايخ الأربعين والأربعين صحابيا وصحابية رضي الله عنهم"
+  },
+  "author": {
+    "canonical": "Radi Din Tusi",
+    "ar": "رضي الدين، أبو الحسن المؤيد بن محمد بن علي بن حسن بن محمد بن أبي صالح الطوسي، ثم النيسابوري"
+  },
+  "aliases": [],
+  "author_death_hijri": 617,
+  "author_death_ce": 1220,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0617RadiDinTusi.Arbacuna.Shamela0026490-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0617RadiDinTusi/0617RadiDinTusi.Arbacuna/0617RadiDinTusi.Arbacuna.Shamela0026490-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0617/0617RadiDinTusi.Arbacuna.Shamela0026490-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0617RadiDinTusi/0617RadiDinTusi.Arbacuna/0617RadiDinTusi.Arbacuna.Shamela0026490-ara1",
+      "size_bytes": 114771,
+      "checksum_sha256": "dc2cba55609437417554d117aa587391ba305645056dfffee8093226d4b82bac",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عامر حسن صبري | دار البشائر الإسلامية [ضمن سلسلة الأجزاء والكتب الحديثية (7)]"
+    }
+  ]
+}

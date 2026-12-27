@@ -1,0 +1,50 @@
+{
+  "id": "oir-006044",
+  "slug": "1048-malik-shah-sistani-ihya-muluk",
+  "title": {
+    "canonical": "Ihya Muluk",
+    "fa": "احياء الملوك"
+  },
+  "author": {
+    "canonical": "Malik Shah Husayn Sistani",
+    "fa": "ملك سهاه حسين سيستاني"
+  },
+  "aliases": [],
+  "author_death_hijri": 1048,
+  "author_death_ce": 1638,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1048MalikShahSistani.IhyaMuluk.AOCP20250217742-per1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1048MalikShahSistani/1048MalikShahSistani.IhyaMuluk/1048MalikShahSistani.IhyaMuluk.AOCP20250217742-per1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1048/1048MalikShahSistani.IhyaMuluk.AOCP20250217742-per1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1048MalikShahSistani/1048MalikShahSistani.IhyaMuluk/1048MalikShahSistani.IhyaMuluk.AOCP20250217742-per1",
+      "size_bytes": 1318137,
+      "checksum_sha256": "2a40dbd1d5bb3bcae5d99e3e774d801a7fff6edd6b22e5f591027cacbe5a7234",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://search.worldcat.org/title/41101234",
+      "uncorrected_ocr": true
+    }
+  ]
+}

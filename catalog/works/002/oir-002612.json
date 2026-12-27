@@ -1,0 +1,48 @@
+{
+  "id": "oir-002612",
+  "slug": "0487-ibn-ali-shirazi-amali",
+  "title": {
+    "canonical": "Amali",
+    "ar": "مجلس من أمالي أبي بكر الشيرازي"
+  },
+  "author": {
+    "canonical": "Ibn Ali Shirazi",
+    "ar": "أحمد بن علي بن عبد الله بن عمر بن خلف الشيرازي أبو بكر النيسابوري"
+  },
+  "aliases": [],
+  "author_death_hijri": 487,
+  "author_death_ce": 1094,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0487IbnCaliShirazi.Amali.Shamela0012287-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0487IbnCaliShirazi/0487IbnCaliShirazi.Amali/0487IbnCaliShirazi.Amali.Shamela0012287-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0487/0487IbnCaliShirazi.Amali.Shamela0012287-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0487IbnCaliShirazi/0487IbnCaliShirazi.Amali/0487IbnCaliShirazi.Amali.Shamela0012287-ara1",
+      "size_bytes": 6450,
+      "checksum_sha256": "c45da31a297e85481b87d38596aef6c5ea49572cc69261178b3ab47e81d16b9b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

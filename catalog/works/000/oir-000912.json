@@ -1,0 +1,70 @@
+{
+  "id": "oir-000912",
+  "slug": "0298-hadi-ila-haqq-yahya-radd-ala-mujbira-thani",
+  "title": {
+    "canonical": "Radd Ala Mujbira Thani",
+    "ar": "كتاب الرد على المجبرة القدري الثاني"
+  },
+  "author": {
+    "canonical": "al-Hadi Ila al-Haqq Yahya",
+    "ar": "الهادي الى الحقق يحيى"
+  },
+  "aliases": [],
+  "author_death_hijri": 298,
+  "author_death_ce": 911,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0298HadiIlaHaqqYahya.RaddCalaMujbiraThani.Zaydiyya0000076BK15-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0298HadiIlaHaqqYahya/0298HadiIlaHaqqYahya.RaddCalaMujbiraThani/0298HadiIlaHaqqYahya.RaddCalaMujbiraThani.Zaydiyya0000076BK15-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0298/0298HadiIlaHaqqYahya.RaddCalaMujbiraThani.Zaydiyya0000076BK15-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0298HadiIlaHaqqYahya/0298HadiIlaHaqqYahya.RaddCalaMujbiraThani/0298HadiIlaHaqqYahya.RaddCalaMujbiraThani.Zaydiyya0000076BK15-ara1.completed",
+      "size_bytes": 86093,
+      "checksum_sha256": "1c8dcabe8afe75c614840c45e57f0712370bec73f421379797c41ab3dd2f8dc0",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0298HadiIlaHaqqYahya.RaddCalaMujbiraThani.Zaydiyya0000073BK15-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0298HadiIlaHaqqYahya/0298HadiIlaHaqqYahya.RaddCalaMujbiraThani/0298HadiIlaHaqqYahya.RaddCalaMujbiraThani.Zaydiyya0000073BK15-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0298/0298HadiIlaHaqqYahya.RaddCalaMujbiraThani.Zaydiyya0000073BK15-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0298HadiIlaHaqqYahya/0298HadiIlaHaqqYahya.RaddCalaMujbiraThani/0298HadiIlaHaqqYahya.RaddCalaMujbiraThani.Zaydiyya0000073BK15-ara1.completed",
+      "size_bytes": 68883,
+      "checksum_sha256": "b013a60fe7e8579ec37fd59d0367501a3e7f6724205f6c1b3fa60c07586deffd",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

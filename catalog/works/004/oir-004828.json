@@ -1,0 +1,72 @@
+{
+  "id": "oir-004828",
+  "slug": "0794-badr-din-zarkashi-khabaya-zawaya",
+  "title": {
+    "canonical": "Khabaya Zawaya",
+    "ar": "خبايا الزوايا"
+  },
+  "author": {
+    "canonical": "Badr al-Din al-Zarkashi",
+    "ar": "بدر الدين الزركشي"
+  },
+  "aliases": [],
+  "author_death_hijri": 794,
+  "author_death_ce": 1392,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0794BadrDinZarkashi.KhabayaZawaya.JK000256-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0794BadrDinZarkashi/0794BadrDinZarkashi.KhabayaZawaya/0794BadrDinZarkashi.KhabayaZawaya.JK000256-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0794/0794BadrDinZarkashi.KhabayaZawaya.JK000256-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0794BadrDinZarkashi/0794BadrDinZarkashi.KhabayaZawaya/0794BadrDinZarkashi.KhabayaZawaya.JK000256-ara1",
+      "size_bytes": 259803,
+      "checksum_sha256": "a9c6adec9efc3936eed22ee3e86eb808bc501f2750a3e625e646f6198bdc6f6f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد القادر عبد الله العاني | الكويت | 1402 | وزارة الأوقاف والشئون الإسلامية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0794BadrDinZarkashi.KhabayaZawaya.Shamela0006133-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0794BadrDinZarkashi/0794BadrDinZarkashi.KhabayaZawaya/0794BadrDinZarkashi.KhabayaZawaya.Shamela0006133-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0794/0794BadrDinZarkashi.KhabayaZawaya.Shamela0006133-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0794BadrDinZarkashi/0794BadrDinZarkashi.KhabayaZawaya/0794BadrDinZarkashi.KhabayaZawaya.Shamela0006133-ara1",
+      "size_bytes": 271609,
+      "checksum_sha256": "b16d2f1c0bb71a5fb2a8587f1818740e412bd053025d65207348f5bf3ba3eb2d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد القادر عبد الله العاني | وزارة الأوقاف والشئون الإسلامية - الكويت"
+    }
+  ]
+}

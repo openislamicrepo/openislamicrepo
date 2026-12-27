@@ -1,0 +1,98 @@
+{
+  "id": "oir-004966",
+  "slug": "0809-ibn-qunfudh-wafayat",
+  "title": {
+    "canonical": "Wafayat",
+    "ar": "الوفيات (معجم زمني للصحابة وأعلام المحدثين والفقهاء والمؤلفين)"
+  },
+  "author": {
+    "canonical": "Ibn Qunfudh",
+    "ar": "أبي العباس أحمد بن حسن بن علي بن الخطيب"
+  },
+  "aliases": [
+    "كتاب الوفيات",
+    "الوفيات"
+  ],
+  "author_death_hijri": 809,
+  "author_death_ce": 1406,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0809IbnQunfudh.Wafayat.Shamela0010921-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0809IbnQunfudh/0809IbnQunfudh.Wafayat/0809IbnQunfudh.Wafayat.Shamela0010921-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0809/0809IbnQunfudh.Wafayat.Shamela0010921-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0809IbnQunfudh/0809IbnQunfudh.Wafayat/0809IbnQunfudh.Wafayat.Shamela0010921-ara1.completed",
+      "size_bytes": 97349,
+      "checksum_sha256": "2198edcb05db16756157007e9741a5b7e4eb7aa64ada14eeda113be40403b2a1",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/1044640616 | عادل نويهض | دار الآفاق الجديدة، بيروت"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0809IbnQunfudh.Wafayat.JK001481-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0809IbnQunfudh/0809IbnQunfudh.Wafayat/0809IbnQunfudh.Wafayat.JK001481-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0809/0809IbnQunfudh.Wafayat.JK001481-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0809IbnQunfudh/0809IbnQunfudh.Wafayat/0809IbnQunfudh.Wafayat.JK001481-ara1",
+      "size_bytes": 94903,
+      "checksum_sha256": "6ccf6b1b71ac7819c7cd9bc98b2997aa29c0f377ec30b9f8f33c240bb039bb79",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عادل نويهض | بيروت | 1978م | دار الإقامة الجديدة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0809IbnQunfudh.Wafayat.Shia003615-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0809IbnQunfudh/0809IbnQunfudh.Wafayat/0809IbnQunfudh.Wafayat.Shia003615-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0809/0809IbnQunfudh.Wafayat.Shia003615-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0809IbnQunfudh/0809IbnQunfudh.Wafayat/0809IbnQunfudh.Wafayat.Shia003615-ara1",
+      "size_bytes": 94363,
+      "checksum_sha256": "cfd40dbc965437618b9a974f6f1764e58cbce20b385948d4062604df7de50792",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عادل نويهض | 1978م"
+    }
+  ]
+}

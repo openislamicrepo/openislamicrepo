@@ -1,0 +1,72 @@
+{
+  "id": "oir-004512",
+  "slug": "0749-muayyad-yahya-dibaj-wadi",
+  "title": {
+    "canonical": "Dibaj Wadi",
+    "ar": "الديباج الوضي"
+  },
+  "author": {
+    "canonical": "al-Muayyad Yahya",
+    "ar": "المؤيد يحيى"
+  },
+  "aliases": [
+    "الديباج الوضي في الكشف عن أسرار كلام الوصي"
+  ],
+  "author_death_hijri": 749,
+  "author_death_ce": 1348,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0749MuayyadYahya.DibajWadi.Zaydiyya0000543-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0749MuayyadYahya/0749MuayyadYahya.DibajWadi/0749MuayyadYahya.DibajWadi.Zaydiyya0000543-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0749/0749MuayyadYahya.DibajWadi.Zaydiyya0000543-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0749MuayyadYahya/0749MuayyadYahya.DibajWadi/0749MuayyadYahya.DibajWadi.Zaydiyya0000543-ara1",
+      "size_bytes": 4147349,
+      "checksum_sha256": "f84959a00893e1c85b3cc44d375d73336b2d5653b41a745a432f94578ccdec7e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0749MuayyadYahya.DibajWadi.Zaydiyya0000272-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0749MuayyadYahya/0749MuayyadYahya.DibajWadi/0749MuayyadYahya.DibajWadi.Zaydiyya0000272-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0749/0749MuayyadYahya.DibajWadi.Zaydiyya0000272-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0749MuayyadYahya/0749MuayyadYahya.DibajWadi/0749MuayyadYahya.DibajWadi.Zaydiyya0000272-ara1",
+      "size_bytes": 5603422,
+      "checksum_sha256": "1fd0c8ce77ec74a4eff1f800d5647bce0f98738a5b4514b1c84f3277f31c3ca9",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

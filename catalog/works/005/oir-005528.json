@@ -1,0 +1,71 @@
+{
+  "id": "oir-005528",
+  "slug": "0911-suyuti-ghurar-fi-fadail-umar",
+  "title": {
+    "canonical": "Ghurar Fi Fadail Umar",
+    "ar": "الغرر في فضائل عمر"
+  },
+  "author": {
+    "canonical": "Jalal al-Din al-Suyuti",
+    "ar": "جلال الدين السيوطي",
+    "tr": "Celâleddin es-Süyûtî"
+  },
+  "aliases": [],
+  "author_death_hijri": 911,
+  "author_death_ce": 1505,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "sira",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0911Suyuti.GhurarFiFadailCumar.Shamela0000193-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0911Suyuti/0911Suyuti.GhurarFiFadailCumar/0911Suyuti.GhurarFiFadailCumar.Shamela0000193-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0911/0911Suyuti.GhurarFiFadailCumar.Shamela0000193-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0911Suyuti/0911Suyuti.GhurarFiFadailCumar/0911Suyuti.GhurarFiFadailCumar.Shamela0000193-ara1.completed",
+      "size_bytes": 19819,
+      "checksum_sha256": "6c5b241be0c1f375bd8a644dded214a1d76350e472d551065a373486775e6a5a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0911Suyuti.GhurarFiFadailCumar.JK010193-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0911Suyuti/0911Suyuti.GhurarFiFadailCumar/0911Suyuti.GhurarFiFadailCumar.JK010193-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0911/0911Suyuti.GhurarFiFadailCumar.JK010193-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0911Suyuti/0911Suyuti.GhurarFiFadailCumar/0911Suyuti.GhurarFiFadailCumar.JK010193-ara1",
+      "size_bytes": 19607,
+      "checksum_sha256": "5723ae4a16b83f0952dfd3607944a326647a77de985ee3a87e8233b5ce7d294c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

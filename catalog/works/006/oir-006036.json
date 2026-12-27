@@ -1,0 +1,71 @@
+{
+  "id": "oir-006036",
+  "slug": "1041-maqqari-azhar-riyad",
+  "title": {
+    "canonical": "Azhar Riyad",
+    "ar": "أزهار الرياض في أخبار عياض"
+  },
+  "author": {
+    "canonical": "al-Maqqari",
+    "ar": "المققري"
+  },
+  "aliases": [],
+  "author_death_hijri": 1041,
+  "author_death_ce": 1632,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1041Maqqari.AzharRiyad.Shamela0026350-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1041Maqqari/1041Maqqari.AzharRiyad/1041Maqqari.AzharRiyad.Shamela0026350-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1041/1041Maqqari.AzharRiyad.Shamela0026350-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1041Maqqari/1041Maqqari.AzharRiyad/1041Maqqari.AzharRiyad.Shamela0026350-ara1.mARkdown",
+      "size_bytes": 1849374,
+      "checksum_sha256": "c800201cc0e65eee4137d284ef1ef447b1302c88571d92a9fd3aa172c9397c96",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://worldcat.org/en/title/236019822 | مصطفى السقا (المدرس بجامعة فؤاد الأول) - إبراهيم الإبياري (المدرس بالمدارس الأميرية) - عبد العظيم شلبي (المدرس بالمدارس الأميرية) | 1358 هـ - 1939 م | مطبعة لجنة التأليف والترجمة والنشر - القاهرة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1041Maqqari.AzharRiyad.JK010757-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1041Maqqari/1041Maqqari.AzharRiyad/1041Maqqari.AzharRiyad.JK010757-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1041/1041Maqqari.AzharRiyad.JK010757-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1041Maqqari/1041Maqqari.AzharRiyad/1041Maqqari.AzharRiyad.JK010757-ara1",
+      "size_bytes": 1841316,
+      "checksum_sha256": "9166bb4a9093254ff64d202cfe11dd56fa6d6ab1388721eb61f42e0cdfbe854c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "oir-001379",
+  "slug": "0355-bakr-ibn-ahmad-shirazi-hadith",
+  "title": {
+    "canonical": "Hadith",
+    "ar": "من حديث بكر بن أحمد الشيرازي"
+  },
+  "author": {
+    "canonical": "Bakr Ibn Ahmad Shirazi",
+    "ar": "أبو يحيى بكر بن أحمد بن علي بن مخلد بن مهران الشيرازي"
+  },
+  "aliases": [],
+  "author_death_hijri": 355,
+  "author_death_ce": 966,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0355BakrIbnAhmadShirazi.Hadith.ShamAY0032873-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0355BakrIbnAhmadShirazi/0355BakrIbnAhmadShirazi.Hadith/0355BakrIbnAhmadShirazi.Hadith.ShamAY0032873-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0355/0355BakrIbnAhmadShirazi.Hadith.ShamAY0032873-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0355BakrIbnAhmadShirazi/0355BakrIbnAhmadShirazi.Hadith/0355BakrIbnAhmadShirazi.Hadith.ShamAY0032873-ara1",
+      "size_bytes": 26629,
+      "checksum_sha256": "83ca8cdf5fa4875f227b561a952f5dd814586b372d3354679be3d99062212909",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

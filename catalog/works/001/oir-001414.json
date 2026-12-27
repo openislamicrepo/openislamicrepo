@@ -1,0 +1,49 @@
+{
+  "id": "oir-001414",
+  "slug": "0360-ibn-ali-qassab-nukat-dalla",
+  "title": {
+    "canonical": "Nukat Dalla",
+    "ar": "النكت الدالة على البيان في أنواع العلوم والأحكام"
+  },
+  "author": {
+    "canonical": "Ibn Ali Qassab",
+    "ar": "أحمد محمد بن علي بن محمد الكرجي القصاب"
+  },
+  "aliases": [],
+  "author_death_hijri": 360,
+  "author_death_ce": 971,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "ulum-al-quran",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0360IbnCaliQassab.NukatDalla.Shamela0009065-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0360IbnCaliQassab/0360IbnCaliQassab.NukatDalla/0360IbnCaliQassab.NukatDalla.Shamela0009065-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0360/0360IbnCaliQassab.NukatDalla.Shamela0009065-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0360IbnCaliQassab/0360IbnCaliQassab.NukatDalla/0360IbnCaliQassab.NukatDalla.Shamela0009065-ara1",
+      "size_bytes": 1609901,
+      "checksum_sha256": "7fbfcef53ff329c6a336b2c363e080fad48ad3fd61137bc045fd1ac879b754f5",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دار القيم - دار ابن عفان"
+    }
+  ]
+}

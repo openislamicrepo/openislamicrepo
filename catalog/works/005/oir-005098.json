@@ -1,0 +1,47 @@
+{
+  "id": "oir-005098",
+  "slug": "0841-ibn-nahid-sira-shaykhiya",
+  "title": {
+    "canonical": "Sira Shaykhiya"
+  },
+  "author": {
+    "canonical": "Ibn Nahid",
+    "ar": "ابن ناه د"
+  },
+  "aliases": [],
+  "author_death_hijri": 841,
+  "author_death_ce": 1438,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0841IbnNahid.SiraShaykhiya.MMS00007-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0841IbnNahid/0841IbnNahid.SiraShaykhiya/0841IbnNahid.SiraShaykhiya.MMS00007-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0841/0841IbnNahid.SiraShaykhiya.MMS00007-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0841IbnNahid/0841IbnNahid.SiraShaykhiya/0841IbnNahid.SiraShaykhiya.MMS00007-ara1",
+      "size_bytes": 117995,
+      "checksum_sha256": "d007dbeadf2a2a084ce03b392d43abc9e7bb3acc35521867c946806167cea603",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

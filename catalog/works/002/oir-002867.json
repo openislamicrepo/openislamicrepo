@@ -1,0 +1,48 @@
+{
+  "id": "oir-002867",
+  "slug": "0536-ibn-ahmad-abu-qasim-samarqandi-fawaid-awali",
+  "title": {
+    "canonical": "Fawaid Awali",
+    "ar": "الجزء الأول من الفوائد العوالي الصحاح والحسان"
+  },
+  "author": {
+    "canonical": "Abu al-Qasim al-Samarqandi",
+    "ar": "أبو القاسم السمرقندي"
+  },
+  "aliases": [],
+  "author_death_hijri": 536,
+  "author_death_ce": 1142,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "lexicography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0536IbnAhmadAbuQasimSamarqandi.FawaidCawali.ShamAY0032928-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0536IbnAhmadAbuQasimSamarqandi/0536IbnAhmadAbuQasimSamarqandi.FawaidCawali/0536IbnAhmadAbuQasimSamarqandi.FawaidCawali.ShamAY0032928-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0536/0536IbnAhmadAbuQasimSamarqandi.FawaidCawali.ShamAY0032928-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0536IbnAhmadAbuQasimSamarqandi/0536IbnAhmadAbuQasimSamarqandi.FawaidCawali/0536IbnAhmadAbuQasimSamarqandi.FawaidCawali.ShamAY0032928-ara1",
+      "size_bytes": 36646,
+      "checksum_sha256": "f7c6e3b52f3f3bf5695ef0e7d35788889a139abcce6242ce3527fc46b33340c3",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

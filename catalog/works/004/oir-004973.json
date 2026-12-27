@@ -1,0 +1,49 @@
+{
+  "id": "oir-004973",
+  "slug": "0814-ibn-nahhas-mashari-ashwaq",
+  "title": {
+    "canonical": "Mashari Ashwaq"
+  },
+  "author": {
+    "canonical": "Ibn al-Nahhas",
+    "ar": "ابن النحاس"
+  },
+  "aliases": [],
+  "author_death_hijri": 814,
+  "author_death_ce": 1411,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0814IbnNahhas.MasharicAshwaq.Kraken220218125253-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0814IbnNahhas/0814IbnNahhas.MasharicAshwaq/0814IbnNahhas.MasharicAshwaq.Kraken220218125253-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0814/0814IbnNahhas.MasharicAshwaq.Kraken220218125253-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0814IbnNahhas/0814IbnNahhas.MasharicAshwaq/0814IbnNahhas.MasharicAshwaq.Kraken220218125253-ara1",
+      "size_bytes": 3315795,
+      "checksum_sha256": "f17cab9d445ae347426138e8475e378272974900cf98e3b149254e98a9888684",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/643717966",
+      "uncorrected_ocr": true
+    }
+  ]
+}

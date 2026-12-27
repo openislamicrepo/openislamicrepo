@@ -1,0 +1,49 @@
+{
+  "id": "oir-004765",
+  "slug": "0778-salman-sawaji-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "fa": "ديوان"
+  },
+  "author": {
+    "canonical": "Salman Sawaji",
+    "fa": "سلمان ساوجي"
+  },
+  "aliases": [],
+  "author_death_hijri": 778,
+  "author_death_ce": 1376,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0778SalmanSawaji.Diwan.PDL00069-per1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0778SalmanSawaji/0778SalmanSawaji.Diwan/0778SalmanSawaji.Diwan.PDL00069-per1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0778/0778SalmanSawaji.Diwan.PDL00069-per1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0778SalmanSawaji/0778SalmanSawaji.Diwan/0778SalmanSawaji.Diwan.PDL00069-per1",
+      "size_bytes": 1148349,
+      "checksum_sha256": "ebb99395808d6096896b5bad5a64fd53f667ec36ce9c58c130206af148e78154",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://ganjoor.net/salman/divan/"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "oir-004668",
+  "slug": "0765-abu-mahasin-husayni-dhayl-ibar",
+  "title": {
+    "canonical": "Dhayl Ibar",
+    "ar": "ذيل العبر"
+  },
+  "author": {
+    "canonical": "Abu Mahasin Husayni",
+    "ar": "شمس الدين أبو المحاسن محمد بن علي بن الحسن الحسيني"
+  },
+  "aliases": [],
+  "author_death_hijri": 765,
+  "author_death_ce": 1364,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0765AbuMahasinHusayni.DhaylCibar.JK001291BK2-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0765AbuMahasinHusayni/0765AbuMahasinHusayni.DhaylCibar/0765AbuMahasinHusayni.DhaylCibar.JK001291BK2-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0765/0765AbuMahasinHusayni.DhaylCibar.JK001291BK2-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0765AbuMahasinHusayni/0765AbuMahasinHusayni.DhaylCibar/0765AbuMahasinHusayni.DhaylCibar.JK001291BK2-ara1.mARkdown",
+      "size_bytes": 167884,
+      "checksum_sha256": "d3df0737f0264b084ca6d255e7d15e3edaeb457b9af17eb5e43f48d10394e8d6",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://search.worldcat.org/en/title/57767132 | د.صلاح الدين المنجد | مطبعة حكومة الكويت"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0765AbuMahasinHusayni.DhaylCibar.ShamAY0034590BK2-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0765AbuMahasinHusayni/0765AbuMahasinHusayni.DhaylCibar/0765AbuMahasinHusayni.DhaylCibar.ShamAY0034590BK2-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0765/0765AbuMahasinHusayni.DhaylCibar.ShamAY0034590BK2-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0765AbuMahasinHusayni/0765AbuMahasinHusayni.DhaylCibar/0765AbuMahasinHusayni.DhaylCibar.ShamAY0034590BK2-ara1",
+      "size_bytes": 168462,
+      "checksum_sha256": "6081e63b3e52e3f8bd9645f93b1f856062acbbf7e9da684bb38cdfb01a1b03e0",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. صلاح الدين المنجد | مطبعة حكومة الكويت"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "oir-000391",
+  "slug": "0233-yahya-ibn-main-sualat-ibn-junayd",
+  "title": {
+    "canonical": "Sualat Ibn Junayd",
+    "ar": "سؤالات ابن الجنيد لأبي زكريا يحيى بن معين"
+  },
+  "author": {
+    "canonical": "Yahya Ibn Main",
+    "ar": "أبو زكريا يحيى بن معين بن عون بن زياد بن بسطام بن عبد الرحمن المري بالولاء، البغدادي"
+  },
+  "aliases": [
+    "سؤالات أبي إسحاق إبراهيم بن الجنيد للإمام يحيى بن معين"
+  ],
+  "author_death_hijri": 233,
+  "author_death_ce": 848,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0233YahyaIbnMacin.SualatIbnJunayd.Shamela0012698-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0233YahyaIbnMacin/0233YahyaIbnMacin.SualatIbnJunayd/0233YahyaIbnMacin.SualatIbnJunayd.Shamela0012698-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0233/0233YahyaIbnMacin.SualatIbnJunayd.Shamela0012698-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0233YahyaIbnMacin/0233YahyaIbnMacin.SualatIbnJunayd/0233YahyaIbnMacin.SualatIbnJunayd.Shamela0012698-ara1",
+      "size_bytes": 211847,
+      "checksum_sha256": "6778baa0e60753b7ebb4a754daca0d3e5b469c87033e286455e5bbc3fcffc9bc",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أحمد محمد نور سيف | مكتبة الدار - المدينة المنورة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0233YahyaIbnMacin.SualatIbnJunayd.ShamAY0034156-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0233YahyaIbnMacin/0233YahyaIbnMacin.SualatIbnJunayd/0233YahyaIbnMacin.SualatIbnJunayd.ShamAY0034156-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0233/0233YahyaIbnMacin.SualatIbnJunayd.ShamAY0034156-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0233YahyaIbnMacin/0233YahyaIbnMacin.SualatIbnJunayd/0233YahyaIbnMacin.SualatIbnJunayd.ShamAY0034156-ara1",
+      "size_bytes": 216465,
+      "checksum_sha256": "9840f5b2508efdeae600e26483f5f4839739bdc1907af59530d0a95f9535317b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أبو عمر محمد بن علي الأزهري | الأولى | 1428 ه - 2007 م | الفاروق الحديثة للطباعة والنشر - القاهرة"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "oir-001631",
+  "slug": "0381-ibn-muqri-isbahani-min-hadith",
+  "title": {
+    "canonical": "Min Hadith",
+    "ar": "من حديث ابن المقرئ"
+  },
+  "author": {
+    "canonical": "Ibn Muqri Isbahani",
+    "ar": "أبو بكر محمد بن إبراهيم بن علي بن عاصم بن زاذان الأصبهاني الخازن، المشهور بابن المقرئ"
+  },
+  "aliases": [],
+  "author_death_hijri": 381,
+  "author_death_ce": 991,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0381IbnMuqriIsbahani.MinHadith.Shamela0021482-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0381IbnMuqriIsbahani/0381IbnMuqriIsbahani.MinHadith/0381IbnMuqriIsbahani.MinHadith.Shamela0021482-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0381/0381IbnMuqriIsbahani.MinHadith.Shamela0021482-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0381IbnMuqriIsbahani/0381IbnMuqriIsbahani.MinHadith/0381IbnMuqriIsbahani.MinHadith.Shamela0021482-ara1",
+      "size_bytes": 8712,
+      "checksum_sha256": "5a6d408cb265796f14c041c990bc6817595405206b2f60653ae11dcd61cbb421",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مكتبة العبيكان، السعودية"
+    }
+  ]
+}

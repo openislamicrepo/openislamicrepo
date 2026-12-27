@@ -1,0 +1,73 @@
+{
+  "id": "oir-004959",
+  "slug": "0808-ibn-khaldun-rihla",
+  "title": {
+    "canonical": "Rihla",
+    "ar": "رحلة"
+  },
+  "author": {
+    "canonical": "Abd al-Rahman ibn Khaldun",
+    "ar": "عبد الرحمن ابن خلدون",
+    "tr": "İbn Haldûn"
+  },
+  "aliases": [],
+  "author_death_hijri": 808,
+  "author_death_ce": 1406,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "geography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0808IbnKhaldun.Rihla.Shamela0037022-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0808IbnKhaldun/0808IbnKhaldun.Rihla/0808IbnKhaldun.Rihla.Shamela0037022-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0808/0808IbnKhaldun.Rihla.Shamela0037022-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0808IbnKhaldun/0808IbnKhaldun.Rihla/0808IbnKhaldun.Rihla.Shamela0037022-ara1.mARkdown",
+      "size_bytes": 588859,
+      "checksum_sha256": "4aab076e1fc455cda097b0eec583d90c5880823757c23002e061f35af3c2db0b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/956923926 | دار الكتب العلمية، بيروت - لبنان"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0808IbnKhaldun.Rihla.Masaha003967-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0808IbnKhaldun/0808IbnKhaldun.Rihla/0808IbnKhaldun.Rihla.Masaha003967-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0808/0808IbnKhaldun.Rihla.Masaha003967-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0808IbnKhaldun/0808IbnKhaldun.Rihla/0808IbnKhaldun.Rihla.Masaha003967-ara1",
+      "size_bytes": 1251770,
+      "checksum_sha256": "19a2f3731b48da8e63a353f94369028564d2826c604afa376af0039264f5dda6",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "المؤسسة العربية"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "oir-005286",
+  "slug": "0871-ibn-uthman-shams-din-mardini-anjum-zahirat",
+  "title": {
+    "canonical": "Anjum Zahirat",
+    "ar": "الأنجم الزاهرات على حل ألفاظ الورقات في أصول الفقه"
+  },
+  "author": {
+    "canonical": "Ibn Uthman Shams Din Mardini",
+    "ar": "شمس الدين محمد بن عثمان بن علي المارديني الشافعي"
+  },
+  "aliases": [],
+  "author_death_hijri": 871,
+  "author_death_ce": 1467,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0871IbnCuthmanShamsDinMardini.AnjumZahirat.JK007035-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0871IbnCuthmanShamsDinMardini/0871IbnCuthmanShamsDinMardini.AnjumZahirat/0871IbnCuthmanShamsDinMardini.AnjumZahirat.JK007035-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0871/0871IbnCuthmanShamsDinMardini.AnjumZahirat.JK007035-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0871IbnCuthmanShamsDinMardini/0871IbnCuthmanShamsDinMardini.AnjumZahirat/0871IbnCuthmanShamsDinMardini.AnjumZahirat.JK007035-ara1",
+      "size_bytes": 155670,
+      "checksum_sha256": "71f071e5c5f4afd70d2a68e941738015c770ad37ef643a46deaee04530192672",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الكريم بن علي محمد بن النملة | الرياض | 1999م | مكتبة الرشد"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0871IbnCuthmanShamsDinMardini.AnjumZahirat.Shamela0005990-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0871IbnCuthmanShamsDinMardini/0871IbnCuthmanShamsDinMardini.AnjumZahirat/0871IbnCuthmanShamsDinMardini.AnjumZahirat.Shamela0005990-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0871/0871IbnCuthmanShamsDinMardini.AnjumZahirat.Shamela0005990-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0871IbnCuthmanShamsDinMardini/0871IbnCuthmanShamsDinMardini.AnjumZahirat/0871IbnCuthmanShamsDinMardini.AnjumZahirat.Shamela0005990-ara1",
+      "size_bytes": 150235,
+      "checksum_sha256": "2fae053a21c0162671eb287eb72689ccd41ffb39533655fd6f94959d55f750d6",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الكريم بن علي محمد بن النملة | مكتبة الرشد - الرياض"
+    }
+  ]
+}

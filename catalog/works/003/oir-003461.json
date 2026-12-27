@@ -1,0 +1,49 @@
+{
+  "id": "oir-003461",
+  "slug": "0619-abu-abbas-sharishi-sharh-maqamat-hariri",
+  "title": {
+    "canonical": "Sharh Maqamat Hariri",
+    "ar": "شرح مقامات الحريري"
+  },
+  "author": {
+    "canonical": "Abu Abbas Sharishi",
+    "ar": "أبو عباس أحمد بن عبد المؤمن بن موسى القيسي الشريشي"
+  },
+  "aliases": [],
+  "author_death_hijri": 619,
+  "author_death_ce": 1222,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0619AbuCabbasSharishi.SharhMaqamatHariri.Sham19Y0000760-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0619AbuCabbasSharishi/0619AbuCabbasSharishi.SharhMaqamatHariri/0619AbuCabbasSharishi.SharhMaqamatHariri.Sham19Y0000760-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0619/0619AbuCabbasSharishi.SharhMaqamatHariri.Sham19Y0000760-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0619AbuCabbasSharishi/0619AbuCabbasSharishi.SharhMaqamatHariri/0619AbuCabbasSharishi.SharhMaqamatHariri.Sham19Y0000760-ara1",
+      "size_bytes": 3985511,
+      "checksum_sha256": "1b9ef1bc87cfd67a3208095ad776f7d8e19761192d95e003e7aec35c01d7d2c7",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الثانية، 2006 م - 1427 ه | دار الكتب العلمية - بيروت"
+    }
+  ]
+}

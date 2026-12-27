@@ -1,0 +1,75 @@
+{
+  "id": "oir-002712",
+  "slug": "0505-ghazali-maqsad-asna",
+  "title": {
+    "canonical": "Maqsad Asna",
+    "ar": "المقصد الأسنى"
+  },
+  "author": {
+    "canonical": "Abu Hamid al-Ghazali",
+    "ar": "أبو حامد الغزالي",
+    "tr": "İmam Gazzâlî"
+  },
+  "aliases": [
+    "المقصد الأسنى في شرح معاني أسماء الله الحسنى"
+  ],
+  "author_death_hijri": 505,
+  "author_death_ce": 1111,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0505Ghazali.MaqsadAsna.JK000036-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0505Ghazali/0505Ghazali.MaqsadAsna/0505Ghazali.MaqsadAsna.JK000036-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0505/0505Ghazali.MaqsadAsna.JK000036-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0505Ghazali/0505Ghazali.MaqsadAsna/0505Ghazali.MaqsadAsna.JK000036-ara1",
+      "size_bytes": 335454,
+      "checksum_sha256": "38ae484e7f6a12366744b83b24a4edf971cfea27bfb9bcdcbe83391e3637f5fc",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "بسام عبد الوهاب الجابي | قبرص | 1407 - 1987 | الجفان والجابي"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0505Ghazali.MaqsadAsna.Shamela0006465-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0505Ghazali/0505Ghazali.MaqsadAsna/0505Ghazali.MaqsadAsna.Shamela0006465-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0505/0505Ghazali.MaqsadAsna.Shamela0006465-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0505Ghazali/0505Ghazali.MaqsadAsna/0505Ghazali.MaqsadAsna.Shamela0006465-ara1",
+      "size_bytes": 335775,
+      "checksum_sha256": "a1ac1c80ac46b20b9feba5bd8a3e77dabef4cb3c5d00a326f343a35109bd8322",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "بسام عبد الوهاب الجابي | الجفان والجابي - قبرص"
+    }
+  ]
+}

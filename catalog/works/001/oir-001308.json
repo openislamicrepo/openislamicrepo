@@ -1,0 +1,49 @@
+{
+  "id": "oir-001308",
+  "slug": "0344-ibn-sammak-amali",
+  "title": {
+    "canonical": "Amali",
+    "ar": "الثاني من أمالي ابن السماك"
+  },
+  "author": {
+    "canonical": "Ibn Sammak",
+    "ar": "عثمان بن أحمد بن عبيد الله بن يزيد، أبو عمرو الدقاق، ابن السماك"
+  },
+  "aliases": [],
+  "author_death_hijri": 344,
+  "author_death_ce": 955,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0344IbnSammak.Amali.Shamela0029863-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0344IbnSammak/0344IbnSammak.Amali/0344IbnSammak.Amali.Shamela0029863-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0344/0344IbnSammak.Amali.Shamela0029863-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0344IbnSammak/0344IbnSammak.Amali/0344IbnSammak.Amali.Shamela0029863-ara1",
+      "size_bytes": 67458,
+      "checksum_sha256": "d3502d10ea2e94c508b207240ab3b43bb65f6fc7fc41ae102e1f6bed24c1ea2a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مخطوط نشر في برنامج جوامع الكلم المجاني التابع لموقع الشبكة الإسلامية"
+    }
+  ]
+}

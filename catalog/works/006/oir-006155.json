@@ -1,0 +1,73 @@
+{
+  "id": "oir-006155",
+  "slug": "1091-muhammad-muhsin-fayd-kashani-tafsir-safi",
+  "title": {
+    "canonical": "Tafsir Safi",
+    "ar": "التفسير الصافي"
+  },
+  "author": {
+    "canonical": "Muhammad Muhsin al-Fayd al-Kashani",
+    "ar": "محمد محسن الفيض الكاشاني"
+  },
+  "aliases": [
+    "الصافي في تفسير كلام الله الوافي"
+  ],
+  "author_death_hijri": 1091,
+  "author_death_ce": 1680,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tafsir",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1091MuhammadMuhsinFaydKashani.TafsirSafi.Shia002382Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1091MuhammadMuhsinFaydKashani/1091MuhammadMuhsinFaydKashani.TafsirSafi/1091MuhammadMuhsinFaydKashani.TafsirSafi.Shia002382Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1091/1091MuhammadMuhsinFaydKashani.TafsirSafi.Shia002382Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1091MuhammadMuhsinFaydKashani/1091MuhammadMuhsinFaydKashani.TafsirSafi/1091MuhammadMuhsinFaydKashani.TafsirSafi.Shia002382Vols-ara1",
+      "size_bytes": 7642082,
+      "checksum_sha256": "1ab553e53dc838f46cdac01348e882dba77633a9ae1d7018d1a35b69f267f9e6",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "رمضان 1416 - 1374 ش"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1091MuhammadMuhsinFaydKashani.TafsirSafi.Tafsir04041-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1091MuhammadMuhsinFaydKashani/1091MuhammadMuhsinFaydKashani.TafsirSafi/1091MuhammadMuhsinFaydKashani.TafsirSafi.Tafsir04041-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1091/1091MuhammadMuhsinFaydKashani.TafsirSafi.Tafsir04041-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1091MuhammadMuhsinFaydKashani/1091MuhammadMuhsinFaydKashani.TafsirSafi/1091MuhammadMuhsinFaydKashani.TafsirSafi.Tafsir04041-ara1",
+      "size_bytes": 5619652,
+      "checksum_sha256": "4811245d561da022eebb546f3dd715d39e26e39f2c0f171abd47c85369662f6d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

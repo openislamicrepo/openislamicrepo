@@ -1,0 +1,98 @@
+{
+  "id": "oir-003772",
+  "slug": "0662-rashid-attar-ghurar-fawaid",
+  "title": {
+    "canonical": "Ghurar Fawaid",
+    "ar": "غرر الفوائد المجموعة في بيان ما وقع في صحيح مسلم من الأحاديث المقطوعة"
+  },
+  "author": {
+    "canonical": "Rashid Attar",
+    "ar": "يحيى بن علي بن عبد الله بن علي بن مفرج، أبو الحسين، رشيد الدين القرشي الاموي النابلسي ثم المصري"
+  },
+  "aliases": [
+    "الجزء الأول من غرر الفوائد المجموعة في بيان ما وقع في صحيح مسلم من الأحاديث المقطوعة",
+    "غرر الفوائد المجموعة"
+  ],
+  "author_death_hijri": 662,
+  "author_death_ce": 1264,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0662RashidCattar.GhurarFawaid.JK000737-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0662RashidCattar/0662RashidCattar.GhurarFawaid/0662RashidCattar.GhurarFawaid.JK000737-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0662/0662RashidCattar.GhurarFawaid.JK000737-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0662RashidCattar/0662RashidCattar.GhurarFawaid/0662RashidCattar.GhurarFawaid.JK000737-ara1",
+      "size_bytes": 178492,
+      "checksum_sha256": "065e2c5f46f22d9aef99b9f77822757529885c26a56e5cce8e8577fc1fc6a293",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد خرشافي | المدينة المنورة | 1417 | مكتبة العلوم والحكم"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0662RashidCattar.GhurarFawaid.Shamela0002749-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0662RashidCattar/0662RashidCattar.GhurarFawaid/0662RashidCattar.GhurarFawaid.Shamela0002749-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0662/0662RashidCattar.GhurarFawaid.Shamela0002749-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0662RashidCattar/0662RashidCattar.GhurarFawaid/0662RashidCattar.GhurarFawaid.Shamela0002749-ara1",
+      "size_bytes": 177754,
+      "checksum_sha256": "f0e4d8d71195a6c076ba6e0e1a165f63be7177f5de064c15b6e8e6931085ac0b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد خرشافي | مكتبة العلوم والحكم - المدينة المنورة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0662RashidCattar.GhurarFawaid.Shia002206-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0662RashidCattar/0662RashidCattar.GhurarFawaid/0662RashidCattar.GhurarFawaid.Shia002206-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0662/0662RashidCattar.GhurarFawaid.Shia002206-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0662RashidCattar/0662RashidCattar.GhurarFawaid/0662RashidCattar.GhurarFawaid.Shia002206-ara1",
+      "size_bytes": 372983,
+      "checksum_sha256": "1b21d80f8ba334038eb085c8fc902a877f743a5ce5a20c0c88f3a32e2bc44bb2",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد خرشافي | 1417 - 1996 م"
+    }
+  ]
+}

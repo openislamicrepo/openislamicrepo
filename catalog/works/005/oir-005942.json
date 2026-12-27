@@ -1,0 +1,72 @@
+{
+  "id": "oir-005942",
+  "slug": "1014-mulla-ali-qari-mirqat-mafatih",
+  "title": {
+    "canonical": "Mirqat Mafatih",
+    "ar": "مرقاة المفاتيح شرح مشكاة المصابيح"
+  },
+  "author": {
+    "canonical": "Mulla Ali Qari",
+    "ar": "علي بن (سلطان) محمد، أبو الحسن نور الدين الملا الهروي القاري"
+  },
+  "aliases": [],
+  "author_death_hijri": 1014,
+  "author_death_ce": 1605,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith-commentary",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1014MullaCaliQari.MirqatMafatih.JK007044-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1014MullaCaliQari/1014MullaCaliQari.MirqatMafatih/1014MullaCaliQari.MirqatMafatih.JK007044-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1014/1014MullaCaliQari.MirqatMafatih.JK007044-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1014MullaCaliQari/1014MullaCaliQari.MirqatMafatih/1014MullaCaliQari.MirqatMafatih.JK007044-ara1",
+      "size_bytes": 20613912,
+      "checksum_sha256": "72983771a61cc2cb41afdd2d9e963c4d018d26fd64376872b9c4ed000eda727f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "جمال عيتاني | لبنان/ بيروت | 1422هـ - 2001م | دار الكتب العلمية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1014MullaCaliQari.MirqatMafatih.Shamela0008176-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1014MullaCaliQari/1014MullaCaliQari.MirqatMafatih/1014MullaCaliQari.MirqatMafatih.Shamela0008176-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1014/1014MullaCaliQari.MirqatMafatih.Shamela0008176-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1014MullaCaliQari/1014MullaCaliQari.MirqatMafatih/1014MullaCaliQari.MirqatMafatih.Shamela0008176-ara1",
+      "size_bytes": 24263566,
+      "checksum_sha256": "ae301c500442c6bb98c3f649f8b2f2462afefde8e0f261d8e4d48e5af12a17ed",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دار الفكر، بيروت - لبنان"
+    }
+  ]
+}

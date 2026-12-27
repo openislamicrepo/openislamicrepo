@@ -1,0 +1,74 @@
+{
+  "id": "oir-001974",
+  "slug": "0414-abu-qasim-razi-fawaid",
+  "title": {
+    "canonical": "Fawaid",
+    "ar": "الفوائد لتمام الرازي"
+  },
+  "author": {
+    "canonical": "Abu Qasim Razi",
+    "ar": "أبو القاسم تمام بن محمد بن عبد الله بن جعفر بن عبد الله بن الجنيد البجلي الرازي ثم الدمشقي"
+  },
+  "aliases": [
+    "الفوائد"
+  ],
+  "author_death_hijri": 414,
+  "author_death_ce": 1023,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0414AbuQasimRazi.Fawaid.JK000624-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0414AbuQasimRazi/0414AbuQasimRazi.Fawaid/0414AbuQasimRazi.Fawaid.JK000624-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0414/0414AbuQasimRazi.Fawaid.JK000624-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0414AbuQasimRazi/0414AbuQasimRazi.Fawaid/0414AbuQasimRazi.Fawaid.JK000624-ara1",
+      "size_bytes": 1082693,
+      "checksum_sha256": "dfce1ed996b09d4dbbbcbfb5a60cb337d58ae78bc6c3a9d82883a3a422480730",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "حمدي عبد المجيد السلفي | الرياض | 1412 | مكتبة الرشد"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0414AbuQasimRazi.Fawaid.Shamela0013147-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0414AbuQasimRazi/0414AbuQasimRazi.Fawaid/0414AbuQasimRazi.Fawaid.Shamela0013147-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0414/0414AbuQasimRazi.Fawaid.Shamela0013147-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0414AbuQasimRazi/0414AbuQasimRazi.Fawaid/0414AbuQasimRazi.Fawaid.Shamela0013147-ara1",
+      "size_bytes": 1159920,
+      "checksum_sha256": "05b611243a0822193b93826ce4c18d6a2d10c0d26509766a2a46f58734411bd5",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "حمدي عبد المجيد السلفي | مكتبة الرشد - الرياض"
+    }
+  ]
+}

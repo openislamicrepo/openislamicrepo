@@ -1,0 +1,73 @@
+{
+  "id": "oir-004470",
+  "slug": "0748-dhahabi-muqtana",
+  "title": {
+    "canonical": "Muqtana",
+    "ar": "المقتنى في سرد الكنى"
+  },
+  "author": {
+    "canonical": "Shams al-Din al-Dhahabi",
+    "ar": "شمس الدين الذهبي",
+    "tr": "Şemseddin ez-Zehebî"
+  },
+  "aliases": [],
+  "author_death_hijri": 748,
+  "author_death_ce": 1348,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0748Dhahabi.Muqtana.Shamela0007271-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0748Dhahabi/0748Dhahabi.Muqtana/0748Dhahabi.Muqtana.Shamela0007271-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0748/0748Dhahabi.Muqtana.Shamela0007271-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0748Dhahabi/0748Dhahabi.Muqtana/0748Dhahabi.Muqtana.Shamela0007271-ara1.completed",
+      "size_bytes": 688313,
+      "checksum_sha256": "0d744b31362b7dd3d089d36e9ee86d1a0b0fdf669cea3f9f68dd7594a74b070b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد صالح عبد العزيز المراد | المجلس العلمي بالجامعة الإسلامية، المدينة المنورة، المملكة العربية السعودية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0748Dhahabi.Muqtana.JK001489-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0748Dhahabi/0748Dhahabi.Muqtana/0748Dhahabi.Muqtana.JK001489-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0748/0748Dhahabi.Muqtana.JK001489-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0748Dhahabi/0748Dhahabi.Muqtana/0748Dhahabi.Muqtana.JK001489-ara1",
+      "size_bytes": 588050,
+      "checksum_sha256": "8492a76ff651945cf63ffe05e830baa265c8e2c4dcac2fcb934d09cd00fa8d7a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد صالح عبد العزيز المراد | المدينة المنورة - السعودية | 1408هـ | الجامعة الإسلامية بالمدينة"
+    }
+  ]
+}

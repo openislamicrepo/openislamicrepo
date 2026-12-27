@@ -1,0 +1,49 @@
+{
+  "id": "oir-002910",
+  "slug": "0542-ibn-ali-ibn-jullabi-wasiti-juz",
+  "title": {
+    "canonical": "Juz",
+    "ar": "جزء ابن الجلابي"
+  },
+  "author": {
+    "canonical": "Ibn Ali Ibn Jullabi Wasiti",
+    "ar": "القاضي، أبو عبد الله محمد بن علي بن محمد بن محمد بن الطيب بن الجلابي - بالضم - الواسطي، المالكي، المغازلي، المعدل، الشروطي"
+  },
+  "aliases": [],
+  "author_death_hijri": 542,
+  "author_death_ce": 1147,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0542IbnCaliIbnJullabiWasiti.Juz.Shamela0026345-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0542IbnCaliIbnJullabiWasiti/0542IbnCaliIbnJullabiWasiti.Juz/0542IbnCaliIbnJullabiWasiti.Juz.Shamela0026345-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0542/0542IbnCaliIbnJullabiWasiti.Juz.Shamela0026345-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0542IbnCaliIbnJullabiWasiti/0542IbnCaliIbnJullabiWasiti.Juz/0542IbnCaliIbnJullabiWasiti.Juz.Shamela0026345-ara1",
+      "size_bytes": 13075,
+      "checksum_sha256": "24a85c58f93a8c8c74809252679c2f10cea3e1a72c0893870a2b1be0da233990",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد بن عمر بن عبد الرحمن بن عبد الله العقيل (أبو عبد الرحمن ابن عقيل الظاهري) | دار ابن حزم - الرياض"
+    }
+  ]
+}

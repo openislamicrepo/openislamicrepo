@@ -1,0 +1,49 @@
+{
+  "id": "oir-000862",
+  "slug": "0294-ibn-durays-juz",
+  "title": {
+    "canonical": "Juz",
+    "ar": "جزء ابن الضريس"
+  },
+  "author": {
+    "canonical": "Ibn Durays",
+    "ar": "أبو عبد الله محمد بن أيوب بن يحيى بن الضريس بن يسار الضريس البجلي الرازي"
+  },
+  "aliases": [],
+  "author_death_hijri": 294,
+  "author_death_ce": 907,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0294IbnDurays.Juz.ShamAY0035234-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0294IbnDurays/0294IbnDurays.Juz/0294IbnDurays.Juz.ShamAY0035234-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0294/0294IbnDurays.Juz.ShamAY0035234-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0294IbnDurays/0294IbnDurays.Juz/0294IbnDurays.Juz.ShamAY0035234-ara1",
+      "size_bytes": 7503,
+      "checksum_sha256": "43ab07e0e38b9b1f6895921c6aa9425f3eb325263257c7a0abaaa5d2d632ebc2",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أبي إبراهيم سنان حكمت التكريتي"
+    }
+  ]
+}

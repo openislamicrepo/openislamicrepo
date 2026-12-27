@@ -1,0 +1,48 @@
+{
+  "id": "oir-004152",
+  "slug": "0725-abd-allah-siwasi-umdat-fuhul",
+  "title": {
+    "canonical": "Umdat Fuhul",
+    "ar": "كتاب عمدة الفحول في شرح الفصول للسيواسي"
+  },
+  "author": {
+    "canonical": "al-Siwasi",
+    "ar": "السيواسي"
+  },
+  "aliases": [],
+  "author_death_hijri": 725,
+  "author_death_ce": 1325,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "science",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0725CabdAllahSiwasi.CumdatFuhul.ArabCommAph052132655Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0725CabdAllahSiwasi/0725CabdAllahSiwasi.CumdatFuhul/0725CabdAllahSiwasi.CumdatFuhul.ArabCommAph052132655Vols-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0725/0725CabdAllahSiwasi.CumdatFuhul.ArabCommAph052132655Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0725CabdAllahSiwasi/0725CabdAllahSiwasi.CumdatFuhul/0725CabdAllahSiwasi.CumdatFuhul.ArabCommAph052132655Vols-ara1.completed",
+      "size_bytes": 298860,
+      "checksum_sha256": "b269b19cb543851c45bf8f95e9c2c4a0dfa640d76b326fb58f003122ed8c5a70",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

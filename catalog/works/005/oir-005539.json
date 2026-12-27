@@ -1,0 +1,50 @@
+{
+  "id": "oir-005539",
+  "slug": "0911-suyuti-isra-wa-miraj",
+  "title": {
+    "canonical": "Isra Wa Miraj",
+    "ar": "الإسراء والمعراج"
+  },
+  "author": {
+    "canonical": "Jalal al-Din al-Suyuti",
+    "ar": "جلال الدين السيوطي",
+    "tr": "Celâleddin es-Süyûtî"
+  },
+  "aliases": [],
+  "author_death_hijri": 911,
+  "author_death_ce": 1505,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "sira",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0911Suyuti.IsraWaMicraj.ShamAY0037386-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0911Suyuti/0911Suyuti.IsraWaMicraj/0911Suyuti.IsraWaMicraj.ShamAY0037386-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0911/0911Suyuti.IsraWaMicraj.ShamAY0037386-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0911Suyuti/0911Suyuti.IsraWaMicraj/0911Suyuti.IsraWaMicraj.ShamAY0037386-ara1",
+      "size_bytes": 117708,
+      "checksum_sha256": "6fbee48fca142d2e94fa7d06e422bf44fb4eb0aa60c7f8500cdfb264110177bc",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أبو عبدالله القاضي"
+    }
+  ]
+}

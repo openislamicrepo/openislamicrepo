@@ -1,0 +1,73 @@
+{
+  "id": "oir-000716",
+  "slug": "0279-tirmidhi-ilal-saghir",
+  "title": {
+    "canonical": "Ilal Saghir",
+    "ar": "العلل الصغير"
+  },
+  "author": {
+    "canonical": "Muhammad ibn Isa al-Tirmidhi",
+    "ar": "محمد بن عيسى الترمذي",
+    "tr": "İmam Tirmizî"
+  },
+  "aliases": [],
+  "author_death_hijri": 279,
+  "author_death_ce": 892,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0279Tirmidhi.CilalSaghir.Shamela0005897-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0279Tirmidhi/0279Tirmidhi.CilalSaghir/0279Tirmidhi.CilalSaghir.Shamela0005897-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0279/0279Tirmidhi.CilalSaghir.Shamela0005897-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0279Tirmidhi/0279Tirmidhi.CilalSaghir/0279Tirmidhi.CilalSaghir.Shamela0005897-ara1.completed",
+      "size_bytes": 50634,
+      "checksum_sha256": "6e7f82131fe6ea639803247259c813ab460734aff6c48f941c66bb1efe4aa892",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أحمد محمد شاكر وآخرون | دار إحياء التراث العربي - بيروت"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0279Tirmidhi.CilalSaghir.JK000558-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0279Tirmidhi/0279Tirmidhi.CilalSaghir/0279Tirmidhi.CilalSaghir.JK000558-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0279/0279Tirmidhi.CilalSaghir.JK000558-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0279Tirmidhi/0279Tirmidhi.CilalSaghir/0279Tirmidhi.CilalSaghir.JK000558-ara1",
+      "size_bytes": 50406,
+      "checksum_sha256": "56256d4d25086840e681f4a37e14005b822ceae9e5cd716a8341c1621621588b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أحمد محمد شاكر وآخرون | بيروت | دار إحياء التراث العربي"
+    }
+  ]
+}

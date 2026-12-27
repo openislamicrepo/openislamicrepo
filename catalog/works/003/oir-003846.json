@@ -1,0 +1,48 @@
+{
+  "id": "oir-003846",
+  "slug": "0672-makin-ibn-amid-tarikh",
+  "title": {
+    "canonical": "Tarikh"
+  },
+  "author": {
+    "canonical": "al-Makin ibn al-Amid",
+    "ar": "المكين بن العميد"
+  },
+  "aliases": [],
+  "author_death_hijri": 672,
+  "author_death_ce": 1274,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0672MakinIbnCamid.Tarikh.Kraken22032302241501-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0672MakinIbnCamid/0672MakinIbnCamid.Tarikh/0672MakinIbnCamid.Tarikh.Kraken22032302241501-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0672/0672MakinIbnCamid.Tarikh.Kraken22032302241501-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0672MakinIbnCamid/0672MakinIbnCamid.Tarikh/0672MakinIbnCamid.Tarikh.Kraken22032302241501-ara1",
+      "size_bytes": 695408,
+      "checksum_sha256": "87034923054cd260041a7d041fe18784d17a9335b892603acb67a597f577a599",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "uncorrected_ocr": true
+    }
+  ]
+}

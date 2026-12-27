@@ -1,0 +1,49 @@
+{
+  "id": "oir-004107",
+  "slug": "0716-najm-din-tufi-mawaid",
+  "title": {
+    "canonical": "Mawaid",
+    "ar": "موائد الحيس في فوائد القيس"
+  },
+  "author": {
+    "canonical": "Najm Din Tufi",
+    "ar": "سليمان بن عبد القوي بن الكريم الطوفي الصرصري، أبو الربيع، نجم الدين"
+  },
+  "aliases": [],
+  "author_death_hijri": 716,
+  "author_death_ce": 1316,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0716NajmDinTufi.Mawaid.Sham19Y0148534-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0716NajmDinTufi/0716NajmDinTufi.Mawaid/0716NajmDinTufi.Mawaid.Sham19Y0148534-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0716/0716NajmDinTufi.Mawaid.Sham19Y0148534-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0716NajmDinTufi/0716NajmDinTufi.Mawaid/0716NajmDinTufi.Mawaid.Sham19Y0148534-ara1",
+      "size_bytes": 136194,
+      "checksum_sha256": "76b51a17a4a187da97f27874a79a9538048d320e3320d4bb4b186d585881ab69",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مصطفى عليان | الأولى، 1435 ه | وزارة الأوقاف والشئون الإسلامية الكويت"
+    }
+  ]
+}

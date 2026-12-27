@@ -1,0 +1,49 @@
+{
+  "id": "oir-003839",
+  "slug": "0672-ibn-malik-sharh-kafiya",
+  "title": {
+    "canonical": "Sharh Kafiya",
+    "ar": "شرح الكافية الشافية"
+  },
+  "author": {
+    "canonical": "Ibn Malik",
+    "ar": "جمال الدين أبي عبد الله محمد بن عبد الله بن محمد بن عبد الله بن مالك الطاعي الجياني"
+  },
+  "aliases": [],
+  "author_death_hijri": 672,
+  "author_death_ce": 1274,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "grammar",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0672IbnMalik.SharhKafiya.Shamela0012024-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0672IbnMalik/0672IbnMalik.SharhKafiya/0672IbnMalik.SharhKafiya.Shamela0012024-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0672/0672IbnMalik.SharhKafiya.Shamela0012024-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0672IbnMalik/0672IbnMalik.SharhKafiya/0672IbnMalik.SharhKafiya.Shamela0012024-ara1",
+      "size_bytes": 1447243,
+      "checksum_sha256": "acc3b41f0078107b24e0191a75af4da5d26d8ce616abb24e986918468d4b2ab0",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد المنعم أحمد هريدي | جامعة أم القرى مركز البحث العلمي وإحياء التراث الإسلامي كلية الشريعة والدراسات الإسلامية مكة المكرمة"
+    }
+  ]
+}

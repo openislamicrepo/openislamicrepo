@@ -1,0 +1,49 @@
+{
+  "id": "oir-004500",
+  "slug": "0749-ibn-akfani-sinjari-kashf-rayn",
+  "title": {
+    "canonical": "Kashf Rayn",
+    "ar": "كشف الرين في أحوال العين"
+  },
+  "author": {
+    "canonical": "Ibn al-Akfani",
+    "ar": "ابن الأكفاني"
+  },
+  "aliases": [],
+  "author_death_hijri": 749,
+  "author_death_ce": 1348,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "science",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0749IbnAkfaniSinjari.KashfRayn.AOCP20251104086-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0749IbnAkfaniSinjari/0749IbnAkfaniSinjari.KashfRayn/0749IbnAkfaniSinjari.KashfRayn.AOCP20251104086-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0749/0749IbnAkfaniSinjari.KashfRayn.AOCP20251104086-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0749IbnAkfaniSinjari/0749IbnAkfaniSinjari.KashfRayn/0749IbnAkfaniSinjari.KashfRayn.AOCP20251104086-ara1",
+      "size_bytes": 399044,
+      "checksum_sha256": "fa7c43ad6e75ac2e253fb197756b3d65f3a429d0353dccf56ee68dce9a1ab5dc",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "uncorrected_ocr": true
+    }
+  ]
+}

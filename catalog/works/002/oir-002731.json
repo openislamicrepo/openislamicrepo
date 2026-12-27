@@ -1,0 +1,48 @@
+{
+  "id": "oir-002731",
+  "slug": "0507-ibn-qaysarani-ahadith-mia",
+  "title": {
+    "canonical": "Ahadith Mia",
+    "ar": "الأحاديث المائة وما ألحق بها من الآثار والنوادر"
+  },
+  "author": {
+    "canonical": "Ibn Qaysarani",
+    "ar": "أبو الفضل محمد بن طاهر بن علي بن أحمد المقدسي الشيباني"
+  },
+  "aliases": [],
+  "author_death_hijri": 507,
+  "author_death_ce": 1113,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0507IbnQaysarani.AhadithMia.ShamAY0038135-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0507IbnQaysarani/0507IbnQaysarani.AhadithMia/0507IbnQaysarani.AhadithMia.ShamAY0038135-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0507/0507IbnQaysarani.AhadithMia.ShamAY0038135-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0507IbnQaysarani/0507IbnQaysarani.AhadithMia/0507IbnQaysarani.AhadithMia.ShamAY0038135-ara1",
+      "size_bytes": 108644,
+      "checksum_sha256": "eb1987489b949211ec5343479a078037aea971ea4c4020bdf89ec142a52187d9",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

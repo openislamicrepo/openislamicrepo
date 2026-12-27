@@ -1,0 +1,72 @@
+{
+  "id": "oir-001451",
+  "slug": "0362-abu-faraj-isbahani-diyarat",
+  "title": {
+    "canonical": "Diyarat",
+    "ar": "الديارات"
+  },
+  "author": {
+    "canonical": "Abu al-Faraj al-Isbahani",
+    "ar": "أبو الفرج الاصبهاني"
+  },
+  "aliases": [
+    "الديارات للأصبهاني"
+  ],
+  "author_death_hijri": 362,
+  "author_death_ce": 973,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "geography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0362AbuFarajIsbahani.Diyarat.Shamela0000725-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0362AbuFarajIsbahani/0362AbuFarajIsbahani.Diyarat/0362AbuFarajIsbahani.Diyarat.Shamela0000725-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0362/0362AbuFarajIsbahani.Diyarat.Shamela0000725-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0362AbuFarajIsbahani/0362AbuFarajIsbahani.Diyarat/0362AbuFarajIsbahani.Diyarat.Shamela0000725-ara1.completed",
+      "size_bytes": 169362,
+      "checksum_sha256": "e9479bbea72e490da704f258695f1b500282a313f3f1772dd0ded7fe2ad8fdbe",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0362AbuFarajIsbahani.Diyarat.JK010725-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0362AbuFarajIsbahani/0362AbuFarajIsbahani.Diyarat/0362AbuFarajIsbahani.Diyarat.JK010725-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0362/0362AbuFarajIsbahani.Diyarat.JK010725-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0362AbuFarajIsbahani/0362AbuFarajIsbahani.Diyarat/0362AbuFarajIsbahani.Diyarat.JK010725-ara1",
+      "size_bytes": 168677,
+      "checksum_sha256": "b37039a8f1bf25752a24cd96a050b07e1f29548bbeb3d1b61edd4e1fdf925481",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

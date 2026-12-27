@@ -1,0 +1,72 @@
+{
+  "id": "oir-004705",
+  "slug": "0771-taj-din-subki-tabaqat-shafiiyya-kubra",
+  "title": {
+    "canonical": "Tabaqat Shafiiyya Kubra",
+    "ar": "طبقات الشافعية الكبرى"
+  },
+  "author": {
+    "canonical": "al-Subki",
+    "ar": "السبكي"
+  },
+  "aliases": [],
+  "author_death_hijri": 771,
+  "author_death_ce": 1370,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0771TajDinSubki.TabaqatShaficiyyaKubra.Shamela0006739-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0771TajDinSubki/0771TajDinSubki.TabaqatShaficiyyaKubra/0771TajDinSubki.TabaqatShaficiyyaKubra.Shamela0006739-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0771/0771TajDinSubki.TabaqatShaficiyyaKubra.Shamela0006739-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0771TajDinSubki/0771TajDinSubki.TabaqatShaficiyyaKubra/0771TajDinSubki.TabaqatShaficiyyaKubra.Shamela0006739-ara1.mARkdown",
+      "size_bytes": 6527150,
+      "checksum_sha256": "08d91f34e89f00b25b6ce93f38e08213a081b0bc8479583c35f5e17a424d6765",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/4770823718 | د. محمود محمد الطناحي د. عبد الفتاح محمد الحلو | هجر للطباعة والنشر والتوزيع"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0771TajDinSubki.TabaqatShaficiyyaKubra.JK000914-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0771TajDinSubki/0771TajDinSubki.TabaqatShaficiyyaKubra/0771TajDinSubki.TabaqatShaficiyyaKubra.JK000914-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0771/0771TajDinSubki.TabaqatShaficiyyaKubra.JK000914-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0771TajDinSubki/0771TajDinSubki.TabaqatShaficiyyaKubra/0771TajDinSubki.TabaqatShaficiyyaKubra.JK000914-ara1.completed",
+      "size_bytes": 6530470,
+      "checksum_sha256": "56bb4d9f5a377e68f8c735cc497917794fe52c19f052d718ed892d755abb0d23",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. محمود محمد الطناحي د.عبد الفتاح محمد الحلو | 1413هـ | هجر للطباعة والنشر والتوزيع"
+    }
+  ]
+}

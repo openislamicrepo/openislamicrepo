@@ -1,0 +1,48 @@
+{
+  "id": "oir-006602",
+  "slug": "1258-mahdi-ahmad-ibn-husayn-majmu-rasail",
+  "title": {
+    "canonical": "Majmu Rasail",
+    "ar": "مجموع رسائل الإمام الشهيد المهدي أحمد بن الحسين عليه السلام"
+  },
+  "author": {
+    "canonical": "Mahdi Ahmad Ibn Husayn",
+    "ar": "الإمام الشهيد المهدي أحمد بن الحسين عليه السلام"
+  },
+  "aliases": [],
+  "author_death_hijri": 1258,
+  "author_death_ce": 1842,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1258MahdiAhmadIbnHusayn.MajmucRasail.Zaydiyya0000085-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1258MahdiAhmadIbnHusayn/1258MahdiAhmadIbnHusayn.MajmucRasail/1258MahdiAhmadIbnHusayn.MajmucRasail.Zaydiyya0000085-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1258/1258MahdiAhmadIbnHusayn.MajmucRasail.Zaydiyya0000085-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1258MahdiAhmadIbnHusayn/1258MahdiAhmadIbnHusayn.MajmucRasail/1258MahdiAhmadIbnHusayn.MajmucRasail.Zaydiyya0000085-ara1",
+      "size_bytes": 175637,
+      "checksum_sha256": "b1964baba64a74e6a92839becc83c4b1f4c54dc90ad7869dee5a529b9b37f8d9",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

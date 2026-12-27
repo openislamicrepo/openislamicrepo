@@ -1,0 +1,72 @@
+{
+  "id": "oir-005998",
+  "slug": "1031-abd-rauf-munawi-taysir-bi-sharh",
+  "title": {
+    "canonical": "Taysir Bi Sharh",
+    "ar": "التيسير بشرح الجامع الصغير"
+  },
+  "author": {
+    "canonical": "Abd Rauf Munawi",
+    "ar": "زين الدين محمد المدعو بعبد الرؤوف بن تاج العارفين بن علي بن زين العابدين الحدادي ثم المناوي القاهري"
+  },
+  "aliases": [],
+  "author_death_hijri": 1031,
+  "author_death_ce": 1622,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith-commentary",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1031CabdRaufMunawi.TaysirBiSharh.JK007006-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1031CabdRaufMunawi/1031CabdRaufMunawi.TaysirBiSharh/1031CabdRaufMunawi.TaysirBiSharh.JK007006-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1031/1031CabdRaufMunawi.TaysirBiSharh.JK007006-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1031CabdRaufMunawi/1031CabdRaufMunawi.TaysirBiSharh/1031CabdRaufMunawi.TaysirBiSharh.JK007006-ara1",
+      "size_bytes": 5301312,
+      "checksum_sha256": "6425fccb018f1dffe3fbb002b1b011fd61675233963e9aec59b467a131c3a62a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الرياض | 1408هـ - 1988م | مكتبة الإمام الشافعي"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1031CabdRaufMunawi.TaysirBiSharh.Shamela0005769-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1031CabdRaufMunawi/1031CabdRaufMunawi.TaysirBiSharh/1031CabdRaufMunawi.TaysirBiSharh.Shamela0005769-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1031/1031CabdRaufMunawi.TaysirBiSharh.Shamela0005769-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1031CabdRaufMunawi/1031CabdRaufMunawi.TaysirBiSharh/1031CabdRaufMunawi.TaysirBiSharh.Shamela0005769-ara1",
+      "size_bytes": 5139643,
+      "checksum_sha256": "02d9fa539c90ceaebf0185c4557bb15e2f04ff1f4dc0fe00c7513bc81755238b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مكتبة الإمام الشافعي - الرياض"
+    }
+  ]
+}

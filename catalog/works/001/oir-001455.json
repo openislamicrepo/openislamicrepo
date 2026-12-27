@@ -1,0 +1,73 @@
+{
+  "id": "oir-001455",
+  "slug": "0362-ibn-baraka-taaruf",
+  "title": {
+    "canonical": "Taaruf",
+    "ar": "كتاب التعارف لابن بركة غير محقق"
+  },
+  "author": {
+    "canonical": "Ibn Baraka",
+    "ar": "ابن بركة"
+  },
+  "aliases": [
+    "كتاب التعارف لابن بركة تحقيق؟؟"
+  ],
+  "author_death_hijri": 362,
+  "author_death_ce": 973,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0362IbnBaraka.Tacaruf.ShamIbadiyya0000214-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0362IbnBaraka/0362IbnBaraka.Tacaruf/0362IbnBaraka.Tacaruf.ShamIbadiyya0000214-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0362/0362IbnBaraka.Tacaruf.ShamIbadiyya0000214-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0362IbnBaraka/0362IbnBaraka.Tacaruf/0362IbnBaraka.Tacaruf.ShamIbadiyya0000214-ara1",
+      "size_bytes": 83833,
+      "checksum_sha256": "2a4cbac48434702909845c2a9faf29c3ed39561a2c2f9555ecaf33df43d829ce",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0362IbnBaraka.Tacaruf.ShamIbadiyya0000782-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0362IbnBaraka/0362IbnBaraka.Tacaruf/0362IbnBaraka.Tacaruf.ShamIbadiyya0000782-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0362/0362IbnBaraka.Tacaruf.ShamIbadiyya0000782-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0362IbnBaraka/0362IbnBaraka.Tacaruf/0362IbnBaraka.Tacaruf.ShamIbadiyya0000782-ara1",
+      "size_bytes": 187169,
+      "checksum_sha256": "ac998966368540dfbc8d56dda35b569f4b0722326f0ca0990efc93c9dfc96b03",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "؟؟"
+    }
+  ]
+}

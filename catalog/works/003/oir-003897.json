@@ -1,0 +1,48 @@
+{
+  "id": "oir-003897",
+  "slug": "0680-ibn-sabuni-ahadith-muntaqat-arbaun",
+  "title": {
+    "canonical": "Ahadith Muntaqat Arbaun",
+    "ar": "الأحاديث المنتقاة الأربعون للصابوني"
+  },
+  "author": {
+    "canonical": "al-Sabuni",
+    "ar": "الصابوني"
+  },
+  "aliases": [],
+  "author_death_hijri": 680,
+  "author_death_ce": 1281,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0680IbnSabuni.AhadithMuntaqatArbacun.ShamAY0032746-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0680IbnSabuni/0680IbnSabuni.AhadithMuntaqatArbacun/0680IbnSabuni.AhadithMuntaqatArbacun.ShamAY0032746-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0680/0680IbnSabuni.AhadithMuntaqatArbacun.ShamAY0032746-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0680IbnSabuni/0680IbnSabuni.AhadithMuntaqatArbacun/0680IbnSabuni.AhadithMuntaqatArbacun.ShamAY0032746-ara1",
+      "size_bytes": 84029,
+      "checksum_sha256": "cf43ebe342dc5f25315d16f048797836e28a05a6e8198876720f09281f34497f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "oir-000945",
+  "slug": "0300-hubaysh-ibn-hasan-jalinus-fi-amal-tashrih",
+  "title": {
+    "canonical": "Jalinus Fi Amal Tashrih",
+    "ar": "كتاب جالينوس في عمل التشريح"
+  },
+  "author": {
+    "canonical": "Hubaysh ibn al-Hasan",
+    "ar": "حبيش بن الحسن"
+  },
+  "aliases": [],
+  "author_death_hijri": 300,
+  "author_death_ce": 913,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "science",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0300HubayshIbnHasan.JalinusFiCamalTashrih.GRAR000046-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0300HubayshIbnHasan/0300HubayshIbnHasan.JalinusFiCamalTashrih/0300HubayshIbnHasan.JalinusFiCamalTashrih.GRAR000046-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0300/0300HubayshIbnHasan.JalinusFiCamalTashrih.GRAR000046-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0300HubayshIbnHasan/0300HubayshIbnHasan.JalinusFiCamalTashrih/0300HubayshIbnHasan.JalinusFiCamalTashrih.GRAR000046-ara1",
+      "size_bytes": 704419,
+      "checksum_sha256": "9c0a30964d7a87539b8b39993e92808f19f52a501cdd425ef18f433fdaf8da30",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/872332799"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0300HubayshIbnHasan.JalinusFiCamalTashrih.GRAR000045-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0300HubayshIbnHasan/0300HubayshIbnHasan.JalinusFiCamalTashrih/0300HubayshIbnHasan.JalinusFiCamalTashrih.GRAR000045-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0300/0300HubayshIbnHasan.JalinusFiCamalTashrih.GRAR000045-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0300HubayshIbnHasan/0300HubayshIbnHasan.JalinusFiCamalTashrih/0300HubayshIbnHasan.JalinusFiCamalTashrih.GRAR000045-ara1",
+      "size_bytes": 39963,
+      "checksum_sha256": "eaecc5f7055fa72b46c253e3244820d627ab9de4d2d5cd1c5f6bf353807be9b9",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://www.graeco-arabic-studies.org/single-text/text/simon-36.html | http://www.worldcat.org/oclc/872332799"
+    }
+  ]
+}

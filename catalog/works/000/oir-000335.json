@@ -1,0 +1,72 @@
+{
+  "id": "oir-000335",
+  "slug": "0216-ibn-qurayb-asmai-fuhulat-shuara",
+  "title": {
+    "canonical": "Fuhulat Shuara",
+    "ar": "فحولة الشعراء"
+  },
+  "author": {
+    "canonical": "al-Asmai",
+    "ar": "الأصمعي"
+  },
+  "aliases": [],
+  "author_death_hijri": 216,
+  "author_death_ce": 831,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0216IbnQuraybAsmaci.FuhulatShucara.Shamela0001597-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0216IbnQuraybAsmaci/0216IbnQuraybAsmaci.FuhulatShucara/0216IbnQuraybAsmaci.FuhulatShucara.Shamela0001597-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0216/0216IbnQuraybAsmaci.FuhulatShucara.Shamela0001597-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0216IbnQuraybAsmaci/0216IbnQuraybAsmaci.FuhulatShucara/0216IbnQuraybAsmaci.FuhulatShucara.Shamela0001597-ara1.mARkdown",
+      "size_bytes": 26195,
+      "checksum_sha256": "c35028b225daba9c5abb59a984cb570623d0e6a08819f71cd3588473a41cf09c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/145082497 | المستشرق ش. توري | دار الكتاب الجديد، بيروت - لبنان"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0216IbnQuraybAsmaci.FuhulatShucara.ShamAY0034501-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0216IbnQuraybAsmaci/0216IbnQuraybAsmaci.FuhulatShucara/0216IbnQuraybAsmaci.FuhulatShucara.ShamAY0034501-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0216/0216IbnQuraybAsmaci.FuhulatShucara.ShamAY0034501-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0216IbnQuraybAsmaci/0216IbnQuraybAsmaci.FuhulatShucara/0216IbnQuraybAsmaci.FuhulatShucara.ShamAY0034501-ara1",
+      "size_bytes": 147549,
+      "checksum_sha256": "283ea667fb64c985aedcfe8d27acd8a0ff0d8e86da82ffe7d5767fdf1c76f5df",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الدكتور جميل عبد الله عويضة"
+    }
+  ]
+}

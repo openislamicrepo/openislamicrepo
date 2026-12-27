@@ -1,0 +1,48 @@
+{
+  "id": "oir-001079",
+  "slug": "0316-ibn-khuraym-hadith",
+  "title": {
+    "canonical": "Hadith",
+    "ar": "من حديث أبي بكر محمد بن خريم عن هشام بن عمار عن مالك بن أنس"
+  },
+  "author": {
+    "canonical": "Ibn Khuraym",
+    "ar": "أبو بكر محمد بن خريم بن محمد بن عبد الملك بن مروان العقيلي"
+  },
+  "aliases": [],
+  "author_death_hijri": 316,
+  "author_death_ce": 928,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0316IbnKhuraym.Hadith.ShamAY0032896-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0316IbnKhuraym/0316IbnKhuraym.Hadith/0316IbnKhuraym.Hadith.ShamAY0032896-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0316/0316IbnKhuraym.Hadith.ShamAY0032896-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0316IbnKhuraym/0316IbnKhuraym.Hadith/0316IbnKhuraym.Hadith.ShamAY0032896-ara1",
+      "size_bytes": 21461,
+      "checksum_sha256": "1f63ebf230179996f053573e3cdba70cc5680eeaf728e30e4d2451154903ca67",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

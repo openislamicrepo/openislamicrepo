@@ -1,0 +1,74 @@
+{
+  "id": "oir-000252",
+  "slug": "0189-muhammad-shaybani-athar",
+  "title": {
+    "canonical": "Athar",
+    "ar": "الآثار لمحمد ابن الحسن"
+  },
+  "author": {
+    "canonical": "Muhammad ibn al-Hasan al-Shaybani",
+    "ar": "محمد بن الحسن الشيباني",
+    "tr": "İmam Muhammed b. Hasan eş-Şeybânî"
+  },
+  "aliases": [
+    "الآثار لمحمد بن الحسن"
+  ],
+  "author_death_hijri": 189,
+  "author_death_ce": 805,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0189MuhammadShaybani.Athar.JK011277-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0189MuhammadShaybani/0189MuhammadShaybani.Athar/0189MuhammadShaybani.Athar.JK011277-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0189/0189MuhammadShaybani.Athar.JK011277-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0189MuhammadShaybani/0189MuhammadShaybani.Athar/0189MuhammadShaybani.Athar.JK011277-ara1",
+      "size_bytes": 148167,
+      "checksum_sha256": "63e1c5fbdc78dcf6a4e56590ba111f47aa117a42c47fbc4717e80908d939cca3",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0189MuhammadShaybani.Athar.Shamela0001332-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0189MuhammadShaybani/0189MuhammadShaybani.Athar/0189MuhammadShaybani.Athar.Shamela0001332-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0189/0189MuhammadShaybani.Athar.Shamela0001332-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0189MuhammadShaybani/0189MuhammadShaybani.Athar/0189MuhammadShaybani.Athar.Shamela0001332-ara1",
+      "size_bytes": 145814,
+      "checksum_sha256": "bf40f12f699213db25bb916b17908e50847d2294b54957d0a3d6cc3d029562ee",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أبو الوفا الأفغاني | دار الكتب العلمية، بيروت - لبنان"
+    }
+  ]
+}

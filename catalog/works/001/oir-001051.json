@@ -1,0 +1,49 @@
+{
+  "id": "oir-001051",
+  "slug": "0311-laghda-isfahani-bilad-arab",
+  "title": {
+    "canonical": "Bilad Arab",
+    "ar": "بلاد العرب"
+  },
+  "author": {
+    "canonical": "Laghda Isfahani",
+    "ar": "حسن بن عبد الله الأصفهاني"
+  },
+  "aliases": [],
+  "author_death_hijri": 311,
+  "author_death_ce": 923,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0311LaghdaIsfahani.BiladCarab.Masaha004355-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0311LaghdaIsfahani/0311LaghdaIsfahani.BiladCarab/0311LaghdaIsfahani.BiladCarab.Masaha004355-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0311/0311LaghdaIsfahani.BiladCarab.Masaha004355-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0311LaghdaIsfahani/0311LaghdaIsfahani.BiladCarab/0311LaghdaIsfahani.BiladCarab.Masaha004355-ara1",
+      "size_bytes": 233618,
+      "checksum_sha256": "348cbd0d282b0ab9f8f647eb44f2f72c7eada9b7020b613ad57636478824bd5b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دار اليمامة للبحث والترجمة والنشر"
+    }
+  ]
+}

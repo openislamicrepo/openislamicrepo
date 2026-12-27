@@ -1,0 +1,48 @@
+{
+  "id": "oir-004504",
+  "slug": "0749-ibn-dimyati-hadith",
+  "title": {
+    "canonical": "Hadith",
+    "ar": "من حديث أحمد بن أيبك الحسامي الدمياطي عن شيوخه"
+  },
+  "author": {
+    "canonical": "Ibn Dimyati",
+    "ar": "ابن الدمياطي"
+  },
+  "aliases": [],
+  "author_death_hijri": 749,
+  "author_death_ce": 1348,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0749IbnDimyati.Hadith.ShamAY0032872-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0749IbnDimyati/0749IbnDimyati.Hadith/0749IbnDimyati.Hadith.ShamAY0032872-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0749/0749IbnDimyati.Hadith.ShamAY0032872-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0749IbnDimyati/0749IbnDimyati.Hadith/0749IbnDimyati.Hadith.ShamAY0032872-ara1",
+      "size_bytes": 56295,
+      "checksum_sha256": "79f1dbfbe1e5145ce5ca7ebb5b4696d2fcb52f05f0d162af8bb3e9b56252a5ac",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

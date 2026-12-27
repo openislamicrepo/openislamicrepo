@@ -1,0 +1,74 @@
+{
+  "id": "oir-002037",
+  "slug": "0423-abu-qasim-hurfi-fawaid",
+  "title": {
+    "canonical": "Fawaid",
+    "ar": "الكتاب: فوائد أبي القاسم الحرفي"
+  },
+  "author": {
+    "canonical": "Abu Qasim Hurfi",
+    "ar": "عبد الرحمن بن عبيد الله بن عبد الله ابن محمد، أبو القاسم الحربي الحرفي"
+  },
+  "aliases": [
+    "الجزء الأول من الفوائد الصحاح والغرائب والأفراد"
+  ],
+  "author_death_hijri": 423,
+  "author_death_ce": 1032,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0423AbuQasimHurfi.Fawaid.Shamela0026533-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0423AbuQasimHurfi/0423AbuQasimHurfi.Fawaid/0423AbuQasimHurfi.Fawaid.Shamela0026533-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0423/0423AbuQasimHurfi.Fawaid.Shamela0026533-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0423AbuQasimHurfi/0423AbuQasimHurfi.Fawaid/0423AbuQasimHurfi.Fawaid.Shamela0026533-ara1",
+      "size_bytes": 47760,
+      "checksum_sha256": "66b8077adf6497ad2f724852fe7245a9526efd586294340b019d52a87110b064",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أبو عبد الله حمزة الجزائري | الدار الأثرية [ضمن مجموع أبي القاسم الحرفي]"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0423AbuQasimHurfi.Fawaid.Shamela0026584-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0423AbuQasimHurfi/0423AbuQasimHurfi.Fawaid/0423AbuQasimHurfi.Fawaid.Shamela0026584-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0423/0423AbuQasimHurfi.Fawaid.Shamela0026584-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0423AbuQasimHurfi/0423AbuQasimHurfi.Fawaid/0423AbuQasimHurfi.Fawaid.Shamela0026584-ara1",
+      "size_bytes": 69556,
+      "checksum_sha256": "3dcfb160a1d6182272edab76e81172cc868b42b11b4ec07519f9cf9f1d32e0ff",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أبو عبد الله حمزة الجزائري | الدار الأثرية [ضمن مجموع أبي القاسم الحرفي]"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "oir-003088",
+  "slug": "0576-abu-tahir-silafi-ahadith-shaykh-khujani",
+  "title": {
+    "canonical": "Ahadith Shaykh Khujani",
+    "ar": "الجزء فيه أحاديث منتخبة من أجزاء الشيخ أبي منصور أحمد بن نصر الخوجاني المذكر"
+  },
+  "author": {
+    "canonical": "Abu Tahir al-Silafi",
+    "ar": "أبو طاهر السلفي"
+  },
+  "aliases": [],
+  "author_death_hijri": 576,
+  "author_death_ce": 1180,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0576AbuTahirSilafi.AhadithShaykhKhujani.Shamela0001093-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0576AbuTahirSilafi/0576AbuTahirSilafi.AhadithShaykhKhujani/0576AbuTahirSilafi.AhadithShaykhKhujani.Shamela0001093-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0576/0576AbuTahirSilafi.AhadithShaykhKhujani.Shamela0001093-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0576AbuTahirSilafi/0576AbuTahirSilafi.AhadithShaykhKhujani/0576AbuTahirSilafi.AhadithShaykhKhujani.Shamela0001093-ara1",
+      "size_bytes": 31619,
+      "checksum_sha256": "a8bee213f211edcb0bc2748507ed0d8d6db7559fc89ff35558efb7f9c12f1e26",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أبو عبد الأعلى خالد بن محمد بن عثمان | الفاروق الحديثة للطباعة والنشر [طبع ضمن مجموع فيه ستة أجزاء حديثية]"
+    }
+  ]
+}

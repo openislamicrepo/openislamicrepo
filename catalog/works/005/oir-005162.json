@@ -1,0 +1,48 @@
+{
+  "id": "oir-005162",
+  "slug": "0850-aqam-tafsir",
+  "title": {
+    "canonical": "Tafsir",
+    "ar": "تفسير الأعقم"
+  },
+  "author": {
+    "canonical": "Aqam",
+    "ar": "الأعقم"
+  },
+  "aliases": [],
+  "author_death_hijri": 850,
+  "author_death_ce": 1446,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tafsir",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0850Acqam.Tafsir.Tafsir05047-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0850Acqam/0850Acqam.Tafsir/0850Acqam.Tafsir.Tafsir05047-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0850/0850Acqam.Tafsir.Tafsir05047-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0850Acqam/0850Acqam.Tafsir/0850Acqam.Tafsir.Tafsir05047-ara1",
+      "size_bytes": 3155138,
+      "checksum_sha256": "16b0949cc1642f9adc3e1751bdc60438dcd1b3fdafa0efd11d8e32943d5a87f3",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "id": "oir-002186",
+  "slug": "0436-sharif-murtada-tanzih-anbiya",
+  "title": {
+    "canonical": "Tanzih Anbiya",
+    "ar": "تنزيه الأنبياء عليهم السلام"
+  },
+  "author": {
+    "canonical": "al-Sharif al-Murtada",
+    "ar": "الشريف المرتضى"
+  },
+  "aliases": [
+    "تنزيه الأنبياء"
+  ],
+  "author_death_hijri": 436,
+  "author_death_ce": 1045,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "sira",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0436SharifMurtada.TanzihAnbiya.Masaha004743-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0436SharifMurtada/0436SharifMurtada.TanzihAnbiya/0436SharifMurtada.TanzihAnbiya.Masaha004743-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0436/0436SharifMurtada.TanzihAnbiya.Masaha004743-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0436SharifMurtada/0436SharifMurtada.TanzihAnbiya/0436SharifMurtada.TanzihAnbiya.Masaha004743-ara1",
+      "size_bytes": 496567,
+      "checksum_sha256": "d45a5ff0f8b1d7a20ca5a5388423664db0250b732a0a190d89df5cb5afbd279f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دار الشريف الرضي"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0436SharifMurtada.TanzihAnbiya.Rafed0001746-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0436SharifMurtada/0436SharifMurtada.TanzihAnbiya/0436SharifMurtada.TanzihAnbiya.Rafed0001746-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0436/0436SharifMurtada.TanzihAnbiya.Rafed0001746-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0436SharifMurtada/0436SharifMurtada.TanzihAnbiya/0436SharifMurtada.TanzihAnbiya.Rafed0001746-ara1",
+      "size_bytes": 528354,
+      "checksum_sha256": "c84657996c2738bee8b212ff9dd6c96d88e4753acd6352c102775e3ad3dcc3ed",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "1"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0436SharifMurtada.TanzihAnbiya.Shia003689-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0436SharifMurtada/0436SharifMurtada.TanzihAnbiya/0436SharifMurtada.TanzihAnbiya.Shia003689-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0436/0436SharifMurtada.TanzihAnbiya.Shia003689-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0436SharifMurtada/0436SharifMurtada.TanzihAnbiya/0436SharifMurtada.TanzihAnbiya.Shia003689-ara1",
+      "size_bytes": 561720,
+      "checksum_sha256": "e68f86bfe8026fbde4ab421f55dae220c616234778d1251d2e97cc399973d49b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "1409 - 1989 م"
+    }
+  ]
+}

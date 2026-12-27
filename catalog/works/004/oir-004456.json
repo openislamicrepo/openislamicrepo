@@ -1,0 +1,50 @@
+{
+  "id": "oir-004456",
+  "slug": "0748-dhahabi-manzumat-tabaqat-huffaz",
+  "title": {
+    "canonical": "Manzumat Tabaqat Huffaz",
+    "ar": "طبقات الحفاظ وأسماء المدلسين للذهبي"
+  },
+  "author": {
+    "canonical": "Shams al-Din al-Dhahabi",
+    "ar": "شمس الدين الذهبي",
+    "tr": "Şemseddin ez-Zehebî"
+  },
+  "aliases": [],
+  "author_death_hijri": 748,
+  "author_death_ce": 1348,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0748Dhahabi.ManzumatTabaqatHuffaz.ShamAY0034579-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0748Dhahabi/0748Dhahabi.ManzumatTabaqatHuffaz/0748Dhahabi.ManzumatTabaqatHuffaz.ShamAY0034579-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0748/0748Dhahabi.ManzumatTabaqatHuffaz.ShamAY0034579-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0748Dhahabi/0748Dhahabi.ManzumatTabaqatHuffaz/0748Dhahabi.ManzumatTabaqatHuffaz.ShamAY0034579-ara1",
+      "size_bytes": 9820,
+      "checksum_sha256": "329da3380e6a65241bc404000278500cc853ad8081cf4ccae18875c239362d96",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد زياد بن عمر التكله | الأولى 1421 ه - 2000 م | دار البشائر الإسلامية [ضمن سلسلة لقاء العشر الأواخر (133)]"
+    }
+  ]
+}

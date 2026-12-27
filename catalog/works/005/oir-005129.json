@@ -1,0 +1,72 @@
+{
+  "id": "oir-005129",
+  "slug": "0843-ibn-khatib-nasiriyya-durr-muntakhab",
+  "title": {
+    "canonical": "Durr Muntakhab",
+    "ar": "الدر المنتخب في تكملة تأريخ حلب"
+  },
+  "author": {
+    "canonical": "Ibn Khatib al-Nasiriyya",
+    "ar": "ابن خطيب الناصري"
+  },
+  "aliases": [],
+  "author_death_hijri": 843,
+  "author_death_ce": 1439,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0843IbnKhatibNasiriyya.DurrMuntakhab.MMS00008-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0843IbnKhatibNasiriyya/0843IbnKhatibNasiriyya.DurrMuntakhab/0843IbnKhatibNasiriyya.DurrMuntakhab.MMS00008-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0843/0843IbnKhatibNasiriyya.DurrMuntakhab.MMS00008-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0843IbnKhatibNasiriyya/0843IbnKhatibNasiriyya.DurrMuntakhab/0843IbnKhatibNasiriyya.DurrMuntakhab.MMS00008-ara1.completed",
+      "size_bytes": 4292596,
+      "checksum_sha256": "fe9f3438d68293e7362ab3da26e74c77dec438ba8e10cb2f92cd494287d6d8f0",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "Aḥmad Fawzī al-Hayb | Muʾassasat ʿAbd al-ʿAzīz Saʿūd al-Babṭīn al-thaqāfīya"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0843IbnKhatibNasiriyya.DurrMuntakhab.Kraken22021606122503-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0843IbnKhatibNasiriyya/0843IbnKhatibNasiriyya.DurrMuntakhab/0843IbnKhatibNasiriyya.DurrMuntakhab.Kraken22021606122503-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0843/0843IbnKhatibNasiriyya.DurrMuntakhab.Kraken22021606122503-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0843IbnKhatibNasiriyya/0843IbnKhatibNasiriyya.DurrMuntakhab/0843IbnKhatibNasiriyya.DurrMuntakhab.Kraken22021606122503-ara1",
+      "size_bytes": 6361229,
+      "checksum_sha256": "866c5bc0470262e5a4bc125f71d146707e5b354b4164c1be2685e00835cddaf8",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "uncorrected_ocr": true
+    }
+  ]
+}

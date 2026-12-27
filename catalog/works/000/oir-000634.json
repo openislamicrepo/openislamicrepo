@@ -1,0 +1,49 @@
+{
+  "id": "oir-000634",
+  "slug": "0262-ibn-matar-wasiti-hadith",
+  "title": {
+    "canonical": "Hadith",
+    "ar": "حديث بشر بن مطر"
+  },
+  "author": {
+    "canonical": "Ibn Matar Wasiti",
+    "ar": "بشر بن مطر بن ثابت أبو أحمد الدقاق الواسطي"
+  },
+  "aliases": [],
+  "author_death_hijri": 262,
+  "author_death_ce": 876,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0262IbnMatarWasiti.Hadith.Shamela0029709-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0262IbnMatarWasiti/0262IbnMatarWasiti.Hadith/0262IbnMatarWasiti.Hadith.Shamela0029709-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0262/0262IbnMatarWasiti.Hadith.Shamela0029709-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0262IbnMatarWasiti/0262IbnMatarWasiti.Hadith/0262IbnMatarWasiti.Hadith.Shamela0029709-ara1",
+      "size_bytes": 20705,
+      "checksum_sha256": "17566699b917ec8be13bbaf5c3c0d2df3b8f2b327f76ef8ba22686231dab4f74",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مخطوط نشر في برنامج جوامع الكلم المجاني التابع لموقع الشبكة الإسلامية"
+    }
+  ]
+}

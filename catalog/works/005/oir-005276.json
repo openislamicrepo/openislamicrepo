@@ -1,0 +1,49 @@
+{
+  "id": "oir-005276",
+  "slug": "0863-shams-din-balatunusi-bughyat-talibin",
+  "title": {
+    "canonical": "Bughyat Talibin",
+    "ar": "بغيت الطالبين وخلاصت منهاج العابدين"
+  },
+  "author": {
+    "canonical": "Muhammad ibn Abd Allah al-Balatunusi",
+    "ar": "محمد بن عبد الله البلاطنسي"
+  },
+  "aliases": [],
+  "author_death_hijri": 863,
+  "author_death_ce": 1459,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0863ShamsDinBalatunusi.BughyatTalibin.AOCP20251104108-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0863ShamsDinBalatunusi/0863ShamsDinBalatunusi.BughyatTalibin/0863ShamsDinBalatunusi.BughyatTalibin.AOCP20251104108-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0863/0863ShamsDinBalatunusi.BughyatTalibin.AOCP20251104108-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0863ShamsDinBalatunusi/0863ShamsDinBalatunusi.BughyatTalibin/0863ShamsDinBalatunusi.BughyatTalibin.AOCP20251104108-ara1",
+      "size_bytes": 97425,
+      "checksum_sha256": "49fd61e19df5bfcaa0b8f123ced66eef89a3862d0adfe8ea7fd0c19dc799f5c8",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "uncorrected_ocr": true
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "oir-005975",
+  "slug": "1029-qasim-ibn-muhammad-imam-tahdhir",
+  "title": {
+    "canonical": "Tahdhir",
+    "ar": "التحذير من المعاونة على الفتن"
+  },
+  "author": {
+    "canonical": "al-Mansur bi-Allah al-Qasim",
+    "ar": "المنصور بالله القاسم"
+  },
+  "aliases": [],
+  "author_death_hijri": 1029,
+  "author_death_ce": 1620,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1029QasimIbnMuhammadImam.Tahdhir.Zaydiyya0000330BK1-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1029QasimIbnMuhammadImam/1029QasimIbnMuhammadImam.Tahdhir/1029QasimIbnMuhammadImam.Tahdhir.Zaydiyya0000330BK1-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1029/1029QasimIbnMuhammadImam.Tahdhir.Zaydiyya0000330BK1-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1029QasimIbnMuhammadImam/1029QasimIbnMuhammadImam.Tahdhir/1029QasimIbnMuhammadImam.Tahdhir.Zaydiyya0000330BK1-ara1",
+      "size_bytes": 132992,
+      "checksum_sha256": "dc73115bf9127face33b70619b79c8663540f71798a45b1981dc418b54dd1109",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1029QasimIbnMuhammadImam.Tahdhir.Zaydiyya0000079BK2-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1029QasimIbnMuhammadImam/1029QasimIbnMuhammadImam.Tahdhir/1029QasimIbnMuhammadImam.Tahdhir.Zaydiyya0000079BK2-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1029/1029QasimIbnMuhammadImam.Tahdhir.Zaydiyya0000079BK2-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1029QasimIbnMuhammadImam/1029QasimIbnMuhammadImam.Tahdhir/1029QasimIbnMuhammadImam.Tahdhir.Zaydiyya0000079BK2-ara1",
+      "size_bytes": 137558,
+      "checksum_sha256": "87f06b3d4c25eb80aa603c5ccf727f3e28efbf1fc6560de285cbb95561b07404",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

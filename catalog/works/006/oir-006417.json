@@ -1,0 +1,72 @@
+{
+  "id": "oir-006417",
+  "slug": "1205-murtada-zabidi-bulghat-arib",
+  "title": {
+    "canonical": "Bulghat Arib",
+    "ar": "بلغة الأريب في مصطلح آثار الحبيب"
+  },
+  "author": {
+    "canonical": "Murtada Zabidi",
+    "ar": "الزبيدي، مرتضى"
+  },
+  "aliases": [],
+  "author_death_hijri": 1205,
+  "author_death_ce": 1791,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1205MurtadaZabidi.BulghatArib.JK000994-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1205MurtadaZabidi/1205MurtadaZabidi.BulghatArib/1205MurtadaZabidi.BulghatArib.JK000994-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1205/1205MurtadaZabidi.BulghatArib.JK000994-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1205MurtadaZabidi/1205MurtadaZabidi.BulghatArib/1205MurtadaZabidi.BulghatArib.JK000994-ara1",
+      "size_bytes": 25047,
+      "checksum_sha256": "2dcf274788b64030f05b4429ccdd58f54fec479999b092e8e82fdd19f2fc403e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الفتاح أبو غدة | حلب | 1408هـ | مكتب المطبوعات الإسلامية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1205MurtadaZabidi.BulghatArib.Shamela0005980-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1205MurtadaZabidi/1205MurtadaZabidi.BulghatArib/1205MurtadaZabidi.BulghatArib.Shamela0005980-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1205/1205MurtadaZabidi.BulghatArib.Shamela0005980-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1205MurtadaZabidi/1205MurtadaZabidi.BulghatArib/1205MurtadaZabidi.BulghatArib.Shamela0005980-ara1",
+      "size_bytes": 25175,
+      "checksum_sha256": "192f75f76ec62396380d4fad150b5a4b8bca366a56cb84374e1459aeb6bc8a53",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الفتاح أبو غدة | مكتب المطبوعات الإسلامية - حلب"
+    }
+  ]
+}

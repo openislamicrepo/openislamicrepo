@@ -1,0 +1,48 @@
+{
+  "id": "oir-002613",
+  "slug": "0488-abu-fadl-ibn-khayrun-fawaid-awali",
+  "title": {
+    "canonical": "Fawaid Awali",
+    "ar": "الجزء الأول من الفوائد العوالي والأحاديث الغرائب لابن خيرون"
+  },
+  "author": {
+    "canonical": "Abu Fadl Ibn Khayrun",
+    "ar": "أبو الفضل بن خيرون"
+  },
+  "aliases": [],
+  "author_death_hijri": 488,
+  "author_death_ce": 1095,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0488AbuFadlIbnKhayrun.FawaidCawali.ShamAY0032946-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0488AbuFadlIbnKhayrun/0488AbuFadlIbnKhayrun.FawaidCawali/0488AbuFadlIbnKhayrun.FawaidCawali.ShamAY0032946-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0488/0488AbuFadlIbnKhayrun.FawaidCawali.ShamAY0032946-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0488AbuFadlIbnKhayrun/0488AbuFadlIbnKhayrun.FawaidCawali/0488AbuFadlIbnKhayrun.FawaidCawali.ShamAY0032946-ara1",
+      "size_bytes": 133460,
+      "checksum_sha256": "18ac9dbce45002fc621326ada4c4b674190c41bbc12edce1a3749e726008b0e0",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

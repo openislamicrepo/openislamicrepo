@@ -1,0 +1,72 @@
+{
+  "id": "oir-001674",
+  "slug": "0385-daraqutni-ruyat",
+  "title": {
+    "canonical": "Ruyat",
+    "ar": "رؤية الله"
+  },
+  "author": {
+    "canonical": "al-Daraqutni",
+    "ar": "الدارقطني"
+  },
+  "aliases": [],
+  "author_death_hijri": 385,
+  "author_death_ce": 995,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0385Daraqutni.Ruyat.Shamela0021794-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0385Daraqutni/0385Daraqutni.Ruyat/0385Daraqutni.Ruyat.Shamela0021794-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0385/0385Daraqutni.Ruyat.Shamela0021794-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0385Daraqutni/0385Daraqutni.Ruyat/0385Daraqutni.Ruyat.Shamela0021794-ara1.completed",
+      "size_bytes": 306520,
+      "checksum_sha256": "bd435a53ce6ac37e8695891b86ead6d338c283970bbe00700b29f21f33c7facd",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/31512770 | سنة 1411 هـ. | مكتبة المنار، الزرقاء - الأردن"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0385Daraqutni.Ruyat.JK000604-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0385Daraqutni/0385Daraqutni.Ruyat/0385Daraqutni.Ruyat.JK000604-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0385/0385Daraqutni.Ruyat.JK000604-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0385Daraqutni/0385Daraqutni.Ruyat/0385Daraqutni.Ruyat.JK000604-ara1",
+      "size_bytes": 289772,
+      "checksum_sha256": "9518ba3adc680605051334a4c22a359b9b3d2422a87c267289121435b351982f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مبروك إسماعيل مبروك | القاهرة | مكتبة القرآن"
+    }
+  ]
+}

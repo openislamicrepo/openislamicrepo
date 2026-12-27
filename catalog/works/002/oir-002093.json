@@ -1,0 +1,49 @@
+{
+  "id": "oir-002093",
+  "slug": "0428-ibn-sina-urjuza-fi-tibb",
+  "title": {
+    "canonical": "Urjuza Fi Tibb",
+    "ar": "الأرجوزة في الطب"
+  },
+  "author": {
+    "canonical": "Abu Ali ibn Sina",
+    "ar": "أبو علي ابن سينا",
+    "tr": "İbn Sînâ"
+  },
+  "aliases": [],
+  "author_death_hijri": 428,
+  "author_death_ce": 1037,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "science",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0428IbnSina.UrjuzaFiTibb.ALCorpus00025-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0428IbnSina/0428IbnSina.UrjuzaFiTibb/0428IbnSina.UrjuzaFiTibb.ALCorpus00025-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0428/0428IbnSina.UrjuzaFiTibb.ALCorpus00025-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0428IbnSina/0428IbnSina.UrjuzaFiTibb/0428IbnSina.UrjuzaFiTibb.ALCorpus00025-ara1",
+      "size_bytes": 141906,
+      "checksum_sha256": "efc647c75c32e6079ed1ccf2732ebee094c96b6a05052f1ce6e9ba4b558f4e0a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

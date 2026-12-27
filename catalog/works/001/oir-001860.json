@@ -1,0 +1,50 @@
+{
+  "id": "oir-001860",
+  "slug": "0405-hakim-naysaburi-fadail-fatima",
+  "title": {
+    "canonical": "Fadail Fatima",
+    "ar": "فضائل فاطمة الزهراء"
+  },
+  "author": {
+    "canonical": "al-Hakim al-Naysaburi",
+    "ar": "الحاكم النيسابوري",
+    "tr": "Hâkim en-Nîsâbûrî"
+  },
+  "aliases": [],
+  "author_death_hijri": 405,
+  "author_death_ce": 1014,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0405HakimNaysaburi.FadailFatima.ShamAY0033603-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0405HakimNaysaburi/0405HakimNaysaburi.FadailFatima/0405HakimNaysaburi.FadailFatima.ShamAY0033603-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0405/0405HakimNaysaburi.FadailFatima.ShamAY0033603-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0405HakimNaysaburi/0405HakimNaysaburi.FadailFatima/0405HakimNaysaburi.FadailFatima.ShamAY0033603-ara1",
+      "size_bytes": 256824,
+      "checksum_sha256": "00c94ec8481a689001fd4564e8bc560c721eb1ec788f701b04c344b2cdeb9034",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "علي رضا بن عبد الله بن علي رضا | الأولى، 1429 ه | دار الفرقان - القاهرة"
+    }
+  ]
+}

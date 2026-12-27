@@ -1,0 +1,74 @@
+{
+  "id": "oir-005951",
+  "slug": "1014-zayn-din-tablawi-shama-mudiyya",
+  "title": {
+    "canonical": "Shama Mudiyya",
+    "ar": "الشمعة المضية"
+  },
+  "author": {
+    "canonical": "Zayn Din Tablawi",
+    "ar": "أبو السعد زين الدين منصور بن أبي النصر بن محمد الطبلاوي"
+  },
+  "aliases": [
+    "كتاب الشمعة المضية بنشر قراءات السبعة المرضية"
+  ],
+  "author_death_hijri": 1014,
+  "author_death_ce": 1605,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "ulum-al-quran",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1014ZaynDinTablawi.ShamcaMudiyya.JK009144-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1014ZaynDinTablawi/1014ZaynDinTablawi.ShamcaMudiyya/1014ZaynDinTablawi.ShamcaMudiyya.JK009144-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1014/1014ZaynDinTablawi.ShamcaMudiyya.JK009144-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1014ZaynDinTablawi/1014ZaynDinTablawi.ShamcaMudiyya/1014ZaynDinTablawi.ShamcaMudiyya.JK009144-ara1",
+      "size_bytes": 974758,
+      "checksum_sha256": "9b2ca71497f138f4cdfbd4ed01643b02c18cecf1e65bbdd46db63db5b5afa444",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. علي سيد أحمد جعفر | السعودية / الرياض | 1423هـ - 2003م | مكتبة الرشد"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1014ZaynDinTablawi.ShamcaMudiyya.Shamela0005555-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1014ZaynDinTablawi/1014ZaynDinTablawi.ShamcaMudiyya/1014ZaynDinTablawi.ShamcaMudiyya.Shamela0005555-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1014/1014ZaynDinTablawi.ShamcaMudiyya.Shamela0005555-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1014ZaynDinTablawi/1014ZaynDinTablawi.ShamcaMudiyya/1014ZaynDinTablawi.ShamcaMudiyya.Shamela0005555-ara1",
+      "size_bytes": 847009,
+      "checksum_sha256": "e433a91d6f7d0b48a8614bd86f52b06242c3ee53777243696935192c946ad02b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. علي سيد أحمد جعفر | مكتبة الرشد - السعودية / الرياض"
+    }
+  ]
+}

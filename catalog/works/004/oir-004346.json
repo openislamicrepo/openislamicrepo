@@ -1,0 +1,49 @@
+{
+  "id": "oir-004346",
+  "slug": "0733-shuja-din-turkistani-sharh-aqida-tahawiyya",
+  "title": {
+    "canonical": "Sharh Aqida Tahawiyya"
+  },
+  "author": {
+    "canonical": "Shuja al-Din al-Turkistani",
+    "ar": "شجاع الدين التركستاني"
+  },
+  "aliases": [],
+  "author_death_hijri": 733,
+  "author_death_ce": 1333,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0733ShujacDinTurkistani.SharhCaqidaTahawiyya.Kraken22021606122501-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0733ShujacDinTurkistani/0733ShujacDinTurkistani.SharhCaqidaTahawiyya/0733ShujacDinTurkistani.SharhCaqidaTahawiyya.Kraken22021606122501-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0733/0733ShujacDinTurkistani.SharhCaqidaTahawiyya.Kraken22021606122501-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0733ShujacDinTurkistani/0733ShujacDinTurkistani.SharhCaqidaTahawiyya/0733ShujacDinTurkistani.SharhCaqidaTahawiyya.Kraken22021606122501-ara1",
+      "size_bytes": 381029,
+      "checksum_sha256": "87d8dba5f7554977dd4643ba8f4e2c96cc75f9150809a3f4bdb046cd1f0c1534",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/957279219",
+      "uncorrected_ocr": true
+    }
+  ]
+}

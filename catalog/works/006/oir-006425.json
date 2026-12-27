@@ -1,0 +1,49 @@
+{
+  "id": "oir-006425",
+  "slug": "1205-wahid-bihbahani-fawaid-hairiyya",
+  "title": {
+    "canonical": "Fawaid Hairiyya",
+    "ar": "الفوائد الحائرية"
+  },
+  "author": {
+    "canonical": "Wahid Bihbahani",
+    "ar": "الوحيد البهبهاني"
+  },
+  "aliases": [],
+  "author_death_hijri": 1205,
+  "author_death_ce": 1791,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "rijal",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1205WahidBihbahani.FawaidHairiyya.Shia002963-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1205WahidBihbahani/1205WahidBihbahani.FawaidHairiyya/1205WahidBihbahani.FawaidHairiyya.Shia002963-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1205/1205WahidBihbahani.FawaidHairiyya.Shia002963-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1205WahidBihbahani/1205WahidBihbahani.FawaidHairiyya/1205WahidBihbahani.FawaidHairiyya.Shia002963-ara1",
+      "size_bytes": 642676,
+      "checksum_sha256": "191cbea3429ff5e863f59e76219de4122c14a5fa62f75f11c279f96a4ec59dbe",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "شعبان المعظم 1415"
+    }
+  ]
+}

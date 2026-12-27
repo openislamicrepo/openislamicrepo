@@ -1,0 +1,49 @@
+{
+  "id": "oir-001528",
+  "slug": "0370-ibn-ali-jassas-sharh-mukhtasar-tahawi",
+  "title": {
+    "canonical": "Sharh Mukhtasar Tahawi",
+    "ar": "شرح مختصر الطحاوي"
+  },
+  "author": {
+    "canonical": "al-Jassas",
+    "ar": "الجساس"
+  },
+  "aliases": [],
+  "author_death_hijri": 370,
+  "author_death_ce": 981,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0370IbnCaliJassas.SharhMukhtasarTahawi.Sham19Y0016546-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0370IbnCaliJassas/0370IbnCaliJassas.SharhMukhtasarTahawi/0370IbnCaliJassas.SharhMukhtasarTahawi.Sham19Y0016546-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0370/0370IbnCaliJassas.SharhMukhtasarTahawi.Sham19Y0016546-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0370IbnCaliJassas/0370IbnCaliJassas.SharhMukhtasarTahawi/0370IbnCaliJassas.SharhMukhtasarTahawi.Sham19Y0016546-ara1",
+      "size_bytes": 5582201,
+      "checksum_sha256": "be91a4742a359e0142cd35ad2160657f0152e5e77c4791b2893dfe9af5e1b13e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. عصمت الله عنايت الله محمد - أ. د. سائد بكداش - د محمد عبيد الله خان - د زينب محمد حسن فلاتة | الأولى 1431 ه - 2010 م | دار البشائر الإسلامية - ودار السراج"
+    }
+  ]
+}

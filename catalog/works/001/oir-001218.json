@@ -1,0 +1,97 @@
+{
+  "id": "oir-001218",
+  "slug": "0330-ibn-uzayz-sijistani-gharib-quran",
+  "title": {
+    "canonical": "Gharib Quran",
+    "ar": "كتاب نزهة القلوب"
+  },
+  "author": {
+    "canonical": "Ibn Uzayz Sijistani",
+    "ar": "السجستاني"
+  },
+  "aliases": [
+    "كتاب غريب القرآن",
+    "غريب القرآن المسمى بنزهة القلوب"
+  ],
+  "author_death_hijri": 330,
+  "author_death_ce": 942,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "ulum-al-quran",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0330IbnCuzayzSijistani.GharibQuran.Tafsir02105-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0330IbnCuzayzSijistani/0330IbnCuzayzSijistani.GharibQuran/0330IbnCuzayzSijistani.GharibQuran.Tafsir02105-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0330/0330IbnCuzayzSijistani.GharibQuran.Tafsir02105-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0330IbnCuzayzSijistani/0330IbnCuzayzSijistani.GharibQuran/0330IbnCuzayzSijistani.GharibQuran.Tafsir02105-ara1",
+      "size_bytes": 389335,
+      "checksum_sha256": "1eebe900f178a54b80ca6aebc94020cb5455e9abe5c4c57f2e2551245f81a219",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0330IbnCuzayzSijistani.GharibQuran.JK006477-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0330IbnCuzayzSijistani/0330IbnCuzayzSijistani.GharibQuran/0330IbnCuzayzSijistani.GharibQuran.JK006477-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0330/0330IbnCuzayzSijistani.GharibQuran.JK006477-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0330IbnCuzayzSijistani/0330IbnCuzayzSijistani.GharibQuran/0330IbnCuzayzSijistani.GharibQuran.JK006477-ara1",
+      "size_bytes": 381069,
+      "checksum_sha256": "bca37b94e15a9464edd62f2f034ed65a4c1d712b7704495056fce996c14cdcb8",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد أديب عبد الواحد جمران | 1416هـ- 1995م | دار قتيبة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0330IbnCuzayzSijistani.GharibQuran.Shamela0022910-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0330IbnCuzayzSijistani/0330IbnCuzayzSijistani.GharibQuran/0330IbnCuzayzSijistani.GharibQuran.Shamela0022910-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0330/0330IbnCuzayzSijistani.GharibQuran.Shamela0022910-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0330IbnCuzayzSijistani/0330IbnCuzayzSijistani.GharibQuran/0330IbnCuzayzSijistani.GharibQuran.Shamela0022910-ara1",
+      "size_bytes": 363532,
+      "checksum_sha256": "b64ae85cc11cd1191bd696aa230147b24231b7ba1f935cac348f60a658a73460",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد أديب عبد الواحد جمران | دار قتيبة - سوريا"
+    }
+  ]
+}

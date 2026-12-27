@@ -1,0 +1,48 @@
+{
+  "id": "oir-007031",
+  "slug": "1339-muhammad-diyab-tarikh-adab-lugha-arabiyya",
+  "title": {
+    "canonical": "Tarikh Adab Lugha Arabiyya",
+    "ar": "تاريخ آداب اللغة العربية"
+  },
+  "author": {
+    "canonical": "Muhammad Diyab",
+    "ar": "محمد دياب"
+  },
+  "aliases": [],
+  "author_death_hijri": 1339,
+  "author_death_ce": 1921,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1339MuhammadDiyab.TarikhAdabLughaCarabiyya.Hindawi079072819-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1339MuhammadDiyab/1339MuhammadDiyab.TarikhAdabLughaCarabiyya/1339MuhammadDiyab.TarikhAdabLughaCarabiyya.Hindawi079072819-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1339/1339MuhammadDiyab.TarikhAdabLughaCarabiyya.Hindawi079072819-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1339MuhammadDiyab/1339MuhammadDiyab.TarikhAdabLughaCarabiyya/1339MuhammadDiyab.TarikhAdabLughaCarabiyya.Hindawi079072819-ara1",
+      "size_bytes": 975540,
+      "checksum_sha256": "ea5e2512311eef48c14d2969d4bea8149bf14cafc5a53fb303d3b8c1c3a19998",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

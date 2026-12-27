@@ -1,0 +1,49 @@
+{
+  "id": "oir-001734",
+  "slug": "0390-ibn-akhi-mimi-daqqaq-fawaid",
+  "title": {
+    "canonical": "Fawaid",
+    "ar": "فوائد ابن أخي ميمي الدقاق"
+  },
+  "author": {
+    "canonical": "Ibn Akhi Mimi Daqqaq",
+    "ar": "أبو الحسين محمد بن عبد الله بن الحسين بن عبد الله بن هارون البغدادي الدقاق المعروف بابن أخي ميمي"
+  },
+  "aliases": [],
+  "author_death_hijri": 390,
+  "author_death_ce": 1000,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0390IbnAkhiMimiDaqqaq.Fawaid.Shamela0009564-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0390IbnAkhiMimiDaqqaq/0390IbnAkhiMimiDaqqaq.Fawaid/0390IbnAkhiMimiDaqqaq.Fawaid.Shamela0009564-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0390/0390IbnAkhiMimiDaqqaq.Fawaid.Shamela0009564-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0390IbnAkhiMimiDaqqaq/0390IbnAkhiMimiDaqqaq.Fawaid/0390IbnAkhiMimiDaqqaq.Fawaid.Shamela0009564-ara1",
+      "size_bytes": 404966,
+      "checksum_sha256": "75b9437d719c46ac28490cca09d35a45fa448fef59796f06fcc9dbba37265b28",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "نبيل سعد الدين جرار | دار أضواء السلف، الرياض [ضمن سلسلة مجاميع الأجزاء الحديثية (5)]"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "oir-002133",
+  "slug": "0430-abu-nuaym-isbahani-marifat-sahaba",
+  "title": {
+    "canonical": "Marifat Sahaba",
+    "ar": "معرفة الصحابة"
+  },
+  "author": {
+    "canonical": "al-Isbahani",
+    "ar": "الاصبهاني"
+  },
+  "aliases": [],
+  "author_death_hijri": 430,
+  "author_death_ce": 1039,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0430AbuNucaymIsbahani.MacrifatSahaba.JK009408-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0430AbuNucaymIsbahani/0430AbuNucaymIsbahani.MacrifatSahaba/0430AbuNucaymIsbahani.MacrifatSahaba.JK009408-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0430/0430AbuNucaymIsbahani.MacrifatSahaba.JK009408-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0430AbuNucaymIsbahani/0430AbuNucaymIsbahani.MacrifatSahaba/0430AbuNucaymIsbahani.MacrifatSahaba.JK009408-ara1.completed",
+      "size_bytes": 7046318,
+      "checksum_sha256": "826c97762fbf916aa19fca974fc37446178815a3e5df5eb83f0c792cf83acef0",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/4770508104"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0430AbuNucaymIsbahani.MacrifatSahaba.Shamela0010490-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0430AbuNucaymIsbahani/0430AbuNucaymIsbahani.MacrifatSahaba/0430AbuNucaymIsbahani.MacrifatSahaba.Shamela0010490-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0430/0430AbuNucaymIsbahani.MacrifatSahaba.Shamela0010490-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0430AbuNucaymIsbahani/0430AbuNucaymIsbahani.MacrifatSahaba/0430AbuNucaymIsbahani.MacrifatSahaba.Shamela0010490-ara1",
+      "size_bytes": 7276709,
+      "checksum_sha256": "a6b83db67f3e21e592023b37fd941600e96fb2a9bcf8859c7fce719a9bdd5fb9",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عادل بن يوسف العزازي | دار الوطن للنشر، الرياض"
+    }
+  ]
+}

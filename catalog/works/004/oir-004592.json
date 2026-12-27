@@ -1,0 +1,98 @@
+{
+  "id": "oir-004592",
+  "slug": "0756-taqi-din-subki-ibhaj",
+  "title": {
+    "canonical": "Ibhaj",
+    "ar": "الإبهاج"
+  },
+  "author": {
+    "canonical": "Taqi al-Din al-Subki",
+    "ar": "تقي الدين السبكي"
+  },
+  "aliases": [
+    "الإبهاج في شرح المنهاج ط دبي",
+    "الإبهاج في شرح المنهاج ((منهاج الوصول إلي علم الأصول للقاضي البيضاوي المتوفي سنه 785هـ))"
+  ],
+  "author_death_hijri": 756,
+  "author_death_ce": 1355,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0756TaqiDinSubki.Ibhaj.JK000180-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0756TaqiDinSubki/0756TaqiDinSubki.Ibhaj/0756TaqiDinSubki.Ibhaj.JK000180-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0756/0756TaqiDinSubki.Ibhaj.JK000180-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0756TaqiDinSubki/0756TaqiDinSubki.Ibhaj/0756TaqiDinSubki.Ibhaj.JK000180-ara1",
+      "size_bytes": 2747351,
+      "checksum_sha256": "c7134a1c6a3da0856673141ffcc505cddc1c6d05002c86a71d08370e05ad2086",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "جماعة من العلماء | بيروت | 1404 | دار الكتب العلمية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0756TaqiDinSubki.Ibhaj.Sham19Y0147104-ara3",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0756TaqiDinSubki/0756TaqiDinSubki.Ibhaj/0756TaqiDinSubki.Ibhaj.Sham19Y0147104-ara3",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0756/0756TaqiDinSubki.Ibhaj.Sham19Y0147104-ara3",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0756TaqiDinSubki/0756TaqiDinSubki.Ibhaj/0756TaqiDinSubki.Ibhaj.Sham19Y0147104-ara3",
+      "size_bytes": 6637320,
+      "checksum_sha256": "ecab6954e4e858225eadaa4464848a1d1c58966f275fa377de03768357679e33",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الدكتور أحمد جمال الزمزمي - الدكتور نور الدين عبد الجبار صغيري | الأولى، 1424 ه - 2004 م | دار البحوث للدراسات الإسلامية وإحياء التراث"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0756TaqiDinSubki.Ibhaj.Shamela0011727-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0756TaqiDinSubki/0756TaqiDinSubki.Ibhaj/0756TaqiDinSubki.Ibhaj.Shamela0011727-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0756/0756TaqiDinSubki.Ibhaj.Shamela0011727-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0756TaqiDinSubki/0756TaqiDinSubki.Ibhaj/0756TaqiDinSubki.Ibhaj.Shamela0011727-ara1",
+      "size_bytes": 2776584,
+      "checksum_sha256": "1c092ccb3c42e0885abe2be547b538e981da6e6a6fc9985e3f3bcd9492458be6",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "1416هـ - 1995 م | دار الكتب العلمية -بيروت"
+    }
+  ]
+}

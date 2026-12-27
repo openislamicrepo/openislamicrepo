@@ -1,0 +1,49 @@
+{
+  "id": "oir-005289",
+  "slug": "0872-imad-din-idris-uyun-akhbar",
+  "title": {
+    "canonical": "Uyun Akhbar",
+    "ar": "عيون الأخبار وفنون الآثار"
+  },
+  "author": {
+    "canonical": "Imad al-Din al-Qurashi",
+    "ar": "عماد الدين القرشي"
+  },
+  "aliases": [],
+  "author_death_hijri": 872,
+  "author_death_ce": 1468,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0872CimadDinIdris.CuyunAkhbar.AOCP20240305136-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0872CimadDinIdris/0872CimadDinIdris.CuyunAkhbar/0872CimadDinIdris.CuyunAkhbar.AOCP20240305136-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0872/0872CimadDinIdris.CuyunAkhbar.AOCP20240305136-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0872CimadDinIdris/0872CimadDinIdris.CuyunAkhbar/0872CimadDinIdris.CuyunAkhbar.AOCP20240305136-ara1",
+      "size_bytes": 762746,
+      "checksum_sha256": "81b5d328a5be99931b5d0cafcbfdb06389da56285222eb0afbcee00d1f4b859d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "uncorrected_ocr": true
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "oir-006122",
+  "slug": "1081-muhammad-salih-mazandarani-sharh-usul-kafi",
+  "title": {
+    "canonical": "Sharh Usul Kafi",
+    "ar": "شرح أصول الكافي"
+  },
+  "author": {
+    "canonical": "Muhammad Salih Mazandarani",
+    "ar": "مولي محمد صالح المازندراني"
+  },
+  "aliases": [],
+  "author_death_hijri": 1081,
+  "author_death_ce": 1670,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1081MuhammadSalihMazandarani.SharhUsulKafi.Shia001174Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1081MuhammadSalihMazandarani/1081MuhammadSalihMazandarani.SharhUsulKafi/1081MuhammadSalihMazandarani.SharhUsulKafi.Shia001174Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1081/1081MuhammadSalihMazandarani.SharhUsulKafi.Shia001174Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1081MuhammadSalihMazandarani/1081MuhammadSalihMazandarani.SharhUsulKafi/1081MuhammadSalihMazandarani.SharhUsulKafi.Shia001174Vols-ara1",
+      "size_bytes": 18365150,
+      "checksum_sha256": "4625281827bbfcd6f3096ba2284a702188dfa933367702b88a41b3eac0be784f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مع تعليقات : الميرزا أبو الحسن الشعراني / ضبط وتصحيح : السيد علي عاشور | 1421 - 2000 م"
+    }
+  ]
+}

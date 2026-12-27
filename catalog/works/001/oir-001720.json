@@ -1,0 +1,70 @@
+{
+  "id": "oir-001720",
+  "slug": "0388-abu-sulayman-khattabi-ghunya-an-kalam",
+  "title": {
+    "canonical": "Ghunya An Kalam",
+    "ar": "الغنية عن الكلام وأهله"
+  },
+  "author": {
+    "canonical": "Abu Sulayman Khattabi",
+    "ar": "أبو سليمان حمد بن محمد بن إبراهيم بن الخطاب البستي المعروف بالخطابي"
+  },
+  "aliases": [],
+  "author_death_hijri": 388,
+  "author_death_ce": 998,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0388AbuSulaymanKhattabi.GhunyaCanKalam.ShamAY0033606-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0388AbuSulaymanKhattabi/0388AbuSulaymanKhattabi.GhunyaCanKalam/0388AbuSulaymanKhattabi.GhunyaCanKalam.ShamAY0033606-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0388/0388AbuSulaymanKhattabi.GhunyaCanKalam.ShamAY0033606-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0388AbuSulaymanKhattabi/0388AbuSulaymanKhattabi.GhunyaCanKalam/0388AbuSulaymanKhattabi.GhunyaCanKalam.ShamAY0033606-ara1",
+      "size_bytes": 305529,
+      "checksum_sha256": "d50b91077a59f1fde5abfbb4425b2bc5e8369a4ab501fbb79824b088b25ced1c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0388AbuSulaymanKhattabi.GhunyaCanKalam.JK000361-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0388AbuSulaymanKhattabi/0388AbuSulaymanKhattabi.GhunyaCanKalam/0388AbuSulaymanKhattabi.GhunyaCanKalam.JK000361-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0388/0388AbuSulaymanKhattabi.GhunyaCanKalam.JK000361-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0388AbuSulaymanKhattabi/0388AbuSulaymanKhattabi.GhunyaCanKalam/0388AbuSulaymanKhattabi.GhunyaCanKalam.JK000361-ara1",
+      "size_bytes": 25096,
+      "checksum_sha256": "4b0819c5a6045db070500640389eb54c5fe7facbb8d4e0d9cc3057b42761abad",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

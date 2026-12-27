@@ -1,0 +1,72 @@
+{
+  "id": "oir-000328",
+  "slug": "0214-ibn-abd-hakam-misri-sirat-umar-ibn-abd-aziz",
+  "title": {
+    "canonical": "Sirat Umar Ibn Abd Aziz",
+    "ar": "سيرة عمر بن عبد العزيز على ما رواه الامام مالك بن أنس وأصحابه"
+  },
+  "author": {
+    "canonical": "Ibn abd al-Hakam al-Misri",
+    "ar": "ابن عبد الحكم المصري"
+  },
+  "aliases": [],
+  "author_death_hijri": 214,
+  "author_death_ce": 829,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0214IbnCabdHakamMisri.SiratCumarIbnCabdCaziz.Shamela0006656-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0214IbnCabdHakamMisri/0214IbnCabdHakamMisri.SiratCumarIbnCabdCaziz/0214IbnCabdHakamMisri.SiratCumarIbnCabdCaziz.Shamela0006656-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0214/0214IbnCabdHakamMisri.SiratCumarIbnCabdCaziz.Shamela0006656-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0214IbnCabdHakamMisri/0214IbnCabdHakamMisri.SiratCumarIbnCabdCaziz/0214IbnCabdHakamMisri.SiratCumarIbnCabdCaziz.Shamela0006656-ara1.mARkdown",
+      "size_bytes": 273180,
+      "checksum_sha256": "5baa5bcc47233996d3935d982d7eb07ee61bbdda2bf8966399a03cad32616183",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/4770165796 | أحمد عبيد | عالم الكتب - بيروت - لبنان"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0214IbnCabdHakamMisri.SiratCumarIbnCabdCaziz.JK001206-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0214IbnCabdHakamMisri/0214IbnCabdHakamMisri.SiratCumarIbnCabdCaziz/0214IbnCabdHakamMisri.SiratCumarIbnCabdCaziz.JK001206-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0214/0214IbnCabdHakamMisri.SiratCumarIbnCabdCaziz.JK001206-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0214IbnCabdHakamMisri/0214IbnCabdHakamMisri.SiratCumarIbnCabdCaziz/0214IbnCabdHakamMisri.SiratCumarIbnCabdCaziz.JK001206-ara1",
+      "size_bytes": 273309,
+      "checksum_sha256": "0929990624bc3946435ba10cde9e432afd19b7a165441f4721296821ef20d5fb",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أحمد عبيد | بيروت - لبنان | 1404هـ - 1984م | عالم الكتب"
+    }
+  ]
+}

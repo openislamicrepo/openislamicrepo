@@ -1,0 +1,74 @@
+{
+  "id": "oir-003143",
+  "slug": "0581-abu-musa-madini-lataif",
+  "title": {
+    "canonical": "Lataif",
+    "ar": "كتاب اللطائف من علوم المعارف"
+  },
+  "author": {
+    "canonical": "Abu Musa Madini",
+    "ar": "محمد بن عمر بن أحمد بن عمر بن محمد الأصبهاني المديني، أبو موسى"
+  },
+  "aliases": [
+    "اللطائف من دقائق المعارف في علوم الحفاظ الأعارف"
+  ],
+  "author_death_hijri": 581,
+  "author_death_ce": 1185,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0581AbuMusaMadini.Lataif.Shamela0029911-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0581AbuMusaMadini/0581AbuMusaMadini.Lataif/0581AbuMusaMadini.Lataif.Shamela0029911-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0581/0581AbuMusaMadini.Lataif.Shamela0029911-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0581AbuMusaMadini/0581AbuMusaMadini.Lataif/0581AbuMusaMadini.Lataif.Shamela0029911-ara1",
+      "size_bytes": 1114374,
+      "checksum_sha256": "deb53445754c35ee7fde3fde9b7300594a6a8addb9fb1866ff8afe2d5bc60a3f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مخطوط نشر في برنامج جوامع الكلم المجاني التابع لموقع الشبكة الإسلامية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0581AbuMusaMadini.Lataif.Shamela0026878-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0581AbuMusaMadini/0581AbuMusaMadini.Lataif/0581AbuMusaMadini.Lataif.Shamela0026878-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0581/0581AbuMusaMadini.Lataif.Shamela0026878-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0581AbuMusaMadini/0581AbuMusaMadini.Lataif/0581AbuMusaMadini.Lataif.Shamela0026878-ara1",
+      "size_bytes": 1135096,
+      "checksum_sha256": "4c70113bbfcf5b765c50604758021e760b83e62081c252ecb8d55e641fc21c9e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أبو عبد الله محمد علي سمك | دار الكتب العلمية"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "oir-000266",
+  "slug": "0197-ibn-wahb-qurashi-muwatta-ibn-wahb",
+  "title": {
+    "canonical": "Muwatta Ibn Wahb",
+    "ar": "موطأ عبد الله بن وهب (قطعة من الكتاب)"
+  },
+  "author": {
+    "canonical": "Ibn Wahb Qurashi",
+    "ar": "أبو محمد عبد الله بن وهب بن مسلم المصري القرشي"
+  },
+  "aliases": [],
+  "author_death_hijri": 197,
+  "author_death_ce": 813,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0197IbnWahbQurashi.MuwattaIbnWahb.Shamela0012534-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0197IbnWahbQurashi/0197IbnWahbQurashi.MuwattaIbnWahb/0197IbnWahbQurashi.MuwattaIbnWahb.Shamela0012534-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0197/0197IbnWahbQurashi.MuwattaIbnWahb.Shamela0012534-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0197IbnWahbQurashi/0197IbnWahbQurashi.MuwattaIbnWahb/0197IbnWahbQurashi.MuwattaIbnWahb.Shamela0012534-ara1",
+      "size_bytes": 225699,
+      "checksum_sha256": "296fe9c7523ce084312e941cec2b7c7be5e9215351d4103d35746fc0cf085bd0",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "هشام إسماعيل الصيني | دار ابن الجوزي - الدمام"
+    }
+  ]
+}

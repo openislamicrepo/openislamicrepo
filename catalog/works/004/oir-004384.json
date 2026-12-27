@@ -1,0 +1,49 @@
+{
+  "id": "oir-004384",
+  "slug": "0740-zaynab-bint-kamal-ahadith-muwafaqat",
+  "title": {
+    "canonical": "Ahadith Muwafaqat",
+    "ar": "الأحاديث الموافقات العوالي"
+  },
+  "author": {
+    "canonical": "Zaynab Bint Kamal",
+    "ar": "زينب بنت الكمال"
+  },
+  "aliases": [],
+  "author_death_hijri": 740,
+  "author_death_ce": 1340,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0740ZaynabBintKamal.AhadithMuwafaqat.ShamAY0033548-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0740ZaynabBintKamal/0740ZaynabBintKamal.AhadithMuwafaqat/0740ZaynabBintKamal.AhadithMuwafaqat.ShamAY0033548-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0740/0740ZaynabBintKamal.AhadithMuwafaqat.ShamAY0033548-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0740ZaynabBintKamal/0740ZaynabBintKamal.AhadithMuwafaqat/0740ZaynabBintKamal.AhadithMuwafaqat.ShamAY0033548-ara1",
+      "size_bytes": 43136,
+      "checksum_sha256": "40fa801be7de1753bf4f4a1b299dcf37110e007c4f27a5f6c40cb95d151bf6ae",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مصطفى إسماعيل مصطفى سعيد العبيدي | الأولى 1427 ه - 2006 م | دار الكتب العلمية"
+    }
+  ]
+}

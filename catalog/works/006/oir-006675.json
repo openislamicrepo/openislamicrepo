@@ -1,0 +1,71 @@
+{
+  "id": "oir-006675",
+  "slug": "1286-ijaz-husayn-kunturi-kashf-hujub",
+  "title": {
+    "canonical": "Kashf Hujub",
+    "ar": "كشف الحجب والأستار"
+  },
+  "author": {
+    "canonical": "Ijaz Husayn Kunturi",
+    "ar": "السيد إعجاز حسين"
+  },
+  "aliases": [],
+  "author_death_hijri": 1286,
+  "author_death_ce": 1869,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "bibliography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1286IcjazHusaynKunturi.KashfHujub.Shia003358-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1286IcjazHusaynKunturi/1286IcjazHusaynKunturi.KashfHujub/1286IcjazHusaynKunturi.KashfHujub.Shia003358-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1286/1286IcjazHusaynKunturi.KashfHujub.Shia003358-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1286IcjazHusaynKunturi/1286IcjazHusaynKunturi.KashfHujub/1286IcjazHusaynKunturi.KashfHujub.Shia003358-ara1.completed",
+      "size_bytes": 1308800,
+      "checksum_sha256": "46d3d2591e2fd05d65551f49263985d9af5413be92a2c70dd23c93ddbc28745e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/4770073931 | 1409"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1286IcjazHusaynKunturi.KashfHujub.Zaydiyya0000200-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1286IcjazHusaynKunturi/1286IcjazHusaynKunturi.KashfHujub/1286IcjazHusaynKunturi.KashfHujub.Zaydiyya0000200-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1286/1286IcjazHusaynKunturi.KashfHujub.Zaydiyya0000200-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1286IcjazHusaynKunturi/1286IcjazHusaynKunturi.KashfHujub/1286IcjazHusaynKunturi.KashfHujub.Zaydiyya0000200-ara1",
+      "size_bytes": 1312513,
+      "checksum_sha256": "b3fb7314383d1231a93d8a39364de16b4324dfb3afccb933a93ab903ab77ed70",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "oir-006334",
+  "slug": "1173-ibn-ali-musawi-tustari-tadhyil-sulafat-asr",
+  "title": {
+    "canonical": "Tadhyil Sulafat Asr",
+    "ar": "تذييل سلافة العصر"
+  },
+  "author": {
+    "canonical": "Ibn Ali Musawi Tustari",
+    "ar": "عبد الله بن علي نور الدين بن نعمة الله الموسوي الجزائري التستري"
+  },
+  "aliases": [],
+  "author_death_hijri": 1173,
+  "author_death_ce": 1760,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1173IbnCaliMusawiTustari.TadhyilSulafatCasr.Shamela0009085-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1173IbnCaliMusawiTustari/1173IbnCaliMusawiTustari.TadhyilSulafatCasr/1173IbnCaliMusawiTustari.TadhyilSulafatCasr.Shamela0009085-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1173/1173IbnCaliMusawiTustari.TadhyilSulafatCasr.Shamela0009085-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1173IbnCaliMusawiTustari/1173IbnCaliMusawiTustari.TadhyilSulafatCasr/1173IbnCaliMusawiTustari.TadhyilSulafatCasr.Shamela0009085-ara1.completed",
+      "size_bytes": 41805,
+      "checksum_sha256": "4c3d09cd893e2fc43d3427045daba8c581c1d374b3d9b53f00672ebb9b3fc0e9",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "السيد هادي باليل الموسوي | المكتبة الأدبية المختصة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1173IbnCaliMusawiTustari.TadhyilSulafatCasr.Shia004660-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1173IbnCaliMusawiTustari/1173IbnCaliMusawiTustari.TadhyilSulafatCasr/1173IbnCaliMusawiTustari.TadhyilSulafatCasr.Shia004660-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1173/1173IbnCaliMusawiTustari.TadhyilSulafatCasr.Shia004660-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1173IbnCaliMusawiTustari/1173IbnCaliMusawiTustari.TadhyilSulafatCasr/1173IbnCaliMusawiTustari.TadhyilSulafatCasr.Shia004660-ara1",
+      "size_bytes": 75437,
+      "checksum_sha256": "227e9e8f164ed8c378e9921b9c5ebf392d0bed6f243831bb1cae25a6c4afbd88",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

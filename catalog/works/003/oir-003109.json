@@ -1,0 +1,72 @@
+{
+  "id": "oir-003109",
+  "slug": "0576-abu-tahir-silafi-tuyuriyyat",
+  "title": {
+    "canonical": "Tuyuriyyat",
+    "ar": "الطيوريات"
+  },
+  "author": {
+    "canonical": "Abu Tahir al-Silafi",
+    "ar": "أبو طاهر السلفي"
+  },
+  "aliases": [],
+  "author_death_hijri": 576,
+  "author_death_ce": 1180,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0576AbuTahirSilafi.Tuyuriyyat.JK009391-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0576AbuTahirSilafi/0576AbuTahirSilafi.Tuyuriyyat/0576AbuTahirSilafi.Tuyuriyyat.JK009391-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0576/0576AbuTahirSilafi.Tuyuriyyat.JK009391-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0576AbuTahirSilafi/0576AbuTahirSilafi.Tuyuriyyat/0576AbuTahirSilafi.Tuyuriyyat.JK009391-ara1",
+      "size_bytes": 986224,
+      "checksum_sha256": "77478aa7dd48b6a888d4049a1252bf5de474284f7e80a968ab9e8da83c9ff0b9",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دسمان يحيى معالي ، عباس صخر الحسن | الرياض / السعودية | 1425هـ -2004م | أضواب السلف"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0576AbuTahirSilafi.Tuyuriyyat.Shamela0009634-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0576AbuTahirSilafi/0576AbuTahirSilafi.Tuyuriyyat/0576AbuTahirSilafi.Tuyuriyyat.Shamela0009634-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0576/0576AbuTahirSilafi.Tuyuriyyat.Shamela0009634-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0576AbuTahirSilafi/0576AbuTahirSilafi.Tuyuriyyat/0576AbuTahirSilafi.Tuyuriyyat.Shamela0009634-ara1",
+      "size_bytes": 992358,
+      "checksum_sha256": "e85edc7579ac10f5bc682a2401c04532208fe10b7faabb249a4808d3e4e2c164",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دسمان يحيى معالي، عباس صخر الحسن | مكتبة أضواء السلف، الرياض"
+    }
+  ]
+}

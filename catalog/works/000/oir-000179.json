@@ -1,0 +1,70 @@
+{
+  "id": "oir-000179",
+  "slug": "0105-kuthayyir-azza-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "ar": "ديوان كثير عزة"
+  },
+  "author": {
+    "canonical": "Kuthayyir Azza",
+    "ar": "كثير عزة"
+  },
+  "aliases": [],
+  "author_death_hijri": 105,
+  "author_death_ce": 723,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0105KuthayyirCazza.Diwan.JK007558-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0105KuthayyirCazza/0105KuthayyirCazza.Diwan/0105KuthayyirCazza.Diwan.JK007558-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0105/0105KuthayyirCazza.Diwan.JK007558-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0105KuthayyirCazza/0105KuthayyirCazza.Diwan/0105KuthayyirCazza.Diwan.JK007558-ara1",
+      "size_bytes": 195365,
+      "checksum_sha256": "951a1ed85c7d1955f8f8a6325e72c674f4c15b63023b704a53ece4560737f69a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0105KuthayyirCazza.Diwan.ShamAY0037909-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0105KuthayyirCazza/0105KuthayyirCazza.Diwan/0105KuthayyirCazza.Diwan.ShamAY0037909-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0105/0105KuthayyirCazza.Diwan.ShamAY0037909-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0105KuthayyirCazza/0105KuthayyirCazza.Diwan/0105KuthayyirCazza.Diwan.ShamAY0037909-ara1",
+      "size_bytes": 186261,
+      "checksum_sha256": "a815ca77ecb5e729d38d996b88ce1c2409dd9d3ab6817422952fdd12eb9b5909",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

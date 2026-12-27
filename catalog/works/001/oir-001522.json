@@ -1,0 +1,72 @@
+{
+  "id": "oir-001522",
+  "slug": "0370-ibn-ahmad-ibn-khalawayh-hujja-fi-qiraat-saba",
+  "title": {
+    "canonical": "Hujja Fi Qiraat Saba",
+    "ar": "الحجة في القراءات السبع"
+  },
+  "author": {
+    "canonical": "Ibn Ahmad Ibn Khalawayh",
+    "ar": "ابن خالويه"
+  },
+  "aliases": [],
+  "author_death_hijri": 370,
+  "author_death_ce": 981,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "ulum-al-quran",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0370IbnAhmadIbnKhalawayh.HujjaFiQiraatSabca.JK000461-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0370IbnAhmadIbnKhalawayh/0370IbnAhmadIbnKhalawayh.HujjaFiQiraatSabca/0370IbnAhmadIbnKhalawayh.HujjaFiQiraatSabca.JK000461-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0370/0370IbnAhmadIbnKhalawayh.HujjaFiQiraatSabca.JK000461-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0370IbnAhmadIbnKhalawayh/0370IbnAhmadIbnKhalawayh.HujjaFiQiraatSabca/0370IbnAhmadIbnKhalawayh.HujjaFiQiraatSabca.JK000461-ara1",
+      "size_bytes": 655685,
+      "checksum_sha256": "e36d0cdda4ff259b00a34c3730d22dc67671897e1dda32a3258feeef1079ad5e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. عبد العال سالم مكرم | بيروت | 1401 | دار الشروق"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0370IbnAhmadIbnKhalawayh.HujjaFiQiraatSabca.Shamela0026140-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0370IbnAhmadIbnKhalawayh/0370IbnAhmadIbnKhalawayh.HujjaFiQiraatSabca/0370IbnAhmadIbnKhalawayh.HujjaFiQiraatSabca.Shamela0026140-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0370/0370IbnAhmadIbnKhalawayh.HujjaFiQiraatSabca.Shamela0026140-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0370IbnAhmadIbnKhalawayh/0370IbnAhmadIbnKhalawayh.HujjaFiQiraatSabca/0370IbnAhmadIbnKhalawayh.HujjaFiQiraatSabca.Shamela0026140-ara1",
+      "size_bytes": 819099,
+      "checksum_sha256": "480cfe92bde0c1674d08d4020c57be808ea3a5d93a338b06c8d412b6813d3172",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. عبد العال سالم مكرم، الأستاذ المساعد بكلية الآداب - جامعة الكويت | دار الشروق - بيروت"
+    }
+  ]
+}

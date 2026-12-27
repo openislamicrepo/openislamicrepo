@@ -1,0 +1,92 @@
+{
+  "id": "oir-000826",
+  "slug": "0286-ibn-hakam-hibari-tafsir",
+  "title": {
+    "canonical": "Tafsir",
+    "ar": "تفسير الحبري"
+  },
+  "author": {
+    "canonical": "Ibn Hakam Hibari",
+    "ar": "حسين بن حكم الكوفي الحبري"
+  },
+  "aliases": [],
+  "author_death_hijri": 286,
+  "author_death_ce": 899,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tafsir",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0286IbnHakamHibari.Tafsir.Tafsir05044-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0286IbnHakamHibari/0286IbnHakamHibari.Tafsir/0286IbnHakamHibari.Tafsir.Tafsir05044-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0286/0286IbnHakamHibari.Tafsir.Tafsir05044-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0286IbnHakamHibari/0286IbnHakamHibari.Tafsir/0286IbnHakamHibari.Tafsir.Tafsir05044-ara1",
+      "size_bytes": 63985,
+      "checksum_sha256": "0a2c5a61ada0b8b16936516824a38ece8ec4603ff32abf5dab376424d60dfb5e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0286IbnHakamHibari.Tafsir.Masaha001957-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0286IbnHakamHibari/0286IbnHakamHibari.Tafsir/0286IbnHakamHibari.Tafsir.Masaha001957-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0286/0286IbnHakamHibari.Tafsir.Masaha001957-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0286IbnHakamHibari/0286IbnHakamHibari.Tafsir/0286IbnHakamHibari.Tafsir.Masaha001957-ara1",
+      "size_bytes": 1012799,
+      "checksum_sha256": "c720b6af3b2685ead9d59bfd61860f2cfe3776a5eba781ee1226919d7521f4af",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0286IbnHakamHibari.Tafsir.Zaydiyya0000124-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0286IbnHakamHibari/0286IbnHakamHibari.Tafsir/0286IbnHakamHibari.Tafsir.Zaydiyya0000124-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0286/0286IbnHakamHibari.Tafsir.Zaydiyya0000124-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0286IbnHakamHibari/0286IbnHakamHibari.Tafsir/0286IbnHakamHibari.Tafsir.Zaydiyya0000124-ara1",
+      "size_bytes": 1045798,
+      "checksum_sha256": "147cee578d45c3cd8a559f3d0d6c719e6ca61301ae0183799aa66ec3ddd1831f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

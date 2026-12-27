@@ -1,0 +1,73 @@
+{
+  "id": "oir-003705",
+  "slug": "0654-ibn-abd-wahid-ibn-abi-isba-tahrir-tahbir",
+  "title": {
+    "canonical": "Tahrir Tahbir",
+    "ar": "تحرير التحبير في صناعة الشعر والنثر"
+  },
+  "author": {
+    "canonical": "Ibn Abi al-Asba",
+    "ar": "ابن أبي الأصبع"
+  },
+  "aliases": [
+    "تحرير التحبير في صناعة الشعر والنثر وبيان إعجاز القرآن"
+  ],
+  "author_death_hijri": 654,
+  "author_death_ce": 1256,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0654IbnCabdWahidIbnAbiIsbac.TahrirTahbir.JK010568-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0654IbnCabdWahidIbnAbiIsbac/0654IbnCabdWahidIbnAbiIsbac.TahrirTahbir/0654IbnCabdWahidIbnAbiIsbac.TahrirTahbir.JK010568-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0654/0654IbnCabdWahidIbnAbiIsbac.TahrirTahbir.JK010568-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0654IbnCabdWahidIbnAbiIsbac/0654IbnCabdWahidIbnAbiIsbac.TahrirTahbir/0654IbnCabdWahidIbnAbiIsbac.TahrirTahbir.JK010568-ara1",
+      "size_bytes": 778866,
+      "checksum_sha256": "52b3cc3e9b90b29d9c12977d92bc173b3f0ae5d64e4cb78f5f435d9ce8a77645",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0654IbnCabdWahidIbnAbiIsbac.TahrirTahbir.Shamela0026520-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0654IbnCabdWahidIbnAbiIsbac/0654IbnCabdWahidIbnAbiIsbac.TahrirTahbir/0654IbnCabdWahidIbnAbiIsbac.TahrirTahbir.Shamela0026520-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0654/0654IbnCabdWahidIbnAbiIsbac.TahrirTahbir.Shamela0026520-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0654IbnCabdWahidIbnAbiIsbac/0654IbnCabdWahidIbnAbiIsbac.TahrirTahbir/0654IbnCabdWahidIbnAbiIsbac.TahrirTahbir.Shamela0026520-ara1",
+      "size_bytes": 785686,
+      "checksum_sha256": "3a8b90013617fc5bc5a70e6281119d2bdbad7329eb0ac240eaec74bf6f176034",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الدكتور حفني محمد شرف | الجمهورية العربية المتحدة - المجلس الأعلى للشئون الإسلامية - لجنة إحياء التراث الإسلامي"
+    }
+  ]
+}

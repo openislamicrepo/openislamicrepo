@@ -1,0 +1,49 @@
+{
+  "id": "oir-004411",
+  "slug": "0744-ibn-abd-hadi-juz-fi-hadith-tawajud",
+  "title": {
+    "canonical": "Juz Fi Hadith Tawajud",
+    "ar": "جزء في كلام العلماء على حديث التواجد لابن عبد الهادي"
+  },
+  "author": {
+    "canonical": "Ibn Abd al-Hadi",
+    "ar": "ابن عبد الهادي"
+  },
+  "aliases": [],
+  "author_death_hijri": 744,
+  "author_death_ce": 1343,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0744IbnCabdHadi.JuzFiHadithTawajud.ShamAY0033571-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0744IbnCabdHadi/0744IbnCabdHadi.JuzFiHadithTawajud/0744IbnCabdHadi.JuzFiHadithTawajud.ShamAY0033571-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0744/0744IbnCabdHadi.JuzFiHadithTawajud.ShamAY0033571-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0744IbnCabdHadi/0744IbnCabdHadi.JuzFiHadithTawajud/0744IbnCabdHadi.JuzFiHadithTawajud.ShamAY0033571-ara1",
+      "size_bytes": 12987,
+      "checksum_sha256": "2cd7dcced376b0de07e24a6367c878adbbe6a1034caf59e2915a117a5a45462f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد زياد بن عمر التكلة | الأولى 1426 ه - 2005 م | دار البشائر الإسلامية [ضمن سلسلة لقاء العشر الأواخر (78)]"
+    }
+  ]
+}

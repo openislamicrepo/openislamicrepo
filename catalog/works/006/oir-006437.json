@@ -1,0 +1,72 @@
+{
+  "id": "oir-006437",
+  "slug": "1206-ibn-abd-wahhab-fadail-quran",
+  "title": {
+    "canonical": "Fadail Quran",
+    "ar": "فضائل القرآن"
+  },
+  "author": {
+    "canonical": "Ibn Abd Wahhab",
+    "ar": "محمد بن عبد الوهاب بن سليمان التميمي النجدي"
+  },
+  "aliases": [],
+  "author_death_hijri": 1206,
+  "author_death_ce": 1792,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "ulum-al-quran",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1206IbnCabdWahhab.FadailQuran.JK006888-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1206IbnCabdWahhab/1206IbnCabdWahhab.FadailQuran/1206IbnCabdWahhab.FadailQuran.JK006888-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1206/1206IbnCabdWahhab.FadailQuran.JK006888-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1206IbnCabdWahhab/1206IbnCabdWahhab.FadailQuran/1206IbnCabdWahhab.FadailQuran.JK006888-ara1",
+      "size_bytes": 30682,
+      "checksum_sha256": "714f88af4b877b60949a20239692b5f1bb45caccfdf21f5f2672fc715c952fa2",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد العزيز بن زيد الرومي ، د . محمد بلتاجي ، د . سيد حجاب . | الرياض | مطابع الرياض"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1206IbnCabdWahhab.FadailQuran.Shamela0011328-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1206IbnCabdWahhab/1206IbnCabdWahhab.FadailQuran/1206IbnCabdWahhab.FadailQuran.Shamela0011328-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1206/1206IbnCabdWahhab.FadailQuran.Shamela0011328-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1206IbnCabdWahhab/1206IbnCabdWahhab.FadailQuran/1206IbnCabdWahhab.FadailQuran.Shamela0011328-ara1",
+      "size_bytes": 30772,
+      "checksum_sha256": "20e363f3667a2908044b7794bdd7c8aa2f2167532f92b4f09edf0a7e7d49c2eb",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد العزيز بن زيد الرومي، وصالح بن محمد الحسين | جامعة الإمام محمد بن سعود، الرياض، المملكة العربية السعودية"
+    }
+  ]
+}

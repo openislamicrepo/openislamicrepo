@@ -1,0 +1,71 @@
+{
+  "id": "oir-000215",
+  "slug": "0156-ibn-abi-uruba-manasik",
+  "title": {
+    "canonical": "Manasik",
+    "ar": "المناسك لابن أبي عروبة"
+  },
+  "author": {
+    "canonical": "Ibn Abi Uruba",
+    "ar": "أبو النضر سعيد بن أبي عروبة: مهران العدوي ـ ولاء ـ البصري"
+  },
+  "aliases": [],
+  "author_death_hijri": 156,
+  "author_death_ce": 773,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0156IbnAbiCuruba.Manasik.JK011437-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0156IbnAbiCuruba/0156IbnAbiCuruba.Manasik/0156IbnAbiCuruba.Manasik.JK011437-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0156/0156IbnAbiCuruba.Manasik.JK011437-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0156IbnAbiCuruba/0156IbnAbiCuruba.Manasik/0156IbnAbiCuruba.Manasik.JK011437-ara1",
+      "size_bytes": 44186,
+      "checksum_sha256": "5a39a099bf4027526bed82d0aa732110f84c8a62d2f2de5f8780259272f109ff",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0156IbnAbiCuruba.Manasik.Shamela0009811-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0156IbnAbiCuruba/0156IbnAbiCuruba.Manasik/0156IbnAbiCuruba.Manasik.Shamela0009811-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0156/0156IbnAbiCuruba.Manasik.Shamela0009811-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0156IbnAbiCuruba/0156IbnAbiCuruba.Manasik/0156IbnAbiCuruba.Manasik.Shamela0009811-ara1",
+      "size_bytes": 46176,
+      "checksum_sha256": "ec91d3959d6c8ec6224d3c347eb539634f4f89b29987b8c4d6156afa52c32593",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الدكتور عامر حسن صبري | دار البشائر الإسلامية، بيروت - لبنان"
+    }
+  ]
+}

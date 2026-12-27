@@ -1,0 +1,71 @@
+{
+  "id": "oir-000516",
+  "slug": "0255-abu-hatim-sijistani-farq",
+  "title": {
+    "canonical": "Farq",
+    "ar": "الفرق"
+  },
+  "author": {
+    "canonical": "Abu Hatim Sijistani",
+    "ar": "أبو حاتم سهل بن محمد بن عثمان الجشمي السجستاني"
+  },
+  "aliases": [],
+  "author_death_hijri": 255,
+  "author_death_ce": 869,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0255AbuHatimSijistani.Farq.Shamela0007056-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0255AbuHatimSijistani/0255AbuHatimSijistani.Farq/0255AbuHatimSijistani.Farq.Shamela0007056-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0255/0255AbuHatimSijistani.Farq.Shamela0007056-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0255AbuHatimSijistani/0255AbuHatimSijistani.Farq/0255AbuHatimSijistani.Farq.Shamela0007056-ara1",
+      "size_bytes": 37697,
+      "checksum_sha256": "f6367fe67fbefddd3f001282cb0de9c25b80794a596d6d23e72c18a851b95278",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "حاتم صالح الضامن | مجلة المجمع العلمي العراقي، المجلد 37، 1406 هـ - 1986 م"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0255AbuHatimSijistani.Farq.JK006964-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0255AbuHatimSijistani/0255AbuHatimSijistani.Farq/0255AbuHatimSijistani.Farq.JK006964-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0255/0255AbuHatimSijistani.Farq.JK006964-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0255AbuHatimSijistani/0255AbuHatimSijistani.Farq/0255AbuHatimSijistani.Farq.JK006964-ara1",
+      "size_bytes": 52206,
+      "checksum_sha256": "45bd5020ca5e42a0a108d0448167f72f4fb76215925105a6063d5418bf8bb81d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

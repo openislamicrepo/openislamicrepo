@@ -1,0 +1,74 @@
+{
+  "id": "oir-005785",
+  "slug": "0965-shahid-thani-musakkin-fuad",
+  "title": {
+    "canonical": "Musakkin Fuad",
+    "ar": "مسكن الفؤاد"
+  },
+  "author": {
+    "canonical": "Shahid Thani",
+    "ar": "الشهيد الثاني"
+  },
+  "aliases": [
+    "مُسكّن الفؤاد عند فقد الأحبّة والأولاد"
+  ],
+  "author_death_hijri": 965,
+  "author_death_ce": 1558,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0965ShahidThani.MusakkinFuad.Shia001401-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0965ShahidThani/0965ShahidThani.MusakkinFuad/0965ShahidThani.MusakkinFuad.Shia001401-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0965/0965ShahidThani.MusakkinFuad.Shia001401-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0965ShahidThani/0965ShahidThani.MusakkinFuad/0965ShahidThani.MusakkinFuad.Shia001401-ara1",
+      "size_bytes": 233461,
+      "checksum_sha256": "f3a74a287c777aa105b0ecfaef226f3e63e146840b8b1837ce418a30e6b33cba",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مؤسسة آل البيت عليهم السلام لإحياء التراث | ذي الحجة 1407"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0965ShahidThani.MusakkinFuad.Masaha004835-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0965ShahidThani/0965ShahidThani.MusakkinFuad/0965ShahidThani.MusakkinFuad.Masaha004835-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0965/0965ShahidThani.MusakkinFuad.Masaha004835-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0965ShahidThani/0965ShahidThani.MusakkinFuad/0965ShahidThani.MusakkinFuad.Masaha004835-ara1",
+      "size_bytes": 222035,
+      "checksum_sha256": "a09507c40c45b95567e6345552a438701f59277159a9299be65872d83c6fadae",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "بصيرتي"
+    }
+  ]
+}

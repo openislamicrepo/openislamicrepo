@@ -1,0 +1,72 @@
+{
+  "id": "oir-004912",
+  "slug": "0804-ibn-mulaqqin-khulasat-badr-munir",
+  "title": {
+    "canonical": "Khulasat Badr Munir",
+    "ar": "خلاصة البدر المنير"
+  },
+  "author": {
+    "canonical": "Ibn Mulaqqin",
+    "ar": "ابن الملقن سراج الدين أبو حفص عمر بن علي بن أحمد الشافعي المصري"
+  },
+  "aliases": [],
+  "author_death_hijri": 804,
+  "author_death_ce": 1402,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0804IbnMulaqqin.KhulasatBadrMunir.JK000734-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0804IbnMulaqqin/0804IbnMulaqqin.KhulasatBadrMunir/0804IbnMulaqqin.KhulasatBadrMunir.JK000734-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0804/0804IbnMulaqqin.KhulasatBadrMunir.JK000734-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0804IbnMulaqqin/0804IbnMulaqqin.KhulasatBadrMunir/0804IbnMulaqqin.KhulasatBadrMunir.JK000734-ara1",
+      "size_bytes": 1075203,
+      "checksum_sha256": "915cd10dd64dc230ec73e70b49fa0a2a3803bec8bee6312061b8b6bdb394195d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "حمدي عبد المجيد إسماعيل السلفي | الرياض | 1410 | مكتبة الرشد"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0804IbnMulaqqin.KhulasatBadrMunir.Shamela0021104-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0804IbnMulaqqin/0804IbnMulaqqin.KhulasatBadrMunir/0804IbnMulaqqin.KhulasatBadrMunir.Shamela0021104-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0804/0804IbnMulaqqin.KhulasatBadrMunir.Shamela0021104-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0804IbnMulaqqin/0804IbnMulaqqin.KhulasatBadrMunir/0804IbnMulaqqin.KhulasatBadrMunir.Shamela0021104-ara1",
+      "size_bytes": 566226,
+      "checksum_sha256": "a877bf6523e2938f500d9cb0b292881922e30352066703e72f6dc452c2d4a8ec",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مكتبة الرشد للنشر والتوزيع"
+    }
+  ]
+}

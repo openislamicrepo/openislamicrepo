@@ -1,0 +1,72 @@
+{
+  "id": "oir-000236",
+  "slug": "0180-abu-shamaqmaq-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "ar": "ديوان أبو الشمقمق"
+  },
+  "author": {
+    "canonical": "Abu Shamaqmaq",
+    "ar": "أبو الشمقمق"
+  },
+  "aliases": [
+    "ديوان أبي الشمقمق"
+  ],
+  "author_death_hijri": 180,
+  "author_death_ce": 796,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0180AbuShamaqmaq.Diwan.JK007542-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0180AbuShamaqmaq/0180AbuShamaqmaq.Diwan/0180AbuShamaqmaq.Diwan.JK007542-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0180/0180AbuShamaqmaq.Diwan.JK007542-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0180AbuShamaqmaq/0180AbuShamaqmaq.Diwan/0180AbuShamaqmaq.Diwan.JK007542-ara1",
+      "size_bytes": 24582,
+      "checksum_sha256": "211afef8c29fa94af095f632e5873a3bb38db324e5c80ae64708fb24f18fdc05",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0180AbuShamaqmaq.Diwan.ShamAY0037964-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0180AbuShamaqmaq/0180AbuShamaqmaq.Diwan/0180AbuShamaqmaq.Diwan.ShamAY0037964-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0180/0180AbuShamaqmaq.Diwan.ShamAY0037964-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0180AbuShamaqmaq/0180AbuShamaqmaq.Diwan/0180AbuShamaqmaq.Diwan.ShamAY0037964-ara1",
+      "size_bytes": 24208,
+      "checksum_sha256": "21f774f209059c31bb7720a8898b176a2b6a61dc3c8b47d727d0fa05ce87d59a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

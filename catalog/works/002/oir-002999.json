@@ -1,0 +1,49 @@
+{
+  "id": "oir-002999",
+  "slug": "0564-abd-khaliq-ibn-asad-hanafi-mujam",
+  "title": {
+    "canonical": "Mujam",
+    "ar": "المعجم لعبد الخالق بن أسد الحنفي"
+  },
+  "author": {
+    "canonical": "Abd Khaliq Ibn Asad Hanafi",
+    "ar": "عبد الخالق بن أسد بن ثابت، الفقيه أبو محمد الدمشقي الحنفي المحدث الأطرابلسي الأصل"
+  },
+  "aliases": [],
+  "author_death_hijri": 564,
+  "author_death_ce": 1169,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "lexicography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0564CabdKhaliqIbnAsadHanafi.Mucjam.Sham19Y0123581-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0564CabdKhaliqIbnAsadHanafi/0564CabdKhaliqIbnAsadHanafi.Mucjam/0564CabdKhaliqIbnAsadHanafi.Mucjam.Sham19Y0123581-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0564/0564CabdKhaliqIbnAsadHanafi.Mucjam.Sham19Y0123581-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0564CabdKhaliqIbnAsadHanafi/0564CabdKhaliqIbnAsadHanafi.Mucjam/0564CabdKhaliqIbnAsadHanafi.Mucjam.Sham19Y0123581-ara1.completed",
+      "size_bytes": 494595,
+      "checksum_sha256": "11bf81ec3b5c6d24c4bcc041e53f8a4a3dba3e0a4dfa6bb411fe0e1650e8d0d4",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://worldcat.org/en/title/856939048 | نبيل سعد الدين جرار | الأولى 1434 ه - 2013 م | دار البشائر الإسلامية"
+    }
+  ]
+}

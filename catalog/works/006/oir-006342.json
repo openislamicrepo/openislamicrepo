@@ -1,0 +1,49 @@
+{
+  "id": "oir-006342",
+  "slug": "1175-muhammad-said-sunbul-awail",
+  "title": {
+    "canonical": "Awail",
+    "ar": "الأوائل السنبلية وذيلها"
+  },
+  "author": {
+    "canonical": "Muhammad Said Sunbul",
+    "ar": "محمد سعيد سنبل"
+  },
+  "aliases": [],
+  "author_death_hijri": 1175,
+  "author_death_ce": 1762,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1175MuhammadSacidSunbul.Awail.ShamAY0033555-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1175MuhammadSacidSunbul/1175MuhammadSacidSunbul.Awail/1175MuhammadSacidSunbul.Awail.ShamAY0033555-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1175/1175MuhammadSacidSunbul.Awail.ShamAY0033555-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1175MuhammadSacidSunbul/1175MuhammadSacidSunbul.Awail/1175MuhammadSacidSunbul.Awail.ShamAY0033555-ara1",
+      "size_bytes": 91370,
+      "checksum_sha256": "65ff43dae28503f63fcac149a5f2e7ee21ea357a200b0bdf574e62938c0d5008",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الفتاح أبو غدة | الأولى 1427 | دار البشائر الإسلامية [طبع مع العجالة المكية]"
+    }
+  ]
+}

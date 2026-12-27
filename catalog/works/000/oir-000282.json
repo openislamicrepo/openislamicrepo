@@ -1,0 +1,49 @@
+{
+  "id": "oir-000282",
+  "slug": "0200-yahya-ibn-bitriq-fusul-abuqrat",
+  "title": {
+    "canonical": "Fusul Abuqrat",
+    "ar": "كتاب الفصول لأبقراط اللتي تسمى التعليمات"
+  },
+  "author": {
+    "canonical": "Yahya ibn al-Bitriq",
+    "ar": "يحيى بن البطريق"
+  },
+  "aliases": [],
+  "author_death_hijri": 200,
+  "author_death_ce": 816,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "science",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0200YahyaIbnBitriq.FusulAbuqrat.GRAR000050-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0200YahyaIbnBitriq/0200YahyaIbnBitriq.FusulAbuqrat/0200YahyaIbnBitriq.FusulAbuqrat.GRAR000050-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0200/0200YahyaIbnBitriq.FusulAbuqrat.GRAR000050-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0200YahyaIbnBitriq/0200YahyaIbnBitriq.FusulAbuqrat/0200YahyaIbnBitriq.FusulAbuqrat.GRAR000050-ara1",
+      "size_bytes": 20080,
+      "checksum_sha256": "6a2ef988d0d4d7b10525bf6670e779a4670548f68cd00dde7cc9887a47427157",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/978680573 | https://www.graeco-arabic-studies.org/single-text/text/houtsma-188.html"
+    }
+  ]
+}

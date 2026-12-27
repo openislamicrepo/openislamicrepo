@@ -1,0 +1,49 @@
+{
+  "id": "oir-003282",
+  "slug": "0597-ibn-jawzi-qalaid-nuhur",
+  "title": {
+    "canonical": "Qalaid Nuhur",
+    "ar": "قلائد النحور"
+  },
+  "author": {
+    "canonical": "Ibn al-Jawzi",
+    "ar": "ابن الجوزي"
+  },
+  "aliases": [],
+  "author_death_hijri": 597,
+  "author_death_ce": 1201,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "grammar",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0597IbnJawzi.QalaidNuhur.AOCP20251104053-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0597IbnJawzi/0597IbnJawzi.QalaidNuhur/0597IbnJawzi.QalaidNuhur.AOCP20251104053-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0597/0597IbnJawzi.QalaidNuhur.AOCP20251104053-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0597IbnJawzi/0597IbnJawzi.QalaidNuhur/0597IbnJawzi.QalaidNuhur.AOCP20251104053-ara1",
+      "size_bytes": 91089,
+      "checksum_sha256": "a0f58d3696b860ba05c63949460629440d8b44a5570ddacaab32a2f4f7e1d1c4",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "uncorrected_ocr": true
+    }
+  ]
+}

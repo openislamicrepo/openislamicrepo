@@ -1,0 +1,73 @@
+{
+  "id": "oir-000274",
+  "slug": "0198-sufyan-ibn-uyayna-juz-fihi-hadith",
+  "title": {
+    "canonical": "Juz Fihi Hadith",
+    "ar": "جزء ابن عيينة"
+  },
+  "author": {
+    "canonical": "Sufyan ibn Uyayna",
+    "ar": "سفيان بن عيينة"
+  },
+  "aliases": [
+    "حديث سفيان بن عيينة رواية الطائي"
+  ],
+  "author_death_hijri": 198,
+  "author_death_ce": 814,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0198SufyanIbnCuyayna.JuzFihiHadith.JK000578-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0198SufyanIbnCuyayna/0198SufyanIbnCuyayna.JuzFihiHadith/0198SufyanIbnCuyayna.JuzFihiHadith.JK000578-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0198/0198SufyanIbnCuyayna.JuzFihiHadith.JK000578-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0198SufyanIbnCuyayna/0198SufyanIbnCuyayna.JuzFihiHadith/0198SufyanIbnCuyayna.JuzFihiHadith.JK000578-ara1",
+      "size_bytes": 30452,
+      "checksum_sha256": "9c262c8132ee73b859828ecebe40f7d58e0589cd55043d15b479884206d3180c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أحمد بن عبد الرحمن الصويان | الخرج | 1407 | مكتبة المنار"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0198SufyanIbnCuyayna.JuzFihiHadith.ShamAY0032777-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0198SufyanIbnCuyayna/0198SufyanIbnCuyayna.JuzFihiHadith/0198SufyanIbnCuyayna.JuzFihiHadith.ShamAY0032777-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0198/0198SufyanIbnCuyayna.JuzFihiHadith.ShamAY0032777-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0198SufyanIbnCuyayna/0198SufyanIbnCuyayna.JuzFihiHadith/0198SufyanIbnCuyayna.JuzFihiHadith.ShamAY0032777-ara1",
+      "size_bytes": 83462,
+      "checksum_sha256": "aac6d9c85b767da9f78dc8641d26cbc7d5592f6bbf94349fdc452b7bd435e749",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

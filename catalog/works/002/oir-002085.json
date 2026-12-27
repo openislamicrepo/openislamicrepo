@@ -1,0 +1,50 @@
+{
+  "id": "oir-002085",
+  "slug": "0428-ibn-sina-shifa-kawn-wa-fasad",
+  "title": {
+    "canonical": "Shifa Kawn Wa Fasad",
+    "ar": "الكون والفساد من كتاب الشفاء"
+  },
+  "author": {
+    "canonical": "Abu Ali ibn Sina",
+    "ar": "أبو علي ابن سينا",
+    "tr": "İbn Sînâ"
+  },
+  "aliases": [],
+  "author_death_hijri": 428,
+  "author_death_ce": 1037,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0428IbnSina.ShifaKawnWaFasad.ALCorpus00007-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0428IbnSina/0428IbnSina.ShifaKawnWaFasad/0428IbnSina.ShifaKawnWaFasad.ALCorpus00007-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0428/0428IbnSina.ShifaKawnWaFasad.ALCorpus00007-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0428IbnSina/0428IbnSina.ShifaKawnWaFasad/0428IbnSina.ShifaKawnWaFasad.ALCorpus00007-ara1",
+      "size_bytes": 243924,
+      "checksum_sha256": "202f815ee69e8d6a02045588dd4752d9c9fae15102c10da18d92435383442470",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/494917819"
+    }
+  ]
+}

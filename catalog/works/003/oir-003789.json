@@ -1,0 +1,49 @@
+{
+  "id": "oir-003789",
+  "slug": "0664-ibn-tawus-qabas-min-kitab-ghiyath",
+  "title": {
+    "canonical": "Qabas Min Kitab Ghiyath",
+    "ar": "قبس من غياث سلطان الورى"
+  },
+  "author": {
+    "canonical": "Ibn Tawus",
+    "ar": "السيد ابن طاووس"
+  },
+  "aliases": [],
+  "author_death_hijri": 664,
+  "author_death_ce": 1266,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0664IbnTawus.QabasMinKitabGhiyath.Shia001376-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0664IbnTawus/0664IbnTawus.QabasMinKitabGhiyath/0664IbnTawus.QabasMinKitabGhiyath.Shia001376-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0664/0664IbnTawus.QabasMinKitabGhiyath.Shia001376-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0664IbnTawus/0664IbnTawus.QabasMinKitabGhiyath/0664IbnTawus.QabasMinKitabGhiyath.Shia001376-ara1",
+      "size_bytes": 17342,
+      "checksum_sha256": "c5154c62666599dcdd8eb4611ee39d90ea451bb3508159f7fbd1227e629949d2",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مدرسة الإمام المهدي (ع) - قم المقدسة"
+    }
+  ]
+}

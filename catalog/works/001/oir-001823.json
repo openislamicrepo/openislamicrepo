@@ -1,0 +1,49 @@
+{
+  "id": "oir-001823",
+  "slug": "0400-ali-ibn-isa-kahhal-tadhkirat-kahhalin",
+  "title": {
+    "canonical": "Tadhkirat Kahhalin",
+    "ar": "تذكرة الكحالين"
+  },
+  "author": {
+    "canonical": "Ali ibn Isa al-Kahhal",
+    "ar": "علي بن عيسى الكحال"
+  },
+  "aliases": [],
+  "author_death_hijri": 400,
+  "author_death_ce": 1010,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "science",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0400CaliIbnCisaKahhal.TadhkiratKahhalin.AOCP20251104021-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0400CaliIbnCisaKahhal/0400CaliIbnCisaKahhal.TadhkiratKahhalin/0400CaliIbnCisaKahhal.TadhkiratKahhalin.AOCP20251104021-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0400/0400CaliIbnCisaKahhal.TadhkiratKahhalin.AOCP20251104021-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0400CaliIbnCisaKahhal/0400CaliIbnCisaKahhal.TadhkiratKahhalin/0400CaliIbnCisaKahhal.TadhkiratKahhalin.AOCP20251104021-ara1",
+      "size_bytes": 771784,
+      "checksum_sha256": "ce2209163f048890c24d2b5245a60719feb98cbb18897badf52ea9bef9ae7cd8",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "uncorrected_ocr": true
+    }
+  ]
+}

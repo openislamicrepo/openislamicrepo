@@ -1,0 +1,49 @@
+{
+  "id": "oir-001570",
+  "slug": "0377-ibn-ahmad-farisi-masail-shiraziyyat",
+  "title": {
+    "canonical": "Masail Shiraziyyat"
+  },
+  "author": {
+    "canonical": "Ibn Ahmad al-Farisi",
+    "ar": "ابن أحمد الفارسي"
+  },
+  "aliases": [],
+  "author_death_hijri": 377,
+  "author_death_ce": 987,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0377IbnAhmadFarisi.MasailShiraziyyat.Kraken22021606121900-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0377IbnAhmadFarisi/0377IbnAhmadFarisi.MasailShiraziyyat/0377IbnAhmadFarisi.MasailShiraziyyat.Kraken22021606121900-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0377/0377IbnAhmadFarisi.MasailShiraziyyat.Kraken22021606121900-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0377IbnAhmadFarisi/0377IbnAhmadFarisi.MasailShiraziyyat/0377IbnAhmadFarisi.MasailShiraziyyat.Kraken22021606121900-ara1",
+      "size_bytes": 1347974,
+      "checksum_sha256": "29083973e651335a35955be4057ab0664f4374568bf0abd91f7cc7e10eea55c6",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/4770432559",
+      "uncorrected_ocr": true
+    }
+  ]
+}

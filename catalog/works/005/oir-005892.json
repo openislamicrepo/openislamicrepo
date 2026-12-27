@@ -1,0 +1,71 @@
+{
+  "id": "oir-005892",
+  "slug": "0993-muhaqqiq-ardabili-risala-ula-fi-kharaj",
+  "title": {
+    "canonical": "Risala Ula Fi Kharaj",
+    "ar": "الرسالة الأولى في الخراج"
+  },
+  "author": {
+    "canonical": "Muhaqqiq Ardabili",
+    "ar": "المحقق الأردبيلي"
+  },
+  "aliases": [],
+  "author_death_hijri": 993,
+  "author_death_ce": 1585,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0993MuhaqqiqArdabili.RisalaUlaFiKharaj.Shia000180BK1-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0993MuhaqqiqArdabili/0993MuhaqqiqArdabili.RisalaUlaFiKharaj/0993MuhaqqiqArdabili.RisalaUlaFiKharaj.Shia000180BK1-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0993/0993MuhaqqiqArdabili.RisalaUlaFiKharaj.Shia000180BK1-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0993MuhaqqiqArdabili/0993MuhaqqiqArdabili.RisalaUlaFiKharaj/0993MuhaqqiqArdabili.RisalaUlaFiKharaj.Shia000180BK1-ara1",
+      "size_bytes": 17766,
+      "checksum_sha256": "69e286a05b5e9469423834a2e37708d4a718ce6fddf9af11ddf76c5daaead94b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مؤسسة النشر الإسلامي | جمادي الثانية 1413"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0993MuhaqqiqArdabili.RisalaUlaFiKharaj.Masaha001141-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0993MuhaqqiqArdabili/0993MuhaqqiqArdabili.RisalaUlaFiKharaj/0993MuhaqqiqArdabili.RisalaUlaFiKharaj.Masaha001141-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0993/0993MuhaqqiqArdabili.RisalaUlaFiKharaj.Masaha001141-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0993MuhaqqiqArdabili/0993MuhaqqiqArdabili.RisalaUlaFiKharaj/0993MuhaqqiqArdabili.RisalaUlaFiKharaj.Masaha001141-ara1",
+      "size_bytes": 49604,
+      "checksum_sha256": "10056272b7d06be972864896f7c4ef636a5be476780614f1e17a4a402ee69d66",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

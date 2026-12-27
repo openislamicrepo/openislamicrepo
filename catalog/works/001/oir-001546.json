@@ -1,0 +1,48 @@
+{
+  "id": "oir-001546",
+  "slug": "0374-ibn-husayn-azdi-mawaiz",
+  "title": {
+    "canonical": "Mawaiz",
+    "ar": "كتاب فيه مواعظ وحكمة لأبي الفتح الأزدي"
+  },
+  "author": {
+    "canonical": "Ibn Husayn Azdi",
+    "ar": "أبو الفتح محمد بن الحسين بن أحمد بن عبد الله بن بريدة الموصلي الأزدي"
+  },
+  "aliases": [],
+  "author_death_hijri": 374,
+  "author_death_ce": 984,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0374IbnHusaynAzdi.Mawaciz.ShamAY0032941-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0374IbnHusaynAzdi/0374IbnHusaynAzdi.Mawaciz/0374IbnHusaynAzdi.Mawaciz.ShamAY0032941-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0374/0374IbnHusaynAzdi.Mawaciz.ShamAY0032941-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0374IbnHusaynAzdi/0374IbnHusaynAzdi.Mawaciz/0374IbnHusaynAzdi.Mawaciz.ShamAY0032941-ara1",
+      "size_bytes": 27826,
+      "checksum_sha256": "4cedeaeeaf77038dc0f8073fc4c94a8b21180c9835f0a8b1f00d3d727f88dc7c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

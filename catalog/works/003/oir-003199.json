@@ -1,0 +1,72 @@
+{
+  "id": "oir-003199",
+  "slug": "0593-ibn-muhammad-jamal-din-ghaznawi-usul-din",
+  "title": {
+    "canonical": "Usul Din",
+    "ar": "كتاب أصول الدين"
+  },
+  "author": {
+    "canonical": "Ibn Muhammad Jamal Din Ghaznawi",
+    "ar": "الغزنوي"
+  },
+  "aliases": [],
+  "author_death_hijri": 593,
+  "author_death_ce": 1197,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0593IbnMuhammadJamalDinGhaznawi.UsulDin.JK001464-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0593IbnMuhammadJamalDinGhaznawi/0593IbnMuhammadJamalDinGhaznawi.UsulDin/0593IbnMuhammadJamalDinGhaznawi.UsulDin.JK001464-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0593/0593IbnMuhammadJamalDinGhaznawi.UsulDin.JK001464-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0593IbnMuhammadJamalDinGhaznawi/0593IbnMuhammadJamalDinGhaznawi.UsulDin/0593IbnMuhammadJamalDinGhaznawi.UsulDin.JK001464-ara1",
+      "size_bytes": 84802,
+      "checksum_sha256": "01e5178e16bcc953ff6742c29d9eb36950b5d69652642386d12051b122dbb036",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الدكتور عمر وفيق الداعوق | بيروت - لبنان | 1419 - 1998 | دار البشائر الإسلامية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0593IbnMuhammadJamalDinGhaznawi.UsulDin.Shamela0006371-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0593IbnMuhammadJamalDinGhaznawi/0593IbnMuhammadJamalDinGhaznawi.UsulDin/0593IbnMuhammadJamalDinGhaznawi.UsulDin.Shamela0006371-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0593/0593IbnMuhammadJamalDinGhaznawi.UsulDin.Shamela0006371-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0593IbnMuhammadJamalDinGhaznawi/0593IbnMuhammadJamalDinGhaznawi.UsulDin/0593IbnMuhammadJamalDinGhaznawi.UsulDin.Shamela0006371-ara1",
+      "size_bytes": 88563,
+      "checksum_sha256": "24fd84d21a786fd72be1b2f7b9674eede95af2df002f1abae7b153834690c42e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الدكتور عمر وفيق الداعوق | دار البشائر الإسلامية - بيروت - لبنان"
+    }
+  ]
+}

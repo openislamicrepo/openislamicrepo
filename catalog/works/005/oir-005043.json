@@ -1,0 +1,97 @@
+{
+  "id": "oir-005043",
+  "slug": "0832-taqi-fasi-iqd-thamin",
+  "title": {
+    "canonical": "al-Iqd al-Thamin fi Tarikh al-Balad al-Amin",
+    "ar": "العقد الثمين فى تاريخ البلد الأمين"
+  },
+  "author": {
+    "canonical": "al-Taqi al-Fasi",
+    "ar": "التقي الفاسي"
+  },
+  "aliases": [
+    "Iqd Thamin"
+  ],
+  "author_death_hijri": 832,
+  "author_death_ce": 1429,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0832TaqiFasi.CiqdThamin.Rafed0002209Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0832TaqiFasi/0832TaqiFasi.CiqdThamin/0832TaqiFasi.CiqdThamin.Rafed0002209Vols-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0832/0832TaqiFasi.CiqdThamin.Rafed0002209Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0832TaqiFasi/0832TaqiFasi.CiqdThamin/0832TaqiFasi.CiqdThamin.Rafed0002209Vols-ara1.completed",
+      "size_bytes": 7090563,
+      "checksum_sha256": "62a46ad61a03a70b96f09c6a2e7136bab1dbe55d6fa0bfc060f94c7b50d3d22e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://worldcat.org/en/title/4770228844 | محمّد عبد القادر أحمد عطا | 1 | دار الكتب العلميّة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0832TaqiFasi.CiqdThamin.MMS00002-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0832TaqiFasi/0832TaqiFasi.CiqdThamin/0832TaqiFasi.CiqdThamin.MMS00002-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0832/0832TaqiFasi.CiqdThamin.MMS00002-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0832TaqiFasi/0832TaqiFasi.CiqdThamin/0832TaqiFasi.CiqdThamin.MMS00002-ara1",
+      "size_bytes": 6482561,
+      "checksum_sha256": "51a54e0ac32a32588213ff57e84291461053a2b9c8ab6471168efdf389dfd085",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "Muḥammad Ḥāmid Al-Faqī | Maṭba‘at al-Sinna al-Muḥammadīya"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0832TaqiFasi.CiqdThamin.Sham19Y0020989-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0832TaqiFasi/0832TaqiFasi.CiqdThamin/0832TaqiFasi.CiqdThamin.Sham19Y0020989-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0832/0832TaqiFasi.CiqdThamin.Sham19Y0020989-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0832TaqiFasi/0832TaqiFasi.CiqdThamin/0832TaqiFasi.CiqdThamin.Sham19Y0020989-ara1",
+      "size_bytes": 8178612,
+      "checksum_sha256": "b5244e551654c52a81575652763ac4431f4e5668f641cd038984697b1cca466a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد عبد القادر عطا | الأولى، 1998 م | دار الكتب العلمية، بيروت"
+    }
+  ]
+}

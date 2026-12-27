@@ -1,0 +1,70 @@
+{
+  "id": "oir-002643",
+  "slug": "0492-abu-murshid-maarri-tafsir-abyat",
+  "title": {
+    "canonical": "Tafsir Abyat",
+    "ar": "تفسير أبيات المعاني من شعر أبي الطيب المتنبي"
+  },
+  "author": {
+    "canonical": "Abu Murshid Maarri",
+    "ar": "أحمد بن عبد الله بن سليمان بن محمد بن سليمان المعري، التنوخي"
+  },
+  "aliases": [],
+  "author_death_hijri": 492,
+  "author_death_ce": 1099,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0492AbuMurshidMacarri.TafsirAbyat.JK010780-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0492AbuMurshidMacarri/0492AbuMurshidMacarri.TafsirAbyat/0492AbuMurshidMacarri.TafsirAbyat.JK010780-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0492/0492AbuMurshidMacarri.TafsirAbyat.JK010780-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0492AbuMurshidMacarri/0492AbuMurshidMacarri.TafsirAbyat/0492AbuMurshidMacarri.TafsirAbyat.JK010780-ara1",
+      "size_bytes": 575912,
+      "checksum_sha256": "f695251668f7717a21d867ebfc4791caff3c6da5684679140537d0cc4f85dc61",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0492AbuMurshidMacarri.TafsirAbyat.Shamela0000780-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0492AbuMurshidMacarri/0492AbuMurshidMacarri.TafsirAbyat/0492AbuMurshidMacarri.TafsirAbyat.Shamela0000780-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0492/0492AbuMurshidMacarri.TafsirAbyat.Shamela0000780-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0492AbuMurshidMacarri/0492AbuMurshidMacarri.TafsirAbyat/0492AbuMurshidMacarri.TafsirAbyat.Shamela0000780-ara1",
+      "size_bytes": 576260,
+      "checksum_sha256": "c128a47bf93302933fa3551ebe87f467b0d762ec4c55f24fb9b0f7c0321688b0",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

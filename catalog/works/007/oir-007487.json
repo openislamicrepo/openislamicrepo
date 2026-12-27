@@ -1,0 +1,49 @@
+{
+  "id": "oir-007487",
+  "slug": "1371-muhsin-amin-amili-ayan-shia",
+  "title": {
+    "canonical": "Ayan Shia",
+    "ar": "أعيان الشيعة"
+  },
+  "author": {
+    "canonical": "Muhsin Amin Amili",
+    "ar": "السيد محسن الأمين"
+  },
+  "aliases": [],
+  "author_death_hijri": 1371,
+  "author_death_ce": 1952,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1371MuhsinAminCamili.AcyanShica.Shia003636Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1371MuhsinAminCamili/1371MuhsinAminCamili.AcyanShica/1371MuhsinAminCamili.AcyanShica.Shia003636Vols-ara1.inProgress",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1371/1371MuhsinAminCamili.AcyanShica.Shia003636Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1371MuhsinAminCamili/1371MuhsinAminCamili.AcyanShica/1371MuhsinAminCamili.AcyanShica.Shia003636Vols-ara1.inProgress",
+      "size_bytes": 44365460,
+      "checksum_sha256": "ea9781f9d8826d4e11eba742564ed9312d46b04baa7741b7883677f30ca1d607",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "تحقيق وتخريج : حسن الأمين"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "oir-003848",
+  "slug": "0672-nasir-din-tusi-jawahir-faraid",
+  "title": {
+    "canonical": "Jawahir Faraid",
+    "ar": "جواهر الفرائض"
+  },
+  "author": {
+    "canonical": "Nasir al-Din al-Tusi",
+    "ar": "نصير الدين الطوسي"
+  },
+  "aliases": [],
+  "author_death_hijri": 672,
+  "author_death_ce": 1274,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0672NasirDinTusi.JawahirFaraid.Masaha001043-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0672NasirDinTusi/0672NasirDinTusi.JawahirFaraid/0672NasirDinTusi.JawahirFaraid.Masaha001043-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0672/0672NasirDinTusi.JawahirFaraid.Masaha001043-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0672NasirDinTusi/0672NasirDinTusi.JawahirFaraid/0672NasirDinTusi.JawahirFaraid.Masaha001043-ara1",
+      "size_bytes": 66724,
+      "checksum_sha256": "4c2861fe4193ad893a7a045103e7f1c1ed862d70caab99a36e815ea2dca3b943",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

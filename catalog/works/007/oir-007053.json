@@ -1,0 +1,48 @@
+{
+  "id": "oir-007053",
+  "slug": "1341-ismail-sabri-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "ar": "ديوان إسماعيل صبري"
+  },
+  "author": {
+    "canonical": "Ismail Sabri",
+    "ar": "إسماعيل صبري"
+  },
+  "aliases": [],
+  "author_death_hijri": 1341,
+  "author_death_ce": 1923,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1341IsmacilSabri.Diwan.Hindawi083084604-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1341IsmacilSabri/1341IsmacilSabri.Diwan/1341IsmacilSabri.Diwan.Hindawi083084604-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1341/1341IsmacilSabri.Diwan.Hindawi083084604-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1341IsmacilSabri/1341IsmacilSabri.Diwan/1341IsmacilSabri.Diwan.Hindawi083084604-ara1",
+      "size_bytes": 639407,
+      "checksum_sha256": "e773df44fdafa2b4966be77fa6cba0f670051e84923fca219b6eb13bfdb9bea5",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

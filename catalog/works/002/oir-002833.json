@@ -1,0 +1,70 @@
+{
+  "id": "oir-002833",
+  "slug": "0527-ibn-hamdis-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "ar": "ديوان عبد الجبار بن حمديس"
+  },
+  "author": {
+    "canonical": "Ibn Hamdis",
+    "ar": "عبد الجبار بن حمديس"
+  },
+  "aliases": [],
+  "author_death_hijri": 527,
+  "author_death_ce": 1133,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0527IbnHamdis.Diwan.JK007576-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0527IbnHamdis/0527IbnHamdis.Diwan/0527IbnHamdis.Diwan.JK007576-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0527/0527IbnHamdis.Diwan.JK007576-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0527IbnHamdis/0527IbnHamdis.Diwan/0527IbnHamdis.Diwan.JK007576-ara1",
+      "size_bytes": 633243,
+      "checksum_sha256": "4ef239468e991ba61cdc7b65e4f1facf9df73c8c4a1b0a4e7639781f712e8982",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0527IbnHamdis.Diwan.ShamAY0037952-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0527IbnHamdis/0527IbnHamdis.Diwan/0527IbnHamdis.Diwan.ShamAY0037952-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0527/0527IbnHamdis.Diwan.ShamAY0037952-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0527IbnHamdis/0527IbnHamdis.Diwan/0527IbnHamdis.Diwan.ShamAY0037952-ara1",
+      "size_bytes": 592233,
+      "checksum_sha256": "1a223cb37f504488938e5d27baeea74213d611e09015c06b59d5350b9e2c73d2",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

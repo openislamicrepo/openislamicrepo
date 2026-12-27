@@ -1,0 +1,47 @@
+{
+  "id": "oir-001149",
+  "slug": "0322-abd-allah-mahdi-kitab-asrar",
+  "title": {
+    "canonical": "Kitab Asrar"
+  },
+  "author": {
+    "canonical": "Abd Allah al-Mahdi",
+    "ar": "عبد الله المهدي"
+  },
+  "aliases": [],
+  "author_death_hijri": 322,
+  "author_death_ce": 934,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0322CabdAllahMahdi.KitabAsrar.AQ001-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0322CabdAllahMahdi/0322CabdAllahMahdi.KitabAsrar/0322CabdAllahMahdi.KitabAsrar.AQ001-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0322/0322CabdAllahMahdi.KitabAsrar.AQ001-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0322CabdAllahMahdi/0322CabdAllahMahdi.KitabAsrar/0322CabdAllahMahdi.KitabAsrar.AQ001-ara1",
+      "size_bytes": 16758,
+      "checksum_sha256": "770330f28cb03f10e7c93102b10d9e10ab11deb86ce06cb7a5f64c38152b24e7",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

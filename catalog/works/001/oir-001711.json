@@ -1,0 +1,72 @@
+{
+  "id": "oir-001711",
+  "slug": "0387-ibn-batta-ukbari-ibtal-hiyal",
+  "title": {
+    "canonical": "Ibtal Hiyal",
+    "ar": "إبطال الحيل"
+  },
+  "author": {
+    "canonical": "Ibn Batta al-Ukbari",
+    "ar": "ابن بطة العكبري"
+  },
+  "aliases": [],
+  "author_death_hijri": 387,
+  "author_death_ce": 997,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0387IbnBattaCukbari.IbtalHiyal.JK000181-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0387IbnBattaCukbari/0387IbnBattaCukbari.IbtalHiyal/0387IbnBattaCukbari.IbtalHiyal.JK000181-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0387/0387IbnBattaCukbari.IbtalHiyal.JK000181-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0387IbnBattaCukbari/0387IbnBattaCukbari.IbtalHiyal/0387IbnBattaCukbari.IbtalHiyal.JK000181-ara1",
+      "size_bytes": 91909,
+      "checksum_sha256": "0414e2aaf53e956f59a28e39e9d04aadaf603078a69b7c5555b73f5e5b777f3a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "زهير الشاويش | بيروت | 1403 | المكتب الإسلامي"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0387IbnBattaCukbari.IbtalHiyal.Shamela0008257-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0387IbnBattaCukbari/0387IbnBattaCukbari.IbtalHiyal/0387IbnBattaCukbari.IbtalHiyal.Shamela0008257-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0387/0387IbnBattaCukbari.IbtalHiyal.Shamela0008257-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0387IbnBattaCukbari/0387IbnBattaCukbari.IbtalHiyal/0387IbnBattaCukbari.IbtalHiyal.Shamela0008257-ara1",
+      "size_bytes": 96631,
+      "checksum_sha256": "25cbaea4acc53c1c004360703c885a692a3b21a83f91121bb9fdc46aed2edaaf",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "زهير الشاويش | المكتب الإسلامي - بيروت"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "oir-005730",
+  "slug": "0950-shaykh-zadah-sharh-qawaid-irab",
+  "title": {
+    "canonical": "Sharh Qawaid Irab",
+    "ar": "شرح (قواعد الإعراب لابن هشام)"
+  },
+  "author": {
+    "canonical": "Shaykh Zadah",
+    "ar": "شيخ زاده"
+  },
+  "aliases": [],
+  "author_death_hijri": 950,
+  "author_death_ce": 1543,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "grammar",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0950ShaykhZadah.SharhQawacidIcrab.Sham19Y0019236-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0950ShaykhZadah/0950ShaykhZadah.SharhQawacidIcrab/0950ShaykhZadah.SharhQawacidIcrab.Sham19Y0019236-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0950/0950ShaykhZadah.SharhQawacidIcrab.Sham19Y0019236-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0950ShaykhZadah/0950ShaykhZadah.SharhQawacidIcrab/0950ShaykhZadah.SharhQawacidIcrab.Sham19Y0019236-ara1",
+      "size_bytes": 398090,
+      "checksum_sha256": "772a9221bc48f96e6a62aafedf5133a2a7953eef4ffbb3e17f30ab115553205f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "إسماعيل إسماعيل مروة | الأولى، 1416 ه - 1995 م | دار الفكر المعاصر (بيروت - لبنان)، دار الفكر (دمشق - سورية)"
+    }
+  ]
+}

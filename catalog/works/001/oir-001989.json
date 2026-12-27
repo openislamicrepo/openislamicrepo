@@ -1,0 +1,49 @@
+{
+  "id": "oir-001989",
+  "slug": "0415-qadi-abd-jabbar-muhit-bi-taklif",
+  "title": {
+    "canonical": "Muhit Bi Taklif",
+    "ar": "المحيط بالتكليف"
+  },
+  "author": {
+    "canonical": "al-QadiAbd al-Jabbar",
+    "ar": "القاضيعبد الجبار"
+  },
+  "aliases": [],
+  "author_death_hijri": 415,
+  "author_death_ce": 1024,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0415QadiCabdJabbar.MuhitBiTaklif.AOCP20251104022-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0415QadiCabdJabbar/0415QadiCabdJabbar.MuhitBiTaklif/0415QadiCabdJabbar.MuhitBiTaklif.AOCP20251104022-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0415/0415QadiCabdJabbar.MuhitBiTaklif.AOCP20251104022-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0415QadiCabdJabbar/0415QadiCabdJabbar.MuhitBiTaklif/0415QadiCabdJabbar.MuhitBiTaklif.AOCP20251104022-ara1",
+      "size_bytes": 1293472,
+      "checksum_sha256": "e8018c63a79601f2c2249b30842b5b6a462d37b2ffaf309ca943359e9290bc7f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "uncorrected_ocr": true
+    }
+  ]
+}

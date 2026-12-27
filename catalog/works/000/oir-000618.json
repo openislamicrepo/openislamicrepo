@@ -1,0 +1,48 @@
+{
+  "id": "oir-000618",
+  "slug": "0259-hunayn-ibn-ishaq-tafsir-jalinus-li-fusul-abuqrat",
+  "title": {
+    "canonical": "Tafsir Jalinus Li Fusul Abuqrat",
+    "ar": "شرح جالينوس لفصول أبقراط بترجمة حنين بن إسحق"
+  },
+  "author": {
+    "canonical": "Hunayn ibn Ishaq",
+    "ar": "هنين بن اسحاق"
+  },
+  "aliases": [],
+  "author_death_hijri": 259,
+  "author_death_ce": 873,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "science",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0259HunaynIbnIshaq.TafsirJalinusLiFusulAbuqrat.ArabCommAph051689293Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0259HunaynIbnIshaq/0259HunaynIbnIshaq.TafsirJalinusLiFusulAbuqrat/0259HunaynIbnIshaq.TafsirJalinusLiFusulAbuqrat.ArabCommAph051689293Vols-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0259/0259HunaynIbnIshaq.TafsirJalinusLiFusulAbuqrat.ArabCommAph051689293Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0259HunaynIbnIshaq/0259HunaynIbnIshaq.TafsirJalinusLiFusulAbuqrat/0259HunaynIbnIshaq.TafsirJalinusLiFusulAbuqrat.ArabCommAph051689293Vols-ara1.completed",
+      "size_bytes": 1195840,
+      "checksum_sha256": "10a6144766cd070d5e714a318d7c56d5b70a59a061a4ac63c42b318b0b4a43ea",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

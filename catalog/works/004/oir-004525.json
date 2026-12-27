@@ -1,0 +1,48 @@
+{
+  "id": "oir-004525",
+  "slug": "0750-ibn-qasim-kilani-sharh-fusul-abuqrat",
+  "title": {
+    "canonical": "Sharh Fusul Abuqrat",
+    "ar": "شرح فصول أبقراط للكيلاني"
+  },
+  "author": {
+    "canonical": "Ibn Qasim Kilani",
+    "ar": "الكيلاني"
+  },
+  "aliases": [],
+  "author_death_hijri": 750,
+  "author_death_ce": 1349,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "science",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0750IbnQasimKilani.SharhFusulAbuqrat.ArabCommAph051688739-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0750IbnQasimKilani/0750IbnQasimKilani.SharhFusulAbuqrat/0750IbnQasimKilani.SharhFusulAbuqrat.ArabCommAph051688739-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0750/0750IbnQasimKilani.SharhFusulAbuqrat.ArabCommAph051688739-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0750IbnQasimKilani/0750IbnQasimKilani.SharhFusulAbuqrat/0750IbnQasimKilani.SharhFusulAbuqrat.ArabCommAph051688739-ara1.completed",
+      "size_bytes": 806612,
+      "checksum_sha256": "861134cbfa08bf1e5c284ef81611889695aa1c0047dd6ad5d59fa2f02ae3eee9",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

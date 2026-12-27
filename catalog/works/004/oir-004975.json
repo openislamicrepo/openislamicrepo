@@ -1,0 +1,49 @@
+{
+  "id": "oir-004975",
+  "slug": "0814-ibn-zayyat-kawakib-sayyara",
+  "title": {
+    "canonical": "Kawakib Sayyara"
+  },
+  "author": {
+    "canonical": "Ibn al-Zayyat",
+    "ar": "ابن الزياط"
+  },
+  "aliases": [],
+  "author_death_hijri": 814,
+  "author_death_ce": 1411,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0814IbnZayyat.KawakibSayyara.Kraken220208041043-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0814IbnZayyat/0814IbnZayyat.KawakibSayyara/0814IbnZayyat.KawakibSayyara.Kraken220208041043-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0814/0814IbnZayyat.KawakibSayyara.Kraken220208041043-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0814IbnZayyat/0814IbnZayyat.KawakibSayyara/0814IbnZayyat.KawakibSayyara.Kraken220208041043-ara1",
+      "size_bytes": 1442292,
+      "checksum_sha256": "95f875056ae1054a1aa3a50b7d2d47e2e5c1f5f69ea6f69f2efe96a916c93e51",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/872297790",
+      "uncorrected_ocr": true
+    }
+  ]
+}

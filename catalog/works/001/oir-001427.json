@@ -1,0 +1,75 @@
+{
+  "id": "oir-001427",
+  "slug": "0360-tabarani-juz-hadith-ahl-basra",
+  "title": {
+    "canonical": "Juz Hadith Ahl Basra",
+    "ar": "جزء فيه حكايات عن الشافعي وغيره"
+  },
+  "author": {
+    "canonical": "Sulayman ibn Ahmad al-Tabarani",
+    "ar": "سليمان بن أحمد الطبراني",
+    "tr": "İmam Taberânî"
+  },
+  "aliases": [
+    "جزء فيه ما انتقى أبو بكر أحمد بن موسى ابن مردويه على أبي القاسم الطبراني من حديثه لأهل البصرة"
+  ],
+  "author_death_hijri": 360,
+  "author_death_ce": 971,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0360Tabarani.JuzHadithAhlBasra.ShamAY0033643-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0360Tabarani/0360Tabarani.JuzHadithAhlBasra/0360Tabarani.JuzHadithAhlBasra.ShamAY0033643-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0360/0360Tabarani.JuzHadithAhlBasra.ShamAY0033643-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0360Tabarani/0360Tabarani.JuzHadithAhlBasra/0360Tabarani.JuzHadithAhlBasra.ShamAY0033643-ara1",
+      "size_bytes": 20066,
+      "checksum_sha256": "ae42f4a1cdbe853082ba938f7dfdf86e900e59f87f3417230936a8eff717a044",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أبو هاشم إبراهيم بن منصور الهاشمي الأمير | الأولى 1431 ه - 2010 م | دار البشائر الإسلامية [طبع ضمن سلسلة لقاء العشر الأواخر بالمسجد الحرام (144)]"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0360Tabarani.JuzHadithAhlBasra.Shamela0026474-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0360Tabarani/0360Tabarani.JuzHadithAhlBasra/0360Tabarani.JuzHadithAhlBasra.Shamela0026474-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0360/0360Tabarani.JuzHadithAhlBasra.Shamela0026474-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0360Tabarani/0360Tabarani.JuzHadithAhlBasra/0360Tabarani.JuzHadithAhlBasra.Shamela0026474-ara1",
+      "size_bytes": 90981,
+      "checksum_sha256": "5ff500b8944fe95d9f35adb2117b0ba02d40c5c8ae5f6172244912ec52916bd8",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "بدر بن عبد الله البدر | أضواء السلف"
+    }
+  ]
+}

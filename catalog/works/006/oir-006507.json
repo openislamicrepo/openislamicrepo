@@ -1,0 +1,49 @@
+{
+  "id": "oir-006507",
+  "slug": "1225-ibn-nasir-najdi-majmuat-rasail",
+  "title": {
+    "canonical": "Majmuat Rasail",
+    "ar": "مجموعة الرسائل والمسائل والفتاوى"
+  },
+  "author": {
+    "canonical": "Ibn Nasir Najdi",
+    "ar": "حمد بن ناصر بن عثمان بن معمر النجدي التميمي الحنبلي"
+  },
+  "aliases": [],
+  "author_death_hijri": 1225,
+  "author_death_ce": 1810,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1225IbnNasirNajdi.MajmucatRasail.Shamela0011380-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1225IbnNasirNajdi/1225IbnNasirNajdi.MajmucatRasail/1225IbnNasirNajdi.MajmucatRasail.Shamela0011380-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1225/1225IbnNasirNajdi.MajmucatRasail.Shamela0011380-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1225IbnNasirNajdi/1225IbnNasirNajdi.MajmucatRasail/1225IbnNasirNajdi.MajmucatRasail.Shamela0011380-ara1",
+      "size_bytes": 827922,
+      "checksum_sha256": "d5967a006a7f14c68b1dda058f732ebceed44ea084d5bc60b35093c402952382",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دار ثقيف للنشر والتأليف، الطائف"
+    }
+  ]
+}

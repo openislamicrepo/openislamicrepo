@@ -1,0 +1,49 @@
+{
+  "id": "oir-004516",
+  "slug": "0749-taqi-din-adami-munawwar",
+  "title": {
+    "canonical": "Munawwar",
+    "ar": "المنور في راجح المحرر"
+  },
+  "author": {
+    "canonical": "Taqi Din Adami",
+    "ar": "تقي الدين أحمد بن محمد بن علي البغدادي، المقرئ الأدمي الحنبلي"
+  },
+  "aliases": [],
+  "author_death_hijri": 749,
+  "author_death_ce": 1348,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0749TaqiDinAdami.Munawwar.Sham19Y0016952-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0749TaqiDinAdami/0749TaqiDinAdami.Munawwar/0749TaqiDinAdami.Munawwar.Sham19Y0016952-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0749/0749TaqiDinAdami.Munawwar.Sham19Y0016952-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0749TaqiDinAdami/0749TaqiDinAdami.Munawwar/0749TaqiDinAdami.Munawwar.Sham19Y0016952-ara1",
+      "size_bytes": 543842,
+      "checksum_sha256": "8c52ad6d1c5c3a88e2a28667919cef72cfe705163297726b44038732fe071ee3",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. وليد عبد الله المنيس | الأولى، 1424 ه - 2003 م | دار البشائر الإسلامية للطباعة والنشر والتوزيع، بيروت - لبنان"
+    }
+  ]
+}

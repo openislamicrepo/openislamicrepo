@@ -1,0 +1,71 @@
+{
+  "id": "oir-005061",
+  "slug": "0833-ibn-jazari-zahr-faih",
+  "title": {
+    "canonical": "Zahr Faih",
+    "ar": "الزهر الفائح في ذكر من تنزه عن الذنوب والقبائح"
+  },
+  "author": {
+    "canonical": "Ibn Jazari",
+    "ar": "شمس الدين أبو الخير ابن الجزري، محمد بن محمد بن يوسف"
+  },
+  "aliases": [],
+  "author_death_hijri": 833,
+  "author_death_ce": 1430,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0833IbnJazari.ZahrFaih.Shamela0009102-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0833IbnJazari/0833IbnJazari.ZahrFaih/0833IbnJazari.ZahrFaih.Shamela0009102-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0833/0833IbnJazari.ZahrFaih.Shamela0009102-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0833IbnJazari/0833IbnJazari.ZahrFaih/0833IbnJazari.ZahrFaih.Shamela0009102-ara1.completed",
+      "size_bytes": 226560,
+      "checksum_sha256": "0cc2f9c2b962260614a196a31ed311cb9364b59b9c58243f32890ba0bcc11e24",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/744553748 | محمد عبد القادر عطا | دار الكتب العلمية، بيروت - لبنان"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0833IbnJazari.ZahrFaih.JK010408-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0833IbnJazari/0833IbnJazari.ZahrFaih/0833IbnJazari.ZahrFaih.JK010408-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0833/0833IbnJazari.ZahrFaih.JK010408-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0833IbnJazari/0833IbnJazari.ZahrFaih/0833IbnJazari.ZahrFaih.JK010408-ara1",
+      "size_bytes": 225284,
+      "checksum_sha256": "66c67e5de4ec00d053af3d466c09655b480a2b221c6dfc2d56894c9fdc96a3df",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

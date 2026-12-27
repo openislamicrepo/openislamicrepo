@@ -1,0 +1,70 @@
+{
+  "id": "oir-001657",
+  "slug": "0384-muhassin-tanukhi-mustajad",
+  "title": {
+    "canonical": "Mustajad",
+    "ar": "المستجاد من فعلات الأجواد"
+  },
+  "author": {
+    "canonical": "al-Qadi al-Tanukhi",
+    "ar": "القاضي التنوخي"
+  },
+  "aliases": [],
+  "author_death_hijri": 384,
+  "author_death_ce": 994,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0384MuhassinTanukhi.Mustajad.JK010768-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0384MuhassinTanukhi/0384MuhassinTanukhi.Mustajad/0384MuhassinTanukhi.Mustajad.JK010768-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0384/0384MuhassinTanukhi.Mustajad.JK010768-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0384MuhassinTanukhi/0384MuhassinTanukhi.Mustajad/0384MuhassinTanukhi.Mustajad.JK010768-ara1.completed",
+      "size_bytes": 387053,
+      "checksum_sha256": "84ac133c937314df342452e541c893b6129b1983de47dd7c01b60be39eef0c5e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0384MuhassinTanukhi.Mustajad.Shamela0000768-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0384MuhassinTanukhi/0384MuhassinTanukhi.Mustajad/0384MuhassinTanukhi.Mustajad.Shamela0000768-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0384/0384MuhassinTanukhi.Mustajad.Shamela0000768-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0384MuhassinTanukhi/0384MuhassinTanukhi.Mustajad/0384MuhassinTanukhi.Mustajad.Shamela0000768-ara1",
+      "size_bytes": 389637,
+      "checksum_sha256": "74a18ced583f05041b5fccdbac0471df3148a9ea576f96c4d6ed6c595ebc53ca",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

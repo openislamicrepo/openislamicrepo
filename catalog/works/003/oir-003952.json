@@ -1,0 +1,97 @@
+{
+  "id": "oir-003952",
+  "slug": "0687-ibn-nafis-sharh-tashrih-qanun",
+  "title": {
+    "canonical": "Sharh Tashrih Qanun",
+    "ar": "كتاب شرح تشريح القانون"
+  },
+  "author": {
+    "canonical": "Ibn Nafis",
+    "ar": "علاء الدين ابن النفيس، علي بن أبي الحزم القرشي"
+  },
+  "aliases": [
+    "شرح تشريح القانون - موافق للمطبوع",
+    "شرح تشريح القانون لابن سينا"
+  ],
+  "author_death_hijri": 687,
+  "author_death_ce": 1288,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "science",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0687IbnNafis.SharhTashrihQanun.JK009287-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0687IbnNafis/0687IbnNafis.SharhTashrihQanun/0687IbnNafis.SharhTashrihQanun.JK009287-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0687/0687IbnNafis.SharhTashrihQanun.JK009287-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0687IbnNafis/0687IbnNafis.SharhTashrihQanun/0687IbnNafis.SharhTashrihQanun.JK009287-ara1",
+      "size_bytes": 975889,
+      "checksum_sha256": "7994703aca81971b064b03ba2e354297285aeb716613a4983b46dce65ef49e32",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. سلمانقطاية ، د. بول غليونجي | القاهرة / مصر | 1407هـ / 1988م | المجلس الأعلى للثقافة بالاشتراك مع الهيئة المصرية للكتاب"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0687IbnNafis.SharhTashrihQanun.ShamAY0034791-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0687IbnNafis/0687IbnNafis.SharhTashrihQanun/0687IbnNafis.SharhTashrihQanun.ShamAY0034791-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0687/0687IbnNafis.SharhTashrihQanun.ShamAY0034791-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0687IbnNafis/0687IbnNafis.SharhTashrihQanun/0687IbnNafis.SharhTashrihQanun.ShamAY0034791-ara1",
+      "size_bytes": 1021263,
+      "checksum_sha256": "a568eeaf7b1bfe167b83b092e82ca6bc7026af98a2cee4974c4ce79c3c304daf",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. سلمانقطاية، د. بول غليونجي | بدون | المجلس الأعلى للثقافة بالاشتراك مع الهيئة المصرية للكتاب - القاهرة / مصر - 1407ه / 1988م،"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0687IbnNafis.SharhTashrihQanun.Shamela0000802-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0687IbnNafis/0687IbnNafis.SharhTashrihQanun/0687IbnNafis.SharhTashrihQanun.Shamela0000802-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0687/0687IbnNafis.SharhTashrihQanun.Shamela0000802-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0687IbnNafis/0687IbnNafis.SharhTashrihQanun/0687IbnNafis.SharhTashrihQanun.Shamela0000802-ara1",
+      "size_bytes": 996254,
+      "checksum_sha256": "76b8a86f0be320627f7823daf92a6099419daf5d872ffb7bde39c985032f2e51",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

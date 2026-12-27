@@ -1,0 +1,72 @@
+{
+  "id": "oir-003277",
+  "slug": "0597-ibn-jawzi-musaffa-bi-akuff",
+  "title": {
+    "canonical": "Musaffa Bi Akuff",
+    "ar": "المصفى بأكف أهل الرسوخ من علم الناسخ والمنسوخ"
+  },
+  "author": {
+    "canonical": "Ibn al-Jawzi",
+    "ar": "ابن الجوزي"
+  },
+  "aliases": [],
+  "author_death_hijri": 597,
+  "author_death_ce": 1201,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "ulum-al-quran",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0597IbnJawzi.MusaffaBiAkuff.JK000456-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0597IbnJawzi/0597IbnJawzi.MusaffaBiAkuff/0597IbnJawzi.MusaffaBiAkuff.JK000456-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0597/0597IbnJawzi.MusaffaBiAkuff.JK000456-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0597IbnJawzi/0597IbnJawzi.MusaffaBiAkuff/0597IbnJawzi.MusaffaBiAkuff.JK000456-ara1",
+      "size_bytes": 57158,
+      "checksum_sha256": "46b2d63d9d53429e545fe265070655f3a90e1fdbd13edb2cac7135d64174957e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. صالح الضامن | بيروت | 1415 | مؤسسة الرسالة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0597IbnJawzi.MusaffaBiAkuff.Shamela0008554-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0597IbnJawzi/0597IbnJawzi.MusaffaBiAkuff/0597IbnJawzi.MusaffaBiAkuff.Shamela0008554-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0597/0597IbnJawzi.MusaffaBiAkuff.Shamela0008554-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0597IbnJawzi/0597IbnJawzi.MusaffaBiAkuff/0597IbnJawzi.MusaffaBiAkuff.Shamela0008554-ara1",
+      "size_bytes": 56522,
+      "checksum_sha256": "9170660595a83ac5e3e4fc888dd30049a23af3e33427f0b1e4d70ef84fe66f61",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "حاتم صالح الضامن | مؤسسة الرسالة"
+    }
+  ]
+}

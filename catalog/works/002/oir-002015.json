@@ -1,0 +1,48 @@
+{
+  "id": "oir-002015",
+  "slug": "0420-ibn-muhammad-dimashqi-arbauna-buldaniyya",
+  "title": {
+    "canonical": "Arbauna Buldaniyya",
+    "ar": "الأربعون البلدانية"
+  },
+  "author": {
+    "canonical": "Ibn Muhammad Dimashqi",
+    "ar": "مسافر بن محمد بن حاجي الدمشقي"
+  },
+  "aliases": [],
+  "author_death_hijri": 420,
+  "author_death_ce": 1029,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0420IbnMuhammadDimashqi.ArbacunaBuldaniyya.Shamela0030586-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0420IbnMuhammadDimashqi/0420IbnMuhammadDimashqi.ArbacunaBuldaniyya/0420IbnMuhammadDimashqi.ArbacunaBuldaniyya.Shamela0030586-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0420/0420IbnMuhammadDimashqi.ArbacunaBuldaniyya.Shamela0030586-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0420IbnMuhammadDimashqi/0420IbnMuhammadDimashqi.ArbacunaBuldaniyya/0420IbnMuhammadDimashqi.ArbacunaBuldaniyya.Shamela0030586-ara1",
+      "size_bytes": 83200,
+      "checksum_sha256": "fa90f4dfb19a0adce8796d131be0f4fd1778953003328d1f7ac82ebcc91a39b7",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

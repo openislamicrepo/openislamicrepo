@@ -1,0 +1,51 @@
+{
+  "id": "oir-005180",
+  "slug": "0852-ibn-hajar-asqalani-dhayl-durar",
+  "title": {
+    "canonical": "Dhayl al-Durar al-Kamina fi Ayan al-Mia al-Tasia"
+  },
+  "author": {
+    "canonical": "Ibn Hajar al-Asqalani",
+    "ar": "ابن حجر العسقلاني",
+    "tr": "İbn Hacer el-Askalânî"
+  },
+  "aliases": [
+    "Dhayl Durar"
+  ],
+  "author_death_hijri": 852,
+  "author_death_ce": 1449,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0852IbnHajarCasqalani.DhaylDurar.MMS00017-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0852IbnHajarCasqalani/0852IbnHajarCasqalani.DhaylDurar/0852IbnHajarCasqalani.DhaylDurar.MMS00017-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0852/0852IbnHajarCasqalani.DhaylDurar.MMS00017-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0852IbnHajarCasqalani/0852IbnHajarCasqalani.DhaylDurar/0852IbnHajarCasqalani.DhaylDurar.MMS00017-ara1.completed",
+      "size_bytes": 433378,
+      "checksum_sha256": "0934144e0cc61690a423406859f6540609582f3d69d9ef1def9b9659ea502685",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://worldcat.org/en/title/47175291 | Aḥmad Farīd al-Mazīdī | Dār al-Kutub al-ʻIlmīyah"
+    }
+  ]
+}

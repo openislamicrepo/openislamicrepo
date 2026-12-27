@@ -1,0 +1,93 @@
+{
+  "id": "oir-002795",
+  "slug": "0517-ibn-khayyat-shair-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "ar": "ديوان ابن الخياط"
+  },
+  "author": {
+    "canonical": "Ibn Khayyat Shair",
+    "ar": "ابن الخياط"
+  },
+  "aliases": [],
+  "author_death_hijri": 517,
+  "author_death_ce": 1123,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0517IbnKhayyatShacir.Diwan.JK007588-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0517IbnKhayyatShacir/0517IbnKhayyatShacir.Diwan/0517IbnKhayyatShacir.Diwan.JK007588-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0517/0517IbnKhayyatShacir.Diwan.JK007588-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0517IbnKhayyatShacir/0517IbnKhayyatShacir.Diwan/0517IbnKhayyatShacir.Diwan.JK007588-ara1",
+      "size_bytes": 318653,
+      "checksum_sha256": "0eb6b41bd8a4ee75514f5c62872b96dfabfb5f92ab5b556c6e23ea1c55636f09",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0517IbnKhayyatShacir.Diwan.Sham19Y0148537-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0517IbnKhayyatShacir/0517IbnKhayyatShacir.Diwan/0517IbnKhayyatShacir.Diwan.Sham19Y0148537-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0517/0517IbnKhayyatShacir.Diwan.Sham19Y0148537-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0517IbnKhayyatShacir/0517IbnKhayyatShacir.Diwan/0517IbnKhayyatShacir.Diwan.Sham19Y0148537-ara1",
+      "size_bytes": 323488,
+      "checksum_sha256": "86a0f598dea077691f5411631e9c723e80a2c7f3119cd61015af294e9f868e99",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "1377 هـ - 1958 هـ | المجمع العلمي العربي بدمشق"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0517IbnKhayyatShacir.Diwan.ShamAY0037837-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0517IbnKhayyatShacir/0517IbnKhayyatShacir.Diwan/0517IbnKhayyatShacir.Diwan.ShamAY0037837-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0517/0517IbnKhayyatShacir.Diwan.ShamAY0037837-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0517IbnKhayyatShacir/0517IbnKhayyatShacir.Diwan/0517IbnKhayyatShacir.Diwan.ShamAY0037837-ara1",
+      "size_bytes": 300915,
+      "checksum_sha256": "4c0e60fdff26449f95301d558955a9747feb23f6516941f4661c0fac3833ce33",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

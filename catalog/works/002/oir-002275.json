@@ -1,0 +1,97 @@
+{
+  "id": "oir-002275",
+  "slug": "0449-abu-ala-maarri-risalat-ghufran",
+  "title": {
+    "canonical": "Risalat Ghufran",
+    "ar": "رسالة الغفران"
+  },
+  "author": {
+    "canonical": "Abu al-Ala al-Maarri",
+    "ar": "أبو العلاء المعري"
+  },
+  "aliases": [
+    "رسالة الغفران موافقا للمطبوع"
+  ],
+  "author_death_hijri": 449,
+  "author_death_ce": 1057,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0449AbuCalaMacarri.RisalatGhufran.JK009234-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0449AbuCalaMacarri/0449AbuCalaMacarri.RisalatGhufran/0449AbuCalaMacarri.RisalatGhufran.JK009234-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0449/0449AbuCalaMacarri.RisalatGhufran.JK009234-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0449AbuCalaMacarri/0449AbuCalaMacarri.RisalatGhufran/0449AbuCalaMacarri.RisalatGhufran.JK009234-ara1",
+      "size_bytes": 450492,
+      "checksum_sha256": "9d0cb27b6cb24a8dcfa660646483d9fa126829a0f335a40a0cd5c7d2a8fc7843",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "علي حسن فاعور | بيروت / لبنان | 1422 هـ -2001 م | دار الكتب العلمية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0449AbuCalaMacarri.RisalatGhufran.ShamAY0033783-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0449AbuCalaMacarri/0449AbuCalaMacarri.RisalatGhufran/0449AbuCalaMacarri.RisalatGhufran.ShamAY0033783-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0449/0449AbuCalaMacarri.RisalatGhufran.ShamAY0033783-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0449AbuCalaMacarri/0449AbuCalaMacarri.RisalatGhufran/0449AbuCalaMacarri.RisalatGhufran.ShamAY0033783-ara1",
+      "size_bytes": 464277,
+      "checksum_sha256": "24f14cb331d35c5d017dfdd7cd8cba222b2faecd6b7c0018bea4f377e7f89bcf",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "علي حسن فاعور | لا يوجد | دار الكتب العلمية - بيروت / لبنان - 1422 ه -2001 م"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0449AbuCalaMacarri.RisalatGhufran.Shamela0001589-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0449AbuCalaMacarri/0449AbuCalaMacarri.RisalatGhufran/0449AbuCalaMacarri.RisalatGhufran.Shamela0001589-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0449/0449AbuCalaMacarri.RisalatGhufran.Shamela0001589-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0449AbuCalaMacarri/0449AbuCalaMacarri.RisalatGhufran/0449AbuCalaMacarri.RisalatGhufran.Shamela0001589-ara1",
+      "size_bytes": 437615,
+      "checksum_sha256": "b17035a07ba337f294b206db49c87f478950fca2ef84100ab3e74b4fb2e0b91b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مطبعة (أمين هندية) بالموسكي (شارع المهدي بالأزبكية) - مصر"
+    }
+  ]
+}

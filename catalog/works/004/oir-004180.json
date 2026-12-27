@@ -1,0 +1,72 @@
+{
+  "id": "oir-004180",
+  "slug": "0726-allama-hilli-tahrir-ahkam",
+  "title": {
+    "canonical": "Tahrir Ahkam",
+    "ar": "تحرير الأحكام"
+  },
+  "author": {
+    "canonical": "al-Allama al-Hilli",
+    "ar": "العلامة الحلي"
+  },
+  "aliases": [],
+  "author_death_hijri": 726,
+  "author_death_ce": 1326,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0726CallamaHilli.TahrirAhkam.Shia000070Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0726CallamaHilli/0726CallamaHilli.TahrirAhkam/0726CallamaHilli.TahrirAhkam.Shia000070Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0726/0726CallamaHilli.TahrirAhkam.Shia000070Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0726CallamaHilli/0726CallamaHilli.TahrirAhkam/0726CallamaHilli.TahrirAhkam.Shia000070Vols-ara1",
+      "size_bytes": 4982587,
+      "checksum_sha256": "ccb15a0880c4ad08071ce15018c509a448145e2a7bdea1e45ba21f21c00b80a4",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الشيخ إبراهيم البهادري / إشراف : جعفر السبحاني | 1420"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0726CallamaHilli.TahrirAhkam.Zaydiyya0000181-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0726CallamaHilli/0726CallamaHilli.TahrirAhkam/0726CallamaHilli.TahrirAhkam.Zaydiyya0000181-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0726/0726CallamaHilli.TahrirAhkam.Zaydiyya0000181-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0726CallamaHilli/0726CallamaHilli.TahrirAhkam/0726CallamaHilli.TahrirAhkam.Zaydiyya0000181-ara1",
+      "size_bytes": 3398921,
+      "checksum_sha256": "bde17658da1538df4b16fec482e4aa06b4b51e729432f3904c8bab2cce486df3",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الشيخ إبراهيم البهادري | الطبعة: الأولى - 1420 ه. | مؤسسة الإمام الصادق عليه السلام"
+    }
+  ]
+}

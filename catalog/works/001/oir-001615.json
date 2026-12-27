@@ -1,0 +1,71 @@
+{
+  "id": "oir-001615",
+  "slug": "0381-ibn-babawayh-saduq-kamal-din",
+  "title": {
+    "canonical": "Kamal Din",
+    "ar": "كمال الدين وتمام النعمة"
+  },
+  "author": {
+    "canonical": "Ibn Babawayh",
+    "ar": "ابن بابويه، الشيخ الصدوق"
+  },
+  "aliases": [],
+  "author_death_hijri": 381,
+  "author_death_ce": 991,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0381IbnBabawayhSaduq.KamalDin.Shia001146-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0381IbnBabawayhSaduq/0381IbnBabawayhSaduq.KamalDin/0381IbnBabawayhSaduq.KamalDin.Shia001146-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0381/0381IbnBabawayhSaduq.KamalDin.Shia001146-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0381IbnBabawayhSaduq/0381IbnBabawayhSaduq.KamalDin/0381IbnBabawayhSaduq.KamalDin.Shia001146-ara1.completed",
+      "size_bytes": 1727128,
+      "checksum_sha256": "f1c49c0fdbc79bbee4ebcecb89dd1bda778c8e995fe35e0b8a7613d5d3c5e641",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/952099493 (1405 edition) | تصحيح وتعليق : علي أكبر الغفاري | محرم الحرام 1405 - 1363 ش"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0381IbnBabawayhSaduq.KamalDin.Masaha002494Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0381IbnBabawayhSaduq/0381IbnBabawayhSaduq.KamalDin/0381IbnBabawayhSaduq.KamalDin.Masaha002494Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0381/0381IbnBabawayhSaduq.KamalDin.Masaha002494Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0381IbnBabawayhSaduq/0381IbnBabawayhSaduq.KamalDin/0381IbnBabawayhSaduq.KamalDin.Masaha002494Vols-ara1",
+      "size_bytes": 1632368,
+      "checksum_sha256": "be2939ff2a9debbd44a20c7713814d45448bcee3d2d77c3ea085fb46a14b138b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

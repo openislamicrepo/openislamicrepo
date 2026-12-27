@@ -1,0 +1,48 @@
+{
+  "id": "oir-001902",
+  "slug": "0412-ibn-abi-fawaris-majlis",
+  "title": {
+    "canonical": "Majlis",
+    "ar": "مجلس"
+  },
+  "author": {
+    "canonical": "Abu al-Fath ibn Abi al-Fawaris",
+    "ar": "أبو الفتح بن أبي الفوارس"
+  },
+  "aliases": [],
+  "author_death_hijri": 412,
+  "author_death_ce": 1021,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0412IbnAbiFawaris.Majlis.ShamAY0032888BK2-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0412IbnAbiFawaris/0412IbnAbiFawaris.Majlis/0412IbnAbiFawaris.Majlis.ShamAY0032888BK2-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0412/0412IbnAbiFawaris.Majlis.ShamAY0032888BK2-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0412IbnAbiFawaris/0412IbnAbiFawaris.Majlis/0412IbnAbiFawaris.Majlis.ShamAY0032888BK2-ara1",
+      "size_bytes": 14076,
+      "checksum_sha256": "4a8859686fbcbb14a9840afb4d6d4c884fc855331571a42e78cc48d6feedecaa",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

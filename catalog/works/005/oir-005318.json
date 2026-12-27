@@ -1,0 +1,49 @@
+{
+  "id": "oir-005318",
+  "slug": "0879-ibn-qutlubugha-thiqat",
+  "title": {
+    "canonical": "Thiqat",
+    "ar": "الثقات من من لم يقع في الكتب الستة"
+  },
+  "author": {
+    "canonical": "Ibn Qutlubugha",
+    "ar": "ابن قطلوبغا"
+  },
+  "aliases": [],
+  "author_death_hijri": 879,
+  "author_death_ce": 1474,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "rijal",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0879IbnQutlubugha.Thiqat.Shamela0096165-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0879IbnQutlubugha/0879IbnQutlubugha.Thiqat/0879IbnQutlubugha.Thiqat.Shamela0096165-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0879/0879IbnQutlubugha.Thiqat.Shamela0096165-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0879IbnQutlubugha/0879IbnQutlubugha.Thiqat/0879IbnQutlubugha.Thiqat.Shamela0096165-ara1.mARkdown",
+      "size_bytes": 4019248,
+      "checksum_sha256": "45ebe714cf6e997d397eb4f403f805f3b125dca5964cc7448532cadcf7c45d2f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/6914270261 | شادي بن محمد بن سالم آل نعمان | مركز النعمان للبحوث والدراسات الإسلامية وتحقيق التراث والترجمة صنعاء، اليمن"
+    }
+  ]
+}

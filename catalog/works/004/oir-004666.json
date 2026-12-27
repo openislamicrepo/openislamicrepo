@@ -1,0 +1,48 @@
+{
+  "id": "oir-004666",
+  "slug": "0764-safadi-tawshi-tawshih",
+  "title": {
+    "canonical": "Tawshi Tawshih",
+    "ar": "توشيع التوشيح"
+  },
+  "author": {
+    "canonical": "al-Safadi",
+    "ar": "الصفدي"
+  },
+  "aliases": [],
+  "author_death_hijri": 764,
+  "author_death_ce": 1363,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0764Safadi.TawshicTawshih.Shamela0005409-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0764Safadi/0764Safadi.TawshicTawshih/0764Safadi.TawshicTawshih.Shamela0005409-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0764/0764Safadi.TawshicTawshih.Shamela0005409-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0764Safadi/0764Safadi.TawshicTawshih/0764Safadi.TawshicTawshih.Shamela0005409-ara1",
+      "size_bytes": 117475,
+      "checksum_sha256": "dd54412194a8f2bb889bc26a56ab6bdbc09ed7cadb1f67a59e132b772b182840",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

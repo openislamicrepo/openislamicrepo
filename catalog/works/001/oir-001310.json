@@ -1,0 +1,72 @@
+{
+  "id": "oir-001310",
+  "slug": "0344-nizam-din-shashi-usul",
+  "title": {
+    "canonical": "Usul",
+    "ar": "أصول الشاشي"
+  },
+  "author": {
+    "canonical": "Nizam Din Shashi",
+    "ar": "الشاشي"
+  },
+  "aliases": [],
+  "author_death_hijri": 344,
+  "author_death_ce": 955,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0344NizamDinShashi.Usul.JK000194-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0344NizamDinShashi/0344NizamDinShashi.Usul/0344NizamDinShashi.Usul.JK000194-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0344/0344NizamDinShashi.Usul.JK000194-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0344NizamDinShashi/0344NizamDinShashi.Usul/0344NizamDinShashi.Usul.JK000194-ara1",
+      "size_bytes": 180291,
+      "checksum_sha256": "bd8aea246eb0c59bf761f35d3a2cab2e783452eed1b8de926918a7d61d9045fb",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "بيروت | 1402 | دار الكتاب العربي"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0344NizamDinShashi.Usul.Shamela0006302-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0344NizamDinShashi/0344NizamDinShashi.Usul/0344NizamDinShashi.Usul.Shamela0006302-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0344/0344NizamDinShashi.Usul.Shamela0006302-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0344NizamDinShashi/0344NizamDinShashi.Usul/0344NizamDinShashi.Usul.Shamela0006302-ara1",
+      "size_bytes": 180417,
+      "checksum_sha256": "c79484318496753bc7635bae1aca2b4284ad8f10e55c7ddeb17ab67184264789",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دار الكتاب العربي - بيروت"
+    }
+  ]
+}

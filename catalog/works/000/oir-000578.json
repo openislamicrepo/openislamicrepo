@@ -1,0 +1,75 @@
+{
+  "id": "oir-000578",
+  "slug": "0256-bukhari-qurat-aynanyn",
+  "title": {
+    "canonical": "Qurat Aynanyn",
+    "ar": "قرة العينين"
+  },
+  "author": {
+    "canonical": "Muhammad ibn Ismail al-Bukhari",
+    "ar": "محمد بن إسماعيل البخاري",
+    "tr": "İmam Buhârî"
+  },
+  "aliases": [
+    "قرة العينين برفع اليدين في الصلاة"
+  ],
+  "author_death_hijri": 256,
+  "author_death_ce": 870,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "science",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0256Bukhari.QuratCaynanyn.JK000472-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0256Bukhari/0256Bukhari.QuratCaynanyn/0256Bukhari.QuratCaynanyn.JK000472-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0256/0256Bukhari.QuratCaynanyn.JK000472-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0256Bukhari/0256Bukhari.QuratCaynanyn/0256Bukhari.QuratCaynanyn.JK000472-ara1",
+      "size_bytes": 63004,
+      "checksum_sha256": "b1d2aef7f9aee33385fd11c48032367e5dabf2cd898fd6e7f01597c416831c12",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أحمد الشريف | الكويت | 1404 - 1983 | دار الأرقم"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0256Bukhari.QuratCaynanyn.Shamela0001613-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0256Bukhari/0256Bukhari.QuratCaynanyn/0256Bukhari.QuratCaynanyn.Shamela0001613-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0256/0256Bukhari.QuratCaynanyn.Shamela0001613-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0256Bukhari/0256Bukhari.QuratCaynanyn/0256Bukhari.QuratCaynanyn.Shamela0001613-ara1",
+      "size_bytes": 73143,
+      "checksum_sha256": "c6a911daa7b98f22db683e0541d56694a6843a7d09c227a207f78634e55d61ed",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أحمد الشريف | دار الأرقم للنشر والتوزيع، الكويت"
+    }
+  ]
+}

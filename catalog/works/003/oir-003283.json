@@ -1,0 +1,72 @@
+{
+  "id": "oir-003283",
+  "slug": "0597-ibn-jawzi-qussas-wa-mudhakkirin",
+  "title": {
+    "canonical": "Qussas Wa Mudhakkirin",
+    "ar": "القصاص والمذكرين"
+  },
+  "author": {
+    "canonical": "Ibn al-Jawzi",
+    "ar": "ابن الجوزي"
+  },
+  "aliases": [],
+  "author_death_hijri": 597,
+  "author_death_ce": 1201,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0597IbnJawzi.QussasWaMudhakkirin.JK005003-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0597IbnJawzi/0597IbnJawzi.QussasWaMudhakkirin/0597IbnJawzi.QussasWaMudhakkirin.JK005003-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0597/0597IbnJawzi.QussasWaMudhakkirin.JK005003-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0597IbnJawzi/0597IbnJawzi.QussasWaMudhakkirin/0597IbnJawzi.QussasWaMudhakkirin.JK005003-ara1",
+      "size_bytes": 254789,
+      "checksum_sha256": "53e0d8bc8a3eea254099b2afc24c27eccc89dbf17e8c990b046d63c17ea77a97",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. محمد لطفي الصباغ | بيروت | 1409 هـ - 1988م | المكتب الإسلامي"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0597IbnJawzi.QussasWaMudhakkirin.Shamela0003617-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0597IbnJawzi/0597IbnJawzi.QussasWaMudhakkirin/0597IbnJawzi.QussasWaMudhakkirin.Shamela0003617-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0597/0597IbnJawzi.QussasWaMudhakkirin.Shamela0003617-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0597IbnJawzi/0597IbnJawzi.QussasWaMudhakkirin/0597IbnJawzi.QussasWaMudhakkirin.Shamela0003617-ara1",
+      "size_bytes": 249011,
+      "checksum_sha256": "944a8e292e271edd877c1766022f4709a9a26ba1628cdb3a4250705f0a205b61",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. محمد لطفي الصباغ | المكتب الإسلامي - بيروت"
+    }
+  ]
+}

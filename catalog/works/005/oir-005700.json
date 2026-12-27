@@ -1,0 +1,49 @@
+{
+  "id": "oir-005700",
+  "slug": "0940-ibn-kamal-basha-risala-fi-tahqiq-mana",
+  "title": {
+    "canonical": "Risala Fi Tahqiq Mana",
+    "ar": "رسالة في تحقيق معنى النظم والصياغة"
+  },
+  "author": {
+    "canonical": "Ibn Kamal Basha",
+    "ar": "أحمد بن سليمان بن كمال باشا، شمس الدين"
+  },
+  "aliases": [],
+  "author_death_hijri": 940,
+  "author_death_ce": 1534,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0940IbnKamalBasha.RisalaFiTahqiqMacna.Shamela0009891-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0940IbnKamalBasha/0940IbnKamalBasha.RisalaFiTahqiqMacna/0940IbnKamalBasha.RisalaFiTahqiqMacna.Shamela0009891-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0940/0940IbnKamalBasha.RisalaFiTahqiqMacna.Shamela0009891-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0940IbnKamalBasha/0940IbnKamalBasha.RisalaFiTahqiqMacna/0940IbnKamalBasha.RisalaFiTahqiqMacna.Shamela0009891-ara1",
+      "size_bytes": 17766,
+      "checksum_sha256": "35c39464e31b9335aa25cca2b044f1db30fe33c574f5876f8a79af4934f7b913",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الجامعة الإسلامية بالمدينة المنورة"
+    }
+  ]
+}

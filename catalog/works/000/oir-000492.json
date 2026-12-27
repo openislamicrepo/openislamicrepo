@@ -1,0 +1,71 @@
+{
+  "id": "oir-000492",
+  "slug": "0246-qasim-rassi-radd-ala-nasara",
+  "title": {
+    "canonical": "Radd Ala Nasara",
+    "ar": "الرد على النصارى"
+  },
+  "author": {
+    "canonical": "al-Qasim al-Rassi",
+    "ar": "القاسم الرسي"
+  },
+  "aliases": [],
+  "author_death_hijri": 246,
+  "author_death_ce": 860,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0246QasimRassi.RaddCalaNasara.Zaydiyya0000075BK5-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0246QasimRassi/0246QasimRassi.RaddCalaNasara/0246QasimRassi.RaddCalaNasara.Zaydiyya0000075BK5-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0246/0246QasimRassi.RaddCalaNasara.Zaydiyya0000075BK5-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0246QasimRassi/0246QasimRassi.RaddCalaNasara/0246QasimRassi.RaddCalaNasara.Zaydiyya0000075BK5-ara1",
+      "size_bytes": 93145,
+      "checksum_sha256": "7deb8c71540ee41e65d90c82207dfa1a20171863eaa5f7ebdaf72ba23eb1eab0",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0246QasimRassi.RaddCalaNasara.Rafed0003477VolsBK5-ara2",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0246QasimRassi/0246QasimRassi.RaddCalaNasara/0246QasimRassi.RaddCalaNasara.Rafed0003477VolsBK5-ara2",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0246/0246QasimRassi.RaddCalaNasara.Rafed0003477VolsBK5-ara2",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0246QasimRassi/0246QasimRassi.RaddCalaNasara/0246QasimRassi.RaddCalaNasara.Rafed0003477VolsBK5-ara2",
+      "size_bytes": 132820,
+      "checksum_sha256": "0c104ea01147ec4386439790aefebeaaf398fc03c3a27fd6ae08334ab9dd677d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبدالكريم أحمد جدبان | 1 | دار الحكمة اليمانية للتجارة والتوكيلات العامة"
+    }
+  ]
+}

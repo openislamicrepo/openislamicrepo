@@ -1,0 +1,50 @@
+{
+  "id": "oir-004464",
+  "slug": "0748-dhahabi-mujarrad",
+  "title": {
+    "canonical": "Mujarrad",
+    "ar": "المجرد في أسماء رجال سنن ابن ماجه"
+  },
+  "author": {
+    "canonical": "Shams al-Din al-Dhahabi",
+    "ar": "شمس الدين الذهبي",
+    "tr": "Şemseddin ez-Zehebî"
+  },
+  "aliases": [],
+  "author_death_hijri": 748,
+  "author_death_ce": 1348,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "rijal",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0748Dhahabi.Mujarrad.Sham19Y0151009-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0748Dhahabi/0748Dhahabi.Mujarrad/0748Dhahabi.Mujarrad.Sham19Y0151009-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0748/0748Dhahabi.Mujarrad.Sham19Y0151009-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0748Dhahabi/0748Dhahabi.Mujarrad/0748Dhahabi.Mujarrad.Sham19Y0151009-ara1",
+      "size_bytes": 121984,
+      "checksum_sha256": "7a8b23db3179c6c85638aaed7b8bf7529904565eef8f4b417bf3176ef93074d7",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الأولى، 1409 ه - 1988 م | دار الراية للنشر والتوزيع الرياض - المملكة العربية السعودية"
+    }
+  ]
+}

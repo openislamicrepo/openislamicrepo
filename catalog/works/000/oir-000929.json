@@ -1,0 +1,71 @@
+{
+  "id": "oir-000929",
+  "slug": "0298-ishaq-ibn-hunayn-tafsir-niqulawus-fi-nabat",
+  "title": {
+    "canonical": "Tafsir Niqulawus Fi Nabat",
+    "ar": "كتاب أرسطوطاليس في النبات تفسير نيقولاوس"
+  },
+  "author": {
+    "canonical": "Ishaq ibn Hunayn",
+    "ar": "اسحاق بن حنين"
+  },
+  "aliases": [],
+  "author_death_hijri": 298,
+  "author_death_ce": 911,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tafsir",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0298IshaqIbnHunayn.TafsirNiqulawusFiNabat.GRAR000059-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0298IshaqIbnHunayn/0298IshaqIbnHunayn.TafsirNiqulawusFiNabat/0298IshaqIbnHunayn.TafsirNiqulawusFiNabat.GRAR000059-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0298/0298IshaqIbnHunayn.TafsirNiqulawusFiNabat.GRAR000059-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0298IshaqIbnHunayn/0298IshaqIbnHunayn.TafsirNiqulawusFiNabat/0298IshaqIbnHunayn.TafsirNiqulawusFiNabat.GRAR000059-ara1",
+      "size_bytes": 83538,
+      "checksum_sha256": "5a8b9987d71cba971585de19a1d013c50c78428282403945bff0a8059278dd5f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/978554592 | https://www.graeco-arabic-studies.org/single-text/text/badawi-50.html"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0298IshaqIbnHunayn.TafsirNiqulawusFiNabat.ALCorpus00032-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0298IshaqIbnHunayn/0298IshaqIbnHunayn.TafsirNiqulawusFiNabat/0298IshaqIbnHunayn.TafsirNiqulawusFiNabat.ALCorpus00032-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0298/0298IshaqIbnHunayn.TafsirNiqulawusFiNabat.ALCorpus00032-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0298IshaqIbnHunayn/0298IshaqIbnHunayn.TafsirNiqulawusFiNabat/0298IshaqIbnHunayn.TafsirNiqulawusFiNabat.ALCorpus00032-ara1",
+      "size_bytes": 84331,
+      "checksum_sha256": "abb3095959574271227c38e2afe90ffe2c06ef35e06e945d18bc2611cd476487",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

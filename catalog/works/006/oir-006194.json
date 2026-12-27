@@ -1,0 +1,48 @@
+{
+  "id": "oir-006194",
+  "slug": "1101-muhammad-ali-ardabili-jami-ruwat",
+  "title": {
+    "canonical": "Jami Ruwat",
+    "ar": "جامع الرواة"
+  },
+  "author": {
+    "canonical": "Muhammad Ali Ardabili",
+    "ar": "محمد علي الأردبيلي"
+  },
+  "aliases": [],
+  "author_death_hijri": 1101,
+  "author_death_ce": 1690,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "rijal",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1101MuhammadCaliArdabili.JamicRuwat.Shia002953Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1101MuhammadCaliArdabili/1101MuhammadCaliArdabili.JamicRuwat/1101MuhammadCaliArdabili.JamicRuwat.Shia002953Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1101/1101MuhammadCaliArdabili.JamicRuwat.Shia002953Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1101MuhammadCaliArdabili/1101MuhammadCaliArdabili.JamicRuwat/1101MuhammadCaliArdabili.JamicRuwat.Shia002953Vols-ara1",
+      "size_bytes": 5297592,
+      "checksum_sha256": "afcf043bc101dc91c44cba4caaef42dc767452e2a055be30f95d77f958e942d7",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

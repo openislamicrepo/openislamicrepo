@@ -1,0 +1,49 @@
+{
+  "id": "oir-001371",
+  "slug": "0354-ibn-hasan-attar-juz",
+  "title": {
+    "canonical": "Juz",
+    "ar": "الجزء فيه من حديث أبي بكر محمد بن الحسن بن يعقوب بن مقسم العطار عن شيوخه (وهو مطبوع ضمن كتاب الفوائد)"
+  },
+  "author": {
+    "canonical": "Ibn Hasan Attar",
+    "ar": "محمد بن الحسن بن يعقوب بن الحسن، بن مقسم العطار، أبو بكر"
+  },
+  "aliases": [],
+  "author_death_hijri": 354,
+  "author_death_ce": 965,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0354IbnHasanCattar.Juz.Shamela0000040-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0354IbnHasanCattar/0354IbnHasanCattar.Juz/0354IbnHasanCattar.Juz.Shamela0000040-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0354/0354IbnHasanCattar.Juz.Shamela0000040-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0354IbnHasanCattar/0354IbnHasanCattar.Juz/0354IbnHasanCattar.Juz.Shamela0000040-ara1",
+      "size_bytes": 23294,
+      "checksum_sha256": "3f49c9db0e298fe773ec41f7347032cbb6e666f3e2de9009636c3436e1580b69",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "خلاف محمود عبد السميع | دار الكتب العلمية، بيروت - لبنان"
+    }
+  ]
+}

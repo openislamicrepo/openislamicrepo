@@ -1,0 +1,48 @@
+{
+  "id": "oir-002526",
+  "slug": "0470-muayyad-fi-din-shirazi-diwan",
+  "title": {
+    "canonical": "Diwan"
+  },
+  "author": {
+    "canonical": "al-Muayyad Fi al-Din al-Shirazi",
+    "ar": "المؤيد في الدين الشيرازي"
+  },
+  "aliases": [],
+  "author_death_hijri": 470,
+  "author_death_ce": 1078,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0470MuayyadFiDinShirazi.Diwan.Kraken210904174302-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0470MuayyadFiDinShirazi/0470MuayyadFiDinShirazi.Diwan/0470MuayyadFiDinShirazi.Diwan.Kraken210904174302-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0470/0470MuayyadFiDinShirazi.Diwan.Kraken210904174302-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0470MuayyadFiDinShirazi/0470MuayyadFiDinShirazi.Diwan/0470MuayyadFiDinShirazi.Diwan.Kraken210904174302-ara1",
+      "size_bytes": 901511,
+      "checksum_sha256": "254a9dc6918b63f9be9027b72764ae64f4376d1963fb3fbaad8401d5390341b8",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "uncorrected_ocr": true
+    }
+  ]
+}

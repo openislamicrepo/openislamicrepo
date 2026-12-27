@@ -1,0 +1,73 @@
+{
+  "id": "oir-002360",
+  "slug": "0456-ibn-hazm-tawq-hamama",
+  "title": {
+    "canonical": "Tawq Hamama",
+    "ar": "طوق الحمامة في الألفة والألاف"
+  },
+  "author": {
+    "canonical": "Ali ibn Ahmad ibn Hazm",
+    "ar": "علي بن أحمد ابن حزم",
+    "tr": "İbn Hazm"
+  },
+  "aliases": [],
+  "author_death_hijri": 456,
+  "author_death_ce": 1064,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0456IbnHazm.TawqHamama.Shamela0010518-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0456IbnHazm/0456IbnHazm.TawqHamama/0456IbnHazm.TawqHamama.Shamela0010518-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0456/0456IbnHazm.TawqHamama.Shamela0010518-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0456IbnHazm/0456IbnHazm.TawqHamama/0456IbnHazm.TawqHamama.Shamela0010518-ara1.mARkdown",
+      "size_bytes": 401132,
+      "checksum_sha256": "9e6b74059a337a5edae76c3a09172d51a06045ab21febec85c83a59acce1df60",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/957212662 | د. إحسان عباس | المؤسسة العربية للدراسات والنشر - بيروت / لبنان"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0456IbnHazm.TawqHamama.JK009337-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0456IbnHazm/0456IbnHazm.TawqHamama/0456IbnHazm.TawqHamama.JK009337-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0456/0456IbnHazm.TawqHamama.JK009337-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0456IbnHazm/0456IbnHazm.TawqHamama/0456IbnHazm.TawqHamama.JK009337-ara1",
+      "size_bytes": 415857,
+      "checksum_sha256": "dc3dca614668cd1f33285f97b13bd5382c5b77e7177422636062554ad8f006cf",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د . إحسان عباس | بيروت / لبنان | 1987 م | المؤسسة العربية للدراسات والنشر"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "oir-003773",
+  "slug": "0662-rashid-attar-mujrad-asma",
+  "title": {
+    "canonical": "Mujrad Asma",
+    "ar": "مجرد أسماء الرواة عن مالك، يليه المستدرك على الخطيب والعطار"
+  },
+  "author": {
+    "canonical": "Rashid Attar",
+    "ar": "يحيى بن علي بن عبد الله بن علي بن مفرج، أبو الحسين، رشيد الدين القرشي الاموي النابلسي ثم المصري"
+  },
+  "aliases": [],
+  "author_death_hijri": 662,
+  "author_death_ce": 1264,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0662RashidCattar.MujradAsma.Shamela0001483-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0662RashidCattar/0662RashidCattar.MujradAsma/0662RashidCattar.MujradAsma.Shamela0001483-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0662/0662RashidCattar.MujradAsma.Shamela0001483-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0662RashidCattar/0662RashidCattar.MujradAsma/0662RashidCattar.MujradAsma.Shamela0001483-ara1",
+      "size_bytes": 333784,
+      "checksum_sha256": "d4d092352778cd3223981202d19d23dfb09481eedb4ce8451cdbc7fdf756a604",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أبو محمد سالم بن أحمد بن عبد الهادي السلفي | مكتبة الغرباء الأثرية"
+    }
+  ]
+}

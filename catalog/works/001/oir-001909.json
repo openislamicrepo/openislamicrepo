@@ -1,0 +1,49 @@
+{
+  "id": "oir-001909",
+  "slug": "0412-sulami-arbauna-fi-tasawwuf",
+  "title": {
+    "canonical": "Arbauna Fi Tasawwuf",
+    "ar": "الأربعون في التصوف"
+  },
+  "author": {
+    "canonical": "al-Sulami",
+    "ar": "السلمي"
+  },
+  "aliases": [],
+  "author_death_hijri": 412,
+  "author_death_ce": 1021,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0412Sulami.ArbacunaFiTasawwuf.Shamela0022526-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0412Sulami/0412Sulami.ArbacunaFiTasawwuf/0412Sulami.ArbacunaFiTasawwuf.Shamela0022526-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0412/0412Sulami.ArbacunaFiTasawwuf.Shamela0022526-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0412Sulami/0412Sulami.ArbacunaFiTasawwuf/0412Sulami.ArbacunaFiTasawwuf.Shamela0022526-ara1",
+      "size_bytes": 34015,
+      "checksum_sha256": "e03e188a5a0e467509fd3a6aeeb64bb6d3bde6130f961ff8da3a066d6cc8af7e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مطبعة مجلس دائرة المعارف العثمانية بيحيدر آباد الدكن - الهند"
+    }
+  ]
+}

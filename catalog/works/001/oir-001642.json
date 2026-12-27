@@ -1,0 +1,49 @@
+{
+  "id": "oir-001642",
+  "slug": "0383-ibn-abbas-khwarizmi-amthal",
+  "title": {
+    "canonical": "Amthal",
+    "ar": "الأمثال المولدة"
+  },
+  "author": {
+    "canonical": "Ibn Abbas Khwarizmi",
+    "ar": "محمد بن العباس الخوارزمي، أبو بكر"
+  },
+  "aliases": [],
+  "author_death_hijri": 383,
+  "author_death_ce": 993,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "sira",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0383IbnCabbasKhwarizmi.Amthal.Shamela0010497-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0383IbnCabbasKhwarizmi/0383IbnCabbasKhwarizmi.Amthal/0383IbnCabbasKhwarizmi.Amthal.Shamela0010497-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0383/0383IbnCabbasKhwarizmi.Amthal.Shamela0010497-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0383IbnCabbasKhwarizmi/0383IbnCabbasKhwarizmi.Amthal/0383IbnCabbasKhwarizmi.Amthal.Shamela0010497-ara1.completed",
+      "size_bytes": 241385,
+      "checksum_sha256": "3fc75a2b91463170c2d0ef2d9b16a06cdfc657ed6d39a37eb0a1841a3017e068",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/1107058624 | 1424 هـ | المجمع الثقافي، أبو ظبي"
+    }
+  ]
+}

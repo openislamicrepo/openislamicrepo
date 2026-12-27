@@ -1,0 +1,49 @@
+{
+  "id": "oir-002525",
+  "slug": "0470-ibn-muhammad-kufi-awali",
+  "title": {
+    "canonical": "Awali",
+    "ar": "أحاديث عوالي وفوائد منتقاة وإنشادات"
+  },
+  "author": {
+    "canonical": "Ibn Muhammad Kufi",
+    "ar": "علي بن محمد بن علي بن محمد بن أحمد أبو القاسم التيمي الكوفي المعروف بابن الأذلاني"
+  },
+  "aliases": [],
+  "author_death_hijri": 470,
+  "author_death_ce": 1078,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0470IbnMuhammadKufi.Cawali.Shamela0029769-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0470IbnMuhammadKufi/0470IbnMuhammadKufi.Cawali/0470IbnMuhammadKufi.Cawali.Shamela0029769-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0470/0470IbnMuhammadKufi.Cawali.Shamela0029769-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0470IbnMuhammadKufi/0470IbnMuhammadKufi.Cawali/0470IbnMuhammadKufi.Cawali.Shamela0029769-ara1",
+      "size_bytes": 35215,
+      "checksum_sha256": "c3bcdd6c99162cd931f122e0a1c12ccf9d4e9f7cf8739fd3106a9ad5b220ed6e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مخطوط نشر في برنامج جوامع الكلم المجاني التابع لموقع الشبكة الإسلامية"
+    }
+  ]
+}

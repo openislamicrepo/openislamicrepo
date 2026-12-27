@@ -1,0 +1,49 @@
+{
+  "id": "oir-003105",
+  "slug": "0576-abu-tahir-silafi-qasida",
+  "title": {
+    "canonical": "Qasida",
+    "ar": "قصيدة السلفي"
+  },
+  "author": {
+    "canonical": "Abu Tahir al-Silafi",
+    "ar": "أبو طاهر السلفي"
+  },
+  "aliases": [],
+  "author_death_hijri": 576,
+  "author_death_ce": 1180,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0576AbuTahirSilafi.Qasida.Shamela0026670-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0576AbuTahirSilafi/0576AbuTahirSilafi.Qasida/0576AbuTahirSilafi.Qasida.Shamela0026670-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0576/0576AbuTahirSilafi.Qasida.Shamela0026670-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0576AbuTahirSilafi/0576AbuTahirSilafi.Qasida/0576AbuTahirSilafi.Qasida.Shamela0026670-ara1",
+      "size_bytes": 6468,
+      "checksum_sha256": "42d2ff3dc6b506374868ad7f6048a10a80e6850d33f927a6b0dee9b7f79b5afa",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أبي عبد الباري رضا بو شامة الجزائري | مكتبة ودار ابن حزم - الرياض [طبع مع منتقى من السفينة البغدادية]"
+    }
+  ]
+}

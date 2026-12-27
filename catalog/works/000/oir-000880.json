@@ -1,0 +1,70 @@
+{
+  "id": "oir-000880",
+  "slug": "0298-hadi-ila-haqq-yahya-adl-wa-tawhid",
+  "title": {
+    "canonical": "Adl Wa Tawhid",
+    "ar": "كتاب العدل والتوحيد"
+  },
+  "author": {
+    "canonical": "al-Hadi Ila al-Haqq Yahya",
+    "ar": "الهادي الى الحقق يحيى"
+  },
+  "aliases": [],
+  "author_death_hijri": 298,
+  "author_death_ce": 911,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0298HadiIlaHaqqYahya.CadlWaTawhid.Zaydiyya0000076BK2-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0298HadiIlaHaqqYahya/0298HadiIlaHaqqYahya.CadlWaTawhid/0298HadiIlaHaqqYahya.CadlWaTawhid.Zaydiyya0000076BK2-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0298/0298HadiIlaHaqqYahya.CadlWaTawhid.Zaydiyya0000076BK2-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0298HadiIlaHaqqYahya/0298HadiIlaHaqqYahya.CadlWaTawhid/0298HadiIlaHaqqYahya.CadlWaTawhid.Zaydiyya0000076BK2-ara1.completed",
+      "size_bytes": 97840,
+      "checksum_sha256": "a2d999c505f98b70702e5d5c8cbb57b9fbbd2d4524853754e2943f788b098fb3",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0298HadiIlaHaqqYahya.CadlWaTawhid.Zaydiyya0000073BK2-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0298HadiIlaHaqqYahya/0298HadiIlaHaqqYahya.CadlWaTawhid/0298HadiIlaHaqqYahya.CadlWaTawhid.Zaydiyya0000073BK2-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0298/0298HadiIlaHaqqYahya.CadlWaTawhid.Zaydiyya0000073BK2-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0298HadiIlaHaqqYahya/0298HadiIlaHaqqYahya.CadlWaTawhid/0298HadiIlaHaqqYahya.CadlWaTawhid.Zaydiyya0000073BK2-ara1.completed",
+      "size_bytes": 100178,
+      "checksum_sha256": "6674953eb5f07bc80c8a4a96ab108eb857fdebbe2dcb29a32e685416c34311e2",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

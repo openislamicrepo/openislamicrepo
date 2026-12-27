@@ -1,0 +1,72 @@
+{
+  "id": "oir-005150",
+  "slug": "0845-maqrizi-mukhtasar-kamil",
+  "title": {
+    "canonical": "Mukhtasar Kamil",
+    "ar": "مختصر الكامل في الضعفاء و علل الحديث"
+  },
+  "author": {
+    "canonical": "al-Maqrizi",
+    "ar": "المقريزي"
+  },
+  "aliases": [],
+  "author_death_hijri": 845,
+  "author_death_ce": 1441,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "rijal",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0845Maqrizi.MukhtasarKamil.Shamela0005848-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0845Maqrizi/0845Maqrizi.MukhtasarKamil/0845Maqrizi.MukhtasarKamil.Shamela0005848-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0845/0845Maqrizi.MukhtasarKamil.Shamela0005848-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0845Maqrizi/0845Maqrizi.MukhtasarKamil/0845Maqrizi.MukhtasarKamil.Shamela0005848-ara1.mARkdown",
+      "size_bytes": 1346930,
+      "checksum_sha256": "9054916c8a15df5448d2da77eeb176ea6de456109ead6b284a309b7b6de0f775",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/37696372 | أيمن بن عارف الدمشقي | مكتبة السنة - مصر / القاهرة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0845Maqrizi.MukhtasarKamil.JK009182-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0845Maqrizi/0845Maqrizi.MukhtasarKamil/0845Maqrizi.MukhtasarKamil.JK009182-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0845/0845Maqrizi.MukhtasarKamil.JK009182-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0845Maqrizi/0845Maqrizi.MukhtasarKamil/0845Maqrizi.MukhtasarKamil.JK009182-ara1",
+      "size_bytes": 1383249,
+      "checksum_sha256": "89a258c7659f346522e08ac32a29931d43b840f3a51e251cab60706a1bb7869c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أيمن بن عارف الدمشقي | مصر / القاهرة | 1415هـ - 1994م | مكتبة السنة"
+    }
+  ]
+}

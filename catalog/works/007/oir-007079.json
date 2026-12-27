@@ -1,0 +1,48 @@
+{
+  "id": "oir-007079",
+  "slug": "1343-rafiq-azm-jamia-islamiyya-wa-urubba",
+  "title": {
+    "canonical": "Jamia Islamiyya Wa Urubba",
+    "ar": "الجامعة الإسلامية وأوربا"
+  },
+  "author": {
+    "canonical": "Rafiq Azm",
+    "ar": "رفيق العظم"
+  },
+  "aliases": [],
+  "author_death_hijri": 1343,
+  "author_death_ce": 1925,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1343RafiqCazm.JamicaIslamiyyaWaUrubba.Hindawi081525308-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1343RafiqCazm/1343RafiqCazm.JamicaIslamiyyaWaUrubba/1343RafiqCazm.JamicaIslamiyyaWaUrubba.Hindawi081525308-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1343/1343RafiqCazm.JamicaIslamiyyaWaUrubba.Hindawi081525308-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1343RafiqCazm/1343RafiqCazm.JamicaIslamiyyaWaUrubba/1343RafiqCazm.JamicaIslamiyyaWaUrubba.Hindawi081525308-ara1",
+      "size_bytes": 122711,
+      "checksum_sha256": "38136d5e7798a9c2746efda54324dfb3a2a94c519eb9c3bdd9e96519e4cea30c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

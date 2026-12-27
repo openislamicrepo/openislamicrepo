@@ -1,0 +1,49 @@
+{
+  "id": "oir-002873",
+  "slug": "0536-ibn-arif-mahasin-majalis",
+  "title": {
+    "canonical": "Mahasin Majalis"
+  },
+  "author": {
+    "canonical": "Ibn al-Arif",
+    "ar": "ابن العريف"
+  },
+  "aliases": [],
+  "author_death_hijri": 536,
+  "author_death_ce": 1142,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0536IbnCarif.MahasinMajalis.Kraken22021817402402-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0536IbnCarif/0536IbnCarif.MahasinMajalis/0536IbnCarif.MahasinMajalis.Kraken22021817402402-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0536/0536IbnCarif.MahasinMajalis.Kraken22021817402402-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0536IbnCarif/0536IbnCarif.MahasinMajalis/0536IbnCarif.MahasinMajalis.Kraken22021817402402-ara1",
+      "size_bytes": 71209,
+      "checksum_sha256": "4958b268051b63c1f764412aeef1e70ed64ead13a974ee61841ee140123b25b1",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/614032036",
+      "uncorrected_ocr": true
+    }
+  ]
+}

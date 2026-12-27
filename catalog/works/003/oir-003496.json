@@ -1,0 +1,48 @@
+{
+  "id": "oir-003496",
+  "slug": "0622-ibn-shams-khilafa-adab-nafia",
+  "title": {
+    "canonical": "Adab Nafia",
+    "ar": "الآداب النافعة بالألفاظ المختارة الجامعة"
+  },
+  "author": {
+    "canonical": "Ibn Shams Khilafa",
+    "ar": "ابن شمس الخلافة، جعفر بن محمد (شمس الخلافة) ابن مختار الأفضلي، أبو الفضل"
+  },
+  "aliases": [],
+  "author_death_hijri": 622,
+  "author_death_ce": 1225,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "lexicography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0622IbnShamsKhilafa.AdabNafica.Shamela0005433-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0622IbnShamsKhilafa/0622IbnShamsKhilafa.AdabNafica/0622IbnShamsKhilafa.AdabNafica.Shamela0005433-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0622/0622IbnShamsKhilafa.AdabNafica.Shamela0005433-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0622IbnShamsKhilafa/0622IbnShamsKhilafa.AdabNafica/0622IbnShamsKhilafa.AdabNafica.Shamela0005433-ara1",
+      "size_bytes": 242619,
+      "checksum_sha256": "22d6d41d293caa7bddda74990f4539e13eaac3b9af17b0212e0664f77d6f3b62",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

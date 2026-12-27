@@ -1,0 +1,73 @@
+{
+  "id": "oir-003888",
+  "slug": "0677-ibn-muyassar-akhbar-misr",
+  "title": {
+    "canonical": "Akhbar Misr",
+    "ar": "المنتقى من أخبار مصر"
+  },
+  "author": {
+    "canonical": "Ibn Muyassar",
+    "ar": "ابن ميسر"
+  },
+  "aliases": [],
+  "author_death_hijri": 677,
+  "author_death_ce": 1278,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0677IbnMuyassar.AkhbarMisr.Kraken210528115855-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0677IbnMuyassar/0677IbnMuyassar.AkhbarMisr/0677IbnMuyassar.AkhbarMisr.Kraken210528115855-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0677/0677IbnMuyassar.AkhbarMisr.Kraken210528115855-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0677IbnMuyassar/0677IbnMuyassar.AkhbarMisr/0677IbnMuyassar.AkhbarMisr.Kraken210528115855-ara1.mARkdown",
+      "size_bytes": 324671,
+      "checksum_sha256": "ee669f462823645510db7d73d34bb76e517fc33e2483ee33644625cba1cbccc2",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://worldcat.org/en/title/10352679",
+      "uncorrected_ocr": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0677IbnMuyassar.AkhbarMisr.EScr06092021-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0677IbnMuyassar/0677IbnMuyassar.AkhbarMisr/0677IbnMuyassar.AkhbarMisr.EScr06092021-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0677/0677IbnMuyassar.AkhbarMisr.EScr06092021-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0677IbnMuyassar/0677IbnMuyassar.AkhbarMisr/0677IbnMuyassar.AkhbarMisr.EScr06092021-ara1",
+      "size_bytes": 327369,
+      "checksum_sha256": "233bfc36071dde896462ffaa56a78e110b23bf5a38c5337370b2cb07e283fca2",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "uncorrected_ocr": true
+    }
+  ]
+}

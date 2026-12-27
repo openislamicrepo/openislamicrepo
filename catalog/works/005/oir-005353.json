@@ -1,0 +1,48 @@
+{
+  "id": "oir-005353",
+  "slug": "0889-ibn-qawan-sharh-aqaid-adudiyya",
+  "title": {
+    "canonical": "Sharh Aqaid Adudiyya"
+  },
+  "author": {
+    "canonical": "Ibn Qawan",
+    "ar": "ابن قوان"
+  },
+  "aliases": [],
+  "author_death_hijri": 889,
+  "author_death_ce": 1484,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0889IbnQawan.SharhCaqaidCadudiyya.Kraken22021606121901-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0889IbnQawan/0889IbnQawan.SharhCaqaidCadudiyya/0889IbnQawan.SharhCaqaidCadudiyya.Kraken22021606121901-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0889/0889IbnQawan.SharhCaqaidCadudiyya.Kraken22021606121901-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0889IbnQawan/0889IbnQawan.SharhCaqaidCadudiyya/0889IbnQawan.SharhCaqaidCadudiyya.Kraken22021606121901-ara1",
+      "size_bytes": 313536,
+      "checksum_sha256": "3126ba797fdc9595989fa8924e77102a857f3d61efde5d1e1c98c1eb55dc86fd",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "uncorrected_ocr": true
+    }
+  ]
+}

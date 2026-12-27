@@ -1,0 +1,74 @@
+{
+  "id": "oir-004972",
+  "slug": "0813-rajab-ibn-muhammad-bursi-mashariq-anwar",
+  "title": {
+    "canonical": "Mashariq Anwar",
+    "ar": "مشارق أنوار اليقين في أسرار أمير المؤمنين(ع)"
+  },
+  "author": {
+    "canonical": "Rajab Ibn Muhammad Bursi",
+    "ar": "حافظ رجب البرسي"
+  },
+  "aliases": [
+    "مشارق أنوار اليقين"
+  ],
+  "author_death_hijri": 813,
+  "author_death_ce": 1410,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0813RajabIbnMuhammadBursi.MashariqAnwar.Masaha002876-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0813RajabIbnMuhammadBursi/0813RajabIbnMuhammadBursi.MashariqAnwar/0813RajabIbnMuhammadBursi.MashariqAnwar.Masaha002876-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0813/0813RajabIbnMuhammadBursi.MashariqAnwar.Masaha002876-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0813RajabIbnMuhammadBursi/0813RajabIbnMuhammadBursi.MashariqAnwar/0813RajabIbnMuhammadBursi.MashariqAnwar.Masaha002876-ara1",
+      "size_bytes": 830032,
+      "checksum_sha256": "528edde4df9fec050005f06c1571405655065541daf568b38dffe1d5fe2ac241",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الأعلمي"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0813RajabIbnMuhammadBursi.MashariqAnwar.Shia004023-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0813RajabIbnMuhammadBursi/0813RajabIbnMuhammadBursi.MashariqAnwar/0813RajabIbnMuhammadBursi.MashariqAnwar.Shia004023-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0813/0813RajabIbnMuhammadBursi.MashariqAnwar.Shia004023-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0813RajabIbnMuhammadBursi/0813RajabIbnMuhammadBursi.MashariqAnwar/0813RajabIbnMuhammadBursi.MashariqAnwar.Shia004023-ara1",
+      "size_bytes": 1044464,
+      "checksum_sha256": "cce11e6e3e7bba823316211a5b9686e9cf149fb51af0fcdba9899e8dcf47eccd",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "السيد علي عاشور | 1419 - 1999 م"
+    }
+  ]
+}

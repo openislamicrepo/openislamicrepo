@@ -1,0 +1,74 @@
+{
+  "id": "oir-004893",
+  "slug": "0802-ibn-musa-abnasi-shadha-fayyah",
+  "title": {
+    "canonical": "Shadha Fayyah",
+    "ar": "الشذا الفياح من علوم ابن الصلاح"
+  },
+  "author": {
+    "canonical": "Ibn Musa Abnasi",
+    "ar": "برهان الدين الأبناسي"
+  },
+  "aliases": [
+    "الشذا الفياح من علوم ابن الصلاح رحمه الله تعالى"
+  ],
+  "author_death_hijri": 802,
+  "author_death_ce": 1400,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0802IbnMusaAbnasi.ShadhaFayyah.JK000981-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0802IbnMusaAbnasi/0802IbnMusaAbnasi.ShadhaFayyah/0802IbnMusaAbnasi.ShadhaFayyah.JK000981-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0802/0802IbnMusaAbnasi.ShadhaFayyah.JK000981-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0802IbnMusaAbnasi/0802IbnMusaAbnasi.ShadhaFayyah/0802IbnMusaAbnasi.ShadhaFayyah.JK000981-ara1",
+      "size_bytes": 1356576,
+      "checksum_sha256": "30c6f1254eb82dc9c119a0380c2f0e8521ab2e038bf7e3ef5de3daf8de77019c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "صلاح فتحي هلل | الرياض - السعودية | 1418هـ - 1998م | مكتبة الرشد"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0802IbnMusaAbnasi.ShadhaFayyah.Shamela0007349-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0802IbnMusaAbnasi/0802IbnMusaAbnasi.ShadhaFayyah/0802IbnMusaAbnasi.ShadhaFayyah.Shamela0007349-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0802/0802IbnMusaAbnasi.ShadhaFayyah.Shamela0007349-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0802IbnMusaAbnasi/0802IbnMusaAbnasi.ShadhaFayyah/0802IbnMusaAbnasi.ShadhaFayyah.Shamela0007349-ara1",
+      "size_bytes": 1383883,
+      "checksum_sha256": "71a1ba171bc28d1dc998cfdd2c2966dbb4e55d21df39be9a02ee9c3528c218f4",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "صلاح فتحي هلل | مكتبة الرشد"
+    }
+  ]
+}

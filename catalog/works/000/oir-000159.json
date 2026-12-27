@@ -1,0 +1,70 @@
+{
+  "id": "oir-000159",
+  "slug": "0045-jarwal-ibn-aws-hutaya-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "ar": "ديوان الحطيئة"
+  },
+  "author": {
+    "canonical": "Jarwal Ibn Aws Hutaya",
+    "ar": "الحطيئة"
+  },
+  "aliases": [],
+  "author_death_hijri": 45,
+  "author_death_ce": 665,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0045JarwalIbnAwsHutaya.Diwan.JK007531-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0045JarwalIbnAwsHutaya/0045JarwalIbnAwsHutaya.Diwan/0045JarwalIbnAwsHutaya.Diwan.JK007531-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0045/0045JarwalIbnAwsHutaya.Diwan.JK007531-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0045JarwalIbnAwsHutaya/0045JarwalIbnAwsHutaya.Diwan/0045JarwalIbnAwsHutaya.Diwan.JK007531-ara1",
+      "size_bytes": 99374,
+      "checksum_sha256": "c78ba4a061a6bd88645580cafb51918821d623167b3812fed358eb8511852d5f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0045JarwalIbnAwsHutaya.Diwan.ShamAY0037850-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0045JarwalIbnAwsHutaya/0045JarwalIbnAwsHutaya.Diwan/0045JarwalIbnAwsHutaya.Diwan.ShamAY0037850-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0045/0045JarwalIbnAwsHutaya.Diwan.ShamAY0037850-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0045JarwalIbnAwsHutaya/0045JarwalIbnAwsHutaya.Diwan/0045JarwalIbnAwsHutaya.Diwan.ShamAY0037850-ara1",
+      "size_bytes": 95131,
+      "checksum_sha256": "b33358ef8d35dfecff7bcc595c44a2cf4806343a0c23298e01d9d3ce2820373e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

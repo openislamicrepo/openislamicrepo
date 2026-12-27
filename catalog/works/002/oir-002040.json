@@ -1,0 +1,73 @@
+{
+  "id": "oir-002040",
+  "slug": "0424-abu-talib-yahya-haruni-tahrir",
+  "title": {
+    "canonical": "Tahrir",
+    "ar": "كتاب التحرير"
+  },
+  "author": {
+    "canonical": "Abu Talib Yahya Haruni",
+    "ar": "الإمام أبوطالب يحيى بن الحسين الهاروني"
+  },
+  "aliases": [
+    "تحرير أبي طالب"
+  ],
+  "author_death_hijri": 424,
+  "author_death_ce": 1033,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0424AbuTalibYahyaHaruni.Tahrir.Zaydiyya0000069-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0424AbuTalibYahyaHaruni/0424AbuTalibYahyaHaruni.Tahrir/0424AbuTalibYahyaHaruni.Tahrir.Zaydiyya0000069-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0424/0424AbuTalibYahyaHaruni.Tahrir.Zaydiyya0000069-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0424AbuTalibYahyaHaruni/0424AbuTalibYahyaHaruni.Tahrir/0424AbuTalibYahyaHaruni.Tahrir.Zaydiyya0000069-ara1",
+      "size_bytes": 1423679,
+      "checksum_sha256": "e1ac2ac7f5fdffd216dc6906f2b3e30579ce6eb07f3bbf6e8c9ca0f0db450a12",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0424AbuTalibYahyaHaruni.Tahrir.Zaydiyya0000232-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0424AbuTalibYahyaHaruni/0424AbuTalibYahyaHaruni.Tahrir/0424AbuTalibYahyaHaruni.Tahrir.Zaydiyya0000232-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0424/0424AbuTalibYahyaHaruni.Tahrir.Zaydiyya0000232-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0424AbuTalibYahyaHaruni/0424AbuTalibYahyaHaruni.Tahrir/0424AbuTalibYahyaHaruni.Tahrir.Zaydiyya0000232-ara1",
+      "size_bytes": 1648216,
+      "checksum_sha256": "fc9a7f997d5abfb9cd55db49be279bf74d6d0962c5c3d2365efd4a2c2244136c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد يحيى سالم عزان"
+    }
+  ]
+}

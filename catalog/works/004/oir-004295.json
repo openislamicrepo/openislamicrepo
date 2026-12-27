@@ -1,0 +1,73 @@
+{
+  "id": "oir-004295",
+  "slug": "0728-ibn-taymiyya-shubuhat-hawl-aisha",
+  "title": {
+    "canonical": "Shubuhat Hawl Aisha",
+    "ar": "شبهات حول الصحابة ذو النورين عثمان"
+  },
+  "author": {
+    "canonical": "Taqi al-Din ibn Taymiyya",
+    "ar": "تقي الدين ابن تيمية",
+    "tr": "Takıyyüddin İbn Teymiyye"
+  },
+  "aliases": [
+    "شبهات حول الصحابة أم المؤمنين عائشة"
+  ],
+  "author_death_hijri": 728,
+  "author_death_ce": 1328,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0728IbnTaymiyya.ShubuhatHawlCaisha.ShamAY0037807-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0728IbnTaymiyya/0728IbnTaymiyya.ShubuhatHawlCaisha/0728IbnTaymiyya.ShubuhatHawlCaisha.ShamAY0037807-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0728/0728IbnTaymiyya.ShubuhatHawlCaisha.ShamAY0037807-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0728IbnTaymiyya/0728IbnTaymiyya.ShubuhatHawlCaisha/0728IbnTaymiyya.ShubuhatHawlCaisha.ShamAY0037807-ara1",
+      "size_bytes": 229226,
+      "checksum_sha256": "553927811a8343b80ed46cf546d61831b2ac3b287d44e91da4a7bdf121bfa501",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0728IbnTaymiyya.ShubuhatHawlCaisha.ShamAY0037806-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0728IbnTaymiyya/0728IbnTaymiyya.ShubuhatHawlCaisha/0728IbnTaymiyya.ShubuhatHawlCaisha.ShamAY0037806-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0728/0728IbnTaymiyya.ShubuhatHawlCaisha.ShamAY0037806-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0728IbnTaymiyya/0728IbnTaymiyya.ShubuhatHawlCaisha/0728IbnTaymiyya.ShubuhatHawlCaisha.ShamAY0037806-ara1",
+      "size_bytes": 208956,
+      "checksum_sha256": "b1bc499fe3b505cd28b3c1e794864eece5e13e6a27617d966c65d8440754d168",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

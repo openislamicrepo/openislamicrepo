@@ -1,0 +1,72 @@
+{
+  "id": "oir-006597",
+  "slug": "1255-shawkani-tuhfat-dhakirin",
+  "title": {
+    "canonical": "Tuhfat Dhakirin",
+    "ar": "تحفة الذاكرين بعدة الحصن الحصين من كلام سيد المرسلين"
+  },
+  "author": {
+    "canonical": "Shawkani",
+    "ar": "محمد بن علي بن محمد بن عبد الله الشوكاني اليمني"
+  },
+  "aliases": [],
+  "author_death_hijri": 1255,
+  "author_death_ce": 1839,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tasawwuf",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1255Shawkani.TuhfatDhakirin.JK001012-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1255Shawkani/1255Shawkani.TuhfatDhakirin/1255Shawkani.TuhfatDhakirin.JK001012-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1255/1255Shawkani.TuhfatDhakirin.JK001012-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1255Shawkani/1255Shawkani.TuhfatDhakirin/1255Shawkani.TuhfatDhakirin.JK001012-ara1",
+      "size_bytes": 1221061,
+      "checksum_sha256": "4304a9165261e12de72155848829d16d504c0030d9aa187a2224fa42f1b09a0f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "بيروت - لبنان | 1984 | دار القلم"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1255Shawkani.TuhfatDhakirin.Shamela0006844-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1255Shawkani/1255Shawkani.TuhfatDhakirin/1255Shawkani.TuhfatDhakirin.Shamela0006844-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1255/1255Shawkani.TuhfatDhakirin.Shamela0006844-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1255Shawkani/1255Shawkani.TuhfatDhakirin/1255Shawkani.TuhfatDhakirin.Shamela0006844-ara1",
+      "size_bytes": 1217799,
+      "checksum_sha256": "89deb8e8b401f8828cd01f63a36ccc26500b8a9c12d621b6318c5c8ce241490e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دار القلم - بيروت - لبنان"
+    }
+  ]
+}

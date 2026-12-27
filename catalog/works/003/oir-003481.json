@@ -1,0 +1,75 @@
+{
+  "id": "oir-003481",
+  "slug": "0620-ibn-qudama-maqdisi-muntakhab-min-ilal",
+  "title": {
+    "canonical": "Muntakhab Min Ilal",
+    "ar": "المنتخب من علل الخلال (ومعه تتمة)"
+  },
+  "author": {
+    "canonical": "Muwaffaq al-Din ibn Qudama al-Maqdisi",
+    "ar": "موفق الدين ابن قدامة المقدسي",
+    "tr": "Muvaffakuddin İbn Kudâme"
+  },
+  "aliases": [
+    "المنتخب من العلل للخلال"
+  ],
+  "author_death_hijri": 620,
+  "author_death_ce": 1223,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "science",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0620IbnQudamaMaqdisi.MuntakhabMinCilal.Shamela0026075-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0620IbnQudamaMaqdisi/0620IbnQudamaMaqdisi.MuntakhabMinCilal/0620IbnQudamaMaqdisi.MuntakhabMinCilal.Shamela0026075-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0620/0620IbnQudamaMaqdisi.MuntakhabMinCilal.Shamela0026075-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0620IbnQudamaMaqdisi/0620IbnQudamaMaqdisi.MuntakhabMinCilal/0620IbnQudamaMaqdisi.MuntakhabMinCilal.Shamela0026075-ara1",
+      "size_bytes": 170076,
+      "checksum_sha256": "35ea295a2a534e3373a6e39fca709569e8aa16b64df2b3cd94b9fb265efb8385",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أبي معاذ طارق بن عوض الله بن محمد | دار الراية للنشر والتوزيع"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0620IbnQudamaMaqdisi.MuntakhabMinCilal.ShamAY0034173-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0620IbnQudamaMaqdisi/0620IbnQudamaMaqdisi.MuntakhabMinCilal/0620IbnQudamaMaqdisi.MuntakhabMinCilal.ShamAY0034173-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0620/0620IbnQudamaMaqdisi.MuntakhabMinCilal.ShamAY0034173-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0620IbnQudamaMaqdisi/0620IbnQudamaMaqdisi.MuntakhabMinCilal/0620IbnQudamaMaqdisi.MuntakhabMinCilal.ShamAY0034173-ara1",
+      "size_bytes": 195922,
+      "checksum_sha256": "bddeddaf986cf02bd2bc3c79415faad471e44967d1be056ba765d501bdb71b94",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أبو عمر محمد بن علي الأزهري | الأولى، 1433 ه - 2012 م | الفاروق الحديثة للطباعة والنشر - القاهرة"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "oir-003672",
+  "slug": "0646-ibn-namawar-khunaji-jumal-fi-mantiq",
+  "title": {
+    "canonical": "Jumal Fi Mantiq",
+    "ar": "الجمل في المنطق"
+  },
+  "author": {
+    "canonical": "Ibn Namawar Khunaji",
+    "ar": "أفضل الدين الخونجي"
+  },
+  "aliases": [],
+  "author_death_hijri": 646,
+  "author_death_ce": 1248,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "philosophy",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0646IbnNamawarKhunaji.JumalFiMantiq.JK010719-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0646IbnNamawarKhunaji/0646IbnNamawarKhunaji.JumalFiMantiq/0646IbnNamawarKhunaji.JumalFiMantiq.JK010719-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0646/0646IbnNamawarKhunaji.JumalFiMantiq.JK010719-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0646IbnNamawarKhunaji/0646IbnNamawarKhunaji.JumalFiMantiq/0646IbnNamawarKhunaji.JumalFiMantiq.JK010719-ara1",
+      "size_bytes": 23847,
+      "checksum_sha256": "b861ea29c35a3395ac3951631c62b1e600d9e2b8a9f1118d781b74d2c222137b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0646IbnNamawarKhunaji.JumalFiMantiq.Shamela0000719-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0646IbnNamawarKhunaji/0646IbnNamawarKhunaji.JumalFiMantiq/0646IbnNamawarKhunaji.JumalFiMantiq.Shamela0000719-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0646/0646IbnNamawarKhunaji.JumalFiMantiq.Shamela0000719-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0646IbnNamawarKhunaji/0646IbnNamawarKhunaji.JumalFiMantiq/0646IbnNamawarKhunaji.JumalFiMantiq.Shamela0000719-ara1",
+      "size_bytes": 23925,
+      "checksum_sha256": "d475cd3b86250fa052df49f4e3d71b11297fe048fc28988b033b1feb37b6bb66",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

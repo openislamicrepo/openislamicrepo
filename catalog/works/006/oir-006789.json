@@ -1,0 +1,49 @@
+{
+  "id": "oir-006789",
+  "slug": "1307-qannawji-nayl-maram",
+  "title": {
+    "canonical": "Nayl Maram",
+    "ar": "نيل المرام من تفسير آيات الأحكام"
+  },
+  "author": {
+    "canonical": "Qannawji",
+    "ar": "أبو الطيب محمد صديق خان بن حسن بن علي ابن لطف الله الحسيني البخاري القنوجي"
+  },
+  "aliases": [],
+  "author_death_hijri": 1307,
+  "author_death_ce": 1890,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tafsir",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1307Qannawji.NaylMaram.Shamela0009759-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1307Qannawji/1307Qannawji.NaylMaram/1307Qannawji.NaylMaram.Shamela0009759-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1307/1307Qannawji.NaylMaram.Shamela0009759-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1307Qannawji/1307Qannawji.NaylMaram/1307Qannawji.NaylMaram.Shamela0009759-ara1",
+      "size_bytes": 1029844,
+      "checksum_sha256": "74dac5effd120ca5c5839c30f2d50e18673b2fabc8adee284f6ad9106b0ec4ad",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد حسن إسماعيل - أحمد فريد المزيدي | 30/ 01/2003 | دار الكتب العلمية"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "oir-002307",
+  "slug": "0450-ishaq-tabari-tarikh-sana",
+  "title": {
+    "canonical": "Tarikh Sana",
+    "ar": "تاريخ صنعاء"
+  },
+  "author": {
+    "canonical": "Ishaq Tabari",
+    "ar": "إسحاق بن يحيي الطبري الصنعاني"
+  },
+  "aliases": [],
+  "author_death_hijri": 450,
+  "author_death_ce": 1058,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0450IshaqTabari.TarikhSanca.Masaha004117-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0450IshaqTabari/0450IshaqTabari.TarikhSanca/0450IshaqTabari.TarikhSanca.Masaha004117-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0450/0450IshaqTabari.TarikhSanca.Masaha004117-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0450IshaqTabari/0450IshaqTabari.TarikhSanca/0450IshaqTabari.TarikhSanca.Masaha004117-ara1",
+      "size_bytes": 357044,
+      "checksum_sha256": "781fc791c20921691bdea82838056c2e4a6e5384107e1802e8109127670d6410",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الله محمد الحبشي | مكتبة السنحاني"
+    }
+  ]
+}

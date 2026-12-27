@@ -1,0 +1,49 @@
+{
+  "id": "oir-003422",
+  "slug": "0616-ibn-sunayna-samarri-furuq",
+  "title": {
+    "canonical": "Furuq",
+    "ar": "الفروق للسامري ج 1 ط الصميعي"
+  },
+  "author": {
+    "canonical": "Ibn Sunayna Samarri",
+    "ar": "ابن سنينة السامري"
+  },
+  "aliases": [],
+  "author_death_hijri": 616,
+  "author_death_ce": 1219,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0616IbnSunaynaSamarri.Furuq.Sham19Y0018562-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0616IbnSunaynaSamarri/0616IbnSunaynaSamarri.Furuq/0616IbnSunaynaSamarri.Furuq.Sham19Y0018562-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0616/0616IbnSunaynaSamarri.Furuq.Sham19Y0018562-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0616IbnSunaynaSamarri/0616IbnSunaynaSamarri.Furuq/0616IbnSunaynaSamarri.Furuq.Sham19Y0018562-ara1",
+      "size_bytes": 176247,
+      "checksum_sha256": "1f0a740da5cf3735a90bee2ce893a29446beff5e8277c9e03f40736b18cf8bcd",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد بن إبراهيم بن محمد اليحيى | الأولى، 1418 ه - 1997 م | دار الصميعي للنشر والتوزيع، الرياض - المملكة العربية السعودية"
+    }
+  ]
+}

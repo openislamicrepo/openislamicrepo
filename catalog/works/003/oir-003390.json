@@ -1,0 +1,74 @@
+{
+  "id": "oir-003390",
+  "slug": "0609-abu-abbas-jarrawi-hamasa-maghribiyya",
+  "title": {
+    "canonical": "Hamasa Maghribiyya",
+    "ar": "الحماسة المغربية"
+  },
+  "author": {
+    "canonical": "Abu Abbas Jarrawi",
+    "ar": "أبو العباس أحمد بن عبد السلام الجراوي التادلي"
+  },
+  "aliases": [
+    "(الحماسة المغربية) مختصر كتاب صفوة الأدب ونخبة ديوان العرب"
+  ],
+  "author_death_hijri": 609,
+  "author_death_ce": 1212,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0609AbuCabbasJarrawi.HamasaMaghribiyya.JK006908-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0609AbuCabbasJarrawi/0609AbuCabbasJarrawi.HamasaMaghribiyya/0609AbuCabbasJarrawi.HamasaMaghribiyya.JK006908-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0609/0609AbuCabbasJarrawi.HamasaMaghribiyya.JK006908-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0609AbuCabbasJarrawi/0609AbuCabbasJarrawi.HamasaMaghribiyya/0609AbuCabbasJarrawi.HamasaMaghribiyya.JK006908-ara1",
+      "size_bytes": 716276,
+      "checksum_sha256": "62edb31c24c0656e47ba979294285e8996dcee720f250b97eee3ea1cede230ca",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد رضوان الداية | بيروت | 1991م | دار الفكر المعاصر"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0609AbuCabbasJarrawi.HamasaMaghribiyya.Shamela0006902-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0609AbuCabbasJarrawi/0609AbuCabbasJarrawi.HamasaMaghribiyya/0609AbuCabbasJarrawi.HamasaMaghribiyya.Shamela0006902-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0609/0609AbuCabbasJarrawi.HamasaMaghribiyya.Shamela0006902-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0609AbuCabbasJarrawi/0609AbuCabbasJarrawi.HamasaMaghribiyya/0609AbuCabbasJarrawi.HamasaMaghribiyya.Shamela0006902-ara1",
+      "size_bytes": 718745,
+      "checksum_sha256": "47c3990f8606d476466b1921abd7f7a43ba6ce80e94ba97c00a5c7080426ef02",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد رضوان الداية | دار الفكر المعاصر - بيروت"
+    }
+  ]
+}

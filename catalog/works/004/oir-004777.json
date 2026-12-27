@@ -1,0 +1,49 @@
+{
+  "id": "oir-004777",
+  "slug": "0783-ibn-hadida-misbah-mudi",
+  "title": {
+    "canonical": "Misbah Mudi",
+    "ar": "المصباح المضي في كتاب النبي الأمي ورسله إلى ملوك الأرض من عربي وعجمي"
+  },
+  "author": {
+    "canonical": "Ibn Hadida",
+    "ar": "ابن حديدة"
+  },
+  "aliases": [],
+  "author_death_hijri": 783,
+  "author_death_ce": 1381,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "sira",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0783IbnHadida.MisbahMudi.Sham19Y0007233-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0783IbnHadida/0783IbnHadida.MisbahMudi/0783IbnHadida.MisbahMudi.Sham19Y0007233-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0783/0783IbnHadida.MisbahMudi.Sham19Y0007233-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0783IbnHadida/0783IbnHadida.MisbahMudi/0783IbnHadida.MisbahMudi.Sham19Y0007233-ara1",
+      "size_bytes": 883079,
+      "checksum_sha256": "049f9c2d9177c0e23d41daf6e24bc8d42adfe938ae4f02774b015f5f9c20cc8f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد عظيم الدين | عالم الكتب - بيروت"
+    }
+  ]
+}

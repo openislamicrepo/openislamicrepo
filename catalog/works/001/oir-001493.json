@@ -1,0 +1,98 @@
+{
+  "id": "oir-001493",
+  "slug": "0368-abu-ghalib-zurari-risala",
+  "title": {
+    "canonical": "Risala",
+    "ar": "رسالة أبي غالب الزراري و تكملتها‌"
+  },
+  "author": {
+    "canonical": "Abu Ghalib Zurari",
+    "ar": "احمد بن سليمان الشيباني الكوفي"
+  },
+  "aliases": [
+    "رسالة أبي غالب الزراري إلى ابن ابنه في ذكر آل أعين",
+    "رسالة في آل أعين"
+  ],
+  "author_death_hijri": 368,
+  "author_death_ce": 979,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "rijal",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0368AbuGhalibZurari.Risala.Masaha003536-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0368AbuGhalibZurari/0368AbuGhalibZurari.Risala/0368AbuGhalibZurari.Risala.Masaha003536-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0368/0368AbuGhalibZurari.Risala.Masaha003536-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0368AbuGhalibZurari/0368AbuGhalibZurari.Risala/0368AbuGhalibZurari.Risala.Masaha003536-ara1",
+      "size_bytes": 67980,
+      "checksum_sha256": "23c8030947742a25324ae6332e5d205f3bf4f8b0b078c99b9b8dea2c406c5f76",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "قسم التحقيق في مركز البحوث والدراسات الإسلامية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0368AbuGhalibZurari.Risala.Masaha004823-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0368AbuGhalibZurari/0368AbuGhalibZurari.Risala/0368AbuGhalibZurari.Risala.Masaha004823-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0368/0368AbuGhalibZurari.Risala.Masaha004823-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0368AbuGhalibZurari/0368AbuGhalibZurari.Risala/0368AbuGhalibZurari.Risala.Masaha004823-ara1",
+      "size_bytes": 530015,
+      "checksum_sha256": "7755a6a3a8e1d307391a1d4cac61951cc79be6f522f2b15a437275b8dfa5bbb3",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مركز البحوث والدراسات الإسلامية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0368AbuGhalibZurari.Risala.Shia002929-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0368AbuGhalibZurari/0368AbuGhalibZurari.Risala/0368AbuGhalibZurari.Risala.Shia002929-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0368/0368AbuGhalibZurari.Risala.Shia002929-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0368AbuGhalibZurari/0368AbuGhalibZurari.Risala/0368AbuGhalibZurari.Risala.Shia002929-ara1.completed",
+      "size_bytes": 61602,
+      "checksum_sha256": "89ad6fb0f9df3ed88e61807203743ddcd56263460ad819ea8c042a3c2be385af",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "شرح : السيد محمد علي الموسوي الموحد الابطحي الاصفهاني | 1399"
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "id": "oir-006374",
+  "slug": "1182-ibn-ismail-sanani-usul-fiqh",
+  "title": {
+    "canonical": "Usul Fiqh",
+    "ar": "أصول الفقه المسمى إجابة السائل شرح بغية الآمل"
+  },
+  "author": {
+    "canonical": "Ibn Ismail Sanani",
+    "ar": "محمد بن إسماعيل بن صلاح بن محمد الحسني، الكحلاني ثم الصنعاني، أبو إبراهيم، عز الدين"
+  },
+  "aliases": [
+    "إجابة السائل شرح بغية الآمل (أصول فقه)"
+  ],
+  "author_death_hijri": 1182,
+  "author_death_ce": 1768,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1182IbnIsmacilSancani.UsulFiqh.JK000169-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1182IbnIsmacilSancani/1182IbnIsmacilSancani.UsulFiqh/1182IbnIsmacilSancani.UsulFiqh.JK000169-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1182/1182IbnIsmacilSancani.UsulFiqh.JK000169-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1182IbnIsmacilSancani/1182IbnIsmacilSancani.UsulFiqh/1182IbnIsmacilSancani.UsulFiqh.JK000169-ara1",
+      "size_bytes": 926792,
+      "checksum_sha256": "f4e2946b1b4cd4d7445c5496b5a9718d19dfd9ade1e85aa5fc6ec6d32d5b0f0b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "القاضي حسين بن أحمدالسياغي و الدكتور حسن محمد مقبولي الأهدل | بيروت | 1986 | مؤسسةالرسالة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1182IbnIsmacilSancani.UsulFiqh.Shamela0006315-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1182IbnIsmacilSancani/1182IbnIsmacilSancani.UsulFiqh/1182IbnIsmacilSancani.UsulFiqh.Shamela0006315-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1182/1182IbnIsmacilSancani.UsulFiqh.Shamela0006315-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1182IbnIsmacilSancani/1182IbnIsmacilSancani.UsulFiqh/1182IbnIsmacilSancani.UsulFiqh.Shamela0006315-ara1",
+      "size_bytes": 925811,
+      "checksum_sha256": "7ec827ebf9d2ecab120121c74c1a955719394bf96874a172e5da1ca7f777c400",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "القاضي حسين بن أحمد السياغي والدكتور حسن محمد مقبولي الأهدل | مؤسسة الرسالة - بيروت"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1182IbnIsmacilSancani.UsulFiqh.Zaydiyya0000127-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1182IbnIsmacilSancani/1182IbnIsmacilSancani.UsulFiqh/1182IbnIsmacilSancani.UsulFiqh.Zaydiyya0000127-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1182/1182IbnIsmacilSancani.UsulFiqh.Zaydiyya0000127-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1182IbnIsmacilSancani/1182IbnIsmacilSancani.UsulFiqh/1182IbnIsmacilSancani.UsulFiqh.Zaydiyya0000127-ara1",
+      "size_bytes": 926357,
+      "checksum_sha256": "b29077d965b968fc9444fe91d37b2b991a8454db1e5baa1052637e7d907ebb45",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

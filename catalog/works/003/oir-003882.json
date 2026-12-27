@@ -1,0 +1,75 @@
+{
+  "id": "oir-003882",
+  "slug": "0676-nawawi-tahrir-alfaz",
+  "title": {
+    "canonical": "Tahrir Alfaz",
+    "ar": "تحرير ألفاظ التنبيه (لغة الفقه)"
+  },
+  "author": {
+    "canonical": "Yahya ibn Sharaf al-Nawawi",
+    "ar": "يحيى بن شرف النووي",
+    "tr": "İmam Nevevî"
+  },
+  "aliases": [
+    "تحرير ألفاظ التنبيه"
+  ],
+  "author_death_hijri": 676,
+  "author_death_ce": 1277,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0676Nawawi.TahrirAlfaz.JK000168-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0676Nawawi/0676Nawawi.TahrirAlfaz/0676Nawawi.TahrirAlfaz.JK000168-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0676/0676Nawawi.TahrirAlfaz.JK000168-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0676Nawawi/0676Nawawi.TahrirAlfaz/0676Nawawi.TahrirAlfaz.JK000168-ara1",
+      "size_bytes": 422294,
+      "checksum_sha256": "3d42cac081b6ade2a9ba4d7a239fbd66335ab3dc2202eb99ce7178e7f466df3e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الغني الدقر | دمشق | 1408 | دار القلم"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0676Nawawi.TahrirAlfaz.Shamela0007043-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0676Nawawi/0676Nawawi.TahrirAlfaz/0676Nawawi.TahrirAlfaz.Shamela0007043-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0676/0676Nawawi.TahrirAlfaz.Shamela0007043-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0676Nawawi/0676Nawawi.TahrirAlfaz/0676Nawawi.TahrirAlfaz.Shamela0007043-ara1",
+      "size_bytes": 422211,
+      "checksum_sha256": "e992a442f64610063543f866c4ad00b3a859ed026f5b4d88515ed850e32bebf0",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الغني الدقر | دار القلم - دمشق"
+    }
+  ]
+}

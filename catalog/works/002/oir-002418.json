@@ -1,0 +1,72 @@
+{
+  "id": "oir-002418",
+  "slug": "0460-shaykh-tusi-iddat-usul",
+  "title": {
+    "canonical": "Iddat Usul",
+    "ar": "عدة الأصول"
+  },
+  "author": {
+    "canonical": "al-Shaykh al-Tusi",
+    "ar": "الشيخ الطوسي"
+  },
+  "aliases": [],
+  "author_death_hijri": 460,
+  "author_death_ce": 1068,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0460ShaykhTusi.CiddatUsul.Shia002748Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0460ShaykhTusi/0460ShaykhTusi.CiddatUsul/0460ShaykhTusi.CiddatUsul.Shia002748Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0460/0460ShaykhTusi.CiddatUsul.Shia002748Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0460ShaykhTusi/0460ShaykhTusi.CiddatUsul/0460ShaykhTusi.CiddatUsul.Shia002748Vols-ara1",
+      "size_bytes": 1253365,
+      "checksum_sha256": "16913234fa55c4032a2073f93981778a207e8170381a4cace243628d11a52ec8",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد رضا الأنصاري القمي | ذي الحجة 1417 - 1376 ش"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0460ShaykhTusi.CiddatUsul.Shia002750Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0460ShaykhTusi/0460ShaykhTusi.CiddatUsul/0460ShaykhTusi.CiddatUsul.Shia002750Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0460/0460ShaykhTusi.CiddatUsul.Shia002750Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0460ShaykhTusi/0460ShaykhTusi.CiddatUsul/0460ShaykhTusi.CiddatUsul.Shia002750Vols-ara1",
+      "size_bytes": 1715760,
+      "checksum_sha256": "24495b76d7f3aece23cc4780122afab579dfde73b03aa9fee56f6bb91888124d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد مهدي نجف"
+    }
+  ]
+}

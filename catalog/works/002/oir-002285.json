@@ -1,0 +1,74 @@
+{
+  "id": "oir-002285",
+  "slug": "0449-ibn-battal-qurtubi-sharh-sahih-bukhari",
+  "title": {
+    "canonical": "Sharh Sahih Bukhari",
+    "ar": "شرح صحيح البخاري"
+  },
+  "author": {
+    "canonical": "Ibn Battal Qurtubi",
+    "ar": "أبو الحسن علي بن خلف بن عبد الملك بن بطال البكري القرطبي"
+  },
+  "aliases": [
+    "شرح صحيح البخارى لابن بطال"
+  ],
+  "author_death_hijri": 449,
+  "author_death_ce": 1057,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith-commentary",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0449IbnBattalQurtubi.SharhSahihBukhari.JK009324-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0449IbnBattalQurtubi/0449IbnBattalQurtubi.SharhSahihBukhari/0449IbnBattalQurtubi.SharhSahihBukhari.JK009324-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0449/0449IbnBattalQurtubi.SharhSahihBukhari.JK009324-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0449IbnBattalQurtubi/0449IbnBattalQurtubi.SharhSahihBukhari/0449IbnBattalQurtubi.SharhSahihBukhari.JK009324-ara1",
+      "size_bytes": 11323757,
+      "checksum_sha256": "389e50684319b0a53f248bb96921da5ef0ed6317a431c89cf006aa1cfb00b644",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أبو تميم ياسر بن إبراهيم | السعودية / الرياض | 1423هـ - 2003م | مكتبة الرشد"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0449IbnBattalQurtubi.SharhSahihBukhari.Shamela0010486-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0449IbnBattalQurtubi/0449IbnBattalQurtubi.SharhSahihBukhari/0449IbnBattalQurtubi.SharhSahihBukhari.Shamela0010486-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0449/0449IbnBattalQurtubi.SharhSahihBukhari.Shamela0010486-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0449IbnBattalQurtubi/0449IbnBattalQurtubi.SharhSahihBukhari/0449IbnBattalQurtubi.SharhSahihBukhari.Shamela0010486-ara1",
+      "size_bytes": 11072077,
+      "checksum_sha256": "2ce01275bdf00b386771f59c1d839956eb767ea4ded8aa020b64e114db72e89c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أبو تميم ياسر بن إبراهيم | مكتبة الرشد - السعودية، الرياض"
+    }
+  ]
+}

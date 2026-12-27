@@ -1,0 +1,70 @@
+{
+  "id": "oir-000916",
+  "slug": "0298-hadi-ila-haqq-yahya-tafsir-kursi",
+  "title": {
+    "canonical": "Tafsir Kursi",
+    "ar": "كتاب تفسير الكرسي"
+  },
+  "author": {
+    "canonical": "al-Hadi Ila al-Haqq Yahya",
+    "ar": "الهادي الى الحقق يحيى"
+  },
+  "aliases": [],
+  "author_death_hijri": 298,
+  "author_death_ce": 911,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tafsir",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0298HadiIlaHaqqYahya.TafsirKursi.Zaydiyya0000076BK12-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0298HadiIlaHaqqYahya/0298HadiIlaHaqqYahya.TafsirKursi/0298HadiIlaHaqqYahya.TafsirKursi.Zaydiyya0000076BK12-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0298/0298HadiIlaHaqqYahya.TafsirKursi.Zaydiyya0000076BK12-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0298HadiIlaHaqqYahya/0298HadiIlaHaqqYahya.TafsirKursi/0298HadiIlaHaqqYahya.TafsirKursi.Zaydiyya0000076BK12-ara1.completed",
+      "size_bytes": 16314,
+      "checksum_sha256": "980dc61ba4cc196c3a0780fc81f5e7a324bca7cc36a1944aec89676be1a0af3f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0298HadiIlaHaqqYahya.TafsirKursi.Zaydiyya0000073BK10-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0298HadiIlaHaqqYahya/0298HadiIlaHaqqYahya.TafsirKursi/0298HadiIlaHaqqYahya.TafsirKursi.Zaydiyya0000073BK10-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0298/0298HadiIlaHaqqYahya.TafsirKursi.Zaydiyya0000073BK10-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0298HadiIlaHaqqYahya/0298HadiIlaHaqqYahya.TafsirKursi/0298HadiIlaHaqqYahya.TafsirKursi.Zaydiyya0000073BK10-ara1.completed",
+      "size_bytes": 17803,
+      "checksum_sha256": "424ec393966b027877e41ccae072a8b384393d936907025069aff1245717fc9f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

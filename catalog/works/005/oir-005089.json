@@ -1,0 +1,72 @@
+{
+  "id": "oir-005089",
+  "slug": "0840-mahdi-ahmad-ibn-yahya-hasani-matn-azhar",
+  "title": {
+    "canonical": "Matn Azhar",
+    "ar": "متن الأزهار في فقه الإئمة الأطهار"
+  },
+  "author": {
+    "canonical": "al-Mahdi Ahmad ibn Yahya",
+    "ar": "المهدي أحمد بن يحيى"
+  },
+  "aliases": [
+    "متن الأزهار"
+  ],
+  "author_death_hijri": 840,
+  "author_death_ce": 1437,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0840MahdiAhmadIbnYahyaHasani.MatnAzhar.Zaydiyya0000060-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0840MahdiAhmadIbnYahyaHasani/0840MahdiAhmadIbnYahyaHasani.MatnAzhar/0840MahdiAhmadIbnYahyaHasani.MatnAzhar.Zaydiyya0000060-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0840/0840MahdiAhmadIbnYahyaHasani.MatnAzhar.Zaydiyya0000060-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0840MahdiAhmadIbnYahyaHasani/0840MahdiAhmadIbnYahyaHasani.MatnAzhar/0840MahdiAhmadIbnYahyaHasani.MatnAzhar.Zaydiyya0000060-ara1",
+      "size_bytes": 316439,
+      "checksum_sha256": "c1f7e762af1e950c02675acfd74e7050ce7c389365828c5206c10a981e6255f8",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0840MahdiAhmadIbnYahyaHasani.MatnAzhar.Zaydiyya0000489-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0840MahdiAhmadIbnYahyaHasani/0840MahdiAhmadIbnYahyaHasani.MatnAzhar/0840MahdiAhmadIbnYahyaHasani.MatnAzhar.Zaydiyya0000489-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0840/0840MahdiAhmadIbnYahyaHasani.MatnAzhar.Zaydiyya0000489-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0840MahdiAhmadIbnYahyaHasani/0840MahdiAhmadIbnYahyaHasani.MatnAzhar/0840MahdiAhmadIbnYahyaHasani.MatnAzhar.Zaydiyya0000489-ara1",
+      "size_bytes": 318246,
+      "checksum_sha256": "b40b4fe33d39855c67c25206975b7a9987cf31414ac00cf4f71ac91208a5ee51",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

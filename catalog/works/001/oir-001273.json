@@ -1,0 +1,74 @@
+{
+  "id": "oir-001273",
+  "slug": "0337-ibn-ishaq-zajjaji-lamat",
+  "title": {
+    "canonical": "Lamat",
+    "ar": "كتاب اللامات"
+  },
+  "author": {
+    "canonical": "Ibn Ishaq al-Zajjaji",
+    "ar": "ابن اسحاق الزجاجي"
+  },
+  "aliases": [
+    "اللامات"
+  ],
+  "author_death_hijri": 337,
+  "author_death_ce": 949,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "grammar",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0337IbnIshaqZajjaji.Lamat.JK001128-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0337IbnIshaqZajjaji/0337IbnIshaqZajjaji.Lamat/0337IbnIshaqZajjaji.Lamat.JK001128-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0337/0337IbnIshaqZajjaji.Lamat.JK001128-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0337IbnIshaqZajjaji/0337IbnIshaqZajjaji.Lamat/0337IbnIshaqZajjaji.Lamat.JK001128-ara1",
+      "size_bytes": 169099,
+      "checksum_sha256": "2137b33f879fe1d2dab26bd32b698b0c47269866d23f1605371cc18adbd6a2fc",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مازن المبارك | دمشق | 1405هـ 1985م | دار الفكر"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0337IbnIshaqZajjaji.Lamat.Shamela0006966-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0337IbnIshaqZajjaji/0337IbnIshaqZajjaji.Lamat/0337IbnIshaqZajjaji.Lamat.Shamela0006966-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0337/0337IbnIshaqZajjaji.Lamat.Shamela0006966-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0337IbnIshaqZajjaji/0337IbnIshaqZajjaji.Lamat/0337IbnIshaqZajjaji.Lamat.Shamela0006966-ara1",
+      "size_bytes": 169733,
+      "checksum_sha256": "1b5229d58210f0f2ee0703b03afaa245a50c8c79abde36f7c2cfb61f2f18fa88",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مازن المبارك | دار الفكر - دمشق"
+    }
+  ]
+}

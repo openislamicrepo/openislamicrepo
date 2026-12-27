@@ -1,0 +1,48 @@
+{
+  "id": "oir-007188",
+  "slug": "1350-naum-mukarzil-tarikh-hanibal",
+  "title": {
+    "canonical": "Tarikh Hanibal",
+    "ar": "تاريخ هنيبال"
+  },
+  "author": {
+    "canonical": "Naum Mukarzil",
+    "ar": "نعوم مكرزل"
+  },
+  "aliases": [],
+  "author_death_hijri": 1350,
+  "author_death_ce": 1931,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1350NacumMukarzil.TarikhHanibal.Hindawi069491491-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1350NacumMukarzil/1350NacumMukarzil.TarikhHanibal/1350NacumMukarzil.TarikhHanibal.Hindawi069491491-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1350/1350NacumMukarzil.TarikhHanibal.Hindawi069491491-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1350NacumMukarzil/1350NacumMukarzil.TarikhHanibal/1350NacumMukarzil.TarikhHanibal.Hindawi069491491-ara1",
+      "size_bytes": 474060,
+      "checksum_sha256": "c5573e20e59f6e89a91955a452ff1144ed08291285ee3cfc104309a211cc1f2b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "oir-001979",
+  "slug": "0414-abu-said-naqqash-funun-ajaib",
+  "title": {
+    "canonical": "Funun Ajaib",
+    "ar": "فنون العجائب"
+  },
+  "author": {
+    "canonical": "Abu Said Naqqash",
+    "ar": "أبو سعيد محمد بن علي بن عمر بن مهدي الأصبهاني الحنبلي النقاش"
+  },
+  "aliases": [
+    "فنون العجائب في أخبار الماضيين من بني إسرائيل وغيرهم من العباد والزاهدين"
+  ],
+  "author_death_hijri": 414,
+  "author_death_ce": 1023,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0414AbuSacidNaqqash.FununCajaib.JK009216-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0414AbuSacidNaqqash/0414AbuSacidNaqqash.FununCajaib/0414AbuSacidNaqqash.FununCajaib.JK009216-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0414/0414AbuSacidNaqqash.FununCajaib.JK009216-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0414AbuSacidNaqqash/0414AbuSacidNaqqash.FununCajaib/0414AbuSacidNaqqash.FununCajaib.JK009216-ara1",
+      "size_bytes": 262074,
+      "checksum_sha256": "55eff4561b2b5bfc1d28cb01c0833aa57a06c005d1d3afe570876c9710bdcd74",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مشهور حسن آل سلمان | السعودية - لبنان | 1422هـ - 2001م | دار الحراز - دار ابن حزم"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0414AbuSacidNaqqash.FununCajaib.Shamela0009754-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0414AbuSacidNaqqash/0414AbuSacidNaqqash.FununCajaib/0414AbuSacidNaqqash.FununCajaib.Shamela0009754-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0414/0414AbuSacidNaqqash.FununCajaib.Shamela0009754-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0414AbuSacidNaqqash/0414AbuSacidNaqqash.FununCajaib/0414AbuSacidNaqqash.FununCajaib.Shamela0009754-ara1",
+      "size_bytes": 268145,
+      "checksum_sha256": "997358f49096bd00b924ca442cc18614af037694c0b996f45a83048d4a8e7adc",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "طارق الطنطاوي | مكتبة القرآن، القاهرة"
+    }
+  ]
+}

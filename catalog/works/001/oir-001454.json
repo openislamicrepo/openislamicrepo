@@ -1,0 +1,48 @@
+{
+  "id": "oir-001454",
+  "slug": "0362-ibn-baraka-jami",
+  "title": {
+    "canonical": "Jami",
+    "ar": "جامع ابن بركة ج1"
+  },
+  "author": {
+    "canonical": "Ibn Baraka",
+    "ar": "ابن بركة"
+  },
+  "aliases": [],
+  "author_death_hijri": 362,
+  "author_death_ce": 973,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0362IbnBaraka.Jamic.ShamIbadiyya0000204-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0362IbnBaraka/0362IbnBaraka.Jamic/0362IbnBaraka.Jamic.ShamIbadiyya0000204-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0362/0362IbnBaraka.Jamic.ShamIbadiyya0000204-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0362IbnBaraka/0362IbnBaraka.Jamic/0362IbnBaraka.Jamic.ShamIbadiyya0000204-ara1",
+      "size_bytes": 1009470,
+      "checksum_sha256": "e347ad53e84eb7c856a39633de6f0c3a542e07c9a3684b64d51a7bf17bfc30ce",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "oir-004976",
+  "slug": "0815-ghuzuli-matali-budur",
+  "title": {
+    "canonical": "Matali Budur",
+    "ar": "مطالع البدور ومنازل السرور"
+  },
+  "author": {
+    "canonical": "al-Ghuzuli",
+    "ar": "الغزلي"
+  },
+  "aliases": [],
+  "author_death_hijri": 815,
+  "author_death_ce": 1412,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0815Ghuzuli.MatalicBudur.Shamela0005390-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0815Ghuzuli/0815Ghuzuli.MatalicBudur/0815Ghuzuli.MatalicBudur.Shamela0005390-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0815/0815Ghuzuli.MatalicBudur.Shamela0005390-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0815Ghuzuli/0815Ghuzuli.MatalicBudur/0815Ghuzuli.MatalicBudur.Shamela0005390-ara1",
+      "size_bytes": 1726189,
+      "checksum_sha256": "79d4423bebd595484beaab494321c3eadcc1c922dce0eeed1ae5d3eca4f7fe62",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

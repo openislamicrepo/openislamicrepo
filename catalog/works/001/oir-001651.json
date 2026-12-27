@@ -1,0 +1,48 @@
+{
+  "id": "oir-001651",
+  "slug": "0384-abu-qasim-ibn-yumn-hadith",
+  "title": {
+    "canonical": "Hadith",
+    "ar": "حديث أبي القاسم الطيب بن يمن بن عبد الله"
+  },
+  "author": {
+    "canonical": "Abu Qasim Ibn Yumn",
+    "ar": "أبو القاسم الطيب بن يمن بن عبد الله"
+  },
+  "aliases": [],
+  "author_death_hijri": 384,
+  "author_death_ce": 994,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0384AbuQasimIbnYumn.Hadith.ShamAY0032935-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0384AbuQasimIbnYumn/0384AbuQasimIbnYumn.Hadith/0384AbuQasimIbnYumn.Hadith.ShamAY0032935-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0384/0384AbuQasimIbnYumn.Hadith.ShamAY0032935-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0384AbuQasimIbnYumn/0384AbuQasimIbnYumn.Hadith/0384AbuQasimIbnYumn.Hadith.ShamAY0032935-ara1",
+      "size_bytes": 11597,
+      "checksum_sha256": "5928c57e907e01350861698ff018fae449d4ac2990318bbb598a1cb833c798b0",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

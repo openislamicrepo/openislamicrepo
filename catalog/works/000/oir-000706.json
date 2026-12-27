@@ -1,0 +1,50 @@
+{
+  "id": "oir-000706",
+  "slug": "0276-ibn-qutayba-dinawari-tawil-mushkil-quran",
+  "title": {
+    "canonical": "Tawil Mushkil Quran",
+    "ar": "تأويل مشكل القرآن"
+  },
+  "author": {
+    "canonical": "Ibn Qutayba al-Dinawari",
+    "ar": "ابن قتيبة الدينوري",
+    "tr": "İbn Kuteybe ed-Dîneverî"
+  },
+  "aliases": [],
+  "author_death_hijri": 276,
+  "author_death_ce": 889,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "ulum-al-quran",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0276IbnQutaybaDinawari.TawilMushkilQuran.Shamela0023596-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0276IbnQutaybaDinawari/0276IbnQutaybaDinawari.TawilMushkilQuran/0276IbnQutaybaDinawari.TawilMushkilQuran.Shamela0023596-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0276/0276IbnQutaybaDinawari.TawilMushkilQuran.Shamela0023596-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0276IbnQutaybaDinawari/0276IbnQutaybaDinawari.TawilMushkilQuran/0276IbnQutaybaDinawari.TawilMushkilQuran.Shamela0023596-ara1.completed",
+      "size_bytes": 592468,
+      "checksum_sha256": "5bccd4ad03e7b3cc06c70aa1bd867ee40c2c7f589690b866d5c6e6309a012a86",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "إبراهيم شمس الدين | دار الكتب العلمية، بيروت - لبنان"
+    }
+  ]
+}

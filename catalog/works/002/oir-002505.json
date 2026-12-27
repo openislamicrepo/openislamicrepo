@@ -1,0 +1,70 @@
+{
+  "id": "oir-002505",
+  "slug": "0468-ibn-ahmad-wahidi-naysaburi-sharh-diwan-mutanabbi",
+  "title": {
+    "canonical": "Sharh Diwan Mutanabbi",
+    "ar": "شرح ديوان المتنبي"
+  },
+  "author": {
+    "canonical": "Ali ibn Ahmad al-Wahidi al-Naysaburi",
+    "ar": "علي بن أحمد الواحدي النيسابوري"
+  },
+  "aliases": [],
+  "author_death_hijri": 468,
+  "author_death_ce": 1076,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0468IbnAhmadWahidiNaysaburi.SharhDiwanMutanabbi.JK010754-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0468IbnAhmadWahidiNaysaburi/0468IbnAhmadWahidiNaysaburi.SharhDiwanMutanabbi/0468IbnAhmadWahidiNaysaburi.SharhDiwanMutanabbi.JK010754-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0468/0468IbnAhmadWahidiNaysaburi.SharhDiwanMutanabbi.JK010754-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0468IbnAhmadWahidiNaysaburi/0468IbnAhmadWahidiNaysaburi.SharhDiwanMutanabbi/0468IbnAhmadWahidiNaysaburi.SharhDiwanMutanabbi.JK010754-ara1",
+      "size_bytes": 2320324,
+      "checksum_sha256": "de67230f84b25fcfec50f5400d0cb23e1ab1d1dadf0098cae4fd2545014d5e5d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0468IbnAhmadWahidiNaysaburi.SharhDiwanMutanabbi.Shamela0000754-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0468IbnAhmadWahidiNaysaburi/0468IbnAhmadWahidiNaysaburi.SharhDiwanMutanabbi/0468IbnAhmadWahidiNaysaburi.SharhDiwanMutanabbi.Shamela0000754-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0468/0468IbnAhmadWahidiNaysaburi.SharhDiwanMutanabbi.Shamela0000754-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0468IbnAhmadWahidiNaysaburi/0468IbnAhmadWahidiNaysaburi.SharhDiwanMutanabbi/0468IbnAhmadWahidiNaysaburi.SharhDiwanMutanabbi.Shamela0000754-ara1",
+      "size_bytes": 2321191,
+      "checksum_sha256": "4d92c13db1926e02b22c657b91c607a9e47d27705b544f8a41c72175d37e6295",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

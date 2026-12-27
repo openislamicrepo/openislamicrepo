@@ -1,0 +1,49 @@
+{
+  "id": "oir-003782",
+  "slug": "0664-ibn-tawus-fath-abwab",
+  "title": {
+    "canonical": "Fath Abwab",
+    "ar": "فتح الأبواب"
+  },
+  "author": {
+    "canonical": "Ibn Tawus",
+    "ar": "السيد ابن طاووس"
+  },
+  "aliases": [],
+  "author_death_hijri": 664,
+  "author_death_ce": 1266,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0664IbnTawus.FathAbwab.Shia001374-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0664IbnTawus/0664IbnTawus.FathAbwab/0664IbnTawus.FathAbwab.Shia001374-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0664/0664IbnTawus.FathAbwab.Shia001374-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0664IbnTawus/0664IbnTawus.FathAbwab/0664IbnTawus.FathAbwab.Shia001374-ara1",
+      "size_bytes": 299349,
+      "checksum_sha256": "12515b262190dfbf1c8f79e0d3e97cf1bab104d6d8ac8ad8c0387025f9699972",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "حامد الخفاف | 1409 - 1989 م"
+    }
+  ]
+}

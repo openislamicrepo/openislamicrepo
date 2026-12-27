@@ -1,0 +1,50 @@
+{
+  "id": "oir-002490",
+  "slug": "0465-ibn-hawazin-qushayri-arbaina",
+  "title": {
+    "canonical": "Arbaina",
+    "ar": "كتاب الأربعين في تصحيح المعاملة"
+  },
+  "author": {
+    "canonical": "Abd al-Karim ibn Hawazin al-Qushayri",
+    "ar": "عبد الكريم بن هوازن القشيري",
+    "tr": "Abdülkerîm el-Kuşeyrî"
+  },
+  "aliases": [],
+  "author_death_hijri": 465,
+  "author_death_ce": 1072,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0465IbnHawazinQushayri.Arbacina.ShamAY0033704-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0465IbnHawazinQushayri/0465IbnHawazinQushayri.Arbacina/0465IbnHawazinQushayri.Arbacina.ShamAY0033704-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0465/0465IbnHawazinQushayri.Arbacina.ShamAY0033704-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0465IbnHawazinQushayri/0465IbnHawazinQushayri.Arbacina/0465IbnHawazinQushayri.Arbacina.ShamAY0033704-ara1",
+      "size_bytes": 52414,
+      "checksum_sha256": "3a9d3d19046e34ba6218d7629235dae6760b63d804875bcb18ab8cef5b115e2f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد السيد البرسيجي | الأولى، 1434 ه - 2013 م | دار الفتح - عمان - الأردن"
+    }
+  ]
+}

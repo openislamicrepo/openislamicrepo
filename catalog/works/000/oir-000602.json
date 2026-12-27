@@ -1,0 +1,48 @@
+{
+  "id": "oir-000602",
+  "slug": "0259-hunayn-ibn-ishaq-ayyam-buhran",
+  "title": {
+    "canonical": "Ayyam Buhran"
+  },
+  "author": {
+    "canonical": "Hunayn ibn Ishaq",
+    "ar": "هنين بن اسحاق"
+  },
+  "aliases": [],
+  "author_death_hijri": 259,
+  "author_death_ce": 873,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0259HunaynIbnIshaq.AyyamBuhran.AOCP20251104003-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0259HunaynIbnIshaq/0259HunaynIbnIshaq.AyyamBuhran/0259HunaynIbnIshaq.AyyamBuhran.AOCP20251104003-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0259/0259HunaynIbnIshaq.AyyamBuhran.AOCP20251104003-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0259HunaynIbnIshaq/0259HunaynIbnIshaq.AyyamBuhran/0259HunaynIbnIshaq.AyyamBuhran.AOCP20251104003-ara1",
+      "size_bytes": 539876,
+      "checksum_sha256": "3d72014a802d5d49742344eaec1bb675e8d8ca2e02dff6d6f499287b6d8d6c71",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "uncorrected_ocr": true
+    }
+  ]
+}

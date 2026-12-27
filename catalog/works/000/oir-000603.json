@@ -1,0 +1,49 @@
+{
+  "id": "oir-000603",
+  "slug": "0259-hunayn-ibn-ishaq-fusul-abuqrat",
+  "title": {
+    "canonical": "Fusul Abuqrat",
+    "ar": "كتاب الفصول لأبقراط"
+  },
+  "author": {
+    "canonical": "Hunayn ibn Ishaq",
+    "ar": "هنين بن اسحاق"
+  },
+  "aliases": [],
+  "author_death_hijri": 259,
+  "author_death_ce": 873,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "science",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0259HunaynIbnIshaq.FusulAbuqrat.GRAR000052-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0259HunaynIbnIshaq/0259HunaynIbnIshaq.FusulAbuqrat/0259HunaynIbnIshaq.FusulAbuqrat.GRAR000052-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0259/0259HunaynIbnIshaq.FusulAbuqrat.GRAR000052-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0259HunaynIbnIshaq/0259HunaynIbnIshaq.FusulAbuqrat/0259HunaynIbnIshaq.FusulAbuqrat.GRAR000052-ara1",
+      "size_bytes": 92337,
+      "checksum_sha256": "b78669bf261b557630ed06ab82f4a03ea0e07b1fa6447d1f3067d326ac768c3f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/69149256 | https://www.graeco-arabic-studies.org/single-text/text/tytler-187.html"
+    }
+  ]
+}

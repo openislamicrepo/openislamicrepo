@@ -1,0 +1,74 @@
+{
+  "id": "oir-001216",
+  "slug": "0330-bahith-ibn-marzuban-alfaz",
+  "title": {
+    "canonical": "Alfaz",
+    "ar": "الألفاظ (الكتابة والتعبير)"
+  },
+  "author": {
+    "canonical": "Muhammad ibn Sahl Ibn al-Marzuban",
+    "ar": "محمد بن سهل ابن المرزبان"
+  },
+  "aliases": [
+    "كتاب الألفاظ (الكتابة والتعبير)"
+  ],
+  "author_death_hijri": 330,
+  "author_death_ce": 942,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "lexicography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0330BahithIbnMarzuban.Alfaz.Shamela0006925-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0330BahithIbnMarzuban/0330BahithIbnMarzuban.Alfaz/0330BahithIbnMarzuban.Alfaz.Shamela0006925-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0330/0330BahithIbnMarzuban.Alfaz.Shamela0006925-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0330BahithIbnMarzuban/0330BahithIbnMarzuban.Alfaz/0330BahithIbnMarzuban.Alfaz.Shamela0006925-ara1.completed",
+      "size_bytes": 236201,
+      "checksum_sha256": "7121a6e0d61b6984209b80c396660d1a9eea8c85dd68102f37202c4f91efa1c3",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/957056750 | د حامد صادق قنيبي | دار البشير - عمان الأردن"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0330BahithIbnMarzuban.Alfaz.JK000939-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0330BahithIbnMarzuban/0330BahithIbnMarzuban.Alfaz/0330BahithIbnMarzuban.Alfaz.JK000939-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0330/0330BahithIbnMarzuban.Alfaz.JK000939-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0330BahithIbnMarzuban/0330BahithIbnMarzuban.Alfaz/0330BahithIbnMarzuban.Alfaz.JK000939-ara1",
+      "size_bytes": 234112,
+      "checksum_sha256": "d46914c1f4d0083d647efd9be2ca2b486c0c07fa37dcc1df99c28adfac9437c5",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د حامد صادق قنيبي | عمان الأردن | 1412هـ 1991م | دار البشير"
+    }
+  ]
+}

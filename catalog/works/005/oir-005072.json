@@ -1,0 +1,70 @@
+{
+  "id": "oir-005072",
+  "slug": "0837-ibn-hijja-hamawi-bulugh-amal",
+  "title": {
+    "canonical": "Bulugh Amal",
+    "ar": "بلوغ الأمل في فن الزجل"
+  },
+  "author": {
+    "canonical": "Ibn Hijja al-Hamawi",
+    "ar": "ابن حجة الحموي"
+  },
+  "aliases": [],
+  "author_death_hijri": 837,
+  "author_death_ce": 1434,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0837IbnHijjaHamawi.BulughAmal.JK010567-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0837IbnHijjaHamawi/0837IbnHijjaHamawi.BulughAmal/0837IbnHijjaHamawi.BulughAmal.JK010567-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0837/0837IbnHijjaHamawi.BulughAmal.JK010567-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0837IbnHijjaHamawi/0837IbnHijjaHamawi.BulughAmal/0837IbnHijjaHamawi.BulughAmal.JK010567-ara1",
+      "size_bytes": 115822,
+      "checksum_sha256": "d87998b1e00dc927b3cee766abcb4bf56e1396815df61543e6347943bd35e299",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0837IbnHijjaHamawi.BulughAmal.Shamela0000567-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0837IbnHijjaHamawi/0837IbnHijjaHamawi.BulughAmal/0837IbnHijjaHamawi.BulughAmal.Shamela0000567-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0837/0837IbnHijjaHamawi.BulughAmal.Shamela0000567-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0837IbnHijjaHamawi/0837IbnHijjaHamawi.BulughAmal/0837IbnHijjaHamawi.BulughAmal.Shamela0000567-ara1",
+      "size_bytes": 116022,
+      "checksum_sha256": "fba9692f4268ad939e01c423ef2ac06281b1a535ec936605456caef7b4c42b28",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

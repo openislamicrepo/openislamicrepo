@@ -1,0 +1,72 @@
+{
+  "id": "oir-003267",
+  "slug": "0597-ibn-jawzi-manaqib-imam-ahmad",
+  "title": {
+    "canonical": "Manaqib Imam Ahmad",
+    "ar": "مناقب الإمام أحمد"
+  },
+  "author": {
+    "canonical": "Ibn al-Jawzi",
+    "ar": "ابن الجوزي"
+  },
+  "aliases": [],
+  "author_death_hijri": 597,
+  "author_death_ce": 1201,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0597IbnJawzi.ManaqibImamAhmad.Sham19Y0013250-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0597IbnJawzi/0597IbnJawzi.ManaqibImamAhmad/0597IbnJawzi.ManaqibImamAhmad.Sham19Y0013250-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0597/0597IbnJawzi.ManaqibImamAhmad.Sham19Y0013250-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0597IbnJawzi/0597IbnJawzi.ManaqibImamAhmad/0597IbnJawzi.ManaqibImamAhmad.Sham19Y0013250-ara1",
+      "size_bytes": 1176633,
+      "checksum_sha256": "ab1c29422c2c55cf0d402b7c62236fea0f8ae4e06ec5ea96d01ffcaaf7fb0725",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. عبد الله بن عبد المحسن التركي | الثانية، 1409 ه | دار هجر"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0597IbnJawzi.ManaqibImamAhmad.LAL2013082302-ara2",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0597IbnJawzi/0597IbnJawzi.ManaqibImamAhmad/0597IbnJawzi.ManaqibImamAhmad.LAL2013082302-ara2",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0597/0597IbnJawzi.ManaqibImamAhmad.LAL2013082302-ara2",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0597IbnJawzi/0597IbnJawzi.ManaqibImamAhmad/0597IbnJawzi.ManaqibImamAhmad.LAL2013082302-ara2",
+      "size_bytes": 1167644,
+      "checksum_sha256": "bad1944fd3037a04c07e70cdd6bb7c3fddf8b2d657feff671e580bc9e80abdee",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://www.worldcat.org/nl/title/952470688 | مايكل كوبرسن | Michael Cooperson | New York University Press"
+    }
+  ]
+}

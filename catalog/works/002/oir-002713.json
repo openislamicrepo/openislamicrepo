@@ -1,0 +1,72 @@
+{
+  "id": "oir-002713",
+  "slug": "0505-ghazali-miyar-ilm",
+  "title": {
+    "canonical": "Miyar Ilm",
+    "ar": "معيار العلم في فن المنطق"
+  },
+  "author": {
+    "canonical": "Abu Hamid al-Ghazali",
+    "ar": "أبو حامد الغزالي",
+    "tr": "İmam Gazzâlî"
+  },
+  "aliases": [],
+  "author_death_hijri": 505,
+  "author_death_ce": 1111,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "philosophy",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0505Ghazali.MicyarCilm.JK010716-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0505Ghazali/0505Ghazali.MicyarCilm/0505Ghazali.MicyarCilm.JK010716-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0505/0505Ghazali.MicyarCilm.JK010716-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0505Ghazali/0505Ghazali.MicyarCilm/0505Ghazali.MicyarCilm.JK010716-ara1",
+      "size_bytes": 492146,
+      "checksum_sha256": "b8b0f6a177b89fdc88b873e958fbae88837a352d5fbc73ee29a61435dac4e28e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0505Ghazali.MicyarCilm.Shamela0026575-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0505Ghazali/0505Ghazali.MicyarCilm/0505Ghazali.MicyarCilm.Shamela0026575-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0505/0505Ghazali.MicyarCilm.Shamela0026575-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0505Ghazali/0505Ghazali.MicyarCilm/0505Ghazali.MicyarCilm.Shamela0026575-ara1",
+      "size_bytes": 496594,
+      "checksum_sha256": "2ddf91651376fddd834fbf27ba14c532f3a32303eb1b82860fc2314fd3392259",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الدكتور سليمان دنيا | 1961 م | دار المعارف، مصر"
+    }
+  ]
+}

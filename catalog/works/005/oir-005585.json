@@ -1,0 +1,73 @@
+{
+  "id": "oir-005585",
+  "slug": "0911-suyuti-rih-nisrin",
+  "title": {
+    "canonical": "Rih Nisrin",
+    "ar": "ريح النسرين فيمن عاش من الصحابة مائة وعشرين"
+  },
+  "author": {
+    "canonical": "Jalal al-Din al-Suyuti",
+    "ar": "جلال الدين السيوطي",
+    "tr": "Celâleddin es-Süyûtî"
+  },
+  "aliases": [],
+  "author_death_hijri": 911,
+  "author_death_ce": 1505,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0911Suyuti.RihNisrin.JK000851-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0911Suyuti/0911Suyuti.RihNisrin/0911Suyuti.RihNisrin.JK000851-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0911/0911Suyuti.RihNisrin.JK000851-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0911Suyuti/0911Suyuti.RihNisrin/0911Suyuti.RihNisrin.JK000851-ara1",
+      "size_bytes": 7789,
+      "checksum_sha256": "f540918da5bda609ede9af3168ee092d5060aa953f80c1144d15ce051ff20483",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عدنان أحمد مجود | جدة - السعودية | 1405هـ - 1985م | دار الوفاء"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0911Suyuti.RihNisrin.Shamela0005802-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0911Suyuti/0911Suyuti.RihNisrin/0911Suyuti.RihNisrin.Shamela0005802-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0911/0911Suyuti.RihNisrin.Shamela0005802-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0911Suyuti/0911Suyuti.RihNisrin/0911Suyuti.RihNisrin.Shamela0005802-ara1",
+      "size_bytes": 7585,
+      "checksum_sha256": "a46a8d08eb08ae60fe7a6843cee77fb4a7eee206f7172a17874b961a31318209",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عدنان أحمد مجود | دار الوفاء - جدة - السعودية"
+    }
+  ]
+}

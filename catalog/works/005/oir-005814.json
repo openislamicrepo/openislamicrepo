@@ -1,0 +1,74 @@
+{
+  "id": "oir-005814",
+  "slug": "0973-abd-wahhab-sharani-lawaqih-anwar",
+  "title": {
+    "canonical": "Lawaqih Anwar",
+    "ar": "الطبقات الكبرى للشعراني"
+  },
+  "author": {
+    "canonical": "Abd al-Wahhab al-Sharani",
+    "ar": "عبد الوهاب الشعراني"
+  },
+  "aliases": [
+    "الطبقات الكبرى = لوافح الأنوار في طبقات الأخيار"
+  ],
+  "author_death_hijri": 973,
+  "author_death_ce": 1566,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0973CabdWahhabShacrani.LawaqihAnwar.JK009301-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0973CabdWahhabShacrani/0973CabdWahhabShacrani.LawaqihAnwar/0973CabdWahhabShacrani.LawaqihAnwar.JK009301-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0973/0973CabdWahhabShacrani.LawaqihAnwar.JK009301-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0973CabdWahhabShacrani/0973CabdWahhabShacrani.LawaqihAnwar/0973CabdWahhabShacrani.LawaqihAnwar.JK009301-ara1",
+      "size_bytes": 2276965,
+      "checksum_sha256": "5de1ead881bf103663192ccee2df3268a5bd2c3877946c96625109c8d540f34b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "خليل المنصور | بيروت | 1418هـ-1997م | دار الكتب العلمية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0973CabdWahhabShacrani.LawaqihAnwar.Shamela0009627-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0973CabdWahhabShacrani/0973CabdWahhabShacrani.LawaqihAnwar/0973CabdWahhabShacrani.LawaqihAnwar.Shamela0009627-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0973/0973CabdWahhabShacrani.LawaqihAnwar.Shamela0009627-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0973CabdWahhabShacrani/0973CabdWahhabShacrani.LawaqihAnwar/0973CabdWahhabShacrani.LawaqihAnwar.Shamela0009627-ara1.completed",
+      "size_bytes": 2248717,
+      "checksum_sha256": "b12bb906ef87c960eedc5ad5021a9874c649453b8c87ee32d73a08de2770acc1",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://worldcat.org/en/title/4770993682 | 1315 هـ | مكتبة محمد المليجي الكتبي وأخيه، مصر"
+    }
+  ]
+}

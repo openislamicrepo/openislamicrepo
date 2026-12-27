@@ -1,0 +1,74 @@
+{
+  "id": "oir-004528",
+  "slug": "0750-ibn-yusuf-zarandi-nazm-durar",
+  "title": {
+    "canonical": "Nazm Durar",
+    "ar": "نظم درر السمطين في فضائل المصطفى و المرتضى و البتول و السبطين(ع)"
+  },
+  "author": {
+    "canonical": "Ibn Yusuf Zarandi",
+    "ar": "جمال الدين محمد بن يوسف الزرندي الحنفي"
+  },
+  "aliases": [
+    "نظم درر السمطين"
+  ],
+  "author_death_hijri": 750,
+  "author_death_ce": 1349,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0750IbnYusufZarandi.NazmDurar.Masaha003104-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0750IbnYusufZarandi/0750IbnYusufZarandi.NazmDurar/0750IbnYusufZarandi.NazmDurar.Masaha003104-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0750/0750IbnYusufZarandi.NazmDurar.Masaha003104-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0750IbnYusufZarandi/0750IbnYusufZarandi.NazmDurar/0750IbnYusufZarandi.NazmDurar.Masaha003104-ara1",
+      "size_bytes": 618713,
+      "checksum_sha256": "0ca657ddc321185ced0e4a9a8ad659cb97a20e8befed899895eb0f5f2a7dd564",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دار إحياء التراث العربي"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0750IbnYusufZarandi.NazmDurar.Shia002213-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0750IbnYusufZarandi/0750IbnYusufZarandi.NazmDurar/0750IbnYusufZarandi.NazmDurar.Shia002213-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0750/0750IbnYusufZarandi.NazmDurar.Shia002213-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0750IbnYusufZarandi/0750IbnYusufZarandi.NazmDurar/0750IbnYusufZarandi.NazmDurar.Shia002213-ara1",
+      "size_bytes": 559466,
+      "checksum_sha256": "45554352e145b1a5ae0676c5ea934dbf9a50d96b4bd23f5e346fd1c924720ee5",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "1377 - 1958 م"
+    }
+  ]
+}

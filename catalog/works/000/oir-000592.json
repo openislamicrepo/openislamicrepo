@@ -1,0 +1,49 @@
+{
+  "id": "oir-000592",
+  "slug": "0257-ibn-arafa-abdi-juz",
+  "title": {
+    "canonical": "Juz",
+    "ar": "جزء الحسن بن عرفة العبدي"
+  },
+  "author": {
+    "canonical": "Ibn Arafa Abdi",
+    "ar": "أبو علي الحسن بن عرفة بن يزيد العبدي البغدادي"
+  },
+  "aliases": [],
+  "author_death_hijri": 257,
+  "author_death_ce": 871,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0257IbnCarafaCabdi.Juz.Shamela0009313-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0257IbnCarafaCabdi/0257IbnCarafaCabdi.Juz/0257IbnCarafaCabdi.Juz.Shamela0009313-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0257/0257IbnCarafaCabdi.Juz.Shamela0009313-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0257IbnCarafaCabdi/0257IbnCarafaCabdi.Juz/0257IbnCarafaCabdi.Juz.Shamela0009313-ara1",
+      "size_bytes": 63214,
+      "checksum_sha256": "4beaa048917d6d9982e3c9f43e4b86754c5f2df7e67f9c904bd7b4f91b073e1f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الرحمن بن عبد الجبار الفريوائي | دار الأقصى، الكويت"
+    }
+  ]
+}

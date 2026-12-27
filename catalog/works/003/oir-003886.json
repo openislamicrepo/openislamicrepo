@@ -1,0 +1,73 @@
+{
+  "id": "oir-003886",
+  "slug": "0676-nawawi-usul-wa-dawabit",
+  "title": {
+    "canonical": "Usul Wa Dawabit",
+    "ar": "الأصول والضوابط"
+  },
+  "author": {
+    "canonical": "Yahya ibn Sharaf al-Nawawi",
+    "ar": "يحيى بن شرف النووي",
+    "tr": "İmam Nevevî"
+  },
+  "aliases": [],
+  "author_death_hijri": 676,
+  "author_death_ce": 1277,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0676Nawawi.UsulWaDawabit.JK000177-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0676Nawawi/0676Nawawi.UsulWaDawabit/0676Nawawi.UsulWaDawabit.JK000177-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0676/0676Nawawi.UsulWaDawabit.JK000177-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0676Nawawi/0676Nawawi.UsulWaDawabit/0676Nawawi.UsulWaDawabit.JK000177-ara1",
+      "size_bytes": 17393,
+      "checksum_sha256": "d1107e9cdb10a80331e782ad871a3ca0e20304c68b6a613f8067cfe8eb711dad",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. محمد حسن هيتو | بيروت | 1406 | دار البشائر الإسلامية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0676Nawawi.UsulWaDawabit.Shamela0006285-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0676Nawawi/0676Nawawi.UsulWaDawabit/0676Nawawi.UsulWaDawabit.Shamela0006285-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0676/0676Nawawi.UsulWaDawabit.Shamela0006285-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0676Nawawi/0676Nawawi.UsulWaDawabit/0676Nawawi.UsulWaDawabit.Shamela0006285-ara1",
+      "size_bytes": 17586,
+      "checksum_sha256": "0952fe66f94068b55f1b33b2b83fbcd3435fa84134e8580b27abe698d326c7cc",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. محمد حسن هيتو | دار البشائر الإسلامية - بيروت"
+    }
+  ]
+}

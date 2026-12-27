@@ -1,0 +1,74 @@
+{
+  "id": "oir-003534",
+  "slug": "0629-ibn-nuqta-takmilat-ikmal",
+  "title": {
+    "canonical": "Takmilat Ikmal",
+    "ar": "إكمال الإكمال (تكملة لكتاب الإكمال لابن ماكولا)"
+  },
+  "author": {
+    "canonical": "Ibn Nuqta",
+    "ar": "ابن نقطة"
+  },
+  "aliases": [
+    "تكملة الإكمال"
+  ],
+  "author_death_hijri": 629,
+  "author_death_ce": 1232,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0629IbnNuqta.TakmilatIkmal.Shamela0005797-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0629IbnNuqta/0629IbnNuqta.TakmilatIkmal/0629IbnNuqta.TakmilatIkmal.Shamela0005797-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0629/0629IbnNuqta.TakmilatIkmal.Shamela0005797-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0629IbnNuqta/0629IbnNuqta.TakmilatIkmal/0629IbnNuqta.TakmilatIkmal.Shamela0005797-ara1.completed",
+      "size_bytes": 2200967,
+      "checksum_sha256": "5afe3f50ddeb3c5d781f9b9eb5ae0c3d22be645c21cf07e28b95ba7a9acbded2",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/235967800 | د. عبد القيوم عبد ريب النبي | جامعة أم القرى - مكة المكرمة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0629IbnNuqta.TakmilatIkmal.JK000618-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0629IbnNuqta/0629IbnNuqta.TakmilatIkmal/0629IbnNuqta.TakmilatIkmal.JK000618-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0629/0629IbnNuqta.TakmilatIkmal.JK000618-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0629IbnNuqta/0629IbnNuqta.TakmilatIkmal/0629IbnNuqta.TakmilatIkmal.JK000618-ara1",
+      "size_bytes": 2159591,
+      "checksum_sha256": "8d0e0a4a67179a2ffe7718daaa13a25bc15b263a8a26bb945472f728e1362d84",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. عبد القيوم عبد ريب النبي | مكة المكرمة | 1410 | جامعة أم القرى"
+    }
+  ]
+}

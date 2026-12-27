@@ -1,0 +1,49 @@
+{
+  "id": "oir-000459",
+  "slug": "0245-muhammad-ibn-habib-ummahat-nabi",
+  "title": {
+    "canonical": "Ummahat Nabi",
+    "ar": "أمهات النبي صلى الله عليه وسلم"
+  },
+  "author": {
+    "canonical": "Muhammad ibn Habib",
+    "ar": "محمد بن حبيب"
+  },
+  "aliases": [],
+  "author_death_hijri": 245,
+  "author_death_ce": 859,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0245MuhammadIbnHabib.UmmahatNabi.Shamela0026929-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0245MuhammadIbnHabib/0245MuhammadIbnHabib.UmmahatNabi/0245MuhammadIbnHabib.UmmahatNabi.Shamela0026929-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0245/0245MuhammadIbnHabib.UmmahatNabi.Shamela0026929-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0245MuhammadIbnHabib/0245MuhammadIbnHabib.UmmahatNabi/0245MuhammadIbnHabib.UmmahatNabi.Shamela0026929-ara1",
+      "size_bytes": 9962,
+      "checksum_sha256": "b55b4f80b66103954e11a47ba069fa62bdb4c17bc9e65557c3e71a35dadabd09",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد خير رمضان يوسف | دار ابن حزم"
+    }
+  ]
+}

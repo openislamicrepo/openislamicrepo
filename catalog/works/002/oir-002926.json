@@ -1,0 +1,49 @@
+{
+  "id": "oir-002926",
+  "slug": "0544-qadi-iyad-ghunya",
+  "title": {
+    "canonical": "Ghunya",
+    "ar": "الغنية فهرست شيوخ القاضي عياض"
+  },
+  "author": {
+    "canonical": "al-Qadi Iyad",
+    "ar": "القاضي عياض"
+  },
+  "aliases": [],
+  "author_death_hijri": 544,
+  "author_death_ce": 1149,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "bibliography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0544QadiCiyad.Ghunya.Shamela0026463-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0544QadiCiyad/0544QadiCiyad.Ghunya/0544QadiCiyad.Ghunya.Shamela0026463-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0544/0544QadiCiyad.Ghunya.Shamela0026463-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0544QadiCiyad/0544QadiCiyad.Ghunya/0544QadiCiyad.Ghunya.Shamela0026463-ara1.completed",
+      "size_bytes": 291941,
+      "checksum_sha256": "449c01fe7035f7fc05262f58a83c45744cefbe4dcc09c93f4fa6b31ee757c891",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/929653642 | ماهر زهير جرار | دار الغرب الإسلامي"
+    }
+  ]
+}

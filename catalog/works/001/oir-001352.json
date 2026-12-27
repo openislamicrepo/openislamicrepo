@@ -1,0 +1,48 @@
+{
+  "id": "oir-001352",
+  "slug": "0350-muhammad-ibn-muhammad-ibn-ashath-jafariyyat",
+  "title": {
+    "canonical": "Jafariyyat",
+    "ar": "الجعفريات"
+  },
+  "author": {
+    "canonical": "Muhammad Ibn Muhammad Ibn Ashath",
+    "ar": "محمد بن محمد الكوفي"
+  },
+  "aliases": [],
+  "author_death_hijri": 350,
+  "author_death_ce": 961,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0350MuhammadIbnMuhammadIbnAshcath.Jacfariyyat.Masaha000979-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0350MuhammadIbnMuhammadIbnAshcath/0350MuhammadIbnMuhammadIbnAshcath.Jacfariyyat/0350MuhammadIbnMuhammadIbnAshcath.Jacfariyyat.Masaha000979-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0350/0350MuhammadIbnMuhammadIbnAshcath.Jacfariyyat.Masaha000979-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0350MuhammadIbnMuhammadIbnAshcath/0350MuhammadIbnMuhammadIbnAshcath.Jacfariyyat/0350MuhammadIbnMuhammadIbnAshcath.Jacfariyyat.Masaha000979-ara1",
+      "size_bytes": 741413,
+      "checksum_sha256": "d408d77994b7f24c543838b783bda3fc7042f09218889755aaf6f206e9b0472d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

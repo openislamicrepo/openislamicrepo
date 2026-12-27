@@ -1,0 +1,73 @@
+{
+  "id": "oir-002278",
+  "slug": "0449-abu-fath-karajiki-dalil-nass",
+  "title": {
+    "canonical": "Dalil Nass",
+    "ar": "دليل النص بخبر الغدير على امامة امير المؤمنين(ع)"
+  },
+  "author": {
+    "canonical": "Abu al-Fath al-Karajuki",
+    "ar": "أبو الفتح الكراجكي"
+  },
+  "aliases": [
+    "دليل النص بخبر الغدير"
+  ],
+  "author_death_hijri": 449,
+  "author_death_ce": 1057,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0449AbuFathKarajiki.DalilNass.Masaha000259-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0449AbuFathKarajiki/0449AbuFathKarajiki.DalilNass/0449AbuFathKarajiki.DalilNass.Masaha000259-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0449/0449AbuFathKarajiki.DalilNass.Masaha000259-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0449AbuFathKarajiki/0449AbuFathKarajiki.DalilNass/0449AbuFathKarajiki.DalilNass.Masaha000259-ara1",
+      "size_bytes": 32604,
+      "checksum_sha256": "74e94bf8065038e4464cc5c96096bc453ccccede79a644a37bf8ef6d7467c9fd",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0449AbuFathKarajiki.DalilNass.Shia004002-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0449AbuFathKarajiki/0449AbuFathKarajiki.DalilNass/0449AbuFathKarajiki.DalilNass.Shia004002-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0449/0449AbuFathKarajiki.DalilNass.Shia004002-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0449AbuFathKarajiki/0449AbuFathKarajiki.DalilNass/0449AbuFathKarajiki.DalilNass.Shia004002-ara1",
+      "size_bytes": 129043,
+      "checksum_sha256": "5cc0a15e0e04a7d8f421154a2228692feaece0bfa2237e89f3392e506d9d08fa",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "علاء آل جعفر"
+    }
+  ]
+}

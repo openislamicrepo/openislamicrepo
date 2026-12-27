@@ -1,0 +1,49 @@
+{
+  "id": "oir-006578",
+  "slug": "1255-shawkani-adilla-radiyya",
+  "title": {
+    "canonical": "Adilla Radiyya",
+    "ar": "الأدلة الرضية لمتن الدرر البهية في المسائل الفقهية"
+  },
+  "author": {
+    "canonical": "Shawkani",
+    "ar": "محمد بن علي بن محمد بن عبد الله الشوكاني اليمني"
+  },
+  "aliases": [],
+  "author_death_hijri": 1255,
+  "author_death_ce": 1839,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1255Shawkani.AdillaRadiyya.JK000199-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1255Shawkani/1255Shawkani.AdillaRadiyya/1255Shawkani.AdillaRadiyya.JK000199-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1255/1255Shawkani.AdillaRadiyya.JK000199-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1255Shawkani/1255Shawkani.AdillaRadiyya/1255Shawkani.AdillaRadiyya.JK000199-ara1",
+      "size_bytes": 75110,
+      "checksum_sha256": "e4b76611109003797ff36314960182332ed2c15cf31a5e932f825738d49d220c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد صبحي الحلاق | بيروت | 1413 | دار الندى"
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "id": "oir-000461",
+  "slug": "0246-ahmad-dawraqi-musnad-sad-ibn-abi-waqqas",
+  "title": {
+    "canonical": "Musnad Sad Ibn Abi Waqqas",
+    "ar": "مسند سعد"
+  },
+  "author": {
+    "canonical": "Ahmad Dawraqi",
+    "ar": "الدورقي"
+  },
+  "aliases": [
+    "مسند سعد بن أبي وقاص"
+  ],
+  "author_death_hijri": 246,
+  "author_death_ce": 860,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0246AhmadDawraqi.MusnadSacdIbnAbiWaqqas.JK000642-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0246AhmadDawraqi/0246AhmadDawraqi.MusnadSacdIbnAbiWaqqas/0246AhmadDawraqi.MusnadSacdIbnAbiWaqqas.JK000642-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0246/0246AhmadDawraqi.MusnadSacdIbnAbiWaqqas.JK000642-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0246AhmadDawraqi/0246AhmadDawraqi.MusnadSacdIbnAbiWaqqas/0246AhmadDawraqi.MusnadSacdIbnAbiWaqqas.JK000642-ara1",
+      "size_bytes": 88727,
+      "checksum_sha256": "f38a6b211a1aedf3023055c8a8291803ab7a2137098a72d9cc3acccae2aad117",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عامر حسن صبري | بيروت | 1407 | دار البشائر الإسلامية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0246AhmadDawraqi.MusnadSacdIbnAbiWaqqas.Shamela0013166-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0246AhmadDawraqi/0246AhmadDawraqi.MusnadSacdIbnAbiWaqqas/0246AhmadDawraqi.MusnadSacdIbnAbiWaqqas.Shamela0013166-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0246/0246AhmadDawraqi.MusnadSacdIbnAbiWaqqas.Shamela0013166-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0246AhmadDawraqi/0246AhmadDawraqi.MusnadSacdIbnAbiWaqqas/0246AhmadDawraqi.MusnadSacdIbnAbiWaqqas.Shamela0013166-ara1",
+      "size_bytes": 91878,
+      "checksum_sha256": "9182a147167d01d629ee5f0fbc6bb2c78fc6a82fcac7c86e67295946c65166e2",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عامر حسن صبري | دار البشائر الإسلامية - بيروت"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0246AhmadDawraqi.MusnadSacdIbnAbiWaqqas.Shia001919-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0246AhmadDawraqi/0246AhmadDawraqi.MusnadSacdIbnAbiWaqqas/0246AhmadDawraqi.MusnadSacdIbnAbiWaqqas.Shia001919-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0246/0246AhmadDawraqi.MusnadSacdIbnAbiWaqqas.Shia001919-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0246AhmadDawraqi/0246AhmadDawraqi.MusnadSacdIbnAbiWaqqas/0246AhmadDawraqi.MusnadSacdIbnAbiWaqqas.Shia001919-ara1",
+      "size_bytes": 131469,
+      "checksum_sha256": "bac784d2742f9c64b391d1813859e722b181e54c532a37fcdb171874d11be337",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "حققه وخرج أحاديثه : عامر حسن صبري | 1407"
+    }
+  ]
+}

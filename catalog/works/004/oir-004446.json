@@ -1,0 +1,73 @@
+{
+  "id": "oir-004446",
+  "slug": "0748-dhahabi-dinar-min-hadith",
+  "title": {
+    "canonical": "Dinar Min Hadith",
+    "ar": "الدينار من حديث المشايخ الكبار"
+  },
+  "author": {
+    "canonical": "Shams al-Din al-Dhahabi",
+    "ar": "شمس الدين الذهبي",
+    "tr": "Şemseddin ez-Zehebî"
+  },
+  "aliases": [],
+  "author_death_hijri": 748,
+  "author_death_ce": 1348,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0748Dhahabi.DinarMinHadith.JK000699-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0748Dhahabi/0748Dhahabi.DinarMinHadith/0748Dhahabi.DinarMinHadith.JK000699-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0748/0748Dhahabi.DinarMinHadith.JK000699-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0748Dhahabi/0748Dhahabi.DinarMinHadith/0748Dhahabi.DinarMinHadith.JK000699-ara1",
+      "size_bytes": 32784,
+      "checksum_sha256": "c563ebe65ec76d7dabc964cd1c8ee9009a1215ae3953f43ea40f815a1032ff20",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مجدي السيد إبراهيم | القاهرة | مكتبة القرآن"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0748Dhahabi.DinarMinHadith.Shamela0005688-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0748Dhahabi/0748Dhahabi.DinarMinHadith/0748Dhahabi.DinarMinHadith.Shamela0005688-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0748/0748Dhahabi.DinarMinHadith.Shamela0005688-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0748Dhahabi/0748Dhahabi.DinarMinHadith/0748Dhahabi.DinarMinHadith.Shamela0005688-ara1",
+      "size_bytes": 33271,
+      "checksum_sha256": "79807dcca3ec8ee99e3ed8ef19970953400d5c22159d2ba5d70413d10b8b6210",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مجدي السيد إبراهيم | مكتبة القرآن - القاهرة"
+    }
+  ]
+}

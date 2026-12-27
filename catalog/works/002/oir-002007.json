@@ -1,0 +1,74 @@
+{
+  "id": "oir-002007",
+  "slug": "0418-wazir-maghribi-siyasa",
+  "title": {
+    "canonical": "Siyasa",
+    "ar": "السياسة للوزير المغربي"
+  },
+  "author": {
+    "canonical": "al-Wazir al-Maghribi",
+    "ar": "الوزير المغربي"
+  },
+  "aliases": [
+    "رسالة ضمن «مجموع في السياسة»"
+  ],
+  "author_death_hijri": 418,
+  "author_death_ce": 1027,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0418WazirMaghribi.Siyasa.JK001314-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0418WazirMaghribi/0418WazirMaghribi.Siyasa/0418WazirMaghribi.Siyasa.JK001314-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0418/0418WazirMaghribi.Siyasa.JK001314-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0418WazirMaghribi/0418WazirMaghribi.Siyasa/0418WazirMaghribi.Siyasa.JK001314-ara1",
+      "size_bytes": 28476,
+      "checksum_sha256": "72ecb8e65a34c9e3d9cfb6d67ba03f09a3c6ecb4d6b773408f2013dc93f81d4d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د.فؤاد عبد المنعم أحمد | الإسكندرية | مؤسسة شباب الجامعة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0418WazirMaghribi.Siyasa.Shamela0007229-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0418WazirMaghribi/0418WazirMaghribi.Siyasa/0418WazirMaghribi.Siyasa.Shamela0007229-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0418/0418WazirMaghribi.Siyasa.Shamela0007229-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0418WazirMaghribi/0418WazirMaghribi.Siyasa/0418WazirMaghribi.Siyasa.Shamela0007229-ara1",
+      "size_bytes": 28516,
+      "checksum_sha256": "da729e6c493e4022849305cd03c35a9e9eb421246fdd26f7cdc450f34ac71037",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. فؤاد عبد المنعم أحمد | مؤسسة شباب الجامعة - الإسكندرية"
+    }
+  ]
+}

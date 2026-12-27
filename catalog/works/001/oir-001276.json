@@ -1,0 +1,49 @@
+{
+  "id": "oir-001276",
+  "slug": "0337-qudama-ibn-jafar-naqd-shir",
+  "title": {
+    "canonical": "Naqd Shir",
+    "ar": "نقد الشعر"
+  },
+  "author": {
+    "canonical": "Qudama ibn Jafar",
+    "ar": "قدامة بن جعفر"
+  },
+  "aliases": [],
+  "author_death_hijri": 337,
+  "author_death_ce": 949,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0337QudamaIbnJacfar.NaqdShicr.Shamela0028181-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0337QudamaIbnJacfar/0337QudamaIbnJacfar.NaqdShicr/0337QudamaIbnJacfar.NaqdShicr.Shamela0028181-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0337/0337QudamaIbnJacfar.NaqdShicr.Shamela0028181-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0337QudamaIbnJacfar/0337QudamaIbnJacfar.NaqdShicr/0337QudamaIbnJacfar.NaqdShicr.Shamela0028181-ara1",
+      "size_bytes": 223464,
+      "checksum_sha256": "94bc6632de2c38d8b6644cae892b411e5a9cec65e29ec30777733f755b082a57",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مطبعة الجوائب - قسطنطينية"
+    }
+  ]
+}

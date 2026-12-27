@@ -1,0 +1,49 @@
+{
+  "id": "oir-003050",
+  "slug": "0571-ibn-asakir-madh-tawadu",
+  "title": {
+    "canonical": "Madh Tawadu",
+    "ar": "مدح التواضع و ذم الكبر"
+  },
+  "author": {
+    "canonical": "Ibn Asakir",
+    "ar": "ابن عساكر"
+  },
+  "aliases": [],
+  "author_death_hijri": 571,
+  "author_death_ce": 1176,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0571IbnCasakir.MadhTawaduc.Shamela0012747-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0571IbnCasakir/0571IbnCasakir.MadhTawaduc/0571IbnCasakir.MadhTawaduc.Shamela0012747-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0571/0571IbnCasakir.MadhTawaduc.Shamela0012747-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0571IbnCasakir/0571IbnCasakir.MadhTawaduc/0571IbnCasakir.MadhTawaduc.Shamela0012747-ara1.completed",
+      "size_bytes": 40820,
+      "checksum_sha256": "1709d3cea5f1466f350e81b7c3a6984dcb55281a74ee116679565f56fdacb8d2",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/4770592451 | محمد عبد الرحمن النابلسي | دار السنابل، سورية - دمشق"
+    }
+  ]
+}

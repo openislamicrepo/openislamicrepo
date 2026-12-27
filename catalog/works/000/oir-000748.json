@@ -1,0 +1,97 @@
+{
+  "id": "oir-000748",
+  "slug": "0281-ibn-abi-dunya-hilm",
+  "title": {
+    "canonical": "Hilm",
+    "ar": "الحلم"
+  },
+  "author": {
+    "canonical": "Ibn Abi al-Dunya",
+    "ar": "ابن أبي الدنيا"
+  },
+  "aliases": [
+    "الحلم لابن أبي الدنيا"
+  ],
+  "author_death_hijri": 281,
+  "author_death_ce": 894,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0281IbnAbiDunya.Hilm.JK000049-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0281IbnAbiDunya/0281IbnAbiDunya.Hilm/0281IbnAbiDunya.Hilm.JK000049-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0281/0281IbnAbiDunya.Hilm.JK000049-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0281IbnAbiDunya/0281IbnAbiDunya.Hilm/0281IbnAbiDunya.Hilm.JK000049-ara1.completed",
+      "size_bytes": 53986,
+      "checksum_sha256": "50a723caf6e8fa79ac40ec962c826da39d30f4fd95acbc7bfb98cab0d38ecc4c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/4770556440 | محمد عبد القادر أحمد عطا | بيروت | 1413 | مؤسسة الكتب الثقافية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0281IbnAbiDunya.Hilm.ShamAY0038060-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0281IbnAbiDunya/0281IbnAbiDunya.Hilm/0281IbnAbiDunya.Hilm.ShamAY0038060-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0281/0281IbnAbiDunya.Hilm.ShamAY0038060-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0281IbnAbiDunya/0281IbnAbiDunya.Hilm/0281IbnAbiDunya.Hilm.ShamAY0038060-ara1",
+      "size_bytes": 61279,
+      "checksum_sha256": "e75a057d4c5e83fc48c7ab74d64a141e1e4d8495fc36e5a81bfb77ac2609342e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "فاضل بن خلف الحمادة الرقي | الأولى، 1433 ه - 2012 م | دار أطلس الخضراء - الرياض"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0281IbnAbiDunya.Hilm.Shamela0013014-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0281IbnAbiDunya/0281IbnAbiDunya.Hilm/0281IbnAbiDunya.Hilm.Shamela0013014-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0281/0281IbnAbiDunya.Hilm.Shamela0013014-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0281IbnAbiDunya/0281IbnAbiDunya.Hilm/0281IbnAbiDunya.Hilm.Shamela0013014-ara1",
+      "size_bytes": 60527,
+      "checksum_sha256": "45625abb40e999ec0214f545fcf87b83e132b2b0de2b3e64016e13f486af0936",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد عبد القادر أحمد عطا | مؤسسة الكتب الثقافية - بيروت"
+    }
+  ]
+}

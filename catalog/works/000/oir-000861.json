@@ -1,0 +1,73 @@
+{
+  "id": "oir-000861",
+  "slug": "0294-ibn-durays-fadail-quran",
+  "title": {
+    "canonical": "Fadail Quran",
+    "ar": "فضائل القرآن وما أنزل من القرآن بمكة وما أنزل بالمدينة"
+  },
+  "author": {
+    "canonical": "Ibn Durays",
+    "ar": "أبو عبد الله محمد بن أيوب بن يحيى بن الضريس بن يسار الضريس البجلي الرازي"
+  },
+  "aliases": [
+    "فضائل القرآن لمحمد بن الضريس"
+  ],
+  "author_death_hijri": 294,
+  "author_death_ce": 907,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "ulum-al-quran",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0294IbnDurays.FadailQuran.Shamela0009317-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0294IbnDurays/0294IbnDurays.FadailQuran/0294IbnDurays.FadailQuran.Shamela0009317-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0294/0294IbnDurays.FadailQuran.Shamela0009317-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0294IbnDurays/0294IbnDurays.FadailQuran/0294IbnDurays.FadailQuran.Shamela0009317-ara1",
+      "size_bytes": 170697,
+      "checksum_sha256": "9c1662f4cb865408bbaa0bbc506067452d5299b20e8af9d51dc15cb772f351ec",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "غزوة بدير | دار الفكر، دمشق - سورية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0294IbnDurays.FadailQuran.JK011566-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0294IbnDurays/0294IbnDurays.FadailQuran/0294IbnDurays.FadailQuran.JK011566-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0294/0294IbnDurays.FadailQuran.JK011566-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0294IbnDurays/0294IbnDurays.FadailQuran/0294IbnDurays.FadailQuran.JK011566-ara1",
+      "size_bytes": 180602,
+      "checksum_sha256": "1bbc8d7fdbe211e90e96aafe37bbdd2b7f9fd81a33f4f5f9e678312e683813cf",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

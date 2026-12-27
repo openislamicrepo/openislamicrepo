@@ -1,0 +1,49 @@
+{
+  "id": "oir-001730",
+  "slug": "0389-makhladi-amali",
+  "title": {
+    "canonical": "Amali",
+    "ar": "أمالي المخلدي"
+  },
+  "author": {
+    "canonical": "Makhladi",
+    "ar": "الحسن بن أحمد بن محمد المخلدي"
+  },
+  "aliases": [],
+  "author_death_hijri": 389,
+  "author_death_ce": 999,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0389Makhladi.Amali.ShamAY0033691-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0389Makhladi/0389Makhladi.Amali/0389Makhladi.Amali.ShamAY0033691-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0389/0389Makhladi.Amali.ShamAY0033691-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0389Makhladi/0389Makhladi.Amali/0389Makhladi.Amali.ShamAY0033691-ara1",
+      "size_bytes": 19481,
+      "checksum_sha256": "49ec65b7f895e8cbc239ac1640f3f0c4be3aa9bf6c322167831647bfe4f94f55",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد بن تركي التركي | الأولى، 1433 ه - 2012 م | جامعة الملك سعود - الرياض"
+    }
+  ]
+}

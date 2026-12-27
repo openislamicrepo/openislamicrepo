@@ -1,0 +1,49 @@
+{
+  "id": "oir-006852",
+  "slug": "1320-nuri-tabarsi-khatimat-mustadrak",
+  "title": {
+    "canonical": "Khatimat Mustadrak",
+    "ar": "خاتمة المستدرك"
+  },
+  "author": {
+    "canonical": "Tabrisi/Tabarsi",
+    "ar": "طبرسي/طبرسي"
+  },
+  "aliases": [],
+  "author_death_hijri": 1320,
+  "author_death_ce": 1902,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1320NuriTabarsi.KhatimatMustadrak.Shia001255Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1320NuriTabarsi/1320NuriTabarsi.KhatimatMustadrak/1320NuriTabarsi.KhatimatMustadrak.Shia001255Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1320/1320NuriTabarsi.KhatimatMustadrak.Shia001255Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1320NuriTabarsi/1320NuriTabarsi.KhatimatMustadrak/1320NuriTabarsi.KhatimatMustadrak.Shia001255Vols-ara1",
+      "size_bytes": 6892235,
+      "checksum_sha256": "3b87d08e73f361bacab5f0482188a1311a23c9e3bee326a0c11019068da51b70",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مؤسسة آل البيت عليهم السلام لإحياء التراث | رجب 1415"
+    }
+  ]
+}

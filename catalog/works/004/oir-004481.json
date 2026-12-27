@@ -1,0 +1,98 @@
+{
+  "id": "oir-004481",
+  "slug": "0748-dhahabi-tanqih-tahqiq",
+  "title": {
+    "canonical": "Tanqih Tahqiq",
+    "ar": "تنقيح في أحاديث التعليق"
+  },
+  "author": {
+    "canonical": "Shams al-Din al-Dhahabi",
+    "ar": "شمس الدين الذهبي",
+    "tr": "Şemseddin ez-Zehebî"
+  },
+  "aliases": [
+    "تنقيح التحقيق في أحاديث التعليق"
+  ],
+  "author_death_hijri": 748,
+  "author_death_ce": 1348,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0748Dhahabi.TanqihTahqiq.JK007039-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0748Dhahabi/0748Dhahabi.TanqihTahqiq/0748Dhahabi.TanqihTahqiq.JK007039-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0748/0748Dhahabi.TanqihTahqiq.JK007039-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0748Dhahabi/0748Dhahabi.TanqihTahqiq/0748Dhahabi.TanqihTahqiq.JK007039-ara1",
+      "size_bytes": 1227383,
+      "checksum_sha256": "8f4c534bf9877dfd554c19379dbe29ee24d1a7c7d4b143ee87f6264b5e44d964",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مصطفى أبو الغيط عبد الحي عجيب | الرياض | 1421هـ-2000م | دار الوطن"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0748Dhahabi.TanqihTahqiq.Shamela0022848-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0748Dhahabi/0748Dhahabi.TanqihTahqiq/0748Dhahabi.TanqihTahqiq.Shamela0022848-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0748/0748Dhahabi.TanqihTahqiq.Shamela0022848-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0748Dhahabi/0748Dhahabi.TanqihTahqiq/0748Dhahabi.TanqihTahqiq.Shamela0022848-ara1",
+      "size_bytes": 1181426,
+      "checksum_sha256": "c887f0e7428a3ff30d42002ae749fcc1ef273f42ee8783341eeab27e94ff2552",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مصطفى أبو الغيط عبد الحي عجيب | دار الوطن - الرياض"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0748Dhahabi.TanqihTahqiq.Shia002211Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0748Dhahabi/0748Dhahabi.TanqihTahqiq/0748Dhahabi.TanqihTahqiq.Shia002211Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0748/0748Dhahabi.TanqihTahqiq.Shia002211Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0748Dhahabi/0748Dhahabi.TanqihTahqiq/0748Dhahabi.TanqihTahqiq.Shia002211Vols-ara1",
+      "size_bytes": 1172844,
+      "checksum_sha256": "e6f81ce87aaaa4cb8509c07d86ee9d03ac2ae90c3264b559d459d1397b5adeb2",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مصطفى أبو الغيط عبد الحي عجيب | 1421 - 2000م"
+    }
+  ]
+}

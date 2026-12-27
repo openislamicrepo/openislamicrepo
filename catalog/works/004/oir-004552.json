@@ -1,0 +1,73 @@
+{
+  "id": "oir-004552",
+  "slug": "0751-ibn-qayyim-jawziyya-hashiya-ala-sunan-abi-dawud",
+  "title": {
+    "canonical": "Hashiya Ala Sunan Abi Dawud",
+    "ar": "حاشية ابن القيم على سنن أبي داود"
+  },
+  "author": {
+    "canonical": "Ibn Qayyim al-Jawziyya",
+    "ar": "ابن قيم الجوزية",
+    "tr": "İbn Kayyim el-Cevziyye"
+  },
+  "aliases": [],
+  "author_death_hijri": 751,
+  "author_death_ce": 1350,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith-commentary",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0751IbnQayyimJawziyya.HashiyaCalaSunanAbiDawud.JK000097-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0751IbnQayyimJawziyya/0751IbnQayyimJawziyya.HashiyaCalaSunanAbiDawud/0751IbnQayyimJawziyya.HashiyaCalaSunanAbiDawud.JK000097-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0751/0751IbnQayyimJawziyya.HashiyaCalaSunanAbiDawud.JK000097-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0751IbnQayyimJawziyya/0751IbnQayyimJawziyya.HashiyaCalaSunanAbiDawud/0751IbnQayyimJawziyya.HashiyaCalaSunanAbiDawud.JK000097-ara1",
+      "size_bytes": 1628056,
+      "checksum_sha256": "e49876c4977e2f616b37e9289ad9c49c02d597b72bbd1f60b5185a3288eb4cb0",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "بيروت | 1415 - 1995 | دار الكتب العلمية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0751IbnQayyimJawziyya.HashiyaCalaSunanAbiDawud.ShamAY0033523-ara2",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0751IbnQayyimJawziyya/0751IbnQayyimJawziyya.HashiyaCalaSunanAbiDawud/0751IbnQayyimJawziyya.HashiyaCalaSunanAbiDawud.ShamAY0033523-ara2",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0751/0751IbnQayyimJawziyya.HashiyaCalaSunanAbiDawud.ShamAY0033523-ara2",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0751IbnQayyimJawziyya/0751IbnQayyimJawziyya.HashiyaCalaSunanAbiDawud/0751IbnQayyimJawziyya.HashiyaCalaSunanAbiDawud.ShamAY0033523-ara2",
+      "size_bytes": 1756011,
+      "checksum_sha256": "3318e71c2c83e003806fd354f8ede4de147ac520c0f0037707c8cd4397659f20",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الرحمن محمد عثمان | المدينة المنورة | 1388 ه، 1968 م | الثانية | المكتبة السلفية"
+    }
+  ]
+}

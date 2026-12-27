@@ -1,0 +1,74 @@
+{
+  "id": "oir-003204",
+  "slug": "0595-ibn-rushd-hafid-fasl-maqal",
+  "title": {
+    "canonical": "Fasl Maqal",
+    "ar": "فصل المقال لابن رشد"
+  },
+  "author": {
+    "canonical": "Ibn Rushd al-Hafid (Averroes)",
+    "ar": "ابن رشد الحفيد",
+    "tr": "İbn Rüşd"
+  },
+  "aliases": [
+    "فصل المقال"
+  ],
+  "author_death_hijri": 595,
+  "author_death_ce": 1198,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0595IbnRushdHafid.FaslMaqal.JK010686-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0595IbnRushdHafid/0595IbnRushdHafid.FaslMaqal/0595IbnRushdHafid.FaslMaqal.JK010686-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0595/0595IbnRushdHafid.FaslMaqal.JK010686-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0595IbnRushdHafid/0595IbnRushdHafid.FaslMaqal/0595IbnRushdHafid.FaslMaqal.JK010686-ara1",
+      "size_bytes": 74609,
+      "checksum_sha256": "a1c52912b04c3aed157cf2fe1d892d569c6c9ec70b3c81962ba293fcb343f67d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0595IbnRushdHafid.FaslMaqal.Shamela0012727-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0595IbnRushdHafid/0595IbnRushdHafid.FaslMaqal/0595IbnRushdHafid.FaslMaqal.Shamela0012727-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0595/0595IbnRushdHafid.FaslMaqal.Shamela0012727-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0595IbnRushdHafid/0595IbnRushdHafid.FaslMaqal/0595IbnRushdHafid.FaslMaqal.Shamela0012727-ara1",
+      "size_bytes": 75380,
+      "checksum_sha256": "23af86f49139fa79110af3d621cc0f8a4279a908162ebd8901dbd29812567bca",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد عمارة | دار المعارف"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "oir-001496",
+  "slug": "0368-abu-said-sirafi-fawait-kitab-sibawayhi",
+  "title": {
+    "canonical": "Fawait Kitab Sibawayhi",
+    "ar": "فوائت كتاب سيبويه"
+  },
+  "author": {
+    "canonical": "Abu Said Sirafi",
+    "ar": "الحسن بن عبد الله بن المرزبان السيرافي، أبو سعيد"
+  },
+  "aliases": [],
+  "author_death_hijri": 368,
+  "author_death_ce": 979,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "grammar",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0368AbuSacidSirafi.FawaitKitabSibawayhi.Sham19Y0018283-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0368AbuSacidSirafi/0368AbuSacidSirafi.FawaitKitabSibawayhi/0368AbuSacidSirafi.FawaitKitabSibawayhi.Sham19Y0018283-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0368/0368AbuSacidSirafi.FawaitKitabSibawayhi.Sham19Y0018283-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0368AbuSacidSirafi/0368AbuSacidSirafi.FawaitKitabSibawayhi/0368AbuSacidSirafi.FawaitKitabSibawayhi.Sham19Y0018283-ara1",
+      "size_bytes": 19110,
+      "checksum_sha256": "1c64022553dca2856b17d0456f994705d57a38d81ab04d9a68688503a2bb0c2a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. محمد عبد المطلب البكاء | الأولى، 2000 م. | دار الشؤون الثقافية العامة «آفاق عربية» - بغداد"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "oir-003835",
+  "slug": "0672-ibn-malik-ikmal-alam",
+  "title": {
+    "canonical": "Ikmal Alam",
+    "ar": "إكمال الإعلام بتثليث الكلام"
+  },
+  "author": {
+    "canonical": "Ibn Malik",
+    "ar": "جمال الدين أبي عبد الله محمد بن عبد الله بن محمد بن عبد الله بن مالك الطاعي الجياني"
+  },
+  "aliases": [],
+  "author_death_hijri": 672,
+  "author_death_ce": 1274,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0672IbnMalik.IkmalAclam.JK001027-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0672IbnMalik/0672IbnMalik.IkmalAclam/0672IbnMalik.IkmalAclam.JK001027-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0672/0672IbnMalik.IkmalAclam.JK001027-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0672IbnMalik/0672IbnMalik.IkmalAclam/0672IbnMalik.IkmalAclam.JK001027-ara1",
+      "size_bytes": 696022,
+      "checksum_sha256": "57242a9c3d1e27309efd2481779a5939f62ea2f9b52f6fe5f7f34958c15f0b2f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "سعد بن حمدان الغامدي | مكة المكرمة - المملكة السعودية | 1404هـ 1984م | جامعة أم القرى"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0672IbnMalik.IkmalAclam.Shamela0007047-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0672IbnMalik/0672IbnMalik.IkmalAclam/0672IbnMalik.IkmalAclam.Shamela0007047-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0672/0672IbnMalik.IkmalAclam.Shamela0007047-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0672IbnMalik/0672IbnMalik.IkmalAclam/0672IbnMalik.IkmalAclam.Shamela0007047-ara1",
+      "size_bytes": 686603,
+      "checksum_sha256": "7282f67ee98c09377e2cda0891ae5f1a504fbc3924ec14e7e83acfded8680a01",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "سعد بن حمدان الغامدي | جامعة أم القرى - مكة المكرمة - المملكة السعودية"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "oir-004517",
+  "slug": "0749-zayn-din-ibn-wardi-fath-rahim",
+  "title": {
+    "canonical": "Fath Rahim"
+  },
+  "author": {
+    "canonical": "Zayn al-Din Ibn al-Wardi",
+    "ar": "زين الدين ابن الوردي"
+  },
+  "aliases": [],
+  "author_death_hijri": 749,
+  "author_death_ce": 1348,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0749ZaynDinIbnWardi.FathRahim.Kraken22020817055002-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0749ZaynDinIbnWardi/0749ZaynDinIbnWardi.FathRahim/0749ZaynDinIbnWardi.FathRahim.Kraken22020817055002-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0749/0749ZaynDinIbnWardi.FathRahim.Kraken22020817055002-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0749ZaynDinIbnWardi/0749ZaynDinIbnWardi.FathRahim/0749ZaynDinIbnWardi.FathRahim.Kraken22020817055002-ara1",
+      "size_bytes": 632253,
+      "checksum_sha256": "a045dda8bf0bfeb2d7c62a6e41b578a53f059bd6cdcbadc828d5c57a2a2c12a7",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "uncorrected_ocr": true
+    }
+  ]
+}

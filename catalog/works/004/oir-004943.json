@@ -1,0 +1,49 @@
+{
+  "id": "oir-004943",
+  "slug": "0806-ibn-husayn-zayn-din-iraqi-taqrib-asanid",
+  "title": {
+    "canonical": "Taqrib Asanid",
+    "ar": "تقريب الأسانيد وترتيب المسانيد"
+  },
+  "author": {
+    "canonical": "Zayn al-Din al-Iraqi",
+    "ar": "زين الدين العراقي"
+  },
+  "aliases": [],
+  "author_death_hijri": 806,
+  "author_death_ce": 1404,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith-commentary",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0806IbnHusaynZaynDinCiraqi.TaqribAsanid.JK007116-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0806IbnHusaynZaynDinCiraqi/0806IbnHusaynZaynDinCiraqi.TaqribAsanid/0806IbnHusaynZaynDinCiraqi.TaqribAsanid.JK007116-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0806/0806IbnHusaynZaynDinCiraqi.TaqribAsanid.JK007116-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0806IbnHusaynZaynDinCiraqi/0806IbnHusaynZaynDinCiraqi.TaqribAsanid/0806IbnHusaynZaynDinCiraqi.TaqribAsanid.JK007116-ara1",
+      "size_bytes": 286747,
+      "checksum_sha256": "a8b74c559b0476ba97027bf713c6dae788c164dab31cef27ed96279817b6f5da",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد القادر محمد علي | بيروت | 1421هـ-2000م | دار الكتب العلمية"
+    }
+  ]
+}

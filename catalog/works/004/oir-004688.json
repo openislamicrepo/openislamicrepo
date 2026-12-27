@@ -1,0 +1,74 @@
+{
+  "id": "oir-004688",
+  "slug": "0769-ibn-abd-allah-taqi-din-shibli-akam-marjan",
+  "title": {
+    "canonical": "Akam Marjan",
+    "ar": "آكام المرجان"
+  },
+  "author": {
+    "canonical": "Ibn Abd Allah Taqi Din Shibli",
+    "ar": "بدر الدين أبو عبد الله محمد بن عبد الله الشبلي الحنفي"
+  },
+  "aliases": [
+    "آكام المرجان في أحكام الجان"
+  ],
+  "author_death_hijri": 769,
+  "author_death_ce": 1368,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0769IbnCabdAllahTaqiDinShibli.AkamMarjan.JK000940-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0769IbnCabdAllahTaqiDinShibli/0769IbnCabdAllahTaqiDinShibli.AkamMarjan/0769IbnCabdAllahTaqiDinShibli.AkamMarjan.JK000940-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0769/0769IbnCabdAllahTaqiDinShibli.AkamMarjan.JK000940-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0769IbnCabdAllahTaqiDinShibli/0769IbnCabdAllahTaqiDinShibli.AkamMarjan/0769IbnCabdAllahTaqiDinShibli.AkamMarjan.JK000940-ara1",
+      "size_bytes": 693829,
+      "checksum_sha256": "75f5ff5f7948119d214aa3dd6d6e9f6f5b83ca5861686aa94918d17cca758d16",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "إبراهيم محمد الجمل | مصر - القاهرة | مكتبة القرآن"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0769IbnCabdAllahTaqiDinShibli.AkamMarjan.Shamela0006451-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0769IbnCabdAllahTaqiDinShibli/0769IbnCabdAllahTaqiDinShibli.AkamMarjan/0769IbnCabdAllahTaqiDinShibli.AkamMarjan.Shamela0006451-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0769/0769IbnCabdAllahTaqiDinShibli.AkamMarjan.Shamela0006451-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0769IbnCabdAllahTaqiDinShibli/0769IbnCabdAllahTaqiDinShibli.AkamMarjan/0769IbnCabdAllahTaqiDinShibli.AkamMarjan.Shamela0006451-ara1",
+      "size_bytes": 692031,
+      "checksum_sha256": "dad98ead164da05da6fda4b05122de01ee762e1552e033ae61dcb581c80bf966",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "إبراهيم محمد الجمل | مكتبة القرآن - مصر - القاهرة"
+    }
+  ]
+}

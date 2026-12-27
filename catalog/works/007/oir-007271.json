@@ -1,0 +1,48 @@
+{
+  "id": "oir-007271",
+  "slug": "1359-amin-rihani-muhalafa-thulathiyya",
+  "title": {
+    "canonical": "Muhalafa Thulathiyya",
+    "ar": "المحالفة الثلاثية في المملكة الحيوانية"
+  },
+  "author": {
+    "canonical": "Amin Rihani",
+    "ar": "أمين الريحاني"
+  },
+  "aliases": [],
+  "author_death_hijri": 1359,
+  "author_death_ce": 1940,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "science",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1359AminRihani.MuhalafaThulathiyya.Hindawi082418169-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1359AminRihani/1359AminRihani.MuhalafaThulathiyya/1359AminRihani.MuhalafaThulathiyya.Hindawi082418169-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1359/1359AminRihani.MuhalafaThulathiyya.Hindawi082418169-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1359AminRihani/1359AminRihani.MuhalafaThulathiyya/1359AminRihani.MuhalafaThulathiyya.Hindawi082418169-ara1",
+      "size_bytes": 199659,
+      "checksum_sha256": "e33347a77796aa0f1b661bdbcf02c3fbb9dd6827408e31216cd5a0351a6b9449",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "oir-001055",
+  "slug": "0312-ibn-ali-tusi-mukhtasar-ahkam",
+  "title": {
+    "canonical": "Mukhtasar Ahkam",
+    "ar": "مختصر الأحكام مستخرج الطوسي على جامع الترمذي"
+  },
+  "author": {
+    "canonical": "Ibn Ali Tusi",
+    "ar": "الحافظ الطوسي"
+  },
+  "aliases": [],
+  "author_death_hijri": 312,
+  "author_death_ce": 924,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0312IbnCaliTusi.MukhtasarAhkam.JK000929-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0312IbnCaliTusi/0312IbnCaliTusi.MukhtasarAhkam/0312IbnCaliTusi.MukhtasarAhkam.JK000929-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0312/0312IbnCaliTusi.MukhtasarAhkam.JK000929-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0312IbnCaliTusi/0312IbnCaliTusi.MukhtasarAhkam/0312IbnCaliTusi.MukhtasarAhkam.JK000929-ara1",
+      "size_bytes": 811333,
+      "checksum_sha256": "19515feee7ed8a7dbb78fdfa73e392142ab21f7862075ab284764bdae2b1cf4f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أنيس بن أحمد بن طاهر الأندونوسي | المدينة المنورة - السعودية | 1415هـ | مكتبة الغرباء الأثرية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0312IbnCaliTusi.MukhtasarAhkam.Shamela0005583-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0312IbnCaliTusi/0312IbnCaliTusi.MukhtasarAhkam/0312IbnCaliTusi.MukhtasarAhkam.Shamela0005583-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0312/0312IbnCaliTusi.MukhtasarAhkam.Shamela0005583-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0312IbnCaliTusi/0312IbnCaliTusi.MukhtasarAhkam/0312IbnCaliTusi.MukhtasarAhkam.Shamela0005583-ara1",
+      "size_bytes": 823997,
+      "checksum_sha256": "b511c2dd3044119922ee254e729568224950c31fd274df5e67abad0694504279",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أنيس بن أحمد بن طاهر الأندونوسي | مكتبة الغرباء الأثرية - المدينة المنورة - السعودية"
+    }
+  ]
+}

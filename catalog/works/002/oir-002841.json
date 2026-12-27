@@ -1,0 +1,49 @@
+{
+  "id": "oir-002841",
+  "slug": "0530-furawi-saidi-sudasiyyat",
+  "title": {
+    "canonical": "Sudasiyyat",
+    "ar": "السداسيات، مستخرجة من مسموعات الإمام الفراوي"
+  },
+  "author": {
+    "canonical": "Furawi Saidi",
+    "ar": "أبو عبد الله محمد بن الفضل بن أحمد الصاعدي الفراوي"
+  },
+  "aliases": [],
+  "author_death_hijri": 530,
+  "author_death_ce": 1136,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0530FurawiSacidi.Sudasiyyat.ShamAY0033628-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0530FurawiSacidi/0530FurawiSacidi.Sudasiyyat/0530FurawiSacidi.Sudasiyyat.ShamAY0033628-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0530/0530FurawiSacidi.Sudasiyyat.ShamAY0033628-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0530FurawiSacidi/0530FurawiSacidi.Sudasiyyat/0530FurawiSacidi.Sudasiyyat.ShamAY0033628-ara1",
+      "size_bytes": 34704,
+      "checksum_sha256": "554e4289a4438c07bc1031a2a673d522fd03ef7e63556ab7975a70de15ceceab",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. عبد الله بن ناصر بن محمد الشقاري | الإولى 1429 ه - 2008 م | جامعة الإمام محمد بن سعود الإسلامية"
+    }
+  ]
+}

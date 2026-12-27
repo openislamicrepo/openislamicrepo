@@ -1,0 +1,50 @@
+{
+  "id": "oir-000530",
+  "slug": "0255-jahiz-futya",
+  "title": {
+    "canonical": "Futya",
+    "ar": "الرسائل الأدبية"
+  },
+  "author": {
+    "canonical": "Amr ibn Bahr al-Jahiz",
+    "ar": "عمرو بن بحر الجاحظ",
+    "tr": "Câhiz"
+  },
+  "aliases": [],
+  "author_death_hijri": 255,
+  "author_death_ce": 869,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0255Jahiz.Futya.Shamela0010670BK10-ara2",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0255Jahiz/0255Jahiz.Futya/0255Jahiz.Futya.Shamela0010670BK10-ara2.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0255/0255Jahiz.Futya.Shamela0010670BK10-ara2",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0255Jahiz/0255Jahiz.Futya/0255Jahiz.Futya.Shamela0010670BK10-ara2.mARkdown",
+      "size_bytes": 13865,
+      "checksum_sha256": "71e8104b48425e08d32c6b6628656505c28ecc8d9f27437a68e812261c197a5b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/241363642 | دار ومكتبة الهلال، بيروت"
+    }
+  ]
+}

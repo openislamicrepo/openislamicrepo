@@ -1,0 +1,49 @@
+{
+  "id": "oir-002730",
+  "slug": "0507-abu-bakr-shashi-shamail-nubuwwa",
+  "title": {
+    "canonical": "Shamail Nubuwwa",
+    "ar": "شمائل النبوة"
+  },
+  "author": {
+    "canonical": "al-Shashi",
+    "ar": "الشاشي"
+  },
+  "aliases": [],
+  "author_death_hijri": 507,
+  "author_death_ce": 1113,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "sira",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0507AbuBakrShashi.ShamailNubuwwa.ShamAY0038637-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0507AbuBakrShashi/0507AbuBakrShashi.ShamailNubuwwa/0507AbuBakrShashi.ShamailNubuwwa.ShamAY0038637-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0507/0507AbuBakrShashi.ShamailNubuwwa.ShamAY0038637-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0507AbuBakrShashi/0507AbuBakrShashi.ShamailNubuwwa/0507AbuBakrShashi.ShamailNubuwwa.ShamAY0038637-ara1",
+      "size_bytes": 504092,
+      "checksum_sha256": "2e7d6b4ffe4009637486c6f8552838127ae2bc4f00a7071bc2910cc061631881",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أبو عبد الله عمر بن أحمد بن علي الأحمد آل عباس | الأولى، 1436ه - 2015م | دار التوحيد للنشر - الرياض"
+    }
+  ]
+}

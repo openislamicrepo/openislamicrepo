@@ -1,0 +1,50 @@
+{
+  "id": "oir-004468",
+  "slug": "0748-dhahabi-muqaddima-zahra",
+  "title": {
+    "canonical": "Muqaddima Zahra",
+    "ar": "المقدمة الزهرا في إيضاح الإمامة الكبرى"
+  },
+  "author": {
+    "canonical": "Shams al-Din al-Dhahabi",
+    "ar": "شمس الدين الذهبي",
+    "tr": "Şemseddin ez-Zehebî"
+  },
+  "aliases": [],
+  "author_death_hijri": 748,
+  "author_death_ce": 1348,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0748Dhahabi.MuqaddimaZahra.Shamela0036949-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0748Dhahabi/0748Dhahabi.MuqaddimaZahra/0748Dhahabi.MuqaddimaZahra.Shamela0036949-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0748/0748Dhahabi.MuqaddimaZahra.Shamela0036949-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0748Dhahabi/0748Dhahabi.MuqaddimaZahra/0748Dhahabi.MuqaddimaZahra.Shamela0036949-ara1",
+      "size_bytes": 25386,
+      "checksum_sha256": "846272a1fe0e6094f610bd8905df336e6ed241a0235cc37b1f8c0d5d33ddfdae",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "علي رضا بن عبد الله بن علي رضا | دار الفرقان للنشر والتوزيع، القاهرة - مصر"
+    }
+  ]
+}

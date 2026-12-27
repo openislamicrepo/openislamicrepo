@@ -1,0 +1,70 @@
+{
+  "id": "oir-000396",
+  "slug": "0235-dik-jinn-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "ar": "ديوان ديك الجن"
+  },
+  "author": {
+    "canonical": "Dik Jinn",
+    "ar": "ديك الجن"
+  },
+  "aliases": [],
+  "author_death_hijri": 235,
+  "author_death_ce": 850,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0235DikJinn.Diwan.JK007616-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0235DikJinn/0235DikJinn.Diwan/0235DikJinn.Diwan.JK007616-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0235/0235DikJinn.Diwan.JK007616-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0235DikJinn/0235DikJinn.Diwan/0235DikJinn.Diwan.JK007616-ara1",
+      "size_bytes": 82290,
+      "checksum_sha256": "2f23efe1f5ac07047332f7c9a5e2c8d35446ca0c8d9127987bee22de27402015",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0235DikJinn.Diwan.ShamAY0037948-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0235DikJinn/0235DikJinn.Diwan/0235DikJinn.Diwan.ShamAY0037948-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0235/0235DikJinn.Diwan.ShamAY0037948-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0235DikJinn/0235DikJinn.Diwan/0235DikJinn.Diwan.ShamAY0037948-ara1",
+      "size_bytes": 78802,
+      "checksum_sha256": "16eaf0bbcdb1b7ccbc8a5dac9118c967a2b7b12c2e981a74603229419b4fe3df",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

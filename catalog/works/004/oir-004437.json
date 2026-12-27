@@ -1,0 +1,50 @@
+{
+  "id": "oir-004437",
+  "slug": "0748-dhahabi-arbaina-fi-sifat",
+  "title": {
+    "canonical": "Arbaina Fi Sifat",
+    "ar": "كتاب الأربعين في صفات رب العالمين"
+  },
+  "author": {
+    "canonical": "Shams al-Din al-Dhahabi",
+    "ar": "شمس الدين الذهبي",
+    "tr": "Şemseddin ez-Zehebî"
+  },
+  "aliases": [],
+  "author_death_hijri": 748,
+  "author_death_ce": 1348,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0748Dhahabi.ArbacinaFiSifat.Shamela0012861-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0748Dhahabi/0748Dhahabi.ArbacinaFiSifat/0748Dhahabi.ArbacinaFiSifat.Shamela0012861-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0748/0748Dhahabi.ArbacinaFiSifat.Shamela0012861-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0748Dhahabi/0748Dhahabi.ArbacinaFiSifat/0748Dhahabi.ArbacinaFiSifat.Shamela0012861-ara1",
+      "size_bytes": 82771,
+      "checksum_sha256": "d929950826527146f31a011d7a3e58a4e087651bc33c11b6fdff3c90e1643c1f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مكتبة العلوم والحكم، المدينة المنورة"
+    }
+  ]
+}

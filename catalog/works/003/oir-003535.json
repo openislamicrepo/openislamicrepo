@@ -1,0 +1,72 @@
+{
+  "id": "oir-003535",
+  "slug": "0629-ibn-nuqta-taqyid-li-marifa",
+  "title": {
+    "canonical": "Taqyid Li Marifa",
+    "ar": "التقييد لمعرفة رواة السنن والمسانيد"
+  },
+  "author": {
+    "canonical": "Ibn Nuqta",
+    "ar": "ابن نقطة"
+  },
+  "aliases": [],
+  "author_death_hijri": 629,
+  "author_death_ce": 1232,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "bibliography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0629IbnNuqta.TaqyidLiMacrifa.Shamela0009584-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0629IbnNuqta/0629IbnNuqta.TaqyidLiMacrifa/0629IbnNuqta.TaqyidLiMacrifa.Shamela0009584-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0629/0629IbnNuqta.TaqyidLiMacrifa.Shamela0009584-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0629IbnNuqta/0629IbnNuqta.TaqyidLiMacrifa/0629IbnNuqta.TaqyidLiMacrifa.Shamela0009584-ara1.completed",
+      "size_bytes": 1049748,
+      "checksum_sha256": "6ea6bbfad45a16b0dd74c2641a81dc8c2d9074ef8c42812c25afcaead2f5e785",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/4771104911 | كمال يوسف الحوت | دار الكتب العلمية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0629IbnNuqta.TaqyidLiMacrifa.JK000688-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0629IbnNuqta/0629IbnNuqta.TaqyidLiMacrifa/0629IbnNuqta.TaqyidLiMacrifa.JK000688-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0629/0629IbnNuqta.TaqyidLiMacrifa.JK000688-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0629IbnNuqta/0629IbnNuqta.TaqyidLiMacrifa/0629IbnNuqta.TaqyidLiMacrifa.JK000688-ara1",
+      "size_bytes": 1045222,
+      "checksum_sha256": "dea6e705f8636d1472f55b9c83dbfd994ceca9311859cf77de136161cced4690",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "كمال يوسف الحوت | بيروت | 1408 | دار الكتب العلمية"
+    }
+  ]
+}

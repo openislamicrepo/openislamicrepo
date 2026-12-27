@@ -1,0 +1,48 @@
+{
+  "id": "oir-002754",
+  "slug": "0510-abu-ghanaim-narsi-hadith",
+  "title": {
+    "canonical": "Hadith",
+    "ar": "من حديث أبي محمد ابن معروف وأبي بكر الوراق وأبي الحسن الباقلاني"
+  },
+  "author": {
+    "canonical": "Abu al-Ghanaim al-Narsi",
+    "ar": "أبو الغنائم النرسي"
+  },
+  "aliases": [],
+  "author_death_hijri": 510,
+  "author_death_ce": 1116,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0510AbuGhanaimNarsi.Hadith.ShamAY0032944-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0510AbuGhanaimNarsi/0510AbuGhanaimNarsi.Hadith/0510AbuGhanaimNarsi.Hadith.ShamAY0032944-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0510/0510AbuGhanaimNarsi.Hadith.ShamAY0032944-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0510AbuGhanaimNarsi/0510AbuGhanaimNarsi.Hadith/0510AbuGhanaimNarsi.Hadith.ShamAY0032944-ara1",
+      "size_bytes": 54164,
+      "checksum_sha256": "a8bf3d2b223fac44053fbb8e9581f3048e40b8342654ccfc26634d4be3d8a879",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

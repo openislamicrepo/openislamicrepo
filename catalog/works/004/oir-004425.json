@@ -1,0 +1,72 @@
+{
+  "id": "oir-004425",
+  "slug": "0745-abu-hayyan-gharnati-tuhfat-arib",
+  "title": {
+    "canonical": "Tuhfat Arib",
+    "ar": "تحفة الأريب بما في القرآن من الغريب"
+  },
+  "author": {
+    "canonical": "Abu Hayyan al-Gharnati",
+    "ar": "أبو حيان الغرناطي"
+  },
+  "aliases": [],
+  "author_death_hijri": 745,
+  "author_death_ce": 1344,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "lexicography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0745AbuHayyanGharnati.TuhfatArib.Sham19Y0013304-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0745AbuHayyanGharnati/0745AbuHayyanGharnati.TuhfatArib/0745AbuHayyanGharnati.TuhfatArib.Sham19Y0013304-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0745/0745AbuHayyanGharnati.TuhfatArib.Sham19Y0013304-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0745AbuHayyanGharnati/0745AbuHayyanGharnati.TuhfatArib/0745AbuHayyanGharnati.TuhfatArib.Sham19Y0013304-ara1",
+      "size_bytes": 149412,
+      "checksum_sha256": "44e57240e7c21e87e7b1b92ad2281402b95a86082dc93acafa0beeee920127d3",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "سمير المجذوب | الأولى، 1403ه - 1983م | المكتب الإسلامي"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0745AbuHayyanGharnati.TuhfatArib.ShamAY0036738-ara2",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0745AbuHayyanGharnati/0745AbuHayyanGharnati.TuhfatArib/0745AbuHayyanGharnati.TuhfatArib.ShamAY0036738-ara2",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0745/0745AbuHayyanGharnati.TuhfatArib.ShamAY0036738-ara2",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0745AbuHayyanGharnati/0745AbuHayyanGharnati.TuhfatArib/0745AbuHayyanGharnati.TuhfatArib.ShamAY0036738-ara2",
+      "size_bytes": 158534,
+      "checksum_sha256": "2f3c559b185021205ae52e59be827a929865078359c894dde04addba0fd8ce53",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الدكتور جميل عبد الله عويضة"
+    }
+  ]
+}

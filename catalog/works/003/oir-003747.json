@@ -1,0 +1,72 @@
+{
+  "id": "oir-003747",
+  "slug": "0659-sadr-din-basri-hamasa",
+  "title": {
+    "canonical": "Hamasa",
+    "ar": "الحماسة البصرية"
+  },
+  "author": {
+    "canonical": "Sadr Din Basri",
+    "ar": "صدر الدين علي بن الحسن البصري"
+  },
+  "aliases": [],
+  "author_death_hijri": 659,
+  "author_death_ce": 1261,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0659SadrDinBasri.Hamasa.JK006907-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0659SadrDinBasri/0659SadrDinBasri.Hamasa/0659SadrDinBasri.Hamasa.JK006907-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0659/0659SadrDinBasri.Hamasa.JK006907-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0659SadrDinBasri/0659SadrDinBasri.Hamasa/0659SadrDinBasri.Hamasa.JK006907-ara1",
+      "size_bytes": 733580,
+      "checksum_sha256": "5222fda5c5627a2fc25221123cb62aef889d6b9f280c9284d97a467e94614dc6",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مختار الدين أحمد | بيروت | 1403هـ- 1983م | عالم الكتب"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0659SadrDinBasri.Hamasa.Shamela0006901-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0659SadrDinBasri/0659SadrDinBasri.Hamasa/0659SadrDinBasri.Hamasa.Shamela0006901-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0659/0659SadrDinBasri.Hamasa.Shamela0006901-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0659SadrDinBasri/0659SadrDinBasri.Hamasa/0659SadrDinBasri.Hamasa.Shamela0006901-ara1",
+      "size_bytes": 730576,
+      "checksum_sha256": "3332ae8437fe0a2c1953db6c72c7d50c509f6763efdce46497457980b215b85e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مختار الدين أحمد | عالم الكتب - بيروت"
+    }
+  ]
+}

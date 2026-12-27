@@ -1,0 +1,72 @@
+{
+  "id": "oir-001235",
+  "slug": "0333-ibn-uqdah-kufi-fadail-amir-muminin",
+  "title": {
+    "canonical": "Fadail Amir Muminin",
+    "ar": "فضائل أمير المؤمنين(ع)"
+  },
+  "author": {
+    "canonical": "Ibn Uqdah Kufi",
+    "ar": "ابن عقدة الكوفي"
+  },
+  "aliases": [],
+  "author_death_hijri": 333,
+  "author_death_ce": 945,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "sira",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0333IbnCuqdahKufi.FadailAmirMuminin.Masaha002871-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0333IbnCuqdahKufi/0333IbnCuqdahKufi.FadailAmirMuminin/0333IbnCuqdahKufi.FadailAmirMuminin.Masaha002871-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0333/0333IbnCuqdahKufi.FadailAmirMuminin.Masaha002871-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0333IbnCuqdahKufi/0333IbnCuqdahKufi.FadailAmirMuminin/0333IbnCuqdahKufi.FadailAmirMuminin.Masaha002871-ara1",
+      "size_bytes": 321421,
+      "checksum_sha256": "2930ce7c78bddb56532ad2569fbc5bf6ff3b6b5c37c32615c52156247a549ac7",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دليلنا"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0333IbnCuqdahKufi.FadailAmirMuminin.Shia003683-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0333IbnCuqdahKufi/0333IbnCuqdahKufi.FadailAmirMuminin/0333IbnCuqdahKufi.FadailAmirMuminin.Shia003683-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0333/0333IbnCuqdahKufi.FadailAmirMuminin.Shia003683-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0333IbnCuqdahKufi/0333IbnCuqdahKufi.FadailAmirMuminin/0333IbnCuqdahKufi.FadailAmirMuminin.Shia003683-ara1",
+      "size_bytes": 518904,
+      "checksum_sha256": "8c11a8b4567d9c5c69300b8acd3a4ee432eaa1c79be87eb3b29da3f0f8b3da00",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "تجميع عبد الرزاق محمد حسين فيض الدين"
+    }
+  ]
+}

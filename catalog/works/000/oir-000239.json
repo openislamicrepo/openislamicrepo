@@ -1,0 +1,95 @@
+{
+  "id": "oir-000239",
+  "slug": "0181-ibn-mubarak-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "ar": "ديوان عبد الله بن المبارك"
+  },
+  "author": {
+    "canonical": "Ibn Mubarak",
+    "ar": "ابن مبارك"
+  },
+  "aliases": [
+    "ديوان عبد الله بن المبارك - دار اليقين"
+  ],
+  "author_death_hijri": 181,
+  "author_death_ce": 797,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0181IbnMubarak.Diwan.JK007552-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0181IbnMubarak/0181IbnMubarak.Diwan/0181IbnMubarak.Diwan.JK007552-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0181/0181IbnMubarak.Diwan.JK007552-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0181IbnMubarak/0181IbnMubarak.Diwan/0181IbnMubarak.Diwan.JK007552-ara1",
+      "size_bytes": 13860,
+      "checksum_sha256": "582baca31dad590840a602381ac137abd890f0c079efaf724c35cc8bf6b8958a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0181IbnMubarak.Diwan.ShamAY0037918-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0181IbnMubarak/0181IbnMubarak.Diwan/0181IbnMubarak.Diwan.ShamAY0037918-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0181/0181IbnMubarak.Diwan.ShamAY0037918-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0181IbnMubarak/0181IbnMubarak.Diwan/0181IbnMubarak.Diwan.ShamAY0037918-ara1",
+      "size_bytes": 14803,
+      "checksum_sha256": "b49429ba2fd8eda5024f580c4c0a879897ed80d9710b748b0280a73307810792",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0181IbnMubarak.Diwan.ShamAY0037919-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0181IbnMubarak/0181IbnMubarak.Diwan/0181IbnMubarak.Diwan.ShamAY0037919-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0181/0181IbnMubarak.Diwan.ShamAY0037919-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0181IbnMubarak/0181IbnMubarak.Diwan/0181IbnMubarak.Diwan.ShamAY0037919-ara1",
+      "size_bytes": 85009,
+      "checksum_sha256": "5ff61df38dd254d69d09236c91fbba26c27751ff949143bd4be058e10f8cd2d7",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "سعد كريم الفقي"
+    }
+  ]
+}

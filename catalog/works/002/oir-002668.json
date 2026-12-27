@@ -1,0 +1,48 @@
+{
+  "id": "oir-002668",
+  "slug": "0500-ahmad-andarabi-idah-fi-qiraat",
+  "title": {
+    "canonical": "Idah Fi Qiraat",
+    "ar": "الإيضاح في القراءات"
+  },
+  "author": {
+    "canonical": "Ahmad Andarabi",
+    "ar": "أحمد الأندرابي"
+  },
+  "aliases": [],
+  "author_death_hijri": 500,
+  "author_death_ce": 1107,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "ulum-al-quran",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0500AhmadAndarabi.IdahFiQiraat.ShamAY0036795-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0500AhmadAndarabi/0500AhmadAndarabi.IdahFiQiraat/0500AhmadAndarabi.IdahFiQiraat.ShamAY0036795-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0500/0500AhmadAndarabi.IdahFiQiraat.ShamAY0036795-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0500AhmadAndarabi/0500AhmadAndarabi.IdahFiQiraat/0500AhmadAndarabi.IdahFiQiraat.ShamAY0036795-ara1",
+      "size_bytes": 1262662,
+      "checksum_sha256": "523a2ee420275cea45cbc99e1c7da165abb38510fd0c2c1f0285d64c7690ace6",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

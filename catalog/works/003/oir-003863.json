@@ -1,0 +1,72 @@
+{
+  "id": "oir-003863",
+  "slug": "0676-ibn-hasan-muhaqqiq-hilli-maslak-fi-ususl-din",
+  "title": {
+    "canonical": "Maslak Fi Ususl Din",
+    "ar": "المسلك في أصول الدين"
+  },
+  "author": {
+    "canonical": "Ibn al-Hasan al-Muhaqqiq al-Hilli",
+    "ar": "ابن الحسن المحققق الحلي"
+  },
+  "aliases": [],
+  "author_death_hijri": 676,
+  "author_death_ce": 1277,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0676IbnHasanMuhaqqiqHilli.MaslakFiUsuslDin.Shia004008-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0676IbnHasanMuhaqqiqHilli/0676IbnHasanMuhaqqiqHilli.MaslakFiUsuslDin/0676IbnHasanMuhaqqiqHilli.MaslakFiUsuslDin.Shia004008-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0676/0676IbnHasanMuhaqqiqHilli.MaslakFiUsuslDin.Shia004008-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0676IbnHasanMuhaqqiqHilli/0676IbnHasanMuhaqqiqHilli.MaslakFiUsuslDin/0676IbnHasanMuhaqqiqHilli.MaslakFiUsuslDin.Shia004008-ara1",
+      "size_bytes": 351499,
+      "checksum_sha256": "891cafcf8f7de3f483429adcd3667a3289c9adb63356481ac66645c4051b5825",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "رضا الأستادي | 1421 - 1379 ش"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0676IbnHasanMuhaqqiqHilli.MaslakFiUsuslDin.Rafed0003474-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0676IbnHasanMuhaqqiqHilli/0676IbnHasanMuhaqqiqHilli.MaslakFiUsuslDin/0676IbnHasanMuhaqqiqHilli.MaslakFiUsuslDin.Rafed0003474-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0676/0676IbnHasanMuhaqqiqHilli.MaslakFiUsuslDin.Rafed0003474-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0676IbnHasanMuhaqqiqHilli/0676IbnHasanMuhaqqiqHilli.MaslakFiUsuslDin/0676IbnHasanMuhaqqiqHilli.MaslakFiUsuslDin.Rafed0003474-ara1",
+      "size_bytes": 637222,
+      "checksum_sha256": "2ae77b1a329fee0ec7f428fe9d2fd934a29b7432f56605a61a8c9311bb5910df",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "رضا الاستادي | 1 | مجمع البحوث الاسلامية"
+    }
+  ]
+}

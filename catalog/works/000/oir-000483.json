@@ -1,0 +1,71 @@
+{
+  "id": "oir-000483",
+  "slug": "0246-qasim-rassi-mafahim-islamiyya",
+  "title": {
+    "canonical": "Mafahim Islamiyya",
+    "ar": "المفاهيم الاسلامية"
+  },
+  "author": {
+    "canonical": "al-Qasim al-Rassi",
+    "ar": "القاسم الرسي"
+  },
+  "aliases": [],
+  "author_death_hijri": 246,
+  "author_death_ce": 860,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0246QasimRassi.MafahimIslamiyya.Zaydiyya0000075BK26-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0246QasimRassi/0246QasimRassi.MafahimIslamiyya/0246QasimRassi.MafahimIslamiyya.Zaydiyya0000075BK26-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0246/0246QasimRassi.MafahimIslamiyya.Zaydiyya0000075BK26-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0246QasimRassi/0246QasimRassi.MafahimIslamiyya/0246QasimRassi.MafahimIslamiyya.Zaydiyya0000075BK26-ara1",
+      "size_bytes": 6269,
+      "checksum_sha256": "1e61949883144d49373c80aab88be6f7d16f363aab7dfd20a5dacb89e15d4cd9",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0246QasimRassi.MafahimIslamiyya.Rafed0003477VolsBK29-ara2",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0246QasimRassi/0246QasimRassi.MafahimIslamiyya/0246QasimRassi.MafahimIslamiyya.Rafed0003477VolsBK29-ara2",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0246/0246QasimRassi.MafahimIslamiyya.Rafed0003477VolsBK29-ara2",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0246QasimRassi/0246QasimRassi.MafahimIslamiyya/0246QasimRassi.MafahimIslamiyya.Rafed0003477VolsBK29-ara2",
+      "size_bytes": 5148,
+      "checksum_sha256": "0601f6c7860dd812ef68f5f020a93b7254d9ac6d5936503986a38425a316bb1c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبدالكريم أحمد جدبان | 1 | دار الحكمة اليمانية للتجارة والتوكيلات العامة"
+    }
+  ]
+}

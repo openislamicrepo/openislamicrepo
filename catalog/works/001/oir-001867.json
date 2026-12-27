@@ -1,0 +1,72 @@
+{
+  "id": "oir-001867",
+  "slug": "0406-ibn-furak-isbahani-mushkil-hadith",
+  "title": {
+    "canonical": "Mushkil Hadith",
+    "ar": "مشكل الحديث وبيانه"
+  },
+  "author": {
+    "canonical": "Ibn Furak Isbahani",
+    "ar": "أبو بكر محمد بن الحسن بن فورك الأصبهاني"
+  },
+  "aliases": [],
+  "author_death_hijri": 406,
+  "author_death_ce": 1015,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0406IbnFurakIsbahani.MushkilHadith.JK001187-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0406IbnFurakIsbahani/0406IbnFurakIsbahani.MushkilHadith/0406IbnFurakIsbahani.MushkilHadith.JK001187-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0406/0406IbnFurakIsbahani.MushkilHadith.JK001187-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0406IbnFurakIsbahani/0406IbnFurakIsbahani.MushkilHadith/0406IbnFurakIsbahani.MushkilHadith.JK001187-ara1",
+      "size_bytes": 558331,
+      "checksum_sha256": "6a307aed5088589a86ed41f2713180c7103f9d55c126f6cb7ecf00b233a5f8bb",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "موسى محمد علي | بيروت | 1985م | عالم الكتب"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0406IbnFurakIsbahani.MushkilHadith.Shamela0005899-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0406IbnFurakIsbahani/0406IbnFurakIsbahani.MushkilHadith/0406IbnFurakIsbahani.MushkilHadith.Shamela0005899-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0406/0406IbnFurakIsbahani.MushkilHadith.Shamela0005899-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0406IbnFurakIsbahani/0406IbnFurakIsbahani.MushkilHadith/0406IbnFurakIsbahani.MushkilHadith.Shamela0005899-ara1",
+      "size_bytes": 558264,
+      "checksum_sha256": "003e40dbcf3cc4581dcdc94e869d0bec9a39a501ef7d8d542e2d91c89485a58b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "موسى محمد علي | عالم الكتب - بيروت"
+    }
+  ]
+}

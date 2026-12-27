@@ -1,0 +1,72 @@
+{
+  "id": "oir-003932",
+  "slug": "0685-ibn-said-maghribi-mughrib",
+  "title": {
+    "canonical": "Mughrib",
+    "ar": "المغرب في حلى المغرب"
+  },
+  "author": {
+    "canonical": "Ibn Said al-Maghribi",
+    "ar": "ابن سعيد المغربي"
+  },
+  "aliases": [],
+  "author_death_hijri": 685,
+  "author_death_ce": 1286,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0685IbnSacidMaghribi.Mughrib.Shamela0006633-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0685IbnSacidMaghribi/0685IbnSacidMaghribi.Mughrib/0685IbnSacidMaghribi.Mughrib.Shamela0006633-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0685/0685IbnSacidMaghribi.Mughrib.Shamela0006633-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0685IbnSacidMaghribi/0685IbnSacidMaghribi.Mughrib/0685IbnSacidMaghribi.Mughrib.Shamela0006633-ara1.completed",
+      "size_bytes": 1082319,
+      "checksum_sha256": "23ddec1b7cc252d1786a62254bdaac5f5e88346934ef159a8d1f76749ad6b11c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/4770834662 | د. شوقي ضيف | دار المعارف - القاهرة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0685IbnSacidMaghribi.Mughrib.JK000404-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0685IbnSacidMaghribi/0685IbnSacidMaghribi.Mughrib/0685IbnSacidMaghribi.Mughrib.JK000404-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0685/0685IbnSacidMaghribi.Mughrib.JK000404-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0685IbnSacidMaghribi/0685IbnSacidMaghribi.Mughrib/0685IbnSacidMaghribi.Mughrib.JK000404-ara1",
+      "size_bytes": 1073415,
+      "checksum_sha256": "971a2c14759980cf1b8184ef790b3e7d509063ea67de848808aed62663ba11e0",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. شوقي ضيف | القاهرة | 1955 | دار المعارف"
+    }
+  ]
+}

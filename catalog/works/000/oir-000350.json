@@ -1,0 +1,74 @@
+{
+  "id": "oir-000350",
+  "slug": "0222-ibn-bakkar-dabi-akhbar-wafidat",
+  "title": {
+    "canonical": "Akhbar Wafidat",
+    "ar": "أخبار الوافدات من النساء"
+  },
+  "author": {
+    "canonical": "Ibn Bakkar Dabi",
+    "ar": "العباس بن بكار الضبي"
+  },
+  "aliases": [
+    "أخبار الوافدات من النساء على معاوية بن أبي سفيان"
+  ],
+  "author_death_hijri": 222,
+  "author_death_ce": 837,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0222IbnBakkarDabi.AkhbarWafidat.JK001280-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0222IbnBakkarDabi/0222IbnBakkarDabi.AkhbarWafidat/0222IbnBakkarDabi.AkhbarWafidat.JK001280-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0222/0222IbnBakkarDabi.AkhbarWafidat.JK001280-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0222IbnBakkarDabi/0222IbnBakkarDabi.AkhbarWafidat/0222IbnBakkarDabi.AkhbarWafidat.JK001280-ara1",
+      "size_bytes": 69005,
+      "checksum_sha256": "558c2059f45e360c3ae72db77083b0f76191afbac132300abe0d4bda97a3130b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "سينة الشهابي | بيروت - لبنان | 1403هـ - 1983م | مؤسسة الرسالة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0222IbnBakkarDabi.AkhbarWafidat.Shamela0006717-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0222IbnBakkarDabi/0222IbnBakkarDabi.AkhbarWafidat/0222IbnBakkarDabi.AkhbarWafidat.Shamela0006717-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0222/0222IbnBakkarDabi.AkhbarWafidat.Shamela0006717-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0222IbnBakkarDabi/0222IbnBakkarDabi.AkhbarWafidat/0222IbnBakkarDabi.AkhbarWafidat.Shamela0006717-ara1",
+      "size_bytes": 69394,
+      "checksum_sha256": "b8a898e8874d89bb0c3c4dc0de30335ebd5b192cbda145b63f9773c6bc56c79d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "سينة الشهابي | مؤسسة الرسالة - بيروت - لبنان"
+    }
+  ]
+}

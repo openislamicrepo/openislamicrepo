@@ -1,0 +1,49 @@
+{
+  "id": "oir-001294",
+  "slug": "0340-abu-hasan-karkhi-usul",
+  "title": {
+    "canonical": "Usul",
+    "ar": "أصول الكرخي"
+  },
+  "author": {
+    "canonical": "Abu Hasan Karkhi",
+    "ar": "أبو الحسن عبيد الله بن الحسين بن دلال بن دلهم الكرخي"
+  },
+  "aliases": [],
+  "author_death_hijri": 340,
+  "author_death_ce": 951,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0340AbuHasanKarkhi.Usul.ShamAY0037496-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0340AbuHasanKarkhi/0340AbuHasanKarkhi.Usul/0340AbuHasanKarkhi.Usul.ShamAY0037496-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0340/0340AbuHasanKarkhi.Usul.ShamAY0037496-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0340AbuHasanKarkhi/0340AbuHasanKarkhi.Usul/0340AbuHasanKarkhi.Usul.ShamAY0037496-ara1.completed",
+      "size_bytes": 7569,
+      "checksum_sha256": "4d5f84becd3b6f080248e4ecd2a5fda0d95aa91ec31ade5cfaeabbc2c626f59a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مطبعة جاويد بريس ,"
+    }
+  ]
+}

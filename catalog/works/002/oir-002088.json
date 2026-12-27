@@ -1,0 +1,73 @@
+{
+  "id": "oir-002088",
+  "slug": "0428-ibn-sina-shifa-nafs",
+  "title": {
+    "canonical": "Shifa Nafs",
+    "ar": "النفس من كتاب الشفاء"
+  },
+  "author": {
+    "canonical": "Abu Ali ibn Sina",
+    "ar": "أبو علي ابن سينا",
+    "tr": "İbn Sînâ"
+  },
+  "aliases": [],
+  "author_death_hijri": 428,
+  "author_death_ce": 1037,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "philosophy",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0428IbnSina.ShifaNafs.ALCorpus00004-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0428IbnSina/0428IbnSina.ShifaNafs/0428IbnSina.ShifaNafs.ALCorpus00004-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0428/0428IbnSina.ShifaNafs.ALCorpus00004-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0428IbnSina/0428IbnSina.ShifaNafs/0428IbnSina.ShifaNafs.ALCorpus00004-ara1",
+      "size_bytes": 535115,
+      "checksum_sha256": "e131e08a618fe51f14a5c9d9a4616dcc678d2ed3cf31241d40de0b4229f13cdf",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/636380659"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0428IbnSina.ShifaNafs.Rafed0000904-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0428IbnSina/0428IbnSina.ShifaNafs/0428IbnSina.ShifaNafs.Rafed0000904-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0428/0428IbnSina.ShifaNafs.Rafed0000904-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0428IbnSina/0428IbnSina.ShifaNafs/0428IbnSina.ShifaNafs.Rafed0000904-ara1",
+      "size_bytes": 801863,
+      "checksum_sha256": "01e34de5852050e43f60b7badc62a73079d4703ed243a53853a25b967059d816",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الشيخ حسن حسن زاده الآملي | 1 | مركز النشر التابع لمكتب الاعلام الاسلامي"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "id": "oir-006560",
+  "slug": "1246-ibn-abd-ghani-dihlawi-risalat-tawhid",
+  "title": {
+    "canonical": "Risalat Tawhid",
+    "ar": "رسالة التوحيد"
+  },
+  "author": {
+    "canonical": "Ibn Abd Ghani Dihlawi",
+    "ar": "الدهلوي"
+  },
+  "aliases": [
+    "رسالة التوحيد المسمى بـ تقوية الإيمان"
+  ],
+  "author_death_hijri": 1246,
+  "author_death_ce": 1830,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1246IbnCabdGhaniDihlawi.RisalatTawhid.JK000360-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1246IbnCabdGhaniDihlawi/1246IbnCabdGhaniDihlawi.RisalatTawhid/1246IbnCabdGhaniDihlawi.RisalatTawhid.JK000360-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1246/1246IbnCabdGhaniDihlawi.RisalatTawhid.JK000360-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1246IbnCabdGhaniDihlawi/1246IbnCabdGhaniDihlawi.RisalatTawhid/1246IbnCabdGhaniDihlawi.RisalatTawhid.JK000360-ara1",
+      "size_bytes": 175559,
+      "checksum_sha256": "e1973774f268c116388823bbcb11b7dca055cfd9e0ef1320a20b5568e37fd64f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1246IbnCabdGhaniDihlawi.RisalatTawhid.Shamela0001123-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1246IbnCabdGhaniDihlawi/1246IbnCabdGhaniDihlawi.RisalatTawhid/1246IbnCabdGhaniDihlawi.RisalatTawhid.Shamela0001123-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1246/1246IbnCabdGhaniDihlawi.RisalatTawhid.Shamela0001123-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1246IbnCabdGhaniDihlawi/1246IbnCabdGhaniDihlawi.RisalatTawhid/1246IbnCabdGhaniDihlawi.RisalatTawhid.Shamela0001123-ara1",
+      "size_bytes": 181033,
+      "checksum_sha256": "bdf9b37b6f86546928ff14f0637a9330ace7a501aad7f5a7ddc2c28fe9f57d11",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دار وحي القلم - دمشق، سورية"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "oir-000582",
+  "slug": "0256-ibn-ishaq-kindi-fi-luhun",
+  "title": {
+    "canonical": "Fi Luhun"
+  },
+  "author": {
+    "canonical": "Ibn Ishaq al-Kindi",
+    "ar": "ابن اسحاق الكندي"
+  },
+  "aliases": [],
+  "author_death_hijri": 256,
+  "author_death_ce": 870,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0256IbnIshaqKindi.FiLuhun.Kraken22060217014101-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0256IbnIshaqKindi/0256IbnIshaqKindi.FiLuhun/0256IbnIshaqKindi.FiLuhun.Kraken22060217014101-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0256/0256IbnIshaqKindi.FiLuhun.Kraken22060217014101-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0256IbnIshaqKindi/0256IbnIshaqKindi.FiLuhun/0256IbnIshaqKindi.FiLuhun.Kraken22060217014101-ara1",
+      "size_bytes": 65323,
+      "checksum_sha256": "b632fe7f15c47004304a48c6aa61a4e09db321e4d91d345b5c3d3e2109cb82a3",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/829272091",
+      "uncorrected_ocr": true
+    }
+  ]
+}

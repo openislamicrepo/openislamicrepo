@@ -1,0 +1,97 @@
+{
+  "id": "oir-001976",
+  "slug": "0414-abu-qasim-razi-musnad-muqallin",
+  "title": {
+    "canonical": "Musnad Muqallin",
+    "ar": "مسند المقلين من الأمراء والسلاطين"
+  },
+  "author": {
+    "canonical": "Abu Qasim Razi",
+    "ar": "أبو القاسم تمام بن محمد بن عبد الله بن جعفر بن عبد الله بن الجنيد البجلي الرازي ثم الدمشقي"
+  },
+  "aliases": [
+    "مسند المقلين"
+  ],
+  "author_death_hijri": 414,
+  "author_death_ce": 1023,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0414AbuQasimRazi.MusnadMuqallin.JK000738-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0414AbuQasimRazi/0414AbuQasimRazi.MusnadMuqallin/0414AbuQasimRazi.MusnadMuqallin.JK000738-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0414/0414AbuQasimRazi.MusnadMuqallin.JK000738-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0414AbuQasimRazi/0414AbuQasimRazi.MusnadMuqallin/0414AbuQasimRazi.MusnadMuqallin.JK000738-ara1",
+      "size_bytes": 16869,
+      "checksum_sha256": "e1d9d62529308048b90a7832c4ab4e3bf638348199f41d77cc7af540ee68e8db",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مجدي فتحي السيد | مصر | 1989 | دار الصحابة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0414AbuQasimRazi.MusnadMuqallin.Shamela0013164-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0414AbuQasimRazi/0414AbuQasimRazi.MusnadMuqallin/0414AbuQasimRazi.MusnadMuqallin.Shamela0013164-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0414/0414AbuQasimRazi.MusnadMuqallin.Shamela0013164-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0414AbuQasimRazi/0414AbuQasimRazi.MusnadMuqallin/0414AbuQasimRazi.MusnadMuqallin.Shamela0013164-ara1",
+      "size_bytes": 16889,
+      "checksum_sha256": "74f8fb0226090f2f437629776684a3a5e49732dcace0f105330e1619ca7bf7ab",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مجدي فتحي السيد | دار الصحابة - مصر"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0414AbuQasimRazi.MusnadMuqallin.Shia002095-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0414AbuQasimRazi/0414AbuQasimRazi.MusnadMuqallin/0414AbuQasimRazi.MusnadMuqallin.Shia002095-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0414/0414AbuQasimRazi.MusnadMuqallin.Shia002095-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0414AbuQasimRazi/0414AbuQasimRazi.MusnadMuqallin/0414AbuQasimRazi.MusnadMuqallin.Shia002095-ara1",
+      "size_bytes": 20586,
+      "checksum_sha256": "dd170c6145e09935821f72d962bda7881dd5af628f9f2243d0a60ffc2b42283f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مجدي فتحي السيد | 1989 م"
+    }
+  ]
+}

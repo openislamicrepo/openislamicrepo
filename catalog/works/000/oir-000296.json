@@ -1,0 +1,71 @@
+{
+  "id": "oir-000296",
+  "slug": "0204-ibn-kalbi-nasab-maad",
+  "title": {
+    "canonical": "Nasab Maad",
+    "ar": "نسب معد واليمن الكبير"
+  },
+  "author": {
+    "canonical": "Ibn al-Kalbi",
+    "ar": "ابن الكلبي"
+  },
+  "aliases": [],
+  "author_death_hijri": 204,
+  "author_death_ce": 819,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0204IbnKalbi.NasabMacad.Shamela0028172-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0204IbnKalbi/0204IbnKalbi.NasabMacad/0204IbnKalbi.NasabMacad.Shamela0028172-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0204/0204IbnKalbi.NasabMacad.Shamela0028172-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0204IbnKalbi/0204IbnKalbi.NasabMacad/0204IbnKalbi.NasabMacad.Shamela0028172-ara1.completed",
+      "size_bytes": 859741,
+      "checksum_sha256": "2031b8f3633c66cc35565d2a8b6fccbb1ba5f6181c3f78ce62f22a9e0e0c67d3",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/745129778 | الدكتور ناجي حسن | عالم الكتب، مكتبة النهضة العربية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0204IbnKalbi.NasabMacad.JK010486-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0204IbnKalbi/0204IbnKalbi.NasabMacad/0204IbnKalbi.NasabMacad.JK010486-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0204/0204IbnKalbi.NasabMacad.JK010486-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0204IbnKalbi/0204IbnKalbi.NasabMacad/0204IbnKalbi.NasabMacad.JK010486-ara1",
+      "size_bytes": 815057,
+      "checksum_sha256": "02996e45389bc9e8059913872e632ad6e5240d72ad107a13fb2bba0f614b3183",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

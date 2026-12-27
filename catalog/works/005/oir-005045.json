@@ -1,0 +1,49 @@
+{
+  "id": "oir-005045",
+  "slug": "0832-taqi-fasi-muntakhab-mukhtar",
+  "title": {
+    "canonical": "Muntakhab Mukhtar"
+  },
+  "author": {
+    "canonical": "al-Taqi al-Fasi",
+    "ar": "التقي الفاسي"
+  },
+  "aliases": [],
+  "author_death_hijri": 832,
+  "author_death_ce": 1429,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0832TaqiFasi.MuntakhabMukhtar.Kraken220303160938-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0832TaqiFasi/0832TaqiFasi.MuntakhabMukhtar/0832TaqiFasi.MuntakhabMukhtar.Kraken220303160938-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0832/0832TaqiFasi.MuntakhabMukhtar.Kraken220303160938-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0832TaqiFasi/0832TaqiFasi.MuntakhabMukhtar/0832TaqiFasi.MuntakhabMukhtar.Kraken220303160938-ara1",
+      "size_bytes": 403738,
+      "checksum_sha256": "8b79771c0e078ac2cd4c9b9f79ac1469c9917eb7c232d6eb70ef5fb55052f2a4",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/816511703",
+      "uncorrected_ocr": true
+    }
+  ]
+}

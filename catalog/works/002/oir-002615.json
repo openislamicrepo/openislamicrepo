@@ -1,0 +1,49 @@
+{
+  "id": "oir-002615",
+  "slug": "0488-ibn-futuh-humaydi-dhahab-masbuk",
+  "title": {
+    "canonical": "Dhahab Masbuk",
+    "ar": "الذهب المسبوك في وعظ الملوك"
+  },
+  "author": {
+    "canonical": "Ibn Futuh Humaydi",
+    "ar": "محمد بن فتوح بن عبد الله بن فتوح بن حميد الأزدي الميورقي الحميدي أبو عبد الله بن أبي نصر"
+  },
+  "aliases": [],
+  "author_death_hijri": 488,
+  "author_death_ce": 1095,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0488IbnFutuhHumaydi.DhahabMasbuk.ShamAY0033560-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0488IbnFutuhHumaydi/0488IbnFutuhHumaydi.DhahabMasbuk/0488IbnFutuhHumaydi.DhahabMasbuk.ShamAY0033560-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0488/0488IbnFutuhHumaydi.DhahabMasbuk.ShamAY0033560-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0488IbnFutuhHumaydi/0488IbnFutuhHumaydi.DhahabMasbuk/0488IbnFutuhHumaydi.DhahabMasbuk.ShamAY0033560-ara1",
+      "size_bytes": 175680,
+      "checksum_sha256": "a338b674e51da5d94d0deea2cde636fd046db4dbab5923241673a0f607909504",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أبو عبد الرحمن بن عقيل الظاهري - الدكتور عبد الحليم عويس | الأولى 1402 ه - 1982 م | عالم الكتب - الرياض"
+    }
+  ]
+}

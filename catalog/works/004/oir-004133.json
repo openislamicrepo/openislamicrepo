@@ -1,0 +1,49 @@
+{
+  "id": "oir-004133",
+  "slug": "0724-ibn-attar-udda-fi-sharh-umda",
+  "title": {
+    "canonical": "Udda Fi Sharh Umda",
+    "ar": "العدة في شرح العمدة في أحاديث الأحكام لابن العطار"
+  },
+  "author": {
+    "canonical": "Ibn Attar",
+    "ar": "علي بن إبراهيم بن داود بن سلمان بن سليمان، أبو الحسن، علاء الدين ابن العطار"
+  },
+  "aliases": [],
+  "author_death_hijri": 724,
+  "author_death_ce": 1324,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith-commentary",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0724IbnCattar.CuddaFiSharhCumda.Sham19Y0014224-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0724IbnCattar/0724IbnCattar.CuddaFiSharhCumda/0724IbnCattar.CuddaFiSharhCumda.Sham19Y0014224-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0724/0724IbnCattar.CuddaFiSharhCumda.Sham19Y0014224-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0724IbnCattar/0724IbnCattar.CuddaFiSharhCumda/0724IbnCattar.CuddaFiSharhCumda.Sham19Y0014224-ara1",
+      "size_bytes": 3657441,
+      "checksum_sha256": "59b0c3a662d0fc931ce69c0856de26581ce9da35df7154ee8100300eb9f60b04",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الأولى، 1427 ه - 2006 م | دار البشائر الإسلامية للطباعة والنشر والتوزيع، بيروت - لبنان"
+    }
+  ]
+}

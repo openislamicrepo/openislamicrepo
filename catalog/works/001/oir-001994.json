@@ -1,0 +1,74 @@
+{
+  "id": "oir-001994",
+  "slug": "0415-qadi-abd-jabbar-tanzih-quran",
+  "title": {
+    "canonical": "Tanzih Quran",
+    "ar": "تنزيه القرآن عن المطاعن"
+  },
+  "author": {
+    "canonical": "al-QadiAbd al-Jabbar",
+    "ar": "القاضيعبد الجبار"
+  },
+  "aliases": [
+    "تنزيه القرآن عن المطاعن - معتزلي"
+  ],
+  "author_death_hijri": 415,
+  "author_death_ce": 1024,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "ulum-al-quran",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0415QadiCabdJabbar.TanzihQuran.ShamAY0034106-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0415QadiCabdJabbar/0415QadiCabdJabbar.TanzihQuran/0415QadiCabdJabbar.TanzihQuran.ShamAY0034106-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0415/0415QadiCabdJabbar.TanzihQuran.ShamAY0034106-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0415QadiCabdJabbar/0415QadiCabdJabbar.TanzihQuran/0415QadiCabdJabbar.TanzihQuran.ShamAY0034106-ara1",
+      "size_bytes": 996122,
+      "checksum_sha256": "94caaabf188de231815f23a717c4f0e60a69fcdd6f19ba19493e15ddddea9224",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دار النهضة الحديثة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0415QadiCabdJabbar.TanzihQuran.ShamAY0036757-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0415QadiCabdJabbar/0415QadiCabdJabbar.TanzihQuran/0415QadiCabdJabbar.TanzihQuran.ShamAY0036757-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0415/0415QadiCabdJabbar.TanzihQuran.ShamAY0036757-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0415QadiCabdJabbar/0415QadiCabdJabbar.TanzihQuran/0415QadiCabdJabbar.TanzihQuran.ShamAY0036757-ara1",
+      "size_bytes": 1033916,
+      "checksum_sha256": "0df3dea617c5a6cf9b36f1dada662fd3c1f1dbf02485eb728ca429824cbd5fae",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "1426ه - 2005 م | دارالنهضة الحديثة - بيروت"
+    }
+  ]
+}

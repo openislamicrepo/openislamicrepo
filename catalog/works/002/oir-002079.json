@@ -1,0 +1,50 @@
+{
+  "id": "oir-002079",
+  "slug": "0428-ibn-sina-mukhtasar-awsat",
+  "title": {
+    "canonical": "Mukhtasar Awsat",
+    "ar": "المختصر الأوسط في المنطق"
+  },
+  "author": {
+    "canonical": "Abu Ali ibn Sina",
+    "ar": "أبو علي ابن سينا",
+    "tr": "İbn Sînâ"
+  },
+  "aliases": [],
+  "author_death_hijri": 428,
+  "author_death_ce": 1037,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "philosophy",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0428IbnSina.MukhtasarAwsat.AOCP20251104026-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0428IbnSina/0428IbnSina.MukhtasarAwsat/0428IbnSina.MukhtasarAwsat.AOCP20251104026-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0428/0428IbnSina.MukhtasarAwsat.AOCP20251104026-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0428IbnSina/0428IbnSina.MukhtasarAwsat/0428IbnSina.MukhtasarAwsat.AOCP20251104026-ara1",
+      "size_bytes": 697259,
+      "checksum_sha256": "8a737207897a0d00b9d992ea5223e0e92d38e1d9da63dc0a1f7d6a26cf83b83a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "uncorrected_ocr": true
+    }
+  ]
+}

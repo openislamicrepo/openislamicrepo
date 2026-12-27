@@ -1,0 +1,48 @@
+{
+  "id": "oir-006981",
+  "slug": "1332-qutb-atfayyish-sharh-lamiyat-afal",
+  "title": {
+    "canonical": "Sharh Lamiyat Afal",
+    "ar": "شرح لامية الأفعال للقطب اطفيش ج2 3"
+  },
+  "author": {
+    "canonical": "Qutb Atfayyish",
+    "ar": "اطفيش"
+  },
+  "aliases": [],
+  "author_death_hijri": 1332,
+  "author_death_ce": 1914,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1332QutbAtfayyish.SharhLamiyatAfcal.ShamIbadiyya0000887-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1332QutbAtfayyish/1332QutbAtfayyish.SharhLamiyatAfcal/1332QutbAtfayyish.SharhLamiyatAfcal.ShamIbadiyya0000887-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1332/1332QutbAtfayyish.SharhLamiyatAfcal.ShamIbadiyya0000887-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1332QutbAtfayyish/1332QutbAtfayyish.SharhLamiyatAfcal/1332QutbAtfayyish.SharhLamiyatAfcal.ShamIbadiyya0000887-ara1",
+      "size_bytes": 1212534,
+      "checksum_sha256": "3e1fa7194a3ee26d5a7ede0cd07fc1c91a6795e860fa27a4aafb891407c8f0ee",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

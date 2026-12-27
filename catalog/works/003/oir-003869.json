@@ -1,0 +1,99 @@
+{
+  "id": "oir-003869",
+  "slug": "0676-nawawi-adab-fatwa",
+  "title": {
+    "canonical": "Adab Fatwa",
+    "ar": "آداب الفتوى"
+  },
+  "author": {
+    "canonical": "Yahya ibn Sharaf al-Nawawi",
+    "ar": "يحيى بن شرف النووي",
+    "tr": "İmam Nevevî"
+  },
+  "aliases": [
+    "آداب الاستسقاء",
+    "آداب الفتوى والمفتي والمستفتي"
+  ],
+  "author_death_hijri": 676,
+  "author_death_ce": 1277,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0676Nawawi.AdabFatwa.JK000237-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0676Nawawi/0676Nawawi.AdabFatwa/0676Nawawi.AdabFatwa.JK000237-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0676/0676Nawawi.AdabFatwa.JK000237-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0676Nawawi/0676Nawawi.AdabFatwa/0676Nawawi.AdabFatwa.JK000237-ara1",
+      "size_bytes": 79681,
+      "checksum_sha256": "4fefcb16a43e78305a4039ac3bd072939710d36691bd18448f225f091165f522",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "بسام عبد الوهاب الجابي | دمشق | 1408 | دار الفكر"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0676Nawawi.AdabFatwa.ShamAY0034339-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0676Nawawi/0676Nawawi.AdabFatwa/0676Nawawi.AdabFatwa.ShamAY0034339-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0676/0676Nawawi.AdabFatwa.ShamAY0034339-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0676Nawawi/0676Nawawi.AdabFatwa/0676Nawawi.AdabFatwa.ShamAY0034339-ara1",
+      "size_bytes": 13776,
+      "checksum_sha256": "6752da9c884a18ccdca7537f2689de4a16618cdaba407c36bbf463a720a9a79d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "سارة بنت حمد الخالد | الأولى 1431 ه - 2010 م | دار البشائر الإسلامية [طبع ضمن سلسلة لقاء العشر الأواخر بالمسجد الحرام (139)]"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0676Nawawi.AdabFatwa.Shamela0006345-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0676Nawawi/0676Nawawi.AdabFatwa/0676Nawawi.AdabFatwa.Shamela0006345-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0676/0676Nawawi.AdabFatwa.Shamela0006345-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0676Nawawi/0676Nawawi.AdabFatwa/0676Nawawi.AdabFatwa.Shamela0006345-ara1",
+      "size_bytes": 79767,
+      "checksum_sha256": "b78d13852bed0356ae7beba8e4934472c44373a2490ea3e575e3bcb770d2d9d0",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "بسام عبد الوهاب الجابي | دار الفكر - دمشق"
+    }
+  ]
+}

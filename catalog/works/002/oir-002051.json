@@ -1,0 +1,72 @@
+{
+  "id": "oir-002051",
+  "slug": "0425-raqiq-qayrawani-tarikh-ifriqiya",
+  "title": {
+    "canonical": "Tarikh Ifriqiya",
+    "ar": "تاريخ أفريقية والمغرب"
+  },
+  "author": {
+    "canonical": "Raqiq Qayrawani",
+    "ar": "الرقيق القيرواني"
+  },
+  "aliases": [],
+  "author_death_hijri": 425,
+  "author_death_ce": 1034,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0425RaqiqQayrawani.TarikhIfriqiya.Masaha004657-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0425RaqiqQayrawani/0425RaqiqQayrawani.TarikhIfriqiya/0425RaqiqQayrawani.TarikhIfriqiya.Masaha004657-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0425/0425RaqiqQayrawani.TarikhIfriqiya.Masaha004657-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0425RaqiqQayrawani/0425RaqiqQayrawani.TarikhIfriqiya/0425RaqiqQayrawani.TarikhIfriqiya.Masaha004657-ara1.completed",
+      "size_bytes": 259833,
+      "checksum_sha256": "f18a10266a2b25762ae599c45f7396073dc8b76bafb5e612f57f2b238712344b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://search.worldcat.org/en/title/36022862 | دار الفرجاني للنشر والتوزيع"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0425RaqiqQayrawani.TarikhIfriqiya.Rafed0002215-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0425RaqiqQayrawani/0425RaqiqQayrawani.TarikhIfriqiya/0425RaqiqQayrawani.TarikhIfriqiya.Rafed0002215-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0425/0425RaqiqQayrawani.TarikhIfriqiya.Rafed0002215-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0425RaqiqQayrawani/0425RaqiqQayrawani.TarikhIfriqiya/0425RaqiqQayrawani.TarikhIfriqiya.Rafed0002215-ara1",
+      "size_bytes": 408239,
+      "checksum_sha256": "bfa454b5ea78a5e1e3f6ce1d2b4e032542f32db03b26f4f6ed92cf3b6c712dff",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الدكتور محمّد زينهم محمّد عزب | 1 | دار الفرجاني للنشر والتوزيع"
+    }
+  ]
+}

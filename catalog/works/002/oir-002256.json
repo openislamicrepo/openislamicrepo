@@ -1,0 +1,73 @@
+{
+  "id": "oir-002256",
+  "slug": "0445-ibn-ali-shajari-fadl-ziyarat-husayn",
+  "title": {
+    "canonical": "Fadl Ziyarat Husayn",
+    "ar": "فضل زيارة الحسين (ع)"
+  },
+  "author": {
+    "canonical": "Ibn Ali al-Shajari",
+    "ar": "ابن علي الشجري"
+  },
+  "aliases": [
+    "فضل زيارة الحسين"
+  ],
+  "author_death_hijri": 445,
+  "author_death_ce": 1053,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "sira",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0445IbnCaliShajari.FadlZiyaratHusayn.Shia003690-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0445IbnCaliShajari/0445IbnCaliShajari.FadlZiyaratHusayn/0445IbnCaliShajari.FadlZiyaratHusayn.Shia003690-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0445/0445IbnCaliShajari.FadlZiyaratHusayn.Shia003690-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0445IbnCaliShajari/0445IbnCaliShajari.FadlZiyaratHusayn/0445IbnCaliShajari.FadlZiyaratHusayn.Shia003690-ara1",
+      "size_bytes": 106550,
+      "checksum_sha256": "cbfba3aedae6af0931d22d7bf83dbfe1715c58b901eed8c171730bee2d2524d6",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "إعداد : السيد أحمد الحسيني / بإهتمام : السيد محمود المرعشي | 1403"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0445IbnCaliShajari.FadlZiyaratHusayn.Zaydiyya0000123-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0445IbnCaliShajari/0445IbnCaliShajari.FadlZiyaratHusayn/0445IbnCaliShajari.FadlZiyaratHusayn.Zaydiyya0000123-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0445/0445IbnCaliShajari.FadlZiyaratHusayn.Zaydiyya0000123-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0445IbnCaliShajari/0445IbnCaliShajari.FadlZiyaratHusayn/0445IbnCaliShajari.FadlZiyaratHusayn.Zaydiyya0000123-ara1",
+      "size_bytes": 83566,
+      "checksum_sha256": "cf988c506c138e8e54b80f9a88c97350a6883c3dcf18cfa697bb5625714a4ca6",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

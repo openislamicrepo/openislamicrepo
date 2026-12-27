@@ -1,0 +1,73 @@
+{
+  "id": "oir-002938",
+  "slug": "0548-ibn-hasan-tabarsi-taj-mawalid",
+  "title": {
+    "canonical": "Taj Mawalid",
+    "ar": "تاج المواليد (المجموعة)"
+  },
+  "author": {
+    "canonical": "Ibn Hasan Tabarsi",
+    "ar": "الشيخ الطبرسي"
+  },
+  "aliases": [
+    "تاج المواليد"
+  ],
+  "author_death_hijri": 548,
+  "author_death_ce": 1153,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0548IbnHasanTabarsi.TajMawalid.Shia001339-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0548IbnHasanTabarsi/0548IbnHasanTabarsi.TajMawalid/0548IbnHasanTabarsi.TajMawalid.Shia001339-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0548/0548IbnHasanTabarsi.TajMawalid.Shia001339-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0548IbnHasanTabarsi/0548IbnHasanTabarsi.TajMawalid/0548IbnHasanTabarsi.TajMawalid.Shia001339-ara1",
+      "size_bytes": 83942,
+      "checksum_sha256": "c44e432063e7cabd1d943358c75882c6726ced541dc508dc48b950cd661b04cf",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "1406"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0548IbnHasanTabarsi.TajMawalid.Masaha001949-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0548IbnHasanTabarsi/0548IbnHasanTabarsi.TajMawalid/0548IbnHasanTabarsi.TajMawalid.Masaha001949-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0548/0548IbnHasanTabarsi.TajMawalid.Masaha001949-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0548IbnHasanTabarsi/0548IbnHasanTabarsi.TajMawalid/0548IbnHasanTabarsi.TajMawalid.Masaha001949-ara1",
+      "size_bytes": 99019,
+      "checksum_sha256": "b6e377e5f770258098b63e4d4db6577255668a61d0c2468d4751e842128bf947",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

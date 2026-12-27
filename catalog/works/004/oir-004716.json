@@ -1,0 +1,49 @@
+{
+  "id": "oir-004716",
+  "slug": "0773-ibn-musa-rahuni-tuhfat-masul",
+  "title": {
+    "canonical": "Tuhfat Masul",
+    "ar": "تحفة المسؤول في شرح مختصر منتهى السول"
+  },
+  "author": {
+    "canonical": "Ibn Musa Rahuni",
+    "ar": "يحيى بن موسى الرهوني"
+  },
+  "aliases": [],
+  "author_death_hijri": 773,
+  "author_death_ce": 1372,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0773IbnMusaRahuni.TuhfatMasul.Sham19Y0032193-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0773IbnMusaRahuni/0773IbnMusaRahuni.TuhfatMasul/0773IbnMusaRahuni.TuhfatMasul.Sham19Y0032193-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0773/0773IbnMusaRahuni.TuhfatMasul.Sham19Y0032193-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0773IbnMusaRahuni/0773IbnMusaRahuni.TuhfatMasul/0773IbnMusaRahuni.TuhfatMasul.Sham19Y0032193-ara1",
+      "size_bytes": 2401292,
+      "checksum_sha256": "a2038c047a15078af07916f4e582b96bbbdfd427f0effab65bd53371bf440542",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الأولى، 1422 ه - 2002 م | دار البحوث للدراسات الإسلامية وإحياء التراث - دبي، الإمارات"
+    }
+  ]
+}

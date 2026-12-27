@@ -1,0 +1,72 @@
+{
+  "id": "oir-004393",
+  "slug": "0741-khatib-tabrizi-mishkat-masabih",
+  "title": {
+    "canonical": "Mishkat Masabih",
+    "ar": "مشكاة المصابيح"
+  },
+  "author": {
+    "canonical": "Khatib Tabrizi",
+    "ar": "الخطيب التبريزي"
+  },
+  "aliases": [],
+  "author_death_hijri": 741,
+  "author_death_ce": 1341,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0741KhatibTabrizi.MishkatMasabih.JK007045-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0741KhatibTabrizi/0741KhatibTabrizi.MishkatMasabih/0741KhatibTabrizi.MishkatMasabih.JK007045-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0741/0741KhatibTabrizi.MishkatMasabih.JK007045-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0741KhatibTabrizi/0741KhatibTabrizi.MishkatMasabih/0741KhatibTabrizi.MishkatMasabih.JK007045-ara1",
+      "size_bytes": 2750460,
+      "checksum_sha256": "52cb70eec1e711d6b16cfd956edc57a387782e92f905375ca5963cf736e3b4a2",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد ناصر الدين الألباني | بيروت | 1985 | المكتب الإسلامي"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0741KhatibTabrizi.MishkatMasabih.Shamela0008360-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0741KhatibTabrizi/0741KhatibTabrizi.MishkatMasabih/0741KhatibTabrizi.MishkatMasabih.Shamela0008360-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0741/0741KhatibTabrizi.MishkatMasabih.Shamela0008360-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0741KhatibTabrizi/0741KhatibTabrizi.MishkatMasabih/0741KhatibTabrizi.MishkatMasabih.Shamela0008360-ara1",
+      "size_bytes": 2980108,
+      "checksum_sha256": "cc1e80b9332477bc5e8e2f14e1c679eafa4ba5ce92cbc88a7e1476467d6cfa40",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد ناصر الدين الألباني | المكتب الإسلامي - بيروت"
+    }
+  ]
+}

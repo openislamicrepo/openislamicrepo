@@ -1,0 +1,72 @@
+{
+  "id": "oir-002625",
+  "slug": "0489-ibn-muhammad-samani-intisar-ashab-hadith",
+  "title": {
+    "canonical": "Intisar Ashab Hadith",
+    "ar": "الانتصار لأصحاب الحديث"
+  },
+  "author": {
+    "canonical": "Ibn Muhammad Samani",
+    "ar": "أبو المظفر، منصور بن محمد بن عبد الجبار ابن أحمد المروزى السمعاني التميمي الحنفي ثم الشافعي"
+  },
+  "aliases": [],
+  "author_death_hijri": 489,
+  "author_death_ce": 1096,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0489IbnMuhammadSamcani.IntisarAshabHadith.JK000969-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0489IbnMuhammadSamcani/0489IbnMuhammadSamcani.IntisarAshabHadith/0489IbnMuhammadSamcani.IntisarAshabHadith.JK000969-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0489/0489IbnMuhammadSamcani.IntisarAshabHadith.JK000969-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0489IbnMuhammadSamcani/0489IbnMuhammadSamcani.IntisarAshabHadith/0489IbnMuhammadSamcani.IntisarAshabHadith.JK000969-ara1",
+      "size_bytes": 101376,
+      "checksum_sha256": "22ece6be3a6062f35e7698fb78328a6dfccc76a8f4fde835b58797ba53b1da75",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد بن حسين بن حسن الجيزاني | السعودية | 1417هـ - 1996م | مكتبة أضواء المنار"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0489IbnMuhammadSamcani.IntisarAshabHadith.Shamela0005727-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0489IbnMuhammadSamcani/0489IbnMuhammadSamcani.IntisarAshabHadith/0489IbnMuhammadSamcani.IntisarAshabHadith.Shamela0005727-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0489/0489IbnMuhammadSamcani.IntisarAshabHadith.Shamela0005727-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0489IbnMuhammadSamcani/0489IbnMuhammadSamcani.IntisarAshabHadith/0489IbnMuhammadSamcani.IntisarAshabHadith.Shamela0005727-ara1",
+      "size_bytes": 105144,
+      "checksum_sha256": "4e00195918f40e68a4047757a1d1cec14df62353842a64c9fcad45397128138b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد بن حسين بن حسن الجيزاني | مكتبة أضواء المنار - السعودية"
+    }
+  ]
+}

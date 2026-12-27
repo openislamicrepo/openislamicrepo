@@ -1,0 +1,49 @@
+{
+  "id": "oir-006649",
+  "slug": "1281-murtada-ansari-sawm",
+  "title": {
+    "canonical": "Sawm",
+    "ar": "كتاب الصوم ، الأول"
+  },
+  "author": {
+    "canonical": "Murtada Ansari",
+    "ar": "الشيخ الأنصاري"
+  },
+  "aliases": [],
+  "author_death_hijri": 1281,
+  "author_death_ce": 1864,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1281MurtadaAnsari.Sawm.Shia000371-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1281MurtadaAnsari/1281MurtadaAnsari.Sawm/1281MurtadaAnsari.Sawm.Shia000371-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1281/1281MurtadaAnsari.Sawm.Shia000371-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1281MurtadaAnsari/1281MurtadaAnsari.Sawm/1281MurtadaAnsari.Sawm.Shia000371-ara1",
+      "size_bytes": 440015,
+      "checksum_sha256": "8c341122901d9405ff3d635f873c9c9b0187e32929ba0ba67efd43ee91c7617c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "تحقيق : لجنة تحقيق تراث الشيخ الأعظم | محرم 1413"
+    }
+  ]
+}

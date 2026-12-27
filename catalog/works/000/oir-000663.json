@@ -1,0 +1,72 @@
+{
+  "id": "oir-000663",
+  "slug": "0273-abu-umayya-tarsusi-musnad-abd-allah-ibn-umar",
+  "title": {
+    "canonical": "Musnad Abd Allah Ibn Umar",
+    "ar": "مسند عبد الله بن عمر"
+  },
+  "author": {
+    "canonical": "Abu Umayya Tarsusi",
+    "ar": "أبو أمية محمد بن إبراهيم بن مسلم الخزاعي البغدادي ثم الطرسوسي"
+  },
+  "aliases": [],
+  "author_death_hijri": 273,
+  "author_death_ce": 886,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0273AbuUmayyaTarsusi.MusnadCabdAllahIbnCumar.JK000774-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0273AbuUmayyaTarsusi/0273AbuUmayyaTarsusi.MusnadCabdAllahIbnCumar/0273AbuUmayyaTarsusi.MusnadCabdAllahIbnCumar.JK000774-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0273/0273AbuUmayyaTarsusi.MusnadCabdAllahIbnCumar.JK000774-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0273AbuUmayyaTarsusi/0273AbuUmayyaTarsusi.MusnadCabdAllahIbnCumar/0273AbuUmayyaTarsusi.MusnadCabdAllahIbnCumar.JK000774-ara1",
+      "size_bytes": 44494,
+      "checksum_sha256": "562f30ab2845756c06781a462f461fcf8cd99f8c1bffecc4ce7b59ae6ebcded2",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أحمد راتب عرموش | بيروت | 1393 | دار النفائس"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0273AbuUmayyaTarsusi.MusnadCabdAllahIbnCumar.Shamela0013169-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0273AbuUmayyaTarsusi/0273AbuUmayyaTarsusi.MusnadCabdAllahIbnCumar/0273AbuUmayyaTarsusi.MusnadCabdAllahIbnCumar.Shamela0013169-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0273/0273AbuUmayyaTarsusi.MusnadCabdAllahIbnCumar.Shamela0013169-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0273AbuUmayyaTarsusi/0273AbuUmayyaTarsusi.MusnadCabdAllahIbnCumar/0273AbuUmayyaTarsusi.MusnadCabdAllahIbnCumar.Shamela0013169-ara1",
+      "size_bytes": 48537,
+      "checksum_sha256": "8ab05f77b56f4d40d79b50bbb791854ed2cf22d5b1f9f2b9980f5d564788f49d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أحمد راتب عرموش | دار النفائس - بيروت"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "id": "oir-004230",
+  "slug": "0728-ibn-taymiyya-majmuat-rasail-wa-masail",
+  "title": {
+    "canonical": "Majmuat Rasail Wa Masail",
+    "ar": "مجموعة الرسائل والمسائل"
+  },
+  "author": {
+    "canonical": "Taqi al-Din ibn Taymiyya",
+    "ar": "تقي الدين ابن تيمية",
+    "tr": "Takıyyüddin İbn Teymiyye"
+  },
+  "aliases": [],
+  "author_death_hijri": 728,
+  "author_death_ce": 1328,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0728IbnTaymiyya.MajmucatRasailWaMasail.Shamela0011730-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0728IbnTaymiyya/0728IbnTaymiyya.MajmucatRasailWaMasail/0728IbnTaymiyya.MajmucatRasailWaMasail.Shamela0011730-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0728/0728IbnTaymiyya.MajmucatRasailWaMasail.Shamela0011730-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0728IbnTaymiyya/0728IbnTaymiyya.MajmucatRasailWaMasail/0728IbnTaymiyya.MajmucatRasailWaMasail.Shamela0011730-ara1",
+      "size_bytes": 2210010,
+      "checksum_sha256": "ca66e00f371f7d5db3b668354883eeec0a5a6a29b500b04f94bee962aec4849a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "لجنة التراث العربي"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0728IbnTaymiyya.MajmucatRasailWaMasail.ShamAY0034371-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0728IbnTaymiyya/0728IbnTaymiyya.MajmucatRasailWaMasail/0728IbnTaymiyya.MajmucatRasailWaMasail.ShamAY0034371-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0728/0728IbnTaymiyya.MajmucatRasailWaMasail.ShamAY0034371-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0728IbnTaymiyya/0728IbnTaymiyya.MajmucatRasailWaMasail/0728IbnTaymiyya.MajmucatRasailWaMasail.ShamAY0034371-ara1",
+      "size_bytes": 2279127,
+      "checksum_sha256": "4767b0347efff5611fbaf931dfd643137dfcc3c12659db285f766e9be0f166ea",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "السيد محمد رشيد رضا - محمد الأنور أحمد البلتاجي | الطبعة الثانية 1412ه - 1992م | مكتبة وهبة - القاهرة"
+    }
+  ]
+}

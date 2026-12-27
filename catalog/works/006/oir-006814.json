@@ -1,0 +1,49 @@
+{
+  "id": "oir-006814",
+  "slug": "1315-abu-maali-kalbasi-rasail-rijaliyya",
+  "title": {
+    "canonical": "Rasail Rijaliyya",
+    "ar": "الرسائل الرجالية"
+  },
+  "author": {
+    "canonical": "Abu Maali Kalbasi",
+    "ar": "أبي المعالي محمد بن محمد ابراهيم الكلباسي"
+  },
+  "aliases": [],
+  "author_death_hijri": 1315,
+  "author_death_ce": 1897,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "rijal",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1315AbuMacaliKalbasi.RasailRijaliyya.Shia002972Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1315AbuMacaliKalbasi/1315AbuMacaliKalbasi.RasailRijaliyya/1315AbuMacaliKalbasi.RasailRijaliyya.Shia002972Vols-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1315/1315AbuMacaliKalbasi.RasailRijaliyya.Shia002972Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1315AbuMacaliKalbasi/1315AbuMacaliKalbasi.RasailRijaliyya/1315AbuMacaliKalbasi.RasailRijaliyya.Shia002972Vols-ara1.completed",
+      "size_bytes": 4045086,
+      "checksum_sha256": "ed00eeb7ec6b3090fe0ea7915acb0b4afc5c8fdbb884fe27c2e9a8ca0b3774a7",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/4770935064 | محمد حسين الدرايتي | 1422 - 1380ش"
+    }
+  ]
+}

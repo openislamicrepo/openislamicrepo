@@ -1,0 +1,47 @@
+{
+  "id": "oir-007054",
+  "slug": "1341-sayf-ibn-nasir-kharusi-jami-arkan-islam",
+  "title": {
+    "canonical": "Jami Arkan Islam",
+    "ar": "جامع أركان الإسلام للخروصي"
+  },
+  "author": {
+    "canonical": "Sayf Ibn Nasir Kharusi"
+  },
+  "aliases": [],
+  "author_death_hijri": 1341,
+  "author_death_ce": 1923,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1341SayfIbnNasirKharusi.JamicArkanIslam.ShamIbadiyya0000203-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1341SayfIbnNasirKharusi/1341SayfIbnNasirKharusi.JamicArkanIslam/1341SayfIbnNasirKharusi.JamicArkanIslam.ShamIbadiyya0000203-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1341/1341SayfIbnNasirKharusi.JamicArkanIslam.ShamIbadiyya0000203-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1341SayfIbnNasirKharusi/1341SayfIbnNasirKharusi.JamicArkanIslam/1341SayfIbnNasirKharusi.JamicArkanIslam.ShamIbadiyya0000203-ara1",
+      "size_bytes": 306083,
+      "checksum_sha256": "269d094b76c4919fc69489795be4cd5c3f7490bf9b5ffd4af7f977fa01042f52",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

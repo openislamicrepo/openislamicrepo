@@ -1,0 +1,49 @@
+{
+  "id": "oir-004100",
+  "slug": "0715-safi-hindi-faiq",
+  "title": {
+    "canonical": "Faiq",
+    "ar": "الفائق في أصول الفقه"
+  },
+  "author": {
+    "canonical": "Safi Hindi",
+    "ar": "صفي الدين محمد بن عبد الرحيم بن محمد الأرموي الهندي الشافعي"
+  },
+  "aliases": [],
+  "author_death_hijri": 715,
+  "author_death_ce": 1315,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0715SafiHindi.Faiq.Sham19Y0018281-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0715SafiHindi/0715SafiHindi.Faiq/0715SafiHindi.Faiq.Sham19Y0018281-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0715/0715SafiHindi.Faiq.Sham19Y0018281-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0715SafiHindi/0715SafiHindi.Faiq/0715SafiHindi.Faiq.Sham19Y0018281-ara1",
+      "size_bytes": 1433636,
+      "checksum_sha256": "80ca1b3869faa4a3e1a2b60a90086c9589576b49784d9d40352d3e83da8bd007",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمود نصار | الأولى، 1426 ه - 2005 م | دار الكتب العلمية، بيروت - لبنان"
+    }
+  ]
+}

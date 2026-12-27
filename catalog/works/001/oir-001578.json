@@ -1,0 +1,49 @@
+{
+  "id": "oir-001578",
+  "slug": "0378-hakim-kabir-awali-malik",
+  "title": {
+    "canonical": "Awali Malik",
+    "ar": "عوالي مالك رواية أبي أحمد الحاكم"
+  },
+  "author": {
+    "canonical": "Hakim Kabir",
+    "ar": "أبو أحمد محمد بن محمد بن أحمد بن إسحاق النيسابوري الكرابيسي المعروف بالحاكم الكبير"
+  },
+  "aliases": [],
+  "author_death_hijri": 378,
+  "author_death_ce": 988,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0378HakimKabir.CawaliMalik.Shamela0026365-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0378HakimKabir/0378HakimKabir.CawaliMalik/0378HakimKabir.CawaliMalik.Shamela0026365-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0378/0378HakimKabir.CawaliMalik.Shamela0026365-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0378HakimKabir/0378HakimKabir.CawaliMalik/0378HakimKabir.CawaliMalik.Shamela0026365-ara1",
+      "size_bytes": 152803,
+      "checksum_sha256": "d8c9f0b6753e2855c499ae61650580e9eaf8afad3e498816ea79f89761c85f3e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد الحاج الناصر | دار الغرب الإسلامي [طبع مع مجموعة من عوالي الإمام مالك]"
+    }
+  ]
+}

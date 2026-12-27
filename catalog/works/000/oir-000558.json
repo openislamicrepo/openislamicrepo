@@ -1,0 +1,73 @@
+{
+  "id": "oir-000558",
+  "slug": "0255-jahiz-radd-ala-nasara",
+  "title": {
+    "canonical": "Radd Ala Nasara",
+    "ar": "الرد على النصارى"
+  },
+  "author": {
+    "canonical": "Amr ibn Bahr al-Jahiz",
+    "ar": "عمرو بن بحر الجاحظ",
+    "tr": "Câhiz"
+  },
+  "aliases": [],
+  "author_death_hijri": 255,
+  "author_death_ce": 869,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0255Jahiz.RaddCalaNasara.Shamela0010428BK29-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0255Jahiz/0255Jahiz.RaddCalaNasara/0255Jahiz.RaddCalaNasara.Shamela0010428BK29-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0255/0255Jahiz.RaddCalaNasara.Shamela0010428BK29-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0255Jahiz/0255Jahiz.RaddCalaNasara/0255Jahiz.RaddCalaNasara.Shamela0010428BK29-ara1.mARkdown",
+      "size_bytes": 75023,
+      "checksum_sha256": "da5262f155fb1fb584df2b1f22b153778fe7d713af8f6489f8b9bfa6f427591a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/14187964 | عبد السلام محمد هارون | 1384 ه - 1964 م | مكتبة الخانجي، القاهرة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0255Jahiz.RaddCalaNasara.Shamela0037716-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0255Jahiz/0255Jahiz.RaddCalaNasara/0255Jahiz.RaddCalaNasara.Shamela0037716-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0255/0255Jahiz.RaddCalaNasara.Shamela0037716-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0255Jahiz/0255Jahiz.RaddCalaNasara/0255Jahiz.RaddCalaNasara.Shamela0037716-ara1.completed",
+      "size_bytes": 74767,
+      "checksum_sha256": "6d59217ef7f5edee6285717acc3fb7290c9bc7622948137b100aaab1b182d5e9",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/4771206561 | د / محمد عبد الله الشرقاوي | دار الجيل - بيروت"
+    }
+  ]
+}

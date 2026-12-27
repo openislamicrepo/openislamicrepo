@@ -1,0 +1,48 @@
+{
+  "id": "oir-006769",
+  "slug": "1305-ali-ba-sabrin-ithmid-aynayn",
+  "title": {
+    "canonical": "Ithmid Aynayn",
+    "ar": "كتاب إثمد العينين في بعض اختلاف الشيخين ابن حجر الهيتمي والشمس الرملي"
+  },
+  "author": {
+    "canonical": "Ali Ba Sabrin",
+    "ar": "علي باصبرين"
+  },
+  "aliases": [],
+  "author_death_hijri": 1305,
+  "author_death_ce": 1888,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "science",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1305CaliBaSabrin.IthmidCaynayn.ShamAY0037366-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1305CaliBaSabrin/1305CaliBaSabrin.IthmidCaynayn/1305CaliBaSabrin.IthmidCaynayn.ShamAY0037366-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1305/1305CaliBaSabrin.IthmidCaynayn.ShamAY0037366-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1305CaliBaSabrin/1305CaliBaSabrin.IthmidCaynayn/1305CaliBaSabrin.IthmidCaynayn.ShamAY0037366-ara1",
+      "size_bytes": 234614,
+      "checksum_sha256": "0ab69ee25117fd7280c8f9b4449c3d2f18ffa57f0bf493c3acc411e5718bd058",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

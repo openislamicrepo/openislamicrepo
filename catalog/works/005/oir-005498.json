@@ -1,0 +1,74 @@
+{
+  "id": "oir-005498",
+  "slug": "0911-suyuti-asrar-kawn",
+  "title": {
+    "canonical": "Asrar Kawn",
+    "ar": "أسرار الكون"
+  },
+  "author": {
+    "canonical": "Jalal al-Din al-Suyuti",
+    "ar": "جلال الدين السيوطي",
+    "tr": "Celâleddin es-Süyûtî"
+  },
+  "aliases": [
+    "أسرار الكون = الهيئة السنية في الهيئة السنية"
+  ],
+  "author_death_hijri": 911,
+  "author_death_ce": 1505,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0911Suyuti.AsrarKawn.JK010248-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0911Suyuti/0911Suyuti.AsrarKawn/0911Suyuti.AsrarKawn.JK010248-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0911/0911Suyuti.AsrarKawn.JK010248-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0911Suyuti/0911Suyuti.AsrarKawn/0911Suyuti.AsrarKawn.JK010248-ara1",
+      "size_bytes": 84646,
+      "checksum_sha256": "61a47ba85f311c25a144c3f36a0e9c6a1bc7b21dbdb691075f697a3a3f9d44b6",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0911Suyuti.AsrarKawn.Shamela0000209-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0911Suyuti/0911Suyuti.AsrarKawn/0911Suyuti.AsrarKawn.Shamela0000209-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0911/0911Suyuti.AsrarKawn.Shamela0000209-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0911Suyuti/0911Suyuti.AsrarKawn/0911Suyuti.AsrarKawn.Shamela0000209-ara1",
+      "size_bytes": 86715,
+      "checksum_sha256": "ae0a01ff17e4a4cd2be8278be211868d2fc2afa1754651ad8aeea948eaae7b3a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دار الكتب العلمية، بيروت - لبنان"
+    }
+  ]
+}

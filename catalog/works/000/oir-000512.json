@@ -1,0 +1,71 @@
+{
+  "id": "oir-000512",
+  "slug": "0250-thabit-ibn-abi-thabit-farq",
+  "title": {
+    "canonical": "Farq",
+    "ar": "الفرق"
+  },
+  "author": {
+    "canonical": "Thabit ibn Abi Thabit",
+    "ar": "ثابت بن أبي ثابت"
+  },
+  "aliases": [],
+  "author_death_hijri": 250,
+  "author_death_ce": 864,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0250ThabitIbnAbiThabit.Farq.Shamela0007055-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0250ThabitIbnAbiThabit/0250ThabitIbnAbiThabit.Farq/0250ThabitIbnAbiThabit.Farq.Shamela0007055-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0250/0250ThabitIbnAbiThabit.Farq.Shamela0007055-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0250ThabitIbnAbiThabit/0250ThabitIbnAbiThabit.Farq/0250ThabitIbnAbiThabit.Farq.Shamela0007055-ara1",
+      "size_bytes": 120014,
+      "checksum_sha256": "cb718d823bdcef6d681726e92c86a5b0bd178087e89c82835e6fba43f111199c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "حاتم الضامن | مؤسسة الرسالة، بيروت - لبنان"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0250ThabitIbnAbiThabit.Farq.JK006963-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0250ThabitIbnAbiThabit/0250ThabitIbnAbiThabit.Farq/0250ThabitIbnAbiThabit.Farq.JK006963-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0250/0250ThabitIbnAbiThabit.Farq.JK006963-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0250ThabitIbnAbiThabit/0250ThabitIbnAbiThabit.Farq/0250ThabitIbnAbiThabit.Farq.JK006963-ara1",
+      "size_bytes": 183789,
+      "checksum_sha256": "ec6d5e054612706892480e1cf64266685ef39402f20b85758ca3e522ded38959",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

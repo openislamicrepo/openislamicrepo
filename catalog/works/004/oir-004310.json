@@ -1,0 +1,48 @@
+{
+  "id": "oir-004310",
+  "slug": "0729-abu-nun-dabusi-mujam",
+  "title": {
+    "canonical": "Mujam",
+    "ar": "الأول من معجم الشيخ أبي النون يونس بن إبراهيم الدبوسي"
+  },
+  "author": {
+    "canonical": "Abu Nun Dabusi",
+    "ar": "أبو النون يونس بن إبراهيم الدبوسي الكناني العسقلاني المصري"
+  },
+  "aliases": [],
+  "author_death_hijri": 729,
+  "author_death_ce": 1329,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "lexicography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0729AbuNunDabusi.Mucjam.ShamAY0032838-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0729AbuNunDabusi/0729AbuNunDabusi.Mucjam/0729AbuNunDabusi.Mucjam.ShamAY0032838-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0729/0729AbuNunDabusi.Mucjam.ShamAY0032838-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0729AbuNunDabusi/0729AbuNunDabusi.Mucjam/0729AbuNunDabusi.Mucjam.ShamAY0032838-ara1",
+      "size_bytes": 72292,
+      "checksum_sha256": "661ec126e48d18789d3b64c98a0f20d7c43c061b7254c3e9db05c76c7b0d413b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

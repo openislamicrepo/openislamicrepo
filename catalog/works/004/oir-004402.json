@@ -1,0 +1,74 @@
+{
+  "id": "oir-004402",
+  "slug": "0743-fakhr-din-zaylai-tabyin-haqaiq",
+  "title": {
+    "canonical": "Tabyin Haqaiq",
+    "ar": "تبين الحقائق شرح كنز الدقائق"
+  },
+  "author": {
+    "canonical": "Fakhr Din Zaylai",
+    "ar": "الزيلعي الحنفي"
+  },
+  "aliases": [
+    "تبيين الحقائق شرح كنز الدقائق وحاشية الشلبي"
+  ],
+  "author_death_hijri": 743,
+  "author_death_ce": 1342,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0743FakhrDinZaylaci.TabyinHaqaiq.JK005200-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0743FakhrDinZaylaci/0743FakhrDinZaylaci.TabyinHaqaiq/0743FakhrDinZaylaci.TabyinHaqaiq.JK005200-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0743/0743FakhrDinZaylaci.TabyinHaqaiq.JK005200-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0743FakhrDinZaylaci/0743FakhrDinZaylaci.TabyinHaqaiq/0743FakhrDinZaylaci.TabyinHaqaiq.JK005200-ara1",
+      "size_bytes": 8585508,
+      "checksum_sha256": "7570bc0065cc24faaf3275bcc96ac73d52a00b64403b22cfbdb35a5bf8e40439",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "القاهرة. | 1313هـ. | دار الكتب الإسلامي."
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0743FakhrDinZaylaci.TabyinHaqaiq.Shamela0023023BK1-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0743FakhrDinZaylaci/0743FakhrDinZaylaci.TabyinHaqaiq/0743FakhrDinZaylaci.TabyinHaqaiq.Shamela0023023BK1-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0743/0743FakhrDinZaylaci.TabyinHaqaiq.Shamela0023023BK1-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0743FakhrDinZaylaci/0743FakhrDinZaylaci.TabyinHaqaiq/0743FakhrDinZaylaci.TabyinHaqaiq.Shamela0023023BK1-ara1",
+      "size_bytes": 8610405,
+      "checksum_sha256": "14a3ab5f14bd569e939e4a22af6dc8eb09bfe841d18331c4a5d7f8e457556a4b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "المطبعة الكبرى الأميرية - بولاق، القاهرة"
+    }
+  ]
+}

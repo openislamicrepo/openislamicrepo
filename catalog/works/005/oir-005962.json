@@ -1,0 +1,72 @@
+{
+  "id": "oir-005962",
+  "slug": "1023-muhammad-amin-astarabadi-fawaid-madaniyya",
+  "title": {
+    "canonical": "Fawaid Madaniyya",
+    "ar": "الفوائد المدنية والشواهد المكية"
+  },
+  "author": {
+    "canonical": "Muhammad Amin Astarabadi",
+    "ar": "محمّد أمين الإسترابادي"
+  },
+  "aliases": [],
+  "author_death_hijri": 1023,
+  "author_death_ce": 1614,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1023MuhammadAminAstarabadi.FawaidMadaniyya.Shia002759BK1-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1023MuhammadAminAstarabadi/1023MuhammadAminAstarabadi.FawaidMadaniyya/1023MuhammadAminAstarabadi.FawaidMadaniyya.Shia002759BK1-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1023/1023MuhammadAminAstarabadi.FawaidMadaniyya.Shia002759BK1-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1023MuhammadAminAstarabadi/1023MuhammadAminAstarabadi.FawaidMadaniyya/1023MuhammadAminAstarabadi.FawaidMadaniyya.Shia002759BK1-ara1",
+      "size_bytes": 1172962,
+      "checksum_sha256": "2b6c845167512251b8b87b9852714e7fbbcb7d1be9d299b705b38d623e8bbdfd",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الشيخ رحمة الله الرحمتي الأراكي | منتصف شعبان المعظم 1424"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1023MuhammadAminAstarabadi.FawaidMadaniyya.Rafed0001325-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1023MuhammadAminAstarabadi/1023MuhammadAminAstarabadi.FawaidMadaniyya/1023MuhammadAminAstarabadi.FawaidMadaniyya.Rafed0001325-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1023/1023MuhammadAminAstarabadi.FawaidMadaniyya.Rafed0001325-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1023MuhammadAminAstarabadi/1023MuhammadAminAstarabadi.FawaidMadaniyya/1023MuhammadAminAstarabadi.FawaidMadaniyya.Rafed0001325-ara1",
+      "size_bytes": 1756195,
+      "checksum_sha256": "9b3b6145a5b646830edaecf5e6b70f18774ad6e8759191c12bd18bea55338046",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الشيخ رحمة الله رحمتي الأراكي | 1 | مؤسسة النشر الإسلامي"
+    }
+  ]
+}

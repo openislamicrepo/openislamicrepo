@@ -1,0 +1,74 @@
+{
+  "id": "oir-001792",
+  "slug": "0395-ibn-manda-muhammad-risala-fi-fadl-akhbar",
+  "title": {
+    "canonical": "Risala Fi Fadl Akhbar",
+    "ar": "شروط الأئمة ( فضل الأخبار )"
+  },
+  "author": {
+    "canonical": "Ibn Manda Muhammad",
+    "ar": "أبو عبد الله محمد بن إسحاق بن محمد بن يحيى بن منده العبدي"
+  },
+  "aliases": [
+    "رسالة في فضل الأخبار وشرح مذاهب أهل الآثار وحقيقة السنن"
+  ],
+  "author_death_hijri": 395,
+  "author_death_ce": 1005,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0395IbnMandaMuhammad.RisalaFiFadlAkhbar.JK000714-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0395IbnMandaMuhammad/0395IbnMandaMuhammad.RisalaFiFadlAkhbar/0395IbnMandaMuhammad.RisalaFiFadlAkhbar.JK000714-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0395/0395IbnMandaMuhammad.RisalaFiFadlAkhbar.JK000714-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0395IbnMandaMuhammad/0395IbnMandaMuhammad.RisalaFiFadlAkhbar/0395IbnMandaMuhammad.RisalaFiFadlAkhbar.JK000714-ara1",
+      "size_bytes": 61078,
+      "checksum_sha256": "b2760855025709f9bb223b8e8732ca0537694e44cb5e291f9925e96b737094df",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الرحمن عبد الجبار الفريوائي | الرياض | 1414 | دار المسلم"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0395IbnMandaMuhammad.RisalaFiFadlAkhbar.Shamela0006015-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0395IbnMandaMuhammad/0395IbnMandaMuhammad.RisalaFiFadlAkhbar/0395IbnMandaMuhammad.RisalaFiFadlAkhbar.Shamela0006015-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0395/0395IbnMandaMuhammad.RisalaFiFadlAkhbar.Shamela0006015-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0395IbnMandaMuhammad/0395IbnMandaMuhammad.RisalaFiFadlAkhbar/0395IbnMandaMuhammad.RisalaFiFadlAkhbar.Shamela0006015-ara1",
+      "size_bytes": 61414,
+      "checksum_sha256": "adb4330e4356ffa36bdcef8401d24de4c286b507cd2f09f99328674c62bbad8f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الرحمن عبد الجبار الفريوائي | دار المسلم - الرياض"
+    }
+  ]
+}

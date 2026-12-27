@@ -1,0 +1,98 @@
+{
+  "id": "oir-002709",
+  "slug": "0505-ghazali-majmuat-rasail",
+  "title": {
+    "canonical": "Majmuat Rasail",
+    "ar": "مجموعة رسائل الإمام الغزالي"
+  },
+  "author": {
+    "canonical": "Abu Hamid al-Ghazali",
+    "ar": "أبو حامد الغزالي",
+    "tr": "İmam Gazzâlî"
+  },
+  "aliases": [
+    "محك النظر"
+  ],
+  "author_death_hijri": 505,
+  "author_death_ce": 1111,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0505Ghazali.MajmucatRasail.ShamAY0034797-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0505Ghazali/0505Ghazali.MajmucatRasail/0505Ghazali.MajmucatRasail.ShamAY0034797-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0505/0505Ghazali.MajmucatRasail.ShamAY0034797-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0505Ghazali/0505Ghazali.MajmucatRasail/0505Ghazali.MajmucatRasail.ShamAY0034797-ara1",
+      "size_bytes": 2324076,
+      "checksum_sha256": "7f9d40435a1db70ceebce92a06b0f69405f3460f6679741ae6f90655e920bfb0",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الأولى / 1416 ه | دار الفكر - بيروت"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0505Ghazali.MajmucatRasail.Rafed0003457-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0505Ghazali/0505Ghazali.MajmucatRasail/0505Ghazali.MajmucatRasail.Rafed0003457-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0505/0505Ghazali.MajmucatRasail.Rafed0003457-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0505Ghazali/0505Ghazali.MajmucatRasail/0505Ghazali.MajmucatRasail.Rafed0003457-ara1",
+      "size_bytes": 2358013,
+      "checksum_sha256": "285b88b4d297d2d9d8d5f0f409ba7fb2955e50adb1081a5f146d555d5747b3e3",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "1 | دار الفكر"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0505Ghazali.MajmucatRasail.ShamAY0034794-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0505Ghazali/0505Ghazali.MajmucatRasail/0505Ghazali.MajmucatRasail.ShamAY0034794-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0505/0505Ghazali.MajmucatRasail.ShamAY0034794-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0505Ghazali/0505Ghazali.MajmucatRasail/0505Ghazali.MajmucatRasail.ShamAY0034794-ara1",
+      "size_bytes": 402675,
+      "checksum_sha256": "3b7c1c6641dc6010e17f9c4526a81efbaadd5aac8e30c5635230b4b312a464d8",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الأولى - 1994 م | دار الفكر - بيروت"
+    }
+  ]
+}

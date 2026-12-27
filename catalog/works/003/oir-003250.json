@@ -1,0 +1,49 @@
+{
+  "id": "oir-003250",
+  "slug": "0597-ibn-jawzi-dar-lawm",
+  "title": {
+    "canonical": "Dar Lawm",
+    "ar": "درء اللوم والضيم في صوم يوم الغيم"
+  },
+  "author": {
+    "canonical": "Ibn al-Jawzi",
+    "ar": "ابن الجوزي"
+  },
+  "aliases": [],
+  "author_death_hijri": 597,
+  "author_death_ce": 1201,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0597IbnJawzi.DarLawm.ShamAY0034332-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0597IbnJawzi/0597IbnJawzi.DarLawm/0597IbnJawzi.DarLawm.ShamAY0034332-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0597/0597IbnJawzi.DarLawm.ShamAY0034332-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0597IbnJawzi/0597IbnJawzi.DarLawm/0597IbnJawzi.DarLawm.ShamAY0034332-ara1",
+      "size_bytes": 119175,
+      "checksum_sha256": "25b8afedade54709c3a1cf63e55d747f53a0f1fe8ae11b4874953a9f6f542485",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "جاسم بن سليمان الفهيد الدوسري | الأولى 1415 ه - 1994 م | دار البشائر الإسلامية"
+    }
+  ]
+}

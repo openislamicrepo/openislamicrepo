@@ -1,0 +1,74 @@
+{
+  "id": "oir-002691",
+  "slug": "0502-ibn-ali-tabrizi-shaybani-diwan-hamasa",
+  "title": {
+    "canonical": "Diwan Hamasa",
+    "ar": "ديوان الحماسة"
+  },
+  "author": {
+    "canonical": "Ibn Ali Tabrizi Shaybani",
+    "ar": "يحيى بن علي بن محمد الشيباني التبريزي، أبو زكريا"
+  },
+  "aliases": [
+    "شرح ديوان الحماسة (ديوان الحماسة: اختاره أبو تمام حبيب بن أوس ت 231 هـ)"
+  ],
+  "author_death_hijri": 502,
+  "author_death_ce": 1109,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0502IbnCaliTabriziShaybani.DiwanHamasa.JK001099-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0502IbnCaliTabriziShaybani/0502IbnCaliTabriziShaybani.DiwanHamasa/0502IbnCaliTabriziShaybani.DiwanHamasa.JK001099-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0502/0502IbnCaliTabriziShaybani.DiwanHamasa.JK001099-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0502IbnCaliTabriziShaybani/0502IbnCaliTabriziShaybani.DiwanHamasa/0502IbnCaliTabriziShaybani.DiwanHamasa.JK001099-ara1",
+      "size_bytes": 1963223,
+      "checksum_sha256": "af5cb02f2e9809cee14ca34a37668214d80faf5445dbd031c7fabdbb4e13e213",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "بيروت | دار القلم"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0502IbnCaliTabriziShaybani.DiwanHamasa.Shamela0006907-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0502IbnCaliTabriziShaybani/0502IbnCaliTabriziShaybani.DiwanHamasa/0502IbnCaliTabriziShaybani.DiwanHamasa.Shamela0006907-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0502/0502IbnCaliTabriziShaybani.DiwanHamasa.Shamela0006907-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0502IbnCaliTabriziShaybani/0502IbnCaliTabriziShaybani.DiwanHamasa/0502IbnCaliTabriziShaybani.DiwanHamasa.Shamela0006907-ara1",
+      "size_bytes": 1984380,
+      "checksum_sha256": "76ffbba32fe51aeab4e535d87a9dbb5ac23af5a34d921f07cd3699f421dbe449",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دار القلم - بيروت"
+    }
+  ]
+}

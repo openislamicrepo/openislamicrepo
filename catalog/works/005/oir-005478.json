@@ -1,0 +1,73 @@
+{
+  "id": "oir-005478",
+  "slug": "0910-ibn-abi-jumhur-ahsai-aqtab-fiqhiyya",
+  "title": {
+    "canonical": "Aqtab Fiqhiyya",
+    "ar": "الأقطاب الفقهية على مذهب الإمامية"
+  },
+  "author": {
+    "canonical": "Muhammad ibn Ali Ibn Abi Jumhur al-Ahsai",
+    "ar": "محمد بن علي ابن أبي جمهور الأحسائي"
+  },
+  "aliases": [
+    "الأقطاب الفقهية"
+  ],
+  "author_death_hijri": 910,
+  "author_death_ce": 1504,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0910IbnAbiJumhurAhsai.AqtabFiqhiyya.Masaha001055-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0910IbnAbiJumhurAhsai/0910IbnAbiJumhurAhsai.AqtabFiqhiyya/0910IbnAbiJumhurAhsai.AqtabFiqhiyya.Masaha001055-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0910/0910IbnAbiJumhurAhsai.AqtabFiqhiyya.Masaha001055-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0910IbnAbiJumhurAhsai/0910IbnAbiJumhurAhsai.AqtabFiqhiyya/0910IbnAbiJumhurAhsai.AqtabFiqhiyya.Masaha001055-ara1",
+      "size_bytes": 314098,
+      "checksum_sha256": "432cc60a3c38fc92de3ac6e0e046705775fbbe55279eb7b9089564284dcbd84b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0910IbnAbiJumhurAhsai.AqtabFiqhiyya.Shia000132-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0910IbnAbiJumhurAhsai/0910IbnAbiJumhurAhsai.AqtabFiqhiyya/0910IbnAbiJumhurAhsai.AqtabFiqhiyya.Shia000132-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0910/0910IbnAbiJumhurAhsai.AqtabFiqhiyya.Shia000132-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0910IbnAbiJumhurAhsai/0910IbnAbiJumhurAhsai.AqtabFiqhiyya/0910IbnAbiJumhurAhsai.AqtabFiqhiyya.Shia000132-ara1",
+      "size_bytes": 365904,
+      "checksum_sha256": "ca216182664c179ac56ebd286e8d8e9d6564315a2018a5971a1804516ff1ccdb",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "تحقيق : الشيخ محمد الحسون / إشراف : السيد محمود المرعشي | 1410"
+    }
+  ]
+}

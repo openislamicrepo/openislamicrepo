@@ -1,0 +1,71 @@
+{
+  "id": "oir-002087",
+  "slug": "0428-ibn-sina-shifa-mantiq",
+  "title": {
+    "canonical": "Shifa Mantiq",
+    "ar": "المنطق"
+  },
+  "author": {
+    "canonical": "Abu Ali ibn Sina",
+    "ar": "أبو علي ابن سينا",
+    "tr": "İbn Sînâ"
+  },
+  "aliases": [],
+  "author_death_hijri": 428,
+  "author_death_ce": 1037,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "philosophy",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0428IbnSina.ShifaMantiq.JK010704-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0428IbnSina/0428IbnSina.ShifaMantiq/0428IbnSina.ShifaMantiq.JK010704-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0428/0428IbnSina.ShifaMantiq.JK010704-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0428IbnSina/0428IbnSina.ShifaMantiq/0428IbnSina.ShifaMantiq.JK010704-ara1.completed",
+      "size_bytes": 4265395,
+      "checksum_sha256": "79adac884e299bca51ed1568f793d78f29e7ce094bbc01145f7a35a7180bd900",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0428IbnSina.ShifaMantiq.ShamAY0035934-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0428IbnSina/0428IbnSina.ShifaMantiq/0428IbnSina.ShifaMantiq.ShamAY0035934-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0428/0428IbnSina.ShifaMantiq.ShamAY0035934-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0428IbnSina/0428IbnSina.ShifaMantiq/0428IbnSina.ShifaMantiq.ShamAY0035934-ara1",
+      "size_bytes": 4276721,
+      "checksum_sha256": "dbb06211d6b5a8bd096b1acdca97c02eb80ed963f4a75644b665acec0102411d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

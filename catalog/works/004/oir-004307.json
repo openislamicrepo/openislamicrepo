@@ -1,0 +1,75 @@
+{
+  "id": "oir-004307",
+  "slug": "0728-ibn-taymiyya-wasiyya-sughra",
+  "title": {
+    "canonical": "Wasiyya Sughra",
+    "ar": "الوصية الجامعة لخير الدنيا والآخرة = الوصية الصغرى"
+  },
+  "author": {
+    "canonical": "Taqi al-Din ibn Taymiyya",
+    "ar": "تقي الدين ابن تيمية",
+    "tr": "Takıyyüddin İbn Teymiyye"
+  },
+  "aliases": [
+    "وصية شيخ الإسلام ابن تيمية إلى أبي القاسم السبتي، الشهيرة بالوصية الصغرى"
+  ],
+  "author_death_hijri": 728,
+  "author_death_ce": 1328,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0728IbnTaymiyya.WasiyyaSughra.ShamAY0034367-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0728IbnTaymiyya/0728IbnTaymiyya.WasiyyaSughra/0728IbnTaymiyya.WasiyyaSughra.ShamAY0034367-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0728/0728IbnTaymiyya.WasiyyaSughra.ShamAY0034367-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0728IbnTaymiyya/0728IbnTaymiyya.WasiyyaSughra/0728IbnTaymiyya.WasiyyaSughra.ShamAY0034367-ara1",
+      "size_bytes": 31141,
+      "checksum_sha256": "52ccf835c2e02f1ce82b0f5b68454a273dc67b573344c3c61158a7d256c1720d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الثالثة، 1410ه = 1990م | دار البشائر الإسلامية - بيروت"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0728IbnTaymiyya.WasiyyaSughra.ShamAY0034399-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0728IbnTaymiyya/0728IbnTaymiyya.WasiyyaSughra/0728IbnTaymiyya.WasiyyaSughra.ShamAY0034399-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0728/0728IbnTaymiyya.WasiyyaSughra.ShamAY0034399-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0728IbnTaymiyya/0728IbnTaymiyya.WasiyyaSughra/0728IbnTaymiyya.WasiyyaSughra.ShamAY0034399-ara1",
+      "size_bytes": 31228,
+      "checksum_sha256": "fc25ea81b3b20cd5078c9bb1cbbdd65f2c4a5b8c273e5031d504a97b2bdcee50",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. أبو عبد الرحمن عبد المجيد بن جمعة | الأولى لدار الفضيلة، 1434 - 2013م | دار الفضيلة للنشر والتوزيع - الجزائر"
+    }
+  ]
+}

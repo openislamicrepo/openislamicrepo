@@ -1,0 +1,49 @@
+{
+  "id": "oir-000796",
+  "slug": "0282-ibn-harb-askari-musnad-abi-hurayra",
+  "title": {
+    "canonical": "Musnad Abi Hurayra",
+    "ar": "الجزء الثاني من مسند أبي هريرة رضي الله عنه"
+  },
+  "author": {
+    "canonical": "Ibn Harb Askari",
+    "ar": "أبو إسحاق إبراهيم بن حرب العسكري، السمسار"
+  },
+  "aliases": [],
+  "author_death_hijri": 282,
+  "author_death_ce": 895,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0282IbnHarbCaskari.MusnadAbiHurayra.Shamela0026592-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0282IbnHarbCaskari/0282IbnHarbCaskari.MusnadAbiHurayra/0282IbnHarbCaskari.MusnadAbiHurayra.Shamela0026592-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0282/0282IbnHarbCaskari.MusnadAbiHurayra.Shamela0026592-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0282IbnHarbCaskari/0282IbnHarbCaskari.MusnadAbiHurayra/0282IbnHarbCaskari.MusnadAbiHurayra.Shamela0026592-ara1",
+      "size_bytes": 45522,
+      "checksum_sha256": "e738c04746b34b338b2a5c19fa5519076836f1a4bc1a6eb06a5511c7999dc5a6",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عامر حسن صبري | دار البشائر الإسلامية [ضمن سلسلة الأجزاء والكتب الحديثية 38]"
+    }
+  ]
+}

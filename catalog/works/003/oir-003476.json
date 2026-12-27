@@ -1,0 +1,73 @@
+{
+  "id": "oir-003476",
+  "slug": "0620-ibn-qudama-maqdisi-hikayat-munazara",
+  "title": {
+    "canonical": "Hikayat Munazara",
+    "ar": "حكاية المناظرة في القرآن مع بعض أهل البدعة"
+  },
+  "author": {
+    "canonical": "Muwaffaq al-Din ibn Qudama al-Maqdisi",
+    "ar": "موفق الدين ابن قدامة المقدسي",
+    "tr": "Muvaffakuddin İbn Kudâme"
+  },
+  "aliases": [],
+  "author_death_hijri": 620,
+  "author_death_ce": 1223,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "ulum-al-quran",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0620IbnQudamaMaqdisi.HikayatMunazara.JK000328-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0620IbnQudamaMaqdisi/0620IbnQudamaMaqdisi.HikayatMunazara/0620IbnQudamaMaqdisi.HikayatMunazara.JK000328-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0620/0620IbnQudamaMaqdisi.HikayatMunazara.JK000328-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0620IbnQudamaMaqdisi/0620IbnQudamaMaqdisi.HikayatMunazara/0620IbnQudamaMaqdisi.HikayatMunazara.JK000328-ara1",
+      "size_bytes": 58302,
+      "checksum_sha256": "60bfaf92c33e075612fb6410ba167cb0fed3df318a7cf851e05bb01974e4bb5c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الله يوسف الجديع | الرياض | 1409 | مكتبة الرشد"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0620IbnQudamaMaqdisi.HikayatMunazara.Shamela0005554-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0620IbnQudamaMaqdisi/0620IbnQudamaMaqdisi.HikayatMunazara/0620IbnQudamaMaqdisi.HikayatMunazara.Shamela0005554-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0620/0620IbnQudamaMaqdisi.HikayatMunazara.Shamela0005554-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0620IbnQudamaMaqdisi/0620IbnQudamaMaqdisi.HikayatMunazara/0620IbnQudamaMaqdisi.HikayatMunazara.Shamela0005554-ara1",
+      "size_bytes": 57750,
+      "checksum_sha256": "fb16d1334ea10626f5f7bc150c9712b7151bb9ff5e50fae04694a3b2ba3e456d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الله يوسف الجديع | مكتبة الرشد - الرياض"
+    }
+  ]
+}

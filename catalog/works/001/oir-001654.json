@@ -1,0 +1,71 @@
+{
+  "id": "oir-001654",
+  "slug": "0384-ibn-imran-marzubani-mujam-shuara",
+  "title": {
+    "canonical": "Mujam Shuara",
+    "ar": "معجم الشعراء"
+  },
+  "author": {
+    "canonical": "Ibn Imran Marzubani",
+    "ar": "أبو عبيد الله بن محمد بن عمران بن موسى المرزباني"
+  },
+  "aliases": [],
+  "author_death_hijri": 384,
+  "author_death_ce": 994,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0384IbnCimranMarzubani.MucjamShucara.Shamela0026552-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0384IbnCimranMarzubani/0384IbnCimranMarzubani.MucjamShucara/0384IbnCimranMarzubani.MucjamShucara.Shamela0026552-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0384/0384IbnCimranMarzubani.MucjamShucara.Shamela0026552-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0384IbnCimranMarzubani/0384IbnCimranMarzubani.MucjamShucara/0384IbnCimranMarzubani.MucjamShucara.Shamela0026552-ara1.completed",
+      "size_bytes": 826091,
+      "checksum_sha256": "90472412e7998e735af05e8dde3f52e15cd5431afb34d4114f79e452850b0536",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/235998249 | مكتبة القدسي، دار الكتب العلمية، بيروت - لبنان"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0384IbnCimranMarzubani.MucjamShucara.JK010275-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0384IbnCimranMarzubani/0384IbnCimranMarzubani.MucjamShucara/0384IbnCimranMarzubani.MucjamShucara.JK010275-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0384/0384IbnCimranMarzubani.MucjamShucara.JK010275-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0384IbnCimranMarzubani/0384IbnCimranMarzubani.MucjamShucara/0384IbnCimranMarzubani.MucjamShucara.JK010275-ara1",
+      "size_bytes": 817906,
+      "checksum_sha256": "38c841d106c3c71776c58ffc987c7728359ddf7c19fc073639790c54509773b1",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

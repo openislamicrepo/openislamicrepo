@@ -1,0 +1,72 @@
+{
+  "id": "oir-003291",
+  "slug": "0597-ibn-jawzi-tahqiq-fi-ahadith-khilaf",
+  "title": {
+    "canonical": "Tahqiq Fi Ahadith Khilaf",
+    "ar": "التحقيق في أحاديث الخلاف"
+  },
+  "author": {
+    "canonical": "Ibn al-Jawzi",
+    "ar": "ابن الجوزي"
+  },
+  "aliases": [],
+  "author_death_hijri": 597,
+  "author_death_ce": 1201,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0597IbnJawzi.TahqiqFiAhadithKhilaf.JK000221-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0597IbnJawzi/0597IbnJawzi.TahqiqFiAhadithKhilaf/0597IbnJawzi.TahqiqFiAhadithKhilaf.JK000221-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0597/0597IbnJawzi.TahqiqFiAhadithKhilaf.JK000221-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0597IbnJawzi/0597IbnJawzi.TahqiqFiAhadithKhilaf/0597IbnJawzi.TahqiqFiAhadithKhilaf.JK000221-ara1",
+      "size_bytes": 1916491,
+      "checksum_sha256": "bb954b85695ca0d665052e72bffdc45c790ccf406b07af83fa696ee83a24214f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مسعد عبد الحميد محمد السعدني | بيروت | 1415 | دار الكتب العلمية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0597IbnJawzi.TahqiqFiAhadithKhilaf.Shamela0005907-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0597IbnJawzi/0597IbnJawzi.TahqiqFiAhadithKhilaf/0597IbnJawzi.TahqiqFiAhadithKhilaf.Shamela0005907-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0597/0597IbnJawzi.TahqiqFiAhadithKhilaf.Shamela0005907-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0597IbnJawzi/0597IbnJawzi.TahqiqFiAhadithKhilaf/0597IbnJawzi.TahqiqFiAhadithKhilaf.Shamela0005907-ara1",
+      "size_bytes": 1937710,
+      "checksum_sha256": "a1ab209f13ae8da51e3d20eb078e418fbdd4d727ab077421cf4fdc7d9c3870b3",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مسعد عبد الحميد محمد السعدني | دار الكتب العلمية - بيروت"
+    }
+  ]
+}

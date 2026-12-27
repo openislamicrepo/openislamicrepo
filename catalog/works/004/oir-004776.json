@@ -1,0 +1,49 @@
+{
+  "id": "oir-004776",
+  "slug": "0782-ibn-sallar-tabaqat-qurra",
+  "title": {
+    "canonical": "Tabaqat Qurra",
+    "ar": "طبقات القراء السبعة وذكر مناقبهم وقراءاتهم"
+  },
+  "author": {
+    "canonical": "Ibn Sallar",
+    "ar": "عبد الوهاب بن يوسف بن إبراهيم، ابن السلار الشافعي"
+  },
+  "aliases": [],
+  "author_death_hijri": 782,
+  "author_death_ce": 1380,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0782IbnSallar.TabaqatQurra.Shamela0030067-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0782IbnSallar/0782IbnSallar.TabaqatQurra/0782IbnSallar.TabaqatQurra.Shamela0030067-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0782/0782IbnSallar.TabaqatQurra.Shamela0030067-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0782IbnSallar/0782IbnSallar.TabaqatQurra/0782IbnSallar.TabaqatQurra.Shamela0030067-ara1.completed",
+      "size_bytes": 377165,
+      "checksum_sha256": "f0c181a71fa1c8e72059ea30e669835edf39d80be4637d825beb0b9ebd823421",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/57075937 | أحمد محمد عزوز | المكتبة العصرية - صيدا بيروت"
+    }
+  ]
+}

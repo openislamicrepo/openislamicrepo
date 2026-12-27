@@ -1,0 +1,74 @@
+{
+  "id": "oir-000856",
+  "slug": "0292-ibn-ali-marwazi-musnad-abi-bakr",
+  "title": {
+    "canonical": "Musnad Abi Bakr",
+    "ar": "مسند أبي بكر"
+  },
+  "author": {
+    "canonical": "Ibn Ali Marwazi",
+    "ar": "أبو بكر أحمد بن علي بن سعيد بن إبراهيم الأموي المروزي"
+  },
+  "aliases": [
+    "مسند أبي بكر الصديق"
+  ],
+  "author_death_hijri": 292,
+  "author_death_ce": 905,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0292IbnCaliMarwazi.MusnadAbiBakr.JK000693-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0292IbnCaliMarwazi/0292IbnCaliMarwazi.MusnadAbiBakr/0292IbnCaliMarwazi.MusnadAbiBakr.JK000693-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0292/0292IbnCaliMarwazi.MusnadAbiBakr.JK000693-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0292IbnCaliMarwazi/0292IbnCaliMarwazi.MusnadAbiBakr/0292IbnCaliMarwazi.MusnadAbiBakr.JK000693-ara1",
+      "size_bytes": 128774,
+      "checksum_sha256": "31c9b9e43fe47c3e6eb60f619b43d55d2ef0ace6ed20344e5f233577b1d98d05",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "شعيب الأرناؤوط | بيروت | المكتب الإسلامي"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0292IbnCaliMarwazi.MusnadAbiBakr.Shamela0013156-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0292IbnCaliMarwazi/0292IbnCaliMarwazi.MusnadAbiBakr/0292IbnCaliMarwazi.MusnadAbiBakr.Shamela0013156-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0292/0292IbnCaliMarwazi.MusnadAbiBakr.Shamela0013156-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0292IbnCaliMarwazi/0292IbnCaliMarwazi.MusnadAbiBakr/0292IbnCaliMarwazi.MusnadAbiBakr.Shamela0013156-ara1",
+      "size_bytes": 134193,
+      "checksum_sha256": "f954eb48b07535795ff6bc9855073cabc3a9056254d5bc60ee786a1e128035b2",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "شعيب الأرناؤوط | المكتب الإسلامي - بيروت"
+    }
+  ]
+}

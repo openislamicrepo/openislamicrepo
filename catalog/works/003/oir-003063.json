@@ -1,0 +1,70 @@
+{
+  "id": "oir-003063",
+  "slug": "0572-rusafi-balansi-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "ar": "ديوان الرصافي البلنسي"
+  },
+  "author": {
+    "canonical": "Rusafi Balansi",
+    "ar": "الرصافي البلنسي"
+  },
+  "aliases": [],
+  "author_death_hijri": 572,
+  "author_death_ce": 1177,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0572RusafiBalansi.Diwan.JK007575-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0572RusafiBalansi/0572RusafiBalansi.Diwan/0572RusafiBalansi.Diwan.JK007575-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0572/0572RusafiBalansi.Diwan.JK007575-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0572RusafiBalansi/0572RusafiBalansi.Diwan/0572RusafiBalansi.Diwan.JK007575-ara1",
+      "size_bytes": 59006,
+      "checksum_sha256": "fdef1ff3a58f457d7b99310500a7ecf9dc60802cdfb22c41cbb0c4de15e699b9",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0572RusafiBalansi.Diwan.ShamAY0037883-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0572RusafiBalansi/0572RusafiBalansi.Diwan/0572RusafiBalansi.Diwan.ShamAY0037883-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0572/0572RusafiBalansi.Diwan.ShamAY0037883-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0572RusafiBalansi/0572RusafiBalansi.Diwan/0572RusafiBalansi.Diwan.ShamAY0037883-ara1",
+      "size_bytes": 56166,
+      "checksum_sha256": "2ec65c1b6a5bd84a85d75cfba3186495383c417572c293c640c4701d35c2e347",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

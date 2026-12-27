@@ -1,0 +1,72 @@
+{
+  "id": "oir-003890",
+  "slug": "0677-sahibi-taji-halba-fi-asma-khayl",
+  "title": {
+    "canonical": "Halba Fi Asma Khayl",
+    "ar": "الحلبة في أسماء الخيل المشهورة في الجاهلية والإسلام"
+  },
+  "author": {
+    "canonical": "Sahibi Taji",
+    "ar": "الصاحب التاجي"
+  },
+  "aliases": [
+    "الحلبة في أسماء الخيل"
+  ],
+  "author_death_hijri": 677,
+  "author_death_ce": 1278,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "science",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0677SahibiTaji.HalbaFiAsmaKhayl.Shamela0007050-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0677SahibiTaji/0677SahibiTaji.HalbaFiAsmaKhayl/0677SahibiTaji.HalbaFiAsmaKhayl.Shamela0007050-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0677/0677SahibiTaji.HalbaFiAsmaKhayl.Shamela0007050-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0677SahibiTaji/0677SahibiTaji.HalbaFiAsmaKhayl/0677SahibiTaji.HalbaFiAsmaKhayl.Shamela0007050-ara1",
+      "size_bytes": 104550,
+      "checksum_sha256": "11a970c99762514b54cd4b44973102030aa97bc966485181dca89356236269dd",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0677SahibiTaji.HalbaFiAsmaKhayl.JK006957-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0677SahibiTaji/0677SahibiTaji.HalbaFiAsmaKhayl/0677SahibiTaji.HalbaFiAsmaKhayl.JK006957-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0677/0677SahibiTaji.HalbaFiAsmaKhayl.JK006957-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0677SahibiTaji/0677SahibiTaji.HalbaFiAsmaKhayl/0677SahibiTaji.HalbaFiAsmaKhayl.JK006957-ara1",
+      "size_bytes": 179713,
+      "checksum_sha256": "67237fce646c364c57d142d0cc9232cc1ca486bd6b41abb539023b8d7d92c952",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

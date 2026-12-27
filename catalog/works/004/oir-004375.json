@@ -1,0 +1,74 @@
+{
+  "id": "oir-004375",
+  "slug": "0739-jalal-din-qazwini-idah-fi-ulum-balagha",
+  "title": {
+    "canonical": "Idah Fi Ulum Balagha",
+    "ar": "الإيضاح في علوم البلاغة"
+  },
+  "author": {
+    "canonical": "Jalal al-Din al-Qazwini",
+    "ar": "جلال الدين القزويني"
+  },
+  "aliases": [
+    "الإيضاح في علوم البلاغة - إحياء العلوم"
+  ],
+  "author_death_hijri": 739,
+  "author_death_ce": 1339,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0739JalalDinQazwini.IdahFiCulumBalagha.JK001001-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0739JalalDinQazwini/0739JalalDinQazwini.IdahFiCulumBalagha/0739JalalDinQazwini.IdahFiCulumBalagha.JK001001-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0739/0739JalalDinQazwini.IdahFiCulumBalagha.JK001001-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0739JalalDinQazwini/0739JalalDinQazwini.IdahFiCulumBalagha/0739JalalDinQazwini.IdahFiCulumBalagha.JK001001-ara1",
+      "size_bytes": 716100,
+      "checksum_sha256": "293ef0aed5e90e1cd624a4815ff640fc567a8e21e9a512fbda81bae99d823363",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الشيخ بهيج غزاوي | بيروت | 1419هـ 1998م | دار إحياء العلوم"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0739JalalDinQazwini.IdahFiCulumBalagha.ShamAY0033778-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0739JalalDinQazwini/0739JalalDinQazwini.IdahFiCulumBalagha/0739JalalDinQazwini.IdahFiCulumBalagha.ShamAY0033778-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0739/0739JalalDinQazwini.IdahFiCulumBalagha.ShamAY0033778-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0739JalalDinQazwini/0739JalalDinQazwini.IdahFiCulumBalagha/0739JalalDinQazwini.IdahFiCulumBalagha.ShamAY0033778-ara1",
+      "size_bytes": 714323,
+      "checksum_sha256": "8997850809ff44459081e242c66c2d52ba14422821c40d3b30970ef2c7a228f0",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دار إحياء العلوم - بيروت"
+    }
+  ]
+}

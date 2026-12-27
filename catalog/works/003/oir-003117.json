@@ -1,0 +1,49 @@
+{
+  "id": "oir-003117",
+  "slug": "0577-ibn-hisham-lakhmi-madkhal",
+  "title": {
+    "canonical": "Madkhal",
+    "ar": "المدخل إلى تقويم اللسان"
+  },
+  "author": {
+    "canonical": "Ibn Hisham Lakhmi",
+    "ar": "ابن هشام اللخمي"
+  },
+  "aliases": [],
+  "author_death_hijri": 577,
+  "author_death_ce": 1181,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "lexicography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0577IbnHishamLakhmi.Madkhal.Sham19Y0148096-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0577IbnHishamLakhmi/0577IbnHishamLakhmi.Madkhal/0577IbnHishamLakhmi.Madkhal.Sham19Y0148096-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0577/0577IbnHishamLakhmi.Madkhal.Sham19Y0148096-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0577IbnHishamLakhmi/0577IbnHishamLakhmi.Madkhal/0577IbnHishamLakhmi.Madkhal.Sham19Y0148096-ara1",
+      "size_bytes": 578498,
+      "checksum_sha256": "45f16124dc866e528e8ceb0ab359344671ae75da8804da967ba34b007e8c27f2",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الأستاذ الدكتور حاتم صالح الضامن | الأولى، 1424 ه - 2003 م | دار البشائر الإسلامية للطباعة والنشر والتوزيع، بيروت - لبنان"
+    }
+  ]
+}

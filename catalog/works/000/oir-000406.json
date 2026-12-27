@@ -1,0 +1,74 @@
+{
+  "id": "oir-000406",
+  "slug": "0238-ibn-habib-qurtubi-mukhtasar-fi-tibb",
+  "title": {
+    "canonical": "Mukhtasar Fi Tibb",
+    "ar": "العلاج بالأعشاب"
+  },
+  "author": {
+    "canonical": "Ibn Habib",
+    "ar": "ابن حبيب، القرطبي"
+  },
+  "aliases": [
+    "(مختصر في الطب) العلاج بالأغذية والأعشاب في بلاد المغرب"
+  ],
+  "author_death_hijri": 238,
+  "author_death_ce": 852,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "science",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0238IbnHabibQurtubi.MukhtasarFiTibb.JK007013-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0238IbnHabibQurtubi/0238IbnHabibQurtubi.MukhtasarFiTibb/0238IbnHabibQurtubi.MukhtasarFiTibb.JK007013-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0238/0238IbnHabibQurtubi.MukhtasarFiTibb.JK007013-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0238IbnHabibQurtubi/0238IbnHabibQurtubi.MukhtasarFiTibb/0238IbnHabibQurtubi.MukhtasarFiTibb.JK007013-ara1",
+      "size_bytes": 215458,
+      "checksum_sha256": "d5d94ede7a64e916176ac68db58c3f9ffd2c763034b401155d8f406d0778f512",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد أمين الضناوي | بيروت | 1998 | دار الكتب العلمية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0238IbnHabibQurtubi.MukhtasarFiTibb.Shamela0010705-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0238IbnHabibQurtubi/0238IbnHabibQurtubi.MukhtasarFiTibb/0238IbnHabibQurtubi.MukhtasarFiTibb.Shamela0010705-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0238/0238IbnHabibQurtubi.MukhtasarFiTibb.Shamela0010705-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0238IbnHabibQurtubi/0238IbnHabibQurtubi.MukhtasarFiTibb/0238IbnHabibQurtubi.MukhtasarFiTibb.Shamela0010705-ara1",
+      "size_bytes": 208928,
+      "checksum_sha256": "8611c0dd72e6f6514bf44d525d5d4b470d214f37d5fd0366da6cdff55e2cdaea",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد أمين الضناوي | دار الكتب العلمية - بيروت"
+    }
+  ]
+}

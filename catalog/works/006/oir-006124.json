@@ -1,0 +1,74 @@
+{
+  "id": "oir-006124",
+  "slug": "1082-ibn-shadqam-madani-waqat-jamal",
+  "title": {
+    "canonical": "Waqat Jamal",
+    "ar": "الجمل"
+  },
+  "author": {
+    "canonical": "Ibn Shadqam Madani",
+    "ar": "ضامن بن شدقم المدني"
+  },
+  "aliases": [
+    "وقعة الجمل"
+  ],
+  "author_death_hijri": 1082,
+  "author_death_ce": 1671,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1082IbnShadqamMadani.WaqcatJamal.Shia001415-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1082IbnShadqamMadani/1082IbnShadqamMadani.WaqcatJamal/1082IbnShadqamMadani.WaqcatJamal.Shia001415-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1082/1082IbnShadqamMadani.WaqcatJamal.Shia001415-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1082IbnShadqamMadani/1082IbnShadqamMadani.WaqcatJamal/1082IbnShadqamMadani.WaqcatJamal.Shia001415-ara1",
+      "size_bytes": 122583,
+      "checksum_sha256": "d77a661b057fac72ce41b059f817108489e21a9ea5d98c7d195edc1409afc29e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "السيد تحسين آل شبيب الموسوي | 1420 - 1999 م"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1082IbnShadqamMadani.WaqcatJamal.Zaydiyya0000122-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1082IbnShadqamMadani/1082IbnShadqamMadani.WaqcatJamal/1082IbnShadqamMadani.WaqcatJamal.Zaydiyya0000122-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1082/1082IbnShadqamMadani.WaqcatJamal.Zaydiyya0000122-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1082IbnShadqamMadani/1082IbnShadqamMadani.WaqcatJamal/1082IbnShadqamMadani.WaqcatJamal.Zaydiyya0000122-ara1",
+      "size_bytes": 287151,
+      "checksum_sha256": "a020ed102e94e8be182cf7d6596012889b2d71d1281faa93ae146d69d4bdab00",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "السيد تحسين آل شبيب الموسوي"
+    }
+  ]
+}

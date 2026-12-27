@@ -1,0 +1,72 @@
+{
+  "id": "oir-003289",
+  "slug": "0597-ibn-jawzi-tadhkira-fi-waz",
+  "title": {
+    "canonical": "Tadhkira Fi Waz",
+    "ar": "التذكرة في الوعظ"
+  },
+  "author": {
+    "canonical": "Ibn al-Jawzi",
+    "ar": "ابن الجوزي"
+  },
+  "aliases": [],
+  "author_death_hijri": 597,
+  "author_death_ce": 1201,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tasawwuf",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0597IbnJawzi.TadhkiraFiWacz.JK000074-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0597IbnJawzi/0597IbnJawzi.TadhkiraFiWacz/0597IbnJawzi.TadhkiraFiWacz.JK000074-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0597/0597IbnJawzi.TadhkiraFiWacz.JK000074-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0597IbnJawzi/0597IbnJawzi.TadhkiraFiWacz/0597IbnJawzi.TadhkiraFiWacz.JK000074-ara1",
+      "size_bytes": 339080,
+      "checksum_sha256": "21cd2ce551a2ee10bec89e4b139f88bd5dc2c65dfb69728ccb8a515e7138b40d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أحمد عبد الوهاب فتيح | بيروت | 1406 | دار المعرفة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0597IbnJawzi.TadhkiraFiWacz.Shamela0006858-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0597IbnJawzi/0597IbnJawzi.TadhkiraFiWacz/0597IbnJawzi.TadhkiraFiWacz.Shamela0006858-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0597/0597IbnJawzi.TadhkiraFiWacz.Shamela0006858-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0597IbnJawzi/0597IbnJawzi.TadhkiraFiWacz/0597IbnJawzi.TadhkiraFiWacz.Shamela0006858-ara1",
+      "size_bytes": 339768,
+      "checksum_sha256": "270420038e09b05bf0f924be30e35eb2f7d6b2e213dcbf987276f51b1d7e437b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أحمد عبد الوهاب فتيح | دار المعرفة - بيروت"
+    }
+  ]
+}

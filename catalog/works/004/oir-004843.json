@@ -1,0 +1,71 @@
+{
+  "id": "oir-004843",
+  "slug": "0795-ibn-rajab-hanbali-dhayl-tabaqat-hanabila",
+  "title": {
+    "canonical": "Dhayl Tabaqat Hanabila",
+    "ar": "الذيل علا طبقات الحنابلة"
+  },
+  "author": {
+    "canonical": "Ibn Rajab Hanbali",
+    "ar": "زين الدين أبو الفرج عبد الرحمان بن أحمد بن رجب عبد الرحمان بن الحسن بن محمد بن أبي البركات مسعود البغدادي السلامي الدمشقي"
+  },
+  "aliases": [],
+  "author_death_hijri": 795,
+  "author_death_ce": 1393,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0795IbnRajabHanbali.DhaylTabaqatHanabila.Shamela0031366-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0795IbnRajabHanbali/0795IbnRajabHanbali.DhaylTabaqatHanabila/0795IbnRajabHanbali.DhaylTabaqatHanabila.Shamela0031366-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0795/0795IbnRajabHanbali.DhaylTabaqatHanabila.Shamela0031366-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0795IbnRajabHanbali/0795IbnRajabHanbali.DhaylTabaqatHanabila/0795IbnRajabHanbali.DhaylTabaqatHanabila.Shamela0031366-ara1.mARkdown",
+      "size_bytes": 2163812,
+      "checksum_sha256": "2a6d62c37a620b02f2306366af03284822b25dea8c202565b1722eafa9607475",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/62713461 | د عبد الرحمن بن سليمان العثيمين | مكتبة العبيكان - الرياض"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0795IbnRajabHanbali.DhaylTabaqatHanabila.JK010293-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0795IbnRajabHanbali/0795IbnRajabHanbali.DhaylTabaqatHanabila/0795IbnRajabHanbali.DhaylTabaqatHanabila.JK010293-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0795/0795IbnRajabHanbali.DhaylTabaqatHanabila.JK010293-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0795IbnRajabHanbali/0795IbnRajabHanbali.DhaylTabaqatHanabila/0795IbnRajabHanbali.DhaylTabaqatHanabila.JK010293-ara1",
+      "size_bytes": 2140895,
+      "checksum_sha256": "6b9ae9ecba47fe9777a3fbb82d80b46b4d69eb659100dc56efdaf8996e0275f0",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

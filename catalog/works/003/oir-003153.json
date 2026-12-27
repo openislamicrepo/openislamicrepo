@@ -1,0 +1,72 @@
+{
+  "id": "oir-003153",
+  "slug": "0581-ibn-kharrat-ishbili-ahkam-shariyya",
+  "title": {
+    "canonical": "Ahkam Shariyya",
+    "ar": "الأحكام الشرعية الكبرى"
+  },
+  "author": {
+    "canonical": "Ibn Kharrat Ishbili",
+    "ar": "عبد الحق الإشبيلي"
+  },
+  "aliases": [],
+  "author_death_hijri": 581,
+  "author_death_ce": 1185,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0581IbnKharratIshbili.AhkamSharciyya.JK009141-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0581IbnKharratIshbili/0581IbnKharratIshbili.AhkamSharciyya/0581IbnKharratIshbili.AhkamSharciyya.JK009141-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0581/0581IbnKharratIshbili.AhkamSharciyya.JK009141-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0581IbnKharratIshbili/0581IbnKharratIshbili.AhkamSharciyya/0581IbnKharratIshbili.AhkamSharciyya.JK009141-ara1",
+      "size_bytes": 4612926,
+      "checksum_sha256": "6caa911e14e6b89ff5d302406c9d90e7046bfa72f8a5e551d9a08cd6774769f4",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أبو عبد الله حسين بن عكاشة | السعودية / الرياض | 1422هـ - 2001م | مكتبة الرشد"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0581IbnKharratIshbili.AhkamSharciyya.Shamela0004289-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0581IbnKharratIshbili/0581IbnKharratIshbili.AhkamSharciyya/0581IbnKharratIshbili.AhkamSharciyya.Shamela0004289-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0581/0581IbnKharratIshbili.AhkamSharciyya.Shamela0004289-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0581IbnKharratIshbili/0581IbnKharratIshbili.AhkamSharciyya/0581IbnKharratIshbili.AhkamSharciyya.Shamela0004289-ara1",
+      "size_bytes": 4701130,
+      "checksum_sha256": "c7c3c1ad548073dd15f866bce098d2a33772185c93c9409f4cc2b03943520ded",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أبو عبد الله حسين بن عكاشة | مكتبة الرشد - السعودية / الرياض"
+    }
+  ]
+}

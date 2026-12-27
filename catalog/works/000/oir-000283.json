@@ -1,0 +1,49 @@
+{
+  "id": "oir-000283",
+  "slug": "0200-yahya-ibn-bitriq-ghidha-li-abuqrat",
+  "title": {
+    "canonical": "Ghidha Li Abuqrat",
+    "ar": "كتاب الغذاء لأبقراط"
+  },
+  "author": {
+    "canonical": "Yahya ibn al-Bitriq",
+    "ar": "يحيى بن البطريق"
+  },
+  "aliases": [],
+  "author_death_hijri": 200,
+  "author_death_ce": 816,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "science",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0200YahyaIbnBitriq.GhidhaLiAbuqrat.GRAR000089-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0200YahyaIbnBitriq/0200YahyaIbnBitriq.GhidhaLiAbuqrat/0200YahyaIbnBitriq.GhidhaLiAbuqrat.GRAR000089-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0200/0200YahyaIbnBitriq.GhidhaLiAbuqrat.GRAR000089-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0200YahyaIbnBitriq/0200YahyaIbnBitriq.GhidhaLiAbuqrat/0200YahyaIbnBitriq.GhidhaLiAbuqrat.GRAR000089-ara1",
+      "size_bytes": 14766,
+      "checksum_sha256": "72da6f4b6d0f662780804cb9883bbd1270a5bbd32b6d614a2aefd0f9a4f5d214",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/976591135 | https://www.graeco-arabic-studies.org/single-text/text/mattock-122.html"
+    }
+  ]
+}

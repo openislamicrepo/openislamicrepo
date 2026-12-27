@@ -1,0 +1,49 @@
+{
+  "id": "oir-000586",
+  "slug": "0256-zubayr-ibn-bakkar-akhbar-muwaffaqiyyat",
+  "title": {
+    "canonical": "Akhbar Muwaffaqiyyat",
+    "ar": "الأخبار الموفقيات للزبير بن بكار"
+  },
+  "author": {
+    "canonical": "al-Zubayr ibn bakkar",
+    "ar": "الزبير بن بكار"
+  },
+  "aliases": [],
+  "author_death_hijri": 256,
+  "author_death_ce": 870,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0256ZubayrIbnBakkar.AkhbarMuwaffaqiyyat.Shamela0028453-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0256ZubayrIbnBakkar/0256ZubayrIbnBakkar.AkhbarMuwaffaqiyyat/0256ZubayrIbnBakkar.AkhbarMuwaffaqiyyat.Shamela0028453-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0256/0256ZubayrIbnBakkar.AkhbarMuwaffaqiyyat.Shamela0028453-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0256ZubayrIbnBakkar/0256ZubayrIbnBakkar.AkhbarMuwaffaqiyyat/0256ZubayrIbnBakkar.AkhbarMuwaffaqiyyat.Shamela0028453-ara1.completed",
+      "size_bytes": 831368,
+      "checksum_sha256": "e0f46f7f9e0f8880ca33870ed58b8875654bcae73baee8d2ac38794a85cbad58",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/4771211301 | سامي مكي العاني | عالم الكتب - بيروت"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "oir-003678",
+  "slug": "0647-ibn-abi-najm-sadi-bayan-wa-tabyin",
+  "title": {
+    "canonical": "Bayan Wa Tabyin",
+    "ar": "كتاب البيان والتبيين"
+  },
+  "author": {
+    "canonical": "Ibn Abi Najm Sadi",
+    "ar": "القاضي العلامة عبد الله بن محمد بن أبي النجم"
+  },
+  "aliases": [],
+  "author_death_hijri": 647,
+  "author_death_ce": 1249,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tafsir",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0647IbnAbiNajmSacdi.BayanWaTabyin.Zaydiyya0000207-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0647IbnAbiNajmSacdi/0647IbnAbiNajmSacdi.BayanWaTabyin/0647IbnAbiNajmSacdi.BayanWaTabyin.Zaydiyya0000207-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0647/0647IbnAbiNajmSacdi.BayanWaTabyin.Zaydiyya0000207-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0647IbnAbiNajmSacdi/0647IbnAbiNajmSacdi.BayanWaTabyin/0647IbnAbiNajmSacdi.BayanWaTabyin.Zaydiyya0000207-ara1",
+      "size_bytes": 111043,
+      "checksum_sha256": "96ae1229756d5e5e869acd2c2347ab6a9068802abaa5c78dcf9f2d1852cc0a98",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

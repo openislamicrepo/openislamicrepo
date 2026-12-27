@@ -1,0 +1,72 @@
+{
+  "id": "oir-000724",
+  "slug": "0280-ibn-tayfur-baghdad",
+  "title": {
+    "canonical": "Baghdad",
+    "ar": "بغداد"
+  },
+  "author": {
+    "canonical": "Ibn Tayfur",
+    "ar": "ابن طيفور"
+  },
+  "aliases": [],
+  "author_death_hijri": 280,
+  "author_death_ce": 893,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0280IbnTayfur.Baghdad.Shamela0005880-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0280IbnTayfur/0280IbnTayfur.Baghdad/0280IbnTayfur.Baghdad.Shamela0005880-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0280/0280IbnTayfur.Baghdad.Shamela0005880-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0280IbnTayfur/0280IbnTayfur.Baghdad/0280IbnTayfur.Baghdad.Shamela0005880-ara1.mARkdown",
+      "size_bytes": 463207,
+      "checksum_sha256": "d676c4185231418251abcc8b2d0a1aa84b077fcd2d359a7169661f8de41dc9a0",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/882160039 | السيد عزت العطار الحسيني | مكتبة الخانجي - القاهرة / مصر"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0280IbnTayfur.Baghdad.JK009181-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0280IbnTayfur/0280IbnTayfur.Baghdad/0280IbnTayfur.Baghdad.JK009181-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0280/0280IbnTayfur.Baghdad.JK009181-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0280IbnTayfur/0280IbnTayfur.Baghdad/0280IbnTayfur.Baghdad.JK009181-ara1",
+      "size_bytes": 475036,
+      "checksum_sha256": "31264d503e8c587d59ad10b2e1915397c76dbd218e783d6b859cef890f7a915b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "السيد عزت العطار الحسيني | القاهرة / مصر | 1423هـ - 2002م | مكتبة الخانجي"
+    }
+  ]
+}

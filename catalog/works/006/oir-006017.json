@@ -1,0 +1,72 @@
+{
+  "id": "oir-006017",
+  "slug": "1033-mari-karmi-shahada-zakiyya",
+  "title": {
+    "canonical": "Shahada Zakiyya",
+    "ar": "الشهادة الزكية في ثناء الأئمة على ابن تيمية"
+  },
+  "author": {
+    "canonical": "Mari Karmi",
+    "ar": "مرعي بن يوسف بن أبى بكر بن أحمد الكرمى المقدسي الحنبلى"
+  },
+  "aliases": [],
+  "author_death_hijri": 1033,
+  "author_death_ce": 1624,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1033MarciKarmi.ShahadaZakiyya.JK000364-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1033MarciKarmi/1033MarciKarmi.ShahadaZakiyya/1033MarciKarmi.ShahadaZakiyya.JK000364-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1033/1033MarciKarmi.ShahadaZakiyya.JK000364-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1033MarciKarmi/1033MarciKarmi.ShahadaZakiyya/1033MarciKarmi.ShahadaZakiyya.JK000364-ara1",
+      "size_bytes": 135364,
+      "checksum_sha256": "4b1343b3aade0c7a6ec2d1cf3fa4d891894b1f761c06734daa1dced081827bf4",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "نجم عبد الرحمن خلف | بيروت | 1404 | دار الفرقان , مؤسسة الرسالة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1033MarciKarmi.ShahadaZakiyya.Shamela0006661-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1033MarciKarmi/1033MarciKarmi.ShahadaZakiyya/1033MarciKarmi.ShahadaZakiyya.Shamela0006661-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1033/1033MarciKarmi.ShahadaZakiyya.Shamela0006661-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1033MarciKarmi/1033MarciKarmi.ShahadaZakiyya/1033MarciKarmi.ShahadaZakiyya.Shamela0006661-ara1",
+      "size_bytes": 135723,
+      "checksum_sha256": "2bd3f7203500247107a1ce8ce994275c404be85d4dcf7d88522cc5bbcf3c3727",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "نجم عبد الرحمن خلف | دار الفرقان , مؤسسة الرسالة - بيروت"
+    }
+  ]
+}

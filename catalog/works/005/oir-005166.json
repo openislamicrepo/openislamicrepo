@@ -1,0 +1,72 @@
+{
+  "id": "oir-005166",
+  "slug": "0851-ibn-qadi-shuhba-tabaqat-shafiiyya",
+  "title": {
+    "canonical": "Tabaqat Shafiiyya",
+    "ar": "طبقات الشافعية"
+  },
+  "author": {
+    "canonical": "Ibn Qadi Shuhba",
+    "ar": "ابن قاضي شهبة"
+  },
+  "aliases": [],
+  "author_death_hijri": 851,
+  "author_death_ce": 1447,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0851IbnQadiShuhba.TabaqatShaficiyya.JK000195-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0851IbnQadiShuhba/0851IbnQadiShuhba.TabaqatShaficiyya/0851IbnQadiShuhba.TabaqatShaficiyya.JK000195-ara1.inProgress",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0851/0851IbnQadiShuhba.TabaqatShaficiyya.JK000195-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0851IbnQadiShuhba/0851IbnQadiShuhba.TabaqatShaficiyya/0851IbnQadiShuhba.TabaqatShaficiyya.JK000195-ara1.inProgress",
+      "size_bytes": 1198600,
+      "checksum_sha256": "23be79747d64c97921bd0e2e833a4e13dc2baef3cba93cf3661f0b6e4abd921e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. الحافظ عبد العليم خان | بيروت | 1407 | عالم الكتب"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0851IbnQadiShuhba.TabaqatShaficiyya.Shamela0006736-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0851IbnQadiShuhba/0851IbnQadiShuhba.TabaqatShaficiyya/0851IbnQadiShuhba.TabaqatShaficiyya.Shamela0006736-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0851/0851IbnQadiShuhba.TabaqatShaficiyya.Shamela0006736-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0851IbnQadiShuhba/0851IbnQadiShuhba.TabaqatShaficiyya/0851IbnQadiShuhba.TabaqatShaficiyya.Shamela0006736-ara1",
+      "size_bytes": 1204428,
+      "checksum_sha256": "a6cde8cae3d4159e60a9652e2acb83072fff75ae3d934c1577054dafd5801d46",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. الحافظ عبد العليم خان | عالم الكتب - بيروت"
+    }
+  ]
+}

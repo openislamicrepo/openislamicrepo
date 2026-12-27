@@ -1,0 +1,74 @@
+{
+  "id": "oir-004760",
+  "slug": "0778-badr-din-bali-mukhtasar-fatawa-misriyya",
+  "title": {
+    "canonical": "Mukhtasar Fatawa Misriyya",
+    "ar": "مختصر الفتاوى المصرية"
+  },
+  "author": {
+    "canonical": "Badr Din Bali",
+    "ar": "محمد بن علي بن أحمد بن عمر بن يعلى، أبو عبد الله، بدر الدين البعلي"
+  },
+  "aliases": [
+    "مختصر الفتاوى المصرية لابن تيمية"
+  ],
+  "author_death_hijri": 778,
+  "author_death_ce": 1376,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0778BadrDinBacli.MukhtasarFatawaMisriyya.JK000235-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0778BadrDinBacli/0778BadrDinBacli.MukhtasarFatawaMisriyya/0778BadrDinBacli.MukhtasarFatawaMisriyya.JK000235-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0778/0778BadrDinBacli.MukhtasarFatawaMisriyya.JK000235-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0778BadrDinBacli/0778BadrDinBacli.MukhtasarFatawaMisriyya/0778BadrDinBacli.MukhtasarFatawaMisriyya.JK000235-ara1",
+      "size_bytes": 1414784,
+      "checksum_sha256": "be60a25b535ce4ea077c660cb81f47d03b26de8c535a81b567142f991ad00e73",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد حامد الفقي | الدمام - السعودية | 1406 - 1986 | دار ابن القيم"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0778BadrDinBacli.MukhtasarFatawaMisriyya.Shamela0006104-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0778BadrDinBacli/0778BadrDinBacli.MukhtasarFatawaMisriyya/0778BadrDinBacli.MukhtasarFatawaMisriyya.Shamela0006104-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0778/0778BadrDinBacli.MukhtasarFatawaMisriyya.Shamela0006104-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0778BadrDinBacli/0778BadrDinBacli.MukhtasarFatawaMisriyya/0778BadrDinBacli.MukhtasarFatawaMisriyya.Shamela0006104-ara1",
+      "size_bytes": 1415736,
+      "checksum_sha256": "fb03535da2fd6432071c2eb39abeca68c0134d56b4e698e864bb99ac3efd15e1",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد المجيد سليم - محمد حامد الفقي | مطبعة السنة المحمدية - تصوير دار الكتب العلمية"
+    }
+  ]
+}

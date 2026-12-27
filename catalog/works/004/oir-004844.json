@@ -1,0 +1,49 @@
+{
+  "id": "oir-004844",
+  "slug": "0795-ibn-rajab-hanbali-fadail-sham",
+  "title": {
+    "canonical": "Fadail Sham",
+    "ar": "كتاب فضائل الشام"
+  },
+  "author": {
+    "canonical": "Ibn Rajab Hanbali",
+    "ar": "زين الدين أبو الفرج عبد الرحمان بن أحمد بن رجب عبد الرحمان بن الحسن بن محمد بن أبي البركات مسعود البغدادي السلامي الدمشقي"
+  },
+  "aliases": [],
+  "author_death_hijri": 795,
+  "author_death_ce": 1393,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0795IbnRajabHanbali.FadailSham.Masaha004845BK4-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0795IbnRajabHanbali/0795IbnRajabHanbali.FadailSham/0795IbnRajabHanbali.FadailSham.Masaha004845BK4-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0795/0795IbnRajabHanbali.FadailSham.Masaha004845BK4-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0795IbnRajabHanbali/0795IbnRajabHanbali.FadailSham/0795IbnRajabHanbali.FadailSham.Masaha004845BK4-ara1.completed",
+      "size_bytes": 197617,
+      "checksum_sha256": "bf6fdd177699f7423cba098438c23baec38994d36b0eb617fd76e48a04d0e94c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://www.worldcat.org/title/827861948 | عادل ابن سعد | دار الكتب العلمية"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "oir-007521",
+  "slug": "1372-salma-saigh-nasamat",
+  "title": {
+    "canonical": "Nasamat",
+    "ar": "النسمات"
+  },
+  "author": {
+    "canonical": "Salma Saigh",
+    "ar": "سلمى صائغ"
+  },
+  "aliases": [],
+  "author_death_hijri": 1372,
+  "author_death_ce": 1953,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1372SalmaSaigh.Nasamat.Hindawi057097372-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1372SalmaSaigh/1372SalmaSaigh.Nasamat/1372SalmaSaigh.Nasamat.Hindawi057097372-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1372/1372SalmaSaigh.Nasamat.Hindawi057097372-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1372SalmaSaigh/1372SalmaSaigh.Nasamat/1372SalmaSaigh.Nasamat.Hindawi057097372-ara1",
+      "size_bytes": 342355,
+      "checksum_sha256": "7a645e6e0b11bd304e906c1cd522ab384da61dbb905756347c18b24d005c347e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

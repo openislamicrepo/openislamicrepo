@@ -1,0 +1,96 @@
+{
+  "id": "oir-002184",
+  "slug": "0436-sharif-murtada-rasail",
+  "title": {
+    "canonical": "Rasail",
+    "ar": "رسائل الشريف المرتضى"
+  },
+  "author": {
+    "canonical": "al-Sharif al-Murtada",
+    "ar": "الشريف المرتضى"
+  },
+  "aliases": [
+    "رسائل المرتضى"
+  ],
+  "author_death_hijri": 436,
+  "author_death_ce": 1045,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0436SharifMurtada.Rasail.Masaha000998Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0436SharifMurtada/0436SharifMurtada.Rasail/0436SharifMurtada.Rasail.Masaha000998Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0436/0436SharifMurtada.Rasail.Masaha000998Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0436SharifMurtada/0436SharifMurtada.Rasail/0436SharifMurtada.Rasail.Masaha000998Vols-ara1",
+      "size_bytes": 2319952,
+      "checksum_sha256": "d60bbf3b7c7ccb0ad717518ce238923494e360e27658c6095798b033139d8408",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0436SharifMurtada.Rasail.Rafed0003614Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0436SharifMurtada/0436SharifMurtada.Rasail/0436SharifMurtada.Rasail.Rafed0003614Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0436/0436SharifMurtada.Rasail.Rafed0003614Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0436SharifMurtada/0436SharifMurtada.Rasail/0436SharifMurtada.Rasail.Rafed0003614Vols-ara1",
+      "size_bytes": 2699223,
+      "checksum_sha256": "ec43171aeb051d28cbf99c45273dc6b230831c4eced5e57d476b211daa0c5189",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "0 | دار القرآن الكريم"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0436SharifMurtada.Rasail.Shia000019Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0436SharifMurtada/0436SharifMurtada.Rasail/0436SharifMurtada.Rasail.Shia000019Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0436/0436SharifMurtada.Rasail.Shia000019Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0436SharifMurtada/0436SharifMurtada.Rasail/0436SharifMurtada.Rasail.Shia000019Vols-ara1",
+      "size_bytes": 2676691,
+      "checksum_sha256": "92a95d0ded815df6118e15196d937e87280984cefdb7cd63d28a568766c95785",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "تقديم : السيد أحمد الحسيني / إعداد : السيد مهدي الرجائي | 1405"
+    }
+  ]
+}

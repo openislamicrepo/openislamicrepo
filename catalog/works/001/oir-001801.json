@@ -1,0 +1,74 @@
+{
+  "id": "oir-001801",
+  "slug": "0398-abu-nasr-kalabadhi-hidaya-wa-irshad",
+  "title": {
+    "canonical": "Hidaya Wa Irshad",
+    "ar": "الهداية والإرشاد في معرفة أهل الثقة والسداد"
+  },
+  "author": {
+    "canonical": "Abu Nasr Kalabadhi",
+    "ar": "أحمد بن محمد بن الحسين البخاري الكلاباذي أبو نصر"
+  },
+  "aliases": [
+    "رجال صحيح البخاري"
+  ],
+  "author_death_hijri": 398,
+  "author_death_ce": 1008,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "rijal",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0398AbuNasrKalabadhi.HidayaWaIrshad.Shamela0010902-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0398AbuNasrKalabadhi/0398AbuNasrKalabadhi.HidayaWaIrshad/0398AbuNasrKalabadhi.HidayaWaIrshad.Shamela0010902-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0398/0398AbuNasrKalabadhi.HidayaWaIrshad.Shamela0010902-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0398AbuNasrKalabadhi/0398AbuNasrKalabadhi.HidayaWaIrshad/0398AbuNasrKalabadhi.HidayaWaIrshad.Shamela0010902-ara1.completed",
+      "size_bytes": 825614,
+      "checksum_sha256": "6ccb2e2b7f6af1e1e637d9a899297dbf4334491b02ec76e1e098da506a4b977a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/21333652 | عبد الله الليثي | دار المعرفة - بيروت"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0398AbuNasrKalabadhi.HidayaWaIrshad.JK000689-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0398AbuNasrKalabadhi/0398AbuNasrKalabadhi.HidayaWaIrshad/0398AbuNasrKalabadhi.HidayaWaIrshad.JK000689-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0398/0398AbuNasrKalabadhi.HidayaWaIrshad.JK000689-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0398AbuNasrKalabadhi/0398AbuNasrKalabadhi.HidayaWaIrshad/0398AbuNasrKalabadhi.HidayaWaIrshad.JK000689-ara1",
+      "size_bytes": 814761,
+      "checksum_sha256": "182eb25a17e7497cfb8e941d6dbda8a11c47f08780396a742bb2582461150e5e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الله الليثي | بيروت | 1407 | دار المعرفة"
+    }
+  ]
+}

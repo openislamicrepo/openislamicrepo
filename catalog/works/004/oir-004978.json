@@ -1,0 +1,73 @@
+{
+  "id": "oir-004978",
+  "slug": "0815-muhibb-din-ibn-shihna-maani-wa-bayan",
+  "title": {
+    "canonical": "Maani Wa Bayan",
+    "ar": "مائة المعاني والبيان"
+  },
+  "author": {
+    "canonical": "Ibn al-Shihna",
+    "ar": "ابن الشحنة"
+  },
+  "aliases": [
+    "منظومة ابن الشحنة في البلاغة"
+  ],
+  "author_death_hijri": 815,
+  "author_death_ce": 1412,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0815MuhibbDinIbnShihna.MacaniWaBayan.ShamAY0034490-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0815MuhibbDinIbnShihna/0815MuhibbDinIbnShihna.MacaniWaBayan/0815MuhibbDinIbnShihna.MacaniWaBayan.ShamAY0034490-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0815/0815MuhibbDinIbnShihna.MacaniWaBayan.ShamAY0034490-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0815MuhibbDinIbnShihna/0815MuhibbDinIbnShihna.MacaniWaBayan/0815MuhibbDinIbnShihna.MacaniWaBayan.ShamAY0034490-ara1",
+      "size_bytes": 11113,
+      "checksum_sha256": "20714d4b27079ccce66835f629a93c2bf548c973cd254aa6be655c97d2b3b4a1",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0815MuhibbDinIbnShihna.MacaniWaBayan.ShamAY0034484-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0815MuhibbDinIbnShihna/0815MuhibbDinIbnShihna.MacaniWaBayan/0815MuhibbDinIbnShihna.MacaniWaBayan.ShamAY0034484-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0815/0815MuhibbDinIbnShihna.MacaniWaBayan.ShamAY0034484-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0815MuhibbDinIbnShihna/0815MuhibbDinIbnShihna.MacaniWaBayan/0815MuhibbDinIbnShihna.MacaniWaBayan.ShamAY0034484-ara1",
+      "size_bytes": 14770,
+      "checksum_sha256": "46ec082b3673b22f6d010189080ebcbd63c5124f112487e7020df31c85e79189",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الدكتور جميل عبد الله عويضة"
+    }
+  ]
+}

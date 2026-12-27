@@ -1,0 +1,96 @@
+{
+  "id": "oir-002407",
+  "slug": "0459-ibn-sufi-majdi",
+  "title": {
+    "canonical": "Majdi",
+    "ar": "المجدي في أنساب الطالبين"
+  },
+  "author": {
+    "canonical": "Ibn al-Sufi",
+    "ar": "ابن الصوفي"
+  },
+  "aliases": [
+    "المجدي في أنساب الطالبيين"
+  ],
+  "author_death_hijri": 459,
+  "author_death_ce": 1067,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0459IbnSufi.Majdi.Shia003445-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0459IbnSufi/0459IbnSufi.Majdi/0459IbnSufi.Majdi.Shia003445-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0459/0459IbnSufi.Majdi.Shia003445-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0459IbnSufi/0459IbnSufi.Majdi/0459IbnSufi.Majdi.Shia003445-ara1.completed",
+      "size_bytes": 615865,
+      "checksum_sha256": "1e6eb242bdaf758ec5e9c6e31288704bffa89da4c38d4effa2325ac82d23467c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/949390860 | تحقيق : الدكتور أحمد المهدوي الدامغاني / إشراف : الدكتور السيد محمود المرعشي | 1409"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0459IbnSufi.Majdi.Masaha002861-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0459IbnSufi/0459IbnSufi.Majdi/0459IbnSufi.Majdi.Masaha002861-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0459/0459IbnSufi.Majdi.Masaha002861-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0459IbnSufi/0459IbnSufi.Majdi/0459IbnSufi.Majdi.Masaha002861-ara1",
+      "size_bytes": 1451008,
+      "checksum_sha256": "8c435974b26716f76eaa3b74d1923007db73f3cb19b9003b21ad2e64c496b866",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مكتبة آية الله المرعشي النجفي"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0459IbnSufi.Majdi.Zaydiyya0000156-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0459IbnSufi/0459IbnSufi.Majdi/0459IbnSufi.Majdi.Zaydiyya0000156-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0459/0459IbnSufi.Majdi.Zaydiyya0000156-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0459IbnSufi/0459IbnSufi.Majdi/0459IbnSufi.Majdi.Zaydiyya0000156-ara1",
+      "size_bytes": 1310166,
+      "checksum_sha256": "9a23a90bcb9649e4a0c5679fdc763f4e5048e194ee37aac4695c882cfe723ac2",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

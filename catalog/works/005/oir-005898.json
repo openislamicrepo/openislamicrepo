@@ -1,0 +1,49 @@
+{
+  "id": "oir-005898",
+  "slug": "0999-orfi-shirazi-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "fa": "ديوان"
+  },
+  "author": {
+    "canonical": "Urfi Shirazi",
+    "fa": "عرفي شيرازي"
+  },
+  "aliases": [],
+  "author_death_hijri": 999,
+  "author_death_ce": 1591,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0999OrfiShirazi.Diwan.PDL00085-per1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0999OrfiShirazi/0999OrfiShirazi.Diwan/0999OrfiShirazi.Diwan.PDL00085-per1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0999/0999OrfiShirazi.Diwan.PDL00085-per1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0999OrfiShirazi/0999OrfiShirazi.Diwan/0999OrfiShirazi.Diwan.PDL00085-per1",
+      "size_bytes": 508582,
+      "checksum_sha256": "ec9fcd3dcfeb4f8232e8ab9284b96f94a0e13aad4b8d8e29e39e9c6c1809adcf",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://ganjoor.net/orfi/divan/"
+    }
+  ]
+}

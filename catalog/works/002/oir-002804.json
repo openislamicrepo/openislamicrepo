@@ -1,0 +1,72 @@
+{
+  "id": "oir-002804",
+  "slug": "0521-ibn-muhammad-batalyawsi-hadaiq",
+  "title": {
+    "canonical": "Hadaiq",
+    "ar": "الحدائق في المطالب العالية الفلسفية العويصة"
+  },
+  "author": {
+    "canonical": "Ibn Muhammad Batalyawsi",
+    "ar": "أبو محمد عبد الله بن محمد بن السيد البطليوسي"
+  },
+  "aliases": [],
+  "author_death_hijri": 521,
+  "author_death_ce": 1127,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0521IbnMuhammadBatalyawsi.Hadaiq.JK001097-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0521IbnMuhammadBatalyawsi/0521IbnMuhammadBatalyawsi.Hadaiq/0521IbnMuhammadBatalyawsi.Hadaiq.JK001097-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0521/0521IbnMuhammadBatalyawsi.Hadaiq.JK001097-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0521IbnMuhammadBatalyawsi/0521IbnMuhammadBatalyawsi.Hadaiq/0521IbnMuhammadBatalyawsi.Hadaiq.JK001097-ara1",
+      "size_bytes": 110473,
+      "checksum_sha256": "442de963644112525d5be00d9eb34ecc2ae85a1ac7984119b7e9296363e1f00f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد رضوان الداية | سورية | 1408هـ - 1988م | دار الفكر - دمشق"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0521IbnMuhammadBatalyawsi.Hadaiq.Shamela0006461-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0521IbnMuhammadBatalyawsi/0521IbnMuhammadBatalyawsi.Hadaiq/0521IbnMuhammadBatalyawsi.Hadaiq.Shamela0006461-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0521/0521IbnMuhammadBatalyawsi.Hadaiq.Shamela0006461-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0521IbnMuhammadBatalyawsi/0521IbnMuhammadBatalyawsi.Hadaiq/0521IbnMuhammadBatalyawsi.Hadaiq.Shamela0006461-ara1",
+      "size_bytes": 110553,
+      "checksum_sha256": "2746ea9efe105daa8781d51e50252dcc838e45a44ced8525489c76345a5b6edd",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد رضوان الداية | دار الفكر - دمشق - سورية"
+    }
+  ]
+}

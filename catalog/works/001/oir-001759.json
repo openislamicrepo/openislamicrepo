@@ -1,0 +1,72 @@
+{
+  "id": "oir-001759",
+  "slug": "0393-abu-tahir-mukhallis-sabat-majalis",
+  "title": {
+    "canonical": "Sabat Majalis",
+    "ar": "جزء فيه سبع مجالس أملاها المخلص"
+  },
+  "author": {
+    "canonical": "Abu Tahir al-Mukhallis",
+    "ar": "أبو طاهر المخلص"
+  },
+  "aliases": [],
+  "author_death_hijri": 393,
+  "author_death_ce": 1003,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0393AbuTahirMukhallis.SabcatMajalis.Shamela0009107BK5-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0393AbuTahirMukhallis/0393AbuTahirMukhallis.SabcatMajalis/0393AbuTahirMukhallis.SabcatMajalis.Shamela0009107BK5-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0393/0393AbuTahirMukhallis.SabcatMajalis.Shamela0009107BK5-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0393AbuTahirMukhallis/0393AbuTahirMukhallis.SabcatMajalis/0393AbuTahirMukhallis.SabcatMajalis.Shamela0009107BK5-ara1",
+      "size_bytes": 69325,
+      "checksum_sha256": "df512a4a37a8c6cb4ab8bb3604c33c0b3df4b1d6025bbd187c779684e63a05ef",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "نبيل سعد الدين جرار | وزارة الأوقاف والشؤون الإسلامية لدولة قطر"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0393AbuTahirMukhallis.SabcatMajalis.Shamela0008233-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0393AbuTahirMukhallis/0393AbuTahirMukhallis.SabcatMajalis/0393AbuTahirMukhallis.SabcatMajalis.Shamela0008233-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0393/0393AbuTahirMukhallis.SabcatMajalis.Shamela0008233-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0393AbuTahirMukhallis/0393AbuTahirMukhallis.SabcatMajalis/0393AbuTahirMukhallis.SabcatMajalis.Shamela0008233-ara1",
+      "size_bytes": 67375,
+      "checksum_sha256": "852153eacad94c5554bca08bd5ceac387c0a75d3b8f6d158a99b3837f550d5a2",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دار البشائر الأسلامية، بيروت - لبنان"
+    }
+  ]
+}

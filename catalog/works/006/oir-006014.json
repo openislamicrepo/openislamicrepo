@@ -1,0 +1,74 @@
+{
+  "id": "oir-006014",
+  "slug": "1033-mari-karmi-qalaid-marjan",
+  "title": {
+    "canonical": "Qalaid Marjan",
+    "ar": "الناسخ والمنسوخ للكرمي"
+  },
+  "author": {
+    "canonical": "Mari Karmi",
+    "ar": "مرعي بن يوسف بن أبى بكر بن أحمد الكرمى المقدسي الحنبلى"
+  },
+  "aliases": [
+    "قلائد المرجان في بيان الناسخ والمنسوخ في القرآن"
+  ],
+  "author_death_hijri": 1033,
+  "author_death_ce": 1624,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "ulum-al-quran",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1033MarciKarmi.QalaidMarjan.JK000451-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1033MarciKarmi/1033MarciKarmi.QalaidMarjan/1033MarciKarmi.QalaidMarjan.JK000451-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1033/1033MarciKarmi.QalaidMarjan.JK000451-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1033MarciKarmi/1033MarciKarmi.QalaidMarjan/1033MarciKarmi.QalaidMarjan.JK000451-ara1",
+      "size_bytes": 201195,
+      "checksum_sha256": "9a2cc14a9d997d5fa7cfd870f9dc126b19818665d26efd86e32d6a457d456c47",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "سامي عطا حسن | الكويت | 1400 | دار القرآن الكريم"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1033MarciKarmi.QalaidMarjan.Shamela0005517-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1033MarciKarmi/1033MarciKarmi.QalaidMarjan/1033MarciKarmi.QalaidMarjan.Shamela0005517-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1033/1033MarciKarmi.QalaidMarjan.Shamela0005517-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1033MarciKarmi/1033MarciKarmi.QalaidMarjan/1033MarciKarmi.QalaidMarjan.Shamela0005517-ara1",
+      "size_bytes": 197162,
+      "checksum_sha256": "c528de1941c1d185db11f4182dea624cf8594de1c8248dff16fcbafd4fe45e41",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "سامي عطا حسن | دار القرآن الكريم - الكويت"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "oir-003306",
+  "slug": "0598-ibn-idris-hilli-sarair",
+  "title": {
+    "canonical": "Sarair",
+    "ar": "السرائر"
+  },
+  "author": {
+    "canonical": "Ibn Idris Hilli",
+    "ar": "ابن إدريس الحلي"
+  },
+  "aliases": [],
+  "author_death_hijri": 598,
+  "author_death_ce": 1202,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0598IbnIdrisHilli.Sarair.Shia000049Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0598IbnIdrisHilli/0598IbnIdrisHilli.Sarair/0598IbnIdrisHilli.Sarair.Shia000049Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0598/0598IbnIdrisHilli.Sarair.Shia000049Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0598IbnIdrisHilli/0598IbnIdrisHilli.Sarair/0598IbnIdrisHilli.Sarair.Shia000049Vols-ara1",
+      "size_bytes": 4534509,
+      "checksum_sha256": "ac61a7c367d7c78db4ac8727516f57b59c2554a823004b6f3f586b7db57f8f9b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "لجنة التحقيق | 1410"
+    }
+  ]
+}

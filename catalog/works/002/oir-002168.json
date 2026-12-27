@@ -1,0 +1,49 @@
+{
+  "id": "oir-002168",
+  "slug": "0434-ibn-ahmad-harawi-masmuat",
+  "title": {
+    "canonical": "Masmuat",
+    "ar": "جزء فيه أحاديث من مسموعات للشيخ الحافظ أبي ذر عبيد بن أحمد بن محمد الهروي (وهو مطبوع ضمن كتاب الفوائد)"
+  },
+  "author": {
+    "canonical": "Ibn Ahmad Harawi",
+    "ar": "أبو ذر عبيد بن أحمد بن محمد بن عبد الله بن غفير بن محمد الأنصاري الخراساني الهروي"
+  },
+  "aliases": [],
+  "author_death_hijri": 434,
+  "author_death_ce": 1043,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0434IbnAhmadHarawi.Masmucat.Shamela0009855-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0434IbnAhmadHarawi/0434IbnAhmadHarawi.Masmucat/0434IbnAhmadHarawi.Masmucat.Shamela0009855-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0434/0434IbnAhmadHarawi.Masmucat.Shamela0009855-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0434IbnAhmadHarawi/0434IbnAhmadHarawi.Masmucat/0434IbnAhmadHarawi.Masmucat.Shamela0009855-ara1",
+      "size_bytes": 43826,
+      "checksum_sha256": "10463c1d3a3375b9ef5969700b25cfbc8e65dc4fc1e48fa7f9c1f2b7e7b58a30",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "خلاف محمود عبد السميع | دار الكتب العلمية، بيروت - لبنان"
+    }
+  ]
+}

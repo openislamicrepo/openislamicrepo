@@ -1,0 +1,73 @@
+{
+  "id": "oir-001764",
+  "slug": "0395-abu-hilal-askari-awail",
+  "title": {
+    "canonical": "Awail",
+    "ar": "الأوائل للعسكري"
+  },
+  "author": {
+    "canonical": "Abu Hilal Askari",
+    "ar": "أبو هلال الحسن بن عبد الله بن سهل بن سعيد بن يحيى بن مهران العسكري"
+  },
+  "aliases": [
+    "الأوائل"
+  ],
+  "author_death_hijri": 395,
+  "author_death_ce": 1005,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0395AbuHilalCaskari.Awail.JK010370-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0395AbuHilalCaskari/0395AbuHilalCaskari.Awail/0395AbuHilalCaskari.Awail.JK010370-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0395/0395AbuHilalCaskari.Awail.JK010370-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0395AbuHilalCaskari/0395AbuHilalCaskari.Awail/0395AbuHilalCaskari.Awail.JK010370-ara1",
+      "size_bytes": 740563,
+      "checksum_sha256": "a0174b1edd134b381e083639c4781f1b9b2791d1f1be1945736c4313d8e0909a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0395AbuHilalCaskari.Awail.Shamela0010529-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0395AbuHilalCaskari/0395AbuHilalCaskari.Awail/0395AbuHilalCaskari.Awail.Shamela0010529-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0395/0395AbuHilalCaskari.Awail.Shamela0010529-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0395AbuHilalCaskari/0395AbuHilalCaskari.Awail/0395AbuHilalCaskari.Awail.Shamela0010529-ara1",
+      "size_bytes": 779542,
+      "checksum_sha256": "c82fca31efd43764dfcb1a9caac667c2ff42dc0e734f82648296ec61431a9b67",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دار البشير، طنطا"
+    }
+  ]
+}

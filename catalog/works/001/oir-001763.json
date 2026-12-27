@@ -1,0 +1,49 @@
+{
+  "id": "oir-001763",
+  "slug": "0394-ibn-muhammad-azhari-muntaqa-hadith",
+  "title": {
+    "canonical": "Muntaqa Hadith",
+    "ar": "منتقى حديث أبي نعيم الأزهري"
+  },
+  "author": {
+    "canonical": "Ibn Muhammad Azhari",
+    "ar": "أبو نعيم أحمد بن محمد بن إبراهيم بن عيسى الأزهري"
+  },
+  "aliases": [],
+  "author_death_hijri": 394,
+  "author_death_ce": 1004,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0394IbnMuhammadAzhari.MuntaqaHadith.Shamela0026545-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0394IbnMuhammadAzhari/0394IbnMuhammadAzhari.MuntaqaHadith/0394IbnMuhammadAzhari.MuntaqaHadith.Shamela0026545-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0394/0394IbnMuhammadAzhari.MuntaqaHadith.Shamela0026545-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0394IbnMuhammadAzhari/0394IbnMuhammadAzhari.MuntaqaHadith/0394IbnMuhammadAzhari.MuntaqaHadith.Shamela0026545-ara1",
+      "size_bytes": 5150,
+      "checksum_sha256": "a10cfa1780320e8148aba8a36d468dbfb03cddc64379fec1c030799b2e672ef7",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مشهور بن حسن آل سلمان | دار ابن حزم - بيروت [طبع ضمن مجموعة أجزاء حديثية]"
+    }
+  ]
+}

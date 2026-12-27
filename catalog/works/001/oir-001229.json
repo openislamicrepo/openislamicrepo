@@ -1,0 +1,49 @@
+{
+  "id": "oir-001229",
+  "slug": "0331-ibn-mukhallad-attar-muntaqa-hadith",
+  "title": {
+    "canonical": "Muntaqa Hadith",
+    "ar": "منتقى حديث أبي عبد الله محمد بن مخلد"
+  },
+  "author": {
+    "canonical": "Ibn Mukhallad Attar",
+    "ar": "أبو عبد الله محمد بن مخلد بن حفص العطار الدوري البغدادي"
+  },
+  "aliases": [],
+  "author_death_hijri": 331,
+  "author_death_ce": 943,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0331IbnMukhalladCattar.MuntaqaHadith.Shamela0029859-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0331IbnMukhalladCattar/0331IbnMukhalladCattar.MuntaqaHadith/0331IbnMukhalladCattar.MuntaqaHadith.Shamela0029859-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0331/0331IbnMukhalladCattar.MuntaqaHadith.Shamela0029859-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0331IbnMukhalladCattar/0331IbnMukhalladCattar.MuntaqaHadith/0331IbnMukhalladCattar.MuntaqaHadith.Shamela0029859-ara1",
+      "size_bytes": 107487,
+      "checksum_sha256": "930f508cb9f33e755ddca546aed86c05acc724c9b3d7296d670cab58ad7595ca",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مخطوط نشر في برنامج جوامع الكلم المجاني التابع لموقع الشبكة الإسلامية"
+    }
+  ]
+}

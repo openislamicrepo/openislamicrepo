@@ -1,0 +1,95 @@
+{
+  "id": "oir-001130",
+  "slug": "0321-ibn-durayd-azdi-fawaid-wa-akhbar",
+  "title": {
+    "canonical": "Fawaid Wa Akhbar",
+    "ar": "الفوائد والأخبار"
+  },
+  "author": {
+    "canonical": "Ibn Durayd al-Azdi",
+    "ar": "ابن دريد الأزدي"
+  },
+  "aliases": [
+    "الفوائد والأخبار لابن دريد"
+  ],
+  "author_death_hijri": 321,
+  "author_death_ce": 933,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0321IbnDuraydAzdi.FawaidWaAkhbar.JK010653-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0321IbnDuraydAzdi/0321IbnDuraydAzdi.FawaidWaAkhbar/0321IbnDuraydAzdi.FawaidWaAkhbar.JK010653-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0321/0321IbnDuraydAzdi.FawaidWaAkhbar.JK010653-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0321IbnDuraydAzdi/0321IbnDuraydAzdi.FawaidWaAkhbar/0321IbnDuraydAzdi.FawaidWaAkhbar.JK010653-ara1",
+      "size_bytes": 28928,
+      "checksum_sha256": "1df367b90eb57ed372392af6cea121d710d5b7738feac4455e5dda9c52d9c586",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0321IbnDuraydAzdi.FawaidWaAkhbar.ShamIbadiyya0000641-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0321IbnDuraydAzdi/0321IbnDuraydAzdi.FawaidWaAkhbar/0321IbnDuraydAzdi.FawaidWaAkhbar.ShamIbadiyya0000641-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0321/0321IbnDuraydAzdi.FawaidWaAkhbar.ShamIbadiyya0000641-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0321IbnDuraydAzdi/0321IbnDuraydAzdi.FawaidWaAkhbar/0321IbnDuraydAzdi.FawaidWaAkhbar.ShamIbadiyya0000641-ara1",
+      "size_bytes": 34448,
+      "checksum_sha256": "98c2f7a0a77359958cee2c600d4e7a9e961c758e266cd35abd077f35959fe868",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0321IbnDuraydAzdi.FawaidWaAkhbar.Shamela0026986-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0321IbnDuraydAzdi/0321IbnDuraydAzdi.FawaidWaAkhbar/0321IbnDuraydAzdi.FawaidWaAkhbar.Shamela0026986-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0321/0321IbnDuraydAzdi.FawaidWaAkhbar.Shamela0026986-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0321IbnDuraydAzdi/0321IbnDuraydAzdi.FawaidWaAkhbar/0321IbnDuraydAzdi.FawaidWaAkhbar.Shamela0026986-ara1",
+      "size_bytes": 31037,
+      "checksum_sha256": "b2eb26669f0538b3e0386882d8c108ed8f6665a99eab671a8091caf36a62bbce",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "إبراهيم صالح | مؤسسة الرسالة [ضمن مجموعة أجزاء باسم: نوادر الرسائل]"
+    }
+  ]
+}

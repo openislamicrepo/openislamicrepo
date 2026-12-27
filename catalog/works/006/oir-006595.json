@@ -1,0 +1,71 @@
+{
+  "id": "oir-006595",
+  "slug": "1255-shawkani-sharh-sudur",
+  "title": {
+    "canonical": "Sharh Sudur",
+    "ar": "شرح الصدور بتحريم رفع القبور"
+  },
+  "author": {
+    "canonical": "Shawkani",
+    "ar": "محمد بن علي بن محمد بن عبد الله الشوكاني اليمني"
+  },
+  "aliases": [],
+  "author_death_hijri": 1255,
+  "author_death_ce": 1839,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1255Shawkani.SharhSudur.Shamela0005208-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1255Shawkani/1255Shawkani.SharhSudur/1255Shawkani.SharhSudur.Shamela0005208-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1255/1255Shawkani.SharhSudur.Shamela0005208-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1255Shawkani/1255Shawkani.SharhSudur/1255Shawkani.SharhSudur.Shamela0005208-ara1",
+      "size_bytes": 46955,
+      "checksum_sha256": "56b82d2411a00c47881e76ebd9afa26d6342c583423ab23c7f331baa952ae8df",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الجامعة الإسلامية، المدينة المنورة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1255Shawkani.SharhSudur.Shia001059-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1255Shawkani/1255Shawkani.SharhSudur/1255Shawkani.SharhSudur.Shia001059-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1255/1255Shawkani.SharhSudur.Shia001059-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1255Shawkani/1255Shawkani.SharhSudur/1255Shawkani.SharhSudur.Shia001059-ara1",
+      "size_bytes": 46589,
+      "checksum_sha256": "f3c85a9321731ec3bf8dffd2b96a5bac078f3a5ad4422b030c6425ae661483a1",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

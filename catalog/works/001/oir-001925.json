@@ -1,0 +1,73 @@
+{
+  "id": "oir-001925",
+  "slug": "0413-shaykh-mufid-ahkam-nisa",
+  "title": {
+    "canonical": "Ahkam Nisa",
+    "ar": "أحكام النساء"
+  },
+  "author": {
+    "canonical": "Shaykh Mufid",
+    "ar": "الشيخ المفيد"
+  },
+  "aliases": [
+    "أحكام النساء (للشيخ المفيد)"
+  ],
+  "author_death_hijri": 413,
+  "author_death_ce": 1022,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0413ShaykhMufid.AhkamNisa.Shia000005-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0413ShaykhMufid/0413ShaykhMufid.AhkamNisa/0413ShaykhMufid.AhkamNisa.Shia000005-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0413/0413ShaykhMufid.AhkamNisa.Shia000005-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0413ShaykhMufid/0413ShaykhMufid.AhkamNisa/0413ShaykhMufid.AhkamNisa.Shia000005-ara1",
+      "size_bytes": 83359,
+      "checksum_sha256": "096673c96dfa8f435a9b4e504672dc903dbca04ac05357df49a657301c8c8983",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الشيخ مهدي نجف | 1414 - 1993 م"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0413ShaykhMufid.AhkamNisa.Masaha000974-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0413ShaykhMufid/0413ShaykhMufid.AhkamNisa/0413ShaykhMufid.AhkamNisa.Masaha000974-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0413/0413ShaykhMufid.AhkamNisa.Masaha000974-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0413ShaykhMufid/0413ShaykhMufid.AhkamNisa/0413ShaykhMufid.AhkamNisa.Masaha000974-ara1",
+      "size_bytes": 79298,
+      "checksum_sha256": "82b1e14b60f2d36867e392c28440e21d87964bd07a26fa0c48ab69c6a80c9832",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

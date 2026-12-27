@@ -1,0 +1,48 @@
+{
+  "id": "oir-003833",
+  "slug": "0672-ibn-malik-itimad-fi-nazair",
+  "title": {
+    "canonical": "Itimad Fi Nazair",
+    "ar": "الاعتماد في نظائر الظاء والضاد"
+  },
+  "author": {
+    "canonical": "Ibn Malik",
+    "ar": "جمال الدين أبي عبد الله محمد بن عبد الله بن محمد بن عبد الله بن مالك الطاعي الجياني"
+  },
+  "aliases": [],
+  "author_death_hijri": 672,
+  "author_death_ce": 1274,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0672IbnMalik.IctimadFiNazair.Shamela0005368-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0672IbnMalik/0672IbnMalik.IctimadFiNazair/0672IbnMalik.IctimadFiNazair.Shamela0005368-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0672/0672IbnMalik.IctimadFiNazair.Shamela0005368-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0672IbnMalik/0672IbnMalik.IctimadFiNazair/0672IbnMalik.IctimadFiNazair.Shamela0005368-ara1",
+      "size_bytes": 56477,
+      "checksum_sha256": "0c3fb24ecfa436bc4e0bedf0ad62ba86eecdeaa14e6732325a1b6dab7b9c631b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

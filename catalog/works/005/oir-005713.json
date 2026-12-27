@@ -1,0 +1,71 @@
+{
+  "id": "oir-005713",
+  "slug": "0944-ibn-dayba-mukaffirat-dhunub",
+  "title": {
+    "canonical": "Mukaffirat Dhunub",
+    "ar": "مكفرات الذنوب وموجبات الجنة"
+  },
+  "author": {
+    "canonical": "Ibn al-Dayba al-Shaybani",
+    "ar": "ابن الديبع الشيباني"
+  },
+  "aliases": [],
+  "author_death_hijri": 944,
+  "author_death_ce": 1537,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tasawwuf",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0944IbnDaybac.MukaffiratDhunub.JK010204-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0944IbnDaybac/0944IbnDaybac.MukaffiratDhunub/0944IbnDaybac.MukaffiratDhunub.JK010204-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0944/0944IbnDaybac.MukaffiratDhunub.JK010204-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0944IbnDaybac/0944IbnDaybac.MukaffiratDhunub/0944IbnDaybac.MukaffiratDhunub.JK010204-ara1",
+      "size_bytes": 99748,
+      "checksum_sha256": "f88a5e6ebc30ea88dab9a36be458ebd5a4dc926fc1e9c24f7838d35f5dcadac6",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0944IbnDaybac.MukaffiratDhunub.Shamela0028114-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0944IbnDaybac/0944IbnDaybac.MukaffiratDhunub/0944IbnDaybac.MukaffiratDhunub.Shamela0028114-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0944/0944IbnDaybac.MukaffiratDhunub.Shamela0028114-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0944IbnDaybac/0944IbnDaybac.MukaffiratDhunub/0944IbnDaybac.MukaffiratDhunub.Shamela0028114-ara1",
+      "size_bytes": 101212,
+      "checksum_sha256": "a7534d5851659bd2a37e3e808bea93f6950ef754075f6a294f7f41e6f7487b28",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دار الاعتصام"
+    }
+  ]
+}

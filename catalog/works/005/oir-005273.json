@@ -1,0 +1,50 @@
+{
+  "id": "oir-005273",
+  "slug": "0861-ibn-humam-sharh-fath-qadir",
+  "title": {
+    "canonical": "Sharh Fath Qadir",
+    "ar": "شرح فتح القدير"
+  },
+  "author": {
+    "canonical": "Kamal al-Din ibn al-Humam",
+    "ar": "كمال الدين ابن الهمام",
+    "tr": "Kemâleddin İbnü'l-Hümâm"
+  },
+  "aliases": [],
+  "author_death_hijri": 861,
+  "author_death_ce": 1457,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0861IbnHumam.SharhFathQadir.JK000299-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0861IbnHumam/0861IbnHumam.SharhFathQadir/0861IbnHumam.SharhFathQadir.JK000299-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0861/0861IbnHumam.SharhFathQadir.JK000299-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0861IbnHumam/0861IbnHumam.SharhFathQadir/0861IbnHumam.SharhFathQadir.JK000299-ara1",
+      "size_bytes": 11156874,
+      "checksum_sha256": "8f06996431c501a84dcc39a35d906cc5794dc1242ab877c19eb51d9328d3eadf",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "بيروت | دار الفكر"
+    }
+  ]
+}

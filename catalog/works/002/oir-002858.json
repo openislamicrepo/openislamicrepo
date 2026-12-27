@@ -1,0 +1,72 @@
+{
+  "id": "oir-002858",
+  "slug": "0535-qawwam-sunna-hujja-fi-bayan-mahajja",
+  "title": {
+    "canonical": "Hujja Fi Bayan Mahajja",
+    "ar": "الحجة في بيان المحجة وشرح عقيدة أهل السنة"
+  },
+  "author": {
+    "canonical": "Qawwam al-Sunna",
+    "ar": "قوام السنة"
+  },
+  "aliases": [],
+  "author_death_hijri": 535,
+  "author_death_ce": 1141,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0535QawwamSunna.HujjaFiBayanMahajja.JK009160-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0535QawwamSunna/0535QawwamSunna.HujjaFiBayanMahajja/0535QawwamSunna.HujjaFiBayanMahajja.JK009160-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0535/0535QawwamSunna.HujjaFiBayanMahajja.JK009160-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0535QawwamSunna/0535QawwamSunna.HujjaFiBayanMahajja/0535QawwamSunna.HujjaFiBayanMahajja.JK009160-ara1",
+      "size_bytes": 1362285,
+      "checksum_sha256": "c5d055c04e3becb95963b32f6344b441eda8ea82f9256281efd3602131394c14",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد بن ربيع بن هادي عمير المدخلي | السعودية / الرياض | 1419هـ - 1999م | دار الراية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0535QawwamSunna.HujjaFiBayanMahajja.Shamela0006446-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0535QawwamSunna/0535QawwamSunna.HujjaFiBayanMahajja/0535QawwamSunna.HujjaFiBayanMahajja.Shamela0006446-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0535/0535QawwamSunna.HujjaFiBayanMahajja.Shamela0006446-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0535QawwamSunna/0535QawwamSunna.HujjaFiBayanMahajja/0535QawwamSunna.HujjaFiBayanMahajja.Shamela0006446-ara1",
+      "size_bytes": 1368388,
+      "checksum_sha256": "8e2b70416d3124a9e273a90d6cfa324f4d9622222e604d7557c063900a7d63c5",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد بن ربيع بن هادي عمير المدخلي | دار الراية - السعودية / الرياض"
+    }
+  ]
+}

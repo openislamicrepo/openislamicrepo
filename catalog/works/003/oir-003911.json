@@ -1,0 +1,49 @@
+{
+  "id": "oir-003911",
+  "slug": "0683-ibn-munayyir-insaf",
+  "title": {
+    "canonical": "Insaf",
+    "ar": "الإنصاف فيما تضمنه الكشاف"
+  },
+  "author": {
+    "canonical": "Ibn Munayyir",
+    "ar": "ابن المنير الإسكندري"
+  },
+  "aliases": [],
+  "author_death_hijri": 683,
+  "author_death_ce": 1284,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tafsir",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0683IbnMunayyir.Insaf.Shia002374Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0683IbnMunayyir/0683IbnMunayyir.Insaf/0683IbnMunayyir.Insaf.Shia002374Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0683/0683IbnMunayyir.Insaf.Shia002374Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0683IbnMunayyir/0683IbnMunayyir.Insaf/0683IbnMunayyir.Insaf.Shia002374Vols-ara1",
+      "size_bytes": 1481411,
+      "checksum_sha256": "22685fe0785cf1046bde84746d98e65c6eb78494865798de4044e456393d0d95",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "1385 - 1966 م"
+    }
+  ]
+}

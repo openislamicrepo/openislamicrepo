@@ -1,0 +1,73 @@
+{
+  "id": "oir-004474",
+  "slug": "0748-dhahabi-risala-turuq-hadith",
+  "title": {
+    "canonical": "Risala Turuq Hadith",
+    "ar": "رسالة طرق حديث من كنت مولاه فعلي مولاه"
+  },
+  "author": {
+    "canonical": "Shams al-Din al-Dhahabi",
+    "ar": "شمس الدين الذهبي",
+    "tr": "Şemseddin ez-Zehebî"
+  },
+  "aliases": [],
+  "author_death_hijri": 748,
+  "author_death_ce": 1348,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0748Dhahabi.RisalaTuruqHadith.Masaha002199-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0748Dhahabi/0748Dhahabi.RisalaTuruqHadith/0748Dhahabi.RisalaTuruqHadith.Masaha002199-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0748/0748Dhahabi.RisalaTuruqHadith.Masaha002199-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0748Dhahabi/0748Dhahabi.RisalaTuruqHadith/0748Dhahabi.RisalaTuruqHadith.Masaha002199-ara1",
+      "size_bytes": 188394,
+      "checksum_sha256": "c688b69c431845f7d2204781647a2a0dbfa154ed5eb7e9a843deb379de8a2f3e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دليلنا"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0748Dhahabi.RisalaTuruqHadith.Shamela0002582-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0748Dhahabi/0748Dhahabi.RisalaTuruqHadith/0748Dhahabi.RisalaTuruqHadith.Shamela0002582-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0748/0748Dhahabi.RisalaTuruqHadith.Shamela0002582-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0748Dhahabi/0748Dhahabi.RisalaTuruqHadith/0748Dhahabi.RisalaTuruqHadith.Shamela0002582-ara1",
+      "size_bytes": 73169,
+      "checksum_sha256": "b559be6e91aaf2c4923711b947cd10427e3771596f651d45f9c7a7c156969755",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد العزيز الطباطبائي (شيعي)"
+    }
+  ]
+}

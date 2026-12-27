@@ -1,0 +1,48 @@
+{
+  "id": "oir-003683",
+  "slug": "0649-abu-hasan-shafii-fawaid-madaniyya",
+  "title": {
+    "canonical": "Fawaid Madaniyya",
+    "ar": "المجلس الثاني من الفوائد المدنية من حديث أبي الحسن الشافعي"
+  },
+  "author": {
+    "canonical": "Abu al-Hasan al-Shafii",
+    "ar": "أبو الحسن الشافعي"
+  },
+  "aliases": [],
+  "author_death_hijri": 649,
+  "author_death_ce": 1251,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0649AbuHasanShafici.FawaidMadaniyya.ShamAY0032768-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0649AbuHasanShafici/0649AbuHasanShafici.FawaidMadaniyya/0649AbuHasanShafici.FawaidMadaniyya.ShamAY0032768-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0649/0649AbuHasanShafici.FawaidMadaniyya.ShamAY0032768-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0649AbuHasanShafici/0649AbuHasanShafici.FawaidMadaniyya/0649AbuHasanShafici.FawaidMadaniyya.ShamAY0032768-ara1",
+      "size_bytes": 21175,
+      "checksum_sha256": "9371e64cdcc6f3537b3d74706bab260f93d976cbf3f7d52d4317dc4752cbe76a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

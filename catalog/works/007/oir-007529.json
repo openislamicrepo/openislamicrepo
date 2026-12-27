@@ -1,0 +1,48 @@
+{
+  "id": "oir-007529",
+  "slug": "1373-ahmad-amin-kitab-akhlaq",
+  "title": {
+    "canonical": "Kitab Akhlaq",
+    "ar": "كتاب الأخلاق"
+  },
+  "author": {
+    "canonical": "Ahmad Amin",
+    "ar": "أحمد أمين"
+  },
+  "aliases": [],
+  "author_death_hijri": 1373,
+  "author_death_ce": 1954,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tasawwuf",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1373AhmadAmin.KitabAkhlaq.Hindawi074719294-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1373AhmadAmin/1373AhmadAmin.KitabAkhlaq/1373AhmadAmin.KitabAkhlaq.Hindawi074719294-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1373/1373AhmadAmin.KitabAkhlaq.Hindawi074719294-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1373AhmadAmin/1373AhmadAmin.KitabAkhlaq/1373AhmadAmin.KitabAkhlaq.Hindawi074719294-ara1",
+      "size_bytes": 330415,
+      "checksum_sha256": "b49f19c66db93e4fb09045c6bdfb367bf5a65a3cceca189dc6ab7e2f1a3117c3",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

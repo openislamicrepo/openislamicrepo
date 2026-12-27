@@ -1,0 +1,49 @@
+{
+  "id": "oir-002158",
+  "slug": "0431-ibn-fadl-misri-fawaid",
+  "title": {
+    "canonical": "Fawaid",
+    "ar": "فوائد أبي عبد الله الفراء"
+  },
+  "author": {
+    "canonical": "Ibn Fadl Misri",
+    "ar": "محمد بن الفضل بن نظيف أبو عبد الله المصري الفراء"
+  },
+  "aliases": [],
+  "author_death_hijri": 431,
+  "author_death_ce": 1040,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0431IbnFadlMisri.Fawaid.Shamela0029767-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0431IbnFadlMisri/0431IbnFadlMisri.Fawaid/0431IbnFadlMisri.Fawaid.Shamela0029767-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0431/0431IbnFadlMisri.Fawaid.Shamela0029767-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0431IbnFadlMisri/0431IbnFadlMisri.Fawaid/0431IbnFadlMisri.Fawaid.Shamela0029767-ara1",
+      "size_bytes": 35582,
+      "checksum_sha256": "9aa87d9c09653b2df191d1ce6719293727689daba3ae85cdb161bb764f5a11fa",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مخطوط نشر في برنامج جوامع الكلم المجاني التابع لموقع الشبكة الإسلامية"
+    }
+  ]
+}

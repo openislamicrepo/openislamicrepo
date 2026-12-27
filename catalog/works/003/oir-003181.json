@@ -1,0 +1,73 @@
+{
+  "id": "oir-003181",
+  "slug": "0587-abu-maali-furawi-subaiyyat",
+  "title": {
+    "canonical": "Subaiyyat",
+    "ar": "أحاديث محمد بن هشام بن ملاس النميري وهي سباعيات أبي المعالي الفراوي"
+  },
+  "author": {
+    "canonical": "Abu Maali Furawi",
+    "ar": "أبو جعفر محمد بن هشام بن ملاس النميري الدمشقي"
+  },
+  "aliases": [
+    "سباعيات أبي المعالي الفراوي"
+  ],
+  "author_death_hijri": 587,
+  "author_death_ce": 1191,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0587AbuMacaliFurawi.Subaciyyat.Shamela0009664-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0587AbuMacaliFurawi/0587AbuMacaliFurawi.Subaciyyat/0587AbuMacaliFurawi.Subaciyyat.Shamela0009664-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0587/0587AbuMacaliFurawi.Subaciyyat.Shamela0009664-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0587AbuMacaliFurawi/0587AbuMacaliFurawi.Subaciyyat/0587AbuMacaliFurawi.Subaciyyat.Shamela0009664-ara1",
+      "size_bytes": 14120,
+      "checksum_sha256": "ccab7f64959eb35e9121e3bd99c1a0b42007ec8d28a4a642e911dff8fff044d6",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أضواء السلف، الرياض - السعودية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0587AbuMacaliFurawi.Subaciyyat.JK011523-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0587AbuMacaliFurawi/0587AbuMacaliFurawi.Subaciyyat/0587AbuMacaliFurawi.Subaciyyat.JK011523-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0587/0587AbuMacaliFurawi.Subaciyyat.JK011523-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0587AbuMacaliFurawi/0587AbuMacaliFurawi.Subaciyyat/0587AbuMacaliFurawi.Subaciyyat.JK011523-ara1",
+      "size_bytes": 15724,
+      "checksum_sha256": "6fbf2d98b82399e7846849c8696e4dd04737bb1114d9bb3a3f02d6ca59619e07",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

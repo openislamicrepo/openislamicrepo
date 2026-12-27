@@ -1,0 +1,72 @@
+{
+  "id": "oir-005579",
+  "slug": "0911-suyuti-nuzhat-julasa",
+  "title": {
+    "canonical": "Nuzhat Julasa",
+    "ar": "نزهة الجلساء في أشعار النساء"
+  },
+  "author": {
+    "canonical": "Jalal al-Din al-Suyuti",
+    "ar": "جلال الدين السيوطي",
+    "tr": "Celâleddin es-Süyûtî"
+  },
+  "aliases": [],
+  "author_death_hijri": 911,
+  "author_death_ce": 1505,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0911Suyuti.NuzhatJulasa.JK010730-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0911Suyuti/0911Suyuti.NuzhatJulasa/0911Suyuti.NuzhatJulasa.JK010730-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0911/0911Suyuti.NuzhatJulasa.JK010730-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0911Suyuti/0911Suyuti.NuzhatJulasa/0911Suyuti.NuzhatJulasa.JK010730-ara1",
+      "size_bytes": 57763,
+      "checksum_sha256": "895cceb10e957c7f28c90bed0b19d191208dfadc15f7bffe2e09fedb57da8ef4",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0911Suyuti.NuzhatJulasa.Shamela0008200-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0911Suyuti/0911Suyuti.NuzhatJulasa/0911Suyuti.NuzhatJulasa.Shamela0008200-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0911/0911Suyuti.NuzhatJulasa.Shamela0008200-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0911Suyuti/0911Suyuti.NuzhatJulasa/0911Suyuti.NuzhatJulasa.Shamela0008200-ara1",
+      "size_bytes": 58977,
+      "checksum_sha256": "772b91d1078ddf740e151bd46ed0f33192580a2907e695cddaedd1d22c3bc566",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مكتبة القرآن"
+    }
+  ]
+}

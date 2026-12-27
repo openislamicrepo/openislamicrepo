@@ -1,0 +1,48 @@
+{
+  "id": "oir-007280",
+  "slug": "1359-abbas-qummi-mafatih-jinan",
+  "title": {
+    "canonical": "Mafatih Jinan",
+    "ar": "مفاتيح الجنان"
+  },
+  "author": {
+    "canonical": "Abbas Qummi",
+    "ar": "الشيخ عباس القمي"
+  },
+  "aliases": [],
+  "author_death_hijri": 1359,
+  "author_death_ce": 1940,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1359CabbasQummi.MafatihJinan.Zaydiyya0000236-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1359CabbasQummi/1359CabbasQummi.MafatihJinan/1359CabbasQummi.MafatihJinan.Zaydiyya0000236-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1359/1359CabbasQummi.MafatihJinan.Zaydiyya0000236-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1359CabbasQummi/1359CabbasQummi.MafatihJinan/1359CabbasQummi.MafatihJinan.Zaydiyya0000236-ara1",
+      "size_bytes": 1546910,
+      "checksum_sha256": "3593a81f3a19b8adae9a60532c5de51d80b46606c6868d05ab95b281de619f3b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "oir-002954",
+  "slug": "0550-ibn-amr-samani-sahaif-ithna-ashar",
+  "title": {
+    "canonical": "Sahaif Ithna Ashar",
+    "ar": "الصحائف الاثنا عشر لعبد الرحمن بن عمرو السماني"
+  },
+  "author": {
+    "canonical": "Ibn Amru al-Samani",
+    "ar": "ابن عمرو الساماني"
+  },
+  "aliases": [],
+  "author_death_hijri": 550,
+  "author_death_ce": 1155,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0550IbnCamrSamani.SahaifIthnaCashar.ShamAY0032761-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0550IbnCamrSamani/0550IbnCamrSamani.SahaifIthnaCashar/0550IbnCamrSamani.SahaifIthnaCashar.ShamAY0032761-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0550/0550IbnCamrSamani.SahaifIthnaCashar.ShamAY0032761-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0550IbnCamrSamani/0550IbnCamrSamani.SahaifIthnaCashar/0550IbnCamrSamani.SahaifIthnaCashar.ShamAY0032761-ara1",
+      "size_bytes": 30945,
+      "checksum_sha256": "df58e17e3303b5c2ef382ff781ef537e8e9931702444237300f99b321e2e14eb",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

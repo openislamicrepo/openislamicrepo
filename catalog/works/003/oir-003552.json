@@ -1,0 +1,48 @@
+{
+  "id": "oir-003552",
+  "slug": "0632-sharaf-din-ibn-farid-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "ar": "ديوان ابن الفارض"
+  },
+  "author": {
+    "canonical": "Sharaf Din Ibn Farid",
+    "ar": "ابن الفارض"
+  },
+  "aliases": [],
+  "author_death_hijri": 632,
+  "author_death_ce": 1235,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0632SharafDinIbnFarid.Diwan.JK007590-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0632SharafDinIbnFarid/0632SharafDinIbnFarid.Diwan/0632SharafDinIbnFarid.Diwan.JK007590-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0632/0632SharafDinIbnFarid.Diwan.JK007590-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0632SharafDinIbnFarid/0632SharafDinIbnFarid.Diwan/0632SharafDinIbnFarid.Diwan.JK007590-ara1",
+      "size_bytes": 190937,
+      "checksum_sha256": "aae983217cb2d7a1e45bd1778679b405e364cbe1c157146e815b76e8896446d5",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

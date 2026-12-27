@@ -1,0 +1,73 @@
+{
+  "id": "oir-001210",
+  "slug": "0329-ibn-ibrahim-qummi-tafsir",
+  "title": {
+    "canonical": "Tafsir",
+    "ar": "تفسير القرآن"
+  },
+  "author": {
+    "canonical": "Ibn Ibrahim al-Qummi",
+    "ar": "ابن ابراهيم القمي"
+  },
+  "aliases": [
+    "تفسير القمي"
+  ],
+  "author_death_hijri": 329,
+  "author_death_ce": 941,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tafsir",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0329IbnIbrahimQummi.Tafsir.Tafsir04038-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0329IbnIbrahimQummi/0329IbnIbrahimQummi.Tafsir/0329IbnIbrahimQummi.Tafsir.Tafsir04038-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0329/0329IbnIbrahimQummi.Tafsir.Tafsir04038-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0329IbnIbrahimQummi/0329IbnIbrahimQummi.Tafsir/0329IbnIbrahimQummi.Tafsir.Tafsir04038-ara1",
+      "size_bytes": 2168785,
+      "checksum_sha256": "155c88de2cfc8af946db6b4dde8683014eb7798f4496c2a905962eff844f633a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0329IbnIbrahimQummi.Tafsir.Shia002337Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0329IbnIbrahimQummi/0329IbnIbrahimQummi.Tafsir/0329IbnIbrahimQummi.Tafsir.Shia002337Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0329/0329IbnIbrahimQummi.Tafsir.Shia002337Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0329IbnIbrahimQummi/0329IbnIbrahimQummi.Tafsir/0329IbnIbrahimQummi.Tafsir.Shia002337Vols-ara1",
+      "size_bytes": 2372858,
+      "checksum_sha256": "c5da39897a963646344c51211b4a729fd25c041b3beac4bf04088b8b88b576c9",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "تصحيح وتعليق وتقديم : السيد طيب الموسوي الجزائري | صفر 1404"
+    }
+  ]
+}

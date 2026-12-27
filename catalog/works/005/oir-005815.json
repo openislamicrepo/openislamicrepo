@@ -1,0 +1,48 @@
+{
+  "id": "oir-005815",
+  "slug": "0973-abd-wahhab-sharani-lubab-irab",
+  "title": {
+    "canonical": "Lubab Irab",
+    "ar": "لباب الإعراب المانع من اللحن في السنة والكتاب"
+  },
+  "author": {
+    "canonical": "Abd al-Wahhab al-Sharani",
+    "ar": "عبد الوهاب الشعراني"
+  },
+  "aliases": [],
+  "author_death_hijri": 973,
+  "author_death_ce": 1566,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "grammar",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0973CabdWahhabShacrani.LubabIcrab.ShamAY0037060-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0973CabdWahhabShacrani/0973CabdWahhabShacrani.LubabIcrab/0973CabdWahhabShacrani.LubabIcrab.ShamAY0037060-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0973/0973CabdWahhabShacrani.LubabIcrab.ShamAY0037060-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0973CabdWahhabShacrani/0973CabdWahhabShacrani.LubabIcrab/0973CabdWahhabShacrani.LubabIcrab.ShamAY0037060-ara1",
+      "size_bytes": 85788,
+      "checksum_sha256": "c6a01b48de19d659ee5c8cefb042a45a229e462056f1cbefc16f98bbae75e93b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

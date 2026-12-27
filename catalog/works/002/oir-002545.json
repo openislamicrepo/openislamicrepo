@@ -1,0 +1,48 @@
+{
+  "id": "oir-002545",
+  "slug": "0474-ibn-khalaf-baji-tahqiq-madhhab",
+  "title": {
+    "canonical": "Tahqiq Madhhab",
+    "ar": "تحقيق المذهب من أن النبي صلى الله عليه وسلم كتب"
+  },
+  "author": {
+    "canonical": "Ibn Khalaf al-Baji",
+    "ar": "ابن خلف الباجي"
+  },
+  "aliases": [],
+  "author_death_hijri": 474,
+  "author_death_ce": 1081,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0474IbnKhalafBaji.TahqiqMadhhab.ShamAY0036507-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0474IbnKhalafBaji/0474IbnKhalafBaji.TahqiqMadhhab/0474IbnKhalafBaji.TahqiqMadhhab.ShamAY0036507-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0474/0474IbnKhalafBaji.TahqiqMadhhab.ShamAY0036507-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0474IbnKhalafBaji/0474IbnKhalafBaji.TahqiqMadhhab/0474IbnKhalafBaji.TahqiqMadhhab.ShamAY0036507-ara1",
+      "size_bytes": 126427,
+      "checksum_sha256": "22059ffad7c2d4fd93fbfd76a526c0aa39ea3833a52dced950add115408cf400",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

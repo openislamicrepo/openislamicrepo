@@ -1,0 +1,72 @@
+{
+  "id": "oir-003412",
+  "slug": "0614-mansur-abd-allah-majmu",
+  "title": {
+    "canonical": "Majmu",
+    "ar": "المجموع المنصوري الجزء الثاني (القسم الأول)"
+  },
+  "author": {
+    "canonical": "al-Mansur Abd Allah",
+    "ar": "المنصور عبد الله"
+  },
+  "aliases": [
+    "مجموع مكاتبات الإمام المنصور بالله عبدالله بن حمزة(ع)"
+  ],
+  "author_death_hijri": 614,
+  "author_death_ce": 1217,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0614MansurCabdAllah.Majmuc.Zaydiyya0000077Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0614MansurCabdAllah/0614MansurCabdAllah.Majmuc/0614MansurCabdAllah.Majmuc.Zaydiyya0000077Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0614/0614MansurCabdAllah.Majmuc.Zaydiyya0000077Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0614MansurCabdAllah/0614MansurCabdAllah.Majmuc/0614MansurCabdAllah.Majmuc.Zaydiyya0000077Vols-ara1",
+      "size_bytes": 2111242,
+      "checksum_sha256": "fedc87b9033abb32371a25cdfd52afb608d9ae4c00adeb2f19e21a029f39c00d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0614MansurCabdAllah.Majmuc.Zaydiyya0000147-ara2",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0614MansurCabdAllah/0614MansurCabdAllah.Majmuc/0614MansurCabdAllah.Majmuc.Zaydiyya0000147-ara2",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0614/0614MansurCabdAllah.Majmuc.Zaydiyya0000147-ara2",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0614MansurCabdAllah/0614MansurCabdAllah.Majmuc/0614MansurCabdAllah.Majmuc.Zaydiyya0000147-ara2",
+      "size_bytes": 1232264,
+      "checksum_sha256": "cceaa903ff31188e7a45802c17fc51482dacca27bf8b187cb50fc12bf8b21e58",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

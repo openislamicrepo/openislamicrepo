@@ -1,0 +1,72 @@
+{
+  "id": "oir-006577",
+  "slug": "1255-shawkani-adab-talab",
+  "title": {
+    "canonical": "Adab Talab",
+    "ar": "أدب الطلب ومنتهى الأدب"
+  },
+  "author": {
+    "canonical": "Shawkani",
+    "ar": "محمد بن علي بن محمد بن عبد الله الشوكاني اليمني"
+  },
+  "aliases": [],
+  "author_death_hijri": 1255,
+  "author_death_ce": 1839,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tasawwuf",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1255Shawkani.AdabTalab.JK006955-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1255Shawkani/1255Shawkani.AdabTalab/1255Shawkani.AdabTalab.JK006955-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1255/1255Shawkani.AdabTalab.JK006955-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1255Shawkani/1255Shawkani.AdabTalab/1255Shawkani.AdabTalab.JK006955-ara1",
+      "size_bytes": 415473,
+      "checksum_sha256": "68b2960fcfac62ac5ea2ccb2bb52f3340bda57893d72f4ddda2bf74c2ba4dfba",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الله يحيى السريحي | لبنان / بيروت | 1419هـ - 1998م | دار ابن حزم"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1255Shawkani.AdabTalab.Shamela0006854-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1255Shawkani/1255Shawkani.AdabTalab/1255Shawkani.AdabTalab.Shamela0006854-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1255/1255Shawkani.AdabTalab.Shamela0006854-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1255Shawkani/1255Shawkani.AdabTalab/1255Shawkani.AdabTalab.Shamela0006854-ara1",
+      "size_bytes": 414572,
+      "checksum_sha256": "b07d7f9bb2b1279a996c4dd378c8a8b44fe9bb708f31362fcf12da61a6dec23d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الله يحيى السريحي | دار ابن حزم - لبنان / بيروت"
+    }
+  ]
+}

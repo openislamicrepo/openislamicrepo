@@ -1,0 +1,49 @@
+{
+  "id": "oir-005127",
+  "slug": "0842-ibn-nasir-din-dimashqi-tuhfat-ikhbari",
+  "title": {
+    "canonical": "Tuhfat Ikhbari",
+    "ar": "تحفة الإخباري بترجمة البخاري"
+  },
+  "author": {
+    "canonical": "Ibn Nasir al-Din",
+    "ar": "ابن ناصر الدين"
+  },
+  "aliases": [],
+  "author_death_hijri": 842,
+  "author_death_ce": 1438,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0842IbnNasirDinDimashqi.TuhfatIkhbari.ShamAY0034576-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0842IbnNasirDinDimashqi/0842IbnNasirDinDimashqi.TuhfatIkhbari/0842IbnNasirDinDimashqi.TuhfatIkhbari.ShamAY0034576-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0842/0842IbnNasirDinDimashqi.TuhfatIkhbari.ShamAY0034576-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0842IbnNasirDinDimashqi/0842IbnNasirDinDimashqi.TuhfatIkhbari/0842IbnNasirDinDimashqi.TuhfatIkhbari.ShamAY0034576-ara1",
+      "size_bytes": 68877,
+      "checksum_sha256": "b0ad00107f12a0029e8af680b0087ad8fec0fb3ecd9dd915843259fe91525924",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد بن ناصر العجمي | الأولى 1413 ه - 1993 م | دار البشائر الإسلامية [طبع مع التنقيح في صلاة التسبيح له]"
+    }
+  ]
+}

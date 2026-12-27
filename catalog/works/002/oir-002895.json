@@ -1,0 +1,73 @@
+{
+  "id": "oir-002895",
+  "slug": "0540-abu-mansur-jawaliqi-sharh-adab-katib",
+  "title": {
+    "canonical": "Sharh Adab Katib",
+    "ar": "شرح أدب الكاتب"
+  },
+  "author": {
+    "canonical": "Abu Mansur Jawaliqi",
+    "ar": "موهوب بن أحمد بن محمد بن الخضر بن الحسن، أبو منصور ابن الجواليقى"
+  },
+  "aliases": [
+    "شرح أدب الكاتب لابن قتيبة"
+  ],
+  "author_death_hijri": 540,
+  "author_death_ce": 1145,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0540AbuMansurJawaliqi.SharhAdabKatib.JK010646-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0540AbuMansurJawaliqi/0540AbuMansurJawaliqi.SharhAdabKatib/0540AbuMansurJawaliqi.SharhAdabKatib.JK010646-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0540/0540AbuMansurJawaliqi.SharhAdabKatib.JK010646-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0540AbuMansurJawaliqi/0540AbuMansurJawaliqi.SharhAdabKatib/0540AbuMansurJawaliqi.SharhAdabKatib.JK010646-ara1",
+      "size_bytes": 823487,
+      "checksum_sha256": "d3368313851005405953003e356debf18e82fe83e181f90236c8cc1dab75fa2d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0540AbuMansurJawaliqi.SharhAdabKatib.Shamela0001587-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0540AbuMansurJawaliqi/0540AbuMansurJawaliqi.SharhAdabKatib/0540AbuMansurJawaliqi.SharhAdabKatib.Shamela0001587-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0540/0540AbuMansurJawaliqi.SharhAdabKatib.Shamela0001587-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0540AbuMansurJawaliqi/0540AbuMansurJawaliqi.SharhAdabKatib/0540AbuMansurJawaliqi.SharhAdabKatib.Shamela0001587-ara1",
+      "size_bytes": 826270,
+      "checksum_sha256": "fa7a40d22ae17bdf200e7d590eb2e8f2c7ffa71cee6642ffb97e274b0233f226",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دار الكتاب العربي، بيروت"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "oir-003541",
+  "slug": "0630-ibn-muhammad-badr-din-razi-hujaj-quran",
+  "title": {
+    "canonical": "Hujaj Quran",
+    "ar": "كتاب حجج القرآن"
+  },
+  "author": {
+    "canonical": "Ibn Muhammad Badr Din Razi",
+    "ar": "أحمد بن محمد بن أحمد المظفر ابن المختار، أبو العباس بدر الدين الرازي الحنفي"
+  },
+  "aliases": [],
+  "author_death_hijri": 630,
+  "author_death_ce": 1233,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "ulum-al-quran",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0630IbnMuhammadBadrDinRazi.HujajQuran.JK001098-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0630IbnMuhammadBadrDinRazi/0630IbnMuhammadBadrDinRazi.HujajQuran/0630IbnMuhammadBadrDinRazi.HujajQuran.JK001098-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0630/0630IbnMuhammadBadrDinRazi.HujajQuran.JK001098-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0630IbnMuhammadBadrDinRazi/0630IbnMuhammadBadrDinRazi.HujajQuran/0630IbnMuhammadBadrDinRazi.HujajQuran.JK001098-ara1",
+      "size_bytes": 199680,
+      "checksum_sha256": "27caea7e3d31f69e03dfb90dc3682e0190aed5fe5850cdfe8bf9b7d01ade97da",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أحمد عمر المحمصاني الأزهري | لبنان | 1402هـ- 1982م | دار الرائد العربي"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0630IbnMuhammadBadrDinRazi.HujajQuran.Shamela0005548-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0630IbnMuhammadBadrDinRazi/0630IbnMuhammadBadrDinRazi.HujajQuran/0630IbnMuhammadBadrDinRazi.HujajQuran.Shamela0005548-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0630/0630IbnMuhammadBadrDinRazi.HujajQuran.Shamela0005548-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0630IbnMuhammadBadrDinRazi/0630IbnMuhammadBadrDinRazi.HujajQuran/0630IbnMuhammadBadrDinRazi.HujajQuran.Shamela0005548-ara1",
+      "size_bytes": 197727,
+      "checksum_sha256": "2afe1cbb2e426145bcd8aa687578f734d7195948809cbe1b59ce3a4223fd9820",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أحمد عمر المحمصاني الأزهري | دار الرائد العربي - لبنان"
+    }
+  ]
+}

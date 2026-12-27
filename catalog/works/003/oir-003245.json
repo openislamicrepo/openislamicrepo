@@ -1,0 +1,49 @@
+{
+  "id": "oir-003245",
+  "slug": "0597-ibn-jawzi-birr-wa-sila",
+  "title": {
+    "canonical": "Birr Wa Sila",
+    "ar": "البر والصلة لابن الجوزي"
+  },
+  "author": {
+    "canonical": "Ibn al-Jawzi",
+    "ar": "ابن الجوزي"
+  },
+  "aliases": [],
+  "author_death_hijri": 597,
+  "author_death_ce": 1201,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tasawwuf",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0597IbnJawzi.BirrWaSila.Shamela0009379-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0597IbnJawzi/0597IbnJawzi.BirrWaSila/0597IbnJawzi.BirrWaSila.Shamela0009379-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0597/0597IbnJawzi.BirrWaSila.Shamela0009379-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0597IbnJawzi/0597IbnJawzi.BirrWaSila/0597IbnJawzi.BirrWaSila.Shamela0009379-ara1",
+      "size_bytes": 404876,
+      "checksum_sha256": "3df996a7b24681b0d98e6ab4ce516226750dd9b59454349ee178b7d2847c30d7",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عادل عبد الموجود، علي معوض | مؤسسة الكتب الثقافية، بيروت - لبنان"
+    }
+  ]
+}

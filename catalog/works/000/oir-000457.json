@@ -1,0 +1,71 @@
+{
+  "id": "oir-000457",
+  "slug": "0245-muhammad-ibn-habib-mukhtalaf-qabail",
+  "title": {
+    "canonical": "Mukhtalaf Qabail",
+    "ar": "مختلف القبائل ومؤتلفها"
+  },
+  "author": {
+    "canonical": "Muhammad ibn Habib",
+    "ar": "محمد بن حبيب"
+  },
+  "aliases": [],
+  "author_death_hijri": 245,
+  "author_death_ce": 859,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0245MuhammadIbnHabib.MukhtalafQabail.Shamela0026540-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0245MuhammadIbnHabib/0245MuhammadIbnHabib.MukhtalafQabail/0245MuhammadIbnHabib.MukhtalafQabail.Shamela0026540-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0245/0245MuhammadIbnHabib.MukhtalafQabail.Shamela0026540-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0245MuhammadIbnHabib/0245MuhammadIbnHabib.MukhtalafQabail/0245MuhammadIbnHabib.MukhtalafQabail.Shamela0026540-ara1.completed",
+      "size_bytes": 85392,
+      "checksum_sha256": "3cf8aa818dfcdcafeffff7eada9a35296db5a4d7d4e5b358b5ee21bff8faa442",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/949453879 | إبراهيم الأبياري | دار الكتب الإسلامية، دار الكتاب المصري - القاهرة، دار الكتاب اللبناني - بيروت"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0245MuhammadIbnHabib.MukhtalafQabail.JK010501-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0245MuhammadIbnHabib/0245MuhammadIbnHabib.MukhtalafQabail/0245MuhammadIbnHabib.MukhtalafQabail.JK010501-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0245/0245MuhammadIbnHabib.MukhtalafQabail.JK010501-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0245MuhammadIbnHabib/0245MuhammadIbnHabib.MukhtalafQabail/0245MuhammadIbnHabib.MukhtalafQabail.JK010501-ara1",
+      "size_bytes": 81727,
+      "checksum_sha256": "cdb62533ad6b63ec221c3d855ffcf04d928c15ac9dd5efccc53339ac82f7ab11",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

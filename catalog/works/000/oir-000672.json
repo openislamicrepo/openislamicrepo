@@ -1,0 +1,75 @@
+{
+  "id": "oir-000672",
+  "slug": "0275-abu-dawud-sijistani-masail-imam-ahmad",
+  "title": {
+    "canonical": "Masail Imam Ahmad",
+    "ar": "مسائل الإمام أحمد رواية أبي داود السجستاني"
+  },
+  "author": {
+    "canonical": "Abu Dawud al-Sijistani",
+    "ar": "أبو داود السجستاني",
+    "tr": "Ebû Dâvûd es-Sicistânî"
+  },
+  "aliases": [
+    "مسائل الإمام أحمد رواية أبي داود"
+  ],
+  "author_death_hijri": 275,
+  "author_death_ce": 889,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0275AbuDawudSijistani.MasailImamAhmad.Shamela0021487-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0275AbuDawudSijistani/0275AbuDawudSijistani.MasailImamAhmad/0275AbuDawudSijistani.MasailImamAhmad.Shamela0021487-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0275/0275AbuDawudSijistani.MasailImamAhmad.Shamela0021487-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0275AbuDawudSijistani/0275AbuDawudSijistani.MasailImamAhmad/0275AbuDawudSijistani.MasailImamAhmad.Shamela0021487-ara1",
+      "size_bytes": 593904,
+      "checksum_sha256": "b8553f6c50612886c86eac69d91ca1d5bbec48be7f54e2ea5d2fb0e302c8c611",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أبي معاذ طارق بن عوض الله بن محمد | مكتبة ابن تيمية، مصر"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0275AbuDawudSijistani.MasailImamAhmad.ShamAY0034273-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0275AbuDawudSijistani/0275AbuDawudSijistani.MasailImamAhmad/0275AbuDawudSijistani.MasailImamAhmad.ShamAY0034273-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0275/0275AbuDawudSijistani.MasailImamAhmad.ShamAY0034273-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0275AbuDawudSijistani/0275AbuDawudSijistani.MasailImamAhmad/0275AbuDawudSijistani.MasailImamAhmad.ShamAY0034273-ara1",
+      "size_bytes": 647768,
+      "checksum_sha256": "c238c03ed8af4296df7e866562a5d1cf057f555d629240292570a1566ca8feaa",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد بهجة البيطار و محمد رشيد رضا | 1353 ه | دار المعرفة"
+    }
+  ]
+}

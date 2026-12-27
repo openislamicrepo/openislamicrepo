@@ -1,0 +1,72 @@
+{
+  "id": "oir-005639",
+  "slug": "0920-ibn-khalil-zayn-din-malati-ghayat-sul",
+  "title": {
+    "canonical": "Ghayat Sul",
+    "ar": "غاية السول في سيرة الرسول"
+  },
+  "author": {
+    "canonical": "Ibn Khalil Zayn Din Malati",
+    "ar": "زين الدين عبد الباسط بن خليل بن شاهين الشينمي"
+  },
+  "aliases": [],
+  "author_death_hijri": 920,
+  "author_death_ce": 1514,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "sira",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0920IbnKhalilZaynDinMalati.GhayatSul.JK001093-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0920IbnKhalilZaynDinMalati/0920IbnKhalilZaynDinMalati.GhayatSul/0920IbnKhalilZaynDinMalati.GhayatSul.JK001093-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0920/0920IbnKhalilZaynDinMalati.GhayatSul.JK001093-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0920IbnKhalilZaynDinMalati/0920IbnKhalilZaynDinMalati.GhayatSul/0920IbnKhalilZaynDinMalati.GhayatSul.JK001093-ara1",
+      "size_bytes": 43964,
+      "checksum_sha256": "ebc06246afee348580aa9422693a6e28c239ca41963acf5c6d02de26f8f400bf",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دكتور محمد كمال الدين عز الدين علي | بيروت - لبنان | 1408هـ - 1988م | عالم الكتب"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0920IbnKhalilZaynDinMalati.GhayatSul.Shamela0006591-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0920IbnKhalilZaynDinMalati/0920IbnKhalilZaynDinMalati.GhayatSul/0920IbnKhalilZaynDinMalati.GhayatSul.Shamela0006591-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0920/0920IbnKhalilZaynDinMalati.GhayatSul.Shamela0006591-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0920IbnKhalilZaynDinMalati/0920IbnKhalilZaynDinMalati.GhayatSul/0920IbnKhalilZaynDinMalati.GhayatSul.Shamela0006591-ara1",
+      "size_bytes": 43896,
+      "checksum_sha256": "ae74d50e607f6bf8e2a614c847252c868c8166ef9a90d5523d76a2fba447534a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دكتور محمد كمال الدين عز الدين علي | عالم الكتب - بيروت - لبنان"
+    }
+  ]
+}

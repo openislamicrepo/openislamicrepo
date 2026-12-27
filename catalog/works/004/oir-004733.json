@@ -1,0 +1,74 @@
+{
+  "id": "oir-004733",
+  "slug": "0774-ibn-muhammad-shams-din-ibn-mawsili-mukhtasar-sawaiq-mursala",
+  "title": {
+    "canonical": "Mukhtasar Sawaiq Mursala",
+    "ar": "مختصر الصواعق المرسلة على الجهمية والمعطلة"
+  },
+  "author": {
+    "canonical": "Ibn Muhammad Shams Din Ibn Mawsili",
+    "ar": "محمد بن محمد بن عبد الكريم الموصلي الشافعي"
+  },
+  "aliases": [
+    "مختصر الصواعق المرسلة ط دار الفكر"
+  ],
+  "author_death_hijri": 774,
+  "author_death_ce": 1373,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0774IbnMuhammadShamsDinIbnMawsili.MukhtasarSawaciqMursala.Shamela0008363-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0774IbnMuhammadShamsDinIbnMawsili/0774IbnMuhammadShamsDinIbnMawsili.MukhtasarSawaciqMursala/0774IbnMuhammadShamsDinIbnMawsili.MukhtasarSawaciqMursala.Shamela0008363-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0774/0774IbnMuhammadShamsDinIbnMawsili.MukhtasarSawaciqMursala.Shamela0008363-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0774IbnMuhammadShamsDinIbnMawsili/0774IbnMuhammadShamsDinIbnMawsili.MukhtasarSawaciqMursala/0774IbnMuhammadShamsDinIbnMawsili.MukhtasarSawaciqMursala.Shamela0008363-ara1",
+      "size_bytes": 1907791,
+      "checksum_sha256": "c78e92c7cef77afe592b49541ddfd14bf591a07930673f6c4edf8aee007852ff",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "سيد إبراهيم | دار الحديث، القاهرة - مصر"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0774IbnMuhammadShamsDinIbnMawsili.MukhtasarSawaciqMursala.ShamAY0037747-ara2",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0774IbnMuhammadShamsDinIbnMawsili/0774IbnMuhammadShamsDinIbnMawsili.MukhtasarSawaciqMursala/0774IbnMuhammadShamsDinIbnMawsili.MukhtasarSawaciqMursala.ShamAY0037747-ara2",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0774/0774IbnMuhammadShamsDinIbnMawsili.MukhtasarSawaciqMursala.ShamAY0037747-ara2",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0774IbnMuhammadShamsDinIbnMawsili/0774IbnMuhammadShamsDinIbnMawsili.MukhtasarSawaciqMursala/0774IbnMuhammadShamsDinIbnMawsili.MukhtasarSawaciqMursala.ShamAY0037747-ara2",
+      "size_bytes": 2242493,
+      "checksum_sha256": "ef72e00d9b30a98d5dbcb853fb092133ce4de3cb312e2d647ba21318d0419741",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دار الفكر - بيروت"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "oir-003423",
+  "slug": "0616-muhibb-din-ukbari-irab-lamiyat-shanfara",
+  "title": {
+    "canonical": "Irab Lamiyat Shanfara",
+    "ar": "إعراب لامية الشنفري"
+  },
+  "author": {
+    "canonical": "Muhibb al-Din al-Ukbari",
+    "ar": "محب الدين العكبري"
+  },
+  "aliases": [],
+  "author_death_hijri": 616,
+  "author_death_ce": 1219,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "grammar",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0616MuhibbDinCukbari.IcrabLamiyatShanfara.JK001129-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0616MuhibbDinCukbari/0616MuhibbDinCukbari.IcrabLamiyatShanfara/0616MuhibbDinCukbari.IcrabLamiyatShanfara.JK001129-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0616/0616MuhibbDinCukbari.IcrabLamiyatShanfara.JK001129-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0616MuhibbDinCukbari/0616MuhibbDinCukbari.IcrabLamiyatShanfara/0616MuhibbDinCukbari.IcrabLamiyatShanfara.JK001129-ara1",
+      "size_bytes": 74091,
+      "checksum_sha256": "c12e88ec426eb4cc6176f9bf95bcd48645de671d6b4cdce402ac8a9a91efba76",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد أديب عبد الواحد جمران | بيروت | 1404هـ 1984م | المكتب الإسلامي"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0616MuhibbDinCukbari.IcrabLamiyatShanfara.Shamela0006998-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0616MuhibbDinCukbari/0616MuhibbDinCukbari.IcrabLamiyatShanfara/0616MuhibbDinCukbari.IcrabLamiyatShanfara.Shamela0006998-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0616/0616MuhibbDinCukbari.IcrabLamiyatShanfara.Shamela0006998-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0616MuhibbDinCukbari/0616MuhibbDinCukbari.IcrabLamiyatShanfara/0616MuhibbDinCukbari.IcrabLamiyatShanfara.Shamela0006998-ara1",
+      "size_bytes": 71542,
+      "checksum_sha256": "2dd375abcd26c6332ef0165e7b55828729e1d201c82b25e646de48843f1dde2f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد أديب عبد الواحد جمران | المكتب الإسلامي - بيروت"
+    }
+  ]
+}

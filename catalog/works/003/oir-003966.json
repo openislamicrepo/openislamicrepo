@@ -1,0 +1,73 @@
+{
+  "id": "oir-003966",
+  "slug": "0690-ibn-bukhari-mashyakha",
+  "title": {
+    "canonical": "Mashyakha",
+    "ar": "مشيخة ابن البخاري"
+  },
+  "author": {
+    "canonical": "Ibn al-Bukhari",
+    "ar": "ابن البخاري"
+  },
+  "aliases": [
+    "الموافقات العوالي"
+  ],
+  "author_death_hijri": 690,
+  "author_death_ce": 1291,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0690IbnBukhari.Mashyakha.ShamAY0032864-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0690IbnBukhari/0690IbnBukhari.Mashyakha/0690IbnBukhari.Mashyakha.ShamAY0032864-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0690/0690IbnBukhari.Mashyakha.ShamAY0032864-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0690IbnBukhari/0690IbnBukhari.Mashyakha/0690IbnBukhari.Mashyakha.ShamAY0032864-ara1",
+      "size_bytes": 77303,
+      "checksum_sha256": "4e19eda966a084b454a441cd51a69dc57e72d7fc1f4b74e93ef848db51ecd046",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0690IbnBukhari.Mashyakha.Shamela0029738-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0690IbnBukhari/0690IbnBukhari.Mashyakha/0690IbnBukhari.Mashyakha.Shamela0029738-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0690/0690IbnBukhari.Mashyakha.Shamela0029738-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0690IbnBukhari/0690IbnBukhari.Mashyakha/0690IbnBukhari.Mashyakha.Shamela0029738-ara1",
+      "size_bytes": 75653,
+      "checksum_sha256": "ba2d110145231b37ba965d6008d0b12b169c648065281abb27be97dd06839a90",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مخطوط نشر في برنامج جوامع الكلم المجاني التابع لموقع الشبكة الإسلامية"
+    }
+  ]
+}

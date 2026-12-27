@@ -1,0 +1,72 @@
+{
+  "id": "oir-003574",
+  "slug": "0637-ibn-athir-diya-din-jami-kabir",
+  "title": {
+    "canonical": "Jami Kabir",
+    "ar": "الجامع الكبير في صناعة المنظوم من الكلام والمنثور"
+  },
+  "author": {
+    "canonical": "Diya al-Din Ibn al-Athir",
+    "ar": "ضياء الدين ابن الأثير"
+  },
+  "aliases": [],
+  "author_death_hijri": 637,
+  "author_death_ce": 1240,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0637IbnAthirDiyaDin.JamicKabir.Shamela0037475-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0637IbnAthirDiyaDin/0637IbnAthirDiyaDin.JamicKabir/0637IbnAthirDiyaDin.JamicKabir.Shamela0037475-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0637/0637IbnAthirDiyaDin.JamicKabir.Shamela0037475-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0637IbnAthirDiyaDin/0637IbnAthirDiyaDin.JamicKabir/0637IbnAthirDiyaDin.JamicKabir.Shamela0037475-ara1",
+      "size_bytes": 584097,
+      "checksum_sha256": "34a643fef513137b2a2ab1819a3a5ad2891368d0aaabf12a9492786b8cd88b85",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مصطفى جواد | 1375هـ | مطبعة المجمع العلمي"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0637IbnAthirDiyaDin.JamicKabir.ShamAY0000865-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0637IbnAthirDiyaDin/0637IbnAthirDiyaDin.JamicKabir/0637IbnAthirDiyaDin.JamicKabir.ShamAY0000865-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0637/0637IbnAthirDiyaDin.JamicKabir.ShamAY0000865-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0637IbnAthirDiyaDin/0637IbnAthirDiyaDin.JamicKabir/0637IbnAthirDiyaDin.JamicKabir.ShamAY0000865-ara1",
+      "size_bytes": 587136,
+      "checksum_sha256": "650b2bfb072a92420c332117126b7db696779d41be1126eb1184b9fc58698096",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مصطفى جواد | 1375هـ | مطبعة المجمع العلمي"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "oir-005630",
+  "slug": "0914-sarim-din-waziri-mukhtasar-fi-ulum-hadith",
+  "title": {
+    "canonical": "Mukhtasar Fi Ulum Hadith",
+    "ar": "مختصر في علوم الحديث"
+  },
+  "author": {
+    "canonical": "Sarim al-Din al-Waziri",
+    "ar": "صارم الدين الوزيري"
+  },
+  "aliases": [],
+  "author_death_hijri": 914,
+  "author_death_ce": 1508,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0914SarimDinWaziri.MukhtasarFiCulumHadith.Zaydiyya0000252-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0914SarimDinWaziri/0914SarimDinWaziri.MukhtasarFiCulumHadith/0914SarimDinWaziri.MukhtasarFiCulumHadith.Zaydiyya0000252-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0914/0914SarimDinWaziri.MukhtasarFiCulumHadith.Zaydiyya0000252-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0914SarimDinWaziri/0914SarimDinWaziri.MukhtasarFiCulumHadith/0914SarimDinWaziri.MukhtasarFiCulumHadith.Zaydiyya0000252-ara1",
+      "size_bytes": 52135,
+      "checksum_sha256": "d0188bc863f0e2298970b6bfd1ef274ebb65ab57661d4754ac06447a0aa3546b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0914SarimDinWaziri.MukhtasarFiCulumHadith.Zaydiyya0000470-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0914SarimDinWaziri/0914SarimDinWaziri.MukhtasarFiCulumHadith/0914SarimDinWaziri.MukhtasarFiCulumHadith.Zaydiyya0000470-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0914/0914SarimDinWaziri.MukhtasarFiCulumHadith.Zaydiyya0000470-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0914SarimDinWaziri/0914SarimDinWaziri.MukhtasarFiCulumHadith/0914SarimDinWaziri.MukhtasarFiCulumHadith.Zaydiyya0000470-ara1",
+      "size_bytes": 71226,
+      "checksum_sha256": "79ff630e82a8bdd16d2a12a78740763a379615f67c387b73cc0f4590ebae0dea",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد يحيى سالم عزان"
+    }
+  ]
+}

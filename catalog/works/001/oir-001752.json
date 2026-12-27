@@ -1,0 +1,73 @@
+{
+  "id": "oir-001752",
+  "slug": "0392-ibn-jinni-mawsili-mubhij-fi-tafsir-asma-shuara",
+  "title": {
+    "canonical": "Mubhij Fi Tafsir Asma Shuara",
+    "ar": "المبهج في تفسير أسماء شعراء ديوان الحماسة"
+  },
+  "author": {
+    "canonical": "Ibn Jinni al-Mawsili",
+    "ar": "ابن جني الموصلي"
+  },
+  "aliases": [
+    "المبهج"
+  ],
+  "author_death_hijri": 392,
+  "author_death_ce": 1002,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tafsir",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0392IbnJinniMawsili.MubhijFiTafsirAsmaShucara.Shamela0009244-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0392IbnJinniMawsili/0392IbnJinniMawsili.MubhijFiTafsirAsmaShucara/0392IbnJinniMawsili.MubhijFiTafsirAsmaShucara.Shamela0009244-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0392/0392IbnJinniMawsili.MubhijFiTafsirAsmaShucara.Shamela0009244-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0392IbnJinniMawsili/0392IbnJinniMawsili.MubhijFiTafsirAsmaShucara/0392IbnJinniMawsili.MubhijFiTafsirAsmaShucara.Shamela0009244-ara1.completed",
+      "size_bytes": 170582,
+      "checksum_sha256": "408a6ac3417418030e89b3a899997a61801862e5cacd3769de2ae5b16785c620",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/4770519360 | دار الهجرة للطباعة والنشر والتوزيع، دمشق"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0392IbnJinniMawsili.MubhijFiTafsirAsmaShucara.JK010614-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0392IbnJinniMawsili/0392IbnJinniMawsili.MubhijFiTafsirAsmaShucara/0392IbnJinniMawsili.MubhijFiTafsirAsmaShucara.JK010614-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0392/0392IbnJinniMawsili.MubhijFiTafsirAsmaShucara.JK010614-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0392IbnJinniMawsili/0392IbnJinniMawsili.MubhijFiTafsirAsmaShucara/0392IbnJinniMawsili.MubhijFiTafsirAsmaShucara.JK010614-ara1",
+      "size_bytes": 166682,
+      "checksum_sha256": "bbfbb37c799c3f6d481a520819a2c9b782efd50ce275f9c0459081cfc36d8120",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

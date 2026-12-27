@@ -1,0 +1,50 @@
+{
+  "id": "oir-002697",
+  "slug": "0502-raghib-isbahani-tafsir",
+  "title": {
+    "canonical": "Tafsir",
+    "ar": "تفسير الراغب الأصفهاني"
+  },
+  "author": {
+    "canonical": "al-Raghib al-Isfahani",
+    "ar": "الراغب الأصفهاني",
+    "tr": "Râgıb el-İsfahânî"
+  },
+  "aliases": [],
+  "author_death_hijri": 502,
+  "author_death_ce": 1108,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tafsir",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0502RaghibIsbahani.Tafsir.Shamela0009231-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0502RaghibIsbahani/0502RaghibIsbahani.Tafsir/0502RaghibIsbahani.Tafsir.Shamela0009231-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0502/0502RaghibIsbahani.Tafsir.Shamela0009231-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0502RaghibIsbahani/0502RaghibIsbahani.Tafsir/0502RaghibIsbahani.Tafsir.Shamela0009231-ara1",
+      "size_bytes": 2543095,
+      "checksum_sha256": "6e314f5e0ce400669edb987b85d09777319b7299d893b55dee989a0e5861418b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. عادل بن علي الشدي | د. محمد عبد العزيز بسيوني | د. هند بنت محمد بن زاهد سردار | دار الوطن - الرياض | كلية الآداب - جامعة طنطا | كلية الدعوة وأصول الدين - جامعة أم القرى"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "oir-005295",
+  "slug": "0874-ibn-taghribirdi-hawadith-duhur",
+  "title": {
+    "canonical": "Hawadith Duhur",
+    "ar": "حوادث الدهور في مدى الأيام و الشهور"
+  },
+  "author": {
+    "canonical": "Ibn Taghri birdi",
+    "ar": "ابن تغري بردي،الأتابكي"
+  },
+  "aliases": [],
+  "author_death_hijri": 874,
+  "author_death_ce": 1470,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0874IbnTaghribirdi.HawadithDuhur.JK010774-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0874IbnTaghribirdi/0874IbnTaghribirdi.HawadithDuhur/0874IbnTaghribirdi.HawadithDuhur.JK010774-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0874/0874IbnTaghribirdi.HawadithDuhur.JK010774-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0874IbnTaghribirdi/0874IbnTaghribirdi.HawadithDuhur/0874IbnTaghribirdi.HawadithDuhur.JK010774-ara1",
+      "size_bytes": 324364,
+      "checksum_sha256": "4129741dd4a87273e430d3beb4898838d438b0cd30a0c61036ba93225017d5c0",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0874IbnTaghribirdi.HawadithDuhur.Shamela0009807-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0874IbnTaghribirdi/0874IbnTaghribirdi.HawadithDuhur/0874IbnTaghribirdi.HawadithDuhur.Shamela0009807-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0874/0874IbnTaghribirdi.HawadithDuhur.Shamela0009807-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0874IbnTaghribirdi/0874IbnTaghribirdi.HawadithDuhur/0874IbnTaghribirdi.HawadithDuhur.Shamela0009807-ara1",
+      "size_bytes": 328315,
+      "checksum_sha256": "533799feb23568c7d0e650d7bbc74258c02bfab20ea7f73fa16cec3f14818f63",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/1021290709 | د/ محمد كمال الدين عز الدين | عالم الكتب"
+    }
+  ]
+}

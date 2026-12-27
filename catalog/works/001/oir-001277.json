@@ -1,0 +1,48 @@
+{
+  "id": "oir-001277",
+  "slug": "0338-abu-ishaq-ibn-abi-thabit-hadith",
+  "title": {
+    "canonical": "Hadith",
+    "ar": "الجزء الأول والثاني من حديث ابن أبي ثابت"
+  },
+  "author": {
+    "canonical": "Abu Ishaq Ibn Abi Thabit",
+    "ar": "أبو إسحاق إبراهيم بن محمد بن أحمد بن أبي ثابت"
+  },
+  "aliases": [],
+  "author_death_hijri": 338,
+  "author_death_ce": 950,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0338AbuIshaqIbnAbiThabit.Hadith.ShamAY0032844-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0338AbuIshaqIbnAbiThabit/0338AbuIshaqIbnAbiThabit.Hadith/0338AbuIshaqIbnAbiThabit.Hadith.ShamAY0032844-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0338/0338AbuIshaqIbnAbiThabit.Hadith.ShamAY0032844-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0338AbuIshaqIbnAbiThabit/0338AbuIshaqIbnAbiThabit.Hadith/0338AbuIshaqIbnAbiThabit.Hadith.ShamAY0032844-ara1",
+      "size_bytes": 103310,
+      "checksum_sha256": "232b6f716018fb21b8158ed46dcc18eafd1fff58fb53e85d3558326f36738d8a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

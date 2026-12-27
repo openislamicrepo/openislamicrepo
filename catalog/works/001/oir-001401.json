@@ -1,0 +1,74 @@
+{
+  "id": "oir-001401",
+  "slug": "0360-abu-bakr-ajurri-fadl-qiyam-layl",
+  "title": {
+    "canonical": "Fadl Qiyam Layl",
+    "ar": "فضل قيام الليل والتهجد"
+  },
+  "author": {
+    "canonical": "Abu Bakr al-Ajurri",
+    "ar": "أبو بكر الآجري"
+  },
+  "aliases": [
+    "فضل عشر ذي الحجة"
+  ],
+  "author_death_hijri": 360,
+  "author_death_ce": 971,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0360AbuBakrAjurri.FadlQiyamLayl.Shamela0012746-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0360AbuBakrAjurri/0360AbuBakrAjurri.FadlQiyamLayl/0360AbuBakrAjurri.FadlQiyamLayl.Shamela0012746-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0360/0360AbuBakrAjurri.FadlQiyamLayl.Shamela0012746-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0360AbuBakrAjurri/0360AbuBakrAjurri.FadlQiyamLayl/0360AbuBakrAjurri.FadlQiyamLayl.Shamela0012746-ara1.completed",
+      "size_bytes": 40390,
+      "checksum_sha256": "269541d533e17850aabe6e183fb505296830e947a2ef608d7985df206c76859b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://www.worldcat.org/title/4770393419 | عبد اللطيف بن محمد الجيلاني الآسفي | دار الخضيري - المدينة المنورة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0360AbuBakrAjurri.FadlQiyamLayl.ShamAY0001300-ara2",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0360AbuBakrAjurri/0360AbuBakrAjurri.FadlQiyamLayl/0360AbuBakrAjurri.FadlQiyamLayl.ShamAY0001300-ara2",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0360/0360AbuBakrAjurri.FadlQiyamLayl.ShamAY0001300-ara2",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0360AbuBakrAjurri/0360AbuBakrAjurri.FadlQiyamLayl/0360AbuBakrAjurri.FadlQiyamLayl.ShamAY0001300-ara2",
+      "size_bytes": 34298,
+      "checksum_sha256": "fd009e32deeddb52dcfdfdd303bf530ead90e43b571b0f65f07284a98efe6958",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أبو عبد الله عمار بن سعيد تمالت الجزائري | الأولى | مكتبة العمرين العلمية - دولة الأمارات العربية المتحدة - الشارقة"
+    }
+  ]
+}

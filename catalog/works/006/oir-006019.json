@@ -1,0 +1,48 @@
+{
+  "id": "oir-006019",
+  "slug": "1034-ahmad-sirhindi-radd-rawafid",
+  "title": {
+    "canonical": "Radd Rawafid",
+    "ar": "رسالة رد الروافض"
+  },
+  "author": {
+    "canonical": "Ahmad Sirhindi",
+    "ar": "أحمد بن عبد الأحد بن زين العابدين، العمري الفاروقي نسبا، السرهندي مولدا ووطنا، الحنفي مذهبا"
+  },
+  "aliases": [],
+  "author_death_hijri": 1034,
+  "author_death_ce": 1625,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1034AhmadSirhindi.RaddRawafid.Shamela0036475-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1034AhmadSirhindi/1034AhmadSirhindi.RaddRawafid/1034AhmadSirhindi.RaddRawafid.Shamela0036475-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1034/1034AhmadSirhindi.RaddRawafid.Shamela0036475-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1034AhmadSirhindi/1034AhmadSirhindi.RaddRawafid/1034AhmadSirhindi.RaddRawafid.Shamela0036475-ara1",
+      "size_bytes": 74611,
+      "checksum_sha256": "6312d4cc6725098a30aa89c6cb4683c9bc6b9a770adb8f7028447fdbd613f37c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

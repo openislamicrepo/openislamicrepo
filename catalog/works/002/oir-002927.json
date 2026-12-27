@@ -1,0 +1,49 @@
+{
+  "id": "oir-002927",
+  "slug": "0544-qadi-iyad-ikmal-mulim",
+  "title": {
+    "canonical": "Ikmal Mulim",
+    "ar": "إكمال المعلم بفوائد مسلم"
+  },
+  "author": {
+    "canonical": "al-Qadi Iyad",
+    "ar": "القاضي عياض"
+  },
+  "aliases": [],
+  "author_death_hijri": 544,
+  "author_death_ce": 1149,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith-commentary",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0544QadiCiyad.IkmalMuclim.Sham19Y0122406-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0544QadiCiyad/0544QadiCiyad.IkmalMuclim/0544QadiCiyad.IkmalMuclim.Sham19Y0122406-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0544/0544QadiCiyad.IkmalMuclim.Sham19Y0122406-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0544QadiCiyad/0544QadiCiyad.IkmalMuclim/0544QadiCiyad.IkmalMuclim.Sham19Y0122406-ara1",
+      "size_bytes": 12611312,
+      "checksum_sha256": "748c66182e05fedf6e1e8734be154fa22b4f9f52568929799d6c73b9bbcd1028",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الدكتور يحْيَى إِسْمَاعِيل | الأولى، 1419 هـ - 1998 م | دار الوفاء للطباعة والنشر والتوزيع، مصر"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "id": "oir-001036",
+  "slug": "0310-tabari-tahdhib-athar",
+  "title": {
+    "canonical": "Tahdhib Athar",
+    "ar": "تهذيب الآثار"
+  },
+  "author": {
+    "canonical": "Muhammad ibn Jarir al-Tabari",
+    "ar": "محمد بن جرير الطبري",
+    "tr": "Muhammed b. Cerîr et-Taberî"
+  },
+  "aliases": [],
+  "author_death_hijri": 310,
+  "author_death_ce": 923,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0310Tabari.TahdhibAthar.JK008250Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0310Tabari/0310Tabari.TahdhibAthar/0310Tabari.TahdhibAthar.JK008250Vols-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0310/0310Tabari.TahdhibAthar.JK008250Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0310Tabari/0310Tabari.TahdhibAthar/0310Tabari.TahdhibAthar.JK008250Vols-ara1.mARkdown",
+      "size_bytes": 3258127,
+      "checksum_sha256": "1270d15c477b3df82feb7b14eff3d912641809ff804007bec2710177f3e22887",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/566238931 | http://www.worldcat.org/oclc/236000786 | محمود محمد شاكر | القاهرة | مطبعة المدني"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0310Tabari.TahdhibAthar.Shamela0013090Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0310Tabari/0310Tabari.TahdhibAthar/0310Tabari.TahdhibAthar.Shamela0013090Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0310/0310Tabari.TahdhibAthar.Shamela0013090Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0310Tabari/0310Tabari.TahdhibAthar/0310Tabari.TahdhibAthar.Shamela0013090Vols-ara1",
+      "size_bytes": 3375459,
+      "checksum_sha256": "5cef34fcfbe4eb6b112cc33e3949979a68cf5192566c1590acb5b0a20bea45b9",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/566238931 | http://www.worldcat.org/oclc/236000786 | محمود محمد شاكر | مطبعة المدني - القاهرة"
+    }
+  ]
+}

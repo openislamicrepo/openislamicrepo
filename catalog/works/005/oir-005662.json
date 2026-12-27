@@ -1,0 +1,72 @@
+{
+  "id": "oir-005662",
+  "slug": "0926-zakariyya-ansari-hudud-aniqa",
+  "title": {
+    "canonical": "Hudud Aniqa",
+    "ar": "الحدود الأنيقة والتعريفات الدقيقة"
+  },
+  "author": {
+    "canonical": "Zakariya al-Ansari",
+    "ar": "زكريا الأنصاري"
+  },
+  "aliases": [],
+  "author_death_hijri": 926,
+  "author_death_ce": 1520,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "lexicography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0926ZakariyyaAnsari.HududAniqa.JK000245-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0926ZakariyyaAnsari/0926ZakariyyaAnsari.HududAniqa/0926ZakariyyaAnsari.HududAniqa.JK000245-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0926/0926ZakariyyaAnsari.HududAniqa.JK000245-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0926ZakariyyaAnsari/0926ZakariyyaAnsari.HududAniqa/0926ZakariyyaAnsari.HududAniqa.JK000245-ara1",
+      "size_bytes": 20468,
+      "checksum_sha256": "8030d75c974dc7089e981a0678e00eedeaf74be182f779a854cae3d4d4a3ddcc",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. مازن المبارك | بيروت | 1411 | دار الفكر المعاصر"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0926ZakariyyaAnsari.HududAniqa.Shamela0007036-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0926ZakariyyaAnsari/0926ZakariyyaAnsari.HududAniqa/0926ZakariyyaAnsari.HududAniqa.Shamela0007036-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0926/0926ZakariyyaAnsari.HududAniqa.Shamela0007036-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0926ZakariyyaAnsari/0926ZakariyyaAnsari.HududAniqa/0926ZakariyyaAnsari.HududAniqa.Shamela0007036-ara1",
+      "size_bytes": 20324,
+      "checksum_sha256": "8cfd4eccb41af98665ef7e0d589248371b38968ad2e5298ec23b5aff7033509f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. مازن المبارك | دار الفكر المعاصر - بيروت"
+    }
+  ]
+}

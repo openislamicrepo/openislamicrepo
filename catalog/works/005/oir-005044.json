@@ -1,0 +1,74 @@
+{
+  "id": "oir-005044",
+  "slug": "0832-taqi-fasi-dhayl-taqyid",
+  "title": {
+    "canonical": "Dhayl Taqyid",
+    "ar": "ذيل التقييد في رواة السنن والأسانيد"
+  },
+  "author": {
+    "canonical": "al-Taqi al-Fasi",
+    "ar": "التقي الفاسي"
+  },
+  "aliases": [
+    "ذيل التقييد"
+  ],
+  "author_death_hijri": 832,
+  "author_death_ce": 1429,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "bibliography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0832TaqiFasi.DhaylTaqyid.Shamela0008884-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0832TaqiFasi/0832TaqiFasi.DhaylTaqyid/0832TaqiFasi.DhaylTaqyid.Shamela0008884-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0832/0832TaqiFasi.DhaylTaqyid.Shamela0008884-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0832TaqiFasi/0832TaqiFasi.DhaylTaqyid/0832TaqiFasi.DhaylTaqyid.Shamela0008884-ara1.completed",
+      "size_bytes": 1760562,
+      "checksum_sha256": "b2d5468d39d5f033b707c65118af4c6dfea7b87d11cc2b8924320a1afa9a73ce",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/144585530 | كمال يوسف الحوت | دار الكتب العلمية، بيروت، لبنان"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0832TaqiFasi.DhaylTaqyid.JK000680-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0832TaqiFasi/0832TaqiFasi.DhaylTaqyid/0832TaqiFasi.DhaylTaqyid.JK000680-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0832/0832TaqiFasi.DhaylTaqyid.JK000680-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0832TaqiFasi/0832TaqiFasi.DhaylTaqyid/0832TaqiFasi.DhaylTaqyid.JK000680-ara1",
+      "size_bytes": 1740659,
+      "checksum_sha256": "38233bfe48fdc24f005efef03f04ac03c7cca9596b27af8aa31127c527859e05",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "كمال يوسف الحوت | بيروت | 1410 | دار الكتب العلمية"
+    }
+  ]
+}

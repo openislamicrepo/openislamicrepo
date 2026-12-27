@@ -1,0 +1,48 @@
+{
+  "id": "oir-000972",
+  "slug": "0301-ibn-idris-ansari-hadith-abi-dhawala",
+  "title": {
+    "canonical": "Hadith Abi Dhawala",
+    "ar": "من حديث أبي ذوالة وغيره"
+  },
+  "author": {
+    "canonical": "Ibn Idris Ansari",
+    "ar": "أبو علي الحسين بن إدريس الأنصاري"
+  },
+  "aliases": [],
+  "author_death_hijri": 301,
+  "author_death_ce": 914,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0301IbnIdrisAnsari.HadithAbiDhawala.ShamAY0032810-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0301IbnIdrisAnsari/0301IbnIdrisAnsari.HadithAbiDhawala/0301IbnIdrisAnsari.HadithAbiDhawala.ShamAY0032810-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0301/0301IbnIdrisAnsari.HadithAbiDhawala.ShamAY0032810-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0301IbnIdrisAnsari/0301IbnIdrisAnsari.HadithAbiDhawala/0301IbnIdrisAnsari.HadithAbiDhawala.ShamAY0032810-ara1",
+      "size_bytes": 22540,
+      "checksum_sha256": "84b03685d36d13031d37681d6f6432c4231311468f68f1f5b095708a7c3d0a86",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

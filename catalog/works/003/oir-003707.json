@@ -1,0 +1,74 @@
+{
+  "id": "oir-003707",
+  "slug": "0654-sibt-ibn-jawzi-ithar-insaf",
+  "title": {
+    "canonical": "Ithar Insaf",
+    "ar": "إيثار الإنصاف في آثار الخلاف"
+  },
+  "author": {
+    "canonical": "Sibt Ibn al-Jawzi",
+    "ar": "سبط ابن الجوزي"
+  },
+  "aliases": [
+    "إيثار الإنصاف"
+  ],
+  "author_death_hijri": 654,
+  "author_death_ce": 1256,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0654SibtIbnJawzi.ItharInsaf.Shamela0006349-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0654SibtIbnJawzi/0654SibtIbnJawzi.ItharInsaf/0654SibtIbnJawzi.ItharInsaf.Shamela0006349-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0654/0654SibtIbnJawzi.ItharInsaf.Shamela0006349-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0654SibtIbnJawzi/0654SibtIbnJawzi.ItharInsaf/0654SibtIbnJawzi.ItharInsaf.Shamela0006349-ara1",
+      "size_bytes": 476991,
+      "checksum_sha256": "b5d17d588ba6932cffeadc5bbac464ffd201f7b8a68de8b3a4c26b1c96727514",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "ناصر العلي الناصر الخليفي | دار السلام - القاهرة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0654SibtIbnJawzi.ItharInsaf.JK000247-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0654SibtIbnJawzi/0654SibtIbnJawzi.ItharInsaf/0654SibtIbnJawzi.ItharInsaf.JK000247-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0654/0654SibtIbnJawzi.ItharInsaf.JK000247-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0654SibtIbnJawzi/0654SibtIbnJawzi.ItharInsaf/0654SibtIbnJawzi.ItharInsaf.JK000247-ara1",
+      "size_bytes": 477652,
+      "checksum_sha256": "f52f33baca81413e4de3d424a1f9374d7d4035024d0281771e543d3abc2c2ca0",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "ناصر العلي الناصر الخليفي | القاهرة | 1408 | دار السلام"
+    }
+  ]
+}

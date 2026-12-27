@@ -1,0 +1,72 @@
+{
+  "id": "oir-002402",
+  "slug": "0458-ibn-sida-mursi-muhkam-wa-muhit",
+  "title": {
+    "canonical": "Muhkam Wa Muhit",
+    "ar": "المحكم والمحيط الأعظم"
+  },
+  "author": {
+    "canonical": "Ibn Sida Mursi",
+    "ar": "أبو الحسن علي بن إسماعيل بن سيده المرسي"
+  },
+  "aliases": [],
+  "author_death_hijri": 458,
+  "author_death_ce": 1066,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0458IbnSidaMursi.MuhkamWaMuhit.JK006962-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0458IbnSidaMursi/0458IbnSidaMursi.MuhkamWaMuhit/0458IbnSidaMursi.MuhkamWaMuhit.JK006962-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0458/0458IbnSidaMursi.MuhkamWaMuhit.JK006962-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0458IbnSidaMursi/0458IbnSidaMursi.MuhkamWaMuhit/0458IbnSidaMursi.MuhkamWaMuhit.JK006962-ara1",
+      "size_bytes": 10649921,
+      "checksum_sha256": "f5c831d016c0b3c3adbf51d2177485aba881bfda03ead540ee352cfabeb310cc",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الحميد هنداوي | بيروت | 2000م | دار الكتب العلمية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0458IbnSidaMursi.MuhkamWaMuhit.Shamela0009757-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0458IbnSidaMursi/0458IbnSidaMursi.MuhkamWaMuhit/0458IbnSidaMursi.MuhkamWaMuhit.Shamela0009757-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0458/0458IbnSidaMursi.MuhkamWaMuhit.Shamela0009757-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0458IbnSidaMursi/0458IbnSidaMursi.MuhkamWaMuhit/0458IbnSidaMursi.MuhkamWaMuhit.Shamela0009757-ara1",
+      "size_bytes": 10556241,
+      "checksum_sha256": "8af7a09736c2c3be2e54eb190d9ff14211e30fe21574a4a1d3a366f3e33839d4",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الحميد هنداوي | دار الكتب العلمية - بيروت"
+    }
+  ]
+}

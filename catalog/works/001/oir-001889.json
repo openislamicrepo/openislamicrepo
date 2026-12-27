@@ -1,0 +1,48 @@
+{
+  "id": "oir-001889",
+  "slug": "0410-ibn-balawayh-majlis",
+  "title": {
+    "canonical": "Majlis",
+    "ar": "مجلس لابن بالويه"
+  },
+  "author": {
+    "canonical": "Ibn Balawayh",
+    "ar": "ابن بالويه"
+  },
+  "aliases": [],
+  "author_death_hijri": 410,
+  "author_death_ce": 1019,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0410IbnBalawayh.Majlis.ShamAY0032790-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0410IbnBalawayh/0410IbnBalawayh.Majlis/0410IbnBalawayh.Majlis.ShamAY0032790-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0410/0410IbnBalawayh.Majlis.ShamAY0032790-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0410IbnBalawayh/0410IbnBalawayh.Majlis/0410IbnBalawayh.Majlis.ShamAY0032790-ara1",
+      "size_bytes": 9844,
+      "checksum_sha256": "1bb8084c64bb6c05c87ba846bdc868778d0faa2802dd7cb24628b9e4f00df7de",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

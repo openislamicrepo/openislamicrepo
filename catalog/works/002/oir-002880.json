@@ -1,0 +1,49 @@
+{
+  "id": "oir-002880",
+  "slug": "0537-najm-din-abu-hafs-nasafi-taysir-fi-tafsir",
+  "title": {
+    "canonical": "Taysir Fi Tafsir",
+    "ar": "تفسير أبي حفص النسفي (التيسير في التفسير)"
+  },
+  "author": {
+    "canonical": "Najm Din Abu Hafs Nasafi",
+    "ar": "النسفي، أبو حفص"
+  },
+  "aliases": [],
+  "author_death_hijri": 537,
+  "author_death_ce": 1143,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tafsir",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0537NajmDinAbuHafsNasafi.TaysirFiTafsir.Meshkat00057178-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0537NajmDinAbuHafsNasafi/0537NajmDinAbuHafsNasafi.TaysirFiTafsir/0537NajmDinAbuHafsNasafi.TaysirFiTafsir.Meshkat00057178-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0537/0537NajmDinAbuHafsNasafi.TaysirFiTafsir.Meshkat00057178-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0537NajmDinAbuHafsNasafi/0537NajmDinAbuHafsNasafi.TaysirFiTafsir/0537NajmDinAbuHafsNasafi.TaysirFiTafsir.Meshkat00057178-ara1.completed",
+      "size_bytes": 12243180,
+      "checksum_sha256": "6965cadbd7d25f5f646ebc02bf4bc17cf8d71a038097f341acf40287cc1f28b0",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الأولى - 1440 ه - 2019 م | دار اللباب - بيروت"
+    }
+  ]
+}

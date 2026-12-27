@@ -1,0 +1,73 @@
+{
+  "id": "oir-005368",
+  "slug": "0894-ibn-qasim-rassa-tunisi-sharh-hudud",
+  "title": {
+    "canonical": "Sharh Hudud",
+    "ar": "شرح حدود ابن عرفة"
+  },
+  "author": {
+    "canonical": "Ibn Qasim Rassa Tunisi",
+    "ar": "محمد بن قاسم الأنصاري، أبو عبد الله، الرصاع"
+  },
+  "aliases": [
+    "الهداية الكافية الشافية لبيان حقائق الإمام ابن عرفة الوافية. (شرح حدود ابن عرفة للرصاع)"
+  ],
+  "author_death_hijri": 894,
+  "author_death_ce": 1489,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0894IbnQasimRassacTunisi.SharhHudud.JK011705-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0894IbnQasimRassacTunisi/0894IbnQasimRassacTunisi.SharhHudud/0894IbnQasimRassacTunisi.SharhHudud.JK011705-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0894/0894IbnQasimRassacTunisi.SharhHudud.JK011705-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0894IbnQasimRassacTunisi/0894IbnQasimRassacTunisi.SharhHudud/0894IbnQasimRassacTunisi.SharhHudud.JK011705-ara1",
+      "size_bytes": 1603340,
+      "checksum_sha256": "47c7c388ea95d8f28aea579128b880f56ee911493599a7467806878334bdb955",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0894IbnQasimRassacTunisi.SharhHudud.Shamela0021610-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0894IbnQasimRassacTunisi/0894IbnQasimRassacTunisi.SharhHudud/0894IbnQasimRassacTunisi.SharhHudud.Shamela0021610-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0894/0894IbnQasimRassacTunisi.SharhHudud.Shamela0021610-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0894IbnQasimRassacTunisi/0894IbnQasimRassacTunisi.SharhHudud/0894IbnQasimRassacTunisi.SharhHudud.Shamela0021610-ara1",
+      "size_bytes": 1618012,
+      "checksum_sha256": "a3e5d004178d087f5fade86180b271170c87b104905573b7c26ef34b62c641b8",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "المكتبة العلمية"
+    }
+  ]
+}

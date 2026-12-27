@@ -1,0 +1,72 @@
+{
+  "id": "oir-001329",
+  "slug": "0347-ibn-yunus-sadafi-tarikh",
+  "title": {
+    "canonical": "Tarikh",
+    "ar": "تاريخ ابن يونس الصدفي"
+  },
+  "author": {
+    "canonical": "Ibn Yunus al-Sadafi",
+    "ar": "ابن يونس الصدفي"
+  },
+  "aliases": [],
+  "author_death_hijri": 347,
+  "author_death_ce": 958,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0347IbnYunusSadafi.Tarikh.Shamela0011686-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0347IbnYunusSadafi/0347IbnYunusSadafi.Tarikh/0347IbnYunusSadafi.Tarikh.Shamela0011686-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0347/0347IbnYunusSadafi.Tarikh.Shamela0011686-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0347IbnYunusSadafi/0347IbnYunusSadafi.Tarikh/0347IbnYunusSadafi.Tarikh.Shamela0011686-ara1.mARkdown",
+      "size_bytes": 887857,
+      "checksum_sha256": "c41089bbc6c8643522e9ebbf0440a489c7fa39310c92358a8341728f186c3e5c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/741213544 | دار الكتب العلمية، بيروت"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0347IbnYunusSadafi.Tarikh.Masaha004774Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0347IbnYunusSadafi/0347IbnYunusSadafi.Tarikh/0347IbnYunusSadafi.Tarikh.Masaha004774Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0347/0347IbnYunusSadafi.Tarikh.Masaha004774Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0347IbnYunusSadafi/0347IbnYunusSadafi.Tarikh/0347IbnYunusSadafi.Tarikh.Masaha004774Vols-ara1",
+      "size_bytes": 3498404,
+      "checksum_sha256": "dad046967fce6292ff34b57b6f3ee306b95827e76b09f5d3070982680b5b3be2",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الفتاح الفتحي عبد الفتاح | دار الكتب العلمية"
+    }
+  ]
+}

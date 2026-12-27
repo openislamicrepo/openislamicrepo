@@ -1,0 +1,48 @@
+{
+  "id": "oir-001727",
+  "slug": "0388-ibn-hasan-hatimi-hilyat-muhadara",
+  "title": {
+    "canonical": "Hilyat Muhadara",
+    "ar": "حلية المحاضرة"
+  },
+  "author": {
+    "canonical": "Ibn Hasan Hatimi",
+    "ar": "محمد بن الحسن بن المظفر الحاتمي، أبو علي"
+  },
+  "aliases": [],
+  "author_death_hijri": 388,
+  "author_death_ce": 998,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0388IbnHasanHatimi.HilyatMuhadara.Shamela0005372-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0388IbnHasanHatimi/0388IbnHasanHatimi.HilyatMuhadara/0388IbnHasanHatimi.HilyatMuhadara.Shamela0005372-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0388/0388IbnHasanHatimi.HilyatMuhadara.Shamela0005372-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0388IbnHasanHatimi/0388IbnHasanHatimi.HilyatMuhadara/0388IbnHasanHatimi.HilyatMuhadara.Shamela0005372-ara1",
+      "size_bytes": 872044,
+      "checksum_sha256": "55ae7267ef13dab23b491a9cbf63799e20331965d8671720eff18755ca71864f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

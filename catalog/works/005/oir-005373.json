@@ -1,0 +1,49 @@
+{
+  "id": "oir-005373",
+  "slug": "0895-sibt-maridini-sharh-fusul",
+  "title": {
+    "canonical": "Sharh Fusul",
+    "ar": "شرح الفصول المهمة في مواريث الأمة"
+  },
+  "author": {
+    "canonical": "Sibt Maridini",
+    "ar": "محمد بن محمد بن أحمد الغزال الدمشقي، بدر الدين، الشهير بسبط المارديني"
+  },
+  "aliases": [],
+  "author_death_hijri": 895,
+  "author_death_ce": 1490,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0895SibtMaridini.SharhFusul.Shamela0012018-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0895SibtMaridini/0895SibtMaridini.SharhFusul/0895SibtMaridini.SharhFusul.Shamela0012018-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0895/0895SibtMaridini.SharhFusul.Shamela0012018-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0895SibtMaridini/0895SibtMaridini.SharhFusul/0895SibtMaridini.SharhFusul.Shamela0012018-ara1",
+      "size_bytes": 642177,
+      "checksum_sha256": "1ddb84d2395e183dde8784391379817b91189267fb5d554f9d86baa4cd1394d3",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أحمد بن سليمان بن يوسف العريني | دار العاصمة"
+    }
+  ]
+}

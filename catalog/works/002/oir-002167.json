@@ -1,0 +1,74 @@
+{
+  "id": "oir-002167",
+  "slug": "0434-ibn-ahmad-harawi-fawaid",
+  "title": {
+    "canonical": "Fawaid",
+    "ar": "فوائد أبي ذر عبد بن أحمد الهروي"
+  },
+  "author": {
+    "canonical": "Ibn Ahmad Harawi",
+    "ar": "أبو ذر عبيد بن أحمد بن محمد بن عبد الله بن غفير بن محمد الأنصاري الخراساني الهروي"
+  },
+  "aliases": [
+    "الجزء من فوائد حديث: أبي ذر عبد بن أحمد الهروي"
+  ],
+  "author_death_hijri": 434,
+  "author_death_ce": 1043,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0434IbnAhmadHarawi.Fawaid.JK001095-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0434IbnAhmadHarawi/0434IbnAhmadHarawi.Fawaid/0434IbnAhmadHarawi.Fawaid.JK001095-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0434/0434IbnAhmadHarawi.Fawaid.JK001095-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0434IbnAhmadHarawi/0434IbnAhmadHarawi.Fawaid/0434IbnAhmadHarawi.Fawaid.JK001095-ara1",
+      "size_bytes": 35242,
+      "checksum_sha256": "8901eece151cf450b228d0d5b5d709bb89deeb2a75d7a05ca2ad827081b850c0",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أ[و الحسن سمير بن حسين ولد سعدي القرشي الهاشمي الحسني | الرياض | 1418هـ - 1998م | مكتبة الرشد"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0434IbnAhmadHarawi.Fawaid.Shamela0013143-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0434IbnAhmadHarawi/0434IbnAhmadHarawi.Fawaid/0434IbnAhmadHarawi.Fawaid.Shamela0013143-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0434/0434IbnAhmadHarawi.Fawaid.Shamela0013143-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0434IbnAhmadHarawi/0434IbnAhmadHarawi.Fawaid/0434IbnAhmadHarawi.Fawaid.Shamela0013143-ara1",
+      "size_bytes": 34891,
+      "checksum_sha256": "0684c1ea4576bce4df61ce93b926d3fce9aae9b439d71187b24f7567e0a5d91b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أبو الحسن سمير بن حسين ولد سعدي القرشي الهاشمي الحسني | مكتبة الرشد - الرياض"
+    }
+  ]
+}

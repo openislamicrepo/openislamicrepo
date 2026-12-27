@@ -1,0 +1,49 @@
+{
+  "id": "oir-005099",
+  "slug": "0841-jamal-din-ibn-fahd-hilli-uddat-dai",
+  "title": {
+    "canonical": "Uddat Dai",
+    "ar": "عدة الداعي"
+  },
+  "author": {
+    "canonical": "Jamal Din Ibn Fahd Hilli",
+    "ar": "ابن فهد الحلي"
+  },
+  "aliases": [],
+  "author_death_hijri": 841,
+  "author_death_ce": 1438,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0841JamalDinIbnFahdHilli.CuddatDaci.Shia001391-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0841JamalDinIbnFahdHilli/0841JamalDinIbnFahdHilli.CuddatDaci/0841JamalDinIbnFahdHilli.CuddatDaci.Shia001391-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0841/0841JamalDinIbnFahdHilli.CuddatDaci.Shia001391-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0841JamalDinIbnFahdHilli/0841JamalDinIbnFahdHilli.CuddatDaci/0841JamalDinIbnFahdHilli.CuddatDaci.Shia001391-ara1",
+      "size_bytes": 586952,
+      "checksum_sha256": "f6b60b0d4ad2c340fbde1f732232569d87f80ea64c71ac587d4f403b9efeba48",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "تصحيح : احمد الموحدي القمي"
+    }
+  ]
+}

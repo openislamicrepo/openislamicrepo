@@ -1,0 +1,49 @@
+{
+  "id": "oir-005042",
+  "slug": "0832-taqi-fasi-arbaun-hadithan",
+  "title": {
+    "canonical": "Arbaun Hadithan",
+    "ar": "الأربعين حديثا المتباينة الأسانيد"
+  },
+  "author": {
+    "canonical": "al-Taqi al-Fasi",
+    "ar": "التقي الفاسي"
+  },
+  "aliases": [],
+  "author_death_hijri": 832,
+  "author_death_ce": 1429,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0832TaqiFasi.ArbacunHadithan.ShamAY0033674-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0832TaqiFasi/0832TaqiFasi.ArbacunHadithan/0832TaqiFasi.ArbacunHadithan.ShamAY0033674-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0832/0832TaqiFasi.ArbacunHadithan.ShamAY0033674-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0832TaqiFasi/0832TaqiFasi.ArbacunHadithan/0832TaqiFasi.ArbacunHadithan.ShamAY0033674-ara1",
+      "size_bytes": 103736,
+      "checksum_sha256": "c0df53a84f285e34cce287c02949a747e4614df44fddc65822a48e0bfecdf4d5",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد بن إبراهيم الحسين | الأولى، 1432 ه - 2011 م | دار البشائر الإسلامية - بيروت"
+    }
+  ]
+}

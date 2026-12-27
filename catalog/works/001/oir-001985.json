@@ -1,0 +1,97 @@
+{
+  "id": "oir-001985",
+  "slug": "0415-ali-ibn-bishran-umawi-amali",
+  "title": {
+    "canonical": "Amali",
+    "ar": "مجلسان من أمالي أبي الحسين ابن بشران"
+  },
+  "author": {
+    "canonical": "Ali ibn Bishran al-Umawi",
+    "ar": "علي بن بشران الأموي"
+  },
+  "aliases": [
+    "جزء فيه مجلسان من أمالي أبي الحسين بن بشران",
+    "الثاني من أمالي أبي الحسين بن بشران"
+  ],
+  "author_death_hijri": 415,
+  "author_death_ce": 1024,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0415CaliIbnBishranUmawi.Amali.ShamAY0038034-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0415CaliIbnBishranUmawi/0415CaliIbnBishranUmawi.Amali/0415CaliIbnBishranUmawi.Amali.ShamAY0038034-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0415/0415CaliIbnBishranUmawi.Amali.ShamAY0038034-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0415CaliIbnBishranUmawi/0415CaliIbnBishranUmawi.Amali/0415CaliIbnBishranUmawi.Amali.ShamAY0038034-ara1",
+      "size_bytes": 33434,
+      "checksum_sha256": "2994d754f14ab56f6cae039556f35c1fca75d34a5b335586cb1e8460eb861518",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0415CaliIbnBishranUmawi.Amali.Shamela0026562-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0415CaliIbnBishranUmawi/0415CaliIbnBishranUmawi.Amali/0415CaliIbnBishranUmawi.Amali.Shamela0026562-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0415/0415CaliIbnBishranUmawi.Amali.Shamela0026562-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0415CaliIbnBishranUmawi/0415CaliIbnBishranUmawi.Amali/0415CaliIbnBishranUmawi.Amali.Shamela0026562-ara1",
+      "size_bytes": 29751,
+      "checksum_sha256": "6d915a2bd2c7af4fb757123b260b7edec8c2d95c3120d837f491cb7c6c51a660",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أبي عبد الله حمزة الجزائري | الدار الأثرية [ضمن مجموع كتاب سلوك طريق السلف وستة أجزاء أخرى]"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0415CaliIbnBishranUmawi.Amali.Shamela0030399-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0415CaliIbnBishranUmawi/0415CaliIbnBishranUmawi.Amali/0415CaliIbnBishranUmawi.Amali.Shamela0030399-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0415/0415CaliIbnBishranUmawi.Amali.Shamela0030399-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0415CaliIbnBishranUmawi/0415CaliIbnBishranUmawi.Amali/0415CaliIbnBishranUmawi.Amali.Shamela0030399-ara1",
+      "size_bytes": 14582,
+      "checksum_sha256": "167b47b3ac5cd643042722454992beeefc4adabb458d18f644baa9723aeb3d15",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مخطوط نشر في برنامج جوامع الكلم المجاني التابع لموقع الشبكة الإسلامية"
+    }
+  ]
+}

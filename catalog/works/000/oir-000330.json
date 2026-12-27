@@ -1,0 +1,49 @@
+{
+  "id": "oir-000330",
+  "slug": "0215-akhfash-awsat-maani-quran",
+  "title": {
+    "canonical": "Maani Quran",
+    "ar": "معانى القرآن للأخفش [معتزلى]"
+  },
+  "author": {
+    "canonical": "Akhfash Awsat",
+    "ar": "أبو الحسن المجاشعي بالولاء، البلخي ثم البصري"
+  },
+  "aliases": [],
+  "author_death_hijri": 215,
+  "author_death_ce": 830,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tafsir",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0215AkhfashAwsat.MacaniQuran.Shamela0022371-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0215AkhfashAwsat/0215AkhfashAwsat.MacaniQuran/0215AkhfashAwsat.MacaniQuran.Shamela0022371-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0215/0215AkhfashAwsat.MacaniQuran.Shamela0022371-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0215AkhfashAwsat/0215AkhfashAwsat.MacaniQuran/0215AkhfashAwsat.MacaniQuran.Shamela0022371-ara1",
+      "size_bytes": 869922,
+      "checksum_sha256": "908b5a14527db92663a504d6ca62446df07ce1dbb1027a43b525db3725b66539",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الدكتورة هدى محمود قراعة | مكتبة الخانجي، القاهرة"
+    }
+  ]
+}

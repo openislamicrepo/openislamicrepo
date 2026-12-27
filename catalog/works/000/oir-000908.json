@@ -1,0 +1,70 @@
+{
+  "id": "oir-000908",
+  "slug": "0298-hadi-ila-haqq-yahya-radd-ala-ahl-zaygh",
+  "title": {
+    "canonical": "Radd Ala Ahl Zaygh",
+    "ar": "كتاب الرد على أهل الزيغ من المشبهين"
+  },
+  "author": {
+    "canonical": "al-Hadi Ila al-Haqq Yahya",
+    "ar": "الهادي الى الحقق يحيى"
+  },
+  "aliases": [],
+  "author_death_hijri": 298,
+  "author_death_ce": 911,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0298HadiIlaHaqqYahya.RaddCalaAhlZaygh.Zaydiyya0000076BK6-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0298HadiIlaHaqqYahya/0298HadiIlaHaqqYahya.RaddCalaAhlZaygh/0298HadiIlaHaqqYahya.RaddCalaAhlZaygh.Zaydiyya0000076BK6-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0298/0298HadiIlaHaqqYahya.RaddCalaAhlZaygh.Zaydiyya0000076BK6-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0298HadiIlaHaqqYahya/0298HadiIlaHaqqYahya.RaddCalaAhlZaygh/0298HadiIlaHaqqYahya.RaddCalaAhlZaygh.Zaydiyya0000076BK6-ara1.completed",
+      "size_bytes": 19448,
+      "checksum_sha256": "5f4612c91d142525d4173ec99a3bd1593e0c55dcf9e6dd04bd2bfd3b7213f9c2",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0298HadiIlaHaqqYahya.RaddCalaAhlZaygh.Zaydiyya0000073BK9-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0298HadiIlaHaqqYahya/0298HadiIlaHaqqYahya.RaddCalaAhlZaygh/0298HadiIlaHaqqYahya.RaddCalaAhlZaygh.Zaydiyya0000073BK9-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0298/0298HadiIlaHaqqYahya.RaddCalaAhlZaygh.Zaydiyya0000073BK9-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0298HadiIlaHaqqYahya/0298HadiIlaHaqqYahya.RaddCalaAhlZaygh/0298HadiIlaHaqqYahya.RaddCalaAhlZaygh.Zaydiyya0000073BK9-ara1.completed",
+      "size_bytes": 21642,
+      "checksum_sha256": "b64dd65adc6f9a194ef6eebd14430da2dee4985fe1994c0f6172cf18de029e07",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

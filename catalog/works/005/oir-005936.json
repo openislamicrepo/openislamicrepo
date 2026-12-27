@@ -1,0 +1,73 @@
+{
+  "id": "oir-005936",
+  "slug": "1014-mulla-ali-qari-fayd-muin",
+  "title": {
+    "canonical": "Fayd Muin",
+    "ar": "فيض المعين"
+  },
+  "author": {
+    "canonical": "Mulla Ali Qari",
+    "ar": "علي بن (سلطان) محمد، أبو الحسن نور الدين الملا الهروي القاري"
+  },
+  "aliases": [
+    "فيض المعين على جمع الأربعين في فضل القرآن المبين"
+  ],
+  "author_death_hijri": 1014,
+  "author_death_ce": 1605,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1014MullaCaliQari.FaydMucin.JK010189-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1014MullaCaliQari/1014MullaCaliQari.FaydMucin/1014MullaCaliQari.FaydMucin.JK010189-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1014/1014MullaCaliQari.FaydMucin.JK010189-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1014MullaCaliQari/1014MullaCaliQari.FaydMucin/1014MullaCaliQari.FaydMucin.JK010189-ara1",
+      "size_bytes": 22178,
+      "checksum_sha256": "46e04c2328f27a9106173aca31f57b03177b8ffa2f5a52a305370fa96142ec3d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1014MullaCaliQari.FaydMucin.Shamela0031378-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1014MullaCaliQari/1014MullaCaliQari.FaydMucin/1014MullaCaliQari.FaydMucin.Shamela0031378-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1014/1014MullaCaliQari.FaydMucin.Shamela0031378-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1014MullaCaliQari/1014MullaCaliQari.FaydMucin/1014MullaCaliQari.FaydMucin.Shamela0031378-ara1",
+      "size_bytes": 23229,
+      "checksum_sha256": "281ca874f66de98fe28f787b343f5451e61c4f01c6b46d5b1ddc52c125bb0c93",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد شكور بن محمود الحاجي أمرير المياديني | مكتبة المنار، الزرقاء - الأردن"
+    }
+  ]
+}

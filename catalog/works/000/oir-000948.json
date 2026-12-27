@@ -1,0 +1,49 @@
+{
+  "id": "oir-000948",
+  "slug": "0300-hubaysh-ibn-hasan-qatitriyun-li-abuqrat",
+  "title": {
+    "canonical": "Qatitriyun Li Abuqrat",
+    "ar": "كتاب أبقراط المعروف بقاطيطريون أي حانوت ال طبيب"
+  },
+  "author": {
+    "canonical": "Hubaysh ibn al-Hasan",
+    "ar": "حبيش بن الحسن"
+  },
+  "aliases": [],
+  "author_death_hijri": 300,
+  "author_death_ce": 913,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "science",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0300HubayshIbnHasan.QatitriyunLiAbuqrat.GRAR000095-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0300HubayshIbnHasan/0300HubayshIbnHasan.QatitriyunLiAbuqrat/0300HubayshIbnHasan.QatitriyunLiAbuqrat.GRAR000095-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0300/0300HubayshIbnHasan.QatitriyunLiAbuqrat.GRAR000095-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0300HubayshIbnHasan/0300HubayshIbnHasan.QatitriyunLiAbuqrat/0300HubayshIbnHasan.QatitriyunLiAbuqrat.GRAR000095-ara1",
+      "size_bytes": 26044,
+      "checksum_sha256": "172ca0f7e2f9d2967c2f6e76c0ec0184e1fee5205c59ea0767772f3db3e62f99",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/949009533 | https://www.graeco-arabic-studies.org/single-text/text/mattock-110.html"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "oir-000384",
+  "slug": "0231-ibn-ziyad-arabi-asma-khayl",
+  "title": {
+    "canonical": "Asma Khayl",
+    "ar": "أسماء خيل العرب وفرسانها"
+  },
+  "author": {
+    "canonical": "Ibn Ziyad Arabi",
+    "ar": "أبو عبد الله ابن الأعرابي"
+  },
+  "aliases": [],
+  "author_death_hijri": 231,
+  "author_death_ce": 846,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0231IbnZiyadAcrabi.AsmaKhayl.JK010643-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0231IbnZiyadAcrabi/0231IbnZiyadAcrabi.AsmaKhayl/0231IbnZiyadAcrabi.AsmaKhayl.JK010643-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0231/0231IbnZiyadAcrabi.AsmaKhayl.JK010643-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0231IbnZiyadAcrabi/0231IbnZiyadAcrabi.AsmaKhayl/0231IbnZiyadAcrabi.AsmaKhayl.JK010643-ara1",
+      "size_bytes": 62900,
+      "checksum_sha256": "706450f24297007c182ef508101d26cd1950b4544b601327411e4c09c4886e71",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0231IbnZiyadAcrabi.AsmaKhayl.Shamela0000770-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0231IbnZiyadAcrabi/0231IbnZiyadAcrabi.AsmaKhayl/0231IbnZiyadAcrabi.AsmaKhayl.Shamela0000770-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0231/0231IbnZiyadAcrabi.AsmaKhayl.Shamela0000770-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0231IbnZiyadAcrabi/0231IbnZiyadAcrabi.AsmaKhayl/0231IbnZiyadAcrabi.AsmaKhayl.Shamela0000770-ara1",
+      "size_bytes": 63789,
+      "checksum_sha256": "b2c412633609bbf8e5f99c3d7cb00ce219f159d05cc0b6172aea3093986d3275",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الأستاذ الدكتور حاتم صالح الضمان | دار البشائر، دمشق - سورية"
+    }
+  ]
+}

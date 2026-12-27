@@ -1,0 +1,48 @@
+{
+  "id": "oir-007475",
+  "slug": "1370-salim-qabin-qisas-rusiyya",
+  "title": {
+    "canonical": "Qisas Rusiyya",
+    "ar": "قصص روسية"
+  },
+  "author": {
+    "canonical": "Salim Qabin",
+    "ar": "سليم قبعين"
+  },
+  "aliases": [],
+  "author_death_hijri": 1370,
+  "author_death_ce": 1951,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1370SalimQabcin.QisasRusiyya.Hindawi086860817-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1370SalimQabcin/1370SalimQabcin.QisasRusiyya/1370SalimQabcin.QisasRusiyya.Hindawi086860817-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1370/1370SalimQabcin.QisasRusiyya.Hindawi086860817-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1370SalimQabcin/1370SalimQabcin.QisasRusiyya/1370SalimQabcin.QisasRusiyya.Hindawi086860817-ara1",
+      "size_bytes": 135076,
+      "checksum_sha256": "caa42884b6dcd20f1eee6bb3b63cfc8006b020bd95ba1bc98d0541b424a8a9a7",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

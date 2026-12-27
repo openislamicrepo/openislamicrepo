@@ -1,0 +1,95 @@
+{
+  "id": "oir-001706",
+  "slug": "0386-ibn-umar-harbi-harbiyyat",
+  "title": {
+    "canonical": "Harbiyyat",
+    "ar": "الجزء الأول من حديث الحربي عن الصوفي عن ابن معين"
+  },
+  "author": {
+    "canonical": "Ibn Umar al-Harbi",
+    "ar": "ابن عمر الحربي"
+  },
+  "aliases": [
+    "نسخة عبد العزيز بن المختار البصري عن سهيل بن أبي صالح عن أبيه عن أبي هريرة",
+    "الجزء الثاني من الحربيات"
+  ],
+  "author_death_hijri": 386,
+  "author_death_ce": 996,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0386IbnCumarHarbi.Harbiyyat.ShamAY0032748-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0386IbnCumarHarbi/0386IbnCumarHarbi.Harbiyyat/0386IbnCumarHarbi.Harbiyyat.ShamAY0032748-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0386/0386IbnCumarHarbi.Harbiyyat.ShamAY0032748-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0386IbnCumarHarbi/0386IbnCumarHarbi.Harbiyyat/0386IbnCumarHarbi.Harbiyyat.ShamAY0032748-ara1",
+      "size_bytes": 46931,
+      "checksum_sha256": "dbbd9c1b92cd451e2b955ea359bf87dac5c6450b68a653c3d3bdf73663ee428b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0386IbnCumarHarbi.Harbiyyat.ShamAY0038082-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0386IbnCumarHarbi/0386IbnCumarHarbi.Harbiyyat/0386IbnCumarHarbi.Harbiyyat.ShamAY0038082-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0386/0386IbnCumarHarbi.Harbiyyat.ShamAY0038082-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0386IbnCumarHarbi/0386IbnCumarHarbi.Harbiyyat/0386IbnCumarHarbi.Harbiyyat.ShamAY0038082-ara1",
+      "size_bytes": 81609,
+      "checksum_sha256": "85401fca8020e8a6851575395041c9c42d2136c3966d02a739e9016ddeaf130b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0386IbnCumarHarbi.Harbiyyat.Shamela0010494-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0386IbnCumarHarbi/0386IbnCumarHarbi.Harbiyyat/0386IbnCumarHarbi.Harbiyyat.Shamela0010494-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0386/0386IbnCumarHarbi.Harbiyyat.Shamela0010494-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0386IbnCumarHarbi/0386IbnCumarHarbi.Harbiyyat/0386IbnCumarHarbi.Harbiyyat.Shamela0010494-ara1",
+      "size_bytes": 48654,
+      "checksum_sha256": "362911af592a54d496798fc69fe4bf78888cb71227053ae661c25b74a24136a1",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

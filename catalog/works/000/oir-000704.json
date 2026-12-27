@@ -1,0 +1,72 @@
+{
+  "id": "oir-000704",
+  "slug": "0276-ibn-qutayba-dinawari-shir-wa-shuara",
+  "title": {
+    "canonical": "Shir Wa Shuara",
+    "ar": "الشعر و الشعراء"
+  },
+  "author": {
+    "canonical": "Ibn Qutayba al-Dinawari",
+    "ar": "ابن قتيبة الدينوري",
+    "tr": "İbn Kuteybe ed-Dîneverî"
+  },
+  "aliases": [],
+  "author_death_hijri": 276,
+  "author_death_ce": 889,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0276IbnQutaybaDinawari.ShicrWaShucara.Shamela0023785-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0276IbnQutaybaDinawari/0276IbnQutaybaDinawari.ShicrWaShucara/0276IbnQutaybaDinawari.ShicrWaShucara.Shamela0023785-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0276/0276IbnQutaybaDinawari.ShicrWaShucara.Shamela0023785-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0276IbnQutaybaDinawari/0276IbnQutaybaDinawari.ShicrWaShucara/0276IbnQutaybaDinawari.ShicrWaShucara.Shamela0023785-ara1.mARkdown",
+      "size_bytes": 889598,
+      "checksum_sha256": "a4cbb2faa12ec1e871d67eb40fd38fdfeade1b08fb5cc6e0e0c10de1665b1854",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/4771235999 (1423 edition) | احمد محمد شاكر | القاهرة | 1423 هـ | دار الحديث"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0276IbnQutaybaDinawari.ShicrWaShucara.JK010554-ara2",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0276IbnQutaybaDinawari/0276IbnQutaybaDinawari.ShicrWaShucara/0276IbnQutaybaDinawari.ShicrWaShucara.JK010554-ara2",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0276/0276IbnQutaybaDinawari.ShicrWaShucara.JK010554-ara2",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0276IbnQutaybaDinawari/0276IbnQutaybaDinawari.ShicrWaShucara/0276IbnQutaybaDinawari.ShicrWaShucara.JK010554-ara2",
+      "size_bytes": 856604,
+      "checksum_sha256": "83b519f8184ecb40cae9e00f98572bfaacbc3be64871d6ad0a3f3cbf4756f01a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

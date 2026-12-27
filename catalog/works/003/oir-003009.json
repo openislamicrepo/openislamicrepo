@@ -1,0 +1,49 @@
+{
+  "id": "oir-003009",
+  "slug": "0565-ibn-zafar-sulwan-muta",
+  "title": {
+    "canonical": "Sulwan Muta"
+  },
+  "author": {
+    "canonical": "Ibn Zafar",
+    "ar": "ابن ظفر"
+  },
+  "aliases": [],
+  "author_death_hijri": 565,
+  "author_death_ce": 1170,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0565IbnZafar.SulwanMutac.Kraken22020804103901-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0565IbnZafar/0565IbnZafar.SulwanMutac/0565IbnZafar.SulwanMutac.Kraken22020804103901-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0565/0565IbnZafar.SulwanMutac.Kraken22020804103901-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0565IbnZafar/0565IbnZafar.SulwanMutac/0565IbnZafar.SulwanMutac.Kraken22020804103901-ara1",
+      "size_bytes": 365786,
+      "checksum_sha256": "19f326abff1ced3c24a992b41a5888aacb29d661e48d54ef0b4e1916539cd145",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/745291449",
+      "uncorrected_ocr": true
+    }
+  ]
+}

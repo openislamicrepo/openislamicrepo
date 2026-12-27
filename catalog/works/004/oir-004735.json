@@ -1,0 +1,72 @@
+{
+  "id": "oir-004735",
+  "slug": "0774-ibn-rafi-sallami-wafayat",
+  "title": {
+    "canonical": "Wafayat",
+    "ar": "الوفيات"
+  },
+  "author": {
+    "canonical": "Ibn Rafi Sallami",
+    "ar": "تقي الدين محمد بن هجرس بن رافع السلامي"
+  },
+  "aliases": [],
+  "author_death_hijri": 774,
+  "author_death_ce": 1373,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0774IbnRaficSallami.Wafayat.Shamela0006724-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0774IbnRaficSallami/0774IbnRaficSallami.Wafayat/0774IbnRaficSallami.Wafayat.Shamela0006724-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0774/0774IbnRaficSallami.Wafayat.Shamela0006724-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0774IbnRaficSallami/0774IbnRaficSallami.Wafayat/0774IbnRaficSallami.Wafayat.Shamela0006724-ara1.completed",
+      "size_bytes": 609360,
+      "checksum_sha256": "e2fba027ef1623c1be72006ad44d1e3f267cc3a87a40a14f9d4041fa285139fb",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "صالح مهدي عباس , د. بشار عواد معروف | مؤسسة الرسالة - بيروت"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0774IbnRaficSallami.Wafayat.JK000769-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0774IbnRaficSallami/0774IbnRaficSallami.Wafayat/0774IbnRaficSallami.Wafayat.JK000769-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0774/0774IbnRaficSallami.Wafayat.JK000769-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0774IbnRaficSallami/0774IbnRaficSallami.Wafayat/0774IbnRaficSallami.Wafayat.JK000769-ara1",
+      "size_bytes": 599837,
+      "checksum_sha256": "2fca484c12c3101a4da0715161bf8d472fead17da12df7d17c829d6047fb19b3",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "صالح مهدي عباس , د. بشار عواد معروف | بيروت | 1402 | مؤسسة الرسالة"
+    }
+  ]
+}

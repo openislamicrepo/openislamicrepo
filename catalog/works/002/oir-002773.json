@@ -1,0 +1,48 @@
+{
+  "id": "oir-002773",
+  "slug": "0511-ibn-nabhan-ahadith-muntaqah",
+  "title": {
+    "canonical": "Ahadith Muntaqah",
+    "ar": "أحاديث منتقاة وحكايات منتخبة"
+  },
+  "author": {
+    "canonical": "Ibn Nabhan",
+    "ar": "أبو نصر الخياط"
+  },
+  "aliases": [],
+  "author_death_hijri": 511,
+  "author_death_ce": 1117,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0511IbnNabhan.AhadithMuntaqah.ShamAY0038064-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0511IbnNabhan/0511IbnNabhan.AhadithMuntaqah/0511IbnNabhan.AhadithMuntaqah.ShamAY0038064-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0511/0511IbnNabhan.AhadithMuntaqah.ShamAY0038064-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0511IbnNabhan/0511IbnNabhan.AhadithMuntaqah/0511IbnNabhan.AhadithMuntaqah.ShamAY0038064-ara1",
+      "size_bytes": 12153,
+      "checksum_sha256": "f34f84c53df2bd893bbe639d18d63edc399d8284f6f13c4c72178dde06a2f9e4",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

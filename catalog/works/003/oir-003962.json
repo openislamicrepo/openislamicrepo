@@ -1,0 +1,71 @@
+{
+  "id": "oir-003962",
+  "slug": "0689-ibn-said-yahya-hilli-jami-li-sharai",
+  "title": {
+    "canonical": "Jami Li Sharai",
+    "ar": "الجامع للشرايع"
+  },
+  "author": {
+    "canonical": "Ibn Said Yahya Hilli",
+    "ar": "يحيى بن سعيد الحلي"
+  },
+  "aliases": [],
+  "author_death_hijri": 689,
+  "author_death_ce": 1290,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0689IbnSacidYahyaHilli.JamicLiSharaic.Shia000061-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0689IbnSacidYahyaHilli/0689IbnSacidYahyaHilli.JamicLiSharaic/0689IbnSacidYahyaHilli.JamicLiSharaic.Shia000061-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0689/0689IbnSacidYahyaHilli.JamicLiSharaic.Shia000061-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0689IbnSacidYahyaHilli/0689IbnSacidYahyaHilli.JamicLiSharaic/0689IbnSacidYahyaHilli.JamicLiSharaic.Shia000061-ara1",
+      "size_bytes": 1198599,
+      "checksum_sha256": "06eb31a55b2b9617790e138039bcf2506e457252143b23534a39199ea1d94445",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "تحقيق وتخريج : جمع من الفضلاء / إشراف : الشيخ جعفر السبحاني | محرم الحرام 1405"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0689IbnSacidYahyaHilli.JamicLiSharaic.Masaha001017-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0689IbnSacidYahyaHilli/0689IbnSacidYahyaHilli.JamicLiSharaic/0689IbnSacidYahyaHilli.JamicLiSharaic.Masaha001017-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0689/0689IbnSacidYahyaHilli.JamicLiSharaic.Masaha001017-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0689IbnSacidYahyaHilli/0689IbnSacidYahyaHilli.JamicLiSharaic/0689IbnSacidYahyaHilli.JamicLiSharaic.Masaha001017-ara1",
+      "size_bytes": 1398929,
+      "checksum_sha256": "856ad11dbad459c653730f8f9dd8bba770565cafa1414204ac34869182cb215a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "oir-001290",
+  "slug": "0339-abu-nasr-farabi-qawanin-shir",
+  "title": {
+    "canonical": "Qawanin Shir",
+    "ar": "رسالة في قوانين الشعر"
+  },
+  "author": {
+    "canonical": "Abu Nasr al-Farabi",
+    "ar": "أبو نصر الفارابي",
+    "tr": "Ebû Nasr el-Fârâbî"
+  },
+  "aliases": [],
+  "author_death_hijri": 339,
+  "author_death_ce": 950,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0339AbuNasrFarabi.QawaninShicr.GRAR000037-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0339AbuNasrFarabi/0339AbuNasrFarabi.QawaninShicr/0339AbuNasrFarabi.QawaninShicr.GRAR000037-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0339/0339AbuNasrFarabi.QawaninShicr.GRAR000037-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0339AbuNasrFarabi/0339AbuNasrFarabi.QawaninShicr/0339AbuNasrFarabi.QawaninShicr.GRAR000037-ara1",
+      "size_bytes": 18716,
+      "checksum_sha256": "2e973458cc6d3cdab3417d977e8a53523b0f3476d7c1308187ab31c826c0cb92",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://www.graeco-arabic-studies.org/single- text/text/badawi-39 | http://www.worldcat.org/oclc/1039069199"
+    }
+  ]
+}

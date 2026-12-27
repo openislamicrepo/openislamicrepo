@@ -1,0 +1,71 @@
+{
+  "id": "oir-006226",
+  "slug": "1111-majlisi-ijazat-hadith",
+  "title": {
+    "canonical": "Ijazat Hadith",
+    "ar": "إجازات الحديث"
+  },
+  "author": {
+    "canonical": "al-Allama al-Majlisi",
+    "ar": "العلامة المجلسي"
+  },
+  "aliases": [],
+  "author_death_hijri": 1111,
+  "author_death_ce": 1699,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "rijal",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1111Majlisi.IjazatHadith.Shia002957-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1111Majlisi/1111Majlisi.IjazatHadith/1111Majlisi.IjazatHadith.Shia002957-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1111/1111Majlisi.IjazatHadith.Shia002957-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1111Majlisi/1111Majlisi.IjazatHadith/1111Majlisi.IjazatHadith.Shia002957-ara1",
+      "size_bytes": 355810,
+      "checksum_sha256": "85874cb0e51ec88ee8ad485c822202fa4937ad1ddced1c1e68d8d3f456512472",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "السيد أحمد الحسيني | 1410"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1111Majlisi.IjazatHadith.Zaydiyya0000113-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1111Majlisi/1111Majlisi.IjazatHadith/1111Majlisi.IjazatHadith.Zaydiyya0000113-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1111/1111Majlisi.IjazatHadith.Zaydiyya0000113-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1111Majlisi/1111Majlisi.IjazatHadith/1111Majlisi.IjazatHadith.Zaydiyya0000113-ara1",
+      "size_bytes": 362273,
+      "checksum_sha256": "c1949d343f0e78e977237b8420fe92fd78326a5aabf4f0f6eb75234d17f2f62c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

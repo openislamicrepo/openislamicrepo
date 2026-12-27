@@ -1,0 +1,49 @@
+{
+  "id": "oir-006807",
+  "slug": "1314-abd-allah-nadim-majallat-tankit",
+  "title": {
+    "canonical": "Majallat Tankit",
+    "ar": "مجلة التنكيت والتبكيت"
+  },
+  "author": {
+    "canonical": "Abd Allah Nadim",
+    "ar": "صحيفة صدر العدد الأول منها في 16 يونيو عام 1881 م على يد عبد الله النديم"
+  },
+  "aliases": [],
+  "author_death_hijri": 1314,
+  "author_death_ce": 1896,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1314CabdAllahNadim.MajallatTankit.Sham19Y0000245-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1314CabdAllahNadim/1314CabdAllahNadim.MajallatTankit/1314CabdAllahNadim.MajallatTankit.Sham19Y0000245-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1314/1314CabdAllahNadim.MajallatTankit.Sham19Y0000245-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1314CabdAllahNadim/1314CabdAllahNadim.MajallatTankit/1314CabdAllahNadim.MajallatTankit.Sham19Y0000245-ara1",
+      "size_bytes": 1244999,
+      "checksum_sha256": "fa13f2efffda544c6f78c18ef957b8d7e71a1878fba866606d3d2159ac1893af",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "1994 م | الهيئة المصرية العامة للكتاب، مصر"
+    }
+  ]
+}

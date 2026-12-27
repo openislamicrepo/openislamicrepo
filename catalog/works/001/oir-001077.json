@@ -1,0 +1,96 @@
+{
+  "id": "oir-001077",
+  "slug": "0316-ibn-abi-dawud-sijistani-musnad-aisha",
+  "title": {
+    "canonical": "Musnad Aisha",
+    "ar": "مسند عائشة"
+  },
+  "author": {
+    "canonical": "Ibn Abi Dawud al-Sijistani",
+    "ar": "ابن أبي داود السجستاني"
+  },
+  "aliases": [
+    "مسند عائشة رضي الله عنها"
+  ],
+  "author_death_hijri": 316,
+  "author_death_ce": 928,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0316IbnAbiDawudSijistani.MusnadCaisha.JK000564-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0316IbnAbiDawudSijistani/0316IbnAbiDawudSijistani.MusnadCaisha/0316IbnAbiDawudSijistani.MusnadCaisha.JK000564-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0316/0316IbnAbiDawudSijistani.MusnadCaisha.JK000564-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0316IbnAbiDawudSijistani/0316IbnAbiDawudSijistani.MusnadCaisha/0316IbnAbiDawudSijistani.MusnadCaisha.JK000564-ara1",
+      "size_bytes": 43082,
+      "checksum_sha256": "0716c7ff27da8fbf3484b2da9ee0771f05d0812359e1d8709f278ac0bbe289b3",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الغفور عبد الحق حسين | الكويت | 1405 | مكتبة الأقصى"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0316IbnAbiDawudSijistani.MusnadCaisha.Shamela0013167-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0316IbnAbiDawudSijistani/0316IbnAbiDawudSijistani.MusnadCaisha/0316IbnAbiDawudSijistani.MusnadCaisha.Shamela0013167-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0316/0316IbnAbiDawudSijistani.MusnadCaisha.Shamela0013167-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0316IbnAbiDawudSijistani/0316IbnAbiDawudSijistani.MusnadCaisha/0316IbnAbiDawudSijistani.MusnadCaisha.Shamela0013167-ara1",
+      "size_bytes": 46025,
+      "checksum_sha256": "033a5fb8312fcb76acb29819f5e3926814c5fc4ce8cd301f4de0ab6985838804",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الغفور عبد الحق حسين | مكتبة الأقصى - الكويت"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0316IbnAbiDawudSijistani.MusnadCaisha.Shia001999-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0316IbnAbiDawudSijistani/0316IbnAbiDawudSijistani.MusnadCaisha/0316IbnAbiDawudSijistani.MusnadCaisha.Shia001999-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0316/0316IbnAbiDawudSijistani.MusnadCaisha.Shia001999-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0316IbnAbiDawudSijistani/0316IbnAbiDawudSijistani.MusnadCaisha/0316IbnAbiDawudSijistani.MusnadCaisha.Shia001999-ara1",
+      "size_bytes": 39220,
+      "checksum_sha256": "d3c2a3e6bc936628523b184a3258c3b1f3555d4dbb3d7cee449efdd55a75c2b9",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "id": "oir-000813",
+  "slug": "0285-ibn-yazid-mubarrad-fadil",
+  "title": {
+    "canonical": "Fadil",
+    "ar": "الفاضل"
+  },
+  "author": {
+    "canonical": "Ibn Yazid al-Mubarrad",
+    "ar": "ابن يزيد المبرد"
+  },
+  "aliases": [
+    "الفاضل للمبرد"
+  ],
+  "author_death_hijri": 285,
+  "author_death_ce": 898,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0285IbnYazidMubarrad.Fadil.Shamela0010508-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0285IbnYazidMubarrad/0285IbnYazidMubarrad.Fadil/0285IbnYazidMubarrad.Fadil.Shamela0010508-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0285/0285IbnYazidMubarrad.Fadil.Shamela0010508-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0285IbnYazidMubarrad/0285IbnYazidMubarrad.Fadil/0285IbnYazidMubarrad.Fadil.Shamela0010508-ara1.completed",
+      "size_bytes": 211017,
+      "checksum_sha256": "e0d551862786197b3008bde7db4eca0c91995a452b11bfadec712ddbc0e89844",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/956982336 | دار الكتب المصرية، القاهرة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0285IbnYazidMubarrad.Fadil.JK010735-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0285IbnYazidMubarrad/0285IbnYazidMubarrad.Fadil/0285IbnYazidMubarrad.Fadil.JK010735-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0285/0285IbnYazidMubarrad.Fadil.JK010735-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0285IbnYazidMubarrad/0285IbnYazidMubarrad.Fadil/0285IbnYazidMubarrad.Fadil.JK010735-ara1",
+      "size_bytes": 202603,
+      "checksum_sha256": "91c8cad4515bccc98d4577769b106c3bac12fa30bbe33ccaabfadf5acd5b3dee",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0285IbnYazidMubarrad.Fadil.ShamIbadiyya0000640-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0285IbnYazidMubarrad/0285IbnYazidMubarrad.Fadil/0285IbnYazidMubarrad.Fadil.ShamIbadiyya0000640-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0285/0285IbnYazidMubarrad.Fadil.ShamIbadiyya0000640-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0285IbnYazidMubarrad/0285IbnYazidMubarrad.Fadil/0285IbnYazidMubarrad.Fadil.ShamIbadiyya0000640-ara1",
+      "size_bytes": 209063,
+      "checksum_sha256": "4f19cde34a71d2cdd3ad2a651f50b0f74c1aa7f4c570a396a5ec17147ff60f77",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

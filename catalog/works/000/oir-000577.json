@@ -1,0 +1,74 @@
+{
+  "id": "oir-000577",
+  "slug": "0256-bukhari-qiraa-khalfa-imam",
+  "title": {
+    "canonical": "Qiraa Khalfa Imam",
+    "ar": "جزء القراءة خلف الإمام"
+  },
+  "author": {
+    "canonical": "Muhammad ibn Ismail al-Bukhari",
+    "ar": "محمد بن إسماعيل البخاري",
+    "tr": "İmam Buhârî"
+  },
+  "aliases": [
+    "القراءة خلف الإمام للبخاري"
+  ],
+  "author_death_hijri": 256,
+  "author_death_ce": 870,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0256Bukhari.QiraaKhalfaImam.Shamela0008218-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0256Bukhari/0256Bukhari.QiraaKhalfaImam/0256Bukhari.QiraaKhalfaImam.Shamela0008218-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0256/0256Bukhari.QiraaKhalfaImam.Shamela0008218-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0256Bukhari/0256Bukhari.QiraaKhalfaImam/0256Bukhari.QiraaKhalfaImam.Shamela0008218-ara1",
+      "size_bytes": 143006,
+      "checksum_sha256": "114da02beb360006a14fc0a38493fb9e50aca601ea9a225180bf0e23d43ad9d8",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الأستاذ فضل الرحمن الثوري، راجعه: الأستاذ محمد عطا الله خليف الفوحباني | المكتبة السلفية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0256Bukhari.QiraaKhalfaImam.JK011410-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0256Bukhari/0256Bukhari.QiraaKhalfaImam/0256Bukhari.QiraaKhalfaImam.JK011410-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0256/0256Bukhari.QiraaKhalfaImam.JK011410-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0256Bukhari/0256Bukhari.QiraaKhalfaImam/0256Bukhari.QiraaKhalfaImam.JK011410-ara1",
+      "size_bytes": 138411,
+      "checksum_sha256": "b1b9b7ced476aa4260680d8137104434ee083ca9e19de4a4bd4227a58a7e4be7",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

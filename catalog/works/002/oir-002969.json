@@ -1,0 +1,49 @@
+{
+  "id": "oir-002969",
+  "slug": "0557-ibn-zuhr-taysir-fi-mudawat",
+  "title": {
+    "canonical": "Taysir Fi Mudawat",
+    "ar": "كتاب التيسير في المداواة والتدبير"
+  },
+  "author": {
+    "canonical": "Abd al-Malik ibn Abi al-Ala Ibn Zuhr",
+    "ar": "عبد الملك بن أبي العلاء ابن زهر"
+  },
+  "aliases": [],
+  "author_death_hijri": 557,
+  "author_death_ce": 1162,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0557IbnZuhr.TaysirFiMudawat.AOCP20251104042-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0557IbnZuhr/0557IbnZuhr.TaysirFiMudawat/0557IbnZuhr.TaysirFiMudawat.AOCP20251104042-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0557/0557IbnZuhr.TaysirFiMudawat.AOCP20251104042-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0557IbnZuhr/0557IbnZuhr.TaysirFiMudawat/0557IbnZuhr.TaysirFiMudawat.AOCP20251104042-ara1",
+      "size_bytes": 1031185,
+      "checksum_sha256": "73d4fa8ba8bf79e0e0ab48663777cb6e7397aedcca7be2e7c32aef1841e2caf8",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "uncorrected_ocr": true
+    }
+  ]
+}

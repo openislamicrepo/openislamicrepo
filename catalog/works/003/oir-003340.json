@@ -1,0 +1,49 @@
+{
+  "id": "oir-003340",
+  "slug": "0600-ibn-abd-allah-qaysi-idah-shawahid",
+  "title": {
+    "canonical": "Idah Shawahid",
+    "ar": "إيضاح شواهد الإيضاح"
+  },
+  "author": {
+    "canonical": "Ibn Abd Allah Qaysi",
+    "ar": "أبو علي الحسن بن عبد الله القيسي"
+  },
+  "aliases": [],
+  "author_death_hijri": 600,
+  "author_death_ce": 1204,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "lexicography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0600IbnCabdAllahQaysi.IdahShawahid.Shamela0009250-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0600IbnCabdAllahQaysi/0600IbnCabdAllahQaysi.IdahShawahid/0600IbnCabdAllahQaysi.IdahShawahid.Shamela0009250-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0600/0600IbnCabdAllahQaysi.IdahShawahid.Shamela0009250-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0600IbnCabdAllahQaysi/0600IbnCabdAllahQaysi.IdahShawahid/0600IbnCabdAllahQaysi.IdahShawahid.Shamela0009250-ara1",
+      "size_bytes": 1019556,
+      "checksum_sha256": "fbe939407e4b08fb032dd444d251b01cc9f2fce0729138098e8e36aa84aaaf41",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الدكتور محمد بن حمود الدعجاني | دار الغرب الإسلامي، بيروت - لبنان"
+    }
+  ]
+}

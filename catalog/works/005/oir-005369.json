@@ -1,0 +1,48 @@
+{
+  "id": "oir-005369",
+  "slug": "0895-abu-abd-allah-sanusi-matn-sanusiyya",
+  "title": {
+    "canonical": "Matn Sanusiyya",
+    "ar": "متن السنوسية"
+  },
+  "author": {
+    "canonical": "Abu Abd Alllah al-Sanusi",
+    "ar": "أبو عبد ألله السنوسي"
+  },
+  "aliases": [],
+  "author_death_hijri": 895,
+  "author_death_ce": 1490,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0895AbuCabdAllahSanusi.MatnSanusiyya.JK001240-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0895AbuCabdAllahSanusi/0895AbuCabdAllahSanusi.MatnSanusiyya/0895AbuCabdAllahSanusi.MatnSanusiyya.JK001240-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0895/0895AbuCabdAllahSanusi.MatnSanusiyya.JK001240-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0895AbuCabdAllahSanusi/0895AbuCabdAllahSanusi.MatnSanusiyya/0895AbuCabdAllahSanusi.MatnSanusiyya.JK001240-ara1",
+      "size_bytes": 15897,
+      "checksum_sha256": "b58c5eb9270394156ee4ecf09e1dde88e75b3fa2dd1f1fa963e37e5a3f0c5d8b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

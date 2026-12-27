@@ -1,0 +1,75 @@
+{
+  "id": "oir-004187",
+  "slug": "0728-ibn-taymiyya-ahadith-awali-min-ibn-arafa",
+  "title": {
+    "canonical": "Ahadith Awali Min Ibn Arafa",
+    "ar": "الأحاديث العوالي من جزء ابن عرفة العبدي"
+  },
+  "author": {
+    "canonical": "Taqi al-Din ibn Taymiyya",
+    "ar": "تقي الدين ابن تيمية",
+    "tr": "Takıyyüddin İbn Teymiyye"
+  },
+  "aliases": [
+    "الأحاديث العوالي من جزء ابن عرفة العبدي (150هـ - 257هـ)"
+  ],
+  "author_death_hijri": 728,
+  "author_death_ce": 1328,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0728IbnTaymiyya.AhadithCawaliMinIbnCarafa.JK000779-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0728IbnTaymiyya/0728IbnTaymiyya.AhadithCawaliMinIbnCarafa/0728IbnTaymiyya.AhadithCawaliMinIbnCarafa.JK000779-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0728/0728IbnTaymiyya.AhadithCawaliMinIbnCarafa.JK000779-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0728IbnTaymiyya/0728IbnTaymiyya.AhadithCawaliMinIbnCarafa/0728IbnTaymiyya.AhadithCawaliMinIbnCarafa.JK000779-ara1",
+      "size_bytes": 8655,
+      "checksum_sha256": "18bc86fbc562b95132ac2c95cbb0f7c5fcdc21de442de8342c306defc027804d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. عبد الرحمن عبد الجبار الفريوائي | القاهرة | 1407 | دار الكتب السلفية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0728IbnTaymiyya.AhadithCawaliMinIbnCarafa.Shamela0007525-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0728IbnTaymiyya/0728IbnTaymiyya.AhadithCawaliMinIbnCarafa/0728IbnTaymiyya.AhadithCawaliMinIbnCarafa.Shamela0007525-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0728/0728IbnTaymiyya.AhadithCawaliMinIbnCarafa.Shamela0007525-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0728IbnTaymiyya/0728IbnTaymiyya.AhadithCawaliMinIbnCarafa/0728IbnTaymiyya.AhadithCawaliMinIbnCarafa.Shamela0007525-ara1",
+      "size_bytes": 12058,
+      "checksum_sha256": "cb5d19413c4b5ab4583fbd746350ef69166ae72e36b71095e74cf4188a9d9033",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الدكتور عبد الرحمن بن عبد الجبار الفريوائي | دار الكتب السلفية"
+    }
+  ]
+}

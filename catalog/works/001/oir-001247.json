@@ -1,0 +1,48 @@
+{
+  "id": "oir-001247",
+  "slug": "0335-abu-bakr-sayrafi-matiri-hadith",
+  "title": {
+    "canonical": "Hadith",
+    "ar": "من حديث المطيري عن أبي منصور الخلنجي"
+  },
+  "author": {
+    "canonical": "Abu Bakr Sayrafi Matiri",
+    "ar": "أبي بكر محمد بن جعفر الصيرفي المطيري"
+  },
+  "aliases": [],
+  "author_death_hijri": 335,
+  "author_death_ce": 947,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0335AbuBakrSayrafiMatiri.Hadith.ShamAY0032816-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0335AbuBakrSayrafiMatiri/0335AbuBakrSayrafiMatiri.Hadith/0335AbuBakrSayrafiMatiri.Hadith.ShamAY0032816-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0335/0335AbuBakrSayrafiMatiri.Hadith.ShamAY0032816-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0335AbuBakrSayrafiMatiri/0335AbuBakrSayrafiMatiri.Hadith/0335AbuBakrSayrafiMatiri.Hadith.ShamAY0032816-ara1",
+      "size_bytes": 14995,
+      "checksum_sha256": "1590fd4d22715a4adb6d45180722564950056a716f0d9e1d58029268f2766552",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

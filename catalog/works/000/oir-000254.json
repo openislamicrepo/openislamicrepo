@@ -1,0 +1,73 @@
+{
+  "id": "oir-000254",
+  "slug": "0189-muhammad-shaybani-kasb",
+  "title": {
+    "canonical": "Kasb",
+    "ar": "الكسب"
+  },
+  "author": {
+    "canonical": "Muhammad ibn al-Hasan al-Shaybani",
+    "ar": "محمد بن الحسن الشيباني",
+    "tr": "İmam Muhammed b. Hasan eş-Şeybânî"
+  },
+  "aliases": [],
+  "author_death_hijri": 189,
+  "author_death_ce": 805,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0189MuhammadShaybani.Kasb.JK000626-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0189MuhammadShaybani/0189MuhammadShaybani.Kasb/0189MuhammadShaybani.Kasb.JK000626-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0189/0189MuhammadShaybani.Kasb.JK000626-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0189MuhammadShaybani/0189MuhammadShaybani.Kasb/0189MuhammadShaybani.Kasb.JK000626-ara1",
+      "size_bytes": 168653,
+      "checksum_sha256": "d072f69a89ed422ab898c4e5902ae7dea7d0a16550e5099c61e957ad5422058a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. سهيل زكار | دمشق | 1400 | عبد الهادي حرصوني"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0189MuhammadShaybani.Kasb.Shamela0006163-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0189MuhammadShaybani/0189MuhammadShaybani.Kasb/0189MuhammadShaybani.Kasb.Shamela0006163-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0189/0189MuhammadShaybani.Kasb.Shamela0006163-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0189MuhammadShaybani/0189MuhammadShaybani.Kasb/0189MuhammadShaybani.Kasb.Shamela0006163-ara1",
+      "size_bytes": 167755,
+      "checksum_sha256": "27a68922a2dbc9dedda241d3b8443befd1798f1ca51992b74ec87e9fdec0ae2d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. سهيل زكار | عبد الهادي حرصوني - دمشق"
+    }
+  ]
+}

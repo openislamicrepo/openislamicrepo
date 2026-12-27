@@ -1,0 +1,49 @@
+{
+  "id": "oir-002827",
+  "slug": "0525-sanai-hadiqah",
+  "title": {
+    "canonical": "Hadiqah",
+    "fa": "حديقه"
+  },
+  "author": {
+    "canonical": "Hakim Abu al-Majd Majdud ibn Adal Sanai Ghaznawi",
+    "fa": "حكيم أبو المجد مجدود بن آدل سنائي غزنوي"
+  },
+  "aliases": [],
+  "author_death_hijri": 525,
+  "author_death_ce": 1131,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0525Sanai.Hadiqah.PDL00016-per1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0525Sanai/0525Sanai.Hadiqah/0525Sanai.Hadiqah.PDL00016-per1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0525/0525Sanai.Hadiqah.PDL00016-per1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0525Sanai/0525Sanai.Hadiqah/0525Sanai.Hadiqah.PDL00016-per1",
+      "size_bytes": 1132921,
+      "checksum_sha256": "998e8822cab56ea77a84b311553d2adc52e8cded9fec4c8a6215f5ad950f109c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://ganjoor.net/sanaee/hadighe/"
+    }
+  ]
+}

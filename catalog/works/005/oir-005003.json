@@ -1,0 +1,49 @@
+{
+  "id": "oir-005003",
+  "slug": "0820-shams-din-bilali-qut-ahya",
+  "title": {
+    "canonical": "Qut Ahya",
+    "ar": "قوت الأحياء من كتاب الاحياء"
+  },
+  "author": {
+    "canonical": "Shams al-Din al-Bilali",
+    "ar": "شمس الدين البلالي"
+  },
+  "aliases": [],
+  "author_death_hijri": 820,
+  "author_death_ce": 1417,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0820ShamsDinBilali.QutAhya.AOCP20251104102-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0820ShamsDinBilali/0820ShamsDinBilali.QutAhya/0820ShamsDinBilali.QutAhya.AOCP20251104102-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0820/0820ShamsDinBilali.QutAhya.AOCP20251104102-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0820ShamsDinBilali/0820ShamsDinBilali.QutAhya/0820ShamsDinBilali.QutAhya.AOCP20251104102-ara1",
+      "size_bytes": 654509,
+      "checksum_sha256": "6010b88bd610614452eeee6763d5873c97b6d29b4e05d2121cacf9f882e6c5a4",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "uncorrected_ocr": true
+    }
+  ]
+}

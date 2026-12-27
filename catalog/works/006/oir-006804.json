@@ -1,0 +1,74 @@
+{
+  "id": "oir-006804",
+  "slug": "1313-ornelius-van-dyk-iktifa-qunu",
+  "title": {
+    "canonical": "Iktifa Qunu",
+    "ar": "اكتفاء القنوع"
+  },
+  "author": {
+    "canonical": "Kurniliyus Fan Dik",
+    "ar": "كرنليوس فان ديك"
+  },
+  "aliases": [
+    "اكتفاء القنوع بما هو مطبوع، أشهر التآليف العربية في المطابع الشرقية والغربية"
+  ],
+  "author_death_hijri": 1313,
+  "author_death_ce": 1895,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "bibliography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1313CorneliusVanDyck.IktifaQunuc.JK001441-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1313CorneliusVanDyck/1313CorneliusVanDyck.IktifaQunuc/1313CorneliusVanDyck.IktifaQunuc.JK001441-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1313/1313CorneliusVanDyck.IktifaQunuc.JK001441-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1313CorneliusVanDyck/1313CorneliusVanDyck.IktifaQunuc/1313CorneliusVanDyck.IktifaQunuc.JK001441-ara1.completed",
+      "size_bytes": 983614,
+      "checksum_sha256": "296b05addbcef863dce0d2919880fc59369daa7c29e63cacd1d32b2a595fe0ee",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/841699553 ? | بيروت | 1896م | دار صادر"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1313CorneliusVanDyck.IktifaQunuc.Shamela0009199-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1313CorneliusVanDyck/1313CorneliusVanDyck.IktifaQunuc/1313CorneliusVanDyck.IktifaQunuc.Shamela0009199-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1313/1313CorneliusVanDyck.IktifaQunuc.Shamela0009199-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1313CorneliusVanDyck/1313CorneliusVanDyck.IktifaQunuc/1313CorneliusVanDyck.IktifaQunuc.Shamela0009199-ara1",
+      "size_bytes": 979117,
+      "checksum_sha256": "bb20c34aa8a998d58f1180391d84ab3400030d2470bd9f8cf238498ff7a621a4",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "1313 هـ - 1896 م | مطبعة التأليف (الهلال)، مصر"
+    }
+  ]
+}

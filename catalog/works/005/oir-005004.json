@@ -1,0 +1,49 @@
+{
+  "id": "oir-005004",
+  "slug": "0821-abu-shamil-shumuni-ijaza",
+  "title": {
+    "canonical": "Ijaza",
+    "ar": "إجازة الشمني للسلاوي"
+  },
+  "author": {
+    "canonical": "Abu Shamil Shumuni",
+    "ar": "أبو شامل محمد بن محمد بن حسن الشمني التميمي الداري الإسكندراني المالكي (821 ه)"
+  },
+  "aliases": [],
+  "author_death_hijri": 821,
+  "author_death_ce": 1418,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0821AbuShamilShumuni.Ijaza.ShamAY0033535-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0821AbuShamilShumuni/0821AbuShamilShumuni.Ijaza/0821AbuShamilShumuni.Ijaza.ShamAY0033535-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0821/0821AbuShamilShumuni.Ijaza.ShamAY0033535-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0821AbuShamilShumuni/0821AbuShamilShumuni.Ijaza/0821AbuShamilShumuni.Ijaza.ShamAY0033535-ara1",
+      "size_bytes": 67435,
+      "checksum_sha256": "fda56156559869a0097e1bee8884517a9827b60831ab2facd8ad1d64e180fa87",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الحسين بن محمد الحدادي | الأولى 1426 ه - 2005 م | دار البشائر الإسلامية [ضمن سلسلة لقاء العشر الأواخر (80)]"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "oir-001833",
+  "slug": "0400-ibn-muhammad-busti-qasidat-unwan-hukm",
+  "title": {
+    "canonical": "Qasidat Unwan Hukm",
+    "ar": "قصيدة عنوان الحكم"
+  },
+  "author": {
+    "canonical": "Ibn Muhammad Busti",
+    "ar": "البستي"
+  },
+  "aliases": [],
+  "author_death_hijri": 400,
+  "author_death_ce": 1010,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0400IbnMuhammadBusti.QasidatCunwanHukm.JK000037-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0400IbnMuhammadBusti/0400IbnMuhammadBusti.QasidatCunwanHukm/0400IbnMuhammadBusti.QasidatCunwanHukm.JK000037-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0400/0400IbnMuhammadBusti.QasidatCunwanHukm.JK000037-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0400IbnMuhammadBusti/0400IbnMuhammadBusti.QasidatCunwanHukm/0400IbnMuhammadBusti.QasidatCunwanHukm.JK000037-ara1",
+      "size_bytes": 7866,
+      "checksum_sha256": "62bf58528e60b2bd2be714ff15c9af863ba767048af2fcd2927ea31ec49f8a52",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الفتاح أبو غدة | حلب | 1404 - 1984 | مكتب المطبوعات الإسلامية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0400IbnMuhammadBusti.QasidatCunwanHukm.Shamela0006873-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0400IbnMuhammadBusti/0400IbnMuhammadBusti.QasidatCunwanHukm/0400IbnMuhammadBusti.QasidatCunwanHukm.Shamela0006873-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0400/0400IbnMuhammadBusti.QasidatCunwanHukm.Shamela0006873-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0400IbnMuhammadBusti/0400IbnMuhammadBusti.QasidatCunwanHukm/0400IbnMuhammadBusti.QasidatCunwanHukm.Shamela0006873-ara1",
+      "size_bytes": 8617,
+      "checksum_sha256": "4ee4700e80a503dbbbcb76f5fcef768a5f8af483358141381659d0c748a06c72",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الفتاح أبو غدة | مكتب المطبوعات الإسلامية - حلب"
+    }
+  ]
+}

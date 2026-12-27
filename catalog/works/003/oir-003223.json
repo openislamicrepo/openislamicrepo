@@ -1,0 +1,47 @@
+{
+  "id": "oir-003223",
+  "slug": "0596-hatim-ibn-ibrahim-hamidi-jami-haqaiq",
+  "title": {
+    "canonical": "Jami Haqaiq"
+  },
+  "author": {
+    "canonical": "Hatim Ibn Ibrahim Hamidi"
+  },
+  "aliases": [],
+  "author_death_hijri": 596,
+  "author_death_ce": 1200,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0596HatimIbnIbrahimHamidi.JamicHaqaiq.AOCP20251104050Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0596HatimIbnIbrahimHamidi/0596HatimIbnIbrahimHamidi.JamicHaqaiq/0596HatimIbnIbrahimHamidi.JamicHaqaiq.AOCP20251104050Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0596/0596HatimIbnIbrahimHamidi.JamicHaqaiq.AOCP20251104050Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0596HatimIbnIbrahimHamidi/0596HatimIbnIbrahimHamidi.JamicHaqaiq/0596HatimIbnIbrahimHamidi.JamicHaqaiq.AOCP20251104050Vols-ara1",
+      "size_bytes": 2920091,
+      "checksum_sha256": "493c7093ec50ae10bcf203a1551816c8847b8c95b2b4996351e18af091dc4603",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "uncorrected_ocr": true
+    }
+  ]
+}

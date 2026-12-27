@@ -1,0 +1,49 @@
+{
+  "id": "oir-005020",
+  "slug": "0826-ibn-iraqi-mustafad",
+  "title": {
+    "canonical": "Mustafad",
+    "ar": "المستفاد من مبهمات المتن والإسناد"
+  },
+  "author": {
+    "canonical": "Ibn al-Iraqi",
+    "ar": "ابن العراقي"
+  },
+  "aliases": [],
+  "author_death_hijri": 826,
+  "author_death_ce": 1423,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0826IbnCiraqi.Mustafad.ShamAY0034015-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0826IbnCiraqi/0826IbnCiraqi.Mustafad/0826IbnCiraqi.Mustafad.ShamAY0034015-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0826/0826IbnCiraqi.Mustafad.ShamAY0034015-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0826IbnCiraqi/0826IbnCiraqi.Mustafad/0826IbnCiraqi.Mustafad.ShamAY0034015-ara1",
+      "size_bytes": 352224,
+      "checksum_sha256": "0c69e6a723d6244adc1d8abb28099fa29ba3ea0a314664bf7aa36ec7cb8e0d43",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الدكتور عبد الرحمن عبد الحميد البر | الأولى 1414 ه - 1994 م | دار الوفاء - دار الأندلس الخضراء"
+    }
+  ]
+}

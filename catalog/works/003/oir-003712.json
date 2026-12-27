@@ -1,0 +1,49 @@
+{
+  "id": "oir-003712",
+  "slug": "0656-abu-abbas-ansari-qurtubi-mufhim",
+  "title": {
+    "canonical": "Mufhim",
+    "ar": "المفهم لما أشكل من تلخيص كتاب مسلم"
+  },
+  "author": {
+    "canonical": "Abu Abbas Ansari Qurtubi",
+    "ar": "أبو العباس القرطبي"
+  },
+  "aliases": [],
+  "author_death_hijri": 656,
+  "author_death_ce": 1258,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith-commentary",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0656AbuCabbasAnsariQurtubi.Mufhim.Sham19Y0132524-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0656AbuCabbasAnsariQurtubi/0656AbuCabbasAnsariQurtubi.Mufhim/0656AbuCabbasAnsariQurtubi.Mufhim.Sham19Y0132524-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0656/0656AbuCabbasAnsariQurtubi.Mufhim.Sham19Y0132524-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0656AbuCabbasAnsariQurtubi/0656AbuCabbasAnsariQurtubi.Mufhim/0656AbuCabbasAnsariQurtubi.Mufhim.Sham19Y0132524-ara1",
+      "size_bytes": 9417152,
+      "checksum_sha256": "3d6db01f6f5e7e079b66a90018f168a84165038518feb95e43baa2a7ca4232b5",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الأولى، 1417 ه - 1996 م | (دار ابن كثير، دمشق - بيروت)، (دار الكلم الطيب، دمشق - بيروت)"
+    }
+  ]
+}

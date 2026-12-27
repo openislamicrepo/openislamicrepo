@@ -1,0 +1,74 @@
+{
+  "id": "oir-001692",
+  "slug": "0385-ibn-shahin-tarikh-asma-duafa",
+  "title": {
+    "canonical": "Tarikh Asma Duafa",
+    "ar": "تاريخ أسماء الضعفاء والكذابين"
+  },
+  "author": {
+    "canonical": "Ibn Shahin",
+    "ar": "ابن شاهين"
+  },
+  "aliases": [
+    "تاريخ أسماء الضعفاء والكذابين والمتروكين"
+  ],
+  "author_death_hijri": 385,
+  "author_death_ce": 995,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0385IbnShahin.TarikhAsmaDucafa.Shamela0011083-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0385IbnShahin/0385IbnShahin.TarikhAsmaDucafa/0385IbnShahin.TarikhAsmaDucafa.Shamela0011083-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0385/0385IbnShahin.TarikhAsmaDucafa.Shamela0011083-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0385IbnShahin/0385IbnShahin.TarikhAsmaDucafa/0385IbnShahin.TarikhAsmaDucafa.Shamela0011083-ara1.completed",
+      "size_bytes": 149072,
+      "checksum_sha256": "2d4c63ce5179ffe9c51d0a92e7f645ebdb0158c0892e24130ec1018a524ff365",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/4770340226 | عبد الرحيم محمد أحمد القشقري | -"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0385IbnShahin.TarikhAsmaDucafa.ShamAY0034152-ara2",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0385IbnShahin/0385IbnShahin.TarikhAsmaDucafa/0385IbnShahin.TarikhAsmaDucafa.ShamAY0034152-ara2",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0385/0385IbnShahin.TarikhAsmaDucafa.ShamAY0034152-ara2",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0385IbnShahin/0385IbnShahin.TarikhAsmaDucafa/0385IbnShahin.TarikhAsmaDucafa.ShamAY0034152-ara2",
+      "size_bytes": 174313,
+      "checksum_sha256": "db15c1c4bbe97779ae4d2d3f3bfbf4d6f40fc110796e5b3117c01be05656edd2",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أبو عمر محمد بن علي الأزهري | الأولى، 1430 هـ - 2009 م | الفاروق الحديثة للطباعة والنشر - القاهرة"
+    }
+  ]
+}

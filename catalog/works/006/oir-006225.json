@@ -1,0 +1,72 @@
+{
+  "id": "oir-006225",
+  "slug": "1111-majlisi-bihar-anwar",
+  "title": {
+    "canonical": "Bihar Anwar",
+    "ar": "بحار الأنوار"
+  },
+  "author": {
+    "canonical": "al-Allama al-Majlisi",
+    "ar": "العلامة المجلسي"
+  },
+  "aliases": [],
+  "author_death_hijri": 1111,
+  "author_death_ce": 1699,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1111Majlisi.BiharAnwar.Shia001432Vols-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1111Majlisi/1111Majlisi.BiharAnwar/1111Majlisi.BiharAnwar.Shia001432Vols-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1111/1111Majlisi.BiharAnwar.Shia001432Vols-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1111Majlisi/1111Majlisi.BiharAnwar/1111Majlisi.BiharAnwar.Shia001432Vols-ara1",
+      "size_bytes": 98338837,
+      "checksum_sha256": "8431b249d618a95e435c779ab9fc6c4f8c9abc57614e93ba5058aeefc00587ee",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "1403 - 1983 م"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1111Majlisi.BiharAnwar.Zaydiyya0000202-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1111Majlisi/1111Majlisi.BiharAnwar/1111Majlisi.BiharAnwar.Zaydiyya0000202-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1111/1111Majlisi.BiharAnwar.Zaydiyya0000202-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1111Majlisi/1111Majlisi.BiharAnwar/1111Majlisi.BiharAnwar.Zaydiyya0000202-ara1",
+      "size_bytes": 97829412,
+      "checksum_sha256": "870a40377dbbd28c8acd1c5d5be925ddb7b0d6977ef40734cac213407b803b89",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الثانية المصححة 1403 ه - 1983 م | مؤسسة الوفاء - بيروت - لبنان"
+    }
+  ]
+}

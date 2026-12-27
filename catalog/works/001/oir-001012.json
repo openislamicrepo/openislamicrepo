@@ -1,0 +1,72 @@
+{
+  "id": "oir-001012",
+  "slug": "0307-abu-yala-mawsili-mujam",
+  "title": {
+    "canonical": "Mujam",
+    "ar": "المعجم"
+  },
+  "author": {
+    "canonical": "Abu Yala Mawsili",
+    "ar": "أبو يعلى أحمد بن علي بن المثنى بن يحيى بن عيسى بن هلال التميمي، الموصلي"
+  },
+  "aliases": [],
+  "author_death_hijri": 307,
+  "author_death_ce": 919,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "lexicography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0307AbuYaclaMawsili.Mucjam.JK000691-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0307AbuYaclaMawsili/0307AbuYaclaMawsili.Mucjam/0307AbuYaclaMawsili.Mucjam.JK000691-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0307/0307AbuYaclaMawsili.Mucjam.JK000691-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0307AbuYaclaMawsili/0307AbuYaclaMawsili.Mucjam/0307AbuYaclaMawsili.Mucjam.JK000691-ara1",
+      "size_bytes": 185416,
+      "checksum_sha256": "8db42d6cd98fac3aae95e7389efa6d42f673e0aa381ce709438a445e1db305c8",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "إرشاد الحق الأثري | فيصل آباد | 1407 | إدارة العلوم الأثرية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0307AbuYaclaMawsili.Mucjam.Shamela0013175-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0307AbuYaclaMawsili/0307AbuYaclaMawsili.Mucjam/0307AbuYaclaMawsili.Mucjam.Shamela0013175-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0307/0307AbuYaclaMawsili.Mucjam.Shamela0013175-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0307AbuYaclaMawsili/0307AbuYaclaMawsili.Mucjam/0307AbuYaclaMawsili.Mucjam.Shamela0013175-ara1",
+      "size_bytes": 196499,
+      "checksum_sha256": "5f2a1d0d5c6701e6d618c315840fbdd16c102412a3086ea2f3f337c26e276371",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "إرشاد الحق الأثري | إدارة العلوم الأثرية - فيصل آباد"
+    }
+  ]
+}

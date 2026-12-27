@@ -1,0 +1,72 @@
+{
+  "id": "oir-004417",
+  "slug": "0744-ibn-abd-hadi-taliqa-ala-ilal",
+  "title": {
+    "canonical": "Taliqa Ala Ilal",
+    "ar": "تعليقة على العلل لابن أبي حاتم"
+  },
+  "author": {
+    "canonical": "Ibn Abd al-Hadi",
+    "ar": "ابن عبد الهادي"
+  },
+  "aliases": [],
+  "author_death_hijri": 744,
+  "author_death_ce": 1343,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0744IbnCabdHadi.TacliqaCalaCilal.JK007091-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0744IbnCabdHadi/0744IbnCabdHadi.TacliqaCalaCilal/0744IbnCabdHadi.TacliqaCalaCilal.JK007091-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0744/0744IbnCabdHadi.TacliqaCalaCilal.JK007091-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0744IbnCabdHadi/0744IbnCabdHadi.TacliqaCalaCilal/0744IbnCabdHadi.TacliqaCalaCilal.JK007091-ara1",
+      "size_bytes": 409050,
+      "checksum_sha256": "d5427dbf4481e0f6453f545134176b7ddb2911388a271bb4cca9dd034523d8c0",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "سامي بن محمد بن جاد الله ، تقديم: عبد الله بن عبد الرحمن السعد | السعودية/ الرياض | 1423هـ - 2003م | أضواء السلف"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0744IbnCabdHadi.TacliqaCalaCilal.Shamela0011569-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0744IbnCabdHadi/0744IbnCabdHadi.TacliqaCalaCilal/0744IbnCabdHadi.TacliqaCalaCilal.Shamela0011569-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0744/0744IbnCabdHadi.TacliqaCalaCilal.Shamela0011569-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0744IbnCabdHadi/0744IbnCabdHadi.TacliqaCalaCilal/0744IbnCabdHadi.TacliqaCalaCilal.Shamela0011569-ara1",
+      "size_bytes": 431582,
+      "checksum_sha256": "0f4ed82493fb0fe3544463644e53b461afa000c34a0b0f7024e93343864bd1a2",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "سامي بن محمد بن جاد الله | أضواء السلف، الرياض"
+    }
+  ]
+}

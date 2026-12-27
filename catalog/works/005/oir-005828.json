@@ -1,0 +1,75 @@
+{
+  "id": "oir-005828",
+  "slug": "0974-ibn-hajar-haytami-inafa",
+  "title": {
+    "canonical": "Inafa",
+    "ar": "الإنافة في ما ورد في الصدقة والضيافة"
+  },
+  "author": {
+    "canonical": "Ibn Hajar al-Haytami",
+    "ar": "ابن حجر الهيتمي",
+    "tr": "İbn Hacer el-Heytemî"
+  },
+  "aliases": [
+    "إتحاف ذوي المروة والإنافة بما جاء في الصدقة والضيافة"
+  ],
+  "author_death_hijri": 974,
+  "author_death_ce": 1567,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0974IbnHajarHaytami.Inafa.JK009318-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0974IbnHajarHaytami/0974IbnHajarHaytami.Inafa/0974IbnHajarHaytami.Inafa.JK009318-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0974/0974IbnHajarHaytami.Inafa.JK009318-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0974IbnHajarHaytami/0974IbnHajarHaytami.Inafa/0974IbnHajarHaytami.Inafa.JK009318-ara1",
+      "size_bytes": 302061,
+      "checksum_sha256": "7569f1759f237c2efc1eda8a48b5141af68918fd7e2706e6e56cfa95defe502a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أحمد فتحي عبد الرحمن الحجازي | بيروت / لبنان | 2004م - 1424هـ | دار الكتب العلمية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0974IbnHajarHaytami.Inafa.Shamela0012570-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0974IbnHajarHaytami/0974IbnHajarHaytami.Inafa/0974IbnHajarHaytami.Inafa.Shamela0012570-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0974/0974IbnHajarHaytami.Inafa.Shamela0012570-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0974IbnHajarHaytami/0974IbnHajarHaytami.Inafa/0974IbnHajarHaytami.Inafa.Shamela0012570-ara1",
+      "size_bytes": 298407,
+      "checksum_sha256": "430f0eee2164241912f944828d84873d14ddfe7f428d3d385f0e63d2aefe8d70",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مجدي السيد إبراهيم | مكتبة القرآن للطبع والنشر والتوزيع"
+    }
+  ]
+}

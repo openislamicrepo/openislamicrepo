@@ -1,0 +1,75 @@
+{
+  "id": "oir-001292",
+  "slug": "0339-abu-nasr-farabi-siyasa",
+  "title": {
+    "canonical": "Siyasa",
+    "ar": "السياسة للفارابي"
+  },
+  "author": {
+    "canonical": "Abu Nasr al-Farabi",
+    "ar": "أبو نصر الفارابي",
+    "tr": "Ebû Nasr el-Fârâbî"
+  },
+  "aliases": [
+    "رسالة ضمن «مجموع في السياسة»"
+  ],
+  "author_death_hijri": 339,
+  "author_death_ce": 950,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0339AbuNasrFarabi.Siyasa.JK001315-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0339AbuNasrFarabi/0339AbuNasrFarabi.Siyasa/0339AbuNasrFarabi.Siyasa.JK001315-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0339/0339AbuNasrFarabi.Siyasa.JK001315-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0339AbuNasrFarabi/0339AbuNasrFarabi.Siyasa/0339AbuNasrFarabi.Siyasa.JK001315-ara1",
+      "size_bytes": 47040,
+      "checksum_sha256": "85e3d234148005d3f04188cfa8860d5d719498aea3d8c4a2b29a6fdadb380cb4",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د.فؤاد عبد المنعم أحمد | الإسكندرية | مؤسسة شباب الجامعة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0339AbuNasrFarabi.Siyasa.Shamela0007228-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0339AbuNasrFarabi/0339AbuNasrFarabi.Siyasa/0339AbuNasrFarabi.Siyasa.Shamela0007228-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0339/0339AbuNasrFarabi.Siyasa.Shamela0007228-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0339AbuNasrFarabi/0339AbuNasrFarabi.Siyasa/0339AbuNasrFarabi.Siyasa.Shamela0007228-ara1",
+      "size_bytes": 47336,
+      "checksum_sha256": "1c154a8a902c493cbeca1e37bcdc4e5e2bc93215d9a9d6c4bbf0c4b6dfaf49ed",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. فؤاد عبد المنعم أحمد | مؤسسة شباب الجامعة - الإسكندرية"
+    }
+  ]
+}

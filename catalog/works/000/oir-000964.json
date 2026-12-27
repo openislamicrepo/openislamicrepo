@@ -1,0 +1,72 @@
+{
+  "id": "oir-000964",
+  "slug": "0301-abu-bakr-faryabi-dalail-nubuwwa",
+  "title": {
+    "canonical": "Dalail Nubuwwa",
+    "ar": "دلائل النبوة"
+  },
+  "author": {
+    "canonical": "Abu Bakr Faryabi",
+    "ar": "أبو بكر جعفر بن محمد بن الحسن بن المستفاض الفريابي"
+  },
+  "aliases": [],
+  "author_death_hijri": 301,
+  "author_death_ce": 914,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "sira",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0301AbuBakrFaryabi.DalailNubuwwa.JK000620-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0301AbuBakrFaryabi/0301AbuBakrFaryabi.DalailNubuwwa/0301AbuBakrFaryabi.DalailNubuwwa.JK000620-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0301/0301AbuBakrFaryabi.DalailNubuwwa.JK000620-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0301AbuBakrFaryabi/0301AbuBakrFaryabi.DalailNubuwwa/0301AbuBakrFaryabi.DalailNubuwwa.JK000620-ara1",
+      "size_bytes": 72529,
+      "checksum_sha256": "31e1ebdfd1a0eaf6e06cc1afb8c23e6c460de126d77620fc63320ac99709fef3",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عامر حسن صبري | مكة المكرمة | 1406 | دار حراء"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0301AbuBakrFaryabi.DalailNubuwwa.Shamela0013116-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0301AbuBakrFaryabi/0301AbuBakrFaryabi.DalailNubuwwa/0301AbuBakrFaryabi.DalailNubuwwa.Shamela0013116-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0301/0301AbuBakrFaryabi.DalailNubuwwa.Shamela0013116-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0301AbuBakrFaryabi/0301AbuBakrFaryabi.DalailNubuwwa/0301AbuBakrFaryabi.DalailNubuwwa.Shamela0013116-ara1",
+      "size_bytes": 76278,
+      "checksum_sha256": "f2c64a1d8ae7dad035999cabfc51885ea2eaa91cf17ed85244fc903658fa8ebc",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عامر حسن صبري | دار حراء - مكة المكرمة"
+    }
+  ]
+}

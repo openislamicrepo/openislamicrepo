@@ -1,0 +1,72 @@
+{
+  "id": "oir-001178",
+  "slug": "0327-abu-bakr-kharaiti-hawatif-jinan",
+  "title": {
+    "canonical": "Hawatif Jinan",
+    "ar": "هواتف الجنان"
+  },
+  "author": {
+    "canonical": "Abu Bakr al-Kharaiti",
+    "ar": "أبو بكر الخرائطي"
+  },
+  "aliases": [],
+  "author_death_hijri": 327,
+  "author_death_ce": 939,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0327AbuBakrKharaiti.HawatifJinan.JK009207-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0327AbuBakrKharaiti/0327AbuBakrKharaiti.HawatifJinan/0327AbuBakrKharaiti.HawatifJinan.JK009207-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0327/0327AbuBakrKharaiti.HawatifJinan.JK009207-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0327AbuBakrKharaiti/0327AbuBakrKharaiti.HawatifJinan/0327AbuBakrKharaiti.HawatifJinan.JK009207-ara1",
+      "size_bytes": 108715,
+      "checksum_sha256": "9e620411c9433b217fb11f934b27bc6a3cff71def2b9bed4052f9f2110e1c3cf",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد أحمد عبد العزيز | لبنان / بيروت | 1409هـ - 1989م | دار الكتب العلمية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0327AbuBakrKharaiti.HawatifJinan.Shamela0028183-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0327AbuBakrKharaiti/0327AbuBakrKharaiti.HawatifJinan/0327AbuBakrKharaiti.HawatifJinan.Shamela0028183-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0327/0327AbuBakrKharaiti.HawatifJinan.Shamela0028183-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0327AbuBakrKharaiti/0327AbuBakrKharaiti.HawatifJinan/0327AbuBakrKharaiti.HawatifJinan.Shamela0028183-ara1",
+      "size_bytes": 106466,
+      "checksum_sha256": "105129bbd6dbf5e017ad2687f9ee84a6c4b3c5dca5016a55aa243f78123d718f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "إبراهيم صالح | دار البشائر للطباعة والنشر والتوزيع"
+    }
+  ]
+}

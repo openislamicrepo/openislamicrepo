@@ -1,0 +1,71 @@
+{
+  "id": "oir-000649",
+  "slug": "0270-ibn-affan-kufi-amali-wa-qiraa",
+  "title": {
+    "canonical": "Amali Wa Qiraa",
+    "ar": "الأمالي والقراءة"
+  },
+  "author": {
+    "canonical": "Ibn Affan Kufi",
+    "ar": "ابني عفان"
+  },
+  "aliases": [],
+  "author_death_hijri": 270,
+  "author_death_ce": 884,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0270IbnCaffanKufi.AmaliWaQiraa.JK000588-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0270IbnCaffanKufi/0270IbnCaffanKufi.AmaliWaQiraa/0270IbnCaffanKufi.AmaliWaQiraa.JK000588-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0270/0270IbnCaffanKufi.AmaliWaQiraa.JK000588-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0270IbnCaffanKufi/0270IbnCaffanKufi.AmaliWaQiraa/0270IbnCaffanKufi.AmaliWaQiraa.JK000588-ara1",
+      "size_bytes": 24363,
+      "checksum_sha256": "123351a1ce91851eeb13e3d7696308e3baa6fdccb33712c5b38bb8de17c77e44",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0270IbnCaffanKufi.AmaliWaQiraa.Shamela0012998-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0270IbnCaffanKufi/0270IbnCaffanKufi.AmaliWaQiraa/0270IbnCaffanKufi.AmaliWaQiraa.Shamela0012998-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0270/0270IbnCaffanKufi.AmaliWaQiraa.Shamela0012998-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0270IbnCaffanKufi/0270IbnCaffanKufi.AmaliWaQiraa/0270IbnCaffanKufi.AmaliWaQiraa.Shamela0012998-ara1",
+      "size_bytes": 23107,
+      "checksum_sha256": "0c25bd268e9531ebd576350e32a6ed64d57e99f913c06beb8a7dda656fb9d03d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مسعد عبد الحميد | دار الصحابة للتراث - طنطا"
+    }
+  ]
+}

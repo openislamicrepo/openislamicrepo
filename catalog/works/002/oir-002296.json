@@ -1,0 +1,73 @@
+{
+  "id": "oir-002296",
+  "slug": "0450-abu-hasan-mawardi-tashil-nazar",
+  "title": {
+    "canonical": "Tashil Nazar",
+    "ar": "تسهيل النظر وتعجيل الظفر في أخلاق الملك"
+  },
+  "author": {
+    "canonical": "Abu al-Hasan al-Mawardi",
+    "ar": "أبو الحسن الماوردي",
+    "tr": "İmam Mâverdî"
+  },
+  "aliases": [],
+  "author_death_hijri": 450,
+  "author_death_ce": 1058,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0450AbuHasanMawardi.TashilNazar.JK001269-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0450AbuHasanMawardi/0450AbuHasanMawardi.TashilNazar/0450AbuHasanMawardi.TashilNazar.JK001269-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0450/0450AbuHasanMawardi.TashilNazar.JK001269-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0450AbuHasanMawardi/0450AbuHasanMawardi.TashilNazar/0450AbuHasanMawardi.TashilNazar.JK001269-ara1",
+      "size_bytes": 287477,
+      "checksum_sha256": "0994f944809388ca3699faaf0e3af609796ddce73e1618393200028b7465186b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محي هلال السرحان وحسن الساعاتي | بيروت | 1981 | دار النهضة العربية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0450AbuHasanMawardi.TashilNazar.Shamela0007239-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0450AbuHasanMawardi/0450AbuHasanMawardi.TashilNazar/0450AbuHasanMawardi.TashilNazar.Shamela0007239-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0450/0450AbuHasanMawardi.TashilNazar.Shamela0007239-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0450AbuHasanMawardi/0450AbuHasanMawardi.TashilNazar/0450AbuHasanMawardi.TashilNazar.Shamela0007239-ara1",
+      "size_bytes": 288550,
+      "checksum_sha256": "312f7dd74f081f33fdca2c2d125975673a921c04325231117c3d58aabfd93436",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محي هلال السرحان وحسن الساعاتي | دار النهضة العربية - بيروت"
+    }
+  ]
+}

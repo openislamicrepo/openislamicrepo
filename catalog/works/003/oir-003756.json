@@ -1,0 +1,73 @@
+{
+  "id": "oir-003756",
+  "slug": "0660-shadhan-ibn-jibrail-qummi-rawda",
+  "title": {
+    "canonical": "Rawda",
+    "ar": "الروضة في فضائل أمير المؤمنين"
+  },
+  "author": {
+    "canonical": "Shadhan Ibn Jibrail Qummi",
+    "ar": "شاذان بن جبرئيل القمي"
+  },
+  "aliases": [
+    "الروضة في فضائل أمير المؤمنين علي بن أبي طالب (عليهما السلام)"
+  ],
+  "author_death_hijri": 660,
+  "author_death_ce": 1262,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0660ShadhanIbnJibrailQummi.Rawda.Shia001360-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0660ShadhanIbnJibrailQummi/0660ShadhanIbnJibrailQummi.Rawda/0660ShadhanIbnJibrailQummi.Rawda.Shia001360-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0660/0660ShadhanIbnJibrailQummi.Rawda.Shia001360-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0660ShadhanIbnJibrailQummi/0660ShadhanIbnJibrailQummi.Rawda/0660ShadhanIbnJibrailQummi.Rawda.Shia001360-ara1",
+      "size_bytes": 392620,
+      "checksum_sha256": "7bc9438ff945231d9d63cdc55e8111ced10a9281bad67cc6fe442b451e085ed4",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "علي الشكرچي | 1423"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0660ShadhanIbnJibrailQummi.Rawda.Masaha002035-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0660ShadhanIbnJibrailQummi/0660ShadhanIbnJibrailQummi.Rawda/0660ShadhanIbnJibrailQummi.Rawda.Masaha002035-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0660/0660ShadhanIbnJibrailQummi.Rawda.Masaha002035-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0660ShadhanIbnJibrailQummi/0660ShadhanIbnJibrailQummi.Rawda/0660ShadhanIbnJibrailQummi.Rawda.Masaha002035-ara1",
+      "size_bytes": 535136,
+      "checksum_sha256": "188a4189899c09c0c9fe872eb205680a27e0bff641f6e887fb5396b98d491fbd",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

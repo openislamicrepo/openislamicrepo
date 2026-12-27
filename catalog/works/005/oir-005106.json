@@ -1,0 +1,49 @@
+{
+  "id": "oir-005106",
+  "slug": "0842-ibn-nasir-din-dimashqi-bard-akbad",
+  "title": {
+    "canonical": "Bard Akbad",
+    "ar": "برد الأكباد عند فقد الأولاد"
+  },
+  "author": {
+    "canonical": "Ibn Nasir al-Din",
+    "ar": "ابن ناصر الدين"
+  },
+  "aliases": [],
+  "author_death_hijri": 842,
+  "author_death_ce": 1438,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0842IbnNasirDinDimashqi.BardAkbad.ShamAY0034300-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0842IbnNasirDinDimashqi/0842IbnNasirDinDimashqi.BardAkbad/0842IbnNasirDinDimashqi.BardAkbad.ShamAY0034300-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0842/0842IbnNasirDinDimashqi.BardAkbad.ShamAY0034300-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0842IbnNasirDinDimashqi/0842IbnNasirDinDimashqi.BardAkbad/0842IbnNasirDinDimashqi.BardAkbad.ShamAY0034300-ara1",
+      "size_bytes": 108061,
+      "checksum_sha256": "2123601a95836c66837ad830896ca07526302946fc82e34685b81c902bb5de26",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أبو عبيدة مشهور بن حسن آل سلمان | الأولى 1418 ه - 1997 م | دار ابن عفان"
+    }
+  ]
+}

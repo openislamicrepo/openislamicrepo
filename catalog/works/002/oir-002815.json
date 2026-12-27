@@ -1,0 +1,48 @@
+{
+  "id": "oir-002815",
+  "slug": "0523-ibn-abd-wahid-thaqafi-masmuat",
+  "title": {
+    "canonical": "Masmuat",
+    "ar": "المنتقى من مسموعات أبي الفضل جعفر بن عبد الواحد الثقفي"
+  },
+  "author": {
+    "canonical": "Ibn Abd Wahid Thaqafi",
+    "ar": "أبو الفضل جعفر بن عبد الواحد الثقفي"
+  },
+  "aliases": [],
+  "author_death_hijri": 523,
+  "author_death_ce": 1129,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0523IbnCabdWahidThaqafi.Masmucat.ShamAY0032967-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0523IbnCabdWahidThaqafi/0523IbnCabdWahidThaqafi.Masmucat/0523IbnCabdWahidThaqafi.Masmucat.ShamAY0032967-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0523/0523IbnCabdWahidThaqafi.Masmucat.ShamAY0032967-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0523IbnCabdWahidThaqafi/0523IbnCabdWahidThaqafi.Masmucat/0523IbnCabdWahidThaqafi.Masmucat.ShamAY0032967-ara1",
+      "size_bytes": 25143,
+      "checksum_sha256": "21a644453c0108644d5845be7ae965f62f1c80ba985f5df6609e3c758d3441a5",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

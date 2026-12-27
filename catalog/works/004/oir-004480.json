@@ -1,0 +1,75 @@
+{
+  "id": "oir-004480",
+  "slug": "0748-dhahabi-tamassuk-bi-sunan",
+  "title": {
+    "canonical": "Tamassuk Bi Sunan",
+    "ar": "جزء في التمسك بالسنن"
+  },
+  "author": {
+    "canonical": "Shams al-Din al-Dhahabi",
+    "ar": "شمس الدين الذهبي",
+    "tr": "Şemseddin ez-Zehebî"
+  },
+  "aliases": [
+    "التمسك بالسنن والتحذير من البدع (السنة 27 - - العددان103 - 104)"
+  ],
+  "author_death_hijri": 748,
+  "author_death_ce": 1348,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0748Dhahabi.TamassukBiSunan.JK009393-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0748Dhahabi/0748Dhahabi.TamassukBiSunan/0748Dhahabi.TamassukBiSunan.JK009393-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0748/0748Dhahabi.TamassukBiSunan.JK009393-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0748Dhahabi/0748Dhahabi.TamassukBiSunan/0748Dhahabi.TamassukBiSunan.JK009393-ara1",
+      "size_bytes": 31864,
+      "checksum_sha256": "75e482f63ca1cc00640016fb2692d5a2eb313ed084bca8bd7dc182d9db035d61",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "جمال عزون | الرياض / السعودية | 1424ه - 2003م | مكتبة العارف"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0748Dhahabi.TamassukBiSunan.Shamela0010321-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0748Dhahabi/0748Dhahabi.TamassukBiSunan/0748Dhahabi.TamassukBiSunan.Shamela0010321-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0748/0748Dhahabi.TamassukBiSunan.Shamela0010321-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0748Dhahabi/0748Dhahabi.TamassukBiSunan/0748Dhahabi.TamassukBiSunan.Shamela0010321-ara1",
+      "size_bytes": 89605,
+      "checksum_sha256": "a485603f158f709d99c9d018a42615e9188c95d936e4ed16c4ceb54766095403",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد باكريم محمد باعبد الله | الجامعة الإسلامية بالمدينة المنورة"
+    }
+  ]
+}

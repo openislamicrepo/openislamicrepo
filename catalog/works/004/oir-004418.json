@@ -1,0 +1,98 @@
+{
+  "id": "oir-004418",
+  "slug": "0744-ibn-abd-hadi-tanqih-tahqiq",
+  "title": {
+    "canonical": "Tanqih Tahqiq",
+    "ar": "تنقيح تحقيق أحاديث التعليق"
+  },
+  "author": {
+    "canonical": "Ibn Abd al-Hadi",
+    "ar": "ابن عبد الهادي"
+  },
+  "aliases": [
+    "تنقيح التحقيق - العلمية",
+    "تنقيح التحقيق في أحاديث التعليق"
+  ],
+  "author_death_hijri": 744,
+  "author_death_ce": 1343,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0744IbnCabdHadi.TanqihTahqiq.JK006803-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0744IbnCabdHadi/0744IbnCabdHadi.TanqihTahqiq/0744IbnCabdHadi.TanqihTahqiq.JK006803-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0744/0744IbnCabdHadi.TanqihTahqiq.JK006803-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0744IbnCabdHadi/0744IbnCabdHadi.TanqihTahqiq/0744IbnCabdHadi.TanqihTahqiq.JK006803-ara1",
+      "size_bytes": 2943729,
+      "checksum_sha256": "4370c755837f798227f1bbc7a6a75c1232e33a4c1371e3c2c227db16fe745ff2",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أيمن صالح شعبان | بيروت | 1998م | دار الكتب العلمية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0744IbnCabdHadi.TanqihTahqiq.ShamAY0034125-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0744IbnCabdHadi/0744IbnCabdHadi.TanqihTahqiq/0744IbnCabdHadi.TanqihTahqiq.ShamAY0034125-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0744/0744IbnCabdHadi.TanqihTahqiq.ShamAY0034125-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0744IbnCabdHadi/0744IbnCabdHadi.TanqihTahqiq/0744IbnCabdHadi.TanqihTahqiq.ShamAY0034125-ara1",
+      "size_bytes": 2968249,
+      "checksum_sha256": "9361fee70b7e4a72b780085c823116b2d9cf8ddaad057df47a18ec592cc229ef",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أيمن صالح شعبان | دار الكتب العلمية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0744IbnCabdHadi.TanqihTahqiq.Shamela0010657-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0744IbnCabdHadi/0744IbnCabdHadi.TanqihTahqiq/0744IbnCabdHadi.TanqihTahqiq.Shamela0010657-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0744/0744IbnCabdHadi.TanqihTahqiq.Shamela0010657-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0744IbnCabdHadi/0744IbnCabdHadi.TanqihTahqiq/0744IbnCabdHadi.TanqihTahqiq.Shamela0010657-ara1",
+      "size_bytes": 3776191,
+      "checksum_sha256": "47c3089d6a8e9deffd383e2b75260a0553bb22a03cb1d7b66a97be8426ea40f7",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "سامي بن محمد بن جاد الله وعبد العزيز بن ناصر الخباني | أضواء السلف - الرياض"
+    }
+  ]
+}

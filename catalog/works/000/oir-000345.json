@@ -1,0 +1,49 @@
+{
+  "id": "oir-000345",
+  "slug": "0219-ibn-zubayr-humaydi-usul-sunna",
+  "title": {
+    "canonical": "Usul Sunna",
+    "ar": "أصول السنة"
+  },
+  "author": {
+    "canonical": "Ibn Zubayr Humaydi",
+    "ar": "أبو بكر عبد الله بن الزبير بن عيسى بن عبيد الله القرشي الأسدي الحميدي المكي"
+  },
+  "aliases": [],
+  "author_death_hijri": 219,
+  "author_death_ce": 834,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0219IbnZubayrHumaydi.UsulSunna.ShamAY0035652-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0219IbnZubayrHumaydi/0219IbnZubayrHumaydi.UsulSunna/0219IbnZubayrHumaydi.UsulSunna.ShamAY0035652-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0219/0219IbnZubayrHumaydi.UsulSunna.ShamAY0035652-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0219IbnZubayrHumaydi/0219IbnZubayrHumaydi.UsulSunna/0219IbnZubayrHumaydi.UsulSunna.ShamAY0035652-ara1",
+      "size_bytes": 6808,
+      "checksum_sha256": "5d2485f55fc12b354da0ff88f2bf34179af16102aaaf3f438535cab3470e9480",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبدالله بن يوسف الجديع"
+    }
+  ]
+}

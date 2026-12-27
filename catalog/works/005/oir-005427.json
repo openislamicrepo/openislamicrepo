@@ -1,0 +1,72 @@
+{
+  "id": "oir-005427",
+  "slug": "0904-burayhi-tabaqat-sulaha-yaman",
+  "title": {
+    "canonical": "Tabaqat Sulaha Yaman",
+    "ar": "طبقات صلحاء اليمن"
+  },
+  "author": {
+    "canonical": "al-Burayhi",
+    "ar": "البريهي"
+  },
+  "aliases": [],
+  "author_death_hijri": 904,
+  "author_death_ce": 1499,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0904Burayhi.TabaqatSulahaYaman.Shamela0006641-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0904Burayhi/0904Burayhi.TabaqatSulahaYaman/0904Burayhi.TabaqatSulahaYaman.Shamela0006641-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0904/0904Burayhi.TabaqatSulahaYaman.Shamela0006641-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0904Burayhi/0904Burayhi.TabaqatSulahaYaman/0904Burayhi.TabaqatSulahaYaman.Shamela0006641-ara1.mARkdown",
+      "size_bytes": 743992,
+      "checksum_sha256": "b5b00773d245958aba84ef776aed08838d2719f832ed0eccb697d3024b320cd4",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/4770546282 | عبد الله محمد الحبشي | مكتبة الارشاد - صنعاء"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0904Burayhi.TabaqatSulahaYaman.JK001237-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0904Burayhi/0904Burayhi.TabaqatSulahaYaman/0904Burayhi.TabaqatSulahaYaman.JK001237-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0904/0904Burayhi.TabaqatSulahaYaman.JK001237-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0904Burayhi/0904Burayhi.TabaqatSulahaYaman/0904Burayhi.TabaqatSulahaYaman.JK001237-ara1",
+      "size_bytes": 740819,
+      "checksum_sha256": "433b1f522a684c169cc9759f3e1156aef3ed75dd30b1bd8c368e32a3604363fc",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الله محمد الحبشي | صنعاء | 1414هـ/1994م | مكتبة الارشاد"
+    }
+  ]
+}

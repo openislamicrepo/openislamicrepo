@@ -1,0 +1,73 @@
+{
+  "id": "oir-004858",
+  "slug": "0795-ibn-rajab-hanbali-qaida-dhahabiyya",
+  "title": {
+    "canonical": "Qaida Dhahabiyya",
+    "ar": "القاعدة الذهبية لا ضرر ولا ضرار"
+  },
+  "author": {
+    "canonical": "Ibn Rajab Hanbali",
+    "ar": "زين الدين أبو الفرج عبد الرحمان بن أحمد بن رجب عبد الرحمان بن الحسن بن محمد بن أبي البركات مسعود البغدادي السلامي الدمشقي"
+  },
+  "aliases": [
+    "القاعدة الذهبية في المعاملات الإسلامية لا ضرر ولا ضرار"
+  ],
+  "author_death_hijri": 795,
+  "author_death_ce": 1393,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0795IbnRajabHanbali.QacidaDhahabiyya.JK010131-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0795IbnRajabHanbali/0795IbnRajabHanbali.QacidaDhahabiyya/0795IbnRajabHanbali.QacidaDhahabiyya.JK010131-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0795/0795IbnRajabHanbali.QacidaDhahabiyya.JK010131-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0795IbnRajabHanbali/0795IbnRajabHanbali.QacidaDhahabiyya/0795IbnRajabHanbali.QacidaDhahabiyya.JK010131-ara1",
+      "size_bytes": 38010,
+      "checksum_sha256": "87c95a74124f0bde7e8e62a2f030e0823ffea23e4c60d37218c48bf37cd72df2",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0795IbnRajabHanbali.QacidaDhahabiyya.Shamela0010910-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0795IbnRajabHanbali/0795IbnRajabHanbali.QacidaDhahabiyya/0795IbnRajabHanbali.QacidaDhahabiyya.Shamela0010910-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0795/0795IbnRajabHanbali.QacidaDhahabiyya.Shamela0010910-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0795IbnRajabHanbali/0795IbnRajabHanbali.QacidaDhahabiyya/0795IbnRajabHanbali.QacidaDhahabiyya.Shamela0010910-ara1",
+      "size_bytes": 39574,
+      "checksum_sha256": "4c1acf6396d914aa62427784657318154dd172e95701efb090629ac8123ab0bd",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "إيهاب حمدي غيث | دار الكتاب العربي"
+    }
+  ]
+}

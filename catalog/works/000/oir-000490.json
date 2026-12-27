@@ -1,0 +1,71 @@
+{
+  "id": "oir-000490",
+  "slug": "0246-qasim-rassi-qatl",
+  "title": {
+    "canonical": "Qatl",
+    "ar": "القتل والقتال"
+  },
+  "author": {
+    "canonical": "al-Qasim al-Rassi",
+    "ar": "القاسم الرسي"
+  },
+  "aliases": [],
+  "author_death_hijri": 246,
+  "author_death_ce": 860,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0246QasimRassi.Qatl.Zaydiyya0000075BK23-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0246QasimRassi/0246QasimRassi.Qatl/0246QasimRassi.Qatl.Zaydiyya0000075BK23-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0246/0246QasimRassi.Qatl.Zaydiyya0000075BK23-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0246QasimRassi/0246QasimRassi.Qatl/0246QasimRassi.Qatl.Zaydiyya0000075BK23-ara1",
+      "size_bytes": 33146,
+      "checksum_sha256": "91afbd98b240e834ab533c157b9ed33614a788e0c308766b5d3a21ef30435d2f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0246QasimRassi.Qatl.Rafed0003477VolsBK23-ara2",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0246QasimRassi/0246QasimRassi.Qatl/0246QasimRassi.Qatl.Rafed0003477VolsBK23-ara2",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0246/0246QasimRassi.Qatl.Rafed0003477VolsBK23-ara2",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0246QasimRassi/0246QasimRassi.Qatl/0246QasimRassi.Qatl.Rafed0003477VolsBK23-ara2",
+      "size_bytes": 33214,
+      "checksum_sha256": "330431f2ab496fa9f85afb503c5361c6b41b0e7bac0bfe83a606d6f4682e961b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبدالكريم أحمد جدبان | 1 | دار الحكمة اليمانية للتجارة والتوكيلات العامة"
+    }
+  ]
+}

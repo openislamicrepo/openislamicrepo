@@ -1,0 +1,49 @@
+{
+  "id": "oir-006639",
+  "slug": "1281-kashimir-qadiri-mustahdar-tabib",
+  "title": {
+    "canonical": "Mustahdar Tabib",
+    "fa": "مستحضر الطبيب"
+  },
+  "author": {
+    "canonical": "al-Kashmiri al-Qadiri",
+    "fa": "الكشميري القادري"
+  },
+  "aliases": [],
+  "author_death_hijri": 1281,
+  "author_death_ce": 1864,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "science",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1281KashimirQadiri.MustahdarTabib.AOCP20251117069-per1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1281KashimirQadiri/1281KashimirQadiri.MustahdarTabib/1281KashimirQadiri.MustahdarTabib.AOCP20251117069-per1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1281/1281KashimirQadiri.MustahdarTabib.AOCP20251117069-per1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1281KashimirQadiri/1281KashimirQadiri.MustahdarTabib/1281KashimirQadiri.MustahdarTabib.AOCP20251117069-per1",
+      "size_bytes": 168699,
+      "checksum_sha256": "0a9b7ea17e7a59de6ae48e0eccf67e4eba1f3a478d19cf929d654b62c5e356bb",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "uncorrected_ocr": true
+    }
+  ]
+}

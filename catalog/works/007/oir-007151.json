@@ -1,0 +1,72 @@
+{
+  "id": "oir-007151",
+  "slug": "1349-ibn-sahman-khathami-kashf-awham",
+  "title": {
+    "canonical": "Kashf Awham",
+    "ar": "كشف الأوهام والإلتباس عن تشبيه بعض الأغبياء من الناس"
+  },
+  "author": {
+    "canonical": "Ibn Sahman Khathami",
+    "ar": "سليمان بن سحمان بن مصلح بن حمدان بن مصلح بن حمدان بن مسفر بن محمد بن مالك بن عامر الخثعمي , التبالي , العسيري , النجدي"
+  },
+  "aliases": [],
+  "author_death_hijri": 1349,
+  "author_death_ce": 1930,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1349IbnSahmanKhathcami.KashfAwham.JK001025-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1349IbnSahmanKhathcami/1349IbnSahmanKhathcami.KashfAwham/1349IbnSahmanKhathcami.KashfAwham.JK001025-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1349/1349IbnSahmanKhathcami.KashfAwham.JK001025-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1349IbnSahmanKhathcami/1349IbnSahmanKhathcami.KashfAwham/1349IbnSahmanKhathcami.KashfAwham.JK001025-ara1",
+      "size_bytes": 145840,
+      "checksum_sha256": "1d0417c5f881c36d50eca7cd8c65a7b4c22f649f2e0c50c7ff06a8a7b7e1575d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد العزيز بن عبد الله الزير آل حمد | السعودية | 1415هـ | دار العاصمة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1349IbnSahmanKhathcami.KashfAwham.Shamela0006504-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1349IbnSahmanKhathcami/1349IbnSahmanKhathcami.KashfAwham/1349IbnSahmanKhathcami.KashfAwham.Shamela0006504-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1349/1349IbnSahmanKhathcami.KashfAwham.Shamela0006504-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1349IbnSahmanKhathcami/1349IbnSahmanKhathcami.KashfAwham/1349IbnSahmanKhathcami.KashfAwham.Shamela0006504-ara1",
+      "size_bytes": 145798,
+      "checksum_sha256": "fe523b3000b60d8f4a06840f8142cabbcccab2ecfa4d07edd21bb9d579960f08",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد العزيز بن عبد الله الزير آل حمد | دار العاصمة - السعودية"
+    }
+  ]
+}

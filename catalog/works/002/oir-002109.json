@@ -1,0 +1,72 @@
+{
+  "id": "oir-002109",
+  "slug": "0429-abu-mansur-thaalibi-sihr-balagha",
+  "title": {
+    "canonical": "Sihr Balagha",
+    "ar": "سحر البلاغة و سر البراعة"
+  },
+  "author": {
+    "canonical": "al-Thaalibi",
+    "ar": "الثعالبي"
+  },
+  "aliases": [],
+  "author_death_hijri": 429,
+  "author_death_ce": 1038,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0429AbuMansurThacalibi.SihrBalagha.Shamela0008279-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0429AbuMansurThacalibi/0429AbuMansurThacalibi.SihrBalagha/0429AbuMansurThacalibi.SihrBalagha.Shamela0008279-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0429/0429AbuMansurThacalibi.SihrBalagha.Shamela0008279-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0429AbuMansurThacalibi/0429AbuMansurThacalibi.SihrBalagha/0429AbuMansurThacalibi.SihrBalagha.Shamela0008279-ara1.mARkdown",
+      "size_bytes": 439741,
+      "checksum_sha256": "01dd6770f0667ad15b72e049f53ef2510f2065330cc4b9f2026b30753be71e9a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/4771208470 | عبد السلام الحوفي | دار الكتب العلمية - بيروت / لبنان"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0429AbuMansurThacalibi.SihrBalagha.JK009267-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0429AbuMansurThacalibi/0429AbuMansurThacalibi.SihrBalagha/0429AbuMansurThacalibi.SihrBalagha.JK009267-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0429/0429AbuMansurThacalibi.SihrBalagha.JK009267-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0429AbuMansurThacalibi/0429AbuMansurThacalibi.SihrBalagha/0429AbuMansurThacalibi.SihrBalagha.JK009267-ara1",
+      "size_bytes": 452307,
+      "checksum_sha256": "de736968c5991bca3b4420bbf1dbb908ab36994b7472b7ff63f5ec622ee46695",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد السلام الحوفي | بيروت / لبنان | لا يوجد | دار الكتب العلمية"
+    }
+  ]
+}

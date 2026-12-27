@@ -1,0 +1,49 @@
+{
+  "id": "oir-001890",
+  "slug": "0410-ibn-umar-dimashqi-fawaid",
+  "title": {
+    "canonical": "Fawaid",
+    "ar": "فوائد ابن نصر عن مشايخه"
+  },
+  "author": {
+    "canonical": "Ibn Umar Dimashqi",
+    "ar": "أبو القاسم عبد الرحمن بن عمر بن نصر بن محمد الشيباني، السامري، ثم الدمشقي، البزاز"
+  },
+  "aliases": [],
+  "author_death_hijri": 410,
+  "author_death_ce": 1019,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0410IbnCumarDimashqi.Fawaid.Shamela0004003-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0410IbnCumarDimashqi/0410IbnCumarDimashqi.Fawaid/0410IbnCumarDimashqi.Fawaid.Shamela0004003-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0410/0410IbnCumarDimashqi.Fawaid.Shamela0004003-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0410IbnCumarDimashqi/0410IbnCumarDimashqi.Fawaid/0410IbnCumarDimashqi.Fawaid.Shamela0004003-ara1",
+      "size_bytes": 72801,
+      "checksum_sha256": "686e38c942e5cd2c77fd244120db47b84f9cb1ba6bec6468119d3700a605023f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أبو عبد الله حمزة الجزائري | مكتبة دار النصيحة - دار المدينة النبوية"
+    }
+  ]
+}

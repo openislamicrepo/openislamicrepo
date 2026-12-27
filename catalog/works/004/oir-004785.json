@@ -1,0 +1,49 @@
+{
+  "id": "oir-004785",
+  "slug": "0786-ibn-muhammad-babarti-sharh-wasiyyat-abi-hanifa",
+  "title": {
+    "canonical": "Sharh Wasiyyat Abi Hanifa",
+    "ar": "شرح وصية الإمام أبي حنيفة"
+  },
+  "author": {
+    "canonical": "Ibn Muhammad Babarti",
+    "ar": "محمد بن محمد بن محمود، أكمل الدين أبو عبد الله ابن الشيخ شمس الدين ابن الشيخ جمال الدين الرومي البابرتي"
+  },
+  "aliases": [],
+  "author_death_hijri": 786,
+  "author_death_ce": 1384,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0786IbnMuhammadBabarti.SharhWasiyyatAbiHanifa.ShamAY0035746-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0786IbnMuhammadBabarti/0786IbnMuhammadBabarti.SharhWasiyyatAbiHanifa/0786IbnMuhammadBabarti.SharhWasiyyatAbiHanifa.ShamAY0035746-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0786/0786IbnMuhammadBabarti.SharhWasiyyatAbiHanifa.ShamAY0035746-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0786IbnMuhammadBabarti/0786IbnMuhammadBabarti.SharhWasiyyatAbiHanifa/0786IbnMuhammadBabarti.SharhWasiyyatAbiHanifa.ShamAY0035746-ara1",
+      "size_bytes": 144588,
+      "checksum_sha256": "4f8dd368dd0a2dbd44ec92126a1d3e1d80c7bfcc305077ad98ef383049b4fc73",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد العايدي وحمزة البكري"
+    }
+  ]
+}

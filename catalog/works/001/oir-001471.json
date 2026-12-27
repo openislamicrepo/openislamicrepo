@@ -1,0 +1,49 @@
+{
+  "id": "oir-001471",
+  "slug": "0364-abu-hasan-bisyawi-jami",
+  "title": {
+    "canonical": "Jami",
+    "ar": "جامع أبي الحسن البسيوي جديد"
+  },
+  "author": {
+    "canonical": "Abu al-Hasan al-Basiwi",
+    "ar": "أبو الحسن البسيوي"
+  },
+  "aliases": [],
+  "author_death_hijri": 364,
+  "author_death_ce": 975,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0364AbuHasanBisyawi.Jamic.ShamIbadiyya0000129-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0364AbuHasanBisyawi/0364AbuHasanBisyawi.Jamic/0364AbuHasanBisyawi.Jamic.ShamIbadiyya0000129-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0364/0364AbuHasanBisyawi.Jamic.ShamIbadiyya0000129-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0364AbuHasanBisyawi/0364AbuHasanBisyawi.Jamic/0364AbuHasanBisyawi.Jamic.ShamIbadiyya0000129-ara1",
+      "size_bytes": 2637774,
+      "checksum_sha256": "be449c6439f43e864de2ea83ab3245a553c509ec74e47e0b455bedd3de00da0b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "سليمان بابزيز"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "oir-005161",
+  "slug": "0848-ibn-sarraj-andalusi-fatawa",
+  "title": {
+    "canonical": "Fatawa",
+    "ar": "فتاوى قاضي الجماعة ابن سراج الأندلسي"
+  },
+  "author": {
+    "canonical": "Ibn Sarraj Andalusi",
+    "ar": "أبو القاسم محمد بن سراج الأندلسي"
+  },
+  "aliases": [],
+  "author_death_hijri": 848,
+  "author_death_ce": 1444,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0848IbnSarrajAndalusi.Fatawa.Shamela0095578-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0848IbnSarrajAndalusi/0848IbnSarrajAndalusi.Fatawa/0848IbnSarrajAndalusi.Fatawa.Shamela0095578-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0848/0848IbnSarrajAndalusi.Fatawa.Shamela0095578-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0848IbnSarrajAndalusi/0848IbnSarrajAndalusi.Fatawa/0848IbnSarrajAndalusi.Fatawa.Shamela0095578-ara1",
+      "size_bytes": 209322,
+      "checksum_sha256": "3d3b19afdc902256dc4655f453560ea045e9cdef0572e41cb9c62d1d1a456184",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د/ محمد أبو الأجفان | دار ابن حزم للطباعة والنشر والتوزيع"
+    }
+  ]
+}

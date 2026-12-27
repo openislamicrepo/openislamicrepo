@@ -1,0 +1,49 @@
+{
+  "id": "oir-003200",
+  "slug": "0595-daylami-islah-akhlaq",
+  "title": {
+    "canonical": "Islah Akhlaq",
+    "ar": "اصلاح الأخلاق ومفتاح الأغلاق على معارج الطالبين و مدارج السالكين"
+  },
+  "author": {
+    "canonical": "al-Daylami",
+    "ar": "الديلمي"
+  },
+  "aliases": [],
+  "author_death_hijri": 595,
+  "author_death_ce": 1199,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tasawwuf",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0595Daylami.IslahAkhlaq.AOCP20251104049-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0595Daylami/0595Daylami.IslahAkhlaq/0595Daylami.IslahAkhlaq.AOCP20251104049-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0595/0595Daylami.IslahAkhlaq.AOCP20251104049-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0595Daylami/0595Daylami.IslahAkhlaq/0595Daylami.IslahAkhlaq.AOCP20251104049-ara1",
+      "size_bytes": 912948,
+      "checksum_sha256": "a96bb1e5e612b6022d7ada26b3ca19ac6d05a7aa9f804b8c366a5565524fd377",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "uncorrected_ocr": true
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "id": "oir-002548",
+  "slug": "0475-ibn-mandah-abd-wahhab-isbahani-fawaid",
+  "title": {
+    "canonical": "Fawaid",
+    "ar": "الفوائد لابن منده"
+  },
+  "author": {
+    "canonical": "Ibn Mandah Abd Wahhab Isbahani",
+    "ar": "ابن منده الأصفهاني"
+  },
+  "aliases": [
+    "الفوائد"
+  ],
+  "author_death_hijri": 475,
+  "author_death_ce": 1082,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0475IbnMandahCabdWahhabIsbahani.Fawaid.JK010938-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0475IbnMandahCabdWahhabIsbahani/0475IbnMandahCabdWahhabIsbahani.Fawaid/0475IbnMandahCabdWahhabIsbahani.Fawaid.JK010938-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0475/0475IbnMandahCabdWahhabIsbahani.Fawaid.JK010938-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0475IbnMandahCabdWahhabIsbahani/0475IbnMandahCabdWahhabIsbahani.Fawaid/0475IbnMandahCabdWahhabIsbahani.Fawaid.JK010938-ara1",
+      "size_bytes": 36933,
+      "checksum_sha256": "20b12d7cec3a756f0eaf3542b62beae9905e0b9d4ca20f8c879aa8d2d95f2bba",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0475IbnMandahCabdWahhabIsbahani.Fawaid.Shia002163-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0475IbnMandahCabdWahhabIsbahani/0475IbnMandahCabdWahhabIsbahani.Fawaid/0475IbnMandahCabdWahhabIsbahani.Fawaid.Shia002163-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0475/0475IbnMandahCabdWahhabIsbahani.Fawaid.Shia002163-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0475IbnMandahCabdWahhabIsbahani/0475IbnMandahCabdWahhabIsbahani.Fawaid/0475IbnMandahCabdWahhabIsbahani.Fawaid.Shia002163-ara1",
+      "size_bytes": 52579,
+      "checksum_sha256": "d63eb56f1da4183e61a53bab1863eb77c3b5ae9b6ba52a17474f8dc766741ff5",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مسعد عبد الحميد | 1412"
+    }
+  ]
+}

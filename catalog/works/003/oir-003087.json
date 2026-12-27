@@ -1,0 +1,49 @@
+{
+  "id": "oir-003087",
+  "slug": "0576-abu-tahir-silafi-ahadith-idiyya",
+  "title": {
+    "canonical": "Ahadith Idiyya",
+    "ar": "الأحاديث العيدية المسلسلة"
+  },
+  "author": {
+    "canonical": "Abu Tahir al-Silafi",
+    "ar": "أبو طاهر السلفي"
+  },
+  "aliases": [],
+  "author_death_hijri": 576,
+  "author_death_ce": 1180,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0576AbuTahirSilafi.AhadithCidiyya.Shamela0026985-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0576AbuTahirSilafi/0576AbuTahirSilafi.AhadithCidiyya/0576AbuTahirSilafi.AhadithCidiyya.Shamela0026985-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0576/0576AbuTahirSilafi.AhadithCidiyya.Shamela0026985-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0576AbuTahirSilafi/0576AbuTahirSilafi.AhadithCidiyya/0576AbuTahirSilafi.AhadithCidiyya.Shamela0026985-ara1",
+      "size_bytes": 25186,
+      "checksum_sha256": "3edf42a430c69baa5008626c3666fe69d60394729b5734af06e11207e6e54031",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. محمد بن تركي التركي | دار الوطن للنشر [ضمن مجموع فيه الأحاديث العيدية المسلسة وغيره]"
+    }
+  ]
+}

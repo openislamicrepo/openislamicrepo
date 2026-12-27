@@ -1,0 +1,49 @@
+{
+  "id": "oir-001300",
+  "slug": "0340-ibn-daya-mukafaa",
+  "title": {
+    "canonical": "Mukafaa",
+    "ar": "المكافأة وحسن العقبى"
+  },
+  "author": {
+    "canonical": "Ibn Daya",
+    "ar": "أحمد بن يوسف الكاتب ابن الداية (340 ه)"
+  },
+  "aliases": [],
+  "author_death_hijri": 340,
+  "author_death_ce": 951,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0340IbnDaya.Mukafaa.ShamAY0034330-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0340IbnDaya/0340IbnDaya.Mukafaa/0340IbnDaya.Mukafaa.ShamAY0034330-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0340/0340IbnDaya.Mukafaa.ShamAY0034330-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0340IbnDaya/0340IbnDaya.Mukafaa/0340IbnDaya.Mukafaa.ShamAY0034330-ara1",
+      "size_bytes": 225986,
+      "checksum_sha256": "69a861350ff4905c2ae83c50c7f78bee800ef59c65e7da28e385cfb7ca51b802",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دكتور علي محمد عمر | الثانية 1421 ه - 2001 م | مكتبة الخانجي"
+    }
+  ]
+}

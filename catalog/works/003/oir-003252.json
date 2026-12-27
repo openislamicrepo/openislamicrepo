@@ -1,0 +1,74 @@
+{
+  "id": "oir-003252",
+  "slug": "0597-ibn-jawzi-duafa-wa-matrukin",
+  "title": {
+    "canonical": "Duafa Wa Matrukin",
+    "ar": "الضعفاء والمتروكون"
+  },
+  "author": {
+    "canonical": "Ibn al-Jawzi",
+    "ar": "ابن الجوزي"
+  },
+  "aliases": [
+    "الضعفاء والمتروكين لابن الجوزي"
+  ],
+  "author_death_hijri": 597,
+  "author_death_ce": 1201,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "rijal",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0597IbnJawzi.DucafaWaMatrukin.Shamela0005830-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0597IbnJawzi/0597IbnJawzi.DucafaWaMatrukin/0597IbnJawzi.DucafaWaMatrukin.Shamela0005830-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0597/0597IbnJawzi.DucafaWaMatrukin.Shamela0005830-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0597IbnJawzi/0597IbnJawzi.DucafaWaMatrukin/0597IbnJawzi.DucafaWaMatrukin.Shamela0005830-ara1.completed",
+      "size_bytes": 962592,
+      "checksum_sha256": "8cc3c99c1b7417428f9b52f2f5ccea2b0fa9a8b455817929ac4a556dccd63c09",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/19679403 | عبد الله القاضي | دار الكتب العلمية - بيروت"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0597IbnJawzi.DucafaWaMatrukin.JK000721-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0597IbnJawzi/0597IbnJawzi.DucafaWaMatrukin/0597IbnJawzi.DucafaWaMatrukin.JK000721-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0597/0597IbnJawzi.DucafaWaMatrukin.JK000721-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0597IbnJawzi/0597IbnJawzi.DucafaWaMatrukin/0597IbnJawzi.DucafaWaMatrukin.JK000721-ara1",
+      "size_bytes": 925713,
+      "checksum_sha256": "6af57b8bd066909aba8f32e713a003df146247f9c7abfd222a135d16aaf06849",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبد الله القاضي | بيروت | 1406 | دار الكتب العلمية"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "oir-000601",
+  "slug": "0259-hunayn-ibn-ishaq-ahwiya-li-abuqrat",
+  "title": {
+    "canonical": "Ahwiya Li Abuqrat",
+    "ar": "كتاب الأهوية والبلدان لأبقراط"
+  },
+  "author": {
+    "canonical": "Hunayn ibn Ishaq",
+    "ar": "هنين بن اسحاق"
+  },
+  "aliases": [],
+  "author_death_hijri": 259,
+  "author_death_ce": 873,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "geography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0259HunaynIbnIshaq.AhwiyaLiAbuqrat.GRAR000088-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0259HunaynIbnIshaq/0259HunaynIbnIshaq.AhwiyaLiAbuqrat/0259HunaynIbnIshaq.AhwiyaLiAbuqrat.GRAR000088-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0259/0259HunaynIbnIshaq.AhwiyaLiAbuqrat.GRAR000088-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0259HunaynIbnIshaq/0259HunaynIbnIshaq.AhwiyaLiAbuqrat/0259HunaynIbnIshaq.AhwiyaLiAbuqrat.GRAR000088-ara1",
+      "size_bytes": 58753,
+      "checksum_sha256": "5c478ac6fcd05ea4b8dfc8862a8ff7d541313d8a0ef4d9b33a6091c812c831a0",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/831421391 | https://www.graeco-arabic-studies.org/single-text/text/mattock-133.html"
+    }
+  ]
+}

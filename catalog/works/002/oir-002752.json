@@ -1,0 +1,72 @@
+{
+  "id": "oir-002752",
+  "slug": "0509-ibn-shahridar-daylami-firdaws",
+  "title": {
+    "canonical": "Firdaws",
+    "ar": "الفردوس بمأثور الخطاب"
+  },
+  "author": {
+    "canonical": "Ibn Shahridar Daylami",
+    "ar": "الديلمي"
+  },
+  "aliases": [],
+  "author_death_hijri": 509,
+  "author_death_ce": 1115,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0509IbnShahridarDaylami.Firdaws.JK001297-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0509IbnShahridarDaylami/0509IbnShahridarDaylami.Firdaws/0509IbnShahridarDaylami.Firdaws.JK001297-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0509/0509IbnShahridarDaylami.Firdaws.JK001297-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0509IbnShahridarDaylami/0509IbnShahridarDaylami.Firdaws/0509IbnShahridarDaylami.Firdaws.JK001297-ara1",
+      "size_bytes": 1756748,
+      "checksum_sha256": "31937bbb36db2c7100c1ff89cf99f080be0571378dbf355e8717d88bb95abb8b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "السعيد بن بسيوني زغلول | بيروت | 1406 هـ - 1986م | دار الكتب العلمية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0509IbnShahridarDaylami.Firdaws.Shamela0006072-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0509IbnShahridarDaylami/0509IbnShahridarDaylami.Firdaws/0509IbnShahridarDaylami.Firdaws.Shamela0006072-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0509/0509IbnShahridarDaylami.Firdaws.Shamela0006072-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0509IbnShahridarDaylami/0509IbnShahridarDaylami.Firdaws/0509IbnShahridarDaylami.Firdaws.Shamela0006072-ara1",
+      "size_bytes": 1839007,
+      "checksum_sha256": "9bb3c4cbececa7e0a32b35ed3e90ced55018b6d870846b1495398af6587f2868",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "السعيد بن بسيوني زغلول | دار الكتب العلمية - بيروت"
+    }
+  ]
+}

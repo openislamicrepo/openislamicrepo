@@ -1,0 +1,48 @@
+{
+  "id": "oir-000231",
+  "slug": "0175-anonymous-sharh-afladhinush-li-fusul-abuqrat",
+  "title": {
+    "canonical": "Sharh Afladhinush Li Fusul Abuqrat",
+    "ar": "ترجمة شرح أفلاذيوس لكتاب فصول أبقراط"
+  },
+  "author": {
+    "canonical": "Anonymous",
+    "ar": "مترجم مجهول"
+  },
+  "aliases": [],
+  "author_death_hijri": 175,
+  "author_death_ce": 791,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "science",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0175Anonymous.SharhAfladhinushLiFusulAbuqrat.ArabCommAph052131856-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0175Anonymous/0175Anonymous.SharhAfladhinushLiFusulAbuqrat/0175Anonymous.SharhAfladhinushLiFusulAbuqrat.ArabCommAph052131856-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0175/0175Anonymous.SharhAfladhinushLiFusulAbuqrat.ArabCommAph052131856-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0175Anonymous/0175Anonymous.SharhAfladhinushLiFusulAbuqrat/0175Anonymous.SharhAfladhinushLiFusulAbuqrat.ArabCommAph052131856-ara1.completed",
+      "size_bytes": 116958,
+      "checksum_sha256": "b7e46101e301efc33963549783c0517057fbaf34fe74c3326510bdbecf1baa37",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

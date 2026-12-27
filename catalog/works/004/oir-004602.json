@@ -1,0 +1,48 @@
+{
+  "id": "oir-004602",
+  "slug": "0758-najm-din-tarsusi-ahadith-muwafaqat",
+  "title": {
+    "canonical": "Ahadith Muwafaqat",
+    "ar": "أحاديث موافقات وأبدال منتخبة من مسموعات إبراهيم بن علي الطرسوسي مخرجة عن تسعة عشر شيخا من شيوخه"
+  },
+  "author": {
+    "canonical": "Najm al-Din Ibrahim ibn Ali al-Tarasusi",
+    "ar": "نجم الدين ابراهيم بن علي الطرسوسي"
+  },
+  "aliases": [],
+  "author_death_hijri": 758,
+  "author_death_ce": 1357,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0758NajmDinTarsusi.AhadithMuwafaqat.ShamAY0038086-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0758NajmDinTarsusi/0758NajmDinTarsusi.AhadithMuwafaqat/0758NajmDinTarsusi.AhadithMuwafaqat.ShamAY0038086-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0758/0758NajmDinTarsusi.AhadithMuwafaqat.ShamAY0038086-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0758NajmDinTarsusi/0758NajmDinTarsusi.AhadithMuwafaqat/0758NajmDinTarsusi.AhadithMuwafaqat.ShamAY0038086-ara1",
+      "size_bytes": 176577,
+      "checksum_sha256": "de341d11826825367d3fad184dc45be18fc51fd96c65b0f143cf65b5002b84cb",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

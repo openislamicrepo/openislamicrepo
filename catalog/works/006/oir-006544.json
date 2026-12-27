@@ -1,0 +1,95 @@
+{
+  "id": "oir-006544",
+  "slug": "1240-ibn-muhsin-himi-tabsira",
+  "title": {
+    "canonical": "Tabsira",
+    "ar": "شرح الأزهار"
+  },
+  "author": {
+    "canonical": "Ibn Muhsin Himi",
+    "ar": "الإمام أحمد المرتضى"
+  },
+  "aliases": [
+    "تبصرة ذوي الالباب في معرفة تحقيق النصاب المقرر للمذهبالشريف المجرد عما يشوبه من التحريف",
+    "المنتزع المختار من الغيث المدرار المعروف بشرح الأزهار"
+  ],
+  "author_death_hijri": 1240,
+  "author_death_ce": 1825,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1240IbnMuhsinHimi.Tabsira.Shia000814VolsBK3-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1240IbnMuhsinHimi/1240IbnMuhsinHimi.Tabsira/1240IbnMuhsinHimi.Tabsira.Shia000814VolsBK3-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1240/1240IbnMuhsinHimi.Tabsira.Shia000814VolsBK3-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1240IbnMuhsinHimi/1240IbnMuhsinHimi.Tabsira/1240IbnMuhsinHimi.Tabsira.Shia000814VolsBK3-ara1",
+      "size_bytes": 116167,
+      "checksum_sha256": "5da02bbc4a770894b18229339976d1134b42cfcb1f49ba0523631bc61228b138",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1240IbnMuhsinHimi.Tabsira.Zaydiyya0000275BK2-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1240IbnMuhsinHimi/1240IbnMuhsinHimi.Tabsira/1240IbnMuhsinHimi.Tabsira.Zaydiyya0000275BK2-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1240/1240IbnMuhsinHimi.Tabsira.Zaydiyya0000275BK2-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1240IbnMuhsinHimi/1240IbnMuhsinHimi.Tabsira/1240IbnMuhsinHimi.Tabsira.Zaydiyya0000275BK2-ara1",
+      "size_bytes": 117021,
+      "checksum_sha256": "95adebef48345fb60435492381db151aea11dbc75acf5769e0b939aab4af29f3",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1240IbnMuhsinHimi.Tabsira.Zaydiyya0000750BK2-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1240IbnMuhsinHimi/1240IbnMuhsinHimi.Tabsira/1240IbnMuhsinHimi.Tabsira.Zaydiyya0000750BK2-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1240/1240IbnMuhsinHimi.Tabsira.Zaydiyya0000750BK2-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1240IbnMuhsinHimi/1240IbnMuhsinHimi.Tabsira/1240IbnMuhsinHimi.Tabsira.Zaydiyya0000750BK2-ara1",
+      "size_bytes": 116768,
+      "checksum_sha256": "4870c773dfa59548284c9fe3daab6ce8b8c65b070b00db0e79374ba145720b0f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

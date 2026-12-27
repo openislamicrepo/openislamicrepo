@@ -1,0 +1,49 @@
+{
+  "id": "oir-003058",
+  "slug": "0571-ibn-asakir-tarjamat-hasan",
+  "title": {
+    "canonical": "Tarjamat Hasan",
+    "ar": "ترجمة الإمام الحسن (ع)"
+  },
+  "author": {
+    "canonical": "Ibn Asakir",
+    "ar": "ابن عساكر"
+  },
+  "aliases": [],
+  "author_death_hijri": 571,
+  "author_death_ce": 1176,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "sira",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0571IbnCasakir.TarjamatHasan.Shia003698-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0571IbnCasakir/0571IbnCasakir.TarjamatHasan/0571IbnCasakir.TarjamatHasan.Shia003698-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0571/0571IbnCasakir.TarjamatHasan.Shia003698-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0571IbnCasakir/0571IbnCasakir.TarjamatHasan/0571IbnCasakir.TarjamatHasan.Shia003698-ara1",
+      "size_bytes": 955158,
+      "checksum_sha256": "8114272945648189d8a67bc624dfb1cfdb76d8ee53eab04006e3a310b5e3ae23",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الشيخ محمد باقر المحمودي | 1400 - 1980 م"
+    }
+  ]
+}

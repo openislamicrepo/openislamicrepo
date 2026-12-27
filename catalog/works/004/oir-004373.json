@@ -1,0 +1,74 @@
+{
+  "id": "oir-004373",
+  "slug": "0739-ala-din-ibn-balban-ihsan",
+  "title": {
+    "canonical": "Ihsan",
+    "ar": "صحيح ابن حبان - محققا"
+  },
+  "author": {
+    "canonical": "Ala Din Ibn Balban",
+    "ar": "ابن حبان"
+  },
+  "aliases": [
+    "صحيح ابن حبان بترتيب ابن بلبان"
+  ],
+  "author_death_hijri": 739,
+  "author_death_ce": 1339,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0739CalaDinIbnBalban.Ihsan.Sham19Y0001729-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0739CalaDinIbnBalban/0739CalaDinIbnBalban.Ihsan/0739CalaDinIbnBalban.Ihsan.Sham19Y0001729-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0739/0739CalaDinIbnBalban.Ihsan.Sham19Y0001729-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0739CalaDinIbnBalban/0739CalaDinIbnBalban.Ihsan/0739CalaDinIbnBalban.Ihsan.Sham19Y0001729-ara1",
+      "size_bytes": 7641285,
+      "checksum_sha256": "ee8773221d08caf6f3bd383fd8a214e5a4690b54719ace30b577cd73087ab7ce",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الأولى، 1408 ه - 1988 م | مؤسسة الرسالة، بيروت"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0739CalaDinIbnBalban.Ihsan.Sham19Y0001734-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0739CalaDinIbnBalban/0739CalaDinIbnBalban.Ihsan/0739CalaDinIbnBalban.Ihsan.Sham19Y0001734-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0739/0739CalaDinIbnBalban.Ihsan.Sham19Y0001734-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0739CalaDinIbnBalban/0739CalaDinIbnBalban.Ihsan/0739CalaDinIbnBalban.Ihsan.Sham19Y0001734-ara1",
+      "size_bytes": 8769417,
+      "checksum_sha256": "c16b9c5a5b9ebc1329d22a07b9206558953df417a77337fe9b7673d1cc1afee3",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "شعيب الأرنؤوط | الثانية، 1414 - 1993 | مؤسسة الرسالة - بيروت"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "oir-002965",
+  "slug": "0553-bayan-haqq-naysaburi-ijaz-bayan",
+  "title": {
+    "canonical": "Ijaz Bayan",
+    "ar": "إيجاز البيان عن معاني القرآن"
+  },
+  "author": {
+    "canonical": "Bayan al-Haqq al-Naysaburi",
+    "ar": "بيان الحقق النيسابوري"
+  },
+  "aliases": [],
+  "author_death_hijri": 553,
+  "author_death_ce": 1158,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tafsir",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0553BayanHaqqNaysaburi.IjazBayan.Shamela0023593-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0553BayanHaqqNaysaburi/0553BayanHaqqNaysaburi.IjazBayan/0553BayanHaqqNaysaburi.IjazBayan.Shamela0023593-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0553/0553BayanHaqqNaysaburi.IjazBayan.Shamela0023593-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0553BayanHaqqNaysaburi/0553BayanHaqqNaysaburi.IjazBayan/0553BayanHaqqNaysaburi.IjazBayan.Shamela0023593-ara1.completed",
+      "size_bytes": 637240,
+      "checksum_sha256": "4d08562226a2dd85c8d0accb88d47149d3d909d266169d115840daf2fc14b63d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://worldcat.org/en/title/4769968442 | الدكتور حنيف بن حسن القاسمي | دار الغرب الإسلامي - بيروت"
+    }
+  ]
+}

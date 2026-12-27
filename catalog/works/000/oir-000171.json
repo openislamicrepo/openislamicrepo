@@ -1,0 +1,49 @@
+{
+  "id": "oir-000171",
+  "slug": "0085-sulaym-ibn-qays-hilali-kitab-sulaym",
+  "title": {
+    "canonical": "Kitab Sulaym",
+    "ar": "كتاب سليم بن قيس"
+  },
+  "author": {
+    "canonical": "Sulaym Ibn Qays Hilali",
+    "ar": "تحقيق محمد باقر الأنصاري"
+  },
+  "aliases": [],
+  "author_death_hijri": 85,
+  "author_death_ce": 704,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0085SulaymIbnQaysHilali.KitabSulaym.Shia001265-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0085SulaymIbnQaysHilali/0085SulaymIbnQaysHilali.KitabSulaym/0085SulaymIbnQaysHilali.KitabSulaym.Shia001265-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0085/0085SulaymIbnQaysHilali.KitabSulaym.Shia001265-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0085SulaymIbnQaysHilali/0085SulaymIbnQaysHilali.KitabSulaym/0085SulaymIbnQaysHilali.KitabSulaym.Shia001265-ara1",
+      "size_bytes": 570532,
+      "checksum_sha256": "2013fccba6e89f5a7a9223764e9987d9b26dfc9e4a1aff01e9db4cd4e84bbee1",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "محمد باقر الأنصاري الزنجاني"
+    }
+  ]
+}

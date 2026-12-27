@@ -1,0 +1,72 @@
+{
+  "id": "oir-002771",
+  "slug": "0511-ibn-manda-yahya-marifat-asami-ardaf",
+  "title": {
+    "canonical": "Marifat Asami Ardaf",
+    "ar": "معرفة أسامي أرداف النبي صلى الله عليه وسلم"
+  },
+  "author": {
+    "canonical": "Ibn Manda Yahya",
+    "ar": "يحيى بن عبد الوهاب بن محمد ابن إسحاق بن محمد بن يحيى العبدي الأصبهاني، أبو زكريا، ابن منده"
+  },
+  "aliases": [],
+  "author_death_hijri": 511,
+  "author_death_ce": 1117,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0511IbnMandaYahya.MacrifatAsamiArdaf.Shamela0005806-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0511IbnMandaYahya/0511IbnMandaYahya.MacrifatAsamiArdaf/0511IbnMandaYahya.MacrifatAsamiArdaf.Shamela0005806-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0511/0511IbnMandaYahya.MacrifatAsamiArdaf.Shamela0005806-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0511IbnMandaYahya/0511IbnMandaYahya.MacrifatAsamiArdaf/0511IbnMandaYahya.MacrifatAsamiArdaf.Shamela0005806-ara1.completed",
+      "size_bytes": 75700,
+      "checksum_sha256": "2bf63166b3ddeb422b6999bc16b4388d575660310af116f5b5aef82f96b85f17",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/4771137924 | يحيى مختارغزاوي | المدينة للتوزيع - بيروت"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0511IbnMandaYahya.MacrifatAsamiArdaf.JK000757-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0511IbnMandaYahya/0511IbnMandaYahya.MacrifatAsamiArdaf/0511IbnMandaYahya.MacrifatAsamiArdaf.JK000757-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0511/0511IbnMandaYahya.MacrifatAsamiArdaf.JK000757-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0511IbnMandaYahya/0511IbnMandaYahya.MacrifatAsamiArdaf/0511IbnMandaYahya.MacrifatAsamiArdaf.JK000757-ara1",
+      "size_bytes": 75546,
+      "checksum_sha256": "da1cb423873fd722b10c0f130f3c8221d706374e4e7600bba921599c90922f93",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "يحيى مختارغزاوي | بيروت | 1410 | المدينة للتوزيع"
+    }
+  ]
+}

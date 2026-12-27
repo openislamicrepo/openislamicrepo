@@ -1,0 +1,72 @@
+{
+  "id": "oir-001714",
+  "slug": "0387-katib-khwarizmi-mafatih-ulum",
+  "title": {
+    "canonical": "Mafatih Ulum",
+    "ar": "مفاتيح العلوم"
+  },
+  "author": {
+    "canonical": "Katib Khwarizmi",
+    "ar": "أبو عبد الله محمد بن أحمد بن يوسف الكاتب الخوارزمي"
+  },
+  "aliases": [],
+  "author_death_hijri": 387,
+  "author_death_ce": 997,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "bibliography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0387KatibKhwarizmi.MafatihCulum.JK001148-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0387KatibKhwarizmi/0387KatibKhwarizmi.MafatihCulum/0387KatibKhwarizmi.MafatihCulum.JK001148-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0387/0387KatibKhwarizmi.MafatihCulum.JK001148-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0387KatibKhwarizmi/0387KatibKhwarizmi.MafatihCulum/0387KatibKhwarizmi.MafatihCulum.JK001148-ara1",
+      "size_bytes": 308802,
+      "checksum_sha256": "f2d893383eb1c34135d9ed3debbb85b3b0618ed23ca8bceee41a7910c2bbb234",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "بيروت- لبنان | دار الكتب العلمية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0387KatibKhwarizmi.MafatihCulum.Shamela0012077-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0387KatibKhwarizmi/0387KatibKhwarizmi.MafatihCulum/0387KatibKhwarizmi.MafatihCulum.Shamela0012077-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0387/0387KatibKhwarizmi.MafatihCulum.Shamela0012077-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0387KatibKhwarizmi/0387KatibKhwarizmi.MafatihCulum/0387KatibKhwarizmi.MafatihCulum.Shamela0012077-ara1",
+      "size_bytes": 295306,
+      "checksum_sha256": "e05aefb82c055642ac1015cd323795c69a46154b7936e247a2fa67d36edb5f78",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "إبراهيم الأبياري | دار الكتاب العربي"
+    }
+  ]
+}

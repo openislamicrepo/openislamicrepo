@@ -1,0 +1,49 @@
+{
+  "id": "oir-003308",
+  "slug": "0599-ibn-muhammad-baghban-isbahani-fawaid",
+  "title": {
+    "canonical": "Fawaid",
+    "ar": "فوائد ابن الباغبان"
+  },
+  "author": {
+    "canonical": "Ibn Muhammad Baghban Isbahani",
+    "ar": "أبو الخير محمد بن أحمد بن محمد بن عمر بن القاسم بن عبد الله بن علي بن إسحاق بن سندار الأصبهاني، المقدر، المهندس، المؤذن، الصوفي، شهر بالباغبان"
+  },
+  "aliases": [],
+  "author_death_hijri": 599,
+  "author_death_ce": 1203,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0599IbnMuhammadBaghbanIsbahani.Fawaid.Shamela0009592-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0599IbnMuhammadBaghbanIsbahani/0599IbnMuhammadBaghbanIsbahani.Fawaid/0599IbnMuhammadBaghbanIsbahani.Fawaid.Shamela0009592-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0599/0599IbnMuhammadBaghbanIsbahani.Fawaid.Shamela0009592-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0599IbnMuhammadBaghbanIsbahani/0599IbnMuhammadBaghbanIsbahani.Fawaid/0599IbnMuhammadBaghbanIsbahani.Fawaid.Shamela0009592-ara1",
+      "size_bytes": 11708,
+      "checksum_sha256": "7fe9acb43445454ab7556fffe81367d3da6bbf0d9ece1d2667660f4346afe00d",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مكتبة العبيكان، الرياض"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "oir-006561",
+  "slug": "1246-ibn-hamad-bassam-durar-mafakhir",
+  "title": {
+    "canonical": "Durar Mafakhir",
+    "ar": "الدرر المفاخر في أخبار العرب الأواخر"
+  },
+  "author": {
+    "canonical": "Ibn Hamad Bassam",
+    "ar": "محمد بن حمد البسام التميمي النجدي"
+  },
+  "aliases": [],
+  "author_death_hijri": 1246,
+  "author_death_ce": 1830,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1246IbnHamadBassam.DurarMafakhir.JK010410-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1246IbnHamadBassam/1246IbnHamadBassam.DurarMafakhir/1246IbnHamadBassam.DurarMafakhir.JK010410-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1246/1246IbnHamadBassam.DurarMafakhir.JK010410-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1246IbnHamadBassam/1246IbnHamadBassam.DurarMafakhir/1246IbnHamadBassam.DurarMafakhir.JK010410-ara1",
+      "size_bytes": 111052,
+      "checksum_sha256": "613de73302e10833a107857595b21c002df0d2f3ed8a40e3dd9e087748931a18",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "1246IbnHamadBassam.DurarMafakhir.Shamela0000410-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1246IbnHamadBassam/1246IbnHamadBassam.DurarMafakhir/1246IbnHamadBassam.DurarMafakhir.Shamela0000410-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1246/1246IbnHamadBassam.DurarMafakhir.Shamela0000410-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1246IbnHamadBassam/1246IbnHamadBassam.DurarMafakhir/1246IbnHamadBassam.DurarMafakhir.Shamela0000410-ara1",
+      "size_bytes": 111122,
+      "checksum_sha256": "79c35b65c5da67f7c0d378c52facb6802fa0871179418f72ac85bc20b2531850",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

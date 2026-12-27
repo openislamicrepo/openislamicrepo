@@ -1,0 +1,48 @@
+{
+  "id": "oir-007119",
+  "slug": "1347-abd-fattah-abada-intishar-khatt-arabi",
+  "title": {
+    "canonical": "Intishar Khatt Arabi",
+    "ar": "انتشار الخط العربي: في العالم الشرقي والعالم الغربي"
+  },
+  "author": {
+    "canonical": "Abd Fattah Abada",
+    "ar": "عبد الفتاح عبادة"
+  },
+  "aliases": [],
+  "author_death_hijri": 1347,
+  "author_death_ce": 1928,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1347CabdFattahCabada.IntisharKhattCarabi.Hindawi079407515-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1347CabdFattahCabada/1347CabdFattahCabada.IntisharKhattCarabi/1347CabdFattahCabada.IntisharKhattCarabi.Hindawi079407515-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1347/1347CabdFattahCabada.IntisharKhattCarabi.Hindawi079407515-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1347CabdFattahCabada/1347CabdFattahCabada.IntisharKhattCarabi/1347CabdFattahCabada.IntisharKhattCarabi.Hindawi079407515-ara1",
+      "size_bytes": 211126,
+      "checksum_sha256": "80c0f23fa4355ce934dfcc6369ca7115aebe7a9e88cf6e1303426f89bbbee259",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

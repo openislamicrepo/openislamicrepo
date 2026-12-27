@@ -1,0 +1,72 @@
+{
+  "id": "oir-002809",
+  "slug": "0521-ibn-muhammad-batalyawsi-mushkilat-muwatta",
+  "title": {
+    "canonical": "Mushkilat Muwatta",
+    "ar": "مشكلات موطأ مالك بن أنس"
+  },
+  "author": {
+    "canonical": "Ibn Muhammad Batalyawsi",
+    "ar": "أبو محمد عبد الله بن محمد بن السيد البطليوسي"
+  },
+  "aliases": [],
+  "author_death_hijri": 521,
+  "author_death_ce": 1127,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "usul-al-hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0521IbnMuhammadBatalyawsi.MushkilatMuwatta.Shamela0006037-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0521IbnMuhammadBatalyawsi/0521IbnMuhammadBatalyawsi.MushkilatMuwatta/0521IbnMuhammadBatalyawsi.MushkilatMuwatta.Shamela0006037-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0521/0521IbnMuhammadBatalyawsi.MushkilatMuwatta.Shamela0006037-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0521IbnMuhammadBatalyawsi/0521IbnMuhammadBatalyawsi.MushkilatMuwatta/0521IbnMuhammadBatalyawsi.MushkilatMuwatta.Shamela0006037-ara1.completed",
+      "size_bytes": 172318,
+      "checksum_sha256": "227fc7a8451b158b83da6c3380295b94451f369f2a3f0803fbfb07a926db2479",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/43254096 | طه بن علي بو سريح التونسي | دار ابن حزم - لبنان / بيروت"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0521IbnMuhammadBatalyawsi.MushkilatMuwatta.JK009183-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0521IbnMuhammadBatalyawsi/0521IbnMuhammadBatalyawsi.MushkilatMuwatta/0521IbnMuhammadBatalyawsi.MushkilatMuwatta.JK009183-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0521/0521IbnMuhammadBatalyawsi.MushkilatMuwatta.JK009183-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0521IbnMuhammadBatalyawsi/0521IbnMuhammadBatalyawsi.MushkilatMuwatta/0521IbnMuhammadBatalyawsi.MushkilatMuwatta.JK009183-ara1",
+      "size_bytes": 178601,
+      "checksum_sha256": "5a344b57cee9177e3b98d2f065909fa54cddd91c2eaf13e285eb965200784d26",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "طه بن علي بو سريح التونسي | لبنان / بيروت | 1420هـ - 2000م | دار ابن حزم"
+    }
+  ]
+}

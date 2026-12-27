@@ -1,0 +1,98 @@
+{
+  "id": "oir-002295",
+  "slug": "0450-abu-hasan-mawardi-nukat-wa-uyun",
+  "title": {
+    "canonical": "Nukat Wa Uyun",
+    "ar": "النكت والعيون تفسير الماوردي"
+  },
+  "author": {
+    "canonical": "Abu al-Hasan al-Mawardi",
+    "ar": "أبو الحسن الماوردي",
+    "tr": "İmam Mâverdî"
+  },
+  "aliases": [
+    "تفسير الماوردي = النكت والعيون",
+    "النكت والعيون"
+  ],
+  "author_death_hijri": 450,
+  "author_death_ce": 1058,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tafsir",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0450AbuHasanMawardi.NukatWaCuyun.JK009396-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0450AbuHasanMawardi/0450AbuHasanMawardi.NukatWaCuyun/0450AbuHasanMawardi.NukatWaCuyun.JK009396-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0450/0450AbuHasanMawardi.NukatWaCuyun.JK009396-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0450AbuHasanMawardi/0450AbuHasanMawardi.NukatWaCuyun/0450AbuHasanMawardi.NukatWaCuyun.JK009396-ara1",
+      "size_bytes": 5796950,
+      "checksum_sha256": "4e01b04bfc4da5d3ba5205914757bb4f137104f9fe35e161638c142973ede007",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "السيد ابن عبد المقصود بن عبد الرحيم | بيروت / لبنان | لا يوجد | دار الكتب العلمية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0450AbuHasanMawardi.NukatWaCuyun.Shamela0008346-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0450AbuHasanMawardi/0450AbuHasanMawardi.NukatWaCuyun/0450AbuHasanMawardi.NukatWaCuyun.Shamela0008346-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0450/0450AbuHasanMawardi.NukatWaCuyun.Shamela0008346-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0450AbuHasanMawardi/0450AbuHasanMawardi.NukatWaCuyun/0450AbuHasanMawardi.NukatWaCuyun.Shamela0008346-ara1",
+      "size_bytes": 5680432,
+      "checksum_sha256": "d395015196ecd8c6551ab131115cfbccbf905f7ac11d7fc9d95aabede852b3e1",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "السيد ابن عبد المقصود بن عبد الرحيم | دار الكتب العلمية - بيروت / لبنان"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0450AbuHasanMawardi.NukatWaCuyun.Tafsir02012-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0450AbuHasanMawardi/0450AbuHasanMawardi.NukatWaCuyun/0450AbuHasanMawardi.NukatWaCuyun.Tafsir02012-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0450/0450AbuHasanMawardi.NukatWaCuyun.Tafsir02012-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0450AbuHasanMawardi/0450AbuHasanMawardi.NukatWaCuyun/0450AbuHasanMawardi.NukatWaCuyun.Tafsir02012-ara1",
+      "size_bytes": 4737092,
+      "checksum_sha256": "f41feab91f170eb946ca6d3b649a91033478eece13feb96ec848e3a65a2e99d3",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

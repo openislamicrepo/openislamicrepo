@@ -1,0 +1,95 @@
+{
+  "id": "oir-000298",
+  "slug": "0204-shafii-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "ar": "ديوان الإمام الشافعي"
+  },
+  "author": {
+    "canonical": "Muhammad ibn Idris al-Shafii",
+    "ar": "محمد بن إدريس الشافعي",
+    "tr": "İmam Şâfiî"
+  },
+  "aliases": [
+    "ديوان الإمام الشافعي نسخة شبكة مشكاة الإسلامية"
+  ],
+  "author_death_hijri": 204,
+  "author_death_ce": 820,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0204Shafici.Diwan.JK007599-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0204Shafici/0204Shafici.Diwan/0204Shafici.Diwan.JK007599-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0204/0204Shafici.Diwan.JK007599-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0204Shafici/0204Shafici.Diwan/0204Shafici.Diwan.JK007599-ara1",
+      "size_bytes": 47300,
+      "checksum_sha256": "16e770cadf321fff958c138a77de5eede8f2df107c14c810928c5e8acfc2159e",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0204Shafici.Diwan.ShamAY0037916-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0204Shafici/0204Shafici.Diwan/0204Shafici.Diwan.ShamAY0037916-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0204/0204Shafici.Diwan.ShamAY0037916-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0204Shafici/0204Shafici.Diwan/0204Shafici.Diwan.ShamAY0037916-ara1",
+      "size_bytes": 50603,
+      "checksum_sha256": "f1a5ef51d9d97533b5935c4cef66b476ac64ae2cc2528fd584f9eb973c7002c9",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0204Shafici.Diwan.ShamAY0037917-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0204Shafici/0204Shafici.Diwan/0204Shafici.Diwan.ShamAY0037917-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0204/0204Shafici.Diwan.ShamAY0037917-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0204Shafici/0204Shafici.Diwan/0204Shafici.Diwan.ShamAY0037917-ara1",
+      "size_bytes": 51160,
+      "checksum_sha256": "ff583b7dc2bd72f90622f3e1af32698e5795cc21bd042a84b4122381e1fc353b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "id": "oir-002471",
+  "slug": "0463-khatib-baghdadi-kalam-ala-sifat",
+  "title": {
+    "canonical": "Kalam Ala Sifat",
+    "ar": "الكلام على الصفات وإجازة المجهول والمعدوم وتعليقهما بشرط"
+  },
+  "author": {
+    "canonical": "al-Khatib al-Baghdadi",
+    "ar": "الخطيب البغدادي",
+    "tr": "Hatîb el-Bağdâdî"
+  },
+  "aliases": [
+    "رسالة الصفات للخطيب البغدادي",
+    "مسألة في الصفات"
+  ],
+  "author_death_hijri": 463,
+  "author_death_ce": 1071,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0463KhatibBaghdadi.KalamCalaSifat.JK009382-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0463KhatibBaghdadi/0463KhatibBaghdadi.KalamCalaSifat/0463KhatibBaghdadi.KalamCalaSifat.JK009382-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0463/0463KhatibBaghdadi.KalamCalaSifat.JK009382-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0463KhatibBaghdadi/0463KhatibBaghdadi.KalamCalaSifat/0463KhatibBaghdadi.KalamCalaSifat.JK009382-ara1",
+      "size_bytes": 7673,
+      "checksum_sha256": "7e58a7ea827bbba0f8624b6e379f158155e39160bf4a89bd3e01480c8fdf18a3",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عمرو عبد المنعم | القاهرة / مصر | 1413هـ | مكتبة ابن تيمية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0463KhatibBaghdadi.KalamCalaSifat.ShamAY0035236-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0463KhatibBaghdadi/0463KhatibBaghdadi.KalamCalaSifat/0463KhatibBaghdadi.KalamCalaSifat.ShamAY0035236-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0463/0463KhatibBaghdadi.KalamCalaSifat.ShamAY0035236-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0463KhatibBaghdadi/0463KhatibBaghdadi.KalamCalaSifat/0463KhatibBaghdadi.KalamCalaSifat.ShamAY0035236-ara1",
+      "size_bytes": 22635,
+      "checksum_sha256": "fb934cb5fcfe050f6cef35f6e66a2bec030cda757007040834bb1d63e61f3579",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0463KhatibBaghdadi.KalamCalaSifat.ShamAY0035653-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0463KhatibBaghdadi/0463KhatibBaghdadi.KalamCalaSifat/0463KhatibBaghdadi.KalamCalaSifat.ShamAY0035653-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0463/0463KhatibBaghdadi.KalamCalaSifat.ShamAY0035653-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0463KhatibBaghdadi/0463KhatibBaghdadi.KalamCalaSifat/0463KhatibBaghdadi.KalamCalaSifat.ShamAY0035653-ara1",
+      "size_bytes": 22764,
+      "checksum_sha256": "7aff9c9e3bbe6bba2f3f60d6b73d52594edbd4798caef4597f1e3ad2bc2ed8c7",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عبدالله بن يوسف الجديع"
+    }
+  ]
+}

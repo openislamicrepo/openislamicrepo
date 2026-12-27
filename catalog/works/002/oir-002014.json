@@ -1,0 +1,73 @@
+{
+  "id": "oir-002014",
+  "slug": "0420-ibn-hasan-tabib-tashbihat",
+  "title": {
+    "canonical": "Tashbihat",
+    "ar": "التشبيهات من أشعار أهل الأندلس"
+  },
+  "author": {
+    "canonical": "Ibn Hasan Tabib",
+    "ar": "أبو عبد الله محمد بن الحسن الكتاني الطبيب"
+  },
+  "aliases": [
+    "كتاب التشبيهات من أشعار أهل الأندلس"
+  ],
+  "author_death_hijri": 420,
+  "author_death_ce": 1029,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0420IbnHasanTabib.Tashbihat.JK011024-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0420IbnHasanTabib/0420IbnHasanTabib.Tashbihat/0420IbnHasanTabib.Tashbihat.JK011024-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0420/0420IbnHasanTabib.Tashbihat.JK011024-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0420IbnHasanTabib/0420IbnHasanTabib.Tashbihat/0420IbnHasanTabib.Tashbihat.JK011024-ara1",
+      "size_bytes": 299366,
+      "checksum_sha256": "c654dbe5f9c21aa92b82cf8c9d8042314059928ae7943598a253ee66aae2ab8f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0420IbnHasanTabib.Tashbihat.Shamela0001024-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0420IbnHasanTabib/0420IbnHasanTabib.Tashbihat/0420IbnHasanTabib.Tashbihat.Shamela0001024-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0420/0420IbnHasanTabib.Tashbihat.Shamela0001024-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0420IbnHasanTabib/0420IbnHasanTabib.Tashbihat/0420IbnHasanTabib.Tashbihat.Shamela0001024-ara1",
+      "size_bytes": 384150,
+      "checksum_sha256": "b22b711a0ed4438507473f60b51d1ca501752e95ad3f63ff418eb1d8db04c502",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "إحسان عباس | بيروت - القاهرة | دار الشروق"
+    }
+  ]
+}

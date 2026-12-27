@@ -1,0 +1,70 @@
+{
+  "id": "oir-000246",
+  "slug": "0182-marwan-ibn-abi-hafsa-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "ar": "ديوان مروان ابن أبي حفصة"
+  },
+  "author": {
+    "canonical": "Marwan Ibn Abi Hafsa",
+    "ar": "مروان ابن أبي حفصة"
+  },
+  "aliases": [],
+  "author_death_hijri": 182,
+  "author_death_ce": 798,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0182MarwanIbnAbiHafsa.Diwan.JK007561-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0182MarwanIbnAbiHafsa/0182MarwanIbnAbiHafsa.Diwan/0182MarwanIbnAbiHafsa.Diwan.JK007561-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0182/0182MarwanIbnAbiHafsa.Diwan.JK007561-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0182MarwanIbnAbiHafsa/0182MarwanIbnAbiHafsa.Diwan/0182MarwanIbnAbiHafsa.Diwan.JK007561-ara1",
+      "size_bytes": 63287,
+      "checksum_sha256": "6ed3799e9b382f649a23a299b8dc14244b72770855b652323308b18ec56defd3",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0182MarwanIbnAbiHafsa.Diwan.ShamAY0037859-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0182MarwanIbnAbiHafsa/0182MarwanIbnAbiHafsa.Diwan/0182MarwanIbnAbiHafsa.Diwan.ShamAY0037859-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0182/0182MarwanIbnAbiHafsa.Diwan.ShamAY0037859-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0182MarwanIbnAbiHafsa/0182MarwanIbnAbiHafsa.Diwan/0182MarwanIbnAbiHafsa.Diwan.ShamAY0037859-ara1",
+      "size_bytes": 60879,
+      "checksum_sha256": "2b086d966d01a0494185f7c9ed882246c7d76675fe277a2ae60db0c28b88a36c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

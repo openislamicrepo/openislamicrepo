@@ -1,0 +1,74 @@
+{
+  "id": "oir-002223",
+  "slug": "0441-ibn-ali-suri-fawaid-awali",
+  "title": {
+    "canonical": "Fawaid Awali",
+    "ar": "الفوائد العوالي"
+  },
+  "author": {
+    "canonical": "Ibn Ali al-Suri",
+    "ar": "ابن علي السوري"
+  },
+  "aliases": [
+    "الفوائد العوالي المؤرخة من الصحاح والغرائب لمحمد بن علي الصوري"
+  ],
+  "author_death_hijri": 441,
+  "author_death_ce": 1049,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0441IbnCaliSuri.FawaidCawali.JK000602-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0441IbnCaliSuri/0441IbnCaliSuri.FawaidCawali/0441IbnCaliSuri.FawaidCawali.JK000602-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0441/0441IbnCaliSuri.FawaidCawali.JK000602-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0441IbnCaliSuri/0441IbnCaliSuri.FawaidCawali/0441IbnCaliSuri.FawaidCawali.JK000602-ara1",
+      "size_bytes": 47659,
+      "checksum_sha256": "ce38a9211da478b175a7bb2e3ea9b8acb1fd1162c95d0480ed9375fc9dfcd162",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "بيروت | 1393 - 1973 | دار الكتب العلمية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0441IbnCaliSuri.FawaidCawali.Shamela0012721-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0441IbnCaliSuri/0441IbnCaliSuri.FawaidCawali/0441IbnCaliSuri.FawaidCawali.Shamela0012721-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0441/0441IbnCaliSuri.FawaidCawali.Shamela0012721-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0441IbnCaliSuri/0441IbnCaliSuri.FawaidCawali/0441IbnCaliSuri.FawaidCawali.Shamela0012721-ara1",
+      "size_bytes": 45834,
+      "checksum_sha256": "9b6f8720973e4933195fafd0b1c452c4b373baa8e3165ebcd238682993f1bbaf",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "عمر عبد السلام التدمري | مؤسسة الرسالة، دار الإيمان"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "oir-002840",
+  "slug": "0530-furawi-saidi-arbaun",
+  "title": {
+    "canonical": "Arbaun",
+    "ar": "الأربعين المخرجة من مسموعات الفراوي"
+  },
+  "author": {
+    "canonical": "Furawi Saidi",
+    "ar": "أبو عبد الله محمد بن الفضل بن أحمد الصاعدي الفراوي"
+  },
+  "aliases": [],
+  "author_death_hijri": 530,
+  "author_death_ce": 1136,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0530FurawiSacidi.Arbacun.ShamAY0032902-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0530FurawiSacidi/0530FurawiSacidi.Arbacun/0530FurawiSacidi.Arbacun.ShamAY0032902-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0530/0530FurawiSacidi.Arbacun.ShamAY0032902-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0530FurawiSacidi/0530FurawiSacidi.Arbacun/0530FurawiSacidi.Arbacun.ShamAY0032902-ara1",
+      "size_bytes": 53993,
+      "checksum_sha256": "8c526c19b8ec4463fb92ca770799882d2e02fb90e26ff841ef2cfb887972f8cc",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

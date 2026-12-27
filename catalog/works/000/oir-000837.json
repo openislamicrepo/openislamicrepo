@@ -1,0 +1,49 @@
+{
+  "id": "oir-000837",
+  "slug": "0288-thabit-ibn-qurra-madkhal-li-niqumakhus",
+  "title": {
+    "canonical": "Madkhal Li Niqumakhus",
+    "ar": "كتاب مدخل الى علم العدد اللذي وضعه نيقوماخس الجاراسيني من شيعة فيثاغورس"
+  },
+  "author": {
+    "canonical": "Thabit ibn Qurra",
+    "ar": "ثابت ابن قرة"
+  },
+  "aliases": [],
+  "author_death_hijri": 288,
+  "author_death_ce": 901,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0288ThabitIbnQurra.MadkhalLiNiqumakhus.GRAR000060-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0288ThabitIbnQurra/0288ThabitIbnQurra.MadkhalLiNiqumakhus/0288ThabitIbnQurra.MadkhalLiNiqumakhus.GRAR000060-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0288/0288ThabitIbnQurra.MadkhalLiNiqumakhus.GRAR000060-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0288ThabitIbnQurra/0288ThabitIbnQurra.MadkhalLiNiqumakhus/0288ThabitIbnQurra.MadkhalLiNiqumakhus.GRAR000060-ara1",
+      "size_bytes": 288237,
+      "checksum_sha256": "f61d323de937ec725857d28617d30fb73278de658ede5b1af9c00e6430c3cc82",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/907744109 | https://www.graeco-arabic-studies.org/single-text/text/kutsch-87.html"
+    }
+  ]
+}

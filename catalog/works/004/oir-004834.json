@@ -1,0 +1,49 @@
+{
+  "id": "oir-004834",
+  "slug": "0794-badr-din-zarkashi-tashih-umda",
+  "title": {
+    "canonical": "Tashih Umda",
+    "ar": "تصحيح العمدة للإمام الزركشي"
+  },
+  "author": {
+    "canonical": "Badr al-Din al-Zarkashi",
+    "ar": "بدر الدين الزركشي"
+  },
+  "aliases": [],
+  "author_death_hijri": 794,
+  "author_death_ce": 1392,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0794BadrDinZarkashi.TashihCumda.ShamAY0037374-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0794BadrDinZarkashi/0794BadrDinZarkashi.TashihCumda/0794BadrDinZarkashi.TashihCumda.ShamAY0037374-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0794/0794BadrDinZarkashi.TashihCumda.ShamAY0037374-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0794BadrDinZarkashi/0794BadrDinZarkashi.TashihCumda/0794BadrDinZarkashi.TashihCumda.ShamAY0037374-ara1",
+      "size_bytes": 58860,
+      "checksum_sha256": "6cec9a0ea704d7713b1a5478a390c2f9a4cb4c8dfa915272144759f719b6d58a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "الدكتور مرزوق بن هياس آل مرزوق الزهراني"
+    }
+  ]
+}

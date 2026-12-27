@@ -1,0 +1,49 @@
+{
+  "id": "oir-001246",
+  "slug": "0334-ibn-said-qushayri-tarikh-raqqa",
+  "title": {
+    "canonical": "Tarikh Raqqa",
+    "ar": "تاريخ الرقة ومن نزلها من أصحاب رسول الله صلى الله عليه وسلم والتابعين والفقهاء والمحدثين"
+  },
+  "author": {
+    "canonical": "Ibn Said Qushayri",
+    "ar": "محمد بن سعيد بن عبد الرحمن القشيري، أبو علي"
+  },
+  "aliases": [],
+  "author_death_hijri": 334,
+  "author_death_ce": 946,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0334IbnSacidQushayri.TarikhRaqqa.Shamela0026383-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0334IbnSacidQushayri/0334IbnSacidQushayri.TarikhRaqqa/0334IbnSacidQushayri.TarikhRaqqa.Shamela0026383-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0334/0334IbnSacidQushayri.TarikhRaqqa.Shamela0026383-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0334IbnSacidQushayri/0334IbnSacidQushayri.TarikhRaqqa/0334IbnSacidQushayri.TarikhRaqqa.Shamela0026383-ara1.completed",
+      "size_bytes": 164947,
+      "checksum_sha256": "234a79edc3a53ff5e078ce2cea7199346bec69bb6523241a42f8689551150bf6",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/40330537 | إبراهيم صالح | دار البشائر"
+    }
+  ]
+}

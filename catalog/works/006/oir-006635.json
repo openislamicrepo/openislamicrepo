@@ -1,0 +1,49 @@
+{
+  "id": "oir-006635",
+  "slug": "1280-mulla-imran-farisi-qasida",
+  "title": {
+    "canonical": "Qasida",
+    "ar": "قصيدة أنا المقر بأنني وهابي"
+  },
+  "author": {
+    "canonical": "Mulla Imran Farisi",
+    "ar": "الملا عمران بن رضوان الشافعي اللنجي الفارسي"
+  },
+  "aliases": [],
+  "author_death_hijri": 1280,
+  "author_death_ce": 1863,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1280MullaCimranFarisi.Qasida.JK009380-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1280MullaCimranFarisi/1280MullaCimranFarisi.Qasida/1280MullaCimranFarisi.Qasida.JK009380-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1280/1280MullaCimranFarisi.Qasida.JK009380-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1280MullaCimranFarisi/1280MullaCimranFarisi.Qasida/1280MullaCimranFarisi.Qasida.JK009380-ara1",
+      "size_bytes": 17373,
+      "checksum_sha256": "39cdc079be52445457120e981a733d7ebe2cd5ae44a6708d24056c56964eae86",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. عبد السلام بن محمد الشويعر | الرياض / السعودية | 1426 هـ / 2005 م | لا يوجد"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "oir-004449",
+  "slug": "0748-dhahabi-haqq-jar",
+  "title": {
+    "canonical": "Haqq Jar",
+    "ar": "حق الجار"
+  },
+  "author": {
+    "canonical": "Shams al-Din al-Dhahabi",
+    "ar": "شمس الدين الذهبي",
+    "tr": "Şemseddin ez-Zehebî"
+  },
+  "aliases": [],
+  "author_death_hijri": 748,
+  "author_death_ce": 1348,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tasawwuf",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0748Dhahabi.HaqqJar.JK010221-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0748Dhahabi/0748Dhahabi.HaqqJar/0748Dhahabi.HaqqJar.JK010221-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0748/0748Dhahabi.HaqqJar.JK010221-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0748Dhahabi/0748Dhahabi.HaqqJar/0748Dhahabi.HaqqJar.JK010221-ara1",
+      "size_bytes": 37821,
+      "checksum_sha256": "61c241209d331b434f1b40208c405252266ee68f606ef1e35a35ba8ef50dcab8",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0748Dhahabi.HaqqJar.Shamela0011064-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0748Dhahabi/0748Dhahabi.HaqqJar/0748Dhahabi.HaqqJar.Shamela0011064-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0748/0748Dhahabi.HaqqJar.Shamela0011064-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0748Dhahabi/0748Dhahabi.HaqqJar/0748Dhahabi.HaqqJar.Shamela0011064-ara1",
+      "size_bytes": 38722,
+      "checksum_sha256": "6656398f0232f2cfe8b8d6e1cf0c46dc606868761923f0a7829d31a39622dc00",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "أبي إسماعيل هشام بن إسماعيل السقا | 1405 هـ - 1985 م | دار عالم الكتب للنشر والتوزيع"
+    }
+  ]
+}

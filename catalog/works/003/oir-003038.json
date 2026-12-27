@@ -1,0 +1,49 @@
+{
+  "id": "oir-003038",
+  "slug": "0571-ibn-asakir-dhamm-malahi",
+  "title": {
+    "canonical": "Dhamm Malahi",
+    "ar": "ذم الملاهي"
+  },
+  "author": {
+    "canonical": "Ibn Asakir",
+    "ar": "ابن عساكر"
+  },
+  "aliases": [],
+  "author_death_hijri": 571,
+  "author_death_ce": 1176,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0571IbnCasakir.DhammMalahi.Shamela0026707-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0571IbnCasakir/0571IbnCasakir.DhammMalahi/0571IbnCasakir.DhammMalahi.Shamela0026707-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0571/0571IbnCasakir.DhammMalahi.Shamela0026707-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0571IbnCasakir/0571IbnCasakir.DhammMalahi/0571IbnCasakir.DhammMalahi.Shamela0026707-ara1.completed",
+      "size_bytes": 18929,
+      "checksum_sha256": "6b599f8c282368448f811f997481a0e82fd348ce28778f555568d3470e529595",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/4771280991 | العربي الدائز الفرياطي | دار البشائر الإسلامية [ضمن سلسلة لقاء العشر الأواخر (48)]"
+    }
+  ]
+}

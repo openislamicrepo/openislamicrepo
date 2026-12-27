@@ -1,0 +1,50 @@
+{
+  "id": "oir-005769",
+  "slug": "0961-sulayman-mahri-sharh-tuhfat-fuhul",
+  "title": {
+    "canonical": "Sharh Tuhfat Fuhul",
+    "ar": "شرح تحفة الفحول"
+  },
+  "author": {
+    "canonical": "Sulayman al-Mahri",
+    "ar": "سليمان المهري"
+  },
+  "aliases": [],
+  "author_death_hijri": 961,
+  "author_death_ce": 1554,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0961SulaymanMahri.SharhTuhfatFuhul.AOCP2023071332-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0961SulaymanMahri/0961SulaymanMahri.SharhTuhfatFuhul/0961SulaymanMahri.SharhTuhfatFuhul.AOCP2023071332-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0961/0961SulaymanMahri.SharhTuhfatFuhul.AOCP2023071332-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0961SulaymanMahri/0961SulaymanMahri.SharhTuhfatFuhul/0961SulaymanMahri.SharhTuhfatFuhul.AOCP2023071332-ara1",
+      "size_bytes": 116310,
+      "checksum_sha256": "0771635e18a804bd70c4711169115ea2a69611a9bbd746f4ab920e3d462e4b07",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://www.worldcat.org/title/784363726",
+      "uncorrected_ocr": true
+    }
+  ]
+}

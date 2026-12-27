@@ -1,0 +1,71 @@
+{
+  "id": "oir-004355",
+  "slug": "0735-dawud-ibn-makhila-uyun-haqaiq",
+  "title": {
+    "canonical": "Uyun Haqaiq"
+  },
+  "author": {
+    "canonical": "Dawud ibn Makhila",
+    "ar": "داود بن ماخلا"
+  },
+  "aliases": [],
+  "author_death_hijri": 735,
+  "author_death_ce": 1335,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0735DawudIbnMakhila.CuyunHaqaiq.LMN230208105400-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0735DawudIbnMakhila/0735DawudIbnMakhila.CuyunHaqaiq/0735DawudIbnMakhila.CuyunHaqaiq.LMN230208105400-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0735/0735DawudIbnMakhila.CuyunHaqaiq.LMN230208105400-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0735DawudIbnMakhila/0735DawudIbnMakhila.CuyunHaqaiq/0735DawudIbnMakhila.CuyunHaqaiq.LMN230208105400-ara1",
+      "size_bytes": 295485,
+      "checksum_sha256": "2ce337dc4a207acb771e3fd862050d7b4dcb4e58b06f8111fb0d13237a816bc1",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "https://www.worldcat.org/title/949435979"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0735DawudIbnMakhila.CuyunHaqaiq.Kraken230117000600-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0735DawudIbnMakhila/0735DawudIbnMakhila.CuyunHaqaiq/0735DawudIbnMakhila.CuyunHaqaiq.Kraken230117000600-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0735/0735DawudIbnMakhila.CuyunHaqaiq.Kraken230117000600-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0735DawudIbnMakhila/0735DawudIbnMakhila.CuyunHaqaiq/0735DawudIbnMakhila.CuyunHaqaiq.Kraken230117000600-ara1",
+      "size_bytes": 348198,
+      "checksum_sha256": "aff877ff772e318f4bf223ac5e4e1e49ecf9eacc1ef662e4562974b566b12d50",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "uncorrected_ocr": true
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "id": "oir-000398",
+  "slug": "0235-ibn-abi-shayba-adab",
+  "title": {
+    "canonical": "Adab",
+    "ar": "كتاب الأدب"
+  },
+  "author": {
+    "canonical": "Abu Bakr ibn Abi Shayba",
+    "ar": "أبو بكر بن أبي شيبة",
+    "tr": "İbn Ebî Şeybe"
+  },
+  "aliases": [
+    "الأدب لابن أبي شيبة"
+  ],
+  "author_death_hijri": 235,
+  "author_death_ce": 849,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0235IbnAbiShayba.Adab.JK009175-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0235IbnAbiShayba/0235IbnAbiShayba.Adab/0235IbnAbiShayba.Adab.JK009175-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0235/0235IbnAbiShayba.Adab.JK009175-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0235IbnAbiShayba/0235IbnAbiShayba.Adab/0235IbnAbiShayba.Adab.JK009175-ara1",
+      "size_bytes": 139989,
+      "checksum_sha256": "724268461b8f1b13fafa1c5f1596af41e9ef061186bd9576bdfcadc161da613b",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. محمد رضا القهوجي | بيروت / لبنان | 1420هـ - 1999م | دار البشائر الإسلامية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0235IbnAbiShayba.Adab.Shamela0000638-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0235IbnAbiShayba/0235IbnAbiShayba.Adab/0235IbnAbiShayba.Adab.Shamela0000638-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0235/0235IbnAbiShayba.Adab.Shamela0000638-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0235IbnAbiShayba/0235IbnAbiShayba.Adab/0235IbnAbiShayba.Adab.Shamela0000638-ara1",
+      "size_bytes": 146786,
+      "checksum_sha256": "073124d8116c57d79044cdb29ea5012f1908fe490a2d79800fb2b63b0b67f1c3",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. محمد رضا القهوجي | دار البشائر الإسلامية - لبنان"
+    }
+  ]
+}

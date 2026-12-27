@@ -1,0 +1,73 @@
+{
+  "id": "oir-000980",
+  "slug": "0303-nasai-amal-yawm-wa-layla",
+  "title": {
+    "canonical": "Amal Yawm Wa Layla",
+    "ar": "عمل اليوم والليلة"
+  },
+  "author": {
+    "canonical": "Ahmad ibn Shuayb al-Nasai",
+    "ar": "أحمد بن شعيب النسائي",
+    "tr": "İmam Nesâî"
+  },
+  "aliases": [],
+  "author_death_hijri": 303,
+  "author_death_ce": 915,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tasawwuf",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0303Nasai.CamalYawmWaLayla.JK000735-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0303Nasai/0303Nasai.CamalYawmWaLayla/0303Nasai.CamalYawmWaLayla.JK000735-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0303/0303Nasai.CamalYawmWaLayla.JK000735-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0303Nasai/0303Nasai.CamalYawmWaLayla/0303Nasai.CamalYawmWaLayla.JK000735-ara1",
+      "size_bytes": 677979,
+      "checksum_sha256": "3f00cacafd7a6d42e334a5de8dd17a35e081af8158dcb24467fdf7ce373d97a1",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. فاروق حمادة | بيروت | 1406 | مؤسسة الرسالة"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0303Nasai.CamalYawmWaLayla.Shamela0006772-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0303Nasai/0303Nasai.CamalYawmWaLayla/0303Nasai.CamalYawmWaLayla.Shamela0006772-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0303/0303Nasai.CamalYawmWaLayla.Shamela0006772-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0303Nasai/0303Nasai.CamalYawmWaLayla/0303Nasai.CamalYawmWaLayla.Shamela0006772-ara1",
+      "size_bytes": 686097,
+      "checksum_sha256": "53160eada3116303e342c50bf85c2c825fa05a9f9562ca6894ba2a026fff7ab1",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. فاروق حمادة | مؤسسة الرسالة - بيروت"
+    }
+  ]
+}

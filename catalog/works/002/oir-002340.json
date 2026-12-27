@@ -1,0 +1,99 @@
+{
+  "id": "oir-002340",
+  "slug": "0456-ibn-hazm-nasikh-wa-mansukh",
+  "title": {
+    "canonical": "Nasikh Wa Mansukh",
+    "ar": "الناسخ والمنسوخ لابن حزم"
+  },
+  "author": {
+    "canonical": "Ali ibn Ahmad ibn Hazm",
+    "ar": "علي بن أحمد ابن حزم",
+    "tr": "İbn Hazm"
+  },
+  "aliases": [
+    "الناسخ والمنسوخ في القرآن الكريم",
+    "الناسخ والمنسوخ"
+  ],
+  "author_death_hijri": 456,
+  "author_death_ce": 1064,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "ulum-al-quran",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0456IbnHazm.NasikhWaMansukh.JK000452-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0456IbnHazm/0456IbnHazm.NasikhWaMansukh/0456IbnHazm.NasikhWaMansukh.JK000452-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0456/0456IbnHazm.NasikhWaMansukh.JK000452-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0456IbnHazm/0456IbnHazm.NasikhWaMansukh/0456IbnHazm.NasikhWaMansukh.JK000452-ara1",
+      "size_bytes": 94289,
+      "checksum_sha256": "d2cd95a78c2b0213b1c59cbbc6db8f31e2a4af5a2300e2fd2e8314472b9532da",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. عبد الغفار سليمان البنداري | بيروت | 1406 | دار الكتب العلمية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0456IbnHazm.NasikhWaMansukh.Shamela0002216-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0456IbnHazm/0456IbnHazm.NasikhWaMansukh/0456IbnHazm.NasikhWaMansukh.Shamela0002216-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0456/0456IbnHazm.NasikhWaMansukh.Shamela0002216-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0456IbnHazm/0456IbnHazm.NasikhWaMansukh/0456IbnHazm.NasikhWaMansukh.Shamela0002216-ara1",
+      "size_bytes": 100491,
+      "checksum_sha256": "46ff103e89587b6a4dc8a142e16e0d6fc32f7357654752b0148ae478cebb5c40",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. عبد الغفار سليمان البنداري | دار الكتب العلمية - بيروت، لبنان"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0456IbnHazm.NasikhWaMansukh.Shia002540-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0456IbnHazm/0456IbnHazm.NasikhWaMansukh/0456IbnHazm.NasikhWaMansukh.Shia002540-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0456/0456IbnHazm.NasikhWaMansukh.Shia002540-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0456IbnHazm/0456IbnHazm.NasikhWaMansukh/0456IbnHazm.NasikhWaMansukh.Shia002540-ara1",
+      "size_bytes": 99423,
+      "checksum_sha256": "11c08db0e580e7c4251c4c034699d1c1fed5ff58ea04eb20fc259bbeb77e4a62",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د . عبد الغفار سليمان البنداري | 1406"
+    }
+  ]
+}

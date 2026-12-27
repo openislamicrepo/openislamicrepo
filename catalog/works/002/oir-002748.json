@@ -1,0 +1,49 @@
+{
+  "id": "oir-002748",
+  "slug": "0508-ibn-mukhtar-baghdadi-fawaid",
+  "title": {
+    "canonical": "Fawaid",
+    "ar": "الفوائد المنتقاة على شرط الإمامين"
+  },
+  "author": {
+    "canonical": "Ibn al-Mukhtar al-Baghdadi",
+    "ar": "ابن المختار البغدادي"
+  },
+  "aliases": [],
+  "author_death_hijri": 508,
+  "author_death_ce": 1114,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0508IbnMukhtarBaghdadi.Fawaid.Shamela0029778-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0508IbnMukhtarBaghdadi/0508IbnMukhtarBaghdadi.Fawaid/0508IbnMukhtarBaghdadi.Fawaid.Shamela0029778-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0508/0508IbnMukhtarBaghdadi.Fawaid.Shamela0029778-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0508IbnMukhtarBaghdadi/0508IbnMukhtarBaghdadi.Fawaid/0508IbnMukhtarBaghdadi.Fawaid.Shamela0029778-ara1",
+      "size_bytes": 69326,
+      "checksum_sha256": "6821f8e696fffcb2222709a149667001369037b4faf67d55f62ff99fd1371637",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مخطوط نشر في برنامج جوامع الكلم المجاني التابع لموقع الشبكة الإسلامية"
+    }
+  ]
+}

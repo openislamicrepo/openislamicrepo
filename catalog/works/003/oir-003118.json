@@ -1,0 +1,49 @@
+{
+  "id": "oir-003118",
+  "slug": "0577-ibn-hisham-lakhmi-sharh-fasih",
+  "title": {
+    "canonical": "Sharh Fasih",
+    "ar": "شرح الفصيح"
+  },
+  "author": {
+    "canonical": "Ibn Hisham Lakhmi",
+    "ar": "ابن هشام اللخمي"
+  },
+  "aliases": [],
+  "author_death_hijri": 577,
+  "author_death_ce": 1181,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "fiqh",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0577IbnHishamLakhmi.SharhFasih.Sham19Y0020973-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0577IbnHishamLakhmi/0577IbnHishamLakhmi.SharhFasih/0577IbnHishamLakhmi.SharhFasih.Sham19Y0020973-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0577/0577IbnHishamLakhmi.SharhFasih.Sham19Y0020973-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0577IbnHishamLakhmi/0577IbnHishamLakhmi.SharhFasih/0577IbnHishamLakhmi.SharhFasih.Sham19Y0020973-ara1",
+      "size_bytes": 388725,
+      "checksum_sha256": "e14a0dfc2ba7467198726f860c5fa7f822f0c352c796bb0abce65816a3590e35",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "د. مهدي عبيد جاسم | الأولى، 1409 ه - 1988 م"
+    }
+  ]
+}

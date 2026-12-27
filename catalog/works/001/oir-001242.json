@@ -1,0 +1,70 @@
+{
+  "id": "oir-001242",
+  "slug": "0334-ibn-haik-hamdani-iklil",
+  "title": {
+    "canonical": "Iklil",
+    "ar": "الإكليل"
+  },
+  "author": {
+    "canonical": "Ibn Haik al-Hamdani",
+    "ar": "ابن حائك الهمداني، ابن أبي الدمين الهمداني"
+  },
+  "aliases": [],
+  "author_death_hijri": 334,
+  "author_death_ce": 946,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0334IbnHaikHamdani.Iklil.JK010352-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0334IbnHaikHamdani/0334IbnHaikHamdani.Iklil/0334IbnHaikHamdani.Iklil.JK010352-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0334/0334IbnHaikHamdani.Iklil.JK010352-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0334IbnHaikHamdani/0334IbnHaikHamdani.Iklil/0334IbnHaikHamdani.Iklil.JK010352-ara1",
+      "size_bytes": 266848,
+      "checksum_sha256": "5533e8e5e3374387809e67e8a7caf5a5a41f67be35fed2f6bcb303a6b1307690",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0334IbnHaikHamdani.Iklil.Shamela0000352-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0334IbnHaikHamdani/0334IbnHaikHamdani.Iklil/0334IbnHaikHamdani.Iklil.Shamela0000352-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0334/0334IbnHaikHamdani.Iklil.Shamela0000352-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0334IbnHaikHamdani/0334IbnHaikHamdani.Iklil/0334IbnHaikHamdani.Iklil.Shamela0000352-ara1",
+      "size_bytes": 267234,
+      "checksum_sha256": "d1c398074a71095cb373e3991a650f85e81b289734165171c92db3c937774ac5",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

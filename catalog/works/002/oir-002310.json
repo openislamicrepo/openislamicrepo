@@ -1,0 +1,49 @@
+{
+  "id": "oir-002310",
+  "slug": "0450-qadi-labbad-unwan-majhul",
+  "title": {
+    "canonical": "Unwan Majhul",
+    "ar": "مجهول العنوان في لطيف الكلام"
+  },
+  "author": {
+    "canonical": "Abd Allah Ibn al-Labbad",
+    "ar": "عبد الله ابن اللباد"
+  },
+  "aliases": [],
+  "author_death_hijri": 450,
+  "author_death_ce": 1058,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0450QadiLabbad.CunwanMajhul.JMIHE04-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0450QadiLabbad/0450QadiLabbad.CunwanMajhul/0450QadiLabbad.CunwanMajhul.JMIHE04-ara1.mARkdown",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0450/0450QadiLabbad.CunwanMajhul.JMIHE04-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0450QadiLabbad/0450QadiLabbad.CunwanMajhul/0450QadiLabbad.CunwanMajhul.JMIHE04-ara1.mARkdown",
+      "size_bytes": 202194,
+      "checksum_sha256": "f5ac7316b5ff829f371f9e32118d82996ffcdab2d3cd995722487e6701929143",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/1183959723"
+    }
+  ]
+}

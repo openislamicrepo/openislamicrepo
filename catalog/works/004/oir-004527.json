@@ -1,0 +1,74 @@
+{
+  "id": "oir-004527",
+  "slug": "0750-ibn-yusuf-zarandi-maarij-wusul",
+  "title": {
+    "canonical": "Maarij Wusul",
+    "ar": "معارج الوصول إلى معرفة فضل آل الرسول (ع)"
+  },
+  "author": {
+    "canonical": "Ibn Yusuf Zarandi",
+    "ar": "جمال الدين محمد بن يوسف الزرندي الحنفي"
+  },
+  "aliases": [
+    "معارج الوصول إلى معرفة آل الرسول و البتول"
+  ],
+  "author_death_hijri": 750,
+  "author_death_ce": 1349,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "sira",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0750IbnYusufZarandi.MacarijWusul.Shia003716-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0750IbnYusufZarandi/0750IbnYusufZarandi.MacarijWusul/0750IbnYusufZarandi.MacarijWusul.Shia003716-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0750/0750IbnYusufZarandi.MacarijWusul.Shia003716-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0750IbnYusufZarandi/0750IbnYusufZarandi.MacarijWusul/0750IbnYusufZarandi.MacarijWusul.Shia003716-ara1",
+      "size_bytes": 197189,
+      "checksum_sha256": "5a0476c549e73d754d578af58d14d8b97ea7d0dc07602d8da8d7e9ee7b678fab",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "ماجد بن أحمد العطية"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0750IbnYusufZarandi.MacarijWusul.Masaha002855-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0750IbnYusufZarandi/0750IbnYusufZarandi.MacarijWusul/0750IbnYusufZarandi.MacarijWusul.Masaha002855-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0750/0750IbnYusufZarandi.MacarijWusul.Masaha002855-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0750IbnYusufZarandi/0750IbnYusufZarandi.MacarijWusul/0750IbnYusufZarandi.MacarijWusul.Masaha002855-ara1",
+      "size_bytes": 500937,
+      "checksum_sha256": "606eef95c695e4d339ec9b1a4fe45f15a0df379514c3e40a18e32458c9f5c41f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "مجمع إحياء الثقافة الإسلامية"
+    }
+  ]
+}

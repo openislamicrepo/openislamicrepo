@@ -1,0 +1,48 @@
+{
+  "id": "oir-007209",
+  "slug": "1353-asad-khalil-daghir-tarikh-harb-kubra",
+  "title": {
+    "canonical": "Tarikh Harb Kubra",
+    "ar": "تاريخ الحرب الكبرى شعرًا"
+  },
+  "author": {
+    "canonical": "Asad Khalil Daghir",
+    "ar": "أسعد خليل داغر"
+  },
+  "aliases": [],
+  "author_death_hijri": 1353,
+  "author_death_ce": 1934,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1353AscadKhalilDaghir.TarikhHarbKubra.Hindawi071928390-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1353AscadKhalilDaghir/1353AscadKhalilDaghir.TarikhHarbKubra/1353AscadKhalilDaghir.TarikhHarbKubra.Hindawi071928390-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1353/1353AscadKhalilDaghir.TarikhHarbKubra.Hindawi071928390-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1353AscadKhalilDaghir/1353AscadKhalilDaghir.TarikhHarbKubra/1353AscadKhalilDaghir.TarikhHarbKubra.Hindawi071928390-ara1",
+      "size_bytes": 212821,
+      "checksum_sha256": "46d37c0203223311c4c7fcb69bc0f6444258a4e823f42ee272b967c59551a568",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

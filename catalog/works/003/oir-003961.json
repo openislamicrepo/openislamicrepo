@@ -1,0 +1,49 @@
+{
+  "id": "oir-003961",
+  "slug": "0689-ahmad-ibn-abd-rahman-ibn-qudama-mukhtasar-minhaj-qasidin",
+  "title": {
+    "canonical": "Mukhtasar Minhaj Qasidin",
+    "ar": "مختصر منهاج القاصدين"
+  },
+  "author": {
+    "canonical": "Ahmad Ibn Abd Rahman Ibn Qudama",
+    "ar": "نجم الدين، أبو العباس، أحمد بن عبد الرحمن بن قدامة المقدسي"
+  },
+  "aliases": [],
+  "author_death_hijri": 689,
+  "author_death_ce": 1290,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0689AhmadIbnCabdRahmanIbnQudama.MukhtasarMinhajQasidin.Shamela0098087-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0689AhmadIbnCabdRahmanIbnQudama/0689AhmadIbnCabdRahmanIbnQudama.MukhtasarMinhajQasidin/0689AhmadIbnCabdRahmanIbnQudama.MukhtasarMinhajQasidin.Shamela0098087-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0689/0689AhmadIbnCabdRahmanIbnQudama.MukhtasarMinhajQasidin.Shamela0098087-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0689AhmadIbnCabdRahmanIbnQudama/0689AhmadIbnCabdRahmanIbnQudama.MukhtasarMinhajQasidin/0689AhmadIbnCabdRahmanIbnQudama.MukhtasarMinhajQasidin.Shamela0098087-ara1",
+      "size_bytes": 1047138,
+      "checksum_sha256": "68939b45c8c8a60b3dbf145a0c0bc17e9fccbfc05a2278b30757160bad556ed3",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "1398 هـ - 1978 م | مكتبة دار البيان، دمشق"
+    }
+  ]
+}

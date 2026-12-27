@@ -1,0 +1,49 @@
+{
+  "id": "oir-004652",
+  "slug": "0763-ibn-naqqash-madhamma",
+  "title": {
+    "canonical": "Madhamma"
+  },
+  "author": {
+    "canonical": "Ibn al-Naqqash",
+    "ar": "ابن النققاش"
+  },
+  "aliases": [],
+  "author_death_hijri": 763,
+  "author_death_ce": 1362,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0763IbnNaqqash.Madhamma.Kraken2107192213411-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0763IbnNaqqash/0763IbnNaqqash.Madhamma/0763IbnNaqqash.Madhamma.Kraken2107192213411-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0763/0763IbnNaqqash.Madhamma.Kraken2107192213411-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0763IbnNaqqash/0763IbnNaqqash.Madhamma/0763IbnNaqqash.Madhamma.Kraken2107192213411-ara1",
+      "size_bytes": 342751,
+      "checksum_sha256": "ee52756899ae81a4ee245c790c1a4e225ea565cf88349b7e0c35557e5d3b94c9",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/777305353",
+      "uncorrected_ocr": true
+    }
+  ]
+}

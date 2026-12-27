@@ -1,0 +1,71 @@
+{
+  "id": "oir-000520",
+  "slug": "0255-jahiz-amil-wa-mamul",
+  "title": {
+    "canonical": "Amil Wa Mamul",
+    "ar": "الآمل والمأمول"
+  },
+  "author": {
+    "canonical": "Amr ibn Bahr al-Jahiz",
+    "ar": "عمرو بن بحر الجاحظ",
+    "tr": "Câhiz"
+  },
+  "aliases": [],
+  "author_death_hijri": 255,
+  "author_death_ce": 869,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0255Jahiz.AmilWaMamul.JK010594-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0255Jahiz/0255Jahiz.AmilWaMamul/0255Jahiz.AmilWaMamul.JK010594-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0255/0255Jahiz.AmilWaMamul.JK010594-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0255Jahiz/0255Jahiz.AmilWaMamul/0255Jahiz.AmilWaMamul.JK010594-ara1",
+      "size_bytes": 71329,
+      "checksum_sha256": "b1b83effc5682ed6d15e53ab721c6dbb9d0e86d632dae4777125cf3ac85f43a1",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0255Jahiz.AmilWaMamul.Shamela0000594-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0255Jahiz/0255Jahiz.AmilWaMamul/0255Jahiz.AmilWaMamul.Shamela0000594-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0255/0255Jahiz.AmilWaMamul.Shamela0000594-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0255Jahiz/0255Jahiz.AmilWaMamul/0255Jahiz.AmilWaMamul.Shamela0000594-ara1",
+      "size_bytes": 71607,
+      "checksum_sha256": "3a7c531b9b073aaaa9970da4ac503006422c9f7b1f5f7855cfac3eff86d9e5d7",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

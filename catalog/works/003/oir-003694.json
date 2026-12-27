@@ -1,0 +1,72 @@
+{
+  "id": "oir-003694",
+  "slug": "0650-ibn-nazif-hamawi-tarikh-mansuri",
+  "title": {
+    "canonical": "Tarikh Mansuri",
+    "ar": "التاريخ المنصوري = تلخيص الكشف والبيان في حوادث الزمان"
+  },
+  "author": {
+    "canonical": "Ibn Nazif Hamawi",
+    "ar": "أبو الفضائل محمد بن علي بن نظيف الحموي"
+  },
+  "aliases": [],
+  "author_death_hijri": 650,
+  "author_death_ce": 1252,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0650IbnNazifHamawi.TarikhMansuri.Shamela0006607-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0650IbnNazifHamawi/0650IbnNazifHamawi.TarikhMansuri/0650IbnNazifHamawi.TarikhMansuri.Shamela0006607-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0650/0650IbnNazifHamawi.TarikhMansuri.Shamela0006607-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0650IbnNazifHamawi/0650IbnNazifHamawi.TarikhMansuri/0650IbnNazifHamawi.TarikhMansuri.Shamela0006607-ara1.completed",
+      "size_bytes": 276576,
+      "checksum_sha256": "8e65a3745a3f5fc415574ffd55ab8e3df20502cf11efc4f4036402d66fb66341",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "http://www.worldcat.org/oclc/929726317 | دكتور أبو العبد دودو | مطبعة الحجاز / مطبوعات مجمع اللغة العربية - دمشق"
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0650IbnNazifHamawi.TarikhMansuri.JK001169-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0650IbnNazifHamawi/0650IbnNazifHamawi.TarikhMansuri/0650IbnNazifHamawi.TarikhMansuri.JK001169-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0650/0650IbnNazifHamawi.TarikhMansuri.JK001169-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0650IbnNazifHamawi/0650IbnNazifHamawi.TarikhMansuri/0650IbnNazifHamawi.TarikhMansuri.JK001169-ara1",
+      "size_bytes": 275857,
+      "checksum_sha256": "6e62f0c6abf90e8a11df5d5de66d7bee3e725ef12e36e8e2244dcb692659a0a5",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "دكتور أبو العبد دودو | دمشق | مطبعة الحجاز / مطبوعات مجمع اللغة العربية"
+    }
+  ]
+}

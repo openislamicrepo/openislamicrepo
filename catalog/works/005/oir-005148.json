@@ -1,0 +1,50 @@
+{
+  "id": "oir-005148",
+  "slug": "0845-maqrizi-khabar-an-bashar",
+  "title": {
+    "canonical": "Kitab al-Khabar an al-Bashar Fi ansab al-Arab wa Nasab Sayyed al-Bashar"
+  },
+  "author": {
+    "canonical": "al-Maqrizi",
+    "ar": "المقريزي"
+  },
+  "aliases": [
+    "Khabar An Bashar"
+  ],
+  "author_death_hijri": 845,
+  "author_death_ce": 1441,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0845Maqrizi.KhabarCanBashar.MMS00013-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0845Maqrizi/0845Maqrizi.KhabarCanBashar/0845Maqrizi.KhabarCanBashar.MMS00013-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0845/0845Maqrizi.KhabarCanBashar.MMS00013-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0845Maqrizi/0845Maqrizi.KhabarCanBashar/0845Maqrizi.KhabarCanBashar.MMS00013-ara1",
+      "size_bytes": 8925647,
+      "checksum_sha256": "b6ec973a5b2b3119e39aa6c4406caf4f9fb56bfa1db220bb3e12a2abdcede628",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "ʿAbd al-Ghanī ʿĀrif; al-Suwaydī, Khālid | al-Dār al-ʿArabīya li-l-Mawsūʿāt"
+    }
+  ]
+}

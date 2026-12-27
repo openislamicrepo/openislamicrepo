@@ -1,0 +1,70 @@
+{
+  "id": "oir-000901",
+  "slug": "0298-hadi-ila-haqq-yahya-min-masail-ibn-ubayd-allah",
+  "title": {
+    "canonical": "Min Masail Ibn Ubayd Allah",
+    "ar": "من مسائل محمد بن عبيد الله"
+  },
+  "author": {
+    "canonical": "al-Hadi Ila al-Haqq Yahya",
+    "ar": "الهادي الى الحقق يحيى"
+  },
+  "aliases": [],
+  "author_death_hijri": 298,
+  "author_death_ce": 911,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "other",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "0298HadiIlaHaqqYahya.MinMasailIbnCubaydAllah.Zaydiyya0000076BK32-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0298HadiIlaHaqqYahya/0298HadiIlaHaqqYahya.MinMasailIbnCubaydAllah/0298HadiIlaHaqqYahya.MinMasailIbnCubaydAllah.Zaydiyya0000076BK32-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0298/0298HadiIlaHaqqYahya.MinMasailIbnCubaydAllah.Zaydiyya0000076BK32-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0298HadiIlaHaqqYahya/0298HadiIlaHaqqYahya.MinMasailIbnCubaydAllah/0298HadiIlaHaqqYahya.MinMasailIbnCubaydAllah.Zaydiyya0000076BK32-ara1.completed",
+      "size_bytes": 13225,
+      "checksum_sha256": "83bc3e910b93fcdb41b55a48b12661acb52acece49f89cb3e491e2e846dea69f",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
+      "upstream_id": "0298HadiIlaHaqqYahya.MinMasailIbnCubaydAllah.Zaydiyya0000073BK33-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0298HadiIlaHaqqYahya/0298HadiIlaHaqqYahya.MinMasailIbnCubaydAllah/0298HadiIlaHaqqYahya.MinMasailIbnCubaydAllah.Zaydiyya0000073BK33-ara1.completed",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/0298/0298HadiIlaHaqqYahya.MinMasailIbnCubaydAllah.Zaydiyya0000073BK33-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0298HadiIlaHaqqYahya/0298HadiIlaHaqqYahya.MinMasailIbnCubaydAllah/0298HadiIlaHaqqYahya.MinMasailIbnCubaydAllah.Zaydiyya0000073BK33-ara1.completed",
+      "size_bytes": 14853,
+      "checksum_sha256": "e5411561a3e8c31fa2f7849c64c0a498b20f6237f2f1c8170574656c0db5790c",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

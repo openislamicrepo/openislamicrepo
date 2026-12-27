@@ -1,0 +1,49 @@
+{
+  "id": "oir-005988",
+  "slug": "1031-baha-din-amili-tawdih-maqasid",
+  "title": {
+    "canonical": "Tawdih Maqasid",
+    "ar": "توضيح المقاصد (المجموعة)"
+  },
+  "author": {
+    "canonical": "Baha al-Din al-Amili",
+    "ar": "بهاء الدين العاملي"
+  },
+  "aliases": [],
+  "author_death_hijri": 1031,
+  "author_death_ce": 1622,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "openiti",
+      "role": "primary",
+      "upstream_id": "1031BahaDinCamili.TawdihMaqasid.Shia001405-ara1",
+      "upstream_version": "2025.1.9",
+      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/1031BahaDinCamili/1031BahaDinCamili.TawdihMaqasid/1031BahaDinCamili.TawdihMaqasid.Shia001405-ara1",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/openiti/1031/1031BahaDinCamili.TawdihMaqasid.Shia001405-ara1",
+      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/1031BahaDinCamili/1031BahaDinCamili.TawdihMaqasid/1031BahaDinCamili.TawdihMaqasid.Shia001405-ara1",
+      "size_bytes": 36095,
+      "checksum_sha256": "2591658e03bd8edb8c06bc1b272ba0c719cc425a3f9b7db98b188d4ab52ce1f1",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true,
+      "edition_note": "1406"
+    }
+  ]
+}
