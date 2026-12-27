@@ -33,7 +33,31 @@
     "license": "CC-BY-SA-4.0",
     "license_status": "per_item",
     "status": "active",
-    "notes": "The Arabic text only. Each script keeps the terms of its own origin, given in the record: Tanzil Project or DigitalKhatt. Scripts from Quranpedia.net are not hosted, because its licence asks for copies to be kept up to date."
+    "notes": "Arabic texts and translations that are in the public domain or under an open licence. Each keeps the terms of its own origin, given in the record: Tanzil Project, DigitalKhatt or ClearQuran."
+  },
+  {
+    "id": "quranenc",
+    "name": "QuranEnc",
+    "url": "https://quranenc.com",
+    "repository": null,
+    "version": null,
+    "content_type": "text",
+    "license": "QuranEnc.com terms",
+    "license_status": "verified",
+    "status": "active",
+    "notes": "Encyclopedia of the Noble Quran. Copies may be published if the wording is unchanged, the publisher, QuranEnc.com and the version are named, and the copy is kept up to date: https://quranenc.com/en/home/api. The release workflow checks for new versions every month. The verses are stored as JSON, their wording as in the source."
+  },
+  {
+    "id": "quranpedia",
+    "name": "Quranpedia",
+    "url": "https://quranpedia.net",
+    "repository": null,
+    "version": null,
+    "content_type": "text",
+    "license": "Quranpedia.net terms",
+    "license_status": "verified",
+    "status": "active",
+    "notes": "Arabic texts after the editions of the King Fahd Complex, in several readings. Copies may be published if Quranpedia.net and the version are named: https://api.quranpedia.net/dumps/LICENSE.md. The release workflow checks for new versions every month."
   },
   {
     "id": "hadith-api",

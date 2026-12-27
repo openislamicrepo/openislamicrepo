@@ -1,17 +1,25 @@
 name: Release
-run-name: "${{ github.ref_name }}: catalog release"
+run-name: "${{ github.event_name == 'push' && format('{0}: catalog release', github.ref_name) || 'v0.0.4+: monthly check of the Quran texts' }}"
 
 on:
   push:
     tags: ["v*"]
+  # The terms of QuranEnc and Quranpedia ask for copies to be kept up to date.
+  schedule:
+    - cron: "23 4 1 * *"
+  workflow_dispatch:
 
 permissions:
   contents: write
+
+concurrency: release
 
 jobs:
   release:
     runs-on: ubuntu-latest
     timeout-minutes: 340
+    env:
+      GH_TOKEN: ${{ github.token }}
     steps:
       # The texts are several GB, so only the catalog and the scripts are checked out.
       - uses: actions/checkout@v6
@@ -24,16 +32,32 @@ jobs:
         with:
           python-version: "3.12"
       - name: Check that the tag matches VERSION
+        if: github.event_name == 'push'
         run: test "$GITHUB_REF_NAME" = "v$(cat VERSION)"
       - run: pip install jsonschema==4.26.0
-      - name: Validate the catalog and build the release files
+      - name: Validate the catalog
+        run: python .github/scripts/catalog.py validate
+      - name: Take over new versions of the Quran texts
+        run: python .github/scripts/refresh.py refresh
+      - name: See whether a release is due
+        id: due
+        if: github.event_name != 'push'
+        run: python .github/scripts/refresh.py decide
+      - name: Build the release files
+        if: github.event_name == 'push' || steps.due.outputs.release == 'yes'
         run: python .github/scripts/catalog.py build
       - name: Copy new texts from their archives into the repository
+        if: github.event_name == 'push' || steps.due.outputs.release == 'yes'
         run: python .github/scripts/catalog.py store
       - name: Publish the release
-        env:
-          GH_TOKEN: ${{ github.token }}
+        if: github.event_name == 'push'
         run: >
           gh release create "$GITHUB_REF_NAME" dist/*
           --title "$GITHUB_REF_NAME: Open Islamic Repo catalog"
           --generate-notes --verify-tag
+      - name: Publish the next version
+        if: steps.due.outputs.release == 'yes'
+        run: python .github/scripts/refresh.py publish
+      - name: Report what needs a person
+        if: github.event_name != 'push'
+        run: python .github/scripts/refresh.py report

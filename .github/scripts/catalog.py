@@ -68,6 +68,18 @@ def places(src):
     return [f"{src['path']}/{part}" for part in src["parts"]] if src.get("parts") else [src["path"]]
 
 
+def main_tip():
+    """The latest commit of the main branch and the branch's name. The commit is fetched only if this
+    run did not make it itself: git refuses to fetch on top of commits whose texts it does not hold."""
+    main = os.environ.get("STORE_BRANCH", "main")
+    tip = git("ls-remote", "origin", f"refs/heads/{main}").split()[0]
+    here = subprocess.run(["git", "cat-file", "--batch-all-objects", "--batch-check=%(objectname)"], cwd=ROOT,
+                          capture_output=True, text=True).stdout
+    if tip not in here:
+        git("fetch", "-q", "--depth=1", "--filter=blob:none", "origin", f"refs/heads/{main}")
+    return tip, main
+
+
 def groups(items, limit):
     """Split (blobs, source) pairs into lists of at most `limit` bytes of text."""
     size, group = 0, []
@@ -130,16 +142,20 @@ def store():
     a run that was interrupted continues where it stopped.
     """
     names = {s["id"]: s["name"] for s in load(CATALOG / "sources.json")}
-    archives = {}
+    archives, kept = {}, []
     for record in sorted((CATALOG / "works").rglob("*.json")):
         for src in load(record)["sources"]:
             if src.get("path") and src["path"].startswith("text/"):
+                if not src["upstream_url"].startswith("https://github.com/"):
+                    kept.append(src["path"])  # refresh.py has put it here
+                    continue
                 url, ref, path = origin(src)
                 archives.setdefault((src["source_id"], url, ref), []).append((src, path))
-    main = os.environ.get("STORE_BRANCH", "main")
-    git("fetch", "-q", "--depth=1", "--filter=blob:none", "origin", f"refs/heads/{main}")
-    tip = git("rev-parse", "FETCH_HEAD").strip()
+    tip, main = main_tip()
     have = tree(tip, "text")
+    lost = [path for path in kept if path not in have]
+    if lost:
+        sys.exit(f"{len(lost)} refreshed texts are missing, first: {lost[0]}")
     for (archive, url, ref), texts in sorted(archives.items(), key=lambda item: item[0]):
         with tempfile.TemporaryDirectory(prefix="archive-") as folder:
             git("init", "-q", "--bare", folder)

@@ -2,9 +2,9 @@
 
 An open archive of Islamic scholarly works, with a catalog that connects them across the archives that hold them. One work, one permanent ID, every known edition: machine-readable text, printed PDF or manuscript scan.
 
-**v0.0.3** holds 7,592 works in 12,166 editions, all in full text. Most come from [OpenITI](https://openiti.org) release 2025.1.9; 76 editions come from six other open archives, listed under [Sources](#sources). Every edition is stored in this repository and has a size and a SHA-256 checksum.
+The archive holds 7,593 works in more than 12,300 editions, all in full text. Most come from [OpenITI](https://openiti.org) release 2025.1.9, the rest from eight other open archives, listed under [Sources](#sources). Among them are 130 translations of the Quran in 81 languages. Every edition is stored in this repository and has a size and a SHA-256 checksum.
 
-Works whose authors died after 1374 AH (1955 CE) are included only when their own publisher released them under an open licence. Modern translations and commentaries of unclear copyright are not included.
+Works whose authors died after 1374 AH (1955 CE) are included only when their own publisher released them under an open licence. Modern translations and commentaries are included only when their publisher allows copies.
 
 This is an independent project. It is not affiliated with any archive listed here.
 
@@ -55,7 +55,7 @@ cd openislamicrepo
 git sparse-checkout set catalog .github
 ```
 
-Parsers, converters, the CLI and the apps live in a separate repository, `isrepo`. The only code here is the script that validates and packages the catalog and copies texts from their archives.
+Parsers, converters, the CLI and the apps live in a separate repository, `isrepo`. The only code here validates and packages the catalog, copies texts from their archives and keeps the Quran texts up to date.
 
 ## Work records
 
@@ -97,7 +97,9 @@ An archive may attribute a work to an author whose authorship scholars dispute. 
 | `tafsir-api` | [Tafsir API](https://github.com/spa5k/tafsir_api), Arabic commentaries of authors who died before 1375 AH | Active | MIT, as stated by the repository |
 | `open-hadith-data` | [Open Hadith Data](https://github.com/mhashim6/Open-Hadith-Data) | Active | ODbL 1.0 |
 | `hadith-api` | [Hadith API](https://github.com/fawazahmed0/hadith-api), Arabic texts | Active | Unlicense, as stated by the repository |
-| `quran-json` | [Quran JSON](https://github.com/risan/quran-json), Arabic texts of the [Tanzil Project](https://tanzil.net) and [DigitalKhatt](https://digitalkhatt.org) | Active | CC BY 3.0, verbatim copies only (Tanzil); MIT (DigitalKhatt) |
+| `quran-json` | [Quran JSON](https://github.com/risan/quran-json), Arabic texts of the [Tanzil Project](https://tanzil.net) and [DigitalKhatt](https://digitalkhatt.org), and older translations | Active | CC BY 3.0, verbatim copies only (Tanzil); MIT (DigitalKhatt); CC BY-ND 4.0 ([ClearQuran](https://www.clearquran.com)); public domain |
+| `quranenc` | [QuranEnc](https://quranenc.com), translations of the Quran | Active | QuranEnc.com terms: wording unchanged, source and version named, kept up to date |
+| `quranpedia` | [Quranpedia](https://quranpedia.net), the Quran in the readings of Hafs, Shuba, Warsh, Qalun, al-Duri and al-Susi | Active | Quranpedia.net terms: source and version named, kept up to date |
 | `openarabicpe` | [Open Arabic Periodical Editions](https://openarabicpe.github.io) | Active | CC BY-SA 4.0 |
 | `corpus-coranicum` | [Corpus Coranicum](https://corpuscoranicum.de), Berlin-Brandenburg Academy of Sciences and Humanities | Active | CC BY-SA 4.0 |
 | `shamela` | [al-Maktaba al-Shamela](https://shamela.ws) | Planned | Not verified |
@@ -107,6 +109,10 @@ An archive may attribute a work to an author whose authorship scholars dispute. 
 | `openislamicrepo` | Editions prepared by this project | Planned | Per item |
 
 A file is stored here only when its licence allows redistribution. Until an archive's reuse terms are confirmed, the catalog only links to it.
+
+### Texts that change
+
+QuranEnc and Quranpedia correct their texts and ask that copies follow. On the first day of every month, `.github/scripts/refresh.py` looks for new versions, stores them beside the old ones (`text/quranenc/<name>-<version>.json`) and publishes a new release. A change to a letter of the Arabic text or to the division of its verses is never taken over by the script; a person has to look at it first.
 
 ## Contributing
 
