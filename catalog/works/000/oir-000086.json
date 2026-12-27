@@ -69,6 +69,28 @@
       "commercial_use": false,
       "redistribution": true,
       "edition_note": "الشربيني بن فايق الشربيني"
+    },
+    {
+      "source_id": "hadith-api",
+      "role": "secondary",
+      "upstream_id": "ara-nawawi",
+      "upstream_version": "df57907",
+      "upstream_url": "https://github.com/fawazahmed0/hadith-api/blob/df57907be35291c91ad6a6691180e22ca9920784/editions/ara-nawawi.min.json",
+      "type": "text",
+      "format": "hadith-json",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/hadith-api/ara-nawawi.min.json",
+      "external_url": "https://raw.githubusercontent.com/fawazahmed0/hadith-api/df57907be35291c91ad6a6691180e22ca9920784/editions/ara-nawawi.min.json",
+      "size_bytes": 47261,
+      "checksum_sha256": "862c35fbc6af4bc8c1e50e776d37b67a7f6720ee540b30d2747987ec22047b6b",
+      "fetched_at": "2026-12-27",
+      "license": "Unlicense, as stated by the repository",
+      "commercial_use": "unknown",
+      "redistribution": true
     }
   ]
 }

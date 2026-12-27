@@ -1,0 +1,50 @@
+{
+  "id": "oir-007590",
+  "slug": "0000-corpus-coranicum-variants",
+  "title": {
+    "canonical": "Corpus Coranicum: variant readings"
+  },
+  "author": {
+    "canonical": "Corpus Coranicum, BBAW"
+  },
+  "aliases": [],
+  "author_death_hijri": null,
+  "author_death_ce": null,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "ulum-al-quran",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "sources": [
+    {
+      "source_id": "corpus-coranicum",
+      "role": "primary",
+      "upstream_id": "variants",
+      "upstream_version": "57cb2b7",
+      "upstream_url": "https://github.com/telota/corpus-coranicum-tei/tree/57cb2b7be321ecfba100cb5f7988974f47864a14/data/quran_variants",
+      "type": "text",
+      "format": "TEI data",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/corpus-coranicum/variants",
+      "external_url": "https://raw.githubusercontent.com/telota/corpus-coranicum-tei/57cb2b7be321ecfba100cb5f7988974f47864a14/data/quran_variants/",
+      "parts": [
+        "allvariants.xml",
+        "reader.xml",
+        "sources.xml"
+      ],
+      "size_bytes": 9633201,
+      "checksum_sha256": "1ad5377b5d30668d05adcc5ef35c3435291890c19e2c5333fc1f6b4f2ae8af7a",
+      "fetched_at": "2026-12-27",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true
+    }
+  ]
+}

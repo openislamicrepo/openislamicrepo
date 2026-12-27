@@ -90,6 +90,12 @@
         "format": {
           "enum": [
             "mARkdown",
+            "quran-json",
+            "hadith-json",
+            "hadith-csv",
+            "tafsir-json",
+            "TEI",
+            "TEI data",
             "txt",
             "md",
             "json",
@@ -144,6 +150,15 @@
             "null"
           ],
           "pattern": "^https?://"
+        },
+        "parts": {
+          "type": "array",
+          "minItems": 2,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "pattern": "^[^/]+$"
+          }
         },
         "size_bytes": {
           "type": [
@@ -286,6 +301,7 @@
         "grammar",
         "lexicography",
         "bibliography",
+        "periodicals",
         "other"
       ]
     },

@@ -11,10 +11,13 @@ import time
 import unicodedata
 from collections import Counter
 from pathlib import Path
+from urllib.parse import unquote
 
 ROOT = Path(__file__).resolve().parents[2]
 CATALOG = ROOT / "catalog"
+SEPARATOR = b"\n\x1e\n"  # stands between the files of an edition when their common size and checksum are taken
 BATCH = 1_600_000_000  # bytes of text in one push, about 400 MB compressed; GitHub refuses more than 2 GB
+FILE_LIMIT = 95_000_000  # GitHub refuses files over 100 MB
 VERSION = (ROOT / "VERSION").read_text(encoding="utf-8").strip()
 FOLD = str.maketrans({"أ": "ا", "إ": "ا", "آ": "ا", "ٱ": "ا", "ى": "ي", "ی": "ي", "ة": "ه",
                       "ک": "ك", "گ": "ك", "ؤ": "و", "ئ": "ي", "ـ": None, "\u200c": " ",
@@ -47,14 +50,26 @@ def git(*args, stdin=None, cwd=ROOT, **env):
     return done.stdout
 
 
-def tree(commit, folder, cwd=ROOT):
-    """Path -> blob ID for every file under a folder of a commit."""
-    lines = git("-c", "core.quotePath=false", "ls-tree", "-r", commit, "--", folder, cwd=cwd).splitlines()
+def tree(commit, folder=None, cwd=ROOT):
+    """Path -> blob ID for every file of a commit, or of one of its folders."""
+    where = ["--", folder] if folder else []
+    lines = git("-c", "core.quotePath=false", "ls-tree", "-r", commit, *where, cwd=cwd).splitlines()
     return {path: meta.split()[2] for meta, path in (line.split("\t", 1) for line in lines)}
 
 
+def origin(src):
+    """Repository, commit or tag, and path of an edition at its archive."""
+    owner, name, _, ref, path = src["upstream_url"].removeprefix("https://github.com/").split("/", 4)
+    return f"https://github.com/{owner}/{name}", ref, unquote(path)
+
+
+def places(src):
+    """The files of a hosted edition in this repository."""
+    return [f"{src['path']}/{part}" for part in src["parts"]] if src.get("parts") else [src["path"]]
+
+
 def groups(items, limit):
-    """Split (blob, source) pairs into lists of at most `limit` bytes of text."""
+    """Split (blobs, source) pairs into lists of at most `limit` bytes of text."""
     size, group = 0, []
     for item in items:
         if group and size + item[1]["size_bytes"] > limit:
@@ -70,32 +85,41 @@ def receive(batch, cwd):
     """Download the blobs of a batch in small requests, and ask again for any that did not arrive."""
     for attempt in range(1, 6):
         held = set(git("cat-file", "--batch-all-objects", "--batch-check=%(objectname)", cwd=cwd).split())
-        batch = [item for item in batch if item[0] not in held]
+        batch = [item for item in batch if not held.issuperset(item[0])]
         if not batch:
             return
         if attempt > 1:
             time.sleep(20 * attempt)
         for part in groups(batch, 300_000_000):
+            wanted = dict.fromkeys(blob for blobs, _ in part for blob in blobs if blob not in held)
             subprocess.run(["git", "-c", "fetch.negotiationAlgorithm=noop", "-c", "maintenance.auto=false", "fetch",
                             "-q", "origin", "--no-tags", "--no-write-fetch-head", "--filter=blob:none", "--stdin"],
-                           cwd=cwd, input="".join(f"{blob}\n" for blob, _ in part), text=True)
+                           cwd=cwd, input="".join(f"{blob}\n" for blob in wanted), text=True)
     sys.exit(f"{len(batch)} texts could not be downloaded, first: {batch[0][1]['upstream_id']}")
 
 
 def check_blobs(batch, cwd):
-    """Compare size and SHA-256 of every text in the batch with its catalog record."""
+    """Compare size and SHA-256 of every edition in the batch with its catalog record."""
     with tempfile.TemporaryFile() as wanted:
-        wanted.write("".join(f"{blob}\n" for blob, _ in batch).encode())
+        wanted.write("".join(f"{blob}\n" for blobs, _ in batch for blob in blobs).encode())
         wanted.seek(0)
         with subprocess.Popen(["git", "cat-file", "--batch", "--buffer"], cwd=cwd, stdin=wanted,
                               stdout=subprocess.PIPE) as reader:
-            for blob, src in batch:
-                head = reader.stdout.readline().split()
-                if len(head) != 3 or head[0].decode() != blob:
-                    sys.exit(f"not received from the archive: {src['upstream_id']}")
-                data = reader.stdout.read(int(head[2]))
-                reader.stdout.read(1)
-                if len(data) != src["size_bytes"] or hashlib.sha256(data).hexdigest() != src["checksum_sha256"]:
+            for blobs, src in batch:
+                size, sha = 0, hashlib.sha256()
+                for number, blob in enumerate(blobs):
+                    head = reader.stdout.readline().split()
+                    if len(head) != 3 or head[0].decode() != blob:
+                        sys.exit(f"not received from the archive: {src['upstream_id']}")
+                    data = reader.stdout.read(int(head[2]))
+                    reader.stdout.read(1)
+                    if len(data) > FILE_LIMIT:
+                        sys.exit(f"a file of {src['upstream_id']} is too large for GitHub: {len(data)} bytes")
+                    if number:
+                        data = SEPARATOR + data
+                    size += len(data)
+                    sha.update(data)
+                if size != src["size_bytes"] or sha.hexdigest() != src["checksum_sha256"]:
                     sys.exit(f"checksum mismatch: {src['upstream_id']}")
 
 
@@ -105,50 +129,55 @@ def store():
     Works on git objects only, so nothing is unpacked to disk. Each batch is one commit and one push;
     a run that was interrupted continues where it stopped.
     """
-    archives = {s["id"]: s for s in load(CATALOG / "sources.json")}
-    hosted = [src for path in sorted((CATALOG / "works").rglob("*.json")) for src in load(path)["sources"]
-              if src.get("path") and src["path"].startswith("text/")]
+    names = {s["id"]: s["name"] for s in load(CATALOG / "sources.json")}
+    archives = {}
+    for record in sorted((CATALOG / "works").rglob("*.json")):
+        for src in load(record)["sources"]:
+            if src.get("path") and src["path"].startswith("text/"):
+                url, ref, path = origin(src)
+                archives.setdefault((src["source_id"], url, ref), []).append((src, path))
     main = os.environ.get("STORE_BRANCH", "main")
     git("fetch", "-q", "--depth=1", "--filter=blob:none", "origin", f"refs/heads/{main}")
     tip = git("rev-parse", "FETCH_HEAD").strip()
     have = tree(tip, "text")
-    for archive in sorted({s["source_id"] for s in hosted}):
-        texts = [s for s in hosted if s["source_id"] == archive]
+    for (archive, url, ref), texts in sorted(archives.items(), key=lambda item: item[0]):
         with tempfile.TemporaryDirectory(prefix="archive-") as folder:
-            url = os.environ.get("STORE_ARCHIVE", archives[archive]["repository"])
             git("init", "-q", "--bare", folder)
             git("remote", "add", "origin", url, cwd=folder)
-            git("fetch", "-q", "--depth=1", "--filter=blob:none", "origin",
-                f"refs/tags/v{archives[archive]['version']}", cwd=folder)
-            blobs = tree("FETCH_HEAD", "data", folder)
+            commit = ref if re.fullmatch(r"[0-9a-f]{40}", ref) else f"refs/tags/{ref}"
+            git("fetch", "-q", "--depth=1", "--filter=blob:none", "origin", commit, cwd=folder)
+            there = tree("FETCH_HEAD", cwd=folder)
             todo = []
-            for src in sorted(texts, key=lambda s: s["path"]):
-                blob = blobs.get(src["upstream_url"].split(f"/v{src['upstream_version']}/", 1)[1])
-                if not blob:
+            for src, path in sorted(texts, key=lambda t: t[0]["path"]):
+                parts = src.get("parts")
+                blobs = [there.get(f"{path}/{part}") for part in parts] if parts else [there.get(path)]
+                if None in blobs:
                     sys.exit(f"not in the archive: {src['upstream_id']}")
-                if have.get(src["path"]) != blob:
-                    todo.append((blob, src))
-            print(f"{archive}: {len(texts)} texts in the catalog, {len(todo)} to copy", flush=True)
+                if [have.get(path) for path in places(src)] != blobs:
+                    todo.append((blobs, src))
+            print(f"{url}: {len(texts)} editions in the catalog, {len(todo)} to copy", flush=True)
             batches = list(groups(todo, BATCH))
             for number, batch in enumerate(batches, 1):
                 receive(batch, folder)
                 check_blobs(batch, folder)
-                shared = {"GIT_INDEX_FILE": f"{folder}/store.index",
-                          "GIT_ALTERNATE_OBJECT_DIRECTORIES": f"{folder}/objects"}
-                git("read-tree", tip, **shared)
-                git("update-index", "--index-info", **shared,
-                    stdin="".join(f"100644 {blob}\t{src['path']}\n" for blob, src in batch))
-                new = git("write-tree", "--missing-ok", **shared).strip()
-                years = " to ".join(dict.fromkeys(b[1]["path"].split("/")[2] for b in (batch[0], batch[-1])))
+                # The folders and the commit are written without looking at the archive: git would not
+                # store a folder that the archive has too, and the archive is deleted afterwards.
+                index = {"GIT_INDEX_FILE": f"{folder}/store.index"}
+                git("read-tree", tip, **index)
+                git("update-index", "--index-info", **index,
+                    stdin="".join(f"100644 {blob}\t{path}\n" for blobs, src in batch
+                                  for blob, path in zip(blobs, places(src))))
+                new = git("write-tree", "--missing-ok", **index).strip()
                 tip = git("-c", "user.name=github-actions[bot]",
                           "-c", "user.email=41898282+github-actions[bot]@users.noreply.github.com",
                           "commit-tree", new, "-p", tip, "-m",
-                          f"v{VERSION}: texts of authors who died {years} AH ({number} of {len(batches)})",
-                          **shared).strip()
+                          f"v{VERSION}: texts from {names[archive]}, {url.rsplit('/', 1)[1]} "
+                          f"({number} of {len(batches)})").strip()
+                archive_too = {**os.environ, "GIT_ALTERNATE_OBJECT_DIRECTORIES": f"{folder}/objects"}
                 for attempt in range(1, 4):
                     # The texts arrive compressed; searching for better compression would take hours.
                     push = subprocess.run(["git", "-c", "pack.window=0", "push", "-q", "origin",
-                                           f"{tip}:refs/heads/{main}"], cwd=ROOT, env={**os.environ, **shared},
+                                           f"{tip}:refs/heads/{main}"], cwd=ROOT, env=archive_too,
                                           text=True, capture_output=True)
                     if push.returncode == 0:
                         break
@@ -156,12 +185,12 @@ def store():
                     time.sleep(20 * attempt)
                 else:
                     sys.exit("push failed three times")
-                print(f"{number}/{len(batches)}: {len(batch)} texts, {years} AH", flush=True)
+                print(f"{number}/{len(batches)}: {len(batch)} editions", flush=True)
             stored = tree(tip, "text")
-            missing = [s["path"] for s in texts if stored.get(s["path"]) is None]
+            missing = [path for src, _ in texts for path in places(src) if path not in stored]
             if missing:
-                sys.exit(f"{len(missing)} texts are missing, first: {missing[0]}")
-            print(f"{archive}: all {len(texts)} texts are in the repository")
+                sys.exit(f"{len(missing)} files are missing, first: {missing[0]}")
+            print(f"{url}: all {len(texts)} editions are in the repository", flush=True)
 
 
 def validate():
@@ -196,7 +225,7 @@ def validate():
                     errors.append(f"{path.name}: checksum mismatch for {src['path']}")
                 if not src.get("checksum_sha256") or not src.get("size_bytes"):
                     errors.append(f"{path.name}: hosted file without size and checksum")
-                paths.append(src["path"])
+                paths += places(src)
                 if src["redistribution"] is not True:
                     errors.append(f"{path.name}: hosted file without redistribution permission")
         available = {s["language"] for s in work["sources"]}

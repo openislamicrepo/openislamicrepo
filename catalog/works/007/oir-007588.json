@@ -1,0 +1,50 @@
+{
+  "id": "oir-007588",
+  "slug": "1176-shah-wali-allah-dihlawi-arbaun",
+  "title": {
+    "canonical": "Forty Hadith of Shah Waliullah",
+    "ar": "الأربعون للدهلوي",
+    "tr": "Kırk Hadis (Dihlevî)",
+    "en": "Forty Hadith of Shah Waliullah Dehlawi"
+  },
+  "author": {
+    "canonical": "Shah Waliullah al-Dehlawi",
+    "ar": "شاه ولي الله الدهلوي",
+    "tr": "Şah Veliyyullah Dihlevî"
+  },
+  "aliases": [],
+  "author_death_hijri": 1176,
+  "author_death_ce": 1762,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "ar",
+  "languages": [
+    "ar"
+  ],
+  "relations": [],
+  "sources": [
+    {
+      "source_id": "hadith-api",
+      "role": "primary",
+      "upstream_id": "ara-dehlawi",
+      "upstream_version": "df57907",
+      "upstream_url": "https://github.com/fawazahmed0/hadith-api/blob/df57907be35291c91ad6a6691180e22ca9920784/editions/ara-dehlawi.min.json",
+      "type": "text",
+      "format": "hadith-json",
+      "language": "ar",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/hadith-api/ara-dehlawi.min.json",
+      "external_url": "https://raw.githubusercontent.com/fawazahmed0/hadith-api/df57907be35291c91ad6a6691180e22ca9920784/editions/ara-dehlawi.min.json",
+      "size_bytes": 7183,
+      "checksum_sha256": "bc35704d867a588b23e517d3346ab8a1ee1fbd13af4c513e88be0979c9e30808",
+      "fetched_at": "2026-12-27",
+      "license": "Unlicense, as stated by the repository",
+      "commercial_use": "unknown",
+      "redistribution": true
+    }
+  ]
+}

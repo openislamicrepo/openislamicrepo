@@ -24,6 +24,78 @@
     "notes": "Licence as stated on the Zenodo record of release 2025.1.9: https://zenodo.org/records/17767721"
   },
   {
+    "id": "quran-json",
+    "name": "Quran JSON",
+    "url": "https://github.com/risan/quran-json",
+    "repository": "https://github.com/risan/quran-json",
+    "version": "73a9326",
+    "content_type": "text",
+    "license": "CC-BY-SA-4.0",
+    "license_status": "per_item",
+    "status": "active",
+    "notes": "The Arabic text only. Each script keeps the terms of its own origin, given in the record: Tanzil Project or DigitalKhatt. Scripts from Quranpedia.net are not hosted, because its licence asks for copies to be kept up to date."
+  },
+  {
+    "id": "hadith-api",
+    "name": "Hadith API",
+    "url": "https://github.com/fawazahmed0/hadith-api",
+    "repository": "https://github.com/fawazahmed0/hadith-api",
+    "version": "df57907",
+    "content_type": "text",
+    "license": "Unlicense",
+    "license_status": "per_item",
+    "status": "active",
+    "notes": "The Arabic text of classical collections only. Licence as stated by the repository; it does not cover the rights of modern translators, so the translations are not hosted here."
+  },
+  {
+    "id": "open-hadith-data",
+    "name": "Open Hadith Data",
+    "url": "https://github.com/mhashim6/Open-Hadith-Data",
+    "repository": "https://github.com/mhashim6/Open-Hadith-Data",
+    "version": "1515f6c",
+    "content_type": "text",
+    "license": "ODbL-1.0",
+    "license_status": "verified",
+    "status": "active",
+    "notes": "Licence as given in the LICENSE file of the repository."
+  },
+  {
+    "id": "tafsir-api",
+    "name": "Tafsir API",
+    "url": "https://github.com/spa5k/tafsir_api",
+    "repository": "https://github.com/spa5k/tafsir_api",
+    "version": "311a038",
+    "content_type": "text",
+    "license": "MIT",
+    "license_status": "per_item",
+    "status": "active",
+    "notes": "Arabic commentaries of authors who died before 1375 AH only. Licence as stated by the repository; it does not cover the rights of modern authors and translators, so their texts are not hosted here."
+  },
+  {
+    "id": "corpus-coranicum",
+    "name": "Corpus Coranicum",
+    "url": "https://corpuscoranicum.de",
+    "repository": "https://github.com/telota/corpus-coranicum-tei",
+    "version": "57cb2b7",
+    "content_type": "text",
+    "license": "CC-BY-SA-4.0",
+    "license_status": "verified",
+    "status": "active",
+    "notes": "Berlin-Brandenburg Academy of Sciences and Humanities. The file of the Cairo edition is not hosted, because it carries modern translations."
+  },
+  {
+    "id": "openarabicpe",
+    "name": "Open Arabic Periodical Editions",
+    "url": "https://openarabicpe.github.io",
+    "repository": "https://github.com/OpenArabicPE",
+    "version": null,
+    "content_type": "text",
+    "license": "CC-BY-SA-4.0",
+    "license_status": "verified",
+    "status": "active",
+    "notes": "One repository for each periodical; every record gives its commit."
+  },
+  {
     "id": "shamela",
     "name": "al-Maktaba al-Shamela",
     "url": "https://shamela.ws",

@@ -2,11 +2,11 @@
 
 An open archive of Islamic scholarly works, with a catalog that connects them across the archives that hold them. One work, one permanent ID, every known edition: machine-readable text, printed PDF or manuscript scan.
 
-**v0.0.2** holds 7,587 works in 12,090 editions, all in full text, from [OpenITI](https://openiti.org) release 2025.1.9. Every file is stored in this repository and has a size and a SHA-256 checksum.
+**v0.0.3** holds 7,592 works in 12,166 editions, all in full text. Most come from [OpenITI](https://openiti.org) release 2025.1.9; 76 editions come from six other open archives, listed under [Sources](#sources). Every edition is stored in this repository and has a size and a SHA-256 checksum.
 
-Works whose authors died after 1374 AH (1955 CE) are not included, because they may still be under copyright.
+Works whose authors died after 1374 AH (1955 CE) are included only when their own publisher released them under an open licence. Modern translations and commentaries of unclear copyright are not included.
 
-This is an independent project. It is not affiliated with OpenITI or any other archive listed here.
+This is an independent project. It is not affiliated with any archive listed here.
 
 ## Get the data
 
@@ -36,6 +36,7 @@ catalog/
   schema/                        JSON Schemas for both
 text/
   openiti/0256/...               full texts, a folder for each year of death (AH)
+  tafsir-api/  hadith-api/ ...   texts of the other archives, a folder for each
   structured/                    parsed datasets: json, jsonl, xml, csv
 media/
   pdf/  images/  audio/  video/
@@ -46,7 +47,7 @@ media/
 
 Texts keep the file names of their archive, so they can be cited and compared. `text/works/` holds second copies of 116 texts at their v0.0.1 addresses; use the `path` in the catalog instead. `text/structured/` and `media/` are ready but hold no files yet.
 
-The texts take about 21 GB. To work on the catalog without downloading them:
+The texts take about 23 GB. To work on the catalog without downloading them:
 
 ```text
 git clone --filter=blob:none --sparse https://github.com/openislamicrepo/openislamicrepo
@@ -79,11 +80,12 @@ Each entry in `sources` keeps the upstream ID, version and URL unchanged, and st
 | `edition_note` | The archive's own description of the edition, as written there |
 | `uncorrected_ocr` | `true` when the text was read by software and not corrected |
 | `path`, `external_url` | Where the file is in this repository, and its address at the archive |
-| `size_bytes`, `checksum_sha256` | For checking a download |
+| `parts` | File names, in order, when the edition is in several files; `path` and `external_url` are then their folder |
+| `size_bytes`, `checksum_sha256` | For checking a download. For an edition in several files they cover all of them, joined with the three bytes `0A 1E 0A` between one file and the next |
 | `license` | Licence of that edition |
 | `commercial_use`, `redistribution` | `true`, `false` or `"unknown"` |
 
-Most records were generated from the metadata of OpenITI. Their Latin names follow its spelling, and the category is an estimate; `other` means that none could be assigned. Corrections are welcome.
+Most records were generated from the metadata of OpenITI. Their Latin names follow its spelling, and the category is an estimate; `other` means that none could be assigned. A `slug` that starts with `0000` belongs to a work without a single author of known date. Corrections are welcome.
 
 An archive may attribute a work to an author whose authorship scholars dispute. The catalog follows the upstream attribution and takes no position.
 
@@ -92,6 +94,12 @@ An archive may attribute a work to an author whose authorship scholars dispute. 
 | ID | Archive | Status | Licence |
 | :--- | :--- | :--- | :--- |
 | `openiti` | [Open Islamicate Texts Initiative](https://openiti.org) | Active | CC BY-NC-SA 4.0 |
+| `tafsir-api` | [Tafsir API](https://github.com/spa5k/tafsir_api), Arabic commentaries of authors who died before 1375 AH | Active | MIT, as stated by the repository |
+| `open-hadith-data` | [Open Hadith Data](https://github.com/mhashim6/Open-Hadith-Data) | Active | ODbL 1.0 |
+| `hadith-api` | [Hadith API](https://github.com/fawazahmed0/hadith-api), Arabic texts | Active | Unlicense, as stated by the repository |
+| `quran-json` | [Quran JSON](https://github.com/risan/quran-json), Arabic texts of the [Tanzil Project](https://tanzil.net) and [DigitalKhatt](https://digitalkhatt.org) | Active | CC BY 3.0, verbatim copies only (Tanzil); MIT (DigitalKhatt) |
+| `openarabicpe` | [Open Arabic Periodical Editions](https://openarabicpe.github.io) | Active | CC BY-SA 4.0 |
+| `corpus-coranicum` | [Corpus Coranicum](https://corpuscoranicum.de), Berlin-Brandenburg Academy of Sciences and Humanities | Active | CC BY-SA 4.0 |
 | `shamela` | [al-Maktaba al-Shamela](https://shamela.ws) | Planned | Not verified |
 | `isam` | [İSAM](https://isam.org.tr) | Planned | Not verified |
 | `almoheet` | [Al-Moheet Library](https://almoheetlibrary.com) | Planned | Not verified |
@@ -118,4 +126,6 @@ python .github/scripts/catalog.py validate
 
 The catalog records and schemas are released under [CC BY 4.0](LICENSE).
 
-**The works themselves are not covered by that licence.** Each edition keeps the terms given in its own `license` field. All files now in `text/` come from OpenITI under CC BY-NC-SA 4.0: they may not be used commercially, and adaptations must be shared under the same licence.
+**The works themselves are not covered by that licence.** Each edition keeps the terms given in its own `license` field. The files in `text/openiti/` and `text/works/` are under CC BY-NC-SA 4.0: they may not be used commercially, and adaptations must be shared under the same licence. The Quran texts of the Tanzil Project may be copied only without any change, with credit and a link to [tanzil.net](https://tanzil.net).
+
+If you hold the rights to a text here and object to it, write to info@openislamicrepo.com.
