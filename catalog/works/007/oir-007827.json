@@ -1,0 +1,50 @@
+{
+  "id": "oir-007827",
+  "slug": "1301-jayhun-yazdi-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "fa": "دیوان اشعار",
+    "tr": "Dîvân"
+  },
+  "author": {
+    "canonical": "Jayhun Yazdi",
+    "fa": "جیحون یزدی",
+    "tr": "Ceyhûn-ı Yezdî"
+  },
+  "aliases": [],
+  "author_death_hijri": 1301,
+  "author_death_ce": 1884,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "jeyhoon",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/jeyhoon",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/jeyhoon",
+      "external_url": null,
+      "size_bytes": 654789,
+      "checksum_sha256": "3dad7a5bf8fde108a333e282e13cd643e2dad2157a8fe9130e966910f5abf1eb",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

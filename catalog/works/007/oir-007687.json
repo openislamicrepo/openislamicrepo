@@ -1,0 +1,50 @@
+{
+  "id": "oir-007687",
+  "slug": "0654-najm-din-razi-daya-mirsad-al-ibad",
+  "title": {
+    "canonical": "Mirsad al-Ibad",
+    "fa": "مرصاد العباد من المبدأ الی المعاد",
+    "tr": "Mirsâdü'l-ibâd"
+  },
+  "author": {
+    "canonical": "Najm al-Din Razi Daya",
+    "fa": "نجم‌الدین رازی",
+    "tr": "Necmeddîn-i Dâye"
+  },
+  "aliases": [],
+  "author_death_hijri": 654,
+  "author_death_ce": 1256,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tasawwuf",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "daye/mersadolebad",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/daye/mersadolebad",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/daye-mersadolebad",
+      "external_url": null,
+      "size_bytes": 839325,
+      "checksum_sha256": "1771085a40cfeec14efad8e70087f4e8d53e0e3dac785ad08f2fc057616fc9f0",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

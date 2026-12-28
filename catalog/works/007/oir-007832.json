@@ -1,0 +1,50 @@
+{
+  "id": "oir-007832",
+  "slug": "1316-naim-frashiri-takhayyulat",
+  "title": {
+    "canonical": "Takhayyulat",
+    "fa": "دیوان تخیلات",
+    "tr": "Tahayyülât"
+  },
+  "author": {
+    "canonical": "Naim Frashiri",
+    "fa": "نعیم فراشری",
+    "tr": "Naim Fraşeri"
+  },
+  "aliases": [],
+  "author_death_hijri": 1316,
+  "author_death_ce": 1898,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "frasheri/takhayyolat",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/frasheri/takhayyolat",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/frasheri-takhayyolat",
+      "external_url": null,
+      "size_bytes": 53362,
+      "checksum_sha256": "bfe0e152766b09193a13e2d140747a74c56671c6a131322dd35de198195cadb7",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "oir-007743",
+  "slug": "0875-husam-khusfi-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "fa": "دیوان اشعار",
+    "tr": "Dîvân"
+  },
+  "author": {
+    "canonical": "Ibn Husam Khusfi",
+    "fa": "ابن حسام خوسفی",
+    "tr": "İbn Hüsâm-ı Hûsfî"
+  },
+  "aliases": [],
+  "author_death_hijri": 875,
+  "author_death_ce": 1471,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "ebnehesam",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/ebnehesam",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/ebnehesam",
+      "external_url": null,
+      "size_bytes": 222971,
+      "checksum_sha256": "8821f17648c3b04dbfecda171543c40aac78f72ea444a86efc2f0e887a1cd2bb",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

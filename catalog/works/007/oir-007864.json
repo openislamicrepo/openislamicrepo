@@ -1,0 +1,50 @@
+{
+  "id": "oir-007864",
+  "slug": "1371-malik-shuara-bahar-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "fa": "دیوان اشعار",
+    "tr": "Dîvân"
+  },
+  "author": {
+    "canonical": "Malik al-Shuara Bahar",
+    "fa": "ملک‌الشعرا بهار",
+    "tr": "Melikü'ş-şuarâ Bahâr"
+  },
+  "aliases": [],
+  "author_death_hijri": 1371,
+  "author_death_ce": 1952,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "bahar",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/bahar",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/bahar",
+      "external_url": null,
+      "size_bytes": 2306298,
+      "checksum_sha256": "e8f1f5604cb2c7128d1d1076c4c87c5d70c5524f26cb834e57c445b627c91cc7",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

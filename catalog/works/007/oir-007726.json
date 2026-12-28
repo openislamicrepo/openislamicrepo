@@ -1,0 +1,50 @@
+{
+  "id": "oir-007726",
+  "slug": "0790-nasir-bukharai-hidayat-nama",
+  "title": {
+    "canonical": "Hidayat Nama",
+    "fa": "مثنوی هدایت‌نامه",
+    "tr": "Hidâyetnâme"
+  },
+  "author": {
+    "canonical": "Nasir Bukharai",
+    "fa": "ناصر بخارایی",
+    "tr": "Nâsır-ı Buhârâî"
+  },
+  "aliases": [],
+  "author_death_hijri": 790,
+  "author_death_ce": 1388,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "naser/hedayatname",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/naser/hedayatname",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/naser-hedayatname",
+      "external_url": null,
+      "size_bytes": 57814,
+      "checksum_sha256": "0fc44c4fa3bcbf4300c386c719462a1ac368cf36ab73af9cb4e182d9522daf06",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

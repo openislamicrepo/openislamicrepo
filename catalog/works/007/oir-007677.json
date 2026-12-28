@@ -1,0 +1,50 @@
+{
+  "id": "oir-007677",
+  "slug": "0609-athir-din-akhsikati-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "fa": "دیوان اشعار",
+    "tr": "Dîvân"
+  },
+  "author": {
+    "canonical": "Athir al-Din Akhsikati",
+    "fa": "اثیر اخسیکتی",
+    "tr": "Esîrüddîn-i Ahsîketî"
+  },
+  "aliases": [],
+  "author_death_hijri": 609,
+  "author_death_ce": 1212,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "akhsikati",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/akhsikati",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/akhsikati",
+      "external_url": null,
+      "size_bytes": 758643,
+      "checksum_sha256": "87580262b44f3420d85230b06a59351abb1dd803ae86656afd12c3e38657010e",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

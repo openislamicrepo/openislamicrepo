@@ -25,11 +25,11 @@
   "relations": [],
   "sources": [
     {
-      "source_id": "openiti",
+      "source_id": "ganjoor",
       "role": "primary",
-      "upstream_id": "0618FaridDinCattar.MantiqTayr.PDL00037-per1",
-      "upstream_version": "2025.1.9",
-      "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0618FaridDinCattar/0618FaridDinCattar.MantiqTayr/0618FaridDinCattar.MantiqTayr.PDL00037-per1",
+      "upstream_id": "attar/manteghotteyr",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/attar/manteghotteyr",
       "type": "text",
       "format": "mARkdown",
       "language": "fa",
@@ -37,15 +37,14 @@
       "publisher": null,
       "publication_year": null,
       "volumes": null,
-      "path": "text/openiti/0618/0618FaridDinCattar.MantiqTayr.PDL00037-per1",
-      "external_url": "https://raw.githubusercontent.com/OpenITI/RELEASE/v2025.1.9/data/0618FaridDinCattar/0618FaridDinCattar.MantiqTayr/0618FaridDinCattar.MantiqTayr.PDL00037-per1",
-      "size_bytes": 570782,
-      "checksum_sha256": "4c71c0b7a73232049457dacc071490833b7418688fc0c217a6988be4a7a3c895",
-      "fetched_at": "2026-12-27",
+      "path": "text/ganjoor/attar-manteghotteyr",
+      "external_url": null,
+      "size_bytes": 497945,
+      "checksum_sha256": "e1f2f17a99da1cb0c18b4830b1ff5d39eb10478adb5cfb4729275810a6a56a70",
+      "fetched_at": "2026-12-28",
       "license": "CC-BY-NC-SA-4.0",
       "commercial_use": false,
-      "redistribution": true,
-      "edition_note": "https://ganjoor.net/attar/ma/"
+      "redistribution": true
     }
   ]
 }

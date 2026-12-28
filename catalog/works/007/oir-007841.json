@@ -1,0 +1,50 @@
+{
+  "id": "oir-007841",
+  "slug": "1322-ghubar-hamadani-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "fa": "دیوان اشعار",
+    "tr": "Dîvân"
+  },
+  "author": {
+    "canonical": "Ghubar Hamadani",
+    "fa": "غبار همدانی",
+    "tr": "Gubâr-ı Hemedânî"
+  },
+  "aliases": [],
+  "author_death_hijri": 1322,
+  "author_death_ce": 1904,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "ghobar",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/ghobar",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/ghobar",
+      "external_url": null,
+      "size_bytes": 97594,
+      "checksum_sha256": "9a479aac281d1e22ff4693e4b3026964c198d4b070bfd8c138c779aaaa85a9c5",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

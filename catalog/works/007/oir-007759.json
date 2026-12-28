@@ -1,0 +1,50 @@
+{
+  "id": "oir-007759",
+  "slug": "0925-baba-fighani-shirazi-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "fa": "دیوان اشعار",
+    "tr": "Dîvân"
+  },
+  "author": {
+    "canonical": "Baba Fighani Shirazi",
+    "fa": "بابافغانی شیرازی",
+    "tr": "Baba Figānî-i Şîrâzî"
+  },
+  "aliases": [],
+  "author_death_hijri": 925,
+  "author_death_ce": 1519,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "faghani",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/faghani",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/faghani",
+      "external_url": null,
+      "size_bytes": 695629,
+      "checksum_sha256": "9dcd5c31f5b1f3ab92b1a13ff30fd32642f956efc7895d848aeb3e8519a3b5eb",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

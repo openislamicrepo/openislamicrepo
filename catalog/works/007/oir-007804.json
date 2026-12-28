@@ -1,0 +1,50 @@
+{
+  "id": "oir-007804",
+  "slug": "1212-nur-ali-shah-isfahani-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "fa": "دیوان اشعار",
+    "tr": "Dîvân"
+  },
+  "author": {
+    "canonical": "Nur Ali Shah Isfahani",
+    "fa": "نورعلیشاه",
+    "tr": "Nûr Ali Şah"
+  },
+  "aliases": [],
+  "author_death_hijri": 1212,
+  "author_death_ce": 1797,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tasawwuf",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "noorali",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/noorali",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/noorali",
+      "external_url": null,
+      "size_bytes": 312530,
+      "checksum_sha256": "b6123f3bd073c71d18195da9a75d13a5136861baf81a6dd23a0686633dfe7e7e",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

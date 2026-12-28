@@ -1,0 +1,50 @@
+{
+  "id": "oir-007756",
+  "slug": "0912-asiri-lahiji-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "fa": "دیوان اشعار",
+    "tr": "Dîvân"
+  },
+  "author": {
+    "canonical": "Asiri Lahiji",
+    "fa": "اسیری لاهیجی",
+    "tr": "Esîrî-i Lâhîcî"
+  },
+  "aliases": [],
+  "author_death_hijri": 912,
+  "author_death_ce": 1506,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tasawwuf",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "asiri",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/asiri",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/asiri",
+      "external_url": null,
+      "size_bytes": 539394,
+      "checksum_sha256": "b2537be5b00f81c7271f2f28e95f75170a859fa70d82bc975308bfe8dd3841d0",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

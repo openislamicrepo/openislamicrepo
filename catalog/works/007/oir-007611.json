@@ -1,0 +1,50 @@
+{
+  "id": "oir-007611",
+  "slug": "0350-abu-husayn-khariji-ashar",
+  "title": {
+    "canonical": "Ashar",
+    "fa": "اشعار",
+    "tr": "Şiirler"
+  },
+  "author": {
+    "canonical": "Abu al-Husayn Khariji",
+    "fa": "ابوالحسین خارجی",
+    "tr": "Ebü'l-Hüseyn-i Hâricî"
+  },
+  "aliases": [],
+  "author_death_hijri": 350,
+  "author_death_ce": 961,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "abolhoseyn",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/abolhoseyn",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/abolhoseyn",
+      "external_url": null,
+      "size_bytes": 568,
+      "checksum_sha256": "6fc26fda78a2f8360e8649c0fef699900bcab6b8d19fdd78e9c86dc9bd9a541c",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

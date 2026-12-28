@@ -1,0 +1,50 @@
+{
+  "id": "oir-007620",
+  "slug": "0369-daqiqi-tusi-ashar",
+  "title": {
+    "canonical": "Ashar",
+    "fa": "ابیات پراکنده",
+    "tr": "Şiirler"
+  },
+  "author": {
+    "canonical": "Daqiqi Tusi",
+    "fa": "دقیقی طوسی",
+    "tr": "Dakīkī-i Tûsî"
+  },
+  "aliases": [],
+  "author_death_hijri": 369,
+  "author_death_ce": 980,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "daghighi",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/daghighi",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/daghighi",
+      "external_url": null,
+      "size_bytes": 16109,
+      "checksum_sha256": "063d55308282e94325cf8e23da8a28e5f17b6fe3fb45e636f5caad29bdf5537c",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "id": "oir-007694",
+  "slug": "0672-nasir-din-tusi-maqala-dar-fadail-amir-al-muminin",
+  "title": {
+    "canonical": "Maqala dar Fadail Amir al-Muminin",
+    "fa": "مقاله در فضائل امیرالمؤمنین علی (ع)",
+    "tr": "Makāle der Fezâil-i Emîrü'l-mü'minîn"
+  },
+  "author": {
+    "canonical": "Nasir al-Din al-Tusi",
+    "ar": "نصير الدين الطوسي",
+    "fa": "خواجه نصیرالدین طوسی",
+    "tr": "Nasîrüddîn-i Tûsî"
+  },
+  "aliases": [],
+  "author_death_hijri": 672,
+  "author_death_ce": 1274,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "khajenasir/fazael",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/khajenasir/fazael",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/khajenasir-fazael",
+      "external_url": null,
+      "size_bytes": 13205,
+      "checksum_sha256": "ce161c087e0215965a01bce9295a96507f79cde77e7383463d0640db6360c362",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

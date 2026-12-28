@@ -1,0 +1,51 @@
+{
+  "id": "oir-007631",
+  "slug": "0481-abu-ismail-harawi-munajat-nama",
+  "title": {
+    "canonical": "Munajat Nama",
+    "fa": "مناجات نامه",
+    "tr": "Münâcâtnâme"
+  },
+  "author": {
+    "canonical": "Abu Ismail al-Harawi",
+    "ar": "أبو اسماعيل الهروي",
+    "fa": "خواجه عبدالله انصاری",
+    "tr": "Hâce Abdullah-ı Herevî"
+  },
+  "aliases": [],
+  "author_death_hijri": 481,
+  "author_death_ce": 1088,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tasawwuf",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "abdullah/monajat",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/abdullah/monajat",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/abdullah-monajat",
+      "external_url": null,
+      "size_bytes": 94297,
+      "checksum_sha256": "ed8a527fa31c354201e0897c161a1b2cb4b97fa4d6072d8ab7fa4efc667e9120",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

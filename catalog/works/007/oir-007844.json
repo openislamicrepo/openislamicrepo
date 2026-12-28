@@ -1,0 +1,50 @@
+{
+  "id": "oir-007844",
+  "slug": "1322-umman-samani-ganjinat-al-asrar",
+  "title": {
+    "canonical": "Ganjinat al-Asrar",
+    "fa": "گنجینة الاسرار",
+    "tr": "Gencînetü'l-esrâr"
+  },
+  "author": {
+    "canonical": "Umman Samani",
+    "fa": "عمان سامانی",
+    "tr": "Ummân-ı Sâmânî"
+  },
+  "aliases": [],
+  "author_death_hijri": 1322,
+  "author_death_ce": 1904,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "omman/ganjinatolasrar",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/omman/ganjinatolasrar",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/omman-ganjinatolasrar",
+      "external_url": null,
+      "size_bytes": 111069,
+      "checksum_sha256": "a49cf29e73cbb742fab8576706c8c04fc987d170e800c81102f7d43697fbdde5",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

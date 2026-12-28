@@ -1,0 +1,50 @@
+{
+  "id": "oir-007795",
+  "slug": "1112-muhammad-tahir-wahid-qazwini-shahr-ashub-kuchak",
+  "title": {
+    "canonical": "Shahr Ashub Kuchak",
+    "fa": "شهرآشوب کوچک",
+    "tr": "Küçük Şehrâşûb"
+  },
+  "author": {
+    "canonical": "Muhammad Tahir Wahid Qazwini",
+    "fa": "محمد طاهر وحيد قزويني",
+    "tr": "Vahîd-i Kazvînî"
+  },
+  "aliases": [],
+  "author_death_hijri": 1112,
+  "author_death_ce": 1700,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "vahid/shahrashoob2",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/vahid/shahrashoob2",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/vahid-shahrashoob2",
+      "external_url": null,
+      "size_bytes": 51911,
+      "checksum_sha256": "3973a71c6c189fd506d04cd539a8d066521121121db0a6b4a933aade22ba03e8",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

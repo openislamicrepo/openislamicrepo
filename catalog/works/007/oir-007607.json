@@ -1,0 +1,50 @@
+{
+  "id": "oir-007607",
+  "slug": "0326-jahza-barmaki-ashar",
+  "title": {
+    "canonical": "Ashar",
+    "fa": "اشعار",
+    "tr": "Şiirler"
+  },
+  "author": {
+    "canonical": "Jahza al-Barmaki",
+    "fa": "احمد برمکی",
+    "tr": "Cahza-i Bermekî"
+  },
+  "aliases": [],
+  "author_death_hijri": 326,
+  "author_death_ce": 938,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "barmaki",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/barmaki",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/barmaki",
+      "external_url": null,
+      "size_bytes": 559,
+      "checksum_sha256": "1bd312292a9194cc2d4c4da833f9f1f6e1633337980b0a9708a992e98e9f8ceb",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

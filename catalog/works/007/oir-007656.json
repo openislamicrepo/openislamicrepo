@@ -1,0 +1,50 @@
+{
+  "id": "oir-007656",
+  "slug": "0547-qutb-din-abbadi-marwazi-manaqib-al-sufiyya",
+  "title": {
+    "canonical": "Manaqib al-Sufiyya",
+    "fa": "مناقب الصوفیه",
+    "tr": "Menâkıbü's-sûfiyye"
+  },
+  "author": {
+    "canonical": "Qutb al-Din Abbadi Marwazi",
+    "fa": "عبادی مروزی",
+    "tr": "Kutbüddîn-i Abbâdî-i Mervezî"
+  },
+  "aliases": [],
+  "author_death_hijri": 547,
+  "author_death_ce": 1152,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tasawwuf",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "abbadi/managheb-o-sufieh",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/abbadi/managheb-o-sufieh",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/abbadi-managheb-o-sufieh",
+      "external_url": null,
+      "size_bytes": 168551,
+      "checksum_sha256": "68f8681510999ce413855612911006cb11cec22321b395ac0b2ccc1728cf773d",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "id": "oir-007693",
+  "slug": "0672-nasir-din-tusi-risala-tawalla-wa-tabarra",
+  "title": {
+    "canonical": "Risala Tawalla wa Tabarra",
+    "fa": "رساله در تولّا و تبرّا",
+    "tr": "Risâle-i Tevellâ vü Teberrâ"
+  },
+  "author": {
+    "canonical": "Nasir al-Din al-Tusi",
+    "ar": "نصير الدين الطوسي",
+    "fa": "خواجه نصیرالدین طوسی",
+    "tr": "Nasîrüddîn-i Tûsî"
+  },
+  "aliases": [],
+  "author_death_hijri": 672,
+  "author_death_ce": 1274,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "khajenasir/tavalla",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/khajenasir/tavalla",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/khajenasir-tavalla",
+      "external_url": null,
+      "size_bytes": 18098,
+      "checksum_sha256": "030723fc71f7cfe56e728f202e2aaea992cba47b3aa3b4efab4de028f4096bee",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

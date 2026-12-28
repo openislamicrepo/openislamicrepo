@@ -1,0 +1,50 @@
+{
+  "id": "oir-007782",
+  "slug": "1059-asir-shahristani-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "fa": "دیوان اشعار",
+    "tr": "Dîvân"
+  },
+  "author": {
+    "canonical": "Asir Shahristani",
+    "fa": "اسیر شهرستانی",
+    "tr": "Esîr-i Şehristânî"
+  },
+  "aliases": [],
+  "author_death_hijri": 1059,
+  "author_death_ce": 1649,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "shahrestani",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/shahrestani",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/shahrestani",
+      "external_url": null,
+      "size_bytes": 774688,
+      "checksum_sha256": "14fd73ff39bead22ec910862c177a543b068bf907ed676964e16a06c45796a2a",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

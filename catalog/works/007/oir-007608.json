@@ -1,0 +1,50 @@
+{
+  "id": "oir-007608",
+  "slug": "0330-tukhari-ashar",
+  "title": {
+    "canonical": "Ashar",
+    "fa": "اشعار",
+    "tr": "Şiirler"
+  },
+  "author": {
+    "canonical": "Tukhari",
+    "fa": "طخاری",
+    "tr": "Tuhârî"
+  },
+  "aliases": [],
+  "author_death_hijri": 330,
+  "author_death_ce": 942,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "tokhari",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/tokhari",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/tokhari",
+      "external_url": null,
+      "size_bytes": 634,
+      "checksum_sha256": "273dd23a819f0b1790ba2109d63111c3914ed9a4186abc6c0d365589427f52ac",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

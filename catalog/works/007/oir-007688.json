@@ -1,0 +1,50 @@
+{
+  "id": "oir-007688",
+  "slug": "0654-najm-din-razi-daya-risala-ishq-wa-aql",
+  "title": {
+    "canonical": "Risala Ishq wa Aql",
+    "fa": "رسالهٔ عشق و عقل (معیار الصدق فی مصداق العشق)",
+    "tr": "Risâle-i Aşk u Akl"
+  },
+  "author": {
+    "canonical": "Najm al-Din Razi Daya",
+    "fa": "نجم‌الدین رازی",
+    "tr": "Necmeddîn-i Dâye"
+  },
+  "aliases": [],
+  "author_death_hijri": 654,
+  "author_death_ce": 1256,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tasawwuf",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "daye/eshgh-o-aghl",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/daye/eshgh-o-aghl",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/daye-eshgh-o-aghl",
+      "external_url": null,
+      "size_bytes": 80353,
+      "checksum_sha256": "8dcb4682416c894bb802df8d37de2c276ad4f197b535d14da29e72a649352472",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

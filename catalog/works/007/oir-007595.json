@@ -1,0 +1,50 @@
+{
+  "id": "oir-007595",
+  "slug": "0250-mahmud-warraq-harawi-ashar",
+  "title": {
+    "canonical": "Ashar",
+    "fa": "اشعار",
+    "tr": "Şiirler"
+  },
+  "author": {
+    "canonical": "Mahmud Warraq Harawi",
+    "fa": "محمود وراق هروی",
+    "tr": "Mahmûd Verrâk-ı Herevî"
+  },
+  "aliases": [],
+  "author_death_hijri": 250,
+  "author_death_ce": 864,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "varragh",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/varragh",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/varragh",
+      "external_url": null,
+      "size_bytes": 661,
+      "checksum_sha256": "bd1d704286c2d264c65344e29381c6af2125bdef468e0fcff0eeeb6ecdb33a47",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

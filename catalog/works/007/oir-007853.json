@@ -1,0 +1,50 @@
+{
+  "id": "oir-007853",
+  "slug": "1332-abd-husayn-fanudi-guzida-yi-ashar",
+  "title": {
+    "canonical": "Guzida-yi Ashar",
+    "fa": "گزیدهٔ اشعار",
+    "tr": "Seçme Şiirler"
+  },
+  "author": {
+    "canonical": "Abd al-Husayn Fanudi",
+    "fa": "فنودی",
+    "tr": "Abdülhüseyn-i Fenûdî"
+  },
+  "aliases": [],
+  "author_death_hijri": 1332,
+  "author_death_ce": 1914,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "fanoodi",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/fanoodi",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/fanoodi",
+      "external_url": null,
+      "size_bytes": 26815,
+      "checksum_sha256": "d0521fc6e84f988afe2cb66bd9e8e530f05562518420c0b0b1e55e7dbddbc119",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

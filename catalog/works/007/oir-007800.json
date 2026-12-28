@@ -1,0 +1,50 @@
+{
+  "id": "oir-007800",
+  "slug": "1171-tabib-isfahani-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "fa": "دیوان اشعار",
+    "tr": "Dîvân"
+  },
+  "author": {
+    "canonical": "Tabib Isfahani",
+    "fa": "طبیب اصفهانی",
+    "tr": "Tabîb-i İsfahânî"
+  },
+  "aliases": [],
+  "author_death_hijri": 1171,
+  "author_death_ce": 1758,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "tabib",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/tabib",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/tabib",
+      "external_url": null,
+      "size_bytes": 234630,
+      "checksum_sha256": "468ed9b765cdac254eff590149e2ef6b38e187fe3fb1dc8aadcd6f376c60c1a6",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

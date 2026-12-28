@@ -1,0 +1,51 @@
+{
+  "id": "oir-007810",
+  "slug": "1242-diya-din-khalid-baghdadi-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "fa": "دیوان اشعار",
+    "tr": "Dîvân"
+  },
+  "author": {
+    "canonical": "Diya Din Khalid Baghdadi",
+    "ar": "خالد البغدادي",
+    "fa": "خالد نقشبندی",
+    "tr": "Mevlânâ Hâlid-i Bağdâdî"
+  },
+  "aliases": [],
+  "author_death_hijri": 1242,
+  "author_death_ce": 1827,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tasawwuf",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "khaled",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/khaled",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/khaled",
+      "external_url": null,
+      "size_bytes": 166951,
+      "checksum_sha256": "063f82e8c85059662af5c99f6183fd68dba5473f75b0955c332ea9fda9f072c0",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

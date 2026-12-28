@@ -1,0 +1,51 @@
+{
+  "id": "oir-007644",
+  "slug": "0505-abu-hamid-ghazali-pand-nama",
+  "title": {
+    "canonical": "Pand Nama",
+    "fa": "پندنامه",
+    "tr": "Pendnâme"
+  },
+  "author": {
+    "canonical": "Abu Hamid al-Ghazali",
+    "ar": "أبو حامد الغزالي",
+    "tr": "İmam Gazzâlî",
+    "fa": "امام محمد غزالی"
+  },
+  "aliases": [],
+  "author_death_hijri": 505,
+  "author_death_ce": 1111,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tasawwuf",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "ghazzali/pandname",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/ghazzali/pandname",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/ghazzali-pandname",
+      "external_url": null,
+      "size_bytes": 50166,
+      "checksum_sha256": "82ccdbf223022e6ba37551cf3799dc4732b4db841c9813f003b3401568937849",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

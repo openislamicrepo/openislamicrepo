@@ -1,0 +1,50 @@
+{
+  "id": "oir-007682",
+  "slug": "0625-siraj-din-qumri-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "fa": "دیوان اشعار",
+    "tr": "Dîvân"
+  },
+  "author": {
+    "canonical": "Siraj al-Din Qumri",
+    "fa": "سراج قمری",
+    "tr": "Sirâceddîn-i Kumrî"
+  },
+  "aliases": [],
+  "author_death_hijri": 625,
+  "author_death_ce": 1228,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "ghomri",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/ghomri",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/ghomri",
+      "external_url": null,
+      "size_bytes": 759093,
+      "checksum_sha256": "bdcc8f00acaf00664d16c1a2a827ce142ef281dd6d4bd7cc60977a2fd8f2c44d",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

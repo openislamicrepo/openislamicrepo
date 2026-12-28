@@ -1,0 +1,50 @@
+{
+  "id": "oir-007721",
+  "slug": "0769-yamin-faryumadi-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "fa": "دیوان اشعار",
+    "tr": "Dîvân"
+  },
+  "author": {
+    "canonical": "Ibn Yamin Faryumadi",
+    "fa": "ابن یمین فریومدی",
+    "tr": "İbn Yemîn-i Feryûmedî"
+  },
+  "aliases": [],
+  "author_death_hijri": 769,
+  "author_death_ce": 1368,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "ebneyamin",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/ebneyamin",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/ebneyamin",
+      "external_url": null,
+      "size_bytes": 1638028,
+      "checksum_sha256": "679a4e6bc87dbf75fcd9bde1eb528760d415b3d52d945b41f122e25a0187f618",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

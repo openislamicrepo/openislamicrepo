@@ -1,0 +1,50 @@
+{
+  "id": "oir-007831",
+  "slug": "1314-safai-jandaqi-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "fa": "دیوان اشعار",
+    "tr": "Dîvân"
+  },
+  "author": {
+    "canonical": "Safai Jandaqi",
+    "fa": "صفایی جندقی",
+    "tr": "Safâî-i Cendekī"
+  },
+  "aliases": [],
+  "author_death_hijri": 1314,
+  "author_death_ce": 1896,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "safayee",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/safayee",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/safayee",
+      "external_url": null,
+      "size_bytes": 923107,
+      "checksum_sha256": "044742a0ae1af44c61311a5fd6ac456d5f08fa12f72994b8176f6fcd295d34ee",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

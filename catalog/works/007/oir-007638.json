@@ -1,0 +1,51 @@
+{
+  "id": "oir-007638",
+  "slug": "0481-abu-ismail-harawi-munajat-pir-ansar",
+  "title": {
+    "canonical": "Munajat Pir Ansar",
+    "fa": "مناجات پیر انصار",
+    "tr": "Münâcât-ı Pîr-i Ensâr"
+  },
+  "author": {
+    "canonical": "Abu Ismail al-Harawi",
+    "ar": "أبو اسماعيل الهروي",
+    "fa": "خواجه عبدالله انصاری",
+    "tr": "Hâce Abdullah-ı Herevî"
+  },
+  "aliases": [],
+  "author_death_hijri": 481,
+  "author_death_ce": 1088,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tasawwuf",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "abdullah/ansar",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/abdullah/ansar",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/abdullah-ansar",
+      "external_url": null,
+      "size_bytes": 89838,
+      "checksum_sha256": "fcd77f76b13480262d2e048d03ed561fc98f7c7fd98b7dee9f1b9b6afa010a6c",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

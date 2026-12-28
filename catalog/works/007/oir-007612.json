@@ -1,0 +1,50 @@
+{
+  "id": "oir-007612",
+  "slug": "0351-sipihri-bukharai-ashar",
+  "title": {
+    "canonical": "Ashar",
+    "fa": "اشعار",
+    "tr": "Şiirler"
+  },
+  "author": {
+    "canonical": "Sipihri Bukharai",
+    "fa": "سپهری بخارایی",
+    "tr": "Sipihrî-i Buhârâî"
+  },
+  "aliases": [],
+  "author_death_hijri": 351,
+  "author_death_ce": 962,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "sepehri",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/sepehri",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/sepehri",
+      "external_url": null,
+      "size_bytes": 725,
+      "checksum_sha256": "d00cfcaa8dcf69aa44e5cc0767e6fe8f5a57b42a158ee417ff2476781d525854",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

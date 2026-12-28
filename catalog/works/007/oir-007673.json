@@ -1,0 +1,50 @@
+{
+  "id": "oir-007673",
+  "slug": "0586-mujir-din-baylaqani-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "fa": "دیوان اشعار",
+    "tr": "Dîvân"
+  },
+  "author": {
+    "canonical": "Mujir al-Din Baylaqani",
+    "fa": "مجیرالدین بیلقانی",
+    "tr": "Mücîrüddîn-i Beylekānî"
+  },
+  "aliases": [],
+  "author_death_hijri": 586,
+  "author_death_ce": 1190,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "beylaghani",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/beylaghani",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/beylaghani",
+      "external_url": null,
+      "size_bytes": 647575,
+      "checksum_sha256": "74603a0b5f90e0f45de0f6a07b093eae91189c804ea1a1715b141a6418fad581",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

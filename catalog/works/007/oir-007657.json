@@ -1,0 +1,50 @@
+{
+  "id": "oir-007657",
+  "slug": "0548-uthman-mukhtari-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "fa": "دیوان اشعار",
+    "tr": "Dîvân"
+  },
+  "author": {
+    "canonical": "Uthman Mukhtari",
+    "fa": "عثمان مختاری",
+    "tr": "Osmân-ı Muhtârî"
+  },
+  "aliases": [],
+  "author_death_hijri": 548,
+  "author_death_ce": 1153,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "mokhtari",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/mokhtari",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/mokhtari",
+      "external_url": null,
+      "size_bytes": 651329,
+      "checksum_sha256": "5fd9c052243ff8e81a95c491b20e558a0bf2d820cd55fa4ef68995bb2e872f6d",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

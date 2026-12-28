@@ -1,0 +1,50 @@
+{
+  "id": "oir-007742",
+  "slug": "0931-sufi-harawi-dah-nama",
+  "title": {
+    "canonical": "Dah Nama",
+    "fa": "ده نامه",
+    "tr": "Deh Nâme"
+  },
+  "author": {
+    "canonical": "al-Sufi al-Harawi",
+    "fa": "الصوفي الهروي",
+    "tr": "Sûfî Muhammed-i Herevî"
+  },
+  "aliases": [],
+  "author_death_hijri": 931,
+  "author_death_ce": 1525,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "soofi/10name",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/soofi/10name",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/soofi-10name",
+      "external_url": null,
+      "size_bytes": 39646,
+      "checksum_sha256": "98d91526799d2471887de3423cda449b44b7d7138da796d5e35765de2ca59ac5",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

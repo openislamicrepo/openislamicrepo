@@ -1,0 +1,51 @@
+{
+  "id": "oir-007671",
+  "slug": "0573-rashid-din-watwat-hadaiq-al-sihr",
+  "title": {
+    "canonical": "Hadaiq al-Sihr",
+    "fa": "حدائق‌السحر فی دقائق‌الشعر",
+    "tr": "Hadâiku's-sihr"
+  },
+  "author": {
+    "canonical": "Rashid al-Din al-Watwat",
+    "ar": "رشيد الدين الوطواط",
+    "fa": "رشیدالدین وطواط",
+    "tr": "Reşîdüddîn-i Vatvât"
+  },
+  "aliases": [],
+  "author_death_hijri": 573,
+  "author_death_ce": 1178,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "vatvat/hadayegh",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/vatvat/hadayegh",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/vatvat-hadayegh",
+      "external_url": null,
+      "size_bytes": 150966,
+      "checksum_sha256": "920f42cc1f6b92194bac6d57871499c01a2e45d06dcca20a8a3a3dd0fd539a38",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "oir-007755",
+  "slug": "0906-alishir-nawai-diwan-farsi",
+  "title": {
+    "canonical": "Diwan Farsi",
+    "fa": "دیوان اشعار فارسی",
+    "tr": "Farsça Dîvân"
+  },
+  "author": {
+    "canonical": "Alishir Nawai",
+    "fa": "امیرعلیشیر نوایی",
+    "tr": "Ali Şîr Nevâî"
+  },
+  "aliases": [],
+  "author_death_hijri": 906,
+  "author_death_ce": 1501,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "fani",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/fani",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/fani",
+      "external_url": null,
+      "size_bytes": 436986,
+      "checksum_sha256": "07e2c32e4d092321373a5167a18f9b98834b5b09a711403f35058830ad0bdd3e",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

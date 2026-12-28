@@ -1,0 +1,50 @@
+{
+  "id": "oir-007646",
+  "slug": "0510-iranshan-abi-khayr-kush-nama",
+  "title": {
+    "canonical": "Kush Nama",
+    "fa": "کوش‌نامه",
+    "tr": "Kûşnâme"
+  },
+  "author": {
+    "canonical": "Iranshan ibn Abi al-Khayr",
+    "fa": "ایرانشان ابن ابی الخیر",
+    "tr": "Îrânşân b. Ebi'l-Hayr"
+  },
+  "aliases": [],
+  "author_death_hijri": 510,
+  "author_death_ce": 1116,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "iranshan/koosh",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/iranshan/koosh",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/iranshan-koosh",
+      "external_url": null,
+      "size_bytes": 1048235,
+      "checksum_sha256": "4ccc40322835144dbb1ecb89290d39f66d0fb88c2e352de978fed9d93095cb0e",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "oir-007818",
+  "slug": "1251-abu-qasim-qaim-maqam-farahani-munshaat",
+  "title": {
+    "canonical": "Munshaat",
+    "fa": "منشآت",
+    "tr": "Münşeât"
+  },
+  "author": {
+    "canonical": "Abu al-Qasim Qaim Maqam Farahani",
+    "fa": "قائم مقام فراهانی",
+    "tr": "Kāimmakām-ı Ferâhânî"
+  },
+  "aliases": [],
+  "author_death_hijri": 1251,
+  "author_death_ce": 1835,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "ghaemmagham/monshaat",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/ghaemmagham/monshaat",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/ghaemmagham-monshaat",
+      "external_url": null,
+      "size_bytes": 863207,
+      "checksum_sha256": "1e4f04605b32d0d0d382809708d28a4b2fa6b34b4b2e7e433525a15c02731015",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

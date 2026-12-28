@@ -1,0 +1,50 @@
+{
+  "id": "oir-007768",
+  "slug": "0963-fuduli-baghdadi-diwan-farsi",
+  "title": {
+    "canonical": "Diwan Farsi",
+    "fa": "دیوان اشعار فارسی",
+    "tr": "Farsça Dîvân"
+  },
+  "author": {
+    "canonical": "Fuduli Baghdadi",
+    "fa": "فضولی بغدادی",
+    "tr": "Fuzûlî"
+  },
+  "aliases": [],
+  "author_death_hijri": 963,
+  "author_death_ce": 1556,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "fozooli",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/fozooli",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/fozooli",
+      "external_url": null,
+      "size_bytes": 721752,
+      "checksum_sha256": "fd36bff2ee0fb8075103ef9c8d8e2d1597aee9c673fccc2ffc58d090989da1ae",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

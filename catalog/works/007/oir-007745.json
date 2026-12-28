@@ -1,0 +1,50 @@
+{
+  "id": "oir-007745",
+  "slug": "0875-amir-shahi-sabzawari-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "fa": "دیوان اشعار",
+    "tr": "Dîvân"
+  },
+  "author": {
+    "canonical": "Amir Shahi Sabzawari",
+    "fa": "امیر شاهی سبزواری",
+    "tr": "Emîr Şâhî-i Sebzvârî"
+  },
+  "aliases": [],
+  "author_death_hijri": 875,
+  "author_death_ce": 1471,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "shahi",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/shahi",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/shahi",
+      "external_url": null,
+      "size_bytes": 136176,
+      "checksum_sha256": "4d923793e4f1f4649b77aa7a12ecf4af0c4a60d14fd940277d713c7b40444586",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

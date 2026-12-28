@@ -1,0 +1,50 @@
+{
+  "id": "oir-007661",
+  "slug": "0555-abd-wasi-jabali-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "fa": "گزیدهٔ اشعار",
+    "tr": "Dîvân"
+  },
+  "author": {
+    "canonical": "Abd al-Wasi Jabali",
+    "fa": "عبدالواسع جبلی",
+    "tr": "Abdülvâsi-i Cebelî"
+  },
+  "aliases": [],
+  "author_death_hijri": 555,
+  "author_death_ce": 1160,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "jabali",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/jabali",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/jabali",
+      "external_url": null,
+      "size_bytes": 42877,
+      "checksum_sha256": "095ab645c5f17d04ad21d1e1873d36574fbc56306a881f96d736ce890899b44d",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "oir-007736",
+  "slug": "0837-qasim-anwar-anis-al-arifin",
+  "title": {
+    "canonical": "Anis al-Arifin",
+    "fa": "انیس العارفین",
+    "tr": "Enîsü'l-ârifîn"
+  },
+  "author": {
+    "canonical": "Qasim Anwar",
+    "fa": "قاسم انوار",
+    "tr": "Kāsım-ı Envâr"
+  },
+  "aliases": [],
+  "author_death_hijri": 837,
+  "author_death_ce": 1434,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tasawwuf",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "ghasem/anis",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/ghasem/anis",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/ghasem-anis",
+      "external_url": null,
+      "size_bytes": 65215,
+      "checksum_sha256": "fada3461c70664499b4be51dbf44011b4983f0751293b56e5f156cc6fb024c97",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

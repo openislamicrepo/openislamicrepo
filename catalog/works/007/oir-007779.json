@@ -1,0 +1,50 @@
+{
+  "id": "oir-007779",
+  "slug": "1056-qudsi-mashhadi-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "fa": "دیوان اشعار",
+    "tr": "Dîvân"
+  },
+  "author": {
+    "canonical": "Qudsi Mashhadi",
+    "fa": "قدسی مشهدی",
+    "tr": "Kudsî-i Meşhedî"
+  },
+  "aliases": [],
+  "author_death_hijri": 1056,
+  "author_death_ce": 1646,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "ghodsi",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/ghodsi",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/ghodsi",
+      "external_url": null,
+      "size_bytes": 711001,
+      "checksum_sha256": "d0ed4caa5b238529d9fb7104e3218ac8510b5691a4f4604fa2016ffece6d6602",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

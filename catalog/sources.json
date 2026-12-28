@@ -24,6 +24,18 @@
     "notes": "Licence as stated on the Zenodo record of release 2025.1.9: https://zenodo.org/records/17767721"
   },
   {
+    "id": "ganjoor",
+    "name": "Ganjoor",
+    "url": "https://ganjoor.net",
+    "repository": "https://github.com/ganjoor/ganjoor-data",
+    "version": "2cdd834",
+    "content_type": "text",
+    "license": "CC-BY-NC-SA-4.0",
+    "license_status": "verified",
+    "status": "active",
+    "notes": "Persian poetry and prose of authors who died before 1375 AH only. Licence as given in the LICENSE file of the repository. Ganjoor keeps every poem in a file of its own; .github/scripts/ganjoor.py joins the poems of a book into one text. The wording is unchanged; summaries written by software are left out."
+  },
+  {
     "id": "quran-json",
     "name": "Quran JSON",
     "url": "https://github.com/risan/quran-json",

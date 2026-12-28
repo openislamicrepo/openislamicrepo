@@ -1,0 +1,50 @@
+{
+  "id": "oir-007613",
+  "slug": "0351-shakir-bukharai-ashar",
+  "title": {
+    "canonical": "Ashar",
+    "fa": "دیوان اشعار",
+    "tr": "Şiirler"
+  },
+  "author": {
+    "canonical": "Shakir Bukharai",
+    "fa": "شاکر بخارایی",
+    "tr": "Şâkir-i Buhârâî"
+  },
+  "aliases": [],
+  "author_death_hijri": 351,
+  "author_death_ce": 962,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "shaker",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/shaker",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/shaker",
+      "external_url": null,
+      "size_bytes": 5578,
+      "checksum_sha256": "452aa29b43b60af0b68d306911910e352ed11391911f7b3433e1b41b85b6b337",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

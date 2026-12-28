@@ -1,0 +1,50 @@
+{
+  "id": "oir-007725",
+  "slug": "0790-nasir-bukharai-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "fa": "دیوان اشعار",
+    "tr": "Dîvân"
+  },
+  "author": {
+    "canonical": "Nasir Bukharai",
+    "fa": "ناصر بخارایی",
+    "tr": "Nâsır-ı Buhârâî"
+  },
+  "aliases": [],
+  "author_death_hijri": 790,
+  "author_death_ce": 1388,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "naser",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/naser",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/naser",
+      "external_url": null,
+      "size_bytes": 975839,
+      "checksum_sha256": "bdc8eec3db7d3185f1b07aad9cb95cad82c6ba264dc0c1088937851ed924f8f7",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

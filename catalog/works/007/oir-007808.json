@@ -1,0 +1,50 @@
+{
+  "id": "oir-007808",
+  "slug": "1229-abd-karim-ishraq-birjandi-ashar",
+  "title": {
+    "canonical": "Ashar",
+    "fa": "غزلیات",
+    "tr": "Şiirler"
+  },
+  "author": {
+    "canonical": "Abd al-Karim Ishraq Birjandi",
+    "fa": "عبدالکریم اشراق بیرجندی",
+    "tr": "İşrâk-ı Bircendî"
+  },
+  "aliases": [],
+  "author_death_hijri": 1229,
+  "author_death_ce": 1814,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "eshraghb",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/eshraghb",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/eshraghb",
+      "external_url": null,
+      "size_bytes": 13578,
+      "checksum_sha256": "44549ad0c8aa925b078dd9194c940720bdc2d5c6463049618ffb4daa5e6e56b5",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

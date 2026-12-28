@@ -1,0 +1,50 @@
+{
+  "id": "oir-007798",
+  "slug": "1165-qassab-kashani-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "fa": "دیوان اشعار",
+    "tr": "Dîvân"
+  },
+  "author": {
+    "canonical": "Qassab Kashani",
+    "fa": "قصاب کاشانی",
+    "tr": "Kassâb-ı Kâşânî"
+  },
+  "aliases": [],
+  "author_death_hijri": 1165,
+  "author_death_ce": 1752,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "ghassab",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/ghassab",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/ghassab",
+      "external_url": null,
+      "size_bytes": 327984,
+      "checksum_sha256": "013d3af2c04bd3aab1664afe3716350ea3beee0fd045a0cfdda397422d6e6e77",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

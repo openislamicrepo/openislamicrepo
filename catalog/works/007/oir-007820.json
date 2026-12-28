@@ -1,0 +1,50 @@
+{
+  "id": "oir-007820",
+  "slug": "1276-yaghma-jandaqi-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "fa": "دیوان اشعار",
+    "tr": "Dîvân"
+  },
+  "author": {
+    "canonical": "Yaghma Jandaqi",
+    "fa": "یغمای جندقی",
+    "tr": "Yağmâ-yı Cendekī"
+  },
+  "aliases": [],
+  "author_death_hijri": 1276,
+  "author_death_ce": 1860,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "yaghma",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/yaghma",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/yaghma",
+      "external_url": null,
+      "size_bytes": 609697,
+      "checksum_sha256": "460ccac71071e4110974acc3825ef657dc1d268b4c4b3231240809875d4604ec",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

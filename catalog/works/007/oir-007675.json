@@ -1,0 +1,50 @@
+{
+  "id": "oir-007675",
+  "slug": "0598-zahir-faryabi-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "fa": "دیوان اشعار",
+    "tr": "Dîvân"
+  },
+  "author": {
+    "canonical": "Zahir Faryabi",
+    "fa": "ظهیر فاریابی",
+    "tr": "Zahîr-i Fâryâbî"
+  },
+  "aliases": [],
+  "author_death_hijri": 598,
+  "author_death_ce": 1202,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "zahir",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/zahir",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/zahir",
+      "external_url": null,
+      "size_bytes": 423652,
+      "checksum_sha256": "16d8951a6be5af7a3a099cf61b340bb368e11dc65f0a9c4b7e018028a6cac6bd",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

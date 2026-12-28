@@ -1,0 +1,50 @@
+{
+  "id": "oir-007729",
+  "slug": "0799-jalal-din-adud-yazdi-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "fa": "دیوان اشعار",
+    "tr": "Dîvân"
+  },
+  "author": {
+    "canonical": "Jalal al-Din Adud Yazdi",
+    "fa": "جلال عضد",
+    "tr": "Celâleddîn Adud-i Yezdî"
+  },
+  "aliases": [],
+  "author_death_hijri": 799,
+  "author_death_ce": 1397,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "jalal",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/jalal",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/jalal",
+      "external_url": null,
+      "size_bytes": 384393,
+      "checksum_sha256": "04c02967b6bee16acd35b28e40b2836c3cd66515d40fead4c9d4419bc8f511b6",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

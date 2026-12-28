@@ -1,0 +1,50 @@
+{
+  "id": "oir-007711",
+  "slug": "0720-mahmud-shabistari-maratib-al-arifin",
+  "title": {
+    "canonical": "Maratib al-Arifin",
+    "fa": "اشعار",
+    "tr": "Merâtibü'l-ârifîn"
+  },
+  "author": {
+    "canonical": "Mahmud Shabistari",
+    "fa": "محمود شبستري",
+    "tr": "Mahmûd-ı Şebüsterî"
+  },
+  "aliases": [],
+  "author_death_hijri": 720,
+  "author_death_ce": 1320,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tasawwuf",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "shabestari",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/shabestari",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/shabestari",
+      "external_url": null,
+      "size_bytes": 24764,
+      "checksum_sha256": "d1cb9c6628b86a2612eb25501663b714eb49f2902362a8b3d8181539864b54c5",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

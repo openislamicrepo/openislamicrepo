@@ -1,0 +1,51 @@
+{
+  "id": "oir-007664",
+  "slug": "0561-abd-qadir-jilani-diwan-ghawth-azam",
+  "title": {
+    "canonical": "Diwan Ghawth Azam",
+    "fa": "غزلیات",
+    "tr": "Dîvân-ı Gavs-ı A'zam"
+  },
+  "author": {
+    "canonical": "Abd al-Qadir al-Jilani",
+    "ar": "عبد القادر الجيلاني",
+    "fa": "عبدالقادر گیلانی",
+    "tr": "Abdülkādir-i Geylânî"
+  },
+  "aliases": [],
+  "author_death_hijri": 561,
+  "author_death_ce": 1166,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tasawwuf",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "gilani",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/gilani",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/gilani",
+      "external_url": null,
+      "size_bytes": 88536,
+      "checksum_sha256": "d43ad704aa07bcb82bc2e2c7949d1e247e7193f7cbe195ae8dadfffa16245d7b",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

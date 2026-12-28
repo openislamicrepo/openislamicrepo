@@ -1,0 +1,50 @@
+{
+  "id": "oir-007610",
+  "slug": "0340-abu-mathal-bukharai-ashar",
+  "title": {
+    "canonical": "Ashar",
+    "fa": "ابیات پراکنده",
+    "tr": "Şiirler"
+  },
+  "author": {
+    "canonical": "Abu al-Mathal Bukharai",
+    "fa": "ابوالمثل بخارایی",
+    "tr": "Ebü'l-Mesel-i Buhârâî"
+  },
+  "aliases": [],
+  "author_death_hijri": 340,
+  "author_death_ce": 951,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "bolmasal",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/bolmasal",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/bolmasal",
+      "external_url": null,
+      "size_bytes": 3711,
+      "checksum_sha256": "4c84c4156d4619e4323c2ffd75b7b1d96cc3732b166a776506b3e8d78300c932",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

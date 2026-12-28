@@ -1,0 +1,50 @@
+{
+  "id": "oir-007799",
+  "slug": "1169-mushtaq-isfahani-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "fa": "دیوان اشعار",
+    "tr": "Dîvân"
+  },
+  "author": {
+    "canonical": "Mushtaq Isfahani",
+    "fa": "مشتاق اصفهانی",
+    "tr": "Müştâk-ı İsfahânî"
+  },
+  "aliases": [],
+  "author_death_hijri": 1169,
+  "author_death_ce": 1756,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "moshtagh",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/moshtagh",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/moshtagh",
+      "external_url": null,
+      "size_bytes": 520676,
+      "checksum_sha256": "68409da8d0c54b5016376c3acb6860e5942bc470d7fb76e37d189fd14b4b86ae",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

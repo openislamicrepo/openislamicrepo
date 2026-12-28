@@ -1,0 +1,50 @@
+{
+  "id": "oir-007845",
+  "slug": "1322-umman-samani-miraj-nama",
+  "title": {
+    "canonical": "Miraj Nama",
+    "fa": "معراج نامه",
+    "tr": "Mi'râcnâme"
+  },
+  "author": {
+    "canonical": "Umman Samani",
+    "fa": "عمان سامانی",
+    "tr": "Ummân-ı Sâmânî"
+  },
+  "aliases": [],
+  "author_death_hijri": 1322,
+  "author_death_ce": 1904,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "omman/meraj",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/omman/meraj",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/omman-meraj",
+      "external_url": null,
+      "size_bytes": 23528,
+      "checksum_sha256": "97d5a7d8433e5b64c6f283755f28fdb913ef73c63521a5e15db152180eca0f3e",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

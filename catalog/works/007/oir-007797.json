@@ -1,0 +1,50 @@
+{
+  "id": "oir-007797",
+  "slug": "1122-sayyida-nasafi-shahr-ashub",
+  "title": {
+    "canonical": "Shahr Ashub",
+    "fa": "شهر آشوب",
+    "tr": "Şehrâşûb"
+  },
+  "author": {
+    "canonical": "Sayyida Nasafi",
+    "fa": "سیدای نسفی",
+    "tr": "Seyyidâ-yı Nesefî"
+  },
+  "aliases": [],
+  "author_death_hijri": 1122,
+  "author_death_ce": 1710,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "nasafi/shahrashoob",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/nasafi/shahrashoob",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/nasafi-shahrashoob",
+      "external_url": null,
+      "size_bytes": 68720,
+      "checksum_sha256": "7abe0314284595142a8bdaec62568414c4bb0690aaa1831a79f14cc05c5c4680",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

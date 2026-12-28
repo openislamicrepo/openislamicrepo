@@ -1,0 +1,50 @@
+{
+  "id": "oir-007715",
+  "slug": "0721-nizari-quhistani-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "fa": "دیوان اشعار",
+    "tr": "Dîvân"
+  },
+  "author": {
+    "canonical": "Nizari Quhistani",
+    "fa": "حکیم نزاری قهستانی",
+    "tr": "Nizârî-i Kuhistânî"
+  },
+  "aliases": [],
+  "author_death_hijri": 721,
+  "author_death_ce": 1321,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "nezari",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/nezari",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/nezari",
+      "external_url": null,
+      "size_bytes": 1672550,
+      "checksum_sha256": "93c8da63cfe654590d6c8a2371c270cd6f91b921974df365c6434af2b620c6e4",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

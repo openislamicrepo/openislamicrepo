@@ -1,0 +1,50 @@
+{
+  "id": "oir-007596",
+  "slug": "0260-muhammad-makhlad-sagzi-ashar",
+  "title": {
+    "canonical": "Ashar",
+    "fa": "اشعار",
+    "tr": "Şiirler"
+  },
+  "author": {
+    "canonical": "Muhammad ibn Makhlad Sagzi",
+    "fa": "محمد بن مخلد سگزی",
+    "tr": "Muhammed b. Mahled-i Segzî"
+  },
+  "aliases": [],
+  "author_death_hijri": 260,
+  "author_death_ce": 874,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "mokhallad",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/mokhallad",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/mokhallad",
+      "external_url": null,
+      "size_bytes": 792,
+      "checksum_sha256": "5509e6ea10d64239ff71a96f85db00f13d4d2013eb0d0434cb1596159ba708e7",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

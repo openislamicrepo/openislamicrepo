@@ -1,0 +1,55 @@
+{
+  "id": "oir-007740",
+  "slug": "0850-isa-junayd-shirazi-tadhkira-yi-hazar-mazar",
+  "title": {
+    "canonical": "Tadhkira-yi Hazar Mazar",
+    "fa": "تذکرهٔ هزار مزار",
+    "tr": "Tezkire-i Hezâr Mezâr"
+  },
+  "author": {
+    "canonical": "Isa ibn Junayd Shirazi",
+    "fa": "ابن جنید شیرازی",
+    "tr": "Îsâ b. Cüneyd-i Şîrâzî"
+  },
+  "aliases": [],
+  "author_death_hijri": 850,
+  "author_death_ce": 1446,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "biography",
+  "original_language": "ar",
+  "languages": [
+    "fa"
+  ],
+  "relations": [
+    {
+      "type": "translation_of",
+      "target": "oir-004382"
+    }
+  ],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "isa/hezarmazar",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/isa/hezarmazar",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/isa-hezarmazar",
+      "external_url": null,
+      "size_bytes": 584937,
+      "checksum_sha256": "70a4f1cbf7b4a468eadb67a6e1f25c9b19c854cede248dcbdd3f469e56d22d2f",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

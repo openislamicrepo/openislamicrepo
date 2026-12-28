@@ -1,0 +1,50 @@
+{
+  "id": "oir-007730",
+  "slug": "0800-muhammad-imad-din-khurasani-rawdat-al-muhibbin",
+  "title": {
+    "canonical": "Rawdat al-Muhibbin",
+    "fa": "روضة المحبین",
+    "tr": "Ravzatü'l-muhibbîn"
+  },
+  "author": {
+    "canonical": "Muhammad ibn Imad al-Din Khurasani",
+    "fa": "محمد بن عمادالدین خراسانی",
+    "tr": "İbn İmâd-ı Horasânî"
+  },
+  "aliases": [],
+  "author_death_hijri": 800,
+  "author_death_ce": 1398,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "ebneemad/10name",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/ebneemad/10name",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/ebneemad-10name",
+      "external_url": null,
+      "size_bytes": 70574,
+      "checksum_sha256": "c33ccfe46e70bf75c1f7ed96ca3cd96503bd5284d78a08b66ff9561885deb5e5",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

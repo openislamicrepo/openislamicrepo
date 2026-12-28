@@ -1,0 +1,50 @@
+{
+  "id": "oir-007757",
+  "slug": "0912-asiri-lahiji-asrar-al-shuhud",
+  "title": {
+    "canonical": "Asrar al-Shuhud",
+    "fa": "اسرار الشهود",
+    "tr": "Esrârü'ş-şühûd"
+  },
+  "author": {
+    "canonical": "Asiri Lahiji",
+    "fa": "اسیری لاهیجی",
+    "tr": "Esîrî-i Lâhîcî"
+  },
+  "aliases": [],
+  "author_death_hijri": 912,
+  "author_death_ce": 1506,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tasawwuf",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "asiri/asrarolshohood",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/asiri/asrarolshohood",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/asiri-asrarolshohood",
+      "external_url": null,
+      "size_bytes": 327115,
+      "checksum_sha256": "39ac09e2a80d6eec8fabd84a6df098d8b388ad21b3eb9d9fd03c6a4050bad9a1",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

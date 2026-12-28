@@ -1,0 +1,50 @@
+{
+  "id": "oir-007857",
+  "slug": "1334-hajib-shirazi-guzida-yi-ashar",
+  "title": {
+    "canonical": "Guzida-yi Ashar",
+    "fa": "گزیدهٔ اشعار",
+    "tr": "Seçme Şiirler"
+  },
+  "author": {
+    "canonical": "Hajib Shirazi",
+    "fa": "حاجب شیرازی",
+    "tr": "Hâcib-i Şîrâzî"
+  },
+  "aliases": [],
+  "author_death_hijri": 1334,
+  "author_death_ce": 1916,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "hajeb",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/hajeb",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/hajeb",
+      "external_url": null,
+      "size_bytes": 218556,
+      "checksum_sha256": "9e3bf105b6b47abac61cca1e829649b3476e3ed2409bfd0d735c1e653d334a7c",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

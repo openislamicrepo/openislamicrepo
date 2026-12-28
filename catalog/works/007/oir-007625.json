@@ -1,0 +1,50 @@
+{
+  "id": "oir-007625",
+  "slug": "0450-labibi-ashar",
+  "title": {
+    "canonical": "Ashar",
+    "fa": "دیوان اشعار",
+    "tr": "Şiirler"
+  },
+  "author": {
+    "canonical": "Labibi",
+    "fa": "لبیبی",
+    "tr": "Lebîbî"
+  },
+  "aliases": [],
+  "author_death_hijri": 450,
+  "author_death_ce": 1058,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "labibi",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/labibi",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/labibi",
+      "external_url": null,
+      "size_bytes": 38654,
+      "checksum_sha256": "d68df62d3003513eb09929827df896aa5b4209b99cb62fa5a2334c6b23b96933",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

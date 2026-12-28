@@ -1,0 +1,50 @@
+{
+  "id": "oir-007722",
+  "slug": "0770-ruh-attar-shirazi-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "fa": "دیوانچهٔ اشعار",
+    "tr": "Dîvân"
+  },
+  "author": {
+    "canonical": "Ruh Attar Shirazi",
+    "fa": "روح عطار",
+    "tr": "Rûh-ı Attâr-ı Şîrâzî"
+  },
+  "aliases": [],
+  "author_death_hijri": 770,
+  "author_death_ce": 1369,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "rooh",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/rooh",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/rooh",
+      "external_url": null,
+      "size_bytes": 163052,
+      "checksum_sha256": "12880416d2ead8c34e5b43135507cb1b1e24b016cb813240c415bbfcf7b3fd55",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

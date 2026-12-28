@@ -1,0 +1,50 @@
+{
+  "id": "oir-007746",
+  "slug": "0890-salimi-jaruni-shirin-u-farhad",
+  "title": {
+    "canonical": "Shirin U Farhad",
+    "fa": "شیرین و فرهاد",
+    "tr": "Şîrîn ü Ferhâd"
+  },
+  "author": {
+    "canonical": "Salimi Jaruni",
+    "fa": "سلیمی جرونی",
+    "tr": "Selîmî-i Cerûnî"
+  },
+  "aliases": [],
+  "author_death_hijri": 890,
+  "author_death_ce": 1485,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "jarooni/shirinofarhad",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/jarooni/shirinofarhad",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/jarooni-shirinofarhad",
+      "external_url": null,
+      "size_bytes": 372137,
+      "checksum_sha256": "0b256d8eb56ef5042b9b1d49b6cf85be40da7aee01a1b7feb8257daccd54c53c",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

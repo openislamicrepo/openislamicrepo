@@ -1,0 +1,51 @@
+{
+  "id": "oir-007695",
+  "slug": "0672-nasir-din-tusi-miyar-al-ashar",
+  "title": {
+    "canonical": "Miyar al-Ashar",
+    "fa": "معیار الاشعار",
+    "tr": "Mi'yârü'l-eş'âr"
+  },
+  "author": {
+    "canonical": "Nasir al-Din al-Tusi",
+    "ar": "نصير الدين الطوسي",
+    "fa": "خواجه نصیرالدین طوسی",
+    "tr": "Nasîrüddîn-i Tûsî"
+  },
+  "aliases": [],
+  "author_death_hijri": 672,
+  "author_death_ce": 1274,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "khajenasir/meyar",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/khajenasir/meyar",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/khajenasir-meyar",
+      "external_url": null,
+      "size_bytes": 273485,
+      "checksum_sha256": "4ef5850977c11553e310db706b88f38d5d3be1264725559955a8a5b4694512a3",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

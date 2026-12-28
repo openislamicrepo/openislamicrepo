@@ -1,0 +1,50 @@
+{
+  "id": "oir-007838",
+  "slug": "1317-muhit-qummi-haft-shahr-ishq",
+  "title": {
+    "canonical": "Haft Shahr Ishq",
+    "fa": "هفت شهر عشق",
+    "tr": "Heft Şehr-i Aşk"
+  },
+  "author": {
+    "canonical": "Muhit Qummi",
+    "fa": "محیط قمی",
+    "tr": "Muhît-i Kummî"
+  },
+  "aliases": [],
+  "author_death_hijri": 1317,
+  "author_death_ce": 1899,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "mohit/7shahr",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/mohit/7shahr",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/mohit-7shahr",
+      "external_url": null,
+      "size_bytes": 262781,
+      "checksum_sha256": "58eafd3e91829cb615ae0e3d09db545e8a1e5e5869c9653196da7d7b3593eb93",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

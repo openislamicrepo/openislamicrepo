@@ -1,0 +1,51 @@
+{
+  "id": "oir-007789",
+  "slug": "1091-muhammad-muhsin-fayd-kashani-shawq-mahdi",
+  "title": {
+    "canonical": "Shawq Mahdi",
+    "fa": "شوق مهدی",
+    "tr": "Şevk-ı Mehdî"
+  },
+  "author": {
+    "canonical": "Muhammad Muhsin al-Fayd al-Kashani",
+    "ar": "محمد محسن الفيض الكاشاني",
+    "fa": "فیض کاشانی",
+    "tr": "Feyz-i Kâşânî"
+  },
+  "aliases": [],
+  "author_death_hijri": 1091,
+  "author_death_ce": 1680,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "feyz/showgh-e-mahdi",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/feyz/showgh-e-mahdi",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/feyz-showgh-e-mahdi",
+      "external_url": null,
+      "size_bytes": 178870,
+      "checksum_sha256": "edca481b73b3b8fa5d832f93e5bd9788d9278960f6f473816b5f679b85252057",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

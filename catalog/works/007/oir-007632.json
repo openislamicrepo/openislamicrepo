@@ -1,0 +1,51 @@
+{
+  "id": "oir-007632",
+  "slug": "0481-abu-ismail-harawi-tabaqat-al-sufiyya",
+  "title": {
+    "canonical": "Tabaqat al-Sufiyya",
+    "fa": "طبقات الصوفیه - امالی پیر هرات",
+    "tr": "Tabakātü's-sûfiyye"
+  },
+  "author": {
+    "canonical": "Abu Ismail al-Harawi",
+    "ar": "أبو اسماعيل الهروي",
+    "fa": "خواجه عبدالله انصاری",
+    "tr": "Hâce Abdullah-ı Herevî"
+  },
+  "aliases": [],
+  "author_death_hijri": 481,
+  "author_death_ce": 1088,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tasawwuf",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "abdullah/tabaghat",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/abdullah/tabaghat",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/abdullah-tabaghat",
+      "external_url": null,
+      "size_bytes": 756951,
+      "checksum_sha256": "1d1790aab0f54b79509430d557647032823624b0e8111986f5293e655e11768a",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

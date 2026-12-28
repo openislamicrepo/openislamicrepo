@@ -1,0 +1,50 @@
+{
+  "id": "oir-007686",
+  "slug": "0654-najm-din-razi-daya-ashar",
+  "title": {
+    "canonical": "Ashar",
+    "fa": "مجموعهٔ اشعار",
+    "tr": "Şiirler"
+  },
+  "author": {
+    "canonical": "Najm al-Din Razi Daya",
+    "fa": "نجم‌الدین رازی",
+    "tr": "Necmeddîn-i Dâye"
+  },
+  "aliases": [],
+  "author_death_hijri": 654,
+  "author_death_ce": 1256,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tasawwuf",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "daye",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/daye",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/daye",
+      "external_url": null,
+      "size_bytes": 47231,
+      "checksum_sha256": "d71cd38c33cfa9f7882609398becab70f93973d866e19d20942ad2672d55a909",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

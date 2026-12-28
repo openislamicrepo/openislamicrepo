@@ -1,0 +1,50 @@
+{
+  "id": "oir-007771",
+  "slug": "1019-nawi-khabushani-suz-u-gudaz",
+  "title": {
+    "canonical": "Suz U Gudaz",
+    "fa": "مثنوی سوز و گداز",
+    "tr": "Sûz u Güdâz"
+  },
+  "author": {
+    "canonical": "Nawi Khabushani",
+    "fa": "نوعی خبوشانی",
+    "tr": "Nev'î-i Habûşânî"
+  },
+  "aliases": [],
+  "author_death_hijri": 1019,
+  "author_death_ce": 1610,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "nouee/suzogodaz",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/nouee/suzogodaz",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/nouee-suzogodaz",
+      "external_url": null,
+      "size_bytes": 62638,
+      "checksum_sha256": "7e78f091e53e4f15e5325bf986ed9d511859c70452eee4022b1e40948f2601c2",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

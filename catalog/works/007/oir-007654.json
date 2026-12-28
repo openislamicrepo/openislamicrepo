@@ -1,0 +1,50 @@
+{
+  "id": "oir-007654",
+  "slug": "0542-amaq-bukharai-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "fa": "دیوان اشعار",
+    "tr": "Dîvân"
+  },
+  "author": {
+    "canonical": "Amaq Bukharai",
+    "fa": "عمعق بخاری",
+    "tr": "Am'ak-ı Buhârâî"
+  },
+  "aliases": [],
+  "author_death_hijri": 542,
+  "author_death_ce": 1147,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "amagh",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/amagh",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/amagh",
+      "external_url": null,
+      "size_bytes": 99293,
+      "checksum_sha256": "bcf39b57514bcdbd252ddbe60ab28f46c5d6fc8d1ca5e511a0a74aa5d3c8cdd9",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

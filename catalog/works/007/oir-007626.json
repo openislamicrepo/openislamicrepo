@@ -1,0 +1,50 @@
+{
+  "id": "oir-007626",
+  "slug": "0485-qatran-tabrizi-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "fa": "دیوان اشعار",
+    "tr": "Dîvân"
+  },
+  "author": {
+    "canonical": "Qatran Tabrizi",
+    "fa": "قطران تبریزی",
+    "tr": "Katrân-ı Tebrîzî"
+  },
+  "aliases": [],
+  "author_death_hijri": 485,
+  "author_death_ce": 1092,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "ghatran",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/ghatran",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/ghatran",
+      "external_url": null,
+      "size_bytes": 1166317,
+      "checksum_sha256": "911b0424af61acdf034228c76a47d76b19acdadf34f72fa1859d087bcbe1d814",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

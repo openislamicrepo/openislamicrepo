@@ -1,0 +1,50 @@
+{
+  "id": "oir-007601",
+  "slug": "0310-abu-hafs-sughdi-ashar",
+  "title": {
+    "canonical": "Ashar",
+    "fa": "اشعار",
+    "tr": "Şiirler"
+  },
+  "author": {
+    "canonical": "Abu Hafs Sughdi",
+    "fa": "ابوحفص سغدی",
+    "tr": "Ebû Hafs-ı Suğdî"
+  },
+  "aliases": [],
+  "author_death_hijri": 310,
+  "author_death_ce": 922,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "soghdi",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/soghdi",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/soghdi",
+      "external_url": null,
+      "size_bytes": 586,
+      "checksum_sha256": "3c64afdd4e48f4f85a9d0fbda6c1b617544760d96c9801a0cf1686135ebc3b6e",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

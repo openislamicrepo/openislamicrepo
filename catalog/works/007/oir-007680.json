@@ -1,0 +1,50 @@
+{
+  "id": "oir-007680",
+  "slug": "0615-afdal-din-kirmani-badayi-al-zaman",
+  "title": {
+    "canonical": "Badayi al-Zaman",
+    "fa": "بدایع الزمان فی وقایع الکرمان",
+    "tr": "Bedâyiu'z-zamân fî vekāyii Kirmân"
+  },
+  "author": {
+    "canonical": "Afdal al-Din al-Kirmani",
+    "fa": "أفضل الدين الكرماني",
+    "tr": "Efdalüddîn-i Kirmânî"
+  },
+  "aliases": [],
+  "author_death_hijri": 615,
+  "author_death_ce": 1218,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "history",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "afzal/kerman",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/afzal/kerman",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/afzal-kerman",
+      "external_url": null,
+      "size_bytes": 296073,
+      "checksum_sha256": "0470ef47e9b467cc94361388740fbb7206c1cf5f00ea6c4f1a07e67d64fad8dd",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

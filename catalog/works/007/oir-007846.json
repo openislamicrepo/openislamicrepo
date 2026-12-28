@@ -1,0 +1,50 @@
+{
+  "id": "oir-007846",
+  "slug": "1325-ilhami-kirmanshahi-guzida-yi-ashar",
+  "title": {
+    "canonical": "Guzida-yi Ashar",
+    "fa": "گزیدهٔ اشعار",
+    "tr": "Seçme Şiirler"
+  },
+  "author": {
+    "canonical": "Ilhami Kirmanshahi",
+    "fa": "الهامی کرمانشاهی",
+    "tr": "İlhâmî-i Kirmânşâhî"
+  },
+  "aliases": [],
+  "author_death_hijri": 1325,
+  "author_death_ce": 1907,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "elhami",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/elhami",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/elhami",
+      "external_url": null,
+      "size_bytes": 63697,
+      "checksum_sha256": "7afcd5ed5c530fda2de8b00bb82ecf2495c6df9d237dfd66a1fc441f9f964a3d",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

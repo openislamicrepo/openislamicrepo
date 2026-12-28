@@ -1,0 +1,50 @@
+{
+  "id": "oir-007650",
+  "slug": "0525-abu-faraj-runi-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "fa": "دیوان اشعار",
+    "tr": "Dîvân"
+  },
+  "author": {
+    "canonical": "Abu al-Faraj Runi",
+    "fa": "ابوالفرج رونی",
+    "tr": "Ebü'l-Ferec-i Rûnî"
+  },
+  "aliases": [],
+  "author_death_hijri": 525,
+  "author_death_ce": 1131,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "rooni",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/rooni",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/rooni",
+      "external_url": null,
+      "size_bytes": 246732,
+      "checksum_sha256": "0fcc0ea152e9da7ece19cf390f8b210b332427bed673ae094d243ed4d914269d",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

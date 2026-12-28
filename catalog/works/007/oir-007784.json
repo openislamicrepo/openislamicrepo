@@ -1,0 +1,50 @@
+{
+  "id": "oir-007784",
+  "slug": "1072-fayyad-lahiji-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "fa": "دیوان اشعار",
+    "tr": "Dîvân"
+  },
+  "author": {
+    "canonical": "Fayyad Lahiji",
+    "fa": "فیاض لاهیجی",
+    "tr": "Feyyâz-ı Lâhîcî"
+  },
+  "aliases": [],
+  "author_death_hijri": 1072,
+  "author_death_ce": 1662,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "fayyaz",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/fayyaz",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/fayyaz",
+      "external_url": null,
+      "size_bytes": 1266268,
+      "checksum_sha256": "b479f56b3daf5496661e0215c64a84f3137159ffa6041a170924e3a8e7ff6f3a",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

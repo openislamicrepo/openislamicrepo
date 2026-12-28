@@ -1,0 +1,50 @@
+{
+  "id": "oir-007796",
+  "slug": "1122-sayyida-nasafi-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "fa": "دیوان اشعار",
+    "tr": "Dîvân"
+  },
+  "author": {
+    "canonical": "Sayyida Nasafi",
+    "fa": "سیدای نسفی",
+    "tr": "Seyyidâ-yı Nesefî"
+  },
+  "aliases": [],
+  "author_death_hijri": 1122,
+  "author_death_ce": 1710,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "nasafi",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/nasafi",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/nasafi",
+      "external_url": null,
+      "size_bytes": 988631,
+      "checksum_sha256": "1249da8acddecb05e50477ce5b2c4d7bcc8300376e09736518f212a46d97fff4",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

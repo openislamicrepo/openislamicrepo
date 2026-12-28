@@ -1,0 +1,50 @@
+{
+  "id": "oir-007790",
+  "slug": "1090-masih-panipati-ram-u-sita",
+  "title": {
+    "canonical": "Ram U Sita",
+    "fa": "رام و سیتا",
+    "tr": "Râm u Sîtâ"
+  },
+  "author": {
+    "canonical": "Masih Panipati",
+    "fa": "ملا مسیح پانی‌پتی",
+    "tr": "Mesîh-i Pânîpetî"
+  },
+  "aliases": [],
+  "author_death_hijri": 1090,
+  "author_death_ce": 1679,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "masih/ram-v-sita",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/masih/ram-v-sita",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/masih-ram-v-sita",
+      "external_url": null,
+      "size_bytes": 518618,
+      "checksum_sha256": "baff24db76d1ab9f7e3ddf8317f2df38488f7a4bc6fee83170e3262e9b16cf1b",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

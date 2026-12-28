@@ -1,0 +1,50 @@
+{
+  "id": "oir-007847",
+  "slug": "1325-ilhami-kirmanshahi-shahid-nama",
+  "title": {
+    "canonical": "Shahid Nama",
+    "fa": "شاهدنامه (چهار خیابان باغ فردوس)",
+    "tr": "Şâhidnâme"
+  },
+  "author": {
+    "canonical": "Ilhami Kirmanshahi",
+    "fa": "الهامی کرمانشاهی",
+    "tr": "İlhâmî-i Kirmânşâhî"
+  },
+  "aliases": [],
+  "author_death_hijri": 1325,
+  "author_death_ce": 1907,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "elhami/shahedname",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/elhami/shahedname",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/elhami-shahedname",
+      "external_url": null,
+      "size_bytes": 1627867,
+      "checksum_sha256": "826da6985b32ccfc68f067fb53346b7d89803eea5c2b3a7ad4c3aa09af85d783",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "oir-007707",
+  "slug": "0715-nasir-bajai-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "fa": "دیوان اشعار",
+    "tr": "Dîvân"
+  },
+  "author": {
+    "canonical": "Nasir Bajai",
+    "fa": "ناصر بجه‌ای",
+    "tr": "Nâsır-ı Becceî"
+  },
+  "aliases": [],
+  "author_death_hijri": 715,
+  "author_death_ce": 1315,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "bajeyee",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/bajeyee",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/bajeyee",
+      "external_url": null,
+      "size_bytes": 92836,
+      "checksum_sha256": "6a3cc8f182be7adc7b3caa4bf1bcd4c3279ae5e2062b6b8babdc2c9633c442b0",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

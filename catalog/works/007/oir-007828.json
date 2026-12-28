@@ -1,0 +1,50 @@
+{
+  "id": "oir-007828",
+  "slug": "1312-nayyir-tabrizi-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "fa": "دیوان اشعار",
+    "tr": "Dîvân"
+  },
+  "author": {
+    "canonical": "Nayyir Tabrizi",
+    "fa": "نیر تبریزی",
+    "tr": "Neyyir-i Tebrîzî"
+  },
+  "aliases": [],
+  "author_death_hijri": 1312,
+  "author_death_ce": 1895,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "nayyer",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/nayyer",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/nayyer",
+      "external_url": null,
+      "size_bytes": 212864,
+      "checksum_sha256": "c8fd1c883934c7c548263cca703e13d2ff6799667a6d1b888f152dc155f84cbb",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

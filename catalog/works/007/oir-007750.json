@@ -1,0 +1,50 @@
+{
+  "id": "oir-007750",
+  "slug": "0898-nur-din-abd-rahman-jami-arbain-hadith",
+  "title": {
+    "canonical": "Arbain Hadith",
+    "fa": "رسالهٔ اربعین",
+    "tr": "Erbaîn"
+  },
+  "author": {
+    "canonical": "Nur al-Din Abd al-Rahman Jami",
+    "fa": "نور الدين عبد الرحمان جامي",
+    "tr": "Abdurrahman-ı Câmî"
+  },
+  "aliases": [],
+  "author_death_hijri": 898,
+  "author_death_ce": 1493,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "jami/arbaeen",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/jami/arbaeen",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/jami-arbaeen",
+      "external_url": null,
+      "size_bytes": 17217,
+      "checksum_sha256": "fe4a2648961d82affc8418fe94d24cd494add75eff767a44b34e63b1cecdebd4",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

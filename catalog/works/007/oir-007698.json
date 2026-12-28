@@ -1,0 +1,50 @@
+{
+  "id": "oir-007698",
+  "slug": "0688-fakhr-din-iraqi-risala-istilahat",
+  "title": {
+    "canonical": "Risala Istilahat",
+    "fa": "رسالهٔ اصطلاحات",
+    "tr": "Risâle-i Istılâhât"
+  },
+  "author": {
+    "canonical": "Fakhr al-Din Iraqi",
+    "fa": "فخر الدين عراقي",
+    "tr": "Fahreddîn-i Irâkī"
+  },
+  "aliases": [],
+  "author_death_hijri": 688,
+  "author_death_ce": 1289,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tasawwuf",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "eraghi/estelahat",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/eraghi/estelahat",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/eraghi-estelahat",
+      "external_url": null,
+      "size_bytes": 34420,
+      "checksum_sha256": "1a1963a677bfaf1825a9592875c87a4a379a4f764c1651f52b5a8d7cdf5ad4c0",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

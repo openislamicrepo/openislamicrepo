@@ -1,0 +1,50 @@
+{
+  "id": "oir-007683",
+  "slug": "0628-baha-din-walad-maarif",
+  "title": {
+    "canonical": "Maarif",
+    "fa": "معارف",
+    "tr": "Maârif"
+  },
+  "author": {
+    "canonical": "Baha al-Din Walad",
+    "fa": "بهاء ولد",
+    "tr": "Bahâeddîn Veled"
+  },
+  "aliases": [],
+  "author_death_hijri": 628,
+  "author_death_ce": 1231,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tasawwuf",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "baha/maaref",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/baha/maaref",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/baha-maaref",
+      "external_url": null,
+      "size_bytes": 378570,
+      "checksum_sha256": "110d8d021fd48bd8504bf44d78228ddf845a34603d814b65196a4bbe34d28c1a",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

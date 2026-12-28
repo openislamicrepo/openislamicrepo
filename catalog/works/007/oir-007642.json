@@ -1,0 +1,55 @@
+{
+  "id": "oir-007642",
+  "slug": "0485-abu-ali-hasan-uthmani-tarjuma-yi-risala-yi-qushayriyya",
+  "title": {
+    "canonical": "Tarjuma-yi Risala-yi Qushayriyya",
+    "fa": "برگردان رسالهٔ قشیریه",
+    "tr": "Terceme-i Risâle-i Kuşeyriyye"
+  },
+  "author": {
+    "canonical": "Abu Ali Hasan Uthmani",
+    "fa": "ابوعلی حسن بن احمد عثمانی",
+    "tr": "Ebû Ali Hasan b. Ahmed el-Osmânî"
+  },
+  "aliases": [],
+  "author_death_hijri": 485,
+  "author_death_ce": 1092,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tasawwuf",
+  "original_language": "ar",
+  "languages": [
+    "fa"
+  ],
+  "relations": [
+    {
+      "type": "translation_of",
+      "target": "oir-000064"
+    }
+  ],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "osmani/qushayriyya",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/osmani/qushayriyya",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/osmani-qushayriyya",
+      "external_url": null,
+      "size_bytes": 1130686,
+      "checksum_sha256": "a7821905834d80039442b73b902c54fcf6136aad834f95964a8a69debb9ecc34",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

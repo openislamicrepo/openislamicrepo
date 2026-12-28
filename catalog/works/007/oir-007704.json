@@ -1,0 +1,50 @@
+{
+  "id": "oir-007704",
+  "slug": "0712-sultan-walad-intiha-nama",
+  "title": {
+    "canonical": "Intiha Nama",
+    "fa": "انتهانامه",
+    "tr": "İntihânâme"
+  },
+  "author": {
+    "canonical": "Sultan Walad",
+    "fa": "سلطان ولد",
+    "tr": "Sultan Veled"
+  },
+  "aliases": [],
+  "author_death_hijri": 712,
+  "author_death_ce": 1312,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tasawwuf",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "valad/entehaname",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/valad/entehaname",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/valad-entehaname",
+      "external_url": null,
+      "size_bytes": 883232,
+      "checksum_sha256": "0a5943604e0232a7a0492a01c338a24ea890248d0760f09cf43f0584ed97427f",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

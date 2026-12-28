@@ -1,0 +1,51 @@
+{
+  "id": "oir-007727",
+  "slug": "0740-junayd-shirazi-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "fa": "دیوان اشعار",
+    "tr": "Dîvân"
+  },
+  "author": {
+    "canonical": "Junayd Shirazi",
+    "ar": "معين الدين أبو القاسم الجنيد بن محمود بن محمد بن عمر العمري الشيرازي",
+    "fa": "جنید شیرازی",
+    "tr": "Cüneyd-i Şîrâzî"
+  },
+  "aliases": [],
+  "author_death_hijri": 740,
+  "author_death_ce": 1340,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "joneyd",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/joneyd",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/joneyd",
+      "external_url": null,
+      "size_bytes": 125304,
+      "checksum_sha256": "b18298305d2505d0342c5a4bee45d75f44170517fb2c2f81de5d2ab1f7cc0a6f",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

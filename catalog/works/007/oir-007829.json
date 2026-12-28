@@ -1,0 +1,50 @@
+{
+  "id": "oir-007829",
+  "slug": "1312-nayyir-tabrizi-atashkada-yi-nayyir",
+  "title": {
+    "canonical": "Atashkada-yi Nayyir",
+    "fa": "آتشکدهٔ نیر (اشعار عاشورایی)",
+    "tr": "Âteşkede-i Neyyir"
+  },
+  "author": {
+    "canonical": "Nayyir Tabrizi",
+    "fa": "نیر تبریزی",
+    "tr": "Neyyir-i Tebrîzî"
+  },
+  "aliases": [],
+  "author_death_hijri": 1312,
+  "author_death_ce": 1895,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "nayyer/atashkadehn",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/nayyer/atashkadehn",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/nayyer-atashkadehn",
+      "external_url": null,
+      "size_bytes": 214271,
+      "checksum_sha256": "552dd294e7228ad9a1dd940b79f20344f8bb7602976bb6650e6b71da10d79686",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

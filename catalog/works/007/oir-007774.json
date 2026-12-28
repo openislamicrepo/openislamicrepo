@@ -1,0 +1,50 @@
+{
+  "id": "oir-007774",
+  "slug": "1036-talib-amuli-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "fa": "دیوان اشعار",
+    "tr": "Dîvân"
+  },
+  "author": {
+    "canonical": "Talib Amuli",
+    "fa": "طالب آملی",
+    "tr": "Tâlib-i Âmülî"
+  },
+  "aliases": [],
+  "author_death_hijri": 1036,
+  "author_death_ce": 1627,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "taleb",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/taleb",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/taleb",
+      "external_url": null,
+      "size_bytes": 2609133,
+      "checksum_sha256": "fd8a4d03d8534c4fe9f44cb62f2696c70e36f4059a574970f20f5067c74172f1",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

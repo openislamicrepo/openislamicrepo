@@ -1,0 +1,50 @@
+{
+  "id": "oir-007639",
+  "slug": "0475-nasir-khusraw-wajh-i-din",
+  "title": {
+    "canonical": "Wajh-i Din",
+    "fa": "وجه دین",
+    "tr": "Vech-i Dîn"
+  },
+  "author": {
+    "canonical": "Nasir Khusraw",
+    "fa": "ناصر خسرو",
+    "tr": "Nâsır-ı Hüsrev"
+  },
+  "aliases": [],
+  "author_death_hijri": 475,
+  "author_death_ce": 1082,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "aqidah",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "naserkhosro/vajh-e-din",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/naserkhosro/vajh-e-din",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/naserkhosro-vajh-e-din",
+      "external_url": null,
+      "size_bytes": 615057,
+      "checksum_sha256": "3ffd999f5cec8ba592375f72e2b814a7832f53fdb83c412a17990e90147ee445",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

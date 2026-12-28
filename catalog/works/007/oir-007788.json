@@ -1,0 +1,50 @@
+{
+  "id": "oir-007788",
+  "slug": "1090-waiz-qazwini-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "fa": "دیوان اشعار",
+    "tr": "Dîvân"
+  },
+  "author": {
+    "canonical": "Waiz Qazwini",
+    "fa": "واعظ قزوینی",
+    "tr": "Vâiz-i Kazvînî"
+  },
+  "aliases": [],
+  "author_death_hijri": 1090,
+  "author_death_ce": 1679,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "vaez",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/vaez",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/vaez",
+      "external_url": null,
+      "size_bytes": 1019123,
+      "checksum_sha256": "f7adf48be2d7364e04cbc72fcdc25fba035ea76d3846407d8c21f738d73753fb",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

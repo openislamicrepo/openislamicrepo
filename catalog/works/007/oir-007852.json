@@ -1,0 +1,50 @@
+{
+  "id": "oir-007852",
+  "slug": "1330-turki-shirazi-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "fa": "دیوان اشعار",
+    "tr": "Dîvân"
+  },
+  "author": {
+    "canonical": "Turki Shirazi",
+    "fa": "ترکی شیرازی",
+    "tr": "Türkî-i Şîrâzî"
+  },
+  "aliases": [],
+  "author_death_hijri": 1330,
+  "author_death_ce": 1912,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "torki",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/torki",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/torki",
+      "external_url": null,
+      "size_bytes": 559607,
+      "checksum_sha256": "6f2c42c91d635e4ee7194707cbbb5a307d69f56ea24b2518e6f5ae66c6def2aa",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

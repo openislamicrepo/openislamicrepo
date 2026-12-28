@@ -1,0 +1,51 @@
+{
+  "id": "oir-007813",
+  "slug": "1244-ahmad-naraqi-mathnawi-taqdis",
+  "title": {
+    "canonical": "Mathnawi Taqdis",
+    "fa": "مثنوی طاقدیس",
+    "tr": "Mesnevî-i Tâkdîs"
+  },
+  "author": {
+    "canonical": "Ahmad Naraqi",
+    "ar": "المحقق النراقي",
+    "fa": "ملا احمد نراقی",
+    "tr": "Molla Ahmed-i Nerâkī"
+  },
+  "aliases": [],
+  "author_death_hijri": 1244,
+  "author_death_ce": 1829,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "naraghi/taghdis",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/naraghi/taghdis",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/naraghi-taghdis",
+      "external_url": null,
+      "size_bytes": 1044262,
+      "checksum_sha256": "8f947a44e8b66a64c7fcf2d42b54eb6f3b0e53ee7ad08e78fe32af2dcd0b53bc",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

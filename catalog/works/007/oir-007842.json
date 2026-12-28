@@ -1,0 +1,50 @@
+{
+  "id": "oir-007842",
+  "slug": "1322-safa-isfahani-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "fa": "دیوان اشعار",
+    "tr": "Dîvân"
+  },
+  "author": {
+    "canonical": "Safa Isfahani",
+    "fa": "صفای اصفهانی",
+    "tr": "Safâ-yı İsfahânî"
+  },
+  "aliases": [],
+  "author_death_hijri": 1322,
+  "author_death_ce": 1904,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "safa",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/safa",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/safa",
+      "external_url": null,
+      "size_bytes": 672728,
+      "checksum_sha256": "26e4adc1079689bd91daebd161cf2af1b6787c2ffe739daabdeb02936f9e0b59",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

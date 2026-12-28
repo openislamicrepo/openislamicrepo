@@ -1,0 +1,50 @@
+{
+  "id": "oir-007749",
+  "slug": "0898-nur-din-abd-rahman-jami-baharistan",
+  "title": {
+    "canonical": "Baharistan",
+    "fa": "بهارستان",
+    "tr": "Bahâristân"
+  },
+  "author": {
+    "canonical": "Nur al-Din Abd al-Rahman Jami",
+    "fa": "نور الدين عبد الرحمان جامي",
+    "tr": "Abdurrahman-ı Câmî"
+  },
+  "aliases": [],
+  "author_death_hijri": 898,
+  "author_death_ce": 1493,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "jami/baharestan",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/jami/baharestan",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/jami-baharestan",
+      "external_url": null,
+      "size_bytes": 253778,
+      "checksum_sha256": "c8593ca5c03ea098c57e29ac1ea6ea8c8fc35f6b1469f728923f0ed3b43c24bd",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

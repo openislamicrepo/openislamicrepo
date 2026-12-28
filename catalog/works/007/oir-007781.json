@@ -1,0 +1,50 @@
+{
+  "id": "oir-007781",
+  "slug": "1057-salim-tihrani-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "fa": "دیوان اشعار",
+    "tr": "Dîvân"
+  },
+  "author": {
+    "canonical": "Salim Tihrani",
+    "fa": "سلیم تهرانی",
+    "tr": "Selîm-i Tahrânî"
+  },
+  "aliases": [],
+  "author_death_hijri": 1057,
+  "author_death_ce": 1647,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "salim",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/salim",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/salim",
+      "external_url": null,
+      "size_bytes": 1179811,
+      "checksum_sha256": "e9290a1503a9d056d8f29192051d916f343c23a4f51fc5ab60f7f0ef4e13ec09",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

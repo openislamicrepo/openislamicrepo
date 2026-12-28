@@ -1,0 +1,50 @@
+{
+  "id": "oir-007676",
+  "slug": "0598-radi-din-nishaburi-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "fa": "دیوان اشعار",
+    "tr": "Dîvân"
+  },
+  "author": {
+    "canonical": "Radi al-Din Nishaburi",
+    "fa": "رضی‌الدین نیشابوری",
+    "tr": "Radıyyüddîn-i Nîşâbûrî"
+  },
+  "aliases": [],
+  "author_death_hijri": 598,
+  "author_death_ce": 1202,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "rn",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/rn",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/rn",
+      "external_url": null,
+      "size_bytes": 403899,
+      "checksum_sha256": "dd3e87eaa518c6dbd3fcb4ef7dc995e211bef29f594a5da78b95f78ad507b763",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

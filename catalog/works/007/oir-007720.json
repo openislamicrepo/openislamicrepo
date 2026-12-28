@@ -1,0 +1,50 @@
+{
+  "id": "oir-007720",
+  "slug": "0763-khwaju-kirmani-sam-nama",
+  "title": {
+    "canonical": "Sam Nama",
+    "fa": "سام نامه - سراینده نامعلوم منسوب به خواجو",
+    "tr": "Sâmnâme"
+  },
+  "author": {
+    "canonical": "Khwaju Kirmani",
+    "fa": "كهواجو كرماني",
+    "tr": "Hâcû-yi Kirmânî"
+  },
+  "aliases": [],
+  "author_death_hijri": 763,
+  "author_death_ce": 1362,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "khajoo/samname",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/khajoo/samname",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/khajoo-samname",
+      "external_url": null,
+      "size_bytes": 1460744,
+      "checksum_sha256": "d8beb31f9398631777cb4cb2b3d767fa0eb9616b00f12cb3ad8b9d7d3d54e266",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

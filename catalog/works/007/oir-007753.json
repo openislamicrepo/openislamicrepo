@@ -1,0 +1,50 @@
+{
+  "id": "oir-007753",
+  "slug": "0898-nur-din-abd-rahman-jami-risala-yi-munshaat",
+  "title": {
+    "canonical": "Risala-yi Munshaat",
+    "fa": "رسالهٔ منشآت",
+    "tr": "Risâle-i Münşeât"
+  },
+  "author": {
+    "canonical": "Nur al-Din Abd al-Rahman Jami",
+    "fa": "نور الدين عبد الرحمان جامي",
+    "tr": "Abdurrahman-ı Câmî"
+  },
+  "aliases": [],
+  "author_death_hijri": 898,
+  "author_death_ce": 1493,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "jami/monshaat",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/jami/monshaat",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/jami-monshaat",
+      "external_url": null,
+      "size_bytes": 26114,
+      "checksum_sha256": "0bc32d9f245bc2892258624d7e6055f93085e6c649d08863a9c3a84a87818db7",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

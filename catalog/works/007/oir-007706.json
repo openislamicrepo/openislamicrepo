@@ -1,0 +1,50 @@
+{
+  "id": "oir-007706",
+  "slug": "0714-humam-tabrizi-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "fa": "دیوان اشعار",
+    "tr": "Dîvân"
+  },
+  "author": {
+    "canonical": "Humam Tabrizi",
+    "fa": "همام تبریزی",
+    "tr": "Hümâm-ı Tebrîzî"
+  },
+  "aliases": [],
+  "author_death_hijri": 714,
+  "author_death_ce": 1314,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "homam",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/homam",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/homam",
+      "external_url": null,
+      "size_bytes": 304884,
+      "checksum_sha256": "49c12739fdddc860db9a09775ae42cf7610213b56dbea0822856e88b1067b8ad",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "oir-007843",
+  "slug": "1322-umman-samani-guzida-yi-ashar",
+  "title": {
+    "canonical": "Guzida-yi Ashar",
+    "fa": "گزیدهٔ اشعار",
+    "tr": "Seçme Şiirler"
+  },
+  "author": {
+    "canonical": "Umman Samani",
+    "fa": "عمان سامانی",
+    "tr": "Ummân-ı Sâmânî"
+  },
+  "aliases": [],
+  "author_death_hijri": 1322,
+  "author_death_ce": 1904,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "omman",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/omman",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/omman",
+      "external_url": null,
+      "size_bytes": 47341,
+      "checksum_sha256": "093efd9955f43181944841cbb14d51f3db20b0187d9849ef4d82ce577d28fad5",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

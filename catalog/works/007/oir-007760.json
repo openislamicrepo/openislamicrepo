@@ -1,0 +1,50 @@
+{
+  "id": "oir-007760",
+  "slug": "0934-abd-latif-birjandi-tarjuma-yi-manzum-i-arbain-hadith",
+  "title": {
+    "canonical": "Tarjuma-yi Manzum-i Arbain Hadith",
+    "fa": "ترجمۀ منظوم اربعین حدیث در منقبت امام علی علیه السلام",
+    "tr": "Manzum Kırk Hadis Tercümesi"
+  },
+  "author": {
+    "canonical": "Abd al-Latif Birjandi",
+    "fa": "عبداللطیف بیرجندی",
+    "tr": "Abdüllatîf-i Bircendî"
+  },
+  "aliases": [],
+  "author_death_hijri": 934,
+  "author_death_ce": 1528,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "hadith",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "birjandi/arbaein",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/birjandi/arbaein",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/birjandi-arbaein",
+      "external_url": null,
+      "size_bytes": 27645,
+      "checksum_sha256": "dbd95b21afb083fbea72542ffff3fb43093c2565df47d748ca88f31b8d941f78",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

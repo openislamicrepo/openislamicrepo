@@ -1,0 +1,50 @@
+{
+  "id": "oir-007863",
+  "slug": "1367-abd-rahim-hairi-majma-al-asrar",
+  "title": {
+    "canonical": "Majma al-Asrar",
+    "fa": "مجمع الاسرار",
+    "tr": "Mecmau'l-esrâr"
+  },
+  "author": {
+    "canonical": "Abd al-Rahim Hairi",
+    "fa": "عبدالرحیم حائری",
+    "tr": "Abdürrahîm-i Hâirî"
+  },
+  "aliases": [],
+  "author_death_hijri": 1367,
+  "author_death_ce": 1948,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tasawwuf",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "fosooli/majma-ol-asrar",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/fosooli/majma-ol-asrar",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/fosooli-majma-ol-asrar",
+      "external_url": null,
+      "size_bytes": 88493,
+      "checksum_sha256": "afc6e042e3b78b337bbc90917f24519087074e073d6898b9aa98d3782f05d9ba",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

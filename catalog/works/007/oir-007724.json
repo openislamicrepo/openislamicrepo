@@ -1,0 +1,50 @@
+{
+  "id": "oir-007724",
+  "slug": "0790-shams-din-muhammad-kawsaj-burzu-nama",
+  "title": {
+    "canonical": "Burzu Nama",
+    "fa": "برزونامه (بخش کهن)",
+    "tr": "Berzûnâme"
+  },
+  "author": {
+    "canonical": "Shams al-Din Muhammad Kawsaj",
+    "fa": "محمد کوسج",
+    "tr": "Şemseddîn Muhammed-i Kevsec"
+  },
+  "aliases": [],
+  "author_death_hijri": 790,
+  "author_death_ce": 1388,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "koosaj/borzooname",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/koosaj/borzooname",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/koosaj-borzooname",
+      "external_url": null,
+      "size_bytes": 423524,
+      "checksum_sha256": "ca7ec64be72131825c24ed81af7e4c258251f888fa0a0d318bca61b9fd262b3d",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

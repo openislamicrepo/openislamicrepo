@@ -1,0 +1,50 @@
+{
+  "id": "oir-007666",
+  "slug": "0569-suzani-samarqandi-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "fa": "دیوان اشعار",
+    "tr": "Dîvân"
+  },
+  "author": {
+    "canonical": "Suzani Samarqandi",
+    "fa": "سوزنی سمرقندی",
+    "tr": "Sûzenî-i Semerkandî"
+  },
+  "aliases": [],
+  "author_death_hijri": 569,
+  "author_death_ce": 1174,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "soozani",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/soozani",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/soozani",
+      "external_url": null,
+      "size_bytes": 1027111,
+      "checksum_sha256": "6d53c95d63f43ee711acc8759693e8cbde83a328813ae786a6e6881bc72782a5",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

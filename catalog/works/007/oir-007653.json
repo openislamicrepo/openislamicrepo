@@ -1,0 +1,50 @@
+{
+  "id": "oir-007653",
+  "slug": "0540-falaki-shirwani-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "fa": "دیوان اشعار",
+    "tr": "Dîvân"
+  },
+  "author": {
+    "canonical": "Falaki Shirwani",
+    "fa": "فلکی شروانی",
+    "tr": "Felekî-i Şirvânî"
+  },
+  "aliases": [],
+  "author_death_hijri": 540,
+  "author_death_ce": 1145,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "falaki",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/falaki",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/falaki",
+      "external_url": null,
+      "size_bytes": 140756,
+      "checksum_sha256": "2163f3a7e00e995f898966c5e3b7a21d18a5ed4c945cc4ddabf17b52f1cb0b2f",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 name: Release
-run-name: "${{ github.event_name == 'push' && format('{0}: catalog release', github.ref_name) || 'v0.0.4+: monthly check of the Quran texts' }}"
+run-name: "${{ github.event_name == 'push' && format('{0}: catalog release', github.ref_name) || 'v0.0.5+: monthly check of the Quran texts' }}"
 
 on:
   push:
@@ -46,6 +46,9 @@ jobs:
       - name: Build the release files
         if: github.event_name == 'push' || steps.due.outputs.release == 'yes'
         run: python .github/scripts/catalog.py build
+      - name: Make the books of Ganjoor that the repository does not have yet
+        if: github.event_name == 'push' || steps.due.outputs.release == 'yes'
+        run: python .github/scripts/ganjoor.py
       - name: Copy new texts from their archives into the repository
         if: github.event_name == 'push' || steps.due.outputs.release == 'yes'
         run: python .github/scripts/catalog.py store

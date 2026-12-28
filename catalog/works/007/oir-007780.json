@@ -1,0 +1,50 @@
+{
+  "id": "oir-007780",
+  "slug": "1056-qudsi-mashhadi-saqi-nama",
+  "title": {
+    "canonical": "Saqi Nama",
+    "fa": "ساقی‌نامه",
+    "tr": "Sâkīnâme"
+  },
+  "author": {
+    "canonical": "Qudsi Mashhadi",
+    "fa": "قدسی مشهدی",
+    "tr": "Kudsî-i Meşhedî"
+  },
+  "aliases": [],
+  "author_death_hijri": 1056,
+  "author_death_ce": 1646,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "ghodsi/saaghinamegm",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/ghodsi/saaghinamegm",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/ghodsi-saaghinamegm",
+      "external_url": null,
+      "size_bytes": 240102,
+      "checksum_sha256": "39b35a184963dfb99328693ff4ed3eb43f847854746fd78ccc3c59193401701b",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

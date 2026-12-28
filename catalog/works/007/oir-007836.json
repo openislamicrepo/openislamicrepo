@@ -1,0 +1,50 @@
+{
+  "id": "oir-007836",
+  "slug": "1316-safi-ali-shah-tafsir-manzum-quran",
+  "title": {
+    "canonical": "Tafsir Manzum Quran",
+    "fa": "تفسیر منظوم قرآن کریم",
+    "tr": "Manzum Kur'an Tefsiri"
+  },
+  "author": {
+    "canonical": "Safi Ali Shah",
+    "fa": "صفی علیشاه",
+    "tr": "Safî Ali Şah"
+  },
+  "aliases": [],
+  "author_death_hijri": 1316,
+  "author_death_ce": 1898,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tafsir",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "safi/tafsir",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/safi/tafsir",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/safi-tafsir",
+      "external_url": null,
+      "size_bytes": 5985279,
+      "checksum_sha256": "90da6a2266ffb429684fe35fc3161a5e7c7d1367d03797675aaf7575ee26e345",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

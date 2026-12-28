@@ -1,0 +1,50 @@
+{
+  "id": "oir-007856",
+  "slug": "1333-samit-burujirdi-iftitah-riyad-al-shahada",
+  "title": {
+    "canonical": "Iftitah Riyad al-Shahada",
+    "fa": "افتتاح ریاض الشهاده (دیوان صامت)",
+    "tr": "İftitâh-ı Riyâzü'ş-şehâde"
+  },
+  "author": {
+    "canonical": "Samit Burujirdi",
+    "fa": "صامت بروجردی",
+    "tr": "Sâmit-i Burûcirdî"
+  },
+  "aliases": [],
+  "author_death_hijri": 1333,
+  "author_death_ce": 1915,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "samet/eftetah",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/samet/eftetah",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/samet-eftetah",
+      "external_url": null,
+      "size_bytes": 36437,
+      "checksum_sha256": "1e0a070cff4cdab7ca26ac61d5218df94cf6e7920372adaede964baabcb60922",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

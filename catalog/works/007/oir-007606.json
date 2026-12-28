@@ -1,0 +1,50 @@
+{
+  "id": "oir-007606",
+  "slug": "0325-shahid-balkhi-ashar",
+  "title": {
+    "canonical": "Ashar",
+    "fa": "دیوان اشعار",
+    "tr": "Şiirler"
+  },
+  "author": {
+    "canonical": "Shahid Balkhi",
+    "fa": "شهید بلخی",
+    "tr": "Şehîd-i Belhî"
+  },
+  "aliases": [],
+  "author_death_hijri": 325,
+  "author_death_ce": 937,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "shahid",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/shahid",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/shahid",
+      "external_url": null,
+      "size_bytes": 13405,
+      "checksum_sha256": "288f5b8b53870b9b0d6f235a7c29a23cf91d80e8c7772b46aef9bc9a118f9d89",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

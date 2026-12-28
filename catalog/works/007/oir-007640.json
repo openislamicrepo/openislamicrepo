@@ -1,0 +1,50 @@
+{
+  "id": "oir-007640",
+  "slug": "0475-nasir-khusraw-jami-al-hikmatayn",
+  "title": {
+    "canonical": "Jami al-Hikmatayn",
+    "fa": "جامع الحکمتین",
+    "tr": "Câmiu'l-hikmeteyn"
+  },
+  "author": {
+    "canonical": "Nasir Khusraw",
+    "fa": "ناصر خسرو",
+    "tr": "Nâsır-ı Hüsrev"
+  },
+  "aliases": [],
+  "author_death_hijri": 475,
+  "author_death_ce": 1082,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "philosophy",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "naserkhosro/jame-ol-hekmatayn",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/naserkhosro/jame-ol-hekmatayn",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/naserkhosro-jame-ol-hekmatayn",
+      "external_url": null,
+      "size_bytes": 551997,
+      "checksum_sha256": "288a11428a1ecd9e971323229ff7aba4feabeb520651b38e1addc14eab65eced",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

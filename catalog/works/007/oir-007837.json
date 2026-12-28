@@ -1,0 +1,50 @@
+{
+  "id": "oir-007837",
+  "slug": "1317-muhit-qummi-rubaiyat",
+  "title": {
+    "canonical": "Rubaiyat",
+    "fa": "رباعیات",
+    "tr": "Rubâiyyât"
+  },
+  "author": {
+    "canonical": "Muhit Qummi",
+    "fa": "محیط قمی",
+    "tr": "Muhît-i Kummî"
+  },
+  "aliases": [],
+  "author_death_hijri": 1317,
+  "author_death_ce": 1899,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "mohit",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/mohit",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/mohit",
+      "external_url": null,
+      "size_bytes": 1346,
+      "checksum_sha256": "bdf8c8965e07a9f6d50619e6ac191253fac5dac246c7dc4a0dc8a66e8889c50a",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "oir-007747",
+  "slug": "0893-nizam-qari-diwan-albisa",
+  "title": {
+    "canonical": "Diwan Albisa",
+    "fa": "دیوان البسه",
+    "tr": "Dîvân-ı Elbise"
+  },
+  "author": {
+    "canonical": "Nizam Qari",
+    "fa": "نظام قاری",
+    "tr": "Nizâm-ı Kārî"
+  },
+  "aliases": [],
+  "author_death_hijri": 893,
+  "author_death_ce": 1488,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "ghari/albase",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/ghari/albase",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/ghari-albase",
+      "external_url": null,
+      "size_bytes": 350556,
+      "checksum_sha256": "0038114521e436735be4bf403e42db9f7a7acc814a6df36166263fa9e86de1dc",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

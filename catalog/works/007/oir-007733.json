@@ -1,0 +1,50 @@
+{
+  "id": "oir-007733",
+  "slug": "0809-shams-maghribi-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "fa": "دیوان اشعار",
+    "tr": "Dîvân"
+  },
+  "author": {
+    "canonical": "Shams Maghribi",
+    "fa": "شمس مغربی",
+    "tr": "Şems-i Mağribî"
+  },
+  "aliases": [],
+  "author_death_hijri": 809,
+  "author_death_ce": 1406,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tasawwuf",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "maghrebi",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/maghrebi",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/maghrebi",
+      "external_url": null,
+      "size_bytes": 306852,
+      "checksum_sha256": "eaf5a7114c3dfdd35f547a15fe7323fd452a8527ed7d708d2b2a9c9adde48265",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

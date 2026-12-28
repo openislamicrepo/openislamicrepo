@@ -1,0 +1,50 @@
+{
+  "id": "oir-007819",
+  "slug": "1260-saghar-kangawari-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "fa": "دیوان اشعار",
+    "tr": "Dîvân"
+  },
+  "author": {
+    "canonical": "Saghar Kangawari",
+    "fa": "ساغر کنگاوری",
+    "tr": "Sâgar-ı Kengâverî"
+  },
+  "aliases": [],
+  "author_death_hijri": 1260,
+  "author_death_ce": 1844,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "saaghar",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/saaghar",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/saaghar",
+      "external_url": null,
+      "size_bytes": 228743,
+      "checksum_sha256": "e5b45a5bef25e3fedaecdc0665b6df0db65fbd03fdfaf99b75692ba0e8415fb8",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

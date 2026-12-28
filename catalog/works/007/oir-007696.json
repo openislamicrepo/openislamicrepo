@@ -1,0 +1,50 @@
+{
+  "id": "oir-007696",
+  "slug": "0686-majd-hamgar-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "fa": "دیوان اشعار",
+    "tr": "Dîvân"
+  },
+  "author": {
+    "canonical": "Majd Hamgar",
+    "fa": "مجد همگر",
+    "tr": "Mecd-i Hemger"
+  },
+  "aliases": [],
+  "author_death_hijri": 686,
+  "author_death_ce": 1287,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "hamgar",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/hamgar",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/hamgar",
+      "external_url": null,
+      "size_bytes": 720661,
+      "checksum_sha256": "542412dd5a93472360aa9d4aae6ae4a96ae148cbe669a0e28c726073e03b3c5a",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

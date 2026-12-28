@@ -1,0 +1,50 @@
+{
+  "id": "oir-007713",
+  "slug": "0720-mahmud-shabistari-haqq-al-yaqin",
+  "title": {
+    "canonical": "Haqq al-Yaqin",
+    "fa": "حقّ الیقین فی معرفة رب العالمین",
+    "tr": "Hakku'l-yakīn"
+  },
+  "author": {
+    "canonical": "Mahmud Shabistari",
+    "fa": "محمود شبستري",
+    "tr": "Mahmûd-ı Şebüsterî"
+  },
+  "aliases": [],
+  "author_death_hijri": 720,
+  "author_death_ce": 1320,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tasawwuf",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "shabestari/hagholyaghin",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/shabestari/hagholyaghin",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/shabestari-hagholyaghin",
+      "external_url": null,
+      "size_bytes": 76361,
+      "checksum_sha256": "720c0b718098a050913721af50df5f6a44661e80dea4987a0d147ceae40ab2b7",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

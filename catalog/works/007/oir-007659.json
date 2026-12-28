@@ -1,0 +1,50 @@
+{
+  "id": "oir-007659",
+  "slug": "0548-uthman-mukhtari-hunar-nama-yi-yamini",
+  "title": {
+    "canonical": "Hunar Nama-yi Yamini",
+    "fa": "مثنوی هنرنامهٔ یمینی",
+    "tr": "Hünernâme-i Yemînî"
+  },
+  "author": {
+    "canonical": "Uthman Mukhtari",
+    "fa": "عثمان مختاری",
+    "tr": "Osmân-ı Muhtârî"
+  },
+  "aliases": [],
+  "author_death_hijri": 548,
+  "author_death_ce": 1153,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "mokhtari/yamini",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/mokhtari/yamini",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/mokhtari-yamini",
+      "external_url": null,
+      "size_bytes": 47708,
+      "checksum_sha256": "2731a8fb18361233d1d86253a61ad51034af4d17e37fc2b1e052927ad94d1349",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

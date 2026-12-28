@@ -1,0 +1,50 @@
+{
+  "id": "oir-007775",
+  "slug": "1040-abu-hasan-farahani-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "fa": "دیوان اشعار",
+    "tr": "Dîvân"
+  },
+  "author": {
+    "canonical": "Abu al-Hasan Farahani",
+    "fa": "ابوالحسن فراهانی",
+    "tr": "Ebü'l-Hasan-ı Ferâhânî"
+  },
+  "aliases": [],
+  "author_death_hijri": 1040,
+  "author_death_ce": 1631,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "abolhasan",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/abolhasan",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/abolhasan",
+      "external_url": null,
+      "size_bytes": 247497,
+      "checksum_sha256": "0b07b13a8f1ff9b64f4a886c63b3213e5871d10bbf042bcdabd07fa2b417f385",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "oir-007811",
+  "slug": "1244-nashat-isfahani-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "fa": "دیوان اشعار",
+    "tr": "Dîvân"
+  },
+  "author": {
+    "canonical": "Nashat Isfahani",
+    "fa": "نشاط اصفهانی",
+    "tr": "Neşât-ı İsfahânî"
+  },
+  "aliases": [],
+  "author_death_hijri": 1244,
+  "author_death_ce": 1829,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "neshat",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/neshat",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/neshat",
+      "external_url": null,
+      "size_bytes": 472555,
+      "checksum_sha256": "af69d6638211831817fb1594b979c95ce889d8340efc03d1c01a3b4d7aefff84",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

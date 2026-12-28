@@ -1,0 +1,50 @@
+{
+  "id": "oir-007702",
+  "slug": "0712-sultan-walad-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "fa": "دیوان اشعار",
+    "tr": "Dîvân"
+  },
+  "author": {
+    "canonical": "Sultan Walad",
+    "fa": "سلطان ولد",
+    "tr": "Sultan Veled"
+  },
+  "aliases": [],
+  "author_death_hijri": 712,
+  "author_death_ce": 1312,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "valad",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/valad",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/valad",
+      "external_url": null,
+      "size_bytes": 1539987,
+      "checksum_sha256": "adc5edf5a14b89e95fcddea63f410682a8e175efbf39d694e240adc959126d79",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

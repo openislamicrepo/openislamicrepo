@@ -1,0 +1,51 @@
+{
+  "id": "oir-007824",
+  "slug": "1300-mulla-hadi-sabzawari-diwan-asrar",
+  "title": {
+    "canonical": "Diwan Asrar",
+    "fa": "دیوان اشعار",
+    "tr": "Dîvân-ı Esrâr"
+  },
+  "author": {
+    "canonical": "Mulla Hadi Sabzawari",
+    "ar": "الملا هادى السبزواري",
+    "fa": "حکیم سبزواری",
+    "tr": "Molla Hâdî-i Sebzvârî"
+  },
+  "aliases": [],
+  "author_death_hijri": 1300,
+  "author_death_ce": 1883,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "asrar",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/asrar",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/asrar",
+      "external_url": null,
+      "size_bytes": 209818,
+      "checksum_sha256": "528f347ac5590785ba2dd5b2b37133ce1a8c2f40e66ab971a32632bf70ff390a",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

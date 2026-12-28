@@ -1,0 +1,50 @@
+{
+  "id": "oir-007807",
+  "slug": "1229-sahab-isfahani-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "fa": "دیوان اشعار",
+    "tr": "Dîvân"
+  },
+  "author": {
+    "canonical": "Sahab Isfahani",
+    "fa": "سحاب اصفهانی",
+    "tr": "Sehâb-ı İsfahânî"
+  },
+  "aliases": [],
+  "author_death_hijri": 1229,
+  "author_death_ce": 1814,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "sahab",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/sahab",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/sahab",
+      "external_url": null,
+      "size_bytes": 425754,
+      "checksum_sha256": "bcba8089e011770eb30127d49833778a10017a7b94a385ad431ec701c9d1fe3c",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

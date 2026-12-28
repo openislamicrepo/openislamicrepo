@@ -1,0 +1,51 @@
+{
+  "id": "oir-007672",
+  "slug": "0573-rashid-din-watwat-namaha",
+  "title": {
+    "canonical": "Namaha",
+    "fa": "نامه‌ها",
+    "tr": "Mektuplar"
+  },
+  "author": {
+    "canonical": "Rashid al-Din al-Watwat",
+    "ar": "رشيد الدين الوطواط",
+    "fa": "رشیدالدین وطواط",
+    "tr": "Reşîdüddîn-i Vatvât"
+  },
+  "aliases": [],
+  "author_death_hijri": 573,
+  "author_death_ce": 1178,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "vatvat/nameha",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/vatvat/nameha",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/vatvat-nameha",
+      "external_url": null,
+      "size_bytes": 248039,
+      "checksum_sha256": "c034929b4ee76fc4a15ad4a5bf8d320bdb3c0f8d8b9ae857838e742e63c3fd73",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

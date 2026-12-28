@@ -1,0 +1,50 @@
+{
+  "id": "oir-007861",
+  "slug": "1361-muhammad-husayn-gharawi-isfahani-diwan-kumpani",
+  "title": {
+    "canonical": "Diwan Kumpani",
+    "fa": "دیوان کمپانی",
+    "tr": "Dîvân-ı Kumpânî"
+  },
+  "author": {
+    "canonical": "Muhammad Husayn Gharawi Isfahani",
+    "fa": "محمدحسین غروی اصفهانی",
+    "tr": "Muhammed Hüseyn-i Garavî-i İsfahânî"
+  },
+  "aliases": [],
+  "author_death_hijri": 1361,
+  "author_death_ce": 1942,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "moftagher/divan",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/moftagher/divan",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/moftagher-divan",
+      "external_url": null,
+      "size_bytes": 460593,
+      "checksum_sha256": "786ad5ec83c91ec0c064490e99be2e9305ce06ad069b7901d25390bc65dc1eec",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

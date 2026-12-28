@@ -1,0 +1,50 @@
+{
+  "id": "oir-007772",
+  "slug": "1021-naziri-nishaburi-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "fa": "دیوان اشعار",
+    "tr": "Dîvân"
+  },
+  "author": {
+    "canonical": "Naziri Nishaburi",
+    "fa": "نظیری نیشابوری",
+    "tr": "Nazîrî-i Nîşâbûrî"
+  },
+  "aliases": [],
+  "author_death_hijri": 1021,
+  "author_death_ce": 1612,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "naziri",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/naziri",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/naziri",
+      "external_url": null,
+      "size_bytes": 1110450,
+      "checksum_sha256": "7a64b6dcb1659ba9b2fe8303e665fcaf2e061f95fcb438a8b3dbc9ed414bc7a8",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

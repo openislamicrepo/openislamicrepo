@@ -1,0 +1,50 @@
+{
+  "id": "oir-007763",
+  "slug": "0942-ahli-shirazi-sham-u-parwana",
+  "title": {
+    "canonical": "Sham U Parwana",
+    "fa": "شمع و پروانه",
+    "tr": "Şem' ü Pervâne"
+  },
+  "author": {
+    "canonical": "Ahli Shirazi",
+    "fa": "اهلی شیرازی",
+    "tr": "Ehlî-i Şîrâzî"
+  },
+  "aliases": [],
+  "author_death_hijri": 942,
+  "author_death_ce": 1536,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "ahli/shamopar",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/ahli/shamopar",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/ahli-shamopar",
+      "external_url": null,
+      "size_bytes": 103277,
+      "checksum_sha256": "cdc30f9aa50d60427f7bf1df588dc30d007029e3f659fad152f7fb4025453aeb",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

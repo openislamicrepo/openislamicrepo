@@ -1,0 +1,50 @@
+{
+  "id": "oir-007617",
+  "slug": "0351-turki-kashi-ilaqi-ashar",
+  "title": {
+    "canonical": "Ashar",
+    "fa": "اشعار پراکنده",
+    "tr": "Şiirler"
+  },
+  "author": {
+    "canonical": "Turki Kashi Ilaqi",
+    "fa": "ترکی کشی",
+    "tr": "Türkî-i Keşî-i Îlâkī"
+  },
+  "aliases": [],
+  "author_death_hijri": 351,
+  "author_death_ce": 962,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "kashi",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/kashi",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/kashi",
+      "external_url": null,
+      "size_bytes": 1879,
+      "checksum_sha256": "e9ec54dbc83d15b82192ba61b875b5b9486fa954590be80251ff252a72f34aab",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

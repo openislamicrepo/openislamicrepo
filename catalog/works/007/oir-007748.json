@@ -1,0 +1,50 @@
+{
+  "id": "oir-007748",
+  "slug": "0898-nur-din-abd-rahman-jami-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "fa": "دیوان اشعار",
+    "tr": "Dîvân"
+  },
+  "author": {
+    "canonical": "Nur al-Din Abd al-Rahman Jami",
+    "fa": "نور الدين عبد الرحمان جامي",
+    "tr": "Abdurrahman-ı Câmî"
+  },
+  "aliases": [],
+  "author_death_hijri": 898,
+  "author_death_ce": 1493,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "jami",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/jami",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/jami",
+      "external_url": null,
+      "size_bytes": 2031623,
+      "checksum_sha256": "1dac2cc63c6ad1b511e3de28dc3e4aefe708455c126328dfe9fad7d235911fbb",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

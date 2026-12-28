@@ -1,0 +1,51 @@
+{
+  "id": "oir-007652",
+  "slug": "0515-umar-khayyam-nawruz-nama",
+  "title": {
+    "canonical": "Nawruz Nama",
+    "fa": "نوروزنامه",
+    "tr": "Nevrûznâme"
+  },
+  "author": {
+    "canonical": "Umar Khayyam",
+    "ar": "غياث الدين أبو الفتح عمر بن إبراهيم الخيام",
+    "fa": "خیام نیشابوری",
+    "tr": "Ömer Hayyâm"
+  },
+  "aliases": [],
+  "author_death_hijri": 515,
+  "author_death_ce": 1121,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "khayyam/nouroozname",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/khayyam/nouroozname",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/khayyam-nouroozname",
+      "external_url": null,
+      "size_bytes": 125955,
+      "checksum_sha256": "56cedd584c18af23533863833594bc53a19e6f5ec4541aedf7d33aff9583aaec",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

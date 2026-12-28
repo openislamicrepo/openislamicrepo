@@ -1,0 +1,51 @@
+{
+  "id": "oir-007814",
+  "slug": "1244-ahmad-naraqi-miraj-al-saada",
+  "title": {
+    "canonical": "Miraj al-Saada",
+    "fa": "معراج السعادة",
+    "tr": "Mi'râcü's-saâde"
+  },
+  "author": {
+    "canonical": "Ahmad Naraqi",
+    "ar": "المحقق النراقي",
+    "fa": "ملا احمد نراقی",
+    "tr": "Molla Ahmed-i Nerâkī"
+  },
+  "aliases": [],
+  "author_death_hijri": 1244,
+  "author_death_ce": 1829,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tasawwuf",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "naraghi/meraj",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/naraghi/meraj",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/naraghi-meraj",
+      "external_url": null,
+      "size_bytes": 2390910,
+      "checksum_sha256": "84cfa30fcbde0d491120e7e2091e60fd444fad204c6bf01c2886bae265a078dd",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "oir-007723",
+  "slug": "0775-ubayd-zakani-akhlaq-al-ashraf",
+  "title": {
+    "canonical": "Akhlaq al-Ashraf",
+    "fa": "اخلاق الاشراف",
+    "tr": "Ahlâku'l-eşrâf"
+  },
+  "author": {
+    "canonical": "Ubayd Zakani",
+    "fa": "عبيد زاكاني",
+    "tr": "Ubeyd-i Zâkânî"
+  },
+  "aliases": [],
+  "author_death_hijri": 775,
+  "author_death_ce": 1373,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "obeyd/aa",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/obeyd/aa",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/obeyd-aa",
+      "external_url": null,
+      "size_bytes": 61443,
+      "checksum_sha256": "76f7c5d493f654f79b8e1a9566b0a195e4692a1c32558c7f45cc60a719566a78",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

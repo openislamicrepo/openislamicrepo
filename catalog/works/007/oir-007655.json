@@ -1,0 +1,50 @@
+{
+  "id": "oir-007655",
+  "slug": "0546-adib-sabir-tirmidhi-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "fa": "دیوان اشعار",
+    "tr": "Dîvân"
+  },
+  "author": {
+    "canonical": "Adib Sabir Tirmidhi",
+    "fa": "ادیب صابر",
+    "tr": "Edîb Sâbir-i Tirmizî"
+  },
+  "aliases": [],
+  "author_death_hijri": 546,
+  "author_death_ce": 1151,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "saber",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/saber",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/saber",
+      "external_url": null,
+      "size_bytes": 755069,
+      "checksum_sha256": "4b076b0ac0871b4896e62187a7f261eb210ebcde2c5a8cbd611e0b7ebb387009",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

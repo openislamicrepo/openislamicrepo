@@ -1,0 +1,50 @@
+{
+  "id": "oir-007752",
+  "slug": "0898-nur-din-abd-rahman-jami-namaha-az-nuskhaha-yi-khatti",
+  "title": {
+    "canonical": "Namaha az Nuskhaha-yi Khatti",
+    "fa": "نامه‌ها از نسخه‌های خطی",
+    "tr": "Yazma Nüshalardan Mektuplar"
+  },
+  "author": {
+    "canonical": "Nur al-Din Abd al-Rahman Jami",
+    "fa": "نور الدين عبد الرحمان جامي",
+    "tr": "Abdurrahman-ı Câmî"
+  },
+  "aliases": [],
+  "author_death_hijri": 898,
+  "author_death_ce": 1493,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "jami/nameha-nosakh",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/jami/nameha-nosakh",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/jami-nameha-nosakh",
+      "external_url": null,
+      "size_bytes": 28115,
+      "checksum_sha256": "64dbadcadea5a04657ada37d6c41f05be493ffd456409aefd19213ab3bc11b5b",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

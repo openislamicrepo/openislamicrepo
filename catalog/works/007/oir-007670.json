@@ -1,0 +1,51 @@
+{
+  "id": "oir-007670",
+  "slug": "0573-rashid-din-watwat-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "fa": "دیوان اشعار",
+    "tr": "Dîvân"
+  },
+  "author": {
+    "canonical": "Rashid al-Din al-Watwat",
+    "ar": "رشيد الدين الوطواط",
+    "fa": "رشیدالدین وطواط",
+    "tr": "Reşîdüddîn-i Vatvât"
+  },
+  "aliases": [],
+  "author_death_hijri": 573,
+  "author_death_ce": 1178,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "vatvat",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/vatvat",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/vatvat",
+      "external_url": null,
+      "size_bytes": 951389,
+      "checksum_sha256": "ae10b099a227a01821bbbc462a42652a76e9f01842b0e09ac41a9eedf77c2d70",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

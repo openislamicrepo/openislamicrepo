@@ -1,0 +1,50 @@
+{
+  "id": "oir-007629",
+  "slug": "0480-unsur-maali-kaykawus-qabus-nama",
+  "title": {
+    "canonical": "Qabus Nama",
+    "fa": "قابوس‌نامه",
+    "tr": "Kābusnâme"
+  },
+  "author": {
+    "canonical": "Unsur al-Maali Kaykawus",
+    "fa": "عنصرالمعالی کیکاووس",
+    "tr": "Keykâvus b. İskender"
+  },
+  "aliases": [],
+  "author_death_hijri": 480,
+  "author_death_ce": 1087,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "keikavus/ghaboosname",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/keikavus/ghaboosname",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/keikavus-ghaboosname",
+      "external_url": null,
+      "size_bytes": 467918,
+      "checksum_sha256": "fb49cb25a1355eedd018a8ac06b6592a6253e7cb62dc2577959f5223c2d42873",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

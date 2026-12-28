@@ -1,0 +1,50 @@
+{
+  "id": "oir-007628",
+  "slug": "0465-azraqi-harawi-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "fa": "دیوان اشعار",
+    "tr": "Dîvân"
+  },
+  "author": {
+    "canonical": "Azraqi Harawi",
+    "fa": "ازرقی هروی",
+    "tr": "Ezrakī-i Herevî"
+  },
+  "aliases": [],
+  "author_death_hijri": 465,
+  "author_death_ce": 1073,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "azraghi",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/azraghi",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/azraghi",
+      "external_url": null,
+      "size_bytes": 325816,
+      "checksum_sha256": "0fcd1feed6d3b7e835e0d53e00fcd884be887ee90576992b28e4d55f21afb072",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

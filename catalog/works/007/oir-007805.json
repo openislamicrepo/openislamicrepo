@@ -1,0 +1,50 @@
+{
+  "id": "oir-007805",
+  "slug": "1212-nur-ali-shah-isfahani-jami-al-asrar",
+  "title": {
+    "canonical": "Jami al-Asrar",
+    "fa": "جامع الاسرار",
+    "tr": "Câmiu'l-esrâr"
+  },
+  "author": {
+    "canonical": "Nur Ali Shah Isfahani",
+    "fa": "نورعلیشاه",
+    "tr": "Nûr Ali Şah"
+  },
+  "aliases": [],
+  "author_death_hijri": 1212,
+  "author_death_ce": 1797,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tasawwuf",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "noorali/jame",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/noorali/jame",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/noorali-jame",
+      "external_url": null,
+      "size_bytes": 79945,
+      "checksum_sha256": "138c809571c3120dcc756c21f69b11a0a82cbda6bcc189f599203c6ba1505277",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

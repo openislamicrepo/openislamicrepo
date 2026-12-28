@@ -1,0 +1,51 @@
+{
+  "id": "oir-007633",
+  "slug": "0481-abu-ismail-harawi-sad-maydan",
+  "title": {
+    "canonical": "Sad Maydan",
+    "fa": "صد میدان",
+    "tr": "Sad Meydân"
+  },
+  "author": {
+    "canonical": "Abu Ismail al-Harawi",
+    "ar": "أبو اسماعيل الهروي",
+    "fa": "خواجه عبدالله انصاری",
+    "tr": "Hâce Abdullah-ı Herevî"
+  },
+  "aliases": [],
+  "author_death_hijri": 481,
+  "author_death_ce": 1088,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tasawwuf",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "abdullah/100meydan",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/abdullah/100meydan",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/abdullah-100meydan",
+      "external_url": null,
+      "size_bytes": 108136,
+      "checksum_sha256": "9f86e2de12d1e96e4c00103407b3c474d5b121e703882489647d27097cd72525",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

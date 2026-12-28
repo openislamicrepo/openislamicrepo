@@ -1,0 +1,50 @@
+{
+  "id": "oir-007663",
+  "slug": "0559-qiwami-razi-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "fa": "دیوان اشعار",
+    "tr": "Dîvân"
+  },
+  "author": {
+    "canonical": "Qiwami Razi",
+    "fa": "قوامی رازی",
+    "tr": "Kıvâmî-i Râzî"
+  },
+  "aliases": [],
+  "author_death_hijri": 559,
+  "author_death_ce": 1164,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "ghavami",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/ghavami",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/ghavami",
+      "external_url": null,
+      "size_bytes": 398746,
+      "checksum_sha256": "7502035255b385b64227074d8ee6f44899848cbd0830068b91c8e22136ef57d7",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "oir-007712",
+  "slug": "0720-mahmud-shabistari-saadat-nama",
+  "title": {
+    "canonical": "Saadat Nama",
+    "fa": "سعادت نامه",
+    "tr": "Saâdetnâme"
+  },
+  "author": {
+    "canonical": "Mahmud Shabistari",
+    "fa": "محمود شبستري",
+    "tr": "Mahmûd-ı Şebüsterî"
+  },
+  "aliases": [],
+  "author_death_hijri": 720,
+  "author_death_ce": 1320,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tasawwuf",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "shabestari/saadatname",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/shabestari/saadatname",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/shabestari-saadatname",
+      "external_url": null,
+      "size_bytes": 156337,
+      "checksum_sha256": "cda3ebc7af088127972344be29d100ac2e07d85f10b6a1e4bd6d69c6953f4345",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

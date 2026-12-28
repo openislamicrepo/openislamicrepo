@@ -1,0 +1,50 @@
+{
+  "id": "oir-007614",
+  "slug": "0351-sani-balkhi-ashar",
+  "title": {
+    "canonical": "Ashar",
+    "fa": "اشعار",
+    "tr": "Şiirler"
+  },
+  "author": {
+    "canonical": "Sani Balkhi",
+    "fa": "صانع بلخی",
+    "tr": "Sâni'-i Belhî"
+  },
+  "aliases": [],
+  "author_death_hijri": 351,
+  "author_death_ce": 962,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "sane",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/sane",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/sane",
+      "external_url": null,
+      "size_bytes": 662,
+      "checksum_sha256": "326f6e7e07ebe47d72949ac0d8675e0fa115a98bdf87eed95e27d6805fe3d907",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

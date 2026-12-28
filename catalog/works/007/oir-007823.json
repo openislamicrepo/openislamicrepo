@@ -1,0 +1,50 @@
+{
+  "id": "oir-007823",
+  "slug": "1288-ashufta-shirazi-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "fa": "غزلیات",
+    "tr": "Dîvân"
+  },
+  "author": {
+    "canonical": "Ashufta Shirazi",
+    "fa": "آشفتهٔ شیرازی",
+    "tr": "Âşüfte-i Şîrâzî"
+  },
+  "aliases": [],
+  "author_death_hijri": 1288,
+  "author_death_ce": 1871,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "ashofte",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/ashofte",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/ashofte",
+      "external_url": null,
+      "size_bytes": 1538937,
+      "checksum_sha256": "d68ceb53caaf3b668c1a90a9ada9513400284ebe98b56e9e11184cea41f771c4",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

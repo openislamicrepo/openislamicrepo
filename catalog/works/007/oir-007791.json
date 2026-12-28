@@ -1,0 +1,50 @@
+{
+  "id": "oir-007791",
+  "slug": "1093-majdhub-tabrizi-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "fa": "دیوان اشعار",
+    "tr": "Dîvân"
+  },
+  "author": {
+    "canonical": "Majdhub Tabrizi",
+    "fa": "مجذوب تبریزی",
+    "tr": "Meczûb-i Tebrîzî"
+  },
+  "aliases": [],
+  "author_death_hijri": 1093,
+  "author_death_ce": 1682,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "majzoob",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/majzoob",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/majzoob",
+      "external_url": null,
+      "size_bytes": 399782,
+      "checksum_sha256": "7f565cbc595ce3c552ad29dec0e2c70abedacff7b658166334aac760a127342e",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

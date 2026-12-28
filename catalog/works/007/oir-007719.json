@@ -1,0 +1,50 @@
+{
+  "id": "oir-007719",
+  "slug": "0721-nizari-quhistani-adab-nama",
+  "title": {
+    "canonical": "Adab Nama",
+    "fa": "ادب‌نامه",
+    "tr": "Edebnâme"
+  },
+  "author": {
+    "canonical": "Nizari Quhistani",
+    "fa": "حکیم نزاری قهستانی",
+    "tr": "Nizârî-i Kuhistânî"
+  },
+  "aliases": [],
+  "author_death_hijri": 721,
+  "author_death_ce": 1321,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "nezari/adabname",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/nezari/adabname",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/nezari-adabname",
+      "external_url": null,
+      "size_bytes": 224351,
+      "checksum_sha256": "e3e84abbd3b32c68f443ddb3eb2b507948dd251a00b686664f83a674e3d18935",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

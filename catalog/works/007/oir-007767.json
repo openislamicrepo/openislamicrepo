@@ -1,0 +1,50 @@
+{
+  "id": "oir-007767",
+  "slug": "0957-ibrahim-shahidi-dede-diwan-farsi",
+  "title": {
+    "canonical": "Diwan Farsi",
+    "fa": "دیوان فارسی",
+    "tr": "Farsça Dîvân"
+  },
+  "author": {
+    "canonical": "Ibrahim Shahidi Dede",
+    "fa": "ابراهیم شاهدی دده",
+    "tr": "İbrâhim Şâhidî Dede"
+  },
+  "aliases": [],
+  "author_death_hijri": 957,
+  "author_death_ce": 1550,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "shahedi",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/shahedi",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/shahedi",
+      "external_url": null,
+      "size_bytes": 82063,
+      "checksum_sha256": "29d1a71322db64caabf042ceeef05fdacbc5d895913fc4c8df020a96c589110f",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

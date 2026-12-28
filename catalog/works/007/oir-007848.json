@@ -1,0 +1,50 @@
+{
+  "id": "oir-007848",
+  "slug": "1325-ilhami-kirmanshahi-husn-manzar",
+  "title": {
+    "canonical": "Husn Manzar",
+    "fa": "گزیدهٔ منظومهٔ «حسن منظر»",
+    "tr": "Hüsn-i Manzar"
+  },
+  "author": {
+    "canonical": "Ilhami Kirmanshahi",
+    "fa": "الهامی کرمانشاهی",
+    "tr": "İlhâmî-i Kirmânşâhî"
+  },
+  "aliases": [],
+  "author_death_hijri": 1325,
+  "author_death_ce": 1907,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "elhami/hm",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/elhami/hm",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/elhami-hm",
+      "external_url": null,
+      "size_bytes": 6270,
+      "checksum_sha256": "00346fdb07241b26fbfd4ce27f876deda7d3270e8797a21387a4c4450633f285",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

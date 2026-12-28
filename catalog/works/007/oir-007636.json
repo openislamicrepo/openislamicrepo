@@ -1,0 +1,51 @@
+{
+  "id": "oir-007636",
+  "slug": "0481-abu-ismail-harawi-sukhanan-pir-tariqat",
+  "title": {
+    "canonical": "Sukhanan Pir Tariqat",
+    "fa": "سخنان پیر طریقت",
+    "tr": "Sühanân-ı Pîr-i Tarîkat"
+  },
+  "author": {
+    "canonical": "Abu Ismail al-Harawi",
+    "ar": "أبو اسماعيل الهروي",
+    "fa": "خواجه عبدالله انصاری",
+    "tr": "Hâce Abdullah-ı Herevî"
+  },
+  "aliases": [],
+  "author_death_hijri": 481,
+  "author_death_ce": 1088,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tasawwuf",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "abdullah/sokhanan",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/abdullah/sokhanan",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/abdullah-sokhanan",
+      "external_url": null,
+      "size_bytes": 184625,
+      "checksum_sha256": "5d8b288fb73b64b2556254cacbd1e3b5b323be0b4e2076a0faac2a90da1d955b",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

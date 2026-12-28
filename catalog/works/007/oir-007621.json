@@ -1,0 +1,50 @@
+{
+  "id": "oir-007621",
+  "slug": "0390-abu-ala-shushtari-ashar",
+  "title": {
+    "canonical": "Ashar",
+    "fa": "اشعار باقیمانده",
+    "tr": "Şiirler"
+  },
+  "author": {
+    "canonical": "Abu al-Ala Shushtari",
+    "fa": "ابوالعلاء شوشتری",
+    "tr": "Ebü'l-Alâ-i Şüşterî"
+  },
+  "aliases": [],
+  "author_death_hijri": 390,
+  "author_death_ce": 1000,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "abolala",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/abolala",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/abolala",
+      "external_url": null,
+      "size_bytes": 1967,
+      "checksum_sha256": "5763e9ae5b0c9fcc3d3efc3982cb1acf643263115d2da3b89bfdf723fc7694bb",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

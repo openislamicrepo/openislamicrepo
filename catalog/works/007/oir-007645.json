@@ -1,0 +1,50 @@
+{
+  "id": "oir-007645",
+  "slug": "0510-anonymous-faramarz-nama",
+  "title": {
+    "canonical": "Faramarz Nama",
+    "fa": "فرامرزنامه",
+    "tr": "Ferâmürznâme"
+  },
+  "author": {
+    "canonical": "Anonymous",
+    "fa": "ناشناس",
+    "tr": "Müellifi meçhul"
+  },
+  "aliases": [],
+  "author_death_hijri": 510,
+  "author_death_ce": 1116,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "nashenas/faramarz",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/nashenas/faramarz",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/nashenas-faramarz",
+      "external_url": null,
+      "size_bytes": 937031,
+      "checksum_sha256": "03273f9ea94347f5e67f51d5b1c81cb48f494a1777717e598c898b42b1aaa2c7",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

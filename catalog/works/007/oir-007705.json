@@ -1,0 +1,50 @@
+{
+  "id": "oir-007705",
+  "slug": "0712-sultan-walad-rabab-nama",
+  "title": {
+    "canonical": "Rabab Nama",
+    "fa": "رباب‌نامه",
+    "tr": "Rebâbnâme"
+  },
+  "author": {
+    "canonical": "Sultan Walad",
+    "fa": "سلطان ولد",
+    "tr": "Sultan Veled"
+  },
+  "aliases": [],
+  "author_death_hijri": 712,
+  "author_death_ce": 1312,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tasawwuf",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "valad/robabname",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/valad/robabname",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/valad-robabname",
+      "external_url": null,
+      "size_bytes": 1035803,
+      "checksum_sha256": "07555574a8a9abc792b04fd6c136de1a28eb99b3c284105511b8ca703f91d160",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

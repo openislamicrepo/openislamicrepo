@@ -1,0 +1,50 @@
+{
+  "id": "oir-007668",
+  "slug": "0570-muhammad-munawwar-asrar-al-tawhid",
+  "title": {
+    "canonical": "Asrar al-Tawhid",
+    "fa": "اسرار التوحید",
+    "tr": "Esrârü't-tevhîd"
+  },
+  "author": {
+    "canonical": "Muhammad ibn Munawwar",
+    "fa": "محمد بن منور",
+    "tr": "Muhammed b. Münevver"
+  },
+  "aliases": [],
+  "author_death_hijri": 570,
+  "author_death_ce": 1175,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tasawwuf",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "mmon/asrar-ot-touhid",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/mmon/asrar-ot-touhid",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/mmon-asrar-ot-touhid",
+      "external_url": null,
+      "size_bytes": 806568,
+      "checksum_sha256": "58151f2394b76bea06e4388b516ed1b556e1b85cc2055cc0db24c4a8a3913d09",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "oir-007765",
+  "slug": "0942-ahli-shirazi-saqi-nama-rubai",
+  "title": {
+    "canonical": "Saqi Nama Rubai",
+    "fa": "ساقینامهٔ رباعی",
+    "tr": "Sâkīnâme-i Rubâî"
+  },
+  "author": {
+    "canonical": "Ahli Shirazi",
+    "fa": "اهلی شیرازی",
+    "tr": "Ehlî-i Şîrâzî"
+  },
+  "aliases": [],
+  "author_death_hijri": 942,
+  "author_death_ce": 1536,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "ahli/saghiname",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/ahli/saghiname",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/ahli-saghiname",
+      "external_url": null,
+      "size_bytes": 27013,
+      "checksum_sha256": "30ff23d18ba4a1ef6a660abdce426bb8c2d3149f8fdb26bf4c7203e3074ef156",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

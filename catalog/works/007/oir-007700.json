@@ -1,0 +1,50 @@
+{
+  "id": "oir-007700",
+  "slug": "0691-sadi-shirazi-rasail-nathr",
+  "title": {
+    "canonical": "Rasail Nathr",
+    "fa": "رسائل نثر",
+    "tr": "Mensur Risâleler"
+  },
+  "author": {
+    "canonical": "Sadi Shirazi",
+    "fa": "سعدی شیرازی",
+    "tr": "Sa'dî-i Şîrâzî"
+  },
+  "aliases": [],
+  "author_death_hijri": 691,
+  "author_death_ce": 1292,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "saadi/nasr",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/saadi/nasr",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/saadi-nasr",
+      "external_url": null,
+      "size_bytes": 93824,
+      "checksum_sha256": "08a11640216b58b0dcbfa4e8bd526481d54f01b3c9824410fa75ebba377d0d2a",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

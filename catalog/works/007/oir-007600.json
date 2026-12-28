@@ -1,0 +1,50 @@
+{
+  "id": "oir-007600",
+  "slug": "0290-abu-salik-gurgani-ashar",
+  "title": {
+    "canonical": "Ashar",
+    "fa": "دیوان اشعار",
+    "tr": "Şiirler"
+  },
+  "author": {
+    "canonical": "Abu Salik Gurgani",
+    "fa": "ابوسلیک گرگانی",
+    "tr": "Ebû Selîk-i Cürcânî"
+  },
+  "aliases": [],
+  "author_death_hijri": 290,
+  "author_death_ce": 903,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "gorgani",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/gorgani",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/gorgani",
+      "external_url": null,
+      "size_bytes": 1913,
+      "checksum_sha256": "645d6abcdbf81cd84c563901c5dee3bc3bc650a0ce6b5b90aed2d14e7e6b4015",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,17 +1,18 @@
 {
   "id": "oir-003186",
-  "slug": "0588-kamal-din-isfahani-diwan",
+  "slug": "0635-kamal-din-ismail-isfahani-diwan",
   "title": {
     "canonical": "Diwan",
     "fa": "ديوان"
   },
   "author": {
-    "canonical": "Kamal al-Din al-Isfahani",
-    "fa": "كمال الدين الاصفهاني"
+    "canonical": "Kamal al-Din Ismail Isfahani",
+    "fa": "کمال‌الدین اسماعیل اصفهانی",
+    "tr": "Kemâleddîn İsmâîl-i İsfahânî"
   },
   "aliases": [],
-  "author_death_hijri": 588,
-  "author_death_ce": 1192,
+  "author_death_hijri": 635,
+  "author_death_ce": 1237,
   "composed_hijri": null,
   "composed_ce": null,
   "category": "literature",
@@ -23,8 +24,30 @@
   "generated": true,
   "sources": [
     {
-      "source_id": "openiti",
+      "source_id": "ganjoor",
       "role": "primary",
+      "upstream_id": "kamal",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/kamal",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/kamal",
+      "external_url": null,
+      "size_bytes": 1741017,
+      "checksum_sha256": "8b0f4f88a573663fd43221ff861a9b0b6729058014d9dec222088fb375115f00",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    },
+    {
+      "source_id": "openiti",
+      "role": "secondary",
       "upstream_id": "0588KamalDinIsfahani.Diwan.AOCP20251117009-per1",
       "upstream_version": "2025.1.9",
       "upstream_url": "https://github.com/OpenITI/RELEASE/blob/v2025.1.9/data/0588KamalDinIsfahani/0588KamalDinIsfahani.Diwan/0588KamalDinIsfahani.Diwan.AOCP20251117009-per1",

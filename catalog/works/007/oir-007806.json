@@ -1,0 +1,50 @@
+{
+  "id": "oir-007806",
+  "slug": "1212-rafiq-isfahani-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "fa": "دیوان اشعار",
+    "tr": "Dîvân"
+  },
+  "author": {
+    "canonical": "Rafiq Isfahani",
+    "fa": "رفیق اصفهانی",
+    "tr": "Refîk-ı İsfahânî"
+  },
+  "aliases": [],
+  "author_death_hijri": 1212,
+  "author_death_ce": 1797,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "rafigh",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/rafigh",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/rafigh",
+      "external_url": null,
+      "size_bytes": 300918,
+      "checksum_sha256": "b295dd3e7443de89d62cc61fda18baf2996514e9793561525f347d185c07bfc7",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

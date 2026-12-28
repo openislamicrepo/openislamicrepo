@@ -2,7 +2,7 @@
 
 An open archive of Islamic scholarly works, with a catalog that connects them across the archives that hold them. One work, one permanent ID, every known edition: machine-readable text, printed PDF or manuscript scan.
 
-The archive holds 7,593 works in more than 12,300 editions, all in full text. Most come from [OpenITI](https://openiti.org) release 2025.1.9, the rest from eight other open archives, listed under [Sources](#sources). Among them are 130 translations of the Quran in 81 languages. Every edition is stored in this repository and has a size and a SHA-256 checksum.
+The archive holds 7,864 works in more than 12,600 editions, all in full text. They were gathered from ten open archives, listed under [Sources](#sources), and put in order here: the same work from different archives stands under one ID. Among them are 130 translations of the Quran in 81 languages. Every edition is stored in this repository and has a size and a SHA-256 checksum.
 
 Works whose authors died after 1374 AH (1955 CE) are included only when their own publisher released them under an open licence. Modern translations and commentaries are included only when their publisher allows copies.
 
@@ -36,6 +36,7 @@ catalog/
   schema/                        JSON Schemas for both
 text/
   openiti/0256/...               full texts, a folder for each year of death (AH)
+  ganjoor/                       Persian books, one file for each
   tafsir-api/  hadith-api/ ...   texts of the other archives, a folder for each
   structured/                    parsed datasets: json, jsonl, xml, csv
 media/
@@ -45,9 +46,9 @@ media/
 
 `index.json` is built at release time and is not committed, so a change to one work is a change to one file.
 
-Texts keep the file names of their archive, so they can be cited and compared. `text/works/` holds second copies of 116 texts at their v0.0.1 addresses; use the `path` in the catalog instead. `text/structured/` and `media/` are ready but hold no files yet.
+Texts keep the file names of their archive, so they can be cited and compared. Ganjoor publishes poems one by one, so its books are joined here by `.github/scripts/ganjoor.py`; the wording is unchanged, and each file names its source, its licence and this change. `text/works/` holds second copies of 116 texts at their v0.0.1 addresses; use the `path` in the catalog instead. `text/structured/` and `media/` are ready but hold no files yet.
 
-The texts take about 23 GB. To work on the catalog without downloading them:
+The texts take about 24 GB. To work on the catalog without downloading them:
 
 ```text
 git clone --filter=blob:none --sparse https://github.com/openislamicrepo/openislamicrepo
@@ -55,7 +56,7 @@ cd openislamicrepo
 git sparse-checkout set catalog .github
 ```
 
-Parsers, converters, the CLI and the apps live in a separate repository, `isrepo`. The only code here validates and packages the catalog, copies texts from their archives and keeps the Quran texts up to date.
+Parsers, converters, the CLI and the apps live in a separate repository, `isrepo`. The only code here validates and packages the catalog, copies texts from their archives, joins the poems of Ganjoor into books and keeps the Quran texts up to date.
 
 ## Work records
 
@@ -75,7 +76,7 @@ Each entry in `sources` keeps the upstream ID, version and URL unchanged, and st
 
 | Field | Meaning |
 | :--- | :--- |
-| `role` | `primary` for the edition its archive prefers, otherwise `secondary` |
+| `role` | `primary` for the edition to read first, otherwise `secondary` |
 | `editor`, `publisher`, `publication_year`, `volumes` | Details of the printed edition, `null` when not recorded |
 | `edition_note` | The archive's own description of the edition, as written there |
 | `uncorrected_ocr` | `true` when the text was read by software and not corrected |
@@ -93,7 +94,9 @@ An archive may attribute a work to an author whose authorship scholars dispute. 
 
 | ID | Archive | Status | Licence |
 | :--- | :--- | :--- | :--- |
+| `openislamicrepo` | Editions prepared by this project | Planned | Per item |
 | `openiti` | [Open Islamicate Texts Initiative](https://openiti.org) | Active | CC BY-NC-SA 4.0 |
+| `ganjoor` | [Ganjoor](https://ganjoor.net), Persian poetry and prose of authors who died before 1375 AH | Active | CC BY-NC-SA 4.0 |
 | `tafsir-api` | [Tafsir API](https://github.com/spa5k/tafsir_api), Arabic commentaries of authors who died before 1375 AH | Active | MIT, as stated by the repository |
 | `open-hadith-data` | [Open Hadith Data](https://github.com/mhashim6/Open-Hadith-Data) | Active | ODbL 1.0 |
 | `hadith-api` | [Hadith API](https://github.com/fawazahmed0/hadith-api), Arabic texts | Active | Unlicense, as stated by the repository |
@@ -106,7 +109,6 @@ An archive may attribute a work to an author whose authorship scholars dispute. 
 | `isam` | [İSAM](https://isam.org.tr) | Planned | Not verified |
 | `almoheet` | [Al-Moheet Library](https://almoheetlibrary.com) | Planned | Not verified |
 | `harvard-ihp` | [Harvard Islamic Heritage Project](https://library.harvard.edu/collections/islamic-heritage-project) | Planned | Not verified |
-| `openislamicrepo` | Editions prepared by this project | Planned | Per item |
 
 A file is stored here only when its licence allows redistribution. Until an archive's reuse terms are confirmed, the catalog only links to it.
 
@@ -132,6 +134,6 @@ python .github/scripts/catalog.py validate
 
 The catalog records and schemas are released under [CC BY 4.0](LICENSE).
 
-**The works themselves are not covered by that licence.** Each edition keeps the terms given in its own `license` field. The files in `text/openiti/` and `text/works/` are under CC BY-NC-SA 4.0: they may not be used commercially, and adaptations must be shared under the same licence. The Quran texts of the Tanzil Project may be copied only without any change, with credit and a link to [tanzil.net](https://tanzil.net).
+**The works themselves are not covered by that licence.** Each edition keeps the terms given in its own `license` field. The files in `text/openiti/`, `text/ganjoor/` and `text/works/` are under CC BY-NC-SA 4.0: they may not be used commercially, and adaptations must be shared under the same licence. The Quran texts of the Tanzil Project may be copied only without any change, with credit and a link to [tanzil.net](https://tanzil.net).
 
 If you hold the rights to a text here and object to it, write to info@openislamicrepo.com.

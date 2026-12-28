@@ -1,0 +1,50 @@
+{
+  "id": "oir-007662",
+  "slug": "0559-hamidi-balkhi-safar-nama-manzum",
+  "title": {
+    "canonical": "Safar Nama Manzum",
+    "fa": "سفرنامهٔ منظوم",
+    "tr": "Manzum Sefernâme"
+  },
+  "author": {
+    "canonical": "Hamidi Balkhi",
+    "fa": "حمیدالدین بلخی",
+    "tr": "Hamîdî-i Belhî"
+  },
+  "aliases": [],
+  "author_death_hijri": 559,
+  "author_death_ce": 1164,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "hamid/safarname",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/hamid/safarname",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/hamid-safarname",
+      "external_url": null,
+      "size_bytes": 29058,
+      "checksum_sha256": "ca84606d0c7ec755e9ca471ef2d118ed34110c0a403e288170ee3fce05dade1f",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

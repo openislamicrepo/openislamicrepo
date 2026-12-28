@@ -1,0 +1,50 @@
+{
+  "id": "oir-007744",
+  "slug": "0875-husam-khusfi-khawaran-nama",
+  "title": {
+    "canonical": "Khawaran Nama",
+    "fa": "خاوران‌نامه",
+    "tr": "Hâverânnâme"
+  },
+  "author": {
+    "canonical": "Ibn Husam Khusfi",
+    "fa": "ابن حسام خوسفی",
+    "tr": "İbn Hüsâm-ı Hûsfî"
+  },
+  "aliases": [],
+  "author_death_hijri": 875,
+  "author_death_ce": 1471,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "ebnehesam/khavaran",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/ebnehesam/khavaran",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/ebnehesam-khavaran",
+      "external_url": null,
+      "size_bytes": 8147,
+      "checksum_sha256": "acab29d90b1d80cd0cdb4a7fec2e1ea85717bd31e1736ed71bf429b7bda6a1ed",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

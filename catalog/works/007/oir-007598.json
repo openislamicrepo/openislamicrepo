@@ -1,0 +1,50 @@
+{
+  "id": "oir-007598",
+  "slug": "0283-firuz-mashriqi-ashar",
+  "title": {
+    "canonical": "Ashar",
+    "fa": "دیوان اشعار",
+    "tr": "Şiirler"
+  },
+  "author": {
+    "canonical": "Firuz Mashriqi",
+    "fa": "فیروز مشرقی",
+    "tr": "Fîrûz-ı Meşrıkî"
+  },
+  "aliases": [],
+  "author_death_hijri": 283,
+  "author_death_ce": 896,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "firooz",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/firooz",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/firooz",
+      "external_url": null,
+      "size_bytes": 1597,
+      "checksum_sha256": "622a950ce7873c716b92892cbf9cf2b364b5de7990aec7444698bc04d4004fd1",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

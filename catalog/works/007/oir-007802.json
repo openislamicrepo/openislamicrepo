@@ -1,0 +1,50 @@
+{
+  "id": "oir-007802",
+  "slug": "1190-waqif-lahawri-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "fa": "دیوان اشعار",
+    "tr": "Dîvân"
+  },
+  "author": {
+    "canonical": "Waqif Lahawri",
+    "fa": "واقف لاهوری",
+    "tr": "Vâkıf-ı Lâhûrî"
+  },
+  "aliases": [],
+  "author_death_hijri": 1190,
+  "author_death_ce": 1776,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "waqif",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/waqif",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/waqif",
+      "external_url": null,
+      "size_bytes": 1475817,
+      "checksum_sha256": "23148f64a55c63948d1fc73daf8643bcad954209b52ba513b1e8b08478dcb084",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

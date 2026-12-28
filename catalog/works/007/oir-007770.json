@@ -1,0 +1,50 @@
+{
+  "id": "oir-007770",
+  "slug": "0984-mayli-mashhadi-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "fa": "دیوان اشعار",
+    "tr": "Dîvân"
+  },
+  "author": {
+    "canonical": "Mayli Mashhadi",
+    "fa": "میلی",
+    "tr": "Meylî-i Meşhedî"
+  },
+  "aliases": [],
+  "author_death_hijri": 984,
+  "author_death_ce": 1576,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "meyli",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/meyli",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/meyli",
+      "external_url": null,
+      "size_bytes": 426211,
+      "checksum_sha256": "4cfe620c13bc414421fb0cd138ecce6a0bc9437183ff6d04ddfa334de604317c",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

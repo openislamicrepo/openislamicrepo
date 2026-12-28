@@ -1,0 +1,50 @@
+{
+  "id": "oir-007741",
+  "slug": "0931-sufi-harawi-diwan-atima",
+  "title": {
+    "canonical": "Diwan Atima",
+    "fa": "دیوان اطعمه",
+    "tr": "Dîvân-ı At'ime"
+  },
+  "author": {
+    "canonical": "al-Sufi al-Harawi",
+    "fa": "الصوفي الهروي",
+    "tr": "Sûfî Muhammed-i Herevî"
+  },
+  "aliases": [],
+  "author_death_hijri": 931,
+  "author_death_ce": 1525,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "soofi/atame",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/soofi/atame",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/soofi-atame",
+      "external_url": null,
+      "size_bytes": 144948,
+      "checksum_sha256": "1010acc43b29ded7350549f7fb67fa164401bbc9ef6ee6edcd57e312a1cf534f",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

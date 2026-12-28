@@ -1,0 +1,50 @@
+{
+  "id": "oir-007708",
+  "slug": "0718-amir-husayni-harawi-kanz-al-rumuz",
+  "title": {
+    "canonical": "Kanz al-Rumuz",
+    "fa": "کنز الرموز",
+    "tr": "Kenzü'r-rumûz"
+  },
+  "author": {
+    "canonical": "Amir Husayni Harawi",
+    "fa": "امیر حسینی هروی",
+    "tr": "Emîr Hüseynî-i Herevî"
+  },
+  "aliases": [],
+  "author_death_hijri": 718,
+  "author_death_ce": 1318,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tasawwuf",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "hoseyni/kanzorromooz",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/hoseyni/kanzorromooz",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/hoseyni-kanzorromooz",
+      "external_url": null,
+      "size_bytes": 59366,
+      "checksum_sha256": "dc7d798582eff3afebda08a7e2da54f66c02748777aa84bfd335b094e86732ff",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

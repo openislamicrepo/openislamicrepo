@@ -1,0 +1,50 @@
+{
+  "id": "oir-007714",
+  "slug": "0720-mahmud-shabistari-mirat-al-muhaqqiqin",
+  "title": {
+    "canonical": "Mirat al-Muhaqqiqin",
+    "fa": "مرآت المحقّقین",
+    "tr": "Mir'âtü'l-muhakkıkīn"
+  },
+  "author": {
+    "canonical": "Mahmud Shabistari",
+    "fa": "محمود شبستري",
+    "tr": "Mahmûd-ı Şebüsterî"
+  },
+  "aliases": [],
+  "author_death_hijri": 720,
+  "author_death_ce": 1320,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tasawwuf",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "shabestari/merat",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/shabestari/merat",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/shabestari-merat",
+      "external_url": null,
+      "size_bytes": 67339,
+      "checksum_sha256": "95f19e4d480d5bfe4a489683f1220abab7cf60cdaac862389580f0c7eb3c6a9a",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

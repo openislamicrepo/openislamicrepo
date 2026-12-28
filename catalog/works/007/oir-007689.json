@@ -1,0 +1,50 @@
+{
+  "id": "oir-007689",
+  "slug": "0672-jalal-din-rumi-fihi-ma-fihi",
+  "title": {
+    "canonical": "Fihi Ma Fihi",
+    "fa": "فیه ما فیه",
+    "tr": "Fîhi mâ fîh"
+  },
+  "author": {
+    "canonical": "Jalal al-Din Rumi",
+    "fa": "جلال‌الدین محمد بلخی",
+    "tr": "Mevlânâ Celâleddîn-i Rûmî"
+  },
+  "aliases": [],
+  "author_death_hijri": 672,
+  "author_death_ce": 1273,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tasawwuf",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "moulavi/fhmfh",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/moulavi/fhmfh",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/moulavi-fhmfh",
+      "external_url": null,
+      "size_bytes": 581944,
+      "checksum_sha256": "a49e4ef41feef6e88704d39bc5a0bf039ebc198cd1a20247065d28ac32e286c3",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

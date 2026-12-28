@@ -1,0 +1,50 @@
+{
+  "id": "oir-007777",
+  "slug": "1049-fasihi-harawi-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "fa": "دیوان اشعار",
+    "tr": "Dîvân"
+  },
+  "author": {
+    "canonical": "Fasihi Harawi",
+    "fa": "فصیحی هروی",
+    "tr": "Fasîhî-i Herevî"
+  },
+  "aliases": [],
+  "author_death_hijri": 1049,
+  "author_death_ce": 1639,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "fasihi",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/fasihi",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/fasihi",
+      "external_url": null,
+      "size_bytes": 513310,
+      "checksum_sha256": "8f8ad2bb8baf6b06499bdebe88a1d71ae87d674ed530b97ff3c5f61b151cd856",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

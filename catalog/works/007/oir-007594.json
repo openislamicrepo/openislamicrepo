@@ -1,0 +1,50 @@
+{
+  "id": "oir-007594",
+  "slug": "0219-hanzala-badghisi-ashar",
+  "title": {
+    "canonical": "Ashar",
+    "fa": "دیوان اشعار",
+    "tr": "Şiirler"
+  },
+  "author": {
+    "canonical": "Hanzala Badghisi",
+    "fa": "حنظلهٔ بادغیسی",
+    "tr": "Hanzala-i Bâdgîsî"
+  },
+  "aliases": [],
+  "author_death_hijri": 219,
+  "author_death_ce": 834,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "hanzale",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/hanzale",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/hanzale",
+      "external_url": null,
+      "size_bytes": 1409,
+      "checksum_sha256": "043fc776920ee8fe2e46a4f327ffd23397d6607123a2a3b833e1a52e67087c12",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

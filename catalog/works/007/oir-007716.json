@@ -1,0 +1,50 @@
+{
+  "id": "oir-007716",
+  "slug": "0721-nizari-quhistani-dastur-nama",
+  "title": {
+    "canonical": "Dastur Nama",
+    "fa": "دستورنامه",
+    "tr": "Destûrnâme"
+  },
+  "author": {
+    "canonical": "Nizari Quhistani",
+    "fa": "حکیم نزاری قهستانی",
+    "tr": "Nizârî-i Kuhistânî"
+  },
+  "aliases": [],
+  "author_death_hijri": 721,
+  "author_death_ce": 1321,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "nezari/dasturname",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/nezari/dasturname",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/nezari-dasturname",
+      "external_url": null,
+      "size_bytes": 59678,
+      "checksum_sha256": "745fcafc6c0fc2a4a3e585d200f8d2c08b77ff39af8147991b1d2b10703a627a",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

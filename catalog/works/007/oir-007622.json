@@ -1,0 +1,50 @@
+{
+  "id": "oir-007622",
+  "slug": "0420-ayyuqi-warqa-u-gulshah",
+  "title": {
+    "canonical": "Warqa U Gulshah",
+    "fa": "ورقه و گلشاه",
+    "tr": "Varka vü Gülşâh"
+  },
+  "author": {
+    "canonical": "Ayyuqi",
+    "fa": "عیوقی",
+    "tr": "Ayyûkī"
+  },
+  "aliases": [],
+  "author_death_hijri": 420,
+  "author_death_ce": 1029,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "ayyooghi/vg",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/ayyooghi/vg",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/ayyooghi-vg",
+      "external_url": null,
+      "size_bytes": 223160,
+      "checksum_sha256": "e89aff9e859c32620958714273342db64331af1786553d84a6767146329f3501",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "oir-007641",
+  "slug": "0475-nasir-khusraw-zad-al-musafirin",
+  "title": {
+    "canonical": "Zad al-Musafirin",
+    "fa": "زاد المسافرین",
+    "tr": "Zâdü'l-müsâfirîn"
+  },
+  "author": {
+    "canonical": "Nasir Khusraw",
+    "fa": "ناصر خسرو",
+    "tr": "Nâsır-ı Hüsrev"
+  },
+  "aliases": [],
+  "author_death_hijri": 475,
+  "author_death_ce": 1082,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "philosophy",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "naserkhosro/zad",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/naserkhosro/zad",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/naserkhosro-zad",
+      "external_url": null,
+      "size_bytes": 1085737,
+      "checksum_sha256": "b3c2d18d9789eaa2f481eb1dc3679d9f6ba2f4c716de63c58226ced8d26c8629",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

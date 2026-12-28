@@ -1,0 +1,50 @@
+{
+  "id": "oir-007701",
+  "slug": "0691-sadi-shirazi-majalis-panjgana",
+  "title": {
+    "canonical": "Majalis Panjgana",
+    "fa": "مجالس پنجگانه",
+    "tr": "Mecâlis-i Pencgâne"
+  },
+  "author": {
+    "canonical": "Sadi Shirazi",
+    "fa": "سعدی شیرازی",
+    "tr": "Sa'dî-i Şîrâzî"
+  },
+  "aliases": [],
+  "author_death_hijri": 691,
+  "author_death_ce": 1292,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tasawwuf",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "saadi/majales5",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/saadi/majales5",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/saadi-majales5",
+      "external_url": null,
+      "size_bytes": 73874,
+      "checksum_sha256": "deb4444c1a020fa1414a2525b6125acb5f396829db3877a13b17fdb3dfd7e017",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

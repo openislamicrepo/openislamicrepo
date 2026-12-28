@@ -1,0 +1,50 @@
+{
+  "id": "oir-007751",
+  "slug": "0898-nur-din-abd-rahman-jami-namaha-az-majmua-yi-murasalat",
+  "title": {
+    "canonical": "Namaha az Majmua-yi Murasalat",
+    "fa": "نامه‌ها از مجموعهٔ مراسلات",
+    "tr": "Murakka' Mecmuasından Mektuplar"
+  },
+  "author": {
+    "canonical": "Nur al-Din Abd al-Rahman Jami",
+    "fa": "نور الدين عبد الرحمان جامي",
+    "tr": "Abdurrahman-ı Câmî"
+  },
+  "aliases": [],
+  "author_death_hijri": 898,
+  "author_death_ce": 1493,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "jami/morasalat",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/jami/morasalat",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/jami-morasalat",
+      "external_url": null,
+      "size_bytes": 273121,
+      "checksum_sha256": "de4c689c19348c144ca2b2024f5cb28c3ded7812ceedc17a6b298e5ef8e03db9",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

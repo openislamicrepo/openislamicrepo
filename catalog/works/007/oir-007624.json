@@ -1,0 +1,50 @@
+{
+  "id": "oir-007624",
+  "slug": "0432-asjadi-ashar",
+  "title": {
+    "canonical": "Ashar",
+    "fa": "اشعار باقیمانده",
+    "tr": "Şiirler"
+  },
+  "author": {
+    "canonical": "Asjadi",
+    "fa": "عسجدی مروزی",
+    "tr": "Ascedî"
+  },
+  "aliases": [],
+  "author_death_hijri": 432,
+  "author_death_ce": 1041,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "asjadi",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/asjadi",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/asjadi",
+      "external_url": null,
+      "size_bytes": 39650,
+      "checksum_sha256": "374a37260b0c8c78ef0f90223910fcc1b1d1c74247c1faf50a62975952474464",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

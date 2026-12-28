@@ -1,0 +1,50 @@
+{
+  "id": "oir-007603",
+  "slug": "0320-abu-tayyib-musabi-ashar",
+  "title": {
+    "canonical": "Ashar",
+    "fa": "اشعار باقیمانده",
+    "tr": "Şiirler"
+  },
+  "author": {
+    "canonical": "Abu Tayyib Musabi",
+    "fa": "ابوطیب مصعبی",
+    "tr": "Ebü't-Tayyib-i Mus'abî"
+  },
+  "aliases": [],
+  "author_death_hijri": 320,
+  "author_death_ce": 932,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "mosabi",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/mosabi",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/mosabi",
+      "external_url": null,
+      "size_bytes": 2238,
+      "checksum_sha256": "d794b772fb5c2c936c65fb86c8dcfb1a0d8dbf5ae59d22c7184f4521b7dac776",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

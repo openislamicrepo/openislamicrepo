@@ -1,0 +1,50 @@
+{
+  "id": "oir-007809",
+  "slug": "1231-rashha-isfahani-ashar",
+  "title": {
+    "canonical": "Ashar",
+    "fa": "اشعار",
+    "tr": "Şiirler"
+  },
+  "author": {
+    "canonical": "Rashha Isfahani",
+    "fa": "رشحه",
+    "tr": "Reşha-i İsfahânî"
+  },
+  "aliases": [],
+  "author_death_hijri": 1231,
+  "author_death_ce": 1816,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "rashhe",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/rashhe",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/rashhe",
+      "external_url": null,
+      "size_bytes": 11289,
+      "checksum_sha256": "13352b8ca29fd714fc1559e6f56bb09f6cb9ef96b5f3887e0e216cc5c9244402",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

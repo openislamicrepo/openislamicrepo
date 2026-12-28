@@ -1,0 +1,50 @@
+{
+  "id": "oir-007665",
+  "slug": "0565-hasan-ghaznawi-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "fa": "دیوان اشعار",
+    "tr": "Dîvân"
+  },
+  "author": {
+    "canonical": "Hasan Ghaznawi",
+    "fa": "سید حسن غزنوی",
+    "tr": "Seyyid Hasan-ı Gaznevî"
+  },
+  "aliases": [],
+  "author_death_hijri": 565,
+  "author_death_ce": 1170,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "hasan",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/hasan",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/hasan",
+      "external_url": null,
+      "size_bytes": 566199,
+      "checksum_sha256": "d92bba2ca7be1fa8e0477b0da2b30e0c33c6320d891b5155924feabd94faa076",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

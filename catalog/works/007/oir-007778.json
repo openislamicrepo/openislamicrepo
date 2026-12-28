@@ -1,0 +1,50 @@
+{
+  "id": "oir-007778",
+  "slug": "1050-amir-pazawari-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "fa": "دیوان اشعار",
+    "tr": "Dîvân"
+  },
+  "author": {
+    "canonical": "Amir Pazawari",
+    "fa": "امیر پازواری",
+    "tr": "Emîr-i Pâzevârî"
+  },
+  "aliases": [],
+  "author_death_hijri": 1050,
+  "author_death_ce": 1640,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "mzn",
+  "languages": [
+    "mzn"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "pazevari",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/pazevari",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "mzn",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/pazevari",
+      "external_url": null,
+      "size_bytes": 349621,
+      "checksum_sha256": "cc8043565cddff4be9c0dccbbbff375c5b1a62c9aefac2141f19f9a581c00f47",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

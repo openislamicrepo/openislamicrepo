@@ -1,0 +1,50 @@
+{
+  "id": "oir-007826",
+  "slug": "1300-afsar-kirmani-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "fa": "دیوان اشعار",
+    "tr": "Dîvân"
+  },
+  "author": {
+    "canonical": "Afsar Kirmani",
+    "fa": "افسر کرمانی",
+    "tr": "Efser-i Kirmânî"
+  },
+  "aliases": [],
+  "author_death_hijri": 1300,
+  "author_death_ce": 1883,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "kermani",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/kermani",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/kermani",
+      "external_url": null,
+      "size_bytes": 521483,
+      "checksum_sha256": "8213f8bb2a40aad27ac71690ebab1376e1654d2f5651edd42cea9d84cc448cfd",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "oir-007599",
+  "slug": "0285-bassam-kurd-ashar",
+  "title": {
+    "canonical": "Ashar",
+    "fa": "اشعار",
+    "tr": "Şiirler"
+  },
+  "author": {
+    "canonical": "Bassam Kurd",
+    "fa": "بسام کرد",
+    "tr": "Bessâm-ı Kürd"
+  },
+  "aliases": [],
+  "author_death_hijri": 285,
+  "author_death_ce": 898,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "bassam",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/bassam",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/bassam",
+      "external_url": null,
+      "size_bytes": 965,
+      "checksum_sha256": "446613931eb180814d01057cb3222cdf9d403cc6adc97328da897385a4db2dc9",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

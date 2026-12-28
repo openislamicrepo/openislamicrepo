@@ -1,0 +1,50 @@
+{
+  "id": "oir-007769",
+  "slug": "0963-fuduli-baghdadi-saqi-nama",
+  "title": {
+    "canonical": "Saqi Nama",
+    "fa": "ساقی نامه",
+    "tr": "Sâkīnâme"
+  },
+  "author": {
+    "canonical": "Fuduli Baghdadi",
+    "fa": "فضولی بغدادی",
+    "tr": "Fuzûlî"
+  },
+  "aliases": [],
+  "author_death_hijri": 963,
+  "author_death_ce": 1556,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "fozooli/saghiname",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/fozooli/saghiname",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/fozooli-saghiname",
+      "external_url": null,
+      "size_bytes": 33430,
+      "checksum_sha256": "27200cdbaa1e1d41a4a43084f5e2936f4a6444120daccb5a6e3cec0ee79a6468",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

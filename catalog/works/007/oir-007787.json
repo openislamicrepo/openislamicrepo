@@ -1,0 +1,50 @@
+{
+  "id": "oir-007787",
+  "slug": "1079-ghani-kashmiri-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "fa": "غزلیات",
+    "tr": "Dîvân"
+  },
+  "author": {
+    "canonical": "Ghani Kashmiri",
+    "fa": "غنی کشمیری",
+    "tr": "Ganî-i Keşmîrî"
+  },
+  "aliases": [],
+  "author_death_hijri": 1079,
+  "author_death_ce": 1668,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "ghani",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/ghani",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/ghani",
+      "external_url": null,
+      "size_bytes": 45940,
+      "checksum_sha256": "ab94a0d948190faf5eb068f8cf649e74805b2fda1ded8bdb07503f94f0435522",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

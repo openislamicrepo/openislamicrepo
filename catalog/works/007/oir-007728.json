@@ -1,0 +1,50 @@
+{
+  "id": "oir-007728",
+  "slug": "0795-jahan-malik-khatun-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "fa": "دیوان اشعار",
+    "tr": "Dîvân"
+  },
+  "author": {
+    "canonical": "Jahan Malik Khatun",
+    "fa": "جهان ملک خاتون",
+    "tr": "Cihân Melek Hatun"
+  },
+  "aliases": [],
+  "author_death_hijri": 795,
+  "author_death_ce": 1393,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "jahan",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/jahan",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/jahan",
+      "external_url": null,
+      "size_bytes": 1463195,
+      "checksum_sha256": "8c161e2e42666c7b9daf94e102449ae538dc434f5d3d45c6b464477f5d804939",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

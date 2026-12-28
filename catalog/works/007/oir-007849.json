@@ -1,0 +1,50 @@
+{
+  "id": "oir-007849",
+  "slug": "1325-ilhami-kirmanshahi-bustan-matam",
+  "title": {
+    "canonical": "Bustan Matam",
+    "fa": "گزیدهٔ منظومهٔ «بستان ماتم»",
+    "tr": "Bûstân-ı Mâtem"
+  },
+  "author": {
+    "canonical": "Ilhami Kirmanshahi",
+    "fa": "الهامی کرمانشاهی",
+    "tr": "İlhâmî-i Kirmânşâhî"
+  },
+  "aliases": [],
+  "author_death_hijri": 1325,
+  "author_death_ce": 1907,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "elhami/bm",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/elhami/bm",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/elhami-bm",
+      "external_url": null,
+      "size_bytes": 12924,
+      "checksum_sha256": "7c2e3abecf41cfa45ae67adc65de6e86b5f9b220c8dde360b474fc6fb5d68cf7",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

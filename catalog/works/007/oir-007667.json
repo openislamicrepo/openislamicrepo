@@ -1,0 +1,50 @@
+{
+  "id": "oir-007667",
+  "slug": "0570-aisha-muqriya-ashar",
+  "title": {
+    "canonical": "Ashar",
+    "fa": "رباعیات",
+    "tr": "Şiirler"
+  },
+  "author": {
+    "canonical": "Aisha Muqriya",
+    "fa": "عایشهٔ مقریه",
+    "tr": "Âişe-i Mukriye"
+  },
+  "aliases": [],
+  "author_death_hijri": 570,
+  "author_death_ce": 1175,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "ayeshe",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/ayeshe",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/ayeshe",
+      "external_url": null,
+      "size_bytes": 12399,
+      "checksum_sha256": "45e3bb49bb9cb7e9e8370ead81307854094b632e6e67f4cd2f4ed0e1fca29fd1",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

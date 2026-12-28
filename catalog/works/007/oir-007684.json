@@ -1,0 +1,50 @@
+{
+  "id": "oir-007684",
+  "slug": "0635-awhad-din-kirmani-diwan-rubaiyat",
+  "title": {
+    "canonical": "Diwan Rubaiyat",
+    "fa": "دیوان رباعیات",
+    "tr": "Dîvân-ı Rubâiyyât"
+  },
+  "author": {
+    "canonical": "Awhad al-Din Kirmani",
+    "fa": "اوحدالدین کرمانی",
+    "tr": "Evhadüddîn-i Kirmânî"
+  },
+  "aliases": [],
+  "author_death_hijri": 635,
+  "author_death_ce": 1238,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tasawwuf",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "ouhad",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/ouhad",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/ouhad",
+      "external_url": null,
+      "size_bytes": 439489,
+      "checksum_sha256": "969b4a765d455773e8cac360ef585cabc0c1711a6b567978f72ad14ab5380893",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

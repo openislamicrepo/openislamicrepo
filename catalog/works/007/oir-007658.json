@@ -1,0 +1,50 @@
+{
+  "id": "oir-007658",
+  "slug": "0548-uthman-mukhtari-shahriyar-nama",
+  "title": {
+    "canonical": "Shahriyar Nama",
+    "fa": "شهریارنامه",
+    "tr": "Şehriyârnâme"
+  },
+  "author": {
+    "canonical": "Uthman Mukhtari",
+    "fa": "عثمان مختاری",
+    "tr": "Osmân-ı Muhtârî"
+  },
+  "aliases": [],
+  "author_death_hijri": 548,
+  "author_death_ce": 1153,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "mokhtari/shahriarname",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/mokhtari/shahriarname",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/mokhtari-shahriarname",
+      "external_url": null,
+      "size_bytes": 511961,
+      "checksum_sha256": "65474d952c68b75885346c67e28329aaf2c7ca55d28671c0ff27c3ffa50d4625",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

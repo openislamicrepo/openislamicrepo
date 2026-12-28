@@ -1,0 +1,50 @@
+{
+  "id": "oir-007619",
+  "slug": "0363-balami-ashar",
+  "title": {
+    "canonical": "Ashar",
+    "fa": "ابیات پراکنده",
+    "tr": "Şiirler"
+  },
+  "author": {
+    "canonical": "Balami",
+    "fa": "بلعمی",
+    "tr": "Bel'amî"
+  },
+  "aliases": [],
+  "author_death_hijri": 363,
+  "author_death_ce": 974,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "balami",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/balami",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/balami",
+      "external_url": null,
+      "size_bytes": 732,
+      "checksum_sha256": "15fd59123838058cd1f8f7c6aae3df6e66e2ad0dccad93466b10cab1cc7ff7e3",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "oir-007674",
+  "slug": "0588-jamal-din-isfahani-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "fa": "دیوان اشعار",
+    "tr": "Dîvân"
+  },
+  "author": {
+    "canonical": "Jamal al-Din Isfahani",
+    "fa": "جمال‌الدین عبدالرزاق اصفهانی",
+    "tr": "Cemâleddîn-i İsfahânî"
+  },
+  "aliases": [],
+  "author_death_hijri": 588,
+  "author_death_ce": 1192,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "jamal",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/jamal",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/jamal",
+      "external_url": null,
+      "size_bytes": 920428,
+      "checksum_sha256": "22b6980841d1621f150e8a1bf9440f0d9b95f370f690945c2fa2b0798c38be06",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

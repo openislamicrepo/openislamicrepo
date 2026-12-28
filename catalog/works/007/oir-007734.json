@@ -1,0 +1,50 @@
+{
+  "id": "oir-007734",
+  "slug": "0809-shams-maghribi-fahlawiyat",
+  "title": {
+    "canonical": "Fahlawiyat",
+    "fa": "فهلویات",
+    "tr": "Fehleviyyât"
+  },
+  "author": {
+    "canonical": "Shams Maghribi",
+    "fa": "شمس مغربی",
+    "tr": "Şems-i Mağribî"
+  },
+  "aliases": [],
+  "author_death_hijri": 809,
+  "author_death_ce": 1406,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "maghrebi/fahlavi",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/maghrebi/fahlavi",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/maghrebi-fahlavi",
+      "external_url": null,
+      "size_bytes": 4779,
+      "checksum_sha256": "4351dabc42d7650997a794485957843c48068e9e5d23bb05ac32893d0f08068d",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

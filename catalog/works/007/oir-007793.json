@@ -1,0 +1,50 @@
+{
+  "id": "oir-007793",
+  "slug": "1110-nawras-damawandi-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "fa": "دیوان اشعار",
+    "tr": "Dîvân"
+  },
+  "author": {
+    "canonical": "Nawras Damawandi",
+    "fa": "نورس دماوندی",
+    "tr": "Nevres-i Demâvendî"
+  },
+  "aliases": [],
+  "author_death_hijri": 1110,
+  "author_death_ce": 1699,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "nowras",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/nowras",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/nowras",
+      "external_url": null,
+      "size_bytes": 803515,
+      "checksum_sha256": "2133eafd7509dfd8292998503c37a20178886ef495d6004f2500785c2cc7f196",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

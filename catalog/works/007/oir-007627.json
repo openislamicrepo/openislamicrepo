@@ -1,0 +1,50 @@
+{
+  "id": "oir-007627",
+  "slug": "0465-asadi-tusi-garshasp-nama",
+  "title": {
+    "canonical": "Garshasp Nama",
+    "fa": "گرشاسپ‌نامه",
+    "tr": "Gerşâsbnâme"
+  },
+  "author": {
+    "canonical": "Asadi Tusi",
+    "fa": "اسدی توسی",
+    "tr": "Esedî-i Tûsî"
+  },
+  "aliases": [],
+  "author_death_hijri": 465,
+  "author_death_ce": 1073,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "asadi/garshaspname",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/asadi/garshaspname",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/asadi-garshaspname",
+      "external_url": null,
+      "size_bytes": 895542,
+      "checksum_sha256": "29950992c727fc13cbc4f45056c76987be00c14bb9ed0a2b40368152b6804b1e",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

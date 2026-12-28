@@ -1,0 +1,50 @@
+{
+  "id": "oir-007623",
+  "slug": "0431-unsuri-balkhi-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "fa": "دیوان اشعار",
+    "tr": "Dîvân"
+  },
+  "author": {
+    "canonical": "Unsuri Balkhi",
+    "fa": "عنصری بلخی",
+    "tr": "Unsurî"
+  },
+  "aliases": [],
+  "author_death_hijri": 431,
+  "author_death_ce": 1040,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "onsori",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/onsori",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/onsori",
+      "external_url": null,
+      "size_bytes": 446091,
+      "checksum_sha256": "1cff8cc5059887e5cf97cf6ad61e95dbe0b6fb2f73b9807ed8da761dabf6262a",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

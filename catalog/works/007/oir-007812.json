@@ -1,0 +1,51 @@
+{
+  "id": "oir-007812",
+  "slug": "1244-ahmad-naraqi-diwan",
+  "title": {
+    "canonical": "Diwan",
+    "fa": "دیوان اشعار",
+    "tr": "Dîvân"
+  },
+  "author": {
+    "canonical": "Ahmad Naraqi",
+    "ar": "المحقق النراقي",
+    "fa": "ملا احمد نراقی",
+    "tr": "Molla Ahmed-i Nerâkī"
+  },
+  "aliases": [],
+  "author_death_hijri": 1244,
+  "author_death_ce": 1829,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "naraghi",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/naraghi",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/naraghi",
+      "external_url": null,
+      "size_bytes": 32747,
+      "checksum_sha256": "a1131fba8bbd76a9ef98a19459d2eac3ad7d1fdd31bffb80d528a911cd15af22",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

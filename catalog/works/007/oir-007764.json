@@ -1,0 +1,50 @@
+{
+  "id": "oir-007764",
+  "slug": "0942-ahli-shirazi-sihr-i-halal",
+  "title": {
+    "canonical": "Sihr-i Halal",
+    "fa": "سحر حلال",
+    "tr": "Sihr-i Helâl"
+  },
+  "author": {
+    "canonical": "Ahli Shirazi",
+    "fa": "اهلی شیرازی",
+    "tr": "Ehlî-i Şîrâzî"
+  },
+  "aliases": [],
+  "author_death_hijri": 942,
+  "author_death_ce": 1536,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "ahli/sehrehalal",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/ahli/sehrehalal",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/ahli-sehrehalal",
+      "external_url": null,
+      "size_bytes": 56319,
+      "checksum_sha256": "f375cd9a2cb8deaa5004f093c3f2d65326ae6471eb4f63787315fddb7f5f7953",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

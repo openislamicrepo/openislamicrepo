@@ -1,0 +1,50 @@
+{
+  "id": "oir-007597",
+  "slug": "0270-muhammad-wasif-sagzi-ashar",
+  "title": {
+    "canonical": "Ashar",
+    "fa": "قصاید و قطعات",
+    "tr": "Şiirler"
+  },
+  "author": {
+    "canonical": "Muhammad ibn Wasif Sagzi",
+    "fa": "محمد وصیف سگزی",
+    "tr": "Muhammed b. Vasîf-i Segzî"
+  },
+  "aliases": [],
+  "author_death_hijri": 270,
+  "author_death_ce": 884,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "literature",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "vasif",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/vasif",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/vasif",
+      "external_url": null,
+      "size_bytes": 2943,
+      "checksum_sha256": "5ceb63bf6a0521b97b767a7755a031ec7f745119ed9808ff857976e958293885",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

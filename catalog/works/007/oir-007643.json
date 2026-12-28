@@ -1,0 +1,51 @@
+{
+  "id": "oir-007643",
+  "slug": "0505-abu-hamid-ghazali-kimiya-yi-saadat",
+  "title": {
+    "canonical": "Kimiya-yi Saadat",
+    "fa": "کیمیای سعادت",
+    "tr": "Kimyâ-yı Saâdet"
+  },
+  "author": {
+    "canonical": "Abu Hamid al-Ghazali",
+    "ar": "أبو حامد الغزالي",
+    "tr": "İmam Gazzâlî",
+    "fa": "امام محمد غزالی"
+  },
+  "aliases": [],
+  "author_death_hijri": 505,
+  "author_death_ce": 1111,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tasawwuf",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "ghazzali/kimia",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/ghazzali/kimia",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/ghazzali-kimia",
+      "external_url": null,
+      "size_bytes": 2538226,
+      "checksum_sha256": "a6c565f4b634f479b40eafa93390a5373ef6236cfe049c61cc9347c0a17678ef",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

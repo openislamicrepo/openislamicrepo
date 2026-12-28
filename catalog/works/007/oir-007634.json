@@ -1,0 +1,51 @@
+{
+  "id": "oir-007634",
+  "slug": "0481-abu-ismail-harawi-mawaiz",
+  "title": {
+    "canonical": "Mawaiz",
+    "fa": "مواعظ",
+    "tr": "Mevâiz"
+  },
+  "author": {
+    "canonical": "Abu Ismail al-Harawi",
+    "ar": "أبو اسماعيل الهروي",
+    "fa": "خواجه عبدالله انصاری",
+    "tr": "Hâce Abdullah-ı Herevî"
+  },
+  "aliases": [],
+  "author_death_hijri": 481,
+  "author_death_ce": 1088,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "tasawwuf",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "abdullah/mavaez",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/abdullah/mavaez",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/abdullah-mavaez",
+      "external_url": null,
+      "size_bytes": 53648,
+      "checksum_sha256": "cbec0dfdb12cdb01ce558b709edf5463fd09d47f4e1d2a3eab53dcb581e2a6d0",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

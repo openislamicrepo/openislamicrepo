@@ -1,0 +1,50 @@
+{
+  "id": "oir-007679",
+  "slug": "0615-afdal-din-kirmani-salah-al-sihah",
+  "title": {
+    "canonical": "Salah al-Sihah",
+    "fa": "رسالهٔ صلاح الصحاح",
+    "tr": "Salâhu's-sıhâh"
+  },
+  "author": {
+    "canonical": "Afdal al-Din al-Kirmani",
+    "fa": "أفضل الدين الكرماني",
+    "tr": "Efdalüddîn-i Kirmânî"
+  },
+  "aliases": [],
+  "author_death_hijri": 615,
+  "author_death_ce": 1218,
+  "composed_hijri": null,
+  "composed_ce": null,
+  "category": "science",
+  "original_language": "fa",
+  "languages": [
+    "fa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "ganjoor",
+      "role": "primary",
+      "upstream_id": "afzal/sehah",
+      "upstream_version": "2cdd834",
+      "upstream_url": "https://ganjoor.net/afzal/sehah",
+      "type": "text",
+      "format": "mARkdown",
+      "language": "fa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/ganjoor/afzal-sehah",
+      "external_url": null,
+      "size_bytes": 31830,
+      "checksum_sha256": "335b5ff7223f43dacaec2bf90dbe74540039f2c2b202442d75639b7fefe9e473",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}
