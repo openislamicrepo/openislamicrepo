@@ -1,5 +1,5 @@
 name: Release
-run-name: "${{ github.event_name == 'push' && format('{0}: catalog release', github.ref_name) || 'v0.0.5+: monthly check of the Quran texts' }}"
+run-name: "${{ github.event_name == 'push' && format('{0}: catalog release', github.ref_name) || 'v0.0.6+: monthly check of the Quran texts' }}"
 
 on:
   push:
@@ -37,6 +37,8 @@ jobs:
       - run: pip install jsonschema==4.26.0
       - name: Validate the catalog
         run: python .github/scripts/catalog.py validate
+      - name: Check that published IDs still stand for the same thing
+        run: python .github/scripts/catalog.py permanent
       - name: Take over new versions of the Quran texts
         run: python .github/scripts/refresh.py refresh
       - name: See whether a release is due

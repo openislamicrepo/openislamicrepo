@@ -25,6 +25,7 @@
   "relations": [],
   "sources": [
     {
+      "id": "oir-000025.ar.1",
       "source_id": "openiti",
       "role": "primary",
       "upstream_id": "0261Muslim.Sahih.Shamela0001727-ara1",
@@ -48,6 +49,7 @@
       "edition_note": "http://www.worldcat.org/oclc/1158880746"
     },
     {
+      "id": "oir-000025.ar.2",
       "source_id": "openiti",
       "role": "secondary",
       "upstream_id": "0261Muslim.Sahih.JK000109-ara1",
@@ -71,6 +73,7 @@
       "edition_note": "محمد فؤاد عبد الباقي | بيروت | دار إحياء التراث العربي"
     },
     {
+      "id": "oir-000025.ar.3",
       "source_id": "openiti",
       "role": "secondary",
       "upstream_id": "0261Muslim.Sahih.ShamAY0033938-ara2",
@@ -94,6 +97,7 @@
       "edition_note": "مجموعة من المحققين | مصورة من الطبعة التركية المطبوعة في استانبول سنة 1334 ه | دار الجيل - بيروت"
     },
     {
+      "id": "oir-000025.ar.4",
       "source_id": "openiti",
       "role": "secondary",
       "upstream_id": "0261Muslim.Sahih.Shia001723Vols-ara3",
@@ -116,6 +120,7 @@
       "redistribution": true
     },
     {
+      "id": "oir-000025.ar.5",
       "source_id": "hadith-api",
       "role": "secondary",
       "upstream_id": "ara-muslim",
@@ -139,6 +144,7 @@
       "edition_note": "203 of 7563 hadiths have no text"
     },
     {
+      "id": "oir-000025.ar.6",
       "source_id": "open-hadith-data",
       "role": "secondary",
       "upstream_id": "muslim-vocalized",
@@ -162,6 +168,7 @@
       "edition_note": "With vowel signs and a commentary"
     },
     {
+      "id": "oir-000025.ar.7",
       "source_id": "open-hadith-data",
       "role": "secondary",
       "upstream_id": "muslim",

@@ -1,6 +1,6 @@
 # Open Islamic Repo
 
-An open archive of Islamic scholarly works, with a catalog that connects them across the archives that hold them. One work, one permanent ID, every known edition: machine-readable text, printed PDF or manuscript scan.
+An open archive of Islamic scholarly works, with a catalog that connects them across the archives that hold them. One work, one permanent ID, every known edition with an ID of its own: machine-readable text, printed PDF or manuscript scan.
 
 The archive holds 7,864 works in more than 12,600 editions, all in full text. They were gathered from ten open archives, listed under [Sources](#sources), and put in order here: the same work from different archives stands under one ID. Among them are 130 translations of the Quran in 81 languages. Every edition is stored in this repository and has a size and a SHA-256 checksum.
 
@@ -62,7 +62,7 @@ Parsers, converters, the CLI and the apps live in a separate repository, `isrepo
 
 | Field | Meaning |
 | :--- | :--- |
-| `id` | Permanent identifier, such as `oir-000023`. Never reused or changed. |
+| `id` | Permanent identifier, such as `oir-000023`. Never reused or changed. `https://openislamicrepo.com/oir-000023` opens its record, and the ID of an edition works there too. |
 | `slug` | Readable name: `<death_year_hijri>-<author>-<title>`. It may be corrected later, so do not use it as a key. |
 | `title`, `author` | `canonical` plus names by language code (`ar`, `fa`, `ota`, `tr`, `en`) |
 | `author_death_hijri`, `author_death_ce` | Year of the author's death, approximate where sources differ |
@@ -72,10 +72,11 @@ Parsers, converters, the CLI and the apps live in a separate repository, `isrepo
 | `generated` | `true` when names, category and dates come from archive metadata and nobody has checked them yet |
 | `sources` | Editions of the work |
 
-Each entry in `sources` keeps the upstream ID, version and URL unchanged, and states:
+Each entry in `sources` has an ID of its own, keeps the upstream ID, version and URL unchanged, and states:
 
 | Field | Meaning |
 | :--- | :--- |
+| `id` | Permanent identifier of the edition, such as `oir-000023.ar.1`: the work, the language, and the number of the edition in that language. A corrected version of the same edition keeps it. The number says nothing about quality and is never given to another edition. |
 | `role` | `primary` for the edition to read first, otherwise `secondary` |
 | `editor`, `publisher`, `publication_year`, `volumes` | Details of the printed edition, `null` when not recorded |
 | `edition_note` | The archive's own description of the edition, as written there |
@@ -119,7 +120,7 @@ QuranEnc and Quranpedia correct their texts and ask that copies follow. On the f
 ## Contributing
 
 1. Add the archive to `catalog/sources.json` if it is new.
-2. Create `catalog/works/NNN/oir-NNNNNN.json` with the next free number, or add an entry to `sources` in an existing record. Check first that the work is not already listed; a commentary is a separate work linked through `relations`.
+2. Create `catalog/works/NNN/oir-NNNNNN.json` with the next free number, or add an entry to `sources` in an existing record. A new edition takes the next number of its language. Check first that the work is not already listed; a commentary is a separate work linked through `relations`.
 3. Put texts in `text/<source>/` and media in `media/<type>/`, set `path`, `size_bytes` and `checksum_sha256`, and keep the file byte for byte as published. A text may be up to 95 MB and a media file up to 10 MB; link anything larger through `external_url`.
 4. Use UTF-8.
 

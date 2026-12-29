@@ -25,11 +25,10 @@ import urllib.error
 import urllib.request
 import zipfile
 
-from catalog import CATALOG, ROOT, git, load, main_tip
+from catalog import CATALOG, RELEASES, ROOT, edition_id, git, load, main_tip
 
 QURANENC = os.environ.get("QURANENC", "https://quranenc.com")
 QURANPEDIA = os.environ.get("QURANPEDIA", "https://api.quranpedia.net/dumps")
-RELEASES = os.environ.get("RELEASES", "https://github.com/openislamicrepo/openislamicrepo/releases/latest/download")
 PAUSE = float(os.environ.get("PAUSE", "1"))
 AGENT = "OpenIslamicRepo (+https://openislamicrepo.com; info@openislamicrepo.com)"
 MUSHAF, TRANSLATIONS = "oir-000137", "oir-007593"
@@ -180,7 +179,7 @@ def refresh():
             continue
         old = src and src["upstream_version"]
         if not src:
-            src = {"source_id": "quranenc", "role": "secondary", "upstream_id": key, "upstream_version": None, "upstream_url": None,
+            src = {"id": edition_id(works[TRANSLATIONS], entry["language_iso_code"]), "source_id": "quranenc", "role": "secondary", "upstream_id": key, "upstream_version": None, "upstream_url": None,
                    "type": "text", "format": "quran-json", "language": entry["language_iso_code"], "editor": None, "publisher": None,
                    "publication_year": None, "volumes": None, "path": None, "external_url": None, "size_bytes": None,
                    "checksum_sha256": None, "fetched_at": None, "license": next(iter(editions.values()))["license"],
