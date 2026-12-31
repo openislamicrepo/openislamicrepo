@@ -25,6 +25,8 @@ The latest catalog is always at:
 https://github.com/openislamicrepo/openislamicrepo/releases/latest/download/index.json
 ```
 
+The whole repository is also on [Hugging Face](https://huggingface.co/datasets/openislamicrepo/openislamicrepo), texts and latest release included. It is a copy, brought up to date after every release, with a list of all files and their checksums in `FILES.tsv`.
+
 `catalog.sqlite` stores search text in a folded form: no diacritics, unified alif, ya, ta marbuta and kaf, and no leading `ال`. Fold a query the same way before matching; `fold()` in `.github/scripts/catalog.py` is the reference. Folding is for search only and never merges records.
 
 ## Structure
@@ -41,7 +43,7 @@ text/
   structured/                    parsed datasets: json, jsonl, xml, csv
 media/
   pdf/  images/  audio/  video/
-.github/                         release workflow and its script
+.github/                         release workflow and its scripts
 ```
 
 `index.json` is built at release time and is not committed, so a change to one work is a change to one file.
@@ -56,7 +58,7 @@ cd openislamicrepo
 git sparse-checkout set catalog .github
 ```
 
-Parsers, converters, the CLI and the apps live in a separate repository, `isrepo`. The only code here validates and packages the catalog, copies texts from their archives, joins the poems of Ganjoor into books and keeps the Quran texts up to date.
+Parsers, converters, the CLI and the apps live in a separate repository, `isrepo`. The only code here validates and packages the catalog, copies texts from their archives, joins the poems of Ganjoor into books, keeps the Quran texts up to date and makes the copy on Hugging Face.
 
 ## Work records
 
